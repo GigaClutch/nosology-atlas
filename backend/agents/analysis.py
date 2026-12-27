@@ -1,0 +1,463 @@
+"""Agent 5: Data Analysis & Bibliometrics Agent.
+
+Performs strictly deterministic Python & NetworkX analysis over the verified OpenAlex/Europe PMC
+catalog, reference graph, and Agent 3 extractions — never hallucinating statistics.
+
+Produces:
+- Multi-decade publication trajectory (global OpenAlex curve + catalog disciplinary mix)
+- Empirical Cross-Discipline Citation Matrix & Interdisciplinary Cohesion Score
+- Biopsychosocial balance (overall, by discipline, and by historical era)
+- Study-design evidence pyramid & sample size statistics
+- Geographic / WEIRD research bias index
+- Deterministic Validity & Controversy indices
+- Literature-verified comorbidity edge updates persisted back into the Atlas graph
+"""
+
+from __future__ import annotations
+
+import math
+import statistics
+from collections import Counter, defaultdict
+from typing import Any, Callable
+
+from backend.agents.nosology import make_edge_id
+from backend.db import AtlasDB
+from backend.models import (
+    AnalysisArtifact,
+    BPSBreakdown,
+    CitationBridge,
+    CitationMatrixData,
+    ComorbidityEdge,
+    DecadePoint,
+    DiagnosisNode,
+    Discipline,
+    PaperExtraction,
+    PaperRecord,
+    RelationshipType,
+)
+from backend.sources.openalex import OpenAlexClient
+
+# Standard WEIRD ISO-2 country set (Henrich et al.: Western, Educated, Industrialized, Rich, Democratic)
+WEIRD_COUNTRIES: set[str] = {
+    "US", "CA", "GB", "IE", "AU", "NZ",
+    "DE", "FR", "NL", "BE", "LU", "CH", "AT",
+    "SE", "NO", "DK", "FI", "IS",
+    "ES", "PT", "IT", "GR", "IL",
+}
+
+REGION_BY_COUNTRY: dict[str, str] = {
+    "US": "North America", "CA": "North America",
+    "GB": "Western & Northern Europe", "IE": "Western & Northern Europe",
+    "DE": "Western & Northern Europe", "FR": "Western & Northern Europe",
+    "NL": "Western & Northern Europe", "BE": "Western & Northern Europe",
+    "CH": "Western & Northern Europe", "AT": "Western & Northern Europe",
+    "SE": "Western & Northern Europe", "NO": "Western & Northern Europe",
+    "DK": "Western & Northern Europe", "FI": "Western & Northern Europe",
+    "ES": "Southern & Eastern Europe", "IT": "Southern & Eastern Europe",
+    "PT": "Southern & Eastern Europe", "PL": "Southern & Eastern Europe",
+    "GR": "Southern & Eastern Europe", "CZ": "Southern & Eastern Europe",
+    "AU": "Oceania", "NZ": "Oceania",
+    "CN": "East & Southeast Asia", "JP": "East & Southeast Asia",
+    "KR": "East & Southeast Asia", "TW": "East & Southeast Asia",
+    "SG": "East & Southeast Asia", "HK": "East & Southeast Asia",
+    "IN": "South Asia", "PK": "South Asia", "BD": "South Asia",
+    "BR": "Latin America", "MX": "Latin America", "AR": "Latin America",
+    "CL": "Latin America", "CO": "Latin America",
+    "ZA": "Sub-Saharan Africa", "NG": "Sub-Saharan Africa", "KE": "Sub-Saharan Africa",
+    "IL": "Middle East & North Africa", "TR": "Middle East & North Africa",
+    "IR": "Middle East & North Africa", "SA": "Middle East & North Africa",
+    "EG": "Middle East & North Africa",
+}
+
+
+def _decade_label(year: int) -> str:
+    if year < 1970:
+        return "Pre-1970"
+    dec = (year // 10) * 10
+    return f"{dec}s"
+
+
+def _era_label(year: int | None) -> str:
+    if year is None:
+        return "Unknown"
+    if year < 2000:
+        return "Pre-2000"
+    if year < 2015:
+        return "2000–2014"
+    return "2015–Present"
+
+
+def _avg_bps(items: list[PaperExtraction]) -> BPSBreakdown:
+    if not items:
+        return BPSBreakdown(bio=0.34, psycho=0.33, social=0.33)
+    b = sum(e.bps_bio for e in items) / len(items)
+    p = sum(e.bps_psycho for e in items) / len(items)
+    s = sum(e.bps_social for e in items) / len(items)
+    tot = b + p + s
+    if tot <= 0:
+        return BPSBreakdown(bio=0.34, psycho=0.33, social=0.33)
+    b_n = round(b / tot, 3)
+    p_n = round(p / tot, 3)
+    s_n = round(max(0.0, 1.0 - b_n - p_n), 3)
+    return BPSBreakdown(bio=b_n, psycho=p_n, social=s_n)
+
+
+def _match_diagnosis_name(raw_name: str, all_nodes: list[DiagnosisNode], self_id: str) -> DiagnosisNode | None:
+    cleaned = raw_name.strip().lower()
+    if len(cleaned) < 3:
+        return None
+    for n in all_nodes:
+        if n.id == self_id:
+            continue
+        candidates = [n.name.lower(), n.short_name.lower(), *(a.lower() for a in n.aliases)]
+        for cand in candidates:
+            if not cand or len(cand) < 3:
+                continue
+            if cleaned == cand or (len(cand) >= 5 and (cleaned in cand or cand in cleaned)):
+                return n
+    return None
+
+
+async def compute_bibliometric_analysis(
+    *,
+    node: DiagnosisNode,
+    run_id: str,
+    papers: list[PaperRecord],
+    extractions: list[PaperExtraction],
+    global_year_histogram: dict[int, int] | None = None,
+    db: AtlasDB | None = None,
+    openalex: OpenAlexClient | None = None,
+    emit: Callable[[str, dict[str, Any]], None] | None = None,
+) -> AnalysisArtifact:
+    """Compute all deterministic bibliometric, interdisciplinary, WEIRD, and comorbidity analytics."""
+    if emit:
+        emit("analysis", {"message": "Computing bibliometrics, citation matrix, and WEIRD distribution..."})
+
+    paper_by_id = {p.id: p for p in papers}
+    oa_to_disc: dict[str, str] = {}
+    for p in papers:
+        if p.openalex_id:
+            oa_to_disc[p.openalex_id] = p.primary_discipline
+
+    # 1. Corpus summary stats
+    years = [p.year for p in papers if p.year]
+    citations = [p.citation_count for p in papers]
+    samples = [e.sample_size for e in extractions if e.sample_size and e.sample_size > 0]
+    full_text_count = sum(1 for p in papers if p.text_depth == "full_text")
+    abstract_only_count = sum(1 for p in papers if p.text_depth == "abstract_only")
+
+    corpus_stats = {
+        "total_papers": len(papers),
+        "extracted_papers": len(extractions),
+        "full_text_count": full_text_count,
+        "abstract_only_count": abstract_only_count,
+        "full_text_pct": round((full_text_count / len(papers)) * 100, 1) if papers else 0.0,
+        "total_citations": sum(citations),
+        "median_citations": round(statistics.median(citations), 1) if citations else 0.0,
+        "median_sample_size": int(statistics.median(samples)) if samples else None,
+        "empirical_with_sample_n": len(samples),
+        "year_min": min(years) if years else None,
+        "year_max": max(years) if years else None,
+    }
+
+    # 2. Multi-decade publication trajectory (OpenAlex global + catalog discipline split)
+    decade_order = ["Pre-1970", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"]
+    global_by_dec: Counter[str] = Counter()
+    for yr, cnt in (global_year_histogram or {}).items():
+        global_by_dec[_decade_label(yr)] += cnt
+
+    cat_by_dec_disc: dict[str, Counter[str]] = defaultdict(Counter)
+    for p in papers:
+        if p.year:
+            cat_by_dec_disc[_decade_label(p.year)][p.primary_discipline] += 1
+
+    publication_timeline: list[DecadePoint] = []
+    for dec in decade_order:
+        tot = global_by_dec.get(dec, sum(cat_by_dec_disc[dec].values()))
+        if tot > 0 or cat_by_dec_disc[dec]:
+            publication_timeline.append(
+                DecadePoint(
+                    decade=dec,
+                    total=tot,
+                    by_discipline=dict(cat_by_dec_disc[dec]),
+                )
+            )
+
+    # 3. Discipline distribution
+    disc_order = [d.value for d in Discipline]
+    discipline_counts = {d: 0 for d in disc_order}
+    for p in papers:
+        discipline_counts[p.primary_discipline] = discipline_counts.get(p.primary_discipline, 0) + 1
+
+    # 4. Empirical Cross-Discipline Citation Matrix (via OpenAlex referenced_works)
+    all_ref_ids: list[str] = []
+    for p in papers:
+        for ref_id in p.referenced_work_ids[:15]:
+            if ref_id not in oa_to_disc:
+                all_ref_ids.append(ref_id)
+
+    if openalex is not None and all_ref_ids:
+        if emit:
+            emit(
+                "analysis",
+                {
+                    "message": f"Resolving {min(len(set(all_ref_ids)), 200)} cited reference works via OpenAlex to measure interdisciplinary cross-talk..."
+                },
+            )
+        resolved = await openalex.resolve_work_disciplines(all_ref_ids, max_ids=200)
+        oa_to_disc.update(resolved)
+
+    disc_idx = {d: i for i, d in enumerate(disc_order)}
+    n_disc = len(disc_order)
+    raw_mat = [[0 for _ in range(n_disc)] for _ in range(n_disc)]
+    resolved_edges = 0
+
+    for p in papers:
+        src_i = disc_idx.get(p.primary_discipline)
+        if src_i is None:
+            continue
+        for ref_id in p.referenced_work_ids:
+            if p.openalex_id and ref_id == p.openalex_id:
+                continue
+            tgt_disc = oa_to_disc.get(ref_id)
+            if tgt_disc and tgt_disc in disc_idx:
+                raw_mat[src_i][disc_idx[tgt_disc]] += 1
+                resolved_edges += 1
+
+    # Fallback co-discipline proxy ONLY if OpenAlex returned zero referenced_works (e.g., offline mock tests)
+    matrix_note = "Empirical cross-discipline citation proportions computed from OpenAlex referenced works."
+    if resolved_edges == 0 and extractions:
+        matrix_note = (
+            "Computed from paper primary-to-secondary disciplinary co-assignment "
+            "(no OpenAlex reference links resolved in this run)."
+        )
+        for ext in extractions:
+            src_i = disc_idx.get(ext.primary_discipline)
+            if src_i is None:
+                continue
+            raw_mat[src_i][src_i] += 1
+            for sec in ext.secondary_disciplines:
+                if sec in disc_idx:
+                    raw_mat[src_i][disc_idx[sec]] += 1
+                    resolved_edges += 1
+
+    norm_mat: list[list[float]] = []
+    self_rates: dict[str, float] = {}
+    bridges: list[CitationBridge] = []
+    total_cross = 0
+    total_all = 0
+
+    for i, d_src in enumerate(disc_order):
+        row_sum = sum(raw_mat[i])
+        if row_sum > 0:
+            row_norm = [round(v / row_sum, 3) for v in raw_mat[i]]
+            self_rates[d_src] = row_norm[i]
+            total_all += row_sum
+            total_cross += row_sum - raw_mat[i][i]
+            for j, d_tgt in enumerate(disc_order):
+                if i != j and raw_mat[i][j] > 0:
+                    bridges.append(
+                        CitationBridge(
+                            source_discipline=d_src,
+                            target_discipline=d_tgt,
+                            citation_share=row_norm[j],
+                            count=raw_mat[i][j],
+                        )
+                    )
+        else:
+            row_norm = [0.0 for _ in range(n_disc)]
+        norm_mat.append(row_norm)
+
+    cross_index = round((total_cross / total_all) * 100.0, 1) if total_all > 0 else 0.0
+    isolated = [d for d, rate in self_rates.items() if rate >= 0.72]
+    bridges.sort(key=lambda b: (-b.count, -b.citation_share))
+
+    citation_matrix = CitationMatrixData(
+        disciplines=disc_order,
+        matrix=norm_mat,
+        raw_counts=raw_mat,
+        self_citation_rates=self_rates,
+        cross_discipline_index=cross_index,
+        isolated_disciplines=isolated,
+        strongest_bridges=bridges[:8],
+        resolved_reference_edges=resolved_edges,
+        note=matrix_note,
+    )
+
+    # 5. Biopsychosocial breakdown (overall, by discipline, by era)
+    bps_overall = _avg_bps(extractions)
+    by_disc_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
+    by_era_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
+    for ext in extractions:
+        by_disc_groups[ext.primary_discipline].append(ext)
+        p = paper_by_id.get(ext.paper_id)
+        by_era_groups[_era_label(p.year if p else None)].append(ext)
+
+    bps_by_discipline = {d: _avg_bps(items) for d, items in by_disc_groups.items() if items}
+    bps_by_era = {
+        era: _avg_bps(by_era_groups[era])
+        for era in ("Pre-2000", "2000–2014", "2015–Present")
+        if by_era_groups.get(era)
+    }
+
+    # 6. Evidence pyramid & epistemic tier counts
+    evidence_pyramid = dict(Counter(e.study_design for e in extractions))
+    epistemic_distribution = dict(Counter(e.epistemic_tier.value for e in extractions))
+
+    # 7. Geographic / WEIRD bias analysis
+    weird_papers = 0
+    non_weird_papers = 0
+    unknown_geo_papers = 0
+    region_counts: Counter[str] = Counter()
+    country_counts: Counter[str] = Counter()
+
+    for p in papers:
+        if not p.author_countries:
+            unknown_geo_papers += 1
+            continue
+        first_cc = p.author_countries[0]
+        country_counts[first_cc] += 1
+        region = REGION_BY_COUNTRY.get(first_cc, "Other / Multi-region")
+        region_counts[region] += 1
+        if first_cc in WEIRD_COUNTRIES:
+            weird_papers += 1
+        else:
+            non_weird_papers += 1
+
+    known_geo = weird_papers + non_weird_papers
+    weird_analysis = {
+        "weird_pct": round((weird_papers / known_geo) * 100.0, 1) if known_geo else 0.0,
+        "non_weird_pct": round((non_weird_papers / known_geo) * 100.0, 1) if known_geo else 0.0,
+        "unknown_geo_count": unknown_geo_papers,
+        "known_geo_count": known_geo,
+        "by_region": dict(region_counts.most_common()),
+        "top_countries": [{"country": cc, "count": cnt} for cc, cnt in country_counts.most_common(10)],
+    }
+
+    # 8. Deterministic Validity Index & Controversy Index (0..100)
+    stance_weights = {"supportive": 85.0, "mixed_critical": 52.0, "skeptical": 18.0}
+    addressed = [stance_weights[e.validity_stance] for e in extractions if e.validity_stance in stance_weights]
+    raw_validity = statistics.mean(addressed) if addressed else 55.0
+    # Slight calibration adjustment for historical / contested nosology status
+    if node.status.value == "historical":
+        raw_validity = min(raw_validity, 35.0)
+    validity_index = round(max(5.0, min(95.0, raw_validity)), 1)
+
+    if extractions:
+        contested_share = sum(
+            1
+            for e in extractions
+            if e.epistemic_tier.value in ("active_debate", "heterodox_minority", "fringe_or_discredited")
+            or e.validity_stance in ("mixed_critical", "skeptical")
+            or len(e.controversy_themes) >= 2
+        ) / len(extractions)
+        fringe_bonus = min(15.0, sum(len(e.fringe_or_heterodox_theories) for e in extractions) * 1.5)
+        controversy_index = round(max(10.0, min(95.0, contested_share * 85.0 + fringe_bonus)), 1)
+    else:
+        controversy_index = 50.0
+
+    # 9. Literature-backed comorbidity updates into AtlasDB
+    comorbidity_updates: list[dict[str, Any]] = []
+    if db is not None and extractions:
+        all_nodes = db.list_diagnoses()
+        grouped: dict[str, dict[str, Any]] = {}
+        for ext in extractions:
+            for cm in ext.comorbidity_mentions:
+                matched = _match_diagnosis_name(cm.condition_name, all_nodes, node.id)
+                if not matched:
+                    continue
+                bucket = grouped.setdefault(
+                    matched.id,
+                    {
+                        "target_id": matched.id,
+                        "target_name": matched.name,
+                        "odds_ratios": [],
+                        "co_pcts": [],
+                        "paper_ids": [],
+                        "notes": [],
+                    },
+                )
+                if cm.odds_ratio and cm.odds_ratio > 0:
+                    bucket["odds_ratios"].append(cm.odds_ratio)
+                if cm.co_occurrence_pct and 0 < cm.co_occurrence_pct <= 100:
+                    bucket["co_pcts"].append(cm.co_occurrence_pct)
+                if ext.paper_id not in bucket["paper_ids"]:
+                    bucket["paper_ids"].append(ext.paper_id)
+                if cm.note:
+                    bucket["notes"].append(cm.note)
+
+        edges_to_upsert: list[ComorbidityEdge] = []
+        for tgt_id, info in grouped.items():
+            med_or = round(statistics.median(info["odds_ratios"]), 2) if info["odds_ratios"] else None
+            med_pct = round(statistics.median(info["co_pcts"]), 1) if info["co_pcts"] else None
+            # Convert OR or co-occurrence % cleanly into a 0.35..0.95 likelihood score
+            if med_or is not None:
+                likelihood = round(min(0.95, max(0.35, 0.35 + 0.25 * math.log1p(med_or))), 2)
+            elif med_pct is not None:
+                likelihood = round(min(0.95, max(0.35, 0.35 + (med_pct / 100.0) * 0.6)), 2)
+            else:
+                likelihood = round(min(0.85, 0.48 + 0.08 * len(info["paper_ids"])), 2)
+
+            edge = ComorbidityEdge(
+                id=make_edge_id(node.id, tgt_id, RelationshipType.COMORBID_WITH.value),
+                source_id=node.id,
+                target_id=tgt_id,
+                relationship_type=RelationshipType.COMORBID_WITH,
+                likelihood_score=likelihood,
+                odds_ratio=med_or,
+                co_occurrence_pct=med_pct,
+                directionality="bidirectional",
+                description=info["notes"][0][:260] if info["notes"] else "Literature-extracted comorbidity.",
+                evidence_source="literature_verified",
+                supporting_paper_ids=info["paper_ids"][:8],
+            )
+            edges_to_upsert.append(edge)
+            comorbidity_updates.append(
+                {
+                    "target_id": tgt_id,
+                    "target_name": info["target_name"],
+                    "odds_ratio": med_or,
+                    "co_occurrence_pct": med_pct,
+                    "likelihood_score": likelihood,
+                    "supporting_paper_count": len(info["paper_ids"]),
+                    "supporting_paper_ids": info["paper_ids"][:8],
+                }
+            )
+
+        if edges_to_upsert:
+            db.upsert_edges_bulk(edges_to_upsert)
+            db.recompute_graph_metrics()
+
+    if emit:
+        emit(
+            "analysis",
+            {
+                "cross_discipline_index": cross_index,
+                "weird_pct": weird_analysis["weird_pct"],
+                "validity_index": validity_index,
+                "controversy_index": controversy_index,
+                "comorbidity_updates": len(comorbidity_updates),
+                "message": (
+                    f"Bibliometric analysis complete: cross-discipline cohesion {cross_index}/100, "
+                    f"WEIRD share {weird_analysis['weird_pct']}%, {len(comorbidity_updates)} literature-verified comorbidity links."
+                ),
+            },
+        )
+
+    return AnalysisArtifact(
+        diagnosis_id=node.id,
+        run_id=run_id,
+        corpus_stats=corpus_stats,
+        publication_timeline=publication_timeline,
+        discipline_counts=discipline_counts,
+        citation_matrix=citation_matrix,
+        bps_overall=bps_overall,
+        bps_by_discipline=bps_by_discipline,
+        bps_by_era=bps_by_era,
+        evidence_pyramid=evidence_pyramid,
+        weird_analysis=weird_analysis,
+        epistemic_distribution=epistemic_distribution,
+        validity_index=validity_index,
+        controversy_index=controversy_index,
+        comorbidity_updates=comorbidity_updates,
+    )
