@@ -1,4 +1,12 @@
-"""Polite, disk-cached Europe PMC / PubMed client with Open-Access full-text XML extraction."""
+"""Polite, disk-cached NCBI PubMed / PMC E-utilities + Europe PMC client.
+
+NCBI E-utilities provides reliable, free, key-optional access to:
+- PubMed search (`esearch`) and full article XML (`efetch?db=pubmed`) including abstracts,
+  MeSH descriptors, publication types, author affiliation countries (for WEIRD bias), DOIs,
+  PMCIDs, and `ReferenceList` cited PMIDs (for real cross-discipline citation matrices).
+- PMC open-access full-text JATS XML (`efetch?db=pmc`) parsed into clean structured sections.
+- Multi-decade publication counts via PubMed date-filtered `esearch` count queries.
+"""
 
 from __future__ import annotations
 
@@ -13,8 +21,59 @@ from typing import Any
 import httpx
 
 from backend.config import settings
+from backend.sources.openalex import classify_openalex_discipline, normalize_doi
 
+NCBI_BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 EPMC_BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest"
+
+# Common affiliation country strings -> ISO-2 codes for WEIRD geographic analysis
+AFFILIATION_COUNTRY_MAP: list[tuple[re.Pattern[str], str]] = [
+    (re.compile(r"\b(USA|U\.S\.A\.|United States|California|Massachusetts|New York|Maryland|Pennsylvania|Texas|Illinois|Michigan|Washington|Connecticut|North Carolina|Stanford|Harvard|Johns Hopkins|Yale|NIH|NIMH)\b", re.I), "US"),
+    (re.compile(r"\b(United Kingdom|UK|England|Scotland|Wales|London|Oxford|Cambridge|Edinburgh|Manchester|King's College)\b", re.I), "GB"),
+    (re.compile(r"\b(Canada|Toronto|Montreal|McGill|Vancouver|Ontario|Quebec)\b", re.I), "CA"),
+    (re.compile(r"\b(Australia|Melbourne|Sydney|Queensland|Brisbane|Monash)\b", re.I), "AU"),
+    (re.compile(r"\b(New Zealand|Auckland|Otago)\b", re.I), "NZ"),
+    (re.compile(r"\b(Germany|Deutschland|Berlin|Munich|Heidelberg|Hamburg|Tübingen)\b", re.I), "DE"),
+    (re.compile(r"\b(Netherlands|Holland|Amsterdam|Utrecht|Leiden|Groningen|Maastricht)\b", re.I), "NL"),
+    (re.compile(r"\b(France|Paris|INSERM|Lyon|Marseille)\b", re.I), "FR"),
+    (re.compile(r"\b(Switzerland|Zurich|Zürich|Basel|Geneva|Bern)\b", re.I), "CH"),
+    (re.compile(r"\b(Sweden|Stockholm|Karolinska|Uppsala|Gothenburg)\b", re.I), "SE"),
+    (re.compile(r"\b(Norway|Oslo|Bergen)\b", re.I), "NO"),
+    (re.compile(r"\b(Denmark|Copenhagen|Aarhus)\b", re.I), "DK"),
+    (re.compile(r"\b(Finland|Helsinki|Turku)\b", re.I), "FI"),
+    (re.compile(r"\b(Italy|Rome|Milan|Bologna|Florence|Padua)\b", re.I), "IT"),
+    (re.compile(r"\b(Spain|Madrid|Barcelona|Valencia)\b", re.I), "ES"),
+    (re.compile(r"\b(Ireland|Dublin|Trinity College)\b", re.I), "IE"),
+    (re.compile(r"\b(Belgium|Leuven|Ghent|Brussels)\b", re.I), "BE"),
+    (re.compile(r"\b(Austria|Vienna|Innsbruck)\b", re.I), "AT"),
+    (re.compile(r"\b(Israel|Tel Aviv|Jerusalem|Haifa)\b", re.I), "IL"),
+    (re.compile(r"\b(China|Beijing|Shanghai|Guangzhou|Shenzhen|Hong Kong|Peking)\b", re.I), "CN"),
+    (re.compile(r"\b(Japan|Tokyo|Kyoto|Osaka)\b", re.I), "JP"),
+    (re.compile(r"\b(South Korea|Republic of Korea|Seoul)\b", re.I), "KR"),
+    (re.compile(r"\b(Taiwan|Taipei)\b", re.I), "TW"),
+    (re.compile(r"\b(Singapore)\b", re.I), "SG"),
+    (re.compile(r"\b(India|Mumbai|Delhi|Bangalore|Bengaluru|NIMHANS)\b", re.I), "IN"),
+    (re.compile(r"\b(Brazil|Brasil|São Paulo|Rio de Janeiro)\b", re.I), "BR"),
+    (re.compile(r"\b(Mexico|México)\b", re.I), "MX"),
+    (re.compile(r"\b(South Africa|Cape Town|Johannesburg|Pretoria)\b", re.I), "ZA"),
+    (re.compile(r"\b(Nigeria|Lagos|Ibadan)\b", re.I), "NG"),
+    (re.compile(r"\b(Turkey|Türkiye|Istanbul|Ankara)\b", re.I), "TR"),
+    (re.compile(r"\b(Iran|Tehran)\b", re.I), "IR"),
+    (re.compile(r"\b(Poland|Warsaw|Krakow)\b", re.I), "PL"),
+]
+
+
+def infer_countries_from_affiliations(affiliations: list[str]) -> list[str]:
+    countries: list[str] = []
+    seen: set[str] = set()
+    for aff in affiliations:
+        for pat, code in AFFILIATION_COUNTRY_MAP:
+            if pat.search(aff):
+                if code not in seen:
+                    seen.add(code)
+                    countries.append(code)
+                break
+    return countries
 
 
 def strip_xml_text(elem: ET.Element | None) -> str:
@@ -59,29 +118,294 @@ def parse_pmc_fulltext_xml(xml_str: str, max_chars: int = 18000) -> str:
     if len(joined) <= max_chars:
         return joined
 
-    # Preserve abstract + discussion/conclusion when truncating long full texts
     head = joined[: int(max_chars * 0.65)]
     tail = joined[-int(max_chars * 0.30) :]
     return f"{head}\n\n[...middle section trimmed for length...]\n\n{tail}"
 
 
+def parse_pubmed_articles_xml(xml_str: str) -> list[dict[str, Any]]:
+    """Parse PubMed efetch XML into normalized metadata dicts with abstracts, countries, PMCIDs, and references."""
+    try:
+        root = ET.fromstring(xml_str)
+    except ET.ParseError:
+        return []
+
+    articles: list[dict[str, Any]] = []
+    for pa in root.findall(".//PubmedArticle"):
+        pmid = strip_xml_text(pa.find(".//MedlineCitation/PMID"))
+        title = strip_xml_text(pa.find(".//Article/ArticleTitle")).rstrip(".")
+        if not title:
+            continue
+
+        # Abstract (supports structured labeled sections)
+        abs_parts: list[str] = []
+        for ab in pa.findall(".//Article/Abstract/AbstractText"):
+            lbl = ab.attrib.get("Label", "").strip()
+            txt = strip_xml_text(ab)
+            if txt:
+                abs_parts.append(f"{lbl}: {txt}" if lbl else txt)
+        abstract = " ".join(abs_parts).strip()
+
+        # Publication year
+        year: int | None = None
+        for yp in (
+            ".//Article/Journal/JournalIssue/PubDate/Year",
+            ".//Article/ArticleDate/Year",
+            ".//Article/Journal/JournalIssue/PubDate/MedlineDate",
+        ):
+            raw_y = strip_xml_text(pa.find(yp))
+            m = re.search(r"(19|20)\d{2}", raw_y)
+            if m:
+                year = int(m.group(0))
+                break
+
+        venue = strip_xml_text(pa.find(".//Article/Journal/Title")) or strip_xml_text(
+            pa.find(".//MedlineCitation/MedlineJournalInfo/MedlineTA")
+        )
+
+        # Authors + affiliations
+        authors: list[str] = []
+        affiliations: list[str] = []
+        for au in pa.findall(".//Article/AuthorList/Author"):
+            last = strip_xml_text(au.find("LastName"))
+            fore = strip_xml_text(au.find("ForeName")) or strip_xml_text(au.find("Initials"))
+            coll = strip_xml_text(au.find("CollectiveName"))
+            if last:
+                authors.append(f"{fore} {last}".strip())
+            elif coll:
+                authors.append(coll)
+            for aff in au.findall(".//AffiliationInfo/Affiliation"):
+                aff_txt = strip_xml_text(aff)
+                if aff_txt:
+                    affiliations.append(aff_txt)
+
+        # IDs (DOI, PMCID)
+        doi = ""
+        pmcid = ""
+        for aid in pa.findall(".//PubmedData/ArticleIdList/ArticleId"):
+            id_type = (aid.attrib.get("IdType") or "").lower()
+            val = strip_xml_text(aid)
+            if id_type == "doi" and val:
+                doi = normalize_doi(val)
+            elif id_type == "pmc" and val:
+                pmcid = val.upper()
+
+        # MeSH terms & Publication types
+        mesh_terms = [
+            strip_xml_text(m)
+            for m in pa.findall(".//MedlineCitation/MeshHeadingList/MeshHeading/DescriptorName")
+            if strip_xml_text(m)
+        ]
+        pub_types = [
+            strip_xml_text(pt)
+            for pt in pa.findall(".//Article/PublicationTypeList/PublicationType")
+            if strip_xml_text(pt)
+        ]
+
+        # Cited PMIDs from PubMed ReferenceList (goldmine for empirical cross-discipline matrix!)
+        ref_pmids: list[str] = []
+        for ref_id in pa.findall(".//PubmedData/ReferenceList//ArticleId[@IdType='pubmed']"):
+            rval = strip_xml_text(ref_id)
+            if rval and rval != pmid:
+                ref_pmids.append(f"PMID:{rval}")
+
+        articles.append(
+            {
+                "pmid": pmid,
+                "pmcid": pmcid,
+                "doi": doi,
+                "title": title,
+                "abstract": abstract,
+                "year": year,
+                "venue": venue,
+                "authors": authors[:6],
+                "author_countries": infer_countries_from_affiliations(affiliations),
+                "mesh_terms": mesh_terms[:12],
+                "pub_types": pub_types,
+                "referenced_work_ids": list(dict.fromkeys(ref_pmids))[:35],
+            }
+        )
+    return articles
+
+
 class EuropePMCClient:
-    """Async client for Europe PMC (PubMed + open-access PMC full-text XML) with local caching."""
+    """Unified scholarly biomedical/interdisciplinary client backed by NCBI E-utilities + Europe PMC fallback."""
 
     def __init__(self, cache_dir: Path | None = None) -> None:
-        self.cache_dir = Path(cache_dir or (settings.cache_dir / "epmc"))
+        self.cache_dir = Path(cache_dir or (settings.cache_dir / "pubmed"))
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self._headers = {"User-Agent": "NosologyAtlas/0.1 (research synthesis tool)"}
+        # Polite pacing for NCBI E-utilities (strict <=3 req/sec without key, <=10 req/sec with key)
+        self._ncbi_lock = asyncio.Semaphore(1 if not settings.pubmed_api_key.strip() else 4)
 
     def _cache_file(self, key: str, ext: str = "json") -> Path:
         digest = hashlib.sha256(key.encode("utf-8")).hexdigest()
         return self.cache_dir / f"{digest[:24]}.{ext}"
 
-    async def search(self, query: str, *, page_size: int = 12) -> list[dict[str, Any]]:
-        cache_path = self._cache_file(f"search|{query}|{page_size}", "json")
+    def _ncbi_params(self, extra: dict[str, Any]) -> dict[str, Any]:
+        params = dict(extra)
+        if settings.pubmed_api_key.strip():
+            params["api_key"] = settings.pubmed_api_key.strip()
+        if settings.openalex_mailto.strip():
+            params["email"] = settings.openalex_mailto.strip()
+        params["tool"] = "NosologyAtlas"
+        return params
+
+    async def _ncbi_get(self, client: httpx.AsyncClient, endpoint: str, params: dict[str, Any]) -> httpx.Response:
+        delay = 0.42 if not settings.pubmed_api_key.strip() else 0.14
+        last_err: Exception | None = None
+        for attempt in range(3):
+            try:
+                r = await client.get(f"{NCBI_BASE}/{endpoint}", params=self._ncbi_params(params))
+                if r.status_code == 429:
+                    await asyncio.sleep(1.4 * (attempt + 1))
+                    continue
+                r.raise_for_status()
+                await asyncio.sleep(delay)
+                return r
+            except Exception as exc:
+                last_err = exc
+                if attempt < 2:
+                    await asyncio.sleep(1.0 * (attempt + 1))
+        raise RuntimeError(f"NCBI request failed ({endpoint}): {last_err}")
+
+    async def search_pubmed(self, query: str, *, retmax: int = 12, sort: str = "relevance") -> list[dict[str, Any]]:
+        """Search NCBI PubMed via esearch + efetch XML and return rich parsed article dicts."""
+        cache_path = self._cache_file(f"ncbi_pubmed_v2|{query}|{retmax}|{sort}", "json")
         if cache_path.exists():
             return json.loads(cache_path.read_text(encoding="utf-8"))
 
+        async with self._ncbi_lock:
+            async with httpx.AsyncClient(timeout=25.0, headers=self._headers) as client:
+                try:
+                    sr = await self._ncbi_get(
+                        client,
+                        "esearch.fcgi",
+                        {
+                            "db": "pubmed",
+                            "term": query,
+                            "retmode": "json",
+                            "retmax": min(retmax, 30),
+                            "sort": sort,
+                        },
+                    )
+                    id_list = list(((sr.json().get("esearchresult") or {}).get("idlist")) or [])
+                    if not id_list:
+                        return []
+                    fr = await self._ncbi_get(
+                        client,
+                        "efetch.fcgi",
+                        {
+                            "db": "pubmed",
+                            "id": ",".join(id_list),
+                            "retmode": "xml",
+                        },
+                    )
+                    parsed = parse_pubmed_articles_xml(fr.text)
+                    tmp = cache_path.with_suffix(".tmp")
+                    tmp.write_text(json.dumps(parsed, ensure_ascii=False), encoding="utf-8")
+                    tmp.replace(cache_path)
+                    return parsed
+                except Exception:
+                    return []
+
+    async def fetch_pubmed_decade_counts(self, term: str) -> dict[int, int]:
+        """Fetch real PubMed publication counts per decade (1960s–2020s) as a zero-key timeline."""
+        cache_path = self._cache_file(f"ncbi_decades|{term}", "json")
+        if cache_path.exists():
+            raw = json.loads(cache_path.read_text(encoding="utf-8"))
+            return {int(k): int(v) for k, v in raw.items()}
+
+        decades = [
+            (1965, "1950", "1969"),
+            (1975, "1970", "1979"),
+            (1985, "1980", "1989"),
+            (1995, "1990", "1999"),
+            (2005, "2000", "2009"),
+            (2015, "2010", "2019"),
+            (2023, "2020", "2029"),
+        ]
+        counts: dict[int, int] = {}
+        async with httpx.AsyncClient(timeout=20.0, headers=self._headers) as client:
+            for rep_year, y1, y2 in decades:
+                async with self._ncbi_lock:
+                    try:
+                        r = await client.get(
+                            f"{NCBI_BASE}/esearch.fcgi",
+                            params=self._ncbi_params(
+                                {
+                                    "db": "pubmed",
+                                    "term": f'"{term}"[Title/Abstract] AND ("{y1}"[PDAT] : "{y2}"[PDAT])',
+                                    "retmode": "json",
+                                    "retmax": 0,
+                                }
+                            ),
+                        )
+                        r.raise_for_status()
+                        cnt = int(((r.json().get("esearchresult") or {}).get("count")) or 0)
+                        if cnt > 0:
+                            counts[rep_year] = cnt
+                    except Exception:
+                        pass
+                    await asyncio.sleep(0.35 if not settings.pubmed_api_key.strip() else 0.12)
+        if counts:
+            tmp = cache_path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(counts), encoding="utf-8")
+            tmp.replace(cache_path)
+        return counts
+
+    async def resolve_pmid_disciplines(self, pmid_keys: list[str], max_ids: int = 160) -> dict[str, str]:
+        """Batch-resolve `PMID:12345` reference IDs into primary disciplines using NCBI PubMed efetch."""
+        clean_pmids = [
+            k.split(":", 1)[1]
+            for k in dict.fromkeys(pmid_keys)
+            if k.startswith("PMID:") and k.split(":", 1)[1].isdigit()
+        ][:max_ids]
+        if not clean_pmids:
+            return {}
+
+        cache_path = self._cache_file("ncbi_ref_disc|" + ",".join(sorted(clean_pmids)), "json")
+        if cache_path.exists():
+            return json.loads(cache_path.read_text(encoding="utf-8"))
+
+        resolved: dict[str, str] = {}
+        batch_size = 50
+        async with httpx.AsyncClient(timeout=30.0, headers=self._headers) as client:
+            for start in range(0, len(clean_pmids), batch_size):
+                batch = clean_pmids[start : start + batch_size]
+                async with self._ncbi_lock:
+                    try:
+                        r = await client.get(
+                            f"{NCBI_BASE}/efetch.fcgi",
+                            params=self._ncbi_params(
+                                {"db": "pubmed", "id": ",".join(batch), "retmode": "xml"}
+                            ),
+                        )
+                        r.raise_for_status()
+                        for art in parse_pubmed_articles_xml(r.text):
+                            syn = {
+                                "title": art["title"],
+                                "primary_topic": {"display_name": " ".join(art.get("mesh_terms") or [])},
+                                "topics": [],
+                                "primary_location": {"source": {"display_name": art.get("venue") or ""}},
+                            }
+                            disc, _ = classify_openalex_discipline(syn)
+                            resolved[f"PMID:{art['pmid']}"] = disc
+                    except Exception:
+                        pass
+                    await asyncio.sleep(0.38 if not settings.pubmed_api_key.strip() else 0.12)
+
+        if resolved:
+            tmp = cache_path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(resolved), encoding="utf-8")
+            tmp.replace(cache_path)
+        return resolved
+
+    async def search(self, query: str, *, page_size: int = 12) -> list[dict[str, Any]]:
+        """Compatibility wrapper: searches Europe PMC if reachable, silently returning [] on network error."""
+        cache_path = self._cache_file(f"epmc_search|{query}|{page_size}", "json")
+        if cache_path.exists():
+            return json.loads(cache_path.read_text(encoding="utf-8"))
         params = {
             "query": query,
             "resultType": "core",
@@ -89,36 +413,28 @@ class EuropePMCClient:
             "pageSize": min(page_size, 25),
             "sort": "CITED desc",
         }
-        async with httpx.AsyncClient(timeout=25.0, headers=self._headers) as client:
-            for attempt in range(3):
-                try:
-                    resp = await client.get(f"{EPMC_BASE}/search", params=params)
-                    if resp.status_code == 429:
-                        await asyncio.sleep(1.2 * (attempt + 1))
-                        continue
-                    resp.raise_for_status()
-                    results = list((resp.json().get("resultList") or {}).get("result") or [])
-                    tmp = cache_path.with_suffix(".tmp")
-                    tmp.write_text(json.dumps(results, ensure_ascii=False), encoding="utf-8")
-                    tmp.replace(cache_path)
-                    return results
-                except Exception:
-                    if attempt < 2:
-                        await asyncio.sleep(0.8 * (attempt + 1))
-        return []
+        async with httpx.AsyncClient(timeout=12.0, headers=self._headers) as client:
+            try:
+                resp = await client.get(f"{EPMC_BASE}/search", params=params)
+                resp.raise_for_status()
+                results = list((resp.json().get("resultList") or {}).get("result") or [])
+                tmp = cache_path.with_suffix(".tmp")
+                tmp.write_text(json.dumps(results, ensure_ascii=False), encoding="utf-8")
+                tmp.replace(cache_path)
+                return results
+            except Exception:
+                return []
 
     async def lookup_pmcid_by_doi(self, doi: str) -> str:
         if not doi:
             return ""
-        results = await self.search(f'DOI:"{doi}"', page_size=2)
-        for item in results:
-            pmcid = str(item.get("pmcid") or "").strip()
-            if pmcid:
-                return pmcid
+        arts = await self.search_pubmed(f'"{doi}"[DOI]', retmax=1)
+        if arts and arts[0].get("pmcid"):
+            return str(arts[0]["pmcid"])
         return ""
 
     async def fetch_full_text(self, pmcid: str, max_chars: int = 18000) -> str:
-        """Download and parse open-access full text XML for a PMC article if available."""
+        """Download and parse open-access full-text JATS XML via NCBI PMC (with Europe PMC fallback)."""
         clean_id = pmcid.strip().upper()
         if not clean_id:
             return ""
@@ -129,17 +445,36 @@ class EuropePMCClient:
         if cache_path.exists():
             return cache_path.read_text(encoding="utf-8")[:max_chars]
 
-        url = f"{EPMC_BASE}/{clean_id}/fullTextXML"
-        async with httpx.AsyncClient(timeout=25.0, headers=self._headers) as client:
+        # Primary: official NCBI PMC efetch full-text XML
+        async with self._ncbi_lock:
+            async with httpx.AsyncClient(timeout=25.0, headers=self._headers) as client:
+                try:
+                    resp = await client.get(
+                        f"{NCBI_BASE}/efetch.fcgi",
+                        params=self._ncbi_params({"db": "pmc", "id": clean_id, "retmode": "xml"}),
+                    )
+                    if resp.status_code == 200 and "<body" in resp.text:
+                        parsed = parse_pmc_fulltext_xml(resp.text, max_chars=max_chars)
+                        if len(parsed) > 400:
+                            tmp = cache_path.with_suffix(".tmp")
+                            tmp.write_text(parsed, encoding="utf-8")
+                            tmp.replace(cache_path)
+                            await asyncio.sleep(0.35 if not settings.pubmed_api_key.strip() else 0.12)
+                            return parsed
+                except Exception:
+                    pass
+
+        # Fallback: Europe PMC fullTextXML
+        async with httpx.AsyncClient(timeout=15.0, headers=self._headers) as client:
             try:
-                resp = await client.get(url)
-                if resp.status_code != 200 or not resp.text.strip():
-                    return ""
-                parsed = parse_pmc_fulltext_xml(resp.text, max_chars=max_chars)
-                if parsed:
-                    tmp = cache_path.with_suffix(".tmp")
-                    tmp.write_text(parsed, encoding="utf-8")
-                    tmp.replace(cache_path)
-                return parsed
+                resp = await client.get(f"{EPMC_BASE}/{clean_id}/fullTextXML")
+                if resp.status_code == 200 and resp.text.strip():
+                    parsed = parse_pmc_fulltext_xml(resp.text, max_chars=max_chars)
+                    if parsed:
+                        tmp = cache_path.with_suffix(".tmp")
+                        tmp.write_text(parsed, encoding="utf-8")
+                        tmp.replace(cache_path)
+                    return parsed
             except Exception:
-                return ""
+                pass
+        return ""

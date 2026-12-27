@@ -1,8 +1,9 @@
 """Agent 2: Stratified Literature Discovery & Cataloging Agent.
 
-Executes a 6-track cross-disciplinary search across OpenAlex and Europe PMC / PubMed so that
-biomedical literature never crowds out psychology, sociology/anthropology, philosophy of
-psychiatry, lived-experience research, or heterodox/fringe theories.
+Executes a 6-track cross-disciplinary search across OpenAlex, NCBI PubMed / PMC E-utilities,
+Europe PMC, and Stanford Encyclopedia of Philosophy (SEP) so that biomedical literature never
+crowds out psychology, sociology/anthropology, philosophy of psychiatry, lived-experience
+research, or heterodox/fringe theories.
 """
 
 from __future__ import annotations
@@ -10,7 +11,6 @@ from __future__ import annotations
 import asyncio
 import hashlib
 import re
-from pathlib import Path
 from typing import Any, Callable
 
 from pydantic import BaseModel, Field
@@ -27,6 +27,7 @@ from backend.sources.openalex import (
     short_openalex_id,
 )
 from backend.sources.pubmed import EuropePMCClient
+from backend.sources.sep import fetch_sep_philosophy_sources
 
 
 class QueryExpansion(BaseModel):
@@ -36,7 +37,6 @@ class QueryExpansion(BaseModel):
 
 
 def _clean_search_name(node: DiagnosisNode) -> str:
-    # Strip parenthetical notes like "(Historical Construct)" for cleaner scholarly queries
     cleaned = re.sub(r"\s*\([^)]*\)", "", node.name).strip()
     return cleaned or node.short_name
 
@@ -79,7 +79,6 @@ async def _expand_queries_if_possible(
     llm: LLMGateway | None,
     tracker: CostTracker | None,
 ) -> QueryExpansion:
-    """Optionally use the fast LLM tier to identify condition-specific heterodox/fringe & historical terms."""
     if llm is None:
         return QueryExpansion()
     try:
@@ -89,8 +88,7 @@ async def _expand_queries_if_possible(
             "Generate concise academic search keyword phrases (2-4 words each) for retrieving "
             "diverse scholarly literature on this condition:\n"
             "- heterodox_and_fringe_terms: 3 notable contested, heterodox, critical, or fringe theories "
-            "associated with this condition (e.g., for MDD: 'serotonin hypothesis critique', "
-            "'evolutionary mismatch depression', 'inflammatory hypothesis depression')\n"
+            "associated with this condition\n"
             "- historical_terms: 2 key historical names or turning points\n"
             "- philosophical_terms: 2 philosophy of psychiatry or nosology debate terms\n"
             "Return JSON matching {heterodox_and_fringe_terms, historical_terms, philosophical_terms}."
@@ -120,11 +118,9 @@ async def discover_literature(
     llm: LLMGateway | None = None,
     tracker: CostTracker | None = None,
     emit: Callable[[str, dict[str, Any]], None] | None = None,
+    include_sep: bool = True,
 ) -> tuple[list[PaperRecord], dict[int, int]]:
-    """Run 6-track stratified literature discovery and full-text retrieval.
-
-    Returns `(cataloged_papers, global_year_histogram)`.
-    """
+    """Run 6-track stratified literature discovery across OpenAlex, NCBI PubMed/PMC, and SEP."""
     oa = openalex or OpenAlexClient()
     pm = epmc or EuropePMCClient()
 
@@ -132,7 +128,8 @@ async def discover_literature(
     target_total = 42 if depth == ResearchDepth.STANDARD else 84
     per_track_quota = max(6, target_total // 6)
     oa_per_page = 14 if depth == ResearchDepth.STANDARD else 22
-    max_full_texts = 12 if depth == ResearchDepth.STANDARD else 30
+    pm_retmax = 10 if depth == ResearchDepth.STANDARD else 16
+    max_full_texts = 12 if depth == ResearchDepth.STANDARD else 28
 
     if emit:
         emit("discovery", {"message": f"Planning 6-track interdisciplinary search for {node.name}..."})
@@ -154,45 +151,60 @@ async def discover_literature(
         joined = " OR ".join(f'"{t}"' for t in expansion.philosophical_terms[:2])
         phil_extra = f" OR {joined}"
 
+    # (track_name, openalex_query, pubmed_query)
+    fringe_pm = ""
+    if expansion.heterodox_and_fringe_terms:
+        fringe_pm = " OR " + " OR ".join(f'"{t}"[Title/Abstract]' for t in expansion.heterodox_and_fringe_terms[:3])
+    hist_pm = ""
+    if expansion.historical_terms:
+        hist_pm = " OR " + " OR ".join(f'"{t}"[Title/Abstract]' for t in expansion.historical_terms[:2])
+    phil_pm = ""
+    if expansion.philosophical_terms:
+        phil_pm = " OR " + " OR ".join(f'"{t}"[Title/Abstract]' for t in expansion.philosophical_terms[:2])
+
     tracks: list[tuple[str, str, str]] = [
         (
             "mainstream_clinical",
             f'"{term}" (meta-analysis OR "systematic review" OR "DSM-5" OR "ICD-11" OR validity OR comorbidity)',
-            f'"{term}" AND (META_ANALYSIS OR REVIEW) AND (DSM OR ICD OR comorbidity OR validity)',
+            f'"{term}"[Title/Abstract] AND ("meta-analysis"[Title/Abstract] OR "systematic review"[Title/Abstract] OR "DSM-5"[Title/Abstract] OR "ICD-11"[Title/Abstract] OR "comorbidity"[Title/Abstract] OR "prevalence"[Title/Abstract]) AND hasabstract[text]',
         ),
         (
             "neurobiology_genetics",
             f'"{term}" (GWAS OR heritability OR neuroimaging OR neurobiology OR biomarker OR genetics)',
-            f'"{term}" AND (GWAS OR neuroimaging OR heritability OR neurobiology OR biomarker)',
+            f'"{term}"[Title/Abstract] AND ("GWAS"[Title/Abstract] OR "genome-wide"[Title/Abstract] OR "heritability"[Title/Abstract] OR "neuroimaging"[Title/Abstract] OR "neurobiology"[Title/Abstract] OR "biomarker"[Title/Abstract]) AND hasabstract[text]',
         ),
         (
             "psychology_therapy",
             f'"{term}" (psychotherapy OR cognitive OR psychodynamic OR heterogeneity OR HiTOP OR treatment)',
-            f'"{term}" AND (psychotherapy OR "cognitive behavioral" OR heterogeneity OR mechanism)',
+            f'"{term}"[Title/Abstract] AND ("psychotherapy"[Title/Abstract] OR "cognitive behavioral"[Title/Abstract] OR "diagnostic heterogeneity"[Title/Abstract] OR "HiTOP"[Title/Abstract] OR "psychological"[Title/Abstract]) AND (review[PT] OR meta-analysis[PT]) AND hasabstract[text]',
         ),
         (
             "social_cultural_historical",
             f'"{term}" (sociology OR anthropology OR "cross-cultural" OR "social determinants" OR history OR medicalization{hist_extra})',
-            f'"{term}" AND ("cross-cultural" OR sociology OR anthropology OR "social determinants" OR history)',
+            f'"{term}"[Title/Abstract] AND ("sociology"[Title/Abstract] OR "anthropology"[Title/Abstract] OR "cross-cultural"[Title/Abstract] OR "social determinants"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "cultural"[Title/Abstract]{hist_pm}) AND hasabstract[text]',
         ),
         (
             "philosophy_epistemology",
             f'"{term}" (philosophy OR nosology OR "natural kind" OR epistemology OR "conceptual validity" OR classification{phil_extra})',
-            f'"{term}" AND (philosophy OR nosology OR classification OR "conceptual validity")',
+            f'"{term}"[Title/Abstract] AND ("philosophy"[Title/Abstract] OR "nosology"[Title/Abstract] OR "natural kind"[Title/Abstract] OR "epistemology"[Title/Abstract] OR "construct validity"[Title/Abstract] OR "phenomenology"[Title/Abstract]{phil_pm}) AND hasabstract[text]',
         ),
         (
             "critical_lived_heterodox",
-            f'"{term}" ("critical psychiatry" OR neurodiversity OR "lived experience" OR controversy OR overdiagnosis OR heterodox OR alternative{fringe_extra})',
-            f'"{term}" AND (controversy OR overdiagnosis OR "lived experience" OR neurodiversity OR critique)',
+            f'"{term}" ("critical psychiatry" OR neurodiversity OR "lived experience" OR "patient perspective" OR overdiagnosis OR medicalization OR heterodox{fringe_extra})',
+            f'"{term}"[Title/Abstract] AND ("critical psychiatry"[Title/Abstract] OR "neurodiversity"[Title/Abstract] OR "lived experience"[Title/Abstract] OR "overdiagnosis"[Title/Abstract] OR "epistemic injustice"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "patient perspective"[Title/Abstract] OR "service user"[Title/Abstract]{fringe_pm}) AND hasabstract[text]',
         ),
     ]
 
-    # Fetch global multi-decade publication curve concurrently alongside track searches
     hist_task = asyncio.create_task(oa.fetch_publication_years_histogram(term))
+    sep_task = (
+        asyncio.create_task(fetch_sep_philosophy_sources(node, run_id))
+        if include_sep and hasattr(pm, "search_pubmed")
+        else None
+    )
 
-    track_buckets: dict[str, list[PaperRecord]] = {t[0]: [] for t in tracks}
     seen_dois: set[str] = set()
     seen_oa: set[str] = set()
+    seen_pmids: set[str] = set()
     seen_titles: set[str] = set()
 
     def register_paper(rec: PaperRecord) -> bool:
@@ -203,22 +215,31 @@ async def discover_literature(
             return False
         if rec.openalex_id and rec.openalex_id in seen_oa:
             return False
+        if rec.pmid and rec.pmid in seen_pmids:
+            return False
         seen_titles.add(tkey)
         if rec.doi:
             seen_dois.add(rec.doi)
         if rec.openalex_id:
             seen_oa.add(rec.openalex_id)
+        if rec.pmid:
+            seen_pmids.add(rec.pmid)
         return True
 
-    async def run_track(track_name: str, oa_query: str, epmc_query: str) -> list[PaperRecord]:
-        oa_works, epmc_works = await asyncio.gather(
-            oa.search_works(oa_query, per_page=oa_per_page, sort="cited_by_count:desc"),
-            pm.search(epmc_query, page_size=8 if depth == ResearchDepth.STANDARD else 14),
-        )
-        # Also pull recent high-relevance works from OpenAlex (last 6 years) to avoid citing only old classics
-        oa_recent = await oa.search_works(
-            oa_query, per_page=max(6, oa_per_page // 2), sort="relevance_score:desc", from_year=2020
-        )
+    async def run_track(track_name: str, oa_query: str, pm_query: str) -> list[PaperRecord]:
+        oa_works = await oa.search_works(oa_query, per_page=oa_per_page, sort="cited_by_count:desc")
+        oa_recent: list[dict[str, Any]] = []
+        if oa_works:
+            oa_recent = await oa.search_works(
+                oa_query, per_page=max(6, oa_per_page // 2), sort="relevance_score:desc", from_year=2020
+            )
+
+        ncbi_works: list[dict[str, Any]] = []
+        if hasattr(pm, "search_pubmed"):
+            ncbi_works = await pm.search_pubmed(pm_query, retmax=pm_retmax, sort="relevance")
+        else:
+            # Compatibility with lightweight mock stubs in tests
+            ncbi_works = []
 
         candidates: list[PaperRecord] = []
 
@@ -262,7 +283,7 @@ async def discover_literature(
                     pmcid=pmcid,
                     url=url,
                     open_access_url=str(oa_info.get("oa_url") or ""),
-                    is_open_access=bool(oa_info.get("is_oa")),
+                    is_open_access=bool(oa_info.get("is_oa") or pmcid),
                     citation_count=int(w.get("cited_by_count") or 0),
                     primary_discipline=primary_disc,
                     secondary_disciplines=secondary_discs,
@@ -275,24 +296,21 @@ async def discover_literature(
                 )
             )
 
-        for item in epmc_works:
-            title = str(item.get("title") or "").strip().rstrip(".")
+        for art in ncbi_works:
+            title = str(art.get("title") or "").strip()
             if not title:
                 continue
-            abstract = re.sub(r"<[^>]+>", " ", str(item.get("abstractText") or "")).strip()
-            doi = normalize_doi(item.get("doi"))
-            pmid = str(item.get("pmid") or "").strip()
-            pmcid = str(item.get("pmcid") or "").strip()
-            authors_str = str(item.get("authorString") or "")
-            authors = [a.strip() for a in authors_str.split(",") if a.strip()][:6]
-            year_raw = item.get("pubYear")
-            year = int(year_raw) if str(year_raw or "").isdigit() else None
-            venue = str(item.get("journalTitle") or "")
-            pub_types = list((item.get("pubTypeList") or {}).get("pubType") or [])
+            abstract = str(art.get("abstract") or "").strip()
+            doi = str(art.get("doi") or "")
+            pmid = str(art.get("pmid") or "")
+            pmcid = str(art.get("pmcid") or "")
+            venue = str(art.get("venue") or "")
+            mesh = list(art.get("mesh_terms") or [])
+            pub_types = list(art.get("pub_types") or [])
             synthetic_work = {
                 "title": title,
-                "primary_topic": {"display_name": venue},
-                "topics": [],
+                "primary_topic": {"display_name": " ".join(mesh[:6])},
+                "topics": [{"display_name": m} for m in mesh[:4]],
                 "primary_location": {"source": {"display_name": venue}},
             }
             primary_disc, secondary_discs = classify_openalex_discipline(
@@ -301,7 +319,7 @@ async def discover_literature(
             url = (
                 f"https://doi.org/{doi}"
                 if doi
-                else (f"https://europepmc.org/article/MED/{pmid}" if pmid else "")
+                else (f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/" if pmid else "")
             )
             candidates.append(
                 PaperRecord(
@@ -309,43 +327,43 @@ async def discover_literature(
                     diagnosis_id=node.id,
                     run_id=run_id,
                     title=title,
-                    authors=authors,
-                    year=year,
+                    authors=list(art.get("authors") or []),
+                    year=art.get("year"),
                     venue=venue,
                     doi=doi,
                     pmid=pmid,
                     pmcid=pmcid,
                     url=url,
-                    open_access_url=(
-                        f"https://europepmc.org/articles/{pmcid}" if pmcid else ""
-                    ),
-                    is_open_access=bool(pmcid or item.get("isOpenAccess") == "Y"),
-                    citation_count=int(item.get("citedByCount") or 0),
+                    open_access_url=(f"https://pmc.ncbi.nlm.nih.gov/articles/{pmcid}/" if pmcid else ""),
+                    is_open_access=bool(pmcid),
+                    citation_count=0,
                     primary_discipline=primary_disc,
                     secondary_disciplines=secondary_discs,
                     retrieval_track=track_name,
                     study_type_hint=_guess_study_type(title, abstract, pub_types),
+                    author_countries=list(art.get("author_countries") or []),
+                    referenced_work_ids=list(art.get("referenced_work_ids") or []),
                     abstract=abstract,
                     text_depth="abstract_only" if abstract else "metadata_only",
                 )
             )
 
-        # Rank candidates: prioritize those with abstracts/full text + citations + recency
         def score_paper(p: PaperRecord) -> float:
-            has_abs = 25.0 if len(p.abstract) > 120 else 0.0
-            has_pmc = 12.0 if p.pmcid else 0.0
+            has_abs = 30.0 if len(p.abstract) > 150 else 0.0
+            has_pmc = 16.0 if p.pmcid else 0.0
+            has_refs = 8.0 if p.referenced_work_ids else 0.0
             cite_score = min(40.0, (p.citation_count ** 0.45) * 2.0)
             recency_bonus = 10.0 if (p.year or 0) >= 2020 else (5.0 if (p.year or 0) >= 2015 else 0.0)
-            return has_abs + has_pmc + cite_score + recency_bonus
+            return has_abs + has_pmc + has_refs + cite_score + recency_bonus
 
         candidates.sort(key=score_paper, reverse=True)
         return candidates
 
-    # Execute all 6 disciplinary tracks concurrently
     track_results = await asyncio.gather(
-        *(run_track(t_name, oa_q, epmc_q) for t_name, oa_q, epmc_q in tracks)
+        *(run_track(t_name, oa_q, pm_q) for t_name, oa_q, pm_q in tracks)
     )
 
+    track_buckets: dict[str, list[PaperRecord]] = {t[0]: [] for t in tracks}
     for (track_name, _, _), cands in zip(tracks, track_results):
         accepted: list[PaperRecord] = []
         for p in cands:
@@ -364,7 +382,13 @@ async def discover_literature(
                 },
             )
 
-    # Flatten and backfill up to target_total if any track had fewer hits
+    # Fold in SEP philosophy-of-psychiatry entries cleanly
+    if sep_task is not None:
+        sep_papers = await sep_task
+        for sp in sep_papers:
+            if register_paper(sp):
+                track_buckets["philosophy_epistemology"].insert(0, sp)
+
     catalog: list[PaperRecord] = []
     for t_name, _, _ in tracks:
         catalog.extend(track_buckets[t_name])
@@ -377,7 +401,7 @@ async def discover_literature(
                 if register_paper(p):
                     catalog.append(p)
 
-    # Enrich open-access papers with Europe PMC full-text XML where available
+    # Fetch open-access PMC full-text XML where available & persist cached text files
     texts_dir = settings.cache_dir / "texts" / node.id
     texts_dir.mkdir(parents=True, exist_ok=True)
 
@@ -385,15 +409,17 @@ async def discover_literature(
         emit(
             "discovery",
             {
-                "message": f"Cataloged {len(catalog)} papers across 6 tracks. Fetching open-access full texts..."
+                "message": f"Cataloged {len(catalog)} papers across 6 tracks. Retrieving open-access full texts..."
             },
         )
 
-    ft_sem = asyncio.Semaphore(5)
-    ft_count = 0
+    ft_sem = asyncio.Semaphore(3)
+    ft_count = sum(1 for p in catalog if p.text_depth == "full_text")
 
     async def enrich_fulltext(paper: PaperRecord) -> None:
         nonlocal ft_count
+        if paper.text_depth == "full_text" and paper.cached_text_path:
+            return
         async with ft_sem:
             pmcid = paper.pmcid
             if not pmcid and paper.is_open_access and paper.doi and ft_count < max_full_texts:
@@ -411,11 +437,15 @@ async def discover_literature(
             text_file.write_text(source_blob, encoding="utf-8")
             paper.cached_text_path = str(text_file)
 
-    # Prioritize high-citation open-access papers for full-text fetch
-    oa_priority = sorted(catalog, key=lambda p: (bool(p.pmcid), p.is_open_access, p.citation_count), reverse=True)
+    oa_priority = sorted(
+        catalog, key=lambda p: (bool(p.pmcid), p.is_open_access, p.citation_count), reverse=True
+    )
     await asyncio.gather(*(enrich_fulltext(p) for p in oa_priority))
 
     year_hist = await hist_task
+    if not year_hist and hasattr(pm, "fetch_pubmed_decade_counts"):
+        year_hist = await pm.fetch_pubmed_decade_counts(term)
+
     if emit:
         emit(
             "discovery",

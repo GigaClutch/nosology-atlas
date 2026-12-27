@@ -27,7 +27,8 @@ class Settings(BaseSettings):
     llm_synthesis_model: str = "claude-sonnet-4-6"
     llm_audit_model: str = "claude-sonnet-4-6"
 
-    # Scholarly API polite headers / keys (optional; APIs work free without keys)
+    # Scholarly API polite headers / keys (optional; NCBI PubMed/PMC works free without keys)
+    openalex_api_key: str = ""
     openalex_mailto: str = ""
     pubmed_api_key: str = ""
 

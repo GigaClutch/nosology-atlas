@@ -256,6 +256,7 @@ class PipelineOrchestrator:
                     global_year_histogram=global_hist,
                     db=self.db,
                     openalex=oa,
+                    epmc=pm,
                     emit=emit_stage,
                 )
                 self.db.save_analysis(analysis)

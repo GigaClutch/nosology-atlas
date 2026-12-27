@@ -127,6 +127,7 @@ async def compute_bibliometric_analysis(
     global_year_histogram: dict[int, int] | None = None,
     db: AtlasDB | None = None,
     openalex: OpenAlexClient | None = None,
+    epmc: Any = None,
     emit: Callable[[str, dict[str, Any]], None] | None = None,
 ) -> AnalysisArtifact:
     """Compute all deterministic bibliometric, interdisciplinary, WEIRD, and comorbidity analytics."""
@@ -138,6 +139,8 @@ async def compute_bibliometric_analysis(
     for p in papers:
         if p.openalex_id:
             oa_to_disc[p.openalex_id] = p.primary_discipline
+        if p.pmid:
+            oa_to_disc[f"PMID:{p.pmid}"] = p.primary_discipline
 
     # 1. Corpus summary stats
     years = [p.year for p in papers if p.year]
@@ -160,7 +163,7 @@ async def compute_bibliometric_analysis(
         "year_max": max(years) if years else None,
     }
 
-    # 2. Multi-decade publication trajectory (OpenAlex global + catalog discipline split)
+    # 2. Multi-decade publication trajectory (OpenAlex/PubMed global + catalog discipline split)
     decade_order = ["Pre-1970", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"]
     global_by_dec: Counter[str] = Counter()
     for yr, cnt in (global_year_histogram or {}).items():
@@ -189,23 +192,39 @@ async def compute_bibliometric_analysis(
     for p in papers:
         discipline_counts[p.primary_discipline] = discipline_counts.get(p.primary_discipline, 0) + 1
 
-    # 4. Empirical Cross-Discipline Citation Matrix (via OpenAlex referenced_works)
-    all_ref_ids: list[str] = []
+    # 4. Empirical Cross-Discipline Citation Matrix (OpenAlex referenced_works + PubMed ReferenceList)
+    oa_ref_ids: list[str] = []
+    pmid_ref_ids: list[str] = []
     for p in papers:
         for ref_id in p.referenced_work_ids[:15]:
-            if ref_id not in oa_to_disc:
-                all_ref_ids.append(ref_id)
+            if ref_id in oa_to_disc:
+                continue
+            if ref_id.startswith("PMID:"):
+                pmid_ref_ids.append(ref_id)
+            else:
+                oa_ref_ids.append(ref_id)
 
-    if openalex is not None and all_ref_ids:
+    if openalex is not None and oa_ref_ids:
         if emit:
             emit(
                 "analysis",
                 {
-                    "message": f"Resolving {min(len(set(all_ref_ids)), 200)} cited reference works via OpenAlex to measure interdisciplinary cross-talk..."
+                    "message": f"Resolving {min(len(set(oa_ref_ids)), 200)} OpenAlex cited references to measure cross-discipline communication..."
                 },
             )
-        resolved = await openalex.resolve_work_disciplines(all_ref_ids, max_ids=200)
+        resolved = await openalex.resolve_work_disciplines(oa_ref_ids, max_ids=200)
         oa_to_disc.update(resolved)
+
+    if epmc is not None and pmid_ref_ids and hasattr(epmc, "resolve_pmid_disciplines"):
+        if emit:
+            emit(
+                "analysis",
+                {
+                    "message": f"Resolving {min(len(set(pmid_ref_ids)), 150)} PubMed cited references to compute empirical cross-discipline matrix..."
+                },
+            )
+        resolved_pmids = await epmc.resolve_pmid_disciplines(pmid_ref_ids, max_ids=150)
+        oa_to_disc.update(resolved_pmids)
 
     disc_idx = {d: i for i, d in enumerate(disc_order)}
     n_disc = len(disc_order)
@@ -217,15 +236,15 @@ async def compute_bibliometric_analysis(
         if src_i is None:
             continue
         for ref_id in p.referenced_work_ids:
-            if p.openalex_id and ref_id == p.openalex_id:
+            if (p.openalex_id and ref_id == p.openalex_id) or (p.pmid and ref_id == f"PMID:{p.pmid}"):
                 continue
             tgt_disc = oa_to_disc.get(ref_id)
             if tgt_disc and tgt_disc in disc_idx:
                 raw_mat[src_i][disc_idx[tgt_disc]] += 1
                 resolved_edges += 1
 
-    # Fallback co-discipline proxy ONLY if OpenAlex returned zero referenced_works (e.g., offline mock tests)
-    matrix_note = "Empirical cross-discipline citation proportions computed from OpenAlex referenced works."
+    # Fallback co-discipline proxy ONLY if zero reference links resolved
+    matrix_note = "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     if resolved_edges == 0 and extractions:
         matrix_note = (
             "Computed from paper primary-to-secondary disciplinary co-assignment "

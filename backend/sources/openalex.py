@@ -249,6 +249,8 @@ class OpenAlexClient:
         headers = {"User-Agent": "NosologyAtlas/0.1 (research synthesis tool)"}
         if settings.openalex_mailto.strip():
             headers["User-Agent"] = f"NosologyAtlas/0.1 (mailto:{settings.openalex_mailto.strip()})"
+        if settings.openalex_api_key.strip():
+            headers["Authorization"] = f"Bearer {settings.openalex_api_key.strip()}"
         self._headers = headers
 
     def _cache_file(self, endpoint: str, params: dict[str, Any]) -> Path:
@@ -273,6 +275,8 @@ class OpenAlexClient:
                 try:
                     resp = await client.get(url, params=req_params)
                     if resp.status_code == 429:
+                        if "Insufficient budget" in resp.text:
+                            raise RuntimeError("OpenAlex unkeyed IP budget exhausted; falling back to NCBI PubMed/PMC.")
                         await asyncio.sleep(1.5 * (attempt + 1))
                         continue
                     resp.raise_for_status()
