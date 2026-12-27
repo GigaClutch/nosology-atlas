@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 from typing import Any, Callable, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 from backend.llm.gateway import BudgetExceededError, CostTracker, LLMGateway
 from backend.models import (
@@ -26,6 +26,77 @@ from backend.models import (
     PaperRecord,
     VerbatimExcerpt,
 )
+
+
+def _coerce_discipline(raw: Any) -> str:
+    val = re.sub(r"[\s\-/]+", "_", str(raw or "").strip().lower())
+    valid = {d.value for d in Discipline}
+    if val in valid:
+        return val
+    if any(k in val for k in ("neuro", "genet", "genom", "biolog", "mol", "pharm", "brain", "imagin")):
+        return Discipline.NEUROSCIENCE_GENETICS.value
+    if any(k in val for k in ("phil", "epistem", "ethic", "phenom", "ontolog")):
+        return Discipline.PHILOSOPHY_OF_PSYCHIATRY.value
+    if any(k in val for k in ("socio", "anthro", "cultur", "histor", "social")):
+        return Discipline.SOCIOLOGY_ANTHROPOLOGY.value
+    if any(k in val for k in ("lived", "critical", "neurodiv", "mad", "survivor", "patient", "service_user")):
+        return Discipline.LIVED_EXPERIENCE_CRITICAL.value
+    if any(k in val for k in ("epidem", "public_health", "population", "health_policy", "global")):
+        return Discipline.EPIDEMIOLOGY_PUBLIC_HEALTH.value
+    if any(k in val for k in ("psycholog", "therap", "cognit", "behav", "psychomet", "develop")):
+        return Discipline.CLINICAL_PSYCHOLOGY.value
+    return Discipline.PSYCHIATRY.value
+
+
+def _coerce_validity_stance(raw: Any) -> str:
+    val = str(raw or "").strip().lower()
+    if val in ("supportive", "mixed_critical", "skeptical", "not_addressed"):
+        return val
+    if any(k in val for k in ("skeptic", "reject", "invalid", "critiqu", "myth")):
+        return "skeptical"
+    if any(k in val for k in ("mixed", "debat", "plural", "heterogen", "refin", "limitation", "caution")):
+        return "mixed_critical"
+    if any(k in val for k in ("support", "valid", "confirm", "accept", "establish")):
+        return "supportive"
+    return "not_addressed"
+
+
+def _coerce_epistemic_tier(raw: Any) -> str:
+    val = str(raw or "").strip().lower()
+    valid = {t.value for t in EpistemicTier}
+    if val in valid:
+        return val
+    if any(k in val for k in ("fringe", "discredit", "specul", "pseudo", "refut")):
+        return EpistemicTier.FRINGE_OR_DISCREDITED.value
+    if any(k in val for k in ("heterodox", "minority", "critical", "alternative")):
+        return EpistemicTier.HETERODOX_MINORITY.value
+    if any(k in val for k in ("histor",)):
+        return EpistemicTier.HISTORICAL.value
+    if any(k in val for k in ("debat", "contest", "philosoph", "explor", "competing")):
+        return EpistemicTier.ACTIVE_DEBATE.value
+    return EpistemicTier.MAINSTREAM_CONSENSUS.value
+
+
+def _coerce_strength(raw: Any) -> str:
+    val = str(raw or "").strip().lower()
+    if val in ("strong", "moderate", "preliminary", "theoretical"):
+        return val
+    if any(k in val for k in ("high", "robust", "meta", "conclus")):
+        return "strong"
+    if any(k in val for k in ("theor", "concept", "philos")):
+        return "theoretical"
+    if any(k in val for k in ("low", "weak", "pilot", "prelim", "explor")):
+        return "preliminary"
+    return "moderate"
+
+
+def _to_float_or_none(v: Any) -> float | None:
+    if v is None or isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        return float(v)
+    m = re.search(r"\d+(?:\.\d+)?", str(v))
+    return float(m.group(0)) if m else None
 
 
 def _normalize_for_match(text: str) -> str:
@@ -70,6 +141,110 @@ class RawExtractionPayload(BaseModel):
     comorbidity_mentions: list[ExtractedComorbidity] = Field(default_factory=list)
     verbatim_excerpts: list[dict[str, str]] = Field(default_factory=list)
 
+    @model_validator(mode="before")
+    @classmethod
+    def normalize_loose_llm_fields(cls, data: Any) -> Any:
+        if not isinstance(data, dict):
+            return data
+        out = dict(data)
+        out["primary_discipline"] = _coerce_discipline(out.get("primary_discipline"))
+        raw_sec = out.get("secondary_disciplines") or []
+        if isinstance(raw_sec, str):
+            raw_sec = [raw_sec]
+        out["secondary_disciplines"] = list(
+            dict.fromkeys(_coerce_discipline(d) for d in raw_sec if d)
+        )[:3]
+        out["epistemic_tier"] = _coerce_epistemic_tier(out.get("epistemic_tier"))
+        out["validity_stance"] = _coerce_validity_stance(out.get("validity_stance"))
+
+        # Coerce sample_size cleanly
+        ss = out.get("sample_size")
+        if ss is not None and not isinstance(ss, int):
+            f_ss = _to_float_or_none(ss)
+            out["sample_size"] = int(f_ss) if f_ss and f_ss > 0 else None
+
+        # Normalize key_findings aliases (finding/summary -> claim)
+        norm_findings = []
+        for item in out.get("key_findings") or []:
+            if isinstance(item, dict):
+                claim = item.get("claim") or item.get("finding") or item.get("summary") or ""
+                if claim:
+                    norm_findings.append(
+                        {
+                            "dimension": str(item.get("dimension") or "validity_state_of_research"),
+                            "claim": str(claim),
+                            "strength": _coerce_strength(
+                                item.get("strength") or item.get("evidence_level") or item.get("support_level")
+                            ),
+                        }
+                    )
+        out["key_findings"] = norm_findings
+
+        # Normalize comorbidity_mentions aliases (condition/disorder_name/condition_pair -> condition_name)
+        norm_comorb = []
+        for item in out.get("comorbidity_mentions") or []:
+            if isinstance(item, str) and item.strip():
+                norm_comorb.append({"condition_name": item.strip()})
+            elif isinstance(item, dict):
+                cname = (
+                    item.get("condition_name")
+                    or item.get("condition")
+                    or item.get("disorder_name")
+                    or item.get("name")
+                    or item.get("condition_pair")
+                    or ""
+                )
+                if cname:
+                    note = (
+                        item.get("note")
+                        or item.get("context")
+                        or item.get("relationship_to_target")
+                        or item.get("relationship_noted")
+                        or ""
+                    )
+                    norm_comorb.append(
+                        {
+                            "condition_name": str(cname),
+                            "odds_ratio": _to_float_or_none(item.get("odds_ratio")),
+                            "co_occurrence_pct": _to_float_or_none(item.get("co_occurrence_pct")),
+                            "note": str(note),
+                        }
+                    )
+        out["comorbidity_mentions"] = norm_comorb
+
+        # Normalize fringe_or_heterodox_theories aliases
+        norm_theories = []
+        for item in out.get("fringe_or_heterodox_theories") or []:
+            if isinstance(item, dict):
+                tname = item.get("theory_name") or item.get("theory") or item.get("name") or ""
+                summ = item.get("summary") or item.get("description") or item.get("claim") or item.get("note") or ""
+                if tname and summ:
+                    norm_theories.append(
+                        {
+                            "theory_name": str(tname),
+                            "tier": _coerce_epistemic_tier(
+                                item.get("tier") or item.get("epistemic_tier") or item.get("epistemic_status") or item.get("classification")
+                            ),
+                            "summary": str(summ),
+                            "evidence_assessment": str(
+                                item.get("evidence_assessment") or item.get("evidence") or item.get("rationale") or ""
+                            ),
+                        }
+                    )
+        out["fringe_or_heterodox_theories"] = norm_theories
+
+        # Normalize verbatim_excerpts
+        norm_quotes = []
+        for item in out.get("verbatim_excerpts") or []:
+            if isinstance(item, str) and item.strip():
+                norm_quotes.append({"quote": item.strip(), "context": ""})
+            elif isinstance(item, dict):
+                q = item.get("quote") or item.get("excerpt") or item.get("text") or ""
+                if q:
+                    norm_quotes.append({"quote": str(q), "context": str(item.get("context") or "")})
+        out["verbatim_excerpts"] = norm_quotes
+        return out
+
 
 EXTRACTION_SYSTEM_PROMPT = """You are Agent 3 (Paper Extraction & Evidence Mining Agent) for Nosology Atlas.
 Analyze a single scholarly paper about a psychiatric diagnosis or mental health construct and extract strictly grounded structured evidence.
@@ -77,18 +252,10 @@ Analyze a single scholarly paper about a psychiatric diagnosis or mental health 
 Strict Epistemic Rules:
 1. Only extract findings ACTUALLY present in the provided paper text/abstract. Never extrapolate from outside knowledge.
 2. `bps_bio`, `bps_psycho`, `bps_social` must reflect how much THIS paper emphasizes biological/genetic/neural vs. psychological/cognitive/developmental vs. social/cultural/structural explanations, summing to 1.0.
-3. `epistemic_tier`:
-   - `mainstream_consensus`: aligns with established empirical or clinical consensus
-   - `active_debate`: mainstream scholarly debate with genuine competing models (e.g., DSM vs. HiTOP, biomarker critique)
-   - `heterodox_minority`: serious scholarly minority challenge (e.g., critical psychiatry, neurodiversity paradigm, evolutionary mismatch)
-   - `fringe_or_discredited`: speculative, unsupported, or widely refuted claim (or a paper analyzing such a fringe claim)
-   - `historical`: primarily historical analysis of the diagnostic category
-4. `key_findings.dimension` must be one of:
-   validity_state_of_research, controversy_fault_lines, biopsychosocial_balance, historical_trajectory,
-   interdisciplinary_interfaces, mainstream_vs_fringe, nosology_heterogeneity, evidence_quality_replication,
-   treatment_landscape, cross_cultural_demographic, lived_experience_epistemic.
-5. `verbatim_excerpts`: return 1-2 short EXACT verbatim substrings copied character-for-character from the provided text (at least 30 characters each, max 240 chars) with `{quote, context}`. Never paraphrase a quote.
-6. `study_design`: choose one of meta_analysis, systematic_review, rct, epidemiological_cohort, genetics_gwas, neuroimaging, qualitative, philosophical_conceptual, historical, clinical_guideline, review_or_commentary."""
+3. `primary_discipline` and `secondary_disciplines` MUST use exact enum strings: psychiatry, clinical_psychology, neuroscience_genetics, sociology_anthropology, philosophy_of_psychiatry, epidemiology_public_health, lived_experience_critical.
+4. `validity_stance` MUST be one of: supportive, mixed_critical, skeptical, not_addressed.
+5. `epistemic_tier` MUST be one of: mainstream_consensus, active_debate, heterodox_minority, fringe_or_discredited, historical.
+6. `verbatim_excerpts`: return 1-2 short EXACT verbatim substrings copied character-for-character from the provided text (30–240 chars each) with `{quote, context}`. Never paraphrase a quote."""
 
 
 def _normalize_bps(bio: float, psycho: float, social: float) -> tuple[float, float, float]:
@@ -118,7 +285,7 @@ async def extract_single_paper(
 ) -> PaperExtraction:
     """Extract structured findings from one paper and verify every verbatim quote."""
     source_text = _read_cached_text(paper)
-    trimmed = source_text[:14000] if paper.text_depth == "full_text" else source_text[:4500]
+    trimmed = source_text[:9000] if paper.text_depth == "full_text" else source_text[:4000]
 
     prompt = (
         f"Target diagnosis: {node.name}\n"
@@ -142,7 +309,7 @@ async def extract_single_paper(
         schema=RawExtractionPayload,
         role="fast",
         stage="agent3_extraction",
-        max_tokens=1500,
+        max_tokens=2048,
         temperature=0.1,
         prompt_version="ext-v1",
         tracker=tracker,
@@ -202,6 +369,7 @@ async def extract_corpus(
     completed = 0
     total = len(papers)
     budget_stopped = False
+    errors: list[str] = []
 
     async def worker(paper: PaperRecord) -> PaperExtraction | None:
         nonlocal completed, budget_stopped
@@ -238,12 +406,16 @@ async def extract_corpus(
                         },
                     )
                 return None
-            except Exception:
+            except Exception as exc:
                 completed += 1
+                errors.append(f"{paper.id}: {exc}")
                 return None
 
     results = await asyncio.gather(*(worker(p) for p in papers))
     extractions = [r for r in results if r is not None]
+
+    if papers and not extractions and errors:
+        raise RuntimeError(f"Agent 3 failed on all {len(papers)} papers. First error: {errors[0]}")
 
     # Sync refined disciplines from Agent 3 back onto PaperRecord metadata
     ext_by_id = {e.paper_id: e for e in extractions}

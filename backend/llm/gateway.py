@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import hashlib
+import inspect
 import json
 import re
 from dataclasses import dataclass, field
@@ -229,6 +230,9 @@ class LLMGateway:
                 raise
             except Exception as exc:
                 last_err = exc
+                status_code = getattr(exc, "status_code", None)
+                if status_code in (400, 401, 403, 404):
+                    raise RuntimeError(f"LLM call rejected ({self.provider}/{model}): {exc}") from exc
                 if attempt < 3:
                     await asyncio.sleep(1.5 * (2**attempt))
 
@@ -248,11 +252,13 @@ class LLMGateway:
         tracker: CostTracker | None = None,
         use_cache: bool = True,
     ) -> tuple[T, str]:
-        """Request strict JSON matching a Pydantic schema, with automatic one-shot repair on parse error."""
+        """Request strict JSON matching a Pydantic schema, embedding the exact JSON schema in the prompt."""
+        compact_schema = json.dumps(schema.model_json_schema(), separators=(",", ":"))
         json_system = (
             f"{system}\n\n"
             "CRITICAL OUTPUT FORMAT: Return ONLY a valid JSON object with no surrounding markdown "
-            "prose or commentary. Every field must match the requested schema."
+            "prose or commentary. Use the EXACT property names and allowed enum values from this JSON Schema:\n"
+            f"{compact_schema}"
         )
         raw, model = await self.complete_text(
             system=json_system,
@@ -261,7 +267,7 @@ class LLMGateway:
             stage=stage,
             max_tokens=max_tokens,
             temperature=temperature,
-            prompt_version=prompt_version,
+            prompt_version=f"{prompt_version}-s2",
             tracker=tracker,
             use_cache=use_cache,
         )
@@ -269,12 +275,12 @@ class LLMGateway:
             parsed = extract_json_payload(raw)
             return schema.model_validate(parsed), model
         except Exception as first_err:
-            # One bounded JSON repair call
+            # One bounded JSON repair call with explicit validation error + schema
             repair_prompt = (
                 "The previous JSON output failed schema validation.\n"
-                f"Validation error: {first_err}\n\n"
-                f"Original output:\n{raw[:12000]}\n\n"
-                "Return ONLY the corrected, valid JSON object matching the exact schema."
+                f"Validation error: {str(first_err)[:1200]}\n\n"
+                f"Original output:\n{raw[:10000]}\n\n"
+                "Return ONLY the corrected, valid JSON object matching the exact JSON Schema in the system prompt."
             )
             repaired, model = await self.complete_text(
                 system=json_system,
@@ -283,7 +289,7 @@ class LLMGateway:
                 stage=f"{stage}_json_repair",
                 max_tokens=max_tokens,
                 temperature=0.0,
-                prompt_version=f"{prompt_version}-repair",
+                prompt_version=f"{prompt_version}-s2-repair",
                 tracker=tracker,
                 use_cache=use_cache,
             )
@@ -301,13 +307,15 @@ class LLMGateway:
     ) -> tuple[str, int, int]:
         if self.provider == "anthropic":
             client = self._get_anthropic()
-            resp = await client.messages.create(
-                model=model,
-                max_tokens=max_tokens,
-                temperature=temperature,
-                system=system,
-                messages=[{"role": "user", "content": prompt}],
-            )
+            kwargs: dict[str, Any] = {
+                "model": model,
+                "max_tokens": max_tokens,
+                "system": system,
+                "messages": [{"role": "user", "content": prompt}],
+            }
+            if "temperature" in inspect.signature(client.messages.create).parameters:
+                kwargs["temperature"] = temperature
+            resp = await client.messages.create(**kwargs)
             blocks = [b.text for b in resp.content if getattr(b, "type", "") == "text"]
             in_tok = int(getattr(resp.usage, "input_tokens", 0) or 0)
             out_tok = int(getattr(resp.usage, "output_tokens", 0) or 0)
