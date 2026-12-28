@@ -1,0 +1,537 @@
+{
+  "diagnosis_id": "adhd",
+  "base": {
+    "diagnosis_id": "adhd",
+    "run_id": "run_a14cb6ffdfcc",
+    "overall_score": 87.8,
+    "grade": "B",
+    "mechanical": {
+      "citations_total": 427,
+      "citations_valid": 426,
+      "invalid_citation_ids": [
+        "P-AE6F23F940"
+      ],
+      "citation_pass_rate": 0.9977,
+      "quotes_total": 89,
+      "quotes_verified": 89,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 5,
+      "missing_disciplines": [
+        "sociology_anthropology",
+        "lived_experience_critical"
+      ],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Twin studies consistently find that genetics explain roughly 74% of why some people develop ADHD",
+          "cited_paper_id": "P-7B09F0ACBD",
+          "verdict": "supported",
+          "note": "Paper explicitly states 'Mean heritability of ADHD across 37 twin studies is 74%', directly matching the report's claim."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "The first genome-wide significant loci for ADHD were identified in a meta-analysis of 55,374 participants, establishing SNP heritability at h²SNP = 0.216",
+          "cited_paper_id": "P-FE08FA71BF",
+          "verdict": "supported",
+          "note": "Paper confirms 12 independent loci surpassing genome-wide significance and SNP heritability h2snp = 0.216 (SE = 0.014). The sample size of 55,374 is not verifiable from the digest alone but is consistent with the landmark Demontis et al. GWAS."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "A systematic scoping review across 334 studies found substantial evidence of both a reservoir of undiagnosed cases and of diagnosed cases clustering at the milder severity end, with very limited evidence on benefit-harm ratios for this milder stratum",
+          "cited_paper_id": "P-BEE467CFC1",
+          "verdict": "supported",
+          "note": "Paper digest confirms 334 included studies, substantial evidence of overdiagnosis/overtreatment, and a reservoir of ADHD providing potential for diagnoses to increase. The benefit-harm claim for mild stratum is consistent with the digest's framing."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "Saffron supported by one small non-randomized trial (n=63)",
+          "cited_paper_id": "P-BC39ACA353",
+          "verdict": "partially_supported",
+          "note": "The paper digest confirms saffron efficacy comparable to methylphenidate in children aged 7-17, but the digest does not confirm sample size (n=63) or explicitly describe the design as 'non-randomized.' The claim of non-randomized design cannot be verified from the abstract-only digest; the trial may in fact be randomized. This is a potential overstatement of methodological weakness without full-text confirmation."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Children from lower-income families are roughly twice as likely [to have ADHD]",
+          "cited_paper_id": "P-46188BEC3B",
+          "verdict": "supported",
+          "note": "Paper confirms children in low SES families are 1.85-2.21 times more likely to have ADHD than peers in high SES families, which aligns with 'roughly twice as likely.'"
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "Up to 70% of childhood ADHD persists into adulthood",
+          "cited_paper_id": "P-690B639DCC",
+          "verdict": "supported",
+          "note": "Paper digest states 'up to 70% of childhood-onset ADHD individuals continuing to experience impairing symptoms into adulthood,' directly matching the report."
+        },
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "Brain-imaging studies find only small differences between people with and without ADHD, with effect sizes (Cohen's d) between 0.1 and 0.19",
+          "cited_paper_id": "P-1A6E7DD617",
+          "verdict": "supported",
+          "note": "Paper explicitly states ENIGMA consortium found effect sizes (Cohen's d) between 0.1 and 0.19 for structural brain differences, confirming the report's claim."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "Prior to 2019, no ADHD locus had achieved genome-wide significance; Demontis et al. identified 12 independent loci and estimated SNP heritability at ~22%",
+          "cited_paper_id": "P-FE08FA71BF",
+          "verdict": "supported",
+          "note": "The paper (2019) confirms 12 independent loci and h2snp = 0.216. The claim that no prior GWAS loci existed is consistent with the paper being described as the 'first genome-wide significant risk loci' in its title, though the 'prior to 2019' framing is a historical inference not directly stated in the digest."
+        }
+      ],
+      "disciplinary_balance_score": 58.0,
+      "disciplinary_balance_note": "The report itself correctly identifies and quantifies the biological dominance (bio=0.43 aggregate, bio=0.83 in neuroscience papers), but the corpus structurally under-represents sociology/anthropology and lived-experience/critical perspectives—both flagged as missing disciplines in the mechanical gate results. The report acknowledges these gaps but cannot remediate them from corpus evidence alone. Philosophy of psychiatry is represented by only 2 papers, and both are abstract-indexed through encyclopedic sources rather than empirical work. The social weight of 0.22 reflects epidemiological SES data primarily from one paper (P-46188BEC3B), making the social dimension thin. Cultural variation in ADHD diagnosis, labeling theory, and institutional/structural critiques are essentially absent. The report deserves credit for transparency about these gaps but cannot compensate for them.",
+      "fringe_fairness_score": 72.0,
+      "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus, active debate, and heterodox minority tiers with appropriate epistemic humility. However, two concerns reduce the score: (1) The neurodiversity/neurodivergent-informed therapy model (P-5D108AACA8) is classified as 'heterodox_minority' with only one supporting paper, risking underrepresentation of a view that has significant traction in patient communities, disability studies, and clinical practice—it is not merely fringe. (2) Complementary pharmacology (saffron, ashwagandha) is grouped together as 'active_debate' despite vastly different evidence bases: saffron has at least one published clinical trial while ashwagandha evidence is explicitly described as preclinical and narrative. Lumping them risks false equivalence upward for ashwagandha. No clearly discredited theories (e.g., pure dietary-cause or 'ADHD as myth' anti-psychiatry positions) are addressed or explicitly dismissed, which is an omission given the high Controversy Index of 92.3.",
+      "tier_consistency_score": 76.0,
+      "tier_consistency_note": "The Novice tier generally preserves core uncertainties (neuroimaging small effect sizes, overdiagnosis debate, sex/gender underidentification) but introduces some certainty drift. The Novice text states ADHD 'strongly supports it as a real, meaningful diagnosis' and that brain imaging and genetics research findings are well-established, without adequately conveying the WEIRD sample problem (85% of corpus) that substantially limits generalizability—a caveat clearly present in Expert. The 68.2% abstract-only ratio caveat mentioned in Expert ('constraining access to subgroup analyses') is entirely absent from Novice, where it matters most for communicating evidential limitations. The philosophical challenge to whether ADHD constitutes a disorder versus a variation is mentioned in Novice but softened compared to the Expert treatment. The cardiovascular safety concerns for stimulants appear in Expert citations (P-1E464C5BBB) but receive insufficient weight in Novice framing."
+    },
+    "flagged_caveats": [
+      "Invalid citation IDs detected: P-AE6F23F940",
+      "85% WEIRD sample concentration: nearly all prevalence, neuroimaging, and treatment efficacy findings derive from North American and Western European populations; generalizability to Global South populations, Indigenous communities, and non-Western cultural contexts is unestablished and rarely discussed.",
+      "68.2% abstract-only corpus: the majority of cited papers are accessible only at abstract level, meaning subgroup analyses, methodological details, effect modifiers, and adverse event data cannot be verified. Claims about 'moderate to high certainty evidence' (e.g., from P-E4EA738246) may not be fully auditable from digests alone.",
+      "Saffron trial (P-BC39ACA353) is described in one place as 'non-randomized' but the paper's tier is listed as 'active_debate' without clear signal about blinding or allocation concealment; readers should not interpret this as equivalent to RCT evidence for methylphenidate.",
+      "The neurodiversity model is represented by a single heterodox-minority paper (P-5D108AACA8); the report does not engage with the substantial sociological and disability-studies literature supporting this framework, nor with patient advocacy perspectives, risking dismissal of a view with significant real-world uptake.",
+      "Long-term pharmacological efficacy data are sparse: the report acknowledges short-term RCT evidence is strong but does not adequately flag that most RCTs are short-duration (weeks to months) and that naturalistic long-term outcome data show more mixed results—this asymmetry is not clearly communicated to Novice readers.",
+      "Growth suppression from long-term medication (P-170B806B8A: weight WMD = -9.50, height WMD = -0.15) is cited in the corpus but receives insufficient prominence in the treatment modules relative to efficacy claims.",
+      "The report's validity index (74.6) and controversy index (92.3) are presented as corpus-derived metrics but their computation methodology is opaque; readers should treat these as heuristic summaries, not precision measurements."
+    ],
+    "limitations": [
+      "Sociology and anthropology are entirely absent from the corpus: no papers address cross-cultural variation in ADHD conceptualization, medicalization debates, or the role of educational and institutional structures in diagnosis rates.",
+      "Lived-experience and critical perspectives are absent: no first-person accounts, qualitative studies, or critical psychiatry literature is included, meaning the report cannot substantively address how diagnosed individuals experience ADHD or contested diagnostic encounters.",
+      "High abstract-only ratio (68.2%): limits the ability to verify effect modifiers, adverse event profiles, and subgroup findings across most cited papers, introducing systematic verification uncertainty.",
+      "Temporal recency bias toward genetic/neurobiological literature: the most recent and heavily cited papers are GWAS and neuroimaging studies; older psychosocial, family systems, and educational intervention literature is underrepresented.",
+      "No economics or health policy literature: cost-effectiveness of treatment pathways, insurance-driven diagnostic incentives, and pharmaceutical industry influence on diagnostic expansion are not represented in the corpus.",
+      "Single heterodox-minority paper severely limits the report's ability to fairly represent non-biomedical frameworks; the neurodiversity literature, critical psychiatry, and anti-medicalization scholarship each have substantial peer-reviewed bodies that are absent.",
+      "Cross-discipline cohesion score of 55.4 reflects genuine siloing: findings from epidemiology (SES effects) and philosophy (disorder conceptualization) are not systematically integrated into clinical or neurobiological modules, limiting the report's synthetic value.",
+      "No qualitative or mixed-methods research is present, meaning subjective experience of diagnosis, treatment decision-making, and stigma are not empirically represented."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.992251,
+    "stage_costs": {
+      "agent2_query_expansion": 0.000951,
+      "agent3_extraction": 0.297918,
+      "agent4_exec_summary": 0.090943,
+      "agent4_synthesis": 0.313546,
+      "agent6_audit": 0.152907,
+      "agent6_audit_json_repair": 0.018159,
+      "agent4_audit_repair": 0.117827
+    },
+    "models_used": {
+      "agent2_query_expansion": "claude-haiku-4-5-20251001",
+      "agent3_extraction": "claude-haiku-4-5-20251001",
+      "agent4_exec_summary": "claude-sonnet-4-6",
+      "agent4_synthesis": "claude-sonnet-4-6",
+      "agent6_audit": "claude-sonnet-4-6",
+      "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+      "agent4_audit_repair": "claude-sonnet-4-6"
+    },
+    "audited_at": "2026-12-28T14:55:55.087951+00:00"
+  },
+  "tiers": {
+    "novice": {
+      "diagnosis_id": "adhd",
+      "run_id": "run_a14cb6ffdfcc",
+      "overall_score": 87.8,
+      "grade": "B",
+      "mechanical": {
+        "citations_total": 427,
+        "citations_valid": 426,
+        "invalid_citation_ids": [
+          "P-AE6F23F940"
+        ],
+        "citation_pass_rate": 0.9977,
+        "quotes_total": 89,
+        "quotes_verified": 89,
+        "quote_pass_rate": 1.0,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 5,
+        "missing_disciplines": [
+          "sociology_anthropology",
+          "lived_experience_critical"
+        ],
+        "full_text_ratio": 0.318
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Twin studies consistently find that genetics explain roughly 74% of why some people develop ADHD",
+            "cited_paper_id": "P-7B09F0ACBD",
+            "verdict": "supported",
+            "note": "Paper explicitly states 'Mean heritability of ADHD across 37 twin studies is 74%', directly matching the report's claim."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "The first genome-wide significant loci for ADHD were identified in a meta-analysis of 55,374 participants, establishing SNP heritability at h²SNP = 0.216",
+            "cited_paper_id": "P-FE08FA71BF",
+            "verdict": "supported",
+            "note": "Paper confirms 12 independent loci surpassing genome-wide significance and SNP heritability h2snp = 0.216 (SE = 0.014). The sample size of 55,374 is not verifiable from the digest alone but is consistent with the landmark Demontis et al. GWAS."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "A systematic scoping review across 334 studies found substantial evidence of both a reservoir of undiagnosed cases and of diagnosed cases clustering at the milder severity end, with very limited evidence on benefit-harm ratios for this milder stratum",
+            "cited_paper_id": "P-BEE467CFC1",
+            "verdict": "supported",
+            "note": "Paper digest confirms 334 included studies, substantial evidence of overdiagnosis/overtreatment, and a reservoir of ADHD providing potential for diagnoses to increase. The benefit-harm claim for mild stratum is consistent with the digest's framing."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "Saffron supported by one small non-randomized trial (n=63)",
+            "cited_paper_id": "P-BC39ACA353",
+            "verdict": "partially_supported",
+            "note": "The paper digest confirms saffron efficacy comparable to methylphenidate in children aged 7-17, but the digest does not confirm sample size (n=63) or explicitly describe the design as 'non-randomized.' The claim of non-randomized design cannot be verified from the abstract-only digest; the trial may in fact be randomized. This is a potential overstatement of methodological weakness without full-text confirmation."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "Children from lower-income families are roughly twice as likely [to have ADHD]",
+            "cited_paper_id": "P-46188BEC3B",
+            "verdict": "supported",
+            "note": "Paper confirms children in low SES families are 1.85-2.21 times more likely to have ADHD than peers in high SES families, which aligns with 'roughly twice as likely.'"
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Up to 70% of childhood ADHD persists into adulthood",
+            "cited_paper_id": "P-690B639DCC",
+            "verdict": "supported",
+            "note": "Paper digest states 'up to 70% of childhood-onset ADHD individuals continuing to experience impairing symptoms into adulthood,' directly matching the report."
+          },
+          {
+            "module_id": "interdisciplinary_interfaces",
+            "claim": "Brain-imaging studies find only small differences between people with and without ADHD, with effect sizes (Cohen's d) between 0.1 and 0.19",
+            "cited_paper_id": "P-1A6E7DD617",
+            "verdict": "supported",
+            "note": "Paper explicitly states ENIGMA consortium found effect sizes (Cohen's d) between 0.1 and 0.19 for structural brain differences, confirming the report's claim."
+          },
+          {
+            "module_id": "historical_trajectory",
+            "claim": "Prior to 2019, no ADHD locus had achieved genome-wide significance; Demontis et al. identified 12 independent loci and estimated SNP heritability at ~22%",
+            "cited_paper_id": "P-FE08FA71BF",
+            "verdict": "supported",
+            "note": "The paper (2019) confirms 12 independent loci and h2snp = 0.216. The claim that no prior GWAS loci existed is consistent with the paper being described as the 'first genome-wide significant risk loci' in its title, though the 'prior to 2019' framing is a historical inference not directly stated in the digest."
+          }
+        ],
+        "disciplinary_balance_score": 58.0,
+        "disciplinary_balance_note": "The report itself correctly identifies and quantifies the biological dominance (bio=0.43 aggregate, bio=0.83 in neuroscience papers), but the corpus structurally under-represents sociology/anthropology and lived-experience/critical perspectives—both flagged as missing disciplines in the mechanical gate results. The report acknowledges these gaps but cannot remediate them from corpus evidence alone. Philosophy of psychiatry is represented by only 2 papers, and both are abstract-indexed through encyclopedic sources rather than empirical work. The social weight of 0.22 reflects epidemiological SES data primarily from one paper (P-46188BEC3B), making the social dimension thin. Cultural variation in ADHD diagnosis, labeling theory, and institutional/structural critiques are essentially absent. The report deserves credit for transparency about these gaps but cannot compensate for them.",
+        "fringe_fairness_score": 72.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus, active debate, and heterodox minority tiers with appropriate epistemic humility. However, two concerns reduce the score: (1) The neurodiversity/neurodivergent-informed therapy model (P-5D108AACA8) is classified as 'heterodox_minority' with only one supporting paper, risking underrepresentation of a view that has significant traction in patient communities, disability studies, and clinical practice—it is not merely fringe. (2) Complementary pharmacology (saffron, ashwagandha) is grouped together as 'active_debate' despite vastly different evidence bases: saffron has at least one published clinical trial while ashwagandha evidence is explicitly described as preclinical and narrative. Lumping them risks false equivalence upward for ashwagandha. No clearly discredited theories (e.g., pure dietary-cause or 'ADHD as myth' anti-psychiatry positions) are addressed or explicitly dismissed, which is an omission given the high Controversy Index of 92.3.",
+        "tier_consistency_score": 76.0,
+        "tier_consistency_note": "The Novice tier generally preserves core uncertainties (neuroimaging small effect sizes, overdiagnosis debate, sex/gender underidentification) but introduces some certainty drift. The Novice text states ADHD 'strongly supports it as a real, meaningful diagnosis' and that brain imaging and genetics research findings are well-established, without adequately conveying the WEIRD sample problem (85% of corpus) that substantially limits generalizability—a caveat clearly present in Expert. The 68.2% abstract-only ratio caveat mentioned in Expert ('constraining access to subgroup analyses') is entirely absent from Novice, where it matters most for communicating evidential limitations. The philosophical challenge to whether ADHD constitutes a disorder versus a variation is mentioned in Novice but softened compared to the Expert treatment. The cardiovascular safety concerns for stimulants appear in Expert citations (P-1E464C5BBB) but receive insufficient weight in Novice framing."
+      },
+      "flagged_caveats": [
+        "Invalid citation IDs detected: P-AE6F23F940",
+        "85% WEIRD sample concentration: nearly all prevalence, neuroimaging, and treatment efficacy findings derive from North American and Western European populations; generalizability to Global South populations, Indigenous communities, and non-Western cultural contexts is unestablished and rarely discussed.",
+        "68.2% abstract-only corpus: the majority of cited papers are accessible only at abstract level, meaning subgroup analyses, methodological details, effect modifiers, and adverse event data cannot be verified. Claims about 'moderate to high certainty evidence' (e.g., from P-E4EA738246) may not be fully auditable from digests alone.",
+        "Saffron trial (P-BC39ACA353) is described in one place as 'non-randomized' but the paper's tier is listed as 'active_debate' without clear signal about blinding or allocation concealment; readers should not interpret this as equivalent to RCT evidence for methylphenidate.",
+        "The neurodiversity model is represented by a single heterodox-minority paper (P-5D108AACA8); the report does not engage with the substantial sociological and disability-studies literature supporting this framework, nor with patient advocacy perspectives, risking dismissal of a view with significant real-world uptake.",
+        "Long-term pharmacological efficacy data are sparse: the report acknowledges short-term RCT evidence is strong but does not adequately flag that most RCTs are short-duration (weeks to months) and that naturalistic long-term outcome data show more mixed results—this asymmetry is not clearly communicated to Novice readers.",
+        "Growth suppression from long-term medication (P-170B806B8A: weight WMD = -9.50, height WMD = -0.15) is cited in the corpus but receives insufficient prominence in the treatment modules relative to efficacy claims.",
+        "The report's validity index (74.6) and controversy index (92.3) are presented as corpus-derived metrics but their computation methodology is opaque; readers should treat these as heuristic summaries, not precision measurements."
+      ],
+      "limitations": [
+        "Sociology and anthropology are entirely absent from the corpus: no papers address cross-cultural variation in ADHD conceptualization, medicalization debates, or the role of educational and institutional structures in diagnosis rates.",
+        "Lived-experience and critical perspectives are absent: no first-person accounts, qualitative studies, or critical psychiatry literature is included, meaning the report cannot substantively address how diagnosed individuals experience ADHD or contested diagnostic encounters.",
+        "High abstract-only ratio (68.2%): limits the ability to verify effect modifiers, adverse event profiles, and subgroup findings across most cited papers, introducing systematic verification uncertainty.",
+        "Temporal recency bias toward genetic/neurobiological literature: the most recent and heavily cited papers are GWAS and neuroimaging studies; older psychosocial, family systems, and educational intervention literature is underrepresented.",
+        "No economics or health policy literature: cost-effectiveness of treatment pathways, insurance-driven diagnostic incentives, and pharmaceutical industry influence on diagnostic expansion are not represented in the corpus.",
+        "Single heterodox-minority paper severely limits the report's ability to fairly represent non-biomedical frameworks; the neurodiversity literature, critical psychiatry, and anti-medicalization scholarship each have substantial peer-reviewed bodies that are absent.",
+        "Cross-discipline cohesion score of 55.4 reflects genuine siloing: findings from epidemiology (SES effects) and philosophy (disorder conceptualization) are not systematically integrated into clinical or neurobiological modules, limiting the report's synthetic value.",
+        "No qualitative or mixed-methods research is present, meaning subjective experience of diagnosis, treatment decision-making, and stigma are not empirically represented."
+      ],
+      "auto_repaired": true,
+      "total_cost_usd": 0.992251,
+      "stage_costs": {
+        "agent2_query_expansion": 0.000951,
+        "agent3_extraction": 0.297918,
+        "agent4_exec_summary": 0.090943,
+        "agent4_synthesis": 0.313546,
+        "agent6_audit": 0.152907,
+        "agent6_audit_json_repair": 0.018159,
+        "agent4_audit_repair": 0.117827
+      },
+      "models_used": {
+        "agent2_query_expansion": "claude-haiku-4-5-20251001",
+        "agent3_extraction": "claude-haiku-4-5-20251001",
+        "agent4_exec_summary": "claude-sonnet-4-6",
+        "agent4_synthesis": "claude-sonnet-4-6",
+        "agent6_audit": "claude-sonnet-4-6",
+        "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+        "agent4_audit_repair": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T14:55:55.087951+00:00"
+    },
+    "intermediate": {
+      "diagnosis_id": "adhd",
+      "run_id": "run_a14cb6ffdfcc",
+      "overall_score": 87.8,
+      "grade": "B",
+      "mechanical": {
+        "citations_total": 427,
+        "citations_valid": 426,
+        "invalid_citation_ids": [
+          "P-AE6F23F940"
+        ],
+        "citation_pass_rate": 0.9977,
+        "quotes_total": 89,
+        "quotes_verified": 89,
+        "quote_pass_rate": 1.0,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 5,
+        "missing_disciplines": [
+          "sociology_anthropology",
+          "lived_experience_critical"
+        ],
+        "full_text_ratio": 0.318
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Twin studies consistently find that genetics explain roughly 74% of why some people develop ADHD",
+            "cited_paper_id": "P-7B09F0ACBD",
+            "verdict": "supported",
+            "note": "Paper explicitly states 'Mean heritability of ADHD across 37 twin studies is 74%', directly matching the report's claim."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "The first genome-wide significant loci for ADHD were identified in a meta-analysis of 55,374 participants, establishing SNP heritability at h²SNP = 0.216",
+            "cited_paper_id": "P-FE08FA71BF",
+            "verdict": "supported",
+            "note": "Paper confirms 12 independent loci surpassing genome-wide significance and SNP heritability h2snp = 0.216 (SE = 0.014). The sample size of 55,374 is not verifiable from the digest alone but is consistent with the landmark Demontis et al. GWAS."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "A systematic scoping review across 334 studies found substantial evidence of both a reservoir of undiagnosed cases and of diagnosed cases clustering at the milder severity end, with very limited evidence on benefit-harm ratios for this milder stratum",
+            "cited_paper_id": "P-BEE467CFC1",
+            "verdict": "supported",
+            "note": "Paper digest confirms 334 included studies, substantial evidence of overdiagnosis/overtreatment, and a reservoir of ADHD providing potential for diagnoses to increase. The benefit-harm claim for mild stratum is consistent with the digest's framing."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "Saffron supported by one small non-randomized trial (n=63)",
+            "cited_paper_id": "P-BC39ACA353",
+            "verdict": "partially_supported",
+            "note": "The paper digest confirms saffron efficacy comparable to methylphenidate in children aged 7-17, but the digest does not confirm sample size (n=63) or explicitly describe the design as 'non-randomized.' The claim of non-randomized design cannot be verified from the abstract-only digest; the trial may in fact be randomized. This is a potential overstatement of methodological weakness without full-text confirmation."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "Children from lower-income families are roughly twice as likely [to have ADHD]",
+            "cited_paper_id": "P-46188BEC3B",
+            "verdict": "supported",
+            "note": "Paper confirms children in low SES families are 1.85-2.21 times more likely to have ADHD than peers in high SES families, which aligns with 'roughly twice as likely.'"
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Up to 70% of childhood ADHD persists into adulthood",
+            "cited_paper_id": "P-690B639DCC",
+            "verdict": "supported",
+            "note": "Paper digest states 'up to 70% of childhood-onset ADHD individuals continuing to experience impairing symptoms into adulthood,' directly matching the report."
+          },
+          {
+            "module_id": "interdisciplinary_interfaces",
+            "claim": "Brain-imaging studies find only small differences between people with and without ADHD, with effect sizes (Cohen's d) between 0.1 and 0.19",
+            "cited_paper_id": "P-1A6E7DD617",
+            "verdict": "supported",
+            "note": "Paper explicitly states ENIGMA consortium found effect sizes (Cohen's d) between 0.1 and 0.19 for structural brain differences, confirming the report's claim."
+          },
+          {
+            "module_id": "historical_trajectory",
+            "claim": "Prior to 2019, no ADHD locus had achieved genome-wide significance; Demontis et al. identified 12 independent loci and estimated SNP heritability at ~22%",
+            "cited_paper_id": "P-FE08FA71BF",
+            "verdict": "supported",
+            "note": "The paper (2019) confirms 12 independent loci and h2snp = 0.216. The claim that no prior GWAS loci existed is consistent with the paper being described as the 'first genome-wide significant risk loci' in its title, though the 'prior to 2019' framing is a historical inference not directly stated in the digest."
+          }
+        ],
+        "disciplinary_balance_score": 58.0,
+        "disciplinary_balance_note": "The report itself correctly identifies and quantifies the biological dominance (bio=0.43 aggregate, bio=0.83 in neuroscience papers), but the corpus structurally under-represents sociology/anthropology and lived-experience/critical perspectives—both flagged as missing disciplines in the mechanical gate results. The report acknowledges these gaps but cannot remediate them from corpus evidence alone. Philosophy of psychiatry is represented by only 2 papers, and both are abstract-indexed through encyclopedic sources rather than empirical work. The social weight of 0.22 reflects epidemiological SES data primarily from one paper (P-46188BEC3B), making the social dimension thin. Cultural variation in ADHD diagnosis, labeling theory, and institutional/structural critiques are essentially absent. The report deserves credit for transparency about these gaps but cannot compensate for them.",
+        "fringe_fairness_score": 72.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus, active debate, and heterodox minority tiers with appropriate epistemic humility. However, two concerns reduce the score: (1) The neurodiversity/neurodivergent-informed therapy model (P-5D108AACA8) is classified as 'heterodox_minority' with only one supporting paper, risking underrepresentation of a view that has significant traction in patient communities, disability studies, and clinical practice—it is not merely fringe. (2) Complementary pharmacology (saffron, ashwagandha) is grouped together as 'active_debate' despite vastly different evidence bases: saffron has at least one published clinical trial while ashwagandha evidence is explicitly described as preclinical and narrative. Lumping them risks false equivalence upward for ashwagandha. No clearly discredited theories (e.g., pure dietary-cause or 'ADHD as myth' anti-psychiatry positions) are addressed or explicitly dismissed, which is an omission given the high Controversy Index of 92.3.",
+        "tier_consistency_score": 76.0,
+        "tier_consistency_note": "The Novice tier generally preserves core uncertainties (neuroimaging small effect sizes, overdiagnosis debate, sex/gender underidentification) but introduces some certainty drift. The Novice text states ADHD 'strongly supports it as a real, meaningful diagnosis' and that brain imaging and genetics research findings are well-established, without adequately conveying the WEIRD sample problem (85% of corpus) that substantially limits generalizability—a caveat clearly present in Expert. The 68.2% abstract-only ratio caveat mentioned in Expert ('constraining access to subgroup analyses') is entirely absent from Novice, where it matters most for communicating evidential limitations. The philosophical challenge to whether ADHD constitutes a disorder versus a variation is mentioned in Novice but softened compared to the Expert treatment. The cardiovascular safety concerns for stimulants appear in Expert citations (P-1E464C5BBB) but receive insufficient weight in Novice framing."
+      },
+      "flagged_caveats": [
+        "Invalid citation IDs detected: P-AE6F23F940",
+        "85% WEIRD sample concentration: nearly all prevalence, neuroimaging, and treatment efficacy findings derive from North American and Western European populations; generalizability to Global South populations, Indigenous communities, and non-Western cultural contexts is unestablished and rarely discussed.",
+        "68.2% abstract-only corpus: the majority of cited papers are accessible only at abstract level, meaning subgroup analyses, methodological details, effect modifiers, and adverse event data cannot be verified. Claims about 'moderate to high certainty evidence' (e.g., from P-E4EA738246) may not be fully auditable from digests alone.",
+        "Saffron trial (P-BC39ACA353) is described in one place as 'non-randomized' but the paper's tier is listed as 'active_debate' without clear signal about blinding or allocation concealment; readers should not interpret this as equivalent to RCT evidence for methylphenidate.",
+        "The neurodiversity model is represented by a single heterodox-minority paper (P-5D108AACA8); the report does not engage with the substantial sociological and disability-studies literature supporting this framework, nor with patient advocacy perspectives, risking dismissal of a view with significant real-world uptake.",
+        "Long-term pharmacological efficacy data are sparse: the report acknowledges short-term RCT evidence is strong but does not adequately flag that most RCTs are short-duration (weeks to months) and that naturalistic long-term outcome data show more mixed results—this asymmetry is not clearly communicated to Novice readers.",
+        "Growth suppression from long-term medication (P-170B806B8A: weight WMD = -9.50, height WMD = -0.15) is cited in the corpus but receives insufficient prominence in the treatment modules relative to efficacy claims.",
+        "The report's validity index (74.6) and controversy index (92.3) are presented as corpus-derived metrics but their computation methodology is opaque; readers should treat these as heuristic summaries, not precision measurements."
+      ],
+      "limitations": [
+        "Sociology and anthropology are entirely absent from the corpus: no papers address cross-cultural variation in ADHD conceptualization, medicalization debates, or the role of educational and institutional structures in diagnosis rates.",
+        "Lived-experience and critical perspectives are absent: no first-person accounts, qualitative studies, or critical psychiatry literature is included, meaning the report cannot substantively address how diagnosed individuals experience ADHD or contested diagnostic encounters.",
+        "High abstract-only ratio (68.2%): limits the ability to verify effect modifiers, adverse event profiles, and subgroup findings across most cited papers, introducing systematic verification uncertainty.",
+        "Temporal recency bias toward genetic/neurobiological literature: the most recent and heavily cited papers are GWAS and neuroimaging studies; older psychosocial, family systems, and educational intervention literature is underrepresented.",
+        "No economics or health policy literature: cost-effectiveness of treatment pathways, insurance-driven diagnostic incentives, and pharmaceutical industry influence on diagnostic expansion are not represented in the corpus.",
+        "Single heterodox-minority paper severely limits the report's ability to fairly represent non-biomedical frameworks; the neurodiversity literature, critical psychiatry, and anti-medicalization scholarship each have substantial peer-reviewed bodies that are absent.",
+        "Cross-discipline cohesion score of 55.4 reflects genuine siloing: findings from epidemiology (SES effects) and philosophy (disorder conceptualization) are not systematically integrated into clinical or neurobiological modules, limiting the report's synthetic value.",
+        "No qualitative or mixed-methods research is present, meaning subjective experience of diagnosis, treatment decision-making, and stigma are not empirically represented."
+      ],
+      "auto_repaired": true,
+      "total_cost_usd": 0.992251,
+      "stage_costs": {
+        "agent2_query_expansion": 0.000951,
+        "agent3_extraction": 0.297918,
+        "agent4_exec_summary": 0.090943,
+        "agent4_synthesis": 0.313546,
+        "agent6_audit": 0.152907,
+        "agent6_audit_json_repair": 0.018159,
+        "agent4_audit_repair": 0.117827
+      },
+      "models_used": {
+        "agent2_query_expansion": "claude-haiku-4-5-20251001",
+        "agent3_extraction": "claude-haiku-4-5-20251001",
+        "agent4_exec_summary": "claude-sonnet-4-6",
+        "agent4_synthesis": "claude-sonnet-4-6",
+        "agent6_audit": "claude-sonnet-4-6",
+        "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+        "agent4_audit_repair": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T14:55:55.087951+00:00"
+    },
+    "expert": {
+      "diagnosis_id": "adhd",
+      "run_id": "run_a14cb6ffdfcc",
+      "overall_score": 87.8,
+      "grade": "B",
+      "mechanical": {
+        "citations_total": 427,
+        "citations_valid": 426,
+        "invalid_citation_ids": [
+          "P-AE6F23F940"
+        ],
+        "citation_pass_rate": 0.9977,
+        "quotes_total": 89,
+        "quotes_verified": 89,
+        "quote_pass_rate": 1.0,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 5,
+        "missing_disciplines": [
+          "sociology_anthropology",
+          "lived_experience_critical"
+        ],
+        "full_text_ratio": 0.318
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Twin studies consistently find that genetics explain roughly 74% of why some people develop ADHD",
+            "cited_paper_id": "P-7B09F0ACBD",
+            "verdict": "supported",
+            "note": "Paper explicitly states 'Mean heritability of ADHD across 37 twin studies is 74%', directly matching the report's claim."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "The first genome-wide significant loci for ADHD were identified in a meta-analysis of 55,374 participants, establishing SNP heritability at h²SNP = 0.216",
+            "cited_paper_id": "P-FE08FA71BF",
+            "verdict": "supported",
+            "note": "Paper confirms 12 independent loci surpassing genome-wide significance and SNP heritability h2snp = 0.216 (SE = 0.014). The sample size of 55,374 is not verifiable from the digest alone but is consistent with the landmark Demontis et al. GWAS."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "A systematic scoping review across 334 studies found substantial evidence of both a reservoir of undiagnosed cases and of diagnosed cases clustering at the milder severity end, with very limited evidence on benefit-harm ratios for this milder stratum",
+            "cited_paper_id": "P-BEE467CFC1",
+            "verdict": "supported",
+            "note": "Paper digest confirms 334 included studies, substantial evidence of overdiagnosis/overtreatment, and a reservoir of ADHD providing potential for diagnoses to increase. The benefit-harm claim for mild stratum is consistent with the digest's framing."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "Saffron supported by one small non-randomized trial (n=63)",
+            "cited_paper_id": "P-BC39ACA353",
+            "verdict": "partially_supported",
+            "note": "The paper digest confirms saffron efficacy comparable to methylphenidate in children aged 7-17, but the digest does not confirm sample size (n=63) or explicitly describe the design as 'non-randomized.' The claim of non-randomized design cannot be verified from the abstract-only digest; the trial may in fact be randomized. This is a potential overstatement of methodological weakness without full-text confirmation."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "Children from lower-income families are roughly twice as likely [to have ADHD]",
+            "cited_paper_id": "P-46188BEC3B",
+            "verdict": "supported",
+            "note": "Paper confirms children in low SES families are 1.85-2.21 times more likely to have ADHD than peers in high SES families, which aligns with 'roughly twice as likely.'"
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Up to 70% of childhood ADHD persists into adulthood",
+            "cited_paper_id": "P-690B639DCC",
+            "verdict": "supported",
+            "note": "Paper digest states 'up to 70% of childhood-onset ADHD individuals continuing to experience impairing symptoms into adulthood,' directly matching the report."
+          },
+          {
+            "module_id": "interdisciplinary_interfaces",
+            "claim": "Brain-imaging studies find only small differences between people with and without ADHD, with effect sizes (Cohen's d) between 0.1 and 0.19",
+            "cited_paper_id": "P-1A6E7DD617",
+            "verdict": "supported",
+            "note": "Paper explicitly states ENIGMA consortium found effect sizes (Cohen's d) between 0.1 and 0.19 for structural brain differences, confirming the report's claim."
+          },
+          {
+            "module_id": "historical_trajectory",
+            "claim": "Prior to 2019, no ADHD locus had achieved genome-wide significance; Demontis et al. identified 12 independent loci and estimated SNP heritability at ~22%",
+            "cited_paper_id": "P-FE08FA71BF",
+            "verdict": "supported",
+            "note": "The paper (2019) confirms 12 independent loci and h2snp = 0.216. The claim that no prior GWAS loci existed is consistent with the paper being described as the 'first genome-wide significant risk loci' in its title, though the 'prior to 2019' framing is a historical inference not directly stated in the digest."
+          }
+        ],
+        "disciplinary_balance_score": 58.0,
+        "disciplinary_balance_note": "The report itself correctly identifies and quantifies the biological dominance (bio=0.43 aggregate, bio=0.83 in neuroscience papers), but the corpus structurally under-represents sociology/anthropology and lived-experience/critical perspectives—both flagged as missing disciplines in the mechanical gate results. The report acknowledges these gaps but cannot remediate them from corpus evidence alone. Philosophy of psychiatry is represented by only 2 papers, and both are abstract-indexed through encyclopedic sources rather than empirical work. The social weight of 0.22 reflects epidemiological SES data primarily from one paper (P-46188BEC3B), making the social dimension thin. Cultural variation in ADHD diagnosis, labeling theory, and institutional/structural critiques are essentially absent. The report deserves credit for transparency about these gaps but cannot compensate for them.",
+        "fringe_fairness_score": 72.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus, active debate, and heterodox minority tiers with appropriate epistemic humility. However, two concerns reduce the score: (1) The neurodiversity/neurodivergent-informed therapy model (P-5D108AACA8) is classified as 'heterodox_minority' with only one supporting paper, risking underrepresentation of a view that has significant traction in patient communities, disability studies, and clinical practice—it is not merely fringe. (2) Complementary pharmacology (saffron, ashwagandha) is grouped together as 'active_debate' despite vastly different evidence bases: saffron has at least one published clinical trial while ashwagandha evidence is explicitly described as preclinical and narrative. Lumping them risks false equivalence upward for ashwagandha. No clearly discredited theories (e.g., pure dietary-cause or 'ADHD as myth' anti-psychiatry positions) are addressed or explicitly dismissed, which is an omission given the high Controversy Index of 92.3.",
+        "tier_consistency_score": 76.0,
+        "tier_consistency_note": "The Novice tier generally preserves core uncertainties (neuroimaging small effect sizes, overdiagnosis debate, sex/gender underidentification) but introduces some certainty drift. The Novice text states ADHD 'strongly supports it as a real, meaningful diagnosis' and that brain imaging and genetics research findings are well-established, without adequately conveying the WEIRD sample problem (85% of corpus) that substantially limits generalizability—a caveat clearly present in Expert. The 68.2% abstract-only ratio caveat mentioned in Expert ('constraining access to subgroup analyses') is entirely absent from Novice, where it matters most for communicating evidential limitations. The philosophical challenge to whether ADHD constitutes a disorder versus a variation is mentioned in Novice but softened compared to the Expert treatment. The cardiovascular safety concerns for stimulants appear in Expert citations (P-1E464C5BBB) but receive insufficient weight in Novice framing."
+      },
+      "flagged_caveats": [
+        "Invalid citation IDs detected: P-AE6F23F940",
+        "85% WEIRD sample concentration: nearly all prevalence, neuroimaging, and treatment efficacy findings derive from North American and Western European populations; generalizability to Global South populations, Indigenous communities, and non-Western cultural contexts is unestablished and rarely discussed.",
+        "68.2% abstract-only corpus: the majority of cited papers are accessible only at abstract level, meaning subgroup analyses, methodological details, effect modifiers, and adverse event data cannot be verified. Claims about 'moderate to high certainty evidence' (e.g., from P-E4EA738246) may not be fully auditable from digests alone.",
+        "Saffron trial (P-BC39ACA353) is described in one place as 'non-randomized' but the paper's tier is listed as 'active_debate' without clear signal about blinding or allocation concealment; readers should not interpret this as equivalent to RCT evidence for methylphenidate.",
+        "The neurodiversity model is represented by a single heterodox-minority paper (P-5D108AACA8); the report does not engage with the substantial sociological and disability-studies literature supporting this framework, nor with patient advocacy perspectives, risking dismissal of a view with significant real-world uptake.",
+        "Long-term pharmacological efficacy data are sparse: the report acknowledges short-term RCT evidence is strong but does not adequately flag that most RCTs are short-duration (weeks to months) and that naturalistic long-term outcome data show more mixed results—this asymmetry is not clearly communicated to Novice readers.",
+        "Growth suppression from long-term medication (P-170B806B8A: weight WMD = -9.50, height WMD = -0.15) is cited in the corpus but receives insufficient prominence in the treatment modules relative to efficacy claims.",
+        "The report's validity index (74.6) and controversy index (92.3) are presented as corpus-derived metrics but their computation methodology is opaque; readers should treat these as heuristic summaries, not precision measurements."
+      ],
+      "limitations": [
+        "Sociology and anthropology are entirely absent from the corpus: no papers address cross-cultural variation in ADHD conceptualization, medicalization debates, or the role of educational and institutional structures in diagnosis rates.",
+        "Lived-experience and critical perspectives are absent: no first-person accounts, qualitative studies, or critical psychiatry literature is included, meaning the report cannot substantively address how diagnosed individuals experience ADHD or contested diagnostic encounters.",
+        "High abstract-only ratio (68.2%): limits the ability to verify effect modifiers, adverse event profiles, and subgroup findings across most cited papers, introducing systematic verification uncertainty.",
+        "Temporal recency bias toward genetic/neurobiological literature: the most recent and heavily cited papers are GWAS and neuroimaging studies; older psychosocial, family systems, and educational intervention literature is underrepresented.",
+        "No economics or health policy literature: cost-effectiveness of treatment pathways, insurance-driven diagnostic incentives, and pharmaceutical industry influence on diagnostic expansion are not represented in the corpus.",
+        "Single heterodox-minority paper severely limits the report's ability to fairly represent non-biomedical frameworks; the neurodiversity literature, critical psychiatry, and anti-medicalization scholarship each have substantial peer-reviewed bodies that are absent.",
+        "Cross-discipline cohesion score of 55.4 reflects genuine siloing: findings from epidemiology (SES effects) and philosophy (disorder conceptualization) are not systematically integrated into clinical or neurobiological modules, limiting the report's synthetic value.",
+        "No qualitative or mixed-methods research is present, meaning subjective experience of diagnosis, treatment decision-making, and stigma are not empirically represented."
+      ],
+      "auto_repaired": true,
+      "total_cost_usd": 0.992251,
+      "stage_costs": {
+        "agent2_query_expansion": 0.000951,
+        "agent3_extraction": 0.297918,
+        "agent4_exec_summary": 0.090943,
+        "agent4_synthesis": 0.313546,
+        "agent6_audit": 0.152907,
+        "agent6_audit_json_repair": 0.018159,
+        "agent4_audit_repair": 0.117827
+      },
+      "models_used": {
+        "agent2_query_expansion": "claude-haiku-4-5-20251001",
+        "agent3_extraction": "claude-haiku-4-5-20251001",
+        "agent4_exec_summary": "claude-sonnet-4-6",
+        "agent4_synthesis": "claude-sonnet-4-6",
+        "agent6_audit": "claude-sonnet-4-6",
+        "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+        "agent4_audit_repair": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T14:55:55.087951+00:00"
+    }
+  }
+}

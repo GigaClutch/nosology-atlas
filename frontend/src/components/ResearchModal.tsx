@@ -11,6 +11,7 @@ interface ResearchModalProps {
     depth: ResearchDepth;
     max_cost_usd: number;
     start_from_stage?: 'discovery' | 'extraction' | 'analysis' | 'synthesis' | 'audit';
+    include_tiers?: boolean;
   }) => Promise<void>;
 }
 
@@ -24,6 +25,7 @@ export function ResearchModal({
   const [depth, setDepth] = useState<ResearchDepth>('standard');
   const [maxCost, setMaxCost] = useState<number>(health?.defaults.standard_max_cost_usd ?? 1.0);
   const [startStage, setStartStage] = useState<'full' | 'analysis' | 'synthesis' | 'audit'>('full');
+  const [includeTiers, setIncludeTiers] = useState<boolean>(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
 
@@ -44,6 +46,7 @@ export function ResearchModal({
         depth,
         max_cost_usd: maxCost,
         start_from_stage: startStage === 'full' ? undefined : startStage,
+        include_tiers: includeTiers,
       });
       onClose();
     } catch (err) {
@@ -66,9 +69,9 @@ export function ResearchModal({
           </button>
         </div>
         <p style={{ margin: '0 0 14px', fontSize: 13, color: 'var(--muted)' }}>
-          Launches Agents 2–6 autonomously: stratified discovery across 6 disciplinary tracks, paper evidence
-          mining with verbatim quote checks, deterministic bibliometrics &amp; citation matrix, 11-module 3-tier
-          synthesis, and independent epistemic audit.
+          Launches Agents 2–6 to build the separate <strong>Main Executive Hub</strong>, <strong>Bibliography</strong>,
+          <strong> Data Analysis</strong>, and <strong>Base Audit</strong> pages. Novice, Intermediate, and Expert
+          explanation pages can be generated on demand afterward with a single click.
         </p>
 
         {!llmConfigured && (
@@ -88,12 +91,12 @@ export function ResearchModal({
             className={`depth-option ${depth === 'standard' ? 'selected' : ''}`}
             onClick={() => handleDepthChange('standard')}
           >
-            <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>Standard Survey</div>
+            <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>Standard Core Hub</div>
             <div style={{ fontSize: 12, color: 'var(--muted)', lineHeight: 1.45 }}>
-              ~35–50 papers across 6 disciplinary tracks, top open-access full texts + abstracts.
+              ~42 papers across 6 tracks (OpenAlex, NCBI PubMed/PMC, SEP), Executive Hub + Bibliography + Data Analysis.
             </div>
             <div style={{ fontFamily: 'var(--mono)', fontSize: 11.5, marginTop: 8, color: 'var(--accent)' }}>
-              Est. ~60–100s · ~$0.35–$0.75
+              Est. ~40–70s · ~$0.15–$0.35
             </div>
           </button>
 
@@ -102,15 +105,43 @@ export function ResearchModal({
             className={`depth-option ${depth === 'deep' ? 'selected' : ''}`}
             onClick={() => handleDepthChange('deep')}
           >
-            <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>Deep Dossier</div>
+            <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>Deep Core Hub</div>
             <div style={{ fontSize: 12, color: 'var(--muted)', lineHeight: 1.45 }}>
-              ~80–120 papers, extensive Europe PMC full-text XML parsing &amp; deep citation resolution.
+              ~84 papers, expanded open-access PMC full-text XML parsing &amp; deeper cross-discipline citation resolution.
             </div>
             <div style={{ fontFamily: 'var(--mono)', fontSize: 11.5, marginTop: 8, color: 'var(--accent)' }}>
-              Est. ~2–4 min · ~$1.40–$2.60
+              Est. ~2–3 min · ~$0.75–$1.50
             </div>
           </button>
         </div>
+
+        <label
+          style={{
+            display: 'flex',
+            alignItems: 'flex-start',
+            gap: 8,
+            fontSize: 12.5,
+            marginTop: 10,
+            padding: '10px 12px',
+            border: '1px solid var(--border)',
+            borderRadius: 8,
+            background: 'var(--bg)',
+            cursor: 'pointer',
+          }}
+        >
+          <input
+            type="checkbox"
+            checked={includeTiers}
+            onChange={(e) => setIncludeTiers(e.target.checked)}
+            style={{ marginTop: 2 }}
+          />
+          <span>
+            <strong>Also generate all 3 reading-level pages now</strong>{' '}
+            <span style={{ color: 'var(--muted)' }}>
+              (Novice, Intermediate, Expert — unchecked by default so you only generate the tiers you need)
+            </span>
+          </span>
+        </label>
 
         <div style={{ display: 'grid', gridTemplateColumns: hasExistingRun ? '1fr 1fr' : '1fr', gap: 12, marginTop: 12 }}>
           <label style={{ display: 'flex', flexDirection: 'column', gap: 5, fontSize: 12.5 }}>
@@ -164,7 +195,7 @@ export function ResearchModal({
             onClick={handleSubmit}
           >
             <Sparkles size={15} />
-            {submitting ? 'Launching…' : 'Launch Autonomous Research'}
+            {submitting ? 'Launching…' : 'Launch Core Research'}
           </button>
         </div>
       </div>

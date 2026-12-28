@@ -39,13 +39,26 @@ def make_edge_id(source_id: str, target_id: str, rel_type: str) -> str:
     return f"{a}__{rel_type.lower()}__{b}"
 
 
-def seed_atlas_if_empty(db: AtlasDB, force: bool = False, include_bundled: bool | None = None) -> dict[str, int]:
-    """Populate the database with Agent 1's prevalence-ranked baseline catalog and comorbidity network."""
+def seed_atlas_if_empty(
+    db: AtlasDB,
+    force: bool = False,
+    include_bundled: bool | None = None,
+    sync_disk: bool | None = None,
+) -> dict[str, int]:
+    """Populate the database with Agent 1's prevalence-ranked baseline catalog and sync disk dossiers."""
     import os
+    from backend.storage.dossier_store import DossierStore
 
+    should_sync = (not bool(os.environ.get("PYTEST_CURRENT_TEST"))) if sync_disk is None else sync_disk
     existing_count = db.count_diagnoses()
     if existing_count > 0 and not force:
-        return {"diagnoses": existing_count, "edges": len(db.list_edges()), "seeded": 0}
+        disk_synced = db.sync_dossiers_from_disk(DossierStore()) if should_sync else 0
+        return {
+            "diagnoses": existing_count,
+            "edges": len(db.list_edges()),
+            "disk_synced": disk_synced,
+            "seeded": 0,
+        }
 
     nodes: list[DiagnosisNode] = []
     valid_ids: set[str] = set()
@@ -94,10 +107,17 @@ def seed_atlas_if_empty(db: AtlasDB, force: bool = False, include_bundled: bool 
 
     db.upsert_edges_bulk(edges)
     db.recompute_prevalence_ranks()
+    disk_synced = db.sync_dossiers_from_disk(DossierStore()) if should_sync else 0
     should_bundle = (not bool(os.environ.get("PYTEST_CURRENT_TEST"))) if include_bundled is None else include_bundled
-    bundled = load_bundled_dossiers(db) if should_bundle else 0
+    bundled = load_bundled_dossiers(db) if (should_bundle and disk_synced == 0) else 0
     db.recompute_graph_metrics()
-    return {"diagnoses": len(nodes), "edges": len(edges), "bundled_dossiers": bundled, "seeded": 1}
+    return {
+        "diagnoses": len(nodes),
+        "edges": len(edges),
+        "disk_synced": disk_synced,
+        "bundled_dossiers": bundled,
+        "seeded": 1,
+    }
 
 
 def load_bundled_dossiers(db: AtlasDB) -> int:

@@ -1,0 +1,151 @@
+{
+  "diagnosis_id": "complex_ptsd",
+  "run_id": "run_df45364a375a",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Treats cPTSD as a valid ICD-11 diagnostic category requiring precise nosological differentiation from PTSD, BPD, and DID; emphasizes clinical utility and prevalence estimation.",
+      "primary_methods": "Diagnostic field trials, narrative and systematic reviews, ICD-11 field studies, cohort studies",
+      "blind_spots": "High self-citation rate (0.571) risks circularity; limited engagement with structural/social determinants or patient perspectives; BPD boundary disputes remain unresolved.",
+      "key_citations": [
+        "P-617D9A7253",
+        "P-566B6CE7B3",
+        "P-15365A603D",
+        "P-FFA1269897"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Validates the ICD-11 construct psychometrically and develops phase-based, trauma-focused interventions; most prolific contributor driving citation bridges to psychiatry.",
+      "primary_methods": "Confirmatory factor analysis, meta-analytic CFA, systematic reviews with meta-analysis, path analysis, intervention RCTs",
+      "blind_spots": "Intervention trials rarely enroll pure ICD-11 cPTSD samples; measurement models show persistent subscale reliability problems; WEIRD sampling limits generalizability.",
+      "key_citations": [
+        "P-D7B3A9ACDB",
+        "P-603CC07D61",
+        "P-25B1628AE9",
+        "P-E80C17C937",
+        "P-8FD6270C32"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Seeks biological substrates differentiating cPTSD from PTSD and BPD; emphasizes neural circuitry of emotion dysregulation and self-referential processing.",
+      "primary_methods": "Task-based and resting-state fMRI, mega-analysis, structural neuroimaging, candidate-gene association studies",
+      "blind_spots": "Small samples (n=58–194); cross-sectional designs preclude causal inference; neural signatures have so far failed to distinguish dysregulated from healthy groups at the individual level.",
+      "key_citations": [
+        "P-6432F499FE",
+        "P-AB6E415C30",
+        "P-C6A7585573",
+        "P-BE69C23838",
+        "P-ABC792ED24"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Absent from the corpus; would foreground how structural violence, poverty, racism, and displacement constitute the social matrix of complex trauma exposure.",
+      "primary_methods": "Ethnography, structural analysis, intersectional frameworks",
+      "blind_spots": "Complete absence means intergenerational transmission, community-level risk, and stigma as social processes are untheorized in this literature.",
+      "key_citations": []
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Questions whether folk-psychological categories in diagnostic criteria reliably track hidden causal structures; raises concerns about evaluative assumptions embedded in disorder concepts.",
+      "primary_methods": "Conceptual analysis, meta-theoretical review",
+      "blind_spots": "Single paper in corpus; philosophical critique is not integrated into empirical research programmes, limiting real-world impact on diagnostic revision.",
+      "key_citations": [
+        "P-9ACA0F51E7"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Absent from the core corpus; would contribute population-level prevalence estimates, dose-response relationships between trauma exposure and disorder, and health-system burden data.",
+      "primary_methods": "Population surveys, registry linkage, risk-factor modelling",
+      "blind_spots": "Absence means burden-of-disease figures and prevention pathways are underdeveloped; one meta-analysis estimated 6.2% global prevalence but lacked epidemiological depth.",
+      "key_citations": [
+        "P-15365A603D"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Critically interrogates diagnostic labelling harms, stigma, and service barriers while advocating for patient participation in research as itself therapeutic.",
+      "primary_methods": "Qualitative interviews, participatory research, pilot surveys",
+      "blind_spots": "Severely underrepresented (1 discipline-coded paper); service-user voices are largely absent, undermining co-production of knowledge and patient-centred validity criteria.",
+      "key_citations": [
+        "P-75F6D118F5",
+        "P-CDFC55A904",
+        "P-667148AD51"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "ICD-11 cPTSD as a valid distinct diagnosis (two-factor model)",
+      "tier": "mainstream_consensus",
+      "core_claim": "cPTSD is a nosologically distinct stress-related disorder comprising core PTSD symptoms plus disturbances in self-organisation, with replicable factor structure and treatment-responsive outcomes.",
+      "evidence_status": "Strong: meta-analytic CFA across 43,066 participants, cross-national network replication, multiple systematic review and meta-analyses of treatment efficacy.",
+      "mainstream_response": "Dominant framework endorsed by ICD-11; generates most empirical activity and clinical guidelines.",
+      "citations": [
+        "P-D7B3A9ACDB",
+        "P-011257B28E",
+        "P-603CC07D61",
+        "P-617D9A7253",
+        "P-8FD6270C32"
+      ]
+    },
+    {
+      "theory_name": "cPTSD–BPD boundary: distinguishable but overlapping constructs",
+      "tier": "active_debate",
+      "core_claim": "cPTSD and BPD are conceptually distinct (trauma requirement, stable vs. fluctuating self-concept, different heritability) but share sufficient symptom overlap to create chronic diagnostic confusion in clinical practice.",
+      "evidence_status": "Moderate: latent class analyses show separability; ICD-11 operational guidance assigns precedence to cPTSD; phenomenological markers are inconsistently operationalised across studies.",
+      "mainstream_response": "Acknowledged as unsettled; ICD-11 provides provisional guidance but clinicians report ongoing difficulty; calls for longitudinal and experimental paradigm research.",
+      "citations": [
+        "P-F1728DBEDF",
+        "P-FFA1269897",
+        "P-455ACA7813",
+        "P-DED0A08CCB",
+        "P-C98810D32C"
+      ]
+    },
+    {
+      "theory_name": "Seven-factor model (separating affective hyperactivation from hypoactivation)",
+      "tier": "active_debate",
+      "core_claim": "The standard ICD-11 six-factor structure conflates distinct affective dysregulation subtypes; a seven-factor correlated model provides superior fit and better captures construct validity.",
+      "evidence_status": "Supported by the largest meta-analytic CFA to date (n=43,066) but requires replication in clinician-administered assessments and longitudinal designs.",
+      "mainstream_response": "Taken seriously as a measurement refinement; implications for DSM/ICD revision and RDoC mapping under active discussion.",
+      "citations": [
+        "P-D7B3A9ACDB",
+        "P-CB2F7B9678"
+      ]
+    },
+    {
+      "theory_name": "MDMA-assisted psychotherapy as a root-cause cure for cPTSD",
+      "tier": "heterodox_minority",
+      "core_claim": "MDMA's serotonergic and empathogenic properties create a unique therapeutic window that allows traumatic memories to be reprocessed at their neurobiological root, potentially curing cPTSD rather than merely managing symptoms.",
+      "evidence_status": "Theoretically coherent and supported by early-phase trials in PTSD; no completed phase-III trials specifically in ICD-11 cPTSD samples; claim of 'cure' outpaces evidence.",
+      "mainstream_response": "Cautious interest; regulatory phase-III data are awaited; 'cure' language is explicitly rejected by mainstream psychiatry given current evidence base.",
+      "citations": [
+        "P-F94D71D5E0"
+      ]
+    },
+    {
+      "theory_name": "cPTSD as a shame disorder amenable to social-ecological prevention",
+      "tier": "heterodox_minority",
+      "core_claim": "Shame and humiliation—not trauma exposure per se—are the central organising mechanisms of cPTSD, warranting a reframe that enables primary prevention through dignity-promotion across relational, community, and macrolevel contexts.",
+      "evidence_status": "Conceptually coherent and supported by shame-related symptom literature; no randomised prevention trials testing the full model; remains a theoretical proposal.",
+      "mainstream_response": "Shame recognised as clinically relevant within mainstream frameworks but not adopted as the primary aetiological mechanism; prevention framing seen as complementary rather than replacing symptom-based models.",
+      "citations": [
+        "P-0EA7231C87"
+      ]
+    },
+    {
+      "theory_name": "Application of cPTSD diagnostic criteria to non-human animals",
+      "tier": "fringe_or_discredited",
+      "core_claim": "Working donkeys and mules subjected to chronic inescapable aversive conditions exhibit behavioural profiles consistent with ICD-11 cPTSD, justifying application of human psychiatric diagnostic criteria to these animals.",
+      "evidence_status": "Observational and analogical only; no validated inter-rater diagnostic instrument for equid cPTSD; anthropomorphic extrapolation not endorsed by any psychiatric or veterinary diagnostic body.",
+      "mainstream_response": "Not endorsed; learned helplessness analogy has heuristic value for welfare science but does not constitute diagnostic validity for a human nosological category.",
+      "citations": [
+        "P-667148AD51"
+      ]
+    }
+  ]
+}

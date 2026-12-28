@@ -1,12 +1,13 @@
 import { useState } from 'react';
-import type { AnalysisArtifact, ComorbidityEdge, DiagnosisNode } from '../../types';
-import { DISCIPLINE_META, formatStudyDesign } from '../../utils/format';
+import type { AnalysisArtifact, ComorbidityEdge, DiagnosisNode, EpistemicTier } from '../../types';
+import { DISCIPLINE_META, EPISTEMIC_TIER_META, formatStudyDesign } from '../../utils/format';
 
 interface AnalysisChartsProps {
   analysis: AnalysisArtifact;
   edges: ComorbidityEdge[];
   diagnosisLookup: Map<string, DiagnosisNode>;
   currentId: string;
+  preliminary?: boolean;
 }
 
 export function AnalysisCharts({
@@ -14,6 +15,7 @@ export function AnalysisCharts({
   edges,
   diagnosisLookup,
   currentId,
+  preliminary = false,
 }: AnalysisChartsProps) {
   const [hoveredCell, setHoveredCell] = useState<{
     src: string;
@@ -28,6 +30,9 @@ export function AnalysisCharts({
   const maxEvidence = Math.max(1, ...evidenceEntries.map(([, c]) => c));
   const regionEntries = Object.entries(analysis.weird_analysis.by_region || {});
   const maxRegion = Math.max(1, ...regionEntries.map(([, c]) => c));
+  const eraEntries = Object.entries(analysis.bps_by_era || {});
+  const epistemicEntries = Object.entries(analysis.epistemic_distribution || {}).filter(([, c]) => c > 0);
+  const maxEpistemic = Math.max(1, ...epistemicEntries.map(([, c]) => c));
 
   const comorbEdges = edges
     .filter((e) => e.relationship_type === 'COMORBID_WITH' || e.odds_ratio != null || e.co_occurrence_pct != null)
@@ -35,7 +40,16 @@ export function AnalysisCharts({
 
   return (
     <div className="charts-grid">
-      {/* 1. Interdisciplinary Citation Matrix (Full Span Signature Visualization) */}
+      {preliminary && (
+        <div className="alert-banner warn full-span" style={{ margin: 0 }}>
+          <strong>Preliminary Bibliometric Analysis (Wave 0):</strong> Computed directly from OpenAlex, NCBI PubMed/PMC,
+          and Stanford Encyclopedia of Philosophy metadata ({analysis.corpus_stats.total_papers} cataloged papers).
+          Biopsychosocial weights, epistemic tier classifications, and full narrative synthesis become available once
+          deep paper extraction and Executive Hub synthesis run for this condition.
+        </div>
+      )}
+
+      {/* 1. Interdisciplinary Citation Matrix */}
       <section className="chart-panel full-span">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 16, flexWrap: 'wrap' }}>
           <div>
@@ -160,7 +174,7 @@ export function AnalysisCharts({
       <section className="chart-panel">
         <h3 className="chart-title">Historical Research Volume by Decade</h3>
         <p className="chart-subtitle">
-          Global OpenAlex scholarly publication output across decades, illustrating paradigm expansion over time.
+          Global OpenAlex &amp; PubMed indexed publication output across decades, illustrating paradigm expansion over time.
         </p>
         <div style={{ display: 'flex', alignItems: 'flex-end', gap: 10, height: 190, paddingTop: 16 }}>
           {analysis.publication_timeline.map((pt) => {
@@ -199,7 +213,7 @@ export function AnalysisCharts({
         </div>
       </section>
 
-      {/* 3. Biopsychosocial Divergence by Discipline & Era */}
+      {/* 3. Biopsychosocial Divergence by Discipline */}
       <section className="chart-panel">
         <h3 className="chart-title">Biopsychosocial Framing by Discipline</h3>
         <p className="chart-subtitle">
@@ -210,26 +224,92 @@ export function AnalysisCharts({
           <span><span className="legend-dot" style={{ background: 'var(--psycho)', marginRight: 5 }} />Psychological</span>
           <span><span className="legend-dot" style={{ background: 'var(--social)', marginRight: 5 }} />Social / Structural</span>
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          {Object.entries(analysis.bps_by_discipline).map(([disc, bps]) => (
-            <div key={disc}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, marginBottom: 4 }}>
-                <span style={{ fontWeight: 500 }}>{DISCIPLINE_META[disc]?.label || disc}</span>
-                <span style={{ fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--muted)' }}>
-                  {Math.round(bps.bio * 100)}% / {Math.round(bps.psycho * 100)}% / {Math.round(bps.social * 100)}%
-                </span>
+        {Object.keys(analysis.bps_by_discipline).length > 0 ? (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            {Object.entries(analysis.bps_by_discipline).map(([disc, bps]) => (
+              <div key={disc}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, marginBottom: 4 }}>
+                  <span style={{ fontWeight: 500 }}>{DISCIPLINE_META[disc]?.label || disc}</span>
+                  <span style={{ fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--muted)' }}>
+                    {Math.round(bps.bio * 100)}% / {Math.round(bps.psycho * 100)}% / {Math.round(bps.social * 100)}%
+                  </span>
+                </div>
+                <div className="meter-track" style={{ height: 10 }}>
+                  <div style={{ width: `${bps.bio * 100}%`, background: 'var(--bio)' }} />
+                  <div style={{ width: `${bps.psycho * 100}%`, background: 'var(--psycho)' }} />
+                  <div style={{ width: `${bps.social * 100}%`, background: 'var(--social)' }} />
+                </div>
               </div>
-              <div className="meter-track" style={{ height: 10 }}>
-                <div style={{ width: `${bps.bio * 100}%`, background: 'var(--bio)' }} />
-                <div style={{ width: `${bps.psycho * 100}%`, background: 'var(--psycho)' }} />
-                <div style={{ width: `${bps.social * 100}%`, background: 'var(--social)' }} />
-              </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        ) : (
+          <p style={{ fontSize: 12.5, color: 'var(--muted)', margin: 0 }}>
+            Disciplinary BPS weighting is computed once Agent 3 paper extractions complete.
+          </p>
+        )}
       </section>
 
-      {/* 4. Evidence Design Pyramid */}
+      {/* 4. Historical Biopsychosocial Framing Shift by Era (NEW Phase 2 Chart) */}
+      {eraEntries.length > 0 && (
+        <section className="chart-panel">
+          <h3 className="chart-title">Historical Framing Shift by Era</h3>
+          <p className="chart-subtitle">
+            Evolution of biological, psychological, and social emphasis across publication eras in the corpus.
+          </p>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            {eraEntries.map(([era, bps]) => (
+              <div key={era}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, marginBottom: 4 }}>
+                  <span style={{ fontWeight: 600 }}>{era}</span>
+                  <span style={{ fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--muted)' }}>
+                    Bio {Math.round(bps.bio * 100)}% · Psy {Math.round(bps.psycho * 100)}% · Soc {Math.round(bps.social * 100)}%
+                  </span>
+                </div>
+                <div className="meter-track" style={{ height: 10 }}>
+                  <div style={{ width: `${bps.bio * 100}%`, background: 'var(--bio)' }} />
+                  <div style={{ width: `${bps.psycho * 100}%`, background: 'var(--psycho)' }} />
+                  <div style={{ width: `${bps.social * 100}%`, background: 'var(--social)' }} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 5. Epistemic Consensus vs. Heterodox/Fringe Distribution (NEW Phase 2 Chart) */}
+      {epistemicEntries.length > 0 && (
+        <section className="chart-panel">
+          <h3 className="chart-title">Epistemic Spectrum of Cataloged Literature</h3>
+          <p className="chart-subtitle">
+            Classification of extracted papers across mainstream consensus, active debate, heterodox minority, and fringe/historical work.
+          </p>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            {epistemicEntries.map(([tierKey, count]) => {
+              const meta = EPISTEMIC_TIER_META[tierKey as EpistemicTier];
+              return (
+                <div key={tierKey} style={{ display: 'grid', gridTemplateColumns: '185px 1fr 34px', alignItems: 'center', gap: 10 }}>
+                  <span style={{ fontSize: 12, fontWeight: 500, color: meta?.color || 'var(--ink-secondary)' }}>
+                    {meta?.label || formatStudyDesign(tierKey)}
+                  </span>
+                  <div className="meter-track" style={{ height: 9 }}>
+                    <div
+                      style={{
+                        width: `${(count / maxEpistemic) * 100}%`,
+                        background: meta?.color || 'var(--accent)',
+                      }}
+                    />
+                  </div>
+                  <span style={{ fontFamily: 'var(--mono)', fontSize: 11.5, textAlign: 'right', color: 'var(--muted)' }}>
+                    {count}
+                  </span>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* 6. Evidence Design Pyramid */}
       <section className="chart-panel">
         <h3 className="chart-title">Evidence Quality &amp; Study Design Mix</h3>
         <p className="chart-subtitle">
@@ -256,7 +336,7 @@ export function AnalysisCharts({
         </div>
       </section>
 
-      {/* 5. WEIRD Research Bias & Geographic Coverage */}
+      {/* 7. WEIRD Research Bias & Geographic Coverage */}
       <section className="chart-panel">
         <h3 className="chart-title">WEIRD Geographic Research Bias</h3>
         <p className="chart-subtitle">
@@ -288,7 +368,7 @@ export function AnalysisCharts({
         </div>
       </section>
 
-      {/* 6. Comorbidity Likelihood Bar Chart */}
+      {/* 8. Comorbidity Likelihood Bar Chart */}
       <section className="chart-panel full-span">
         <h3 className="chart-title">Linked Comorbidity &amp; Overlap Profile</h3>
         <p className="chart-subtitle">

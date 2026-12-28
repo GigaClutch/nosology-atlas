@@ -1,0 +1,732 @@
+{
+  "diagnosis_id": "complex_ptsd",
+  "run_id": "run_df45364a375a",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "complex_ptsd",
+    "run_id": "run_df45364a375a",
+    "corpus_stats": {
+      "total_papers": 43,
+      "extracted_papers": 43,
+      "full_text_count": 14,
+      "abstract_only_count": 29,
+      "full_text_pct": 32.6,
+      "total_citations": 250,
+      "median_citations": 0,
+      "median_sample_size": 193,
+      "empirical_with_sample_n": 21,
+      "year_min": 2008,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "2000s",
+        "total": 12,
+        "by_discipline": {
+          "clinical_psychology": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 34,
+        "by_discipline": {
+          "neuroscience_genetics": 2,
+          "psychiatry": 4,
+          "clinical_psychology": 3,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 276,
+        "by_discipline": {
+          "psychiatry": 12,
+          "clinical_psychology": 14,
+          "neuroscience_genetics": 5,
+          "lived_experience_critical": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 16,
+      "clinical_psychology": 18,
+      "neuroscience_genetics": 7,
+      "sociology_anthropology": 0,
+      "philosophy_of_psychiatry": 1,
+      "epidemiology_public_health": 0,
+      "lived_experience_critical": 1
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.571,
+          0.25,
+          0.125,
+          0.0,
+          0.018,
+          0.018,
+          0.018
+        ],
+        [
+          0.633,
+          0.253,
+          0.0,
+          0.013,
+          0.0,
+          0.101,
+          0.0
+        ],
+        [
+          0.5,
+          0.283,
+          0.196,
+          0.0,
+          0.0,
+          0.022,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.733,
+          0.2,
+          0.067,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          32,
+          14,
+          7,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          50,
+          20,
+          0,
+          1,
+          0,
+          8,
+          0
+        ],
+        [
+          23,
+          13,
+          9,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.571,
+        "clinical_psychology": 0.253,
+        "neuroscience_genetics": 0.196,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 68.9,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.633,
+          "count": 50
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.5,
+          "count": 23
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.25,
+          "count": 14
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.283,
+          "count": 13
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.733,
+          "count": 11
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.101,
+          "count": 8
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "neuroscience_genetics",
+          "citation_share": 0.125,
+          "count": 7
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.2,
+          "count": 3
+        }
+      ],
+      "resolved_reference_edges": 196,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.276,
+      "psycho": 0.52,
+      "social": 0.204
+    },
+    "bps_by_discipline": {
+      "psychiatry": {
+        "bio": 0.212,
+        "psycho": 0.541,
+        "social": 0.247
+      },
+      "clinical_psychology": {
+        "bio": 0.175,
+        "psycho": 0.622,
+        "social": 0.203
+      },
+      "neuroscience_genetics": {
+        "bio": 0.686,
+        "psycho": 0.214,
+        "social": 0.1
+      },
+      "lived_experience_critical": {
+        "bio": 0.25,
+        "psycho": 0.6,
+        "social": 0.15
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.25,
+        "psycho": 0.4,
+        "social": 0.35
+      }
+    },
+    "bps_by_era": {
+      "2000–2014": {
+        "bio": 0.35,
+        "psycho": 0.425,
+        "social": 0.225
+      },
+      "2015–Present": {
+        "bio": 0.272,
+        "psycho": 0.524,
+        "social": 0.204
+      }
+    },
+    "evidence_pyramid": {
+      "review_or_commentary": 17,
+      "meta_analysis": 4,
+      "clinical_guideline": 1,
+      "neuroimaging": 4,
+      "philosophical_conceptual": 3,
+      "epidemiological_cohort": 10,
+      "systematic_review": 2,
+      "qualitative": 2
+    },
+    "weird_analysis": {
+      "weird_pct": 92.5,
+      "non_weird_pct": 7.5,
+      "unknown_geo_count": 3,
+      "known_geo_count": 40,
+      "by_region": {
+        "Western & Northern Europe": 27,
+        "North America": 6,
+        "Oceania": 3,
+        "East & Southeast Asia": 1,
+        "Southern & Eastern Europe": 1,
+        "Latin America": 1,
+        "Middle East & North Africa": 1
+      },
+      "top_countries": [
+        {
+          "country": "GB",
+          "count": 13
+        },
+        {
+          "country": "DE",
+          "count": 6
+        },
+        {
+          "country": "US",
+          "count": 6
+        },
+        {
+          "country": "AU",
+          "count": 3
+        },
+        {
+          "country": "AT",
+          "count": 3
+        },
+        {
+          "country": "CH",
+          "count": 2
+        },
+        {
+          "country": "DK",
+          "count": 1
+        },
+        {
+          "country": "CN",
+          "count": 1
+        },
+        {
+          "country": "IT",
+          "count": 1
+        },
+        {
+          "country": "BR",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "active_debate": 27,
+      "mainstream_consensus": 16
+    },
+    "validity_index": 75.9,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 50.0,
+        "likelihood_score": 0.65,
+        "supporting_paper_count": 11,
+        "supporting_paper_ids": [
+          "P-59A59864FE",
+          "P-617D9A7253",
+          "P-F1728DBEDF",
+          "P-790F8361DD",
+          "P-DED0A08CCB",
+          "P-C29A7F76DE",
+          "P-E1F3BDC83A",
+          "P-E80C17C937"
+        ]
+      },
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 5,
+        "supporting_paper_ids": [
+          "P-59A59864FE",
+          "P-25B1628AE9",
+          "P-617D9A7253",
+          "P-C6A7585573",
+          "P-455ACA7813"
+        ]
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 57.0,
+        "likelihood_score": 0.69,
+        "supporting_paper_count": 9,
+        "supporting_paper_ids": [
+          "P-25B1628AE9",
+          "P-C6A7585573",
+          "P-DED0A08CCB",
+          "P-C98810D32C",
+          "P-667148AD51",
+          "P-F94D71D5E0",
+          "P-CB2F7B9678",
+          "P-8FD6270C32"
+        ]
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.8,
+        "supporting_paper_count": 4,
+        "supporting_paper_ids": [
+          "P-25B1628AE9",
+          "P-DED0A08CCB",
+          "P-C98810D32C",
+          "P-8FD6270C32"
+        ]
+      },
+      {
+        "target_id": "obsessive_compulsive_personality_disorder",
+        "target_name": "Obsessive-Compulsive Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-FFA1269897",
+          "P-D52015E8CE"
+        ]
+      },
+      {
+        "target_id": "bipolar_ii_disorder",
+        "target_name": "Bipolar II Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-6432F499FE",
+          "P-F1728DBEDF",
+          "P-D52015E8CE"
+        ]
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-BE69C23838",
+          "P-790F8361DD"
+        ]
+      },
+      {
+        "target_id": "peripartum_postpartum_depression",
+        "target_name": "Peripartum / Postpartum Depression",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C98810D32C"
+        ]
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-CB2F7B9678",
+          "P-716095059E"
+        ]
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-716095059E"
+        ]
+      },
+      {
+        "target_id": "separation_anxiety_disorder",
+        "target_name": "Separation Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-716095059E"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-28T14:57:39.993187+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "borderline_personality_disorder__comorbid_with__complex_ptsd",
+      "source_id": "complex_ptsd",
+      "target_id": "borderline_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Marked overlap with DID; better-researched with validated treatment options",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-59A59864FE",
+        "P-25B1628AE9",
+        "P-617D9A7253",
+        "P-C6A7585573",
+        "P-455ACA7813"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117435+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__social_anxiety_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.8,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Psychological interventions not effective for anxiety symptoms; phase-based approaches showed benefit for emotional dysregulation",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-25B1628AE9",
+        "P-DED0A08CCB",
+        "P-C98810D32C",
+        "P-8FD6270C32"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117480+00:00"
+    },
+    {
+      "id": "bipolar_ii_disorder__comorbid_with__complex_ptsd",
+      "source_id": "complex_ptsd",
+      "target_id": "bipolar_ii_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Exclusion criterion and reason for withdrawal of 2 CPTSD participants from study",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-6432F499FE",
+        "P-F1728DBEDF",
+        "P-D52015E8CE"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117510+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__major_depressive_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.69,
+      "odds_ratio": null,
+      "co_occurrence_pct": 57.0,
+      "directionality": "bidirectional",
+      "description": "Psychological interventions effective for associated depression symptoms; trauma-focused therapies most effective for depression across populations",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-25B1628AE9",
+        "P-C6A7585573",
+        "P-DED0A08CCB",
+        "P-C98810D32C",
+        "P-667148AD51",
+        "P-F94D71D5E0",
+        "P-CB2F7B9678",
+        "P-8FD6270C32"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117460+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.65,
+      "odds_ratio": null,
+      "co_occurrence_pct": 50.0,
+      "directionality": "bidirectional",
+      "description": "Marked overlap with DID; better-researched with validated treatment options",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-59A59864FE",
+        "P-617D9A7253",
+        "P-F1728DBEDF",
+        "P-790F8361DD",
+        "P-DED0A08CCB",
+        "P-C29A7F76DE",
+        "P-E1F3BDC83A",
+        "P-E80C17C937"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117391+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__obsessive_compulsive_personality_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "obsessive_compulsive_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Formally recognized as co-occurring with C-PTSD in ICD-11; distinction based on presence of trauma history and PTSD symptoms in C-PTSD",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-FFA1269897",
+        "P-D52015E8CE"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117496+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__schizophrenia",
+      "source_id": "complex_ptsd",
+      "target_id": "schizophrenia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "58 participants with cPTSD + psychosis; 50 control participants with psychosis only",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-BE69C23838",
+        "P-790F8361DD"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117524+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__generalized_anxiety_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "generalized_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "PTSD structure more strongly related to GAD; DSO dimension of CPTSD more associated with depression",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-CB2F7B9678",
+        "P-716095059E"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117551+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__peripartum_postpartum_depression",
+      "source_id": "complex_ptsd",
+      "target_id": "peripartum_postpartum_depression",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Paper notes research on postpartum depression and anxiety continues to expand; consideration of comorbid BPD/trauma could further substantiate findings",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-C98810D32C"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117538+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__panic_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "panic_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Associated with DTD but not PTSD in this sample",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-716095059E"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117565+00:00"
+    },
+    {
+      "id": "complex_ptsd__comorbid_with__separation_anxiety_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "separation_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Associated with DTD after controlling for PTSD on multivariate basis",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-716095059E"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117588+00:00"
+    }
+  ]
+}

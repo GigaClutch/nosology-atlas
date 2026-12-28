@@ -1,14 +1,56 @@
 import type {
+  AnalysisPagePayload,
+  AnyPagePayload,
   AtlasPayload,
+  AuditPagePayload,
+  BibliographyPagePayload,
   ComorbidityEdge,
   DiagnosisNode,
-  DossierBundle,
+  DocType,
   HealthPayload,
+  MainPagePayload,
+  ManifestBundle,
+  ReaderLevel,
   ResearchDepth,
   ResearchRun,
+  TierPagePayload,
 } from './types';
 
-export const IS_STATIC_MODE = import.meta.env.VITE_STATIC_MODE === 'true';
+export const IS_STATIC_BUILD = import.meta.env.VITE_STATIC_MODE === 'true';
+
+const BACKEND_URL_KEY = 'nosology-live-backend-url';
+
+export function getLiveBackendUrl(): string {
+  try {
+    return (localStorage.getItem(BACKEND_URL_KEY) || '').trim().replace(/\/+$/, '');
+  } catch {
+    return '';
+  }
+}
+
+export function setLiveBackendUrl(url: string): void {
+  const cleaned = url.trim().replace(/\/+$/, '');
+  try {
+    if (cleaned) {
+      localStorage.setItem(BACKEND_URL_KEY, cleaned);
+    } else {
+      localStorage.removeItem(BACKEND_URL_KEY);
+    }
+  } catch {
+    // ignore storage errors
+  }
+}
+
+/** True when reading static JSON bundles (static build with no custom live backend configured). */
+export function isStaticMode(): boolean {
+  return IS_STATIC_BUILD && !getLiveBackendUrl();
+}
+
+export const IS_STATIC_MODE = IS_STATIC_BUILD;
+
+function apiBase(): string {
+  return IS_STATIC_BUILD ? getLiveBackendUrl() : '';
+}
 
 let cachedStaticAtlas: AtlasPayload | null = null;
 
@@ -28,7 +70,7 @@ async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
 }
 
 export async function fetchHealth(): Promise<HealthPayload> {
-  if (IS_STATIC_MODE) {
+  if (isStaticMode()) {
     const atlas = await fetchAtlas();
     return {
       status: 'ok',
@@ -40,29 +82,118 @@ export async function fetchHealth(): Promise<HealthPayload> {
       counts: {
         diagnoses: atlas.diagnoses.length,
         researched: atlas.meta.researched_count,
+        preliminary: atlas.meta.preliminary_count ?? 0,
         edges: atlas.edges.length,
       },
     };
   }
-  return fetchJson<HealthPayload>('/api/health');
+  return fetchJson<HealthPayload>(`${apiBase()}/api/health`);
 }
 
 export async function fetchAtlas(): Promise<AtlasPayload> {
-  if (IS_STATIC_MODE) {
+  if (isStaticMode()) {
     if (!cachedStaticAtlas) {
       cachedStaticAtlas = await fetchJson<AtlasPayload>('./static-data/atlas.json');
     }
     return cachedStaticAtlas;
   }
-  return fetchJson<AtlasPayload>('/api/atlas');
+  return fetchJson<AtlasPayload>(`${apiBase()}/api/atlas`);
 }
 
-export async function fetchDossier(diagnosisId: string, runId?: string): Promise<DossierBundle> {
-  if (IS_STATIC_MODE) {
-    return fetchJson<DossierBundle>(`./static-data/dossiers/${encodeURIComponent(diagnosisId)}.json`);
+export async function fetchDiagnosisManifest(diagnosisId: string): Promise<ManifestBundle> {
+  if (isStaticMode()) {
+    return fetchJson<ManifestBundle>(
+      `./static-data/dossiers/${encodeURIComponent(diagnosisId)}/manifest.json`
+    );
   }
-  const q = runId ? `?run_id=${encodeURIComponent(runId)}` : '';
-  return fetchJson<DossierBundle>(`/api/diagnoses/${encodeURIComponent(diagnosisId)}${q}`);
+  return fetchJson<ManifestBundle>(
+    `${apiBase()}/api/diagnoses/${encodeURIComponent(diagnosisId)}/manifest`
+  );
+}
+
+export async function fetchDiagnosisPage(
+  diagnosisId: string,
+  pageType: DocType
+): Promise<AnyPagePayload> {
+  if (!isStaticMode()) {
+    return fetchJson<AnyPagePayload>(
+      `${apiBase()}/api/diagnoses/${encodeURIComponent(diagnosisId)}/pages/${encodeURIComponent(pageType)}`
+    );
+  }
+
+  // Static mode: fetch per-page JSON; gracefully synthesize empty payload when an ungenerated page returns 404
+  const slug = encodeURIComponent(diagnosisId);
+  const res = await fetch(`./static-data/dossiers/${slug}/${encodeURIComponent(pageType)}.json`);
+  if (res.ok) {
+    return (await res.json()) as AnyPagePayload;
+  }
+
+  // Fallback to manifest.json so ungenerated tiers / bibliographies / analyses render clean empty states
+  const mf = await fetchDiagnosisManifest(diagnosisId);
+  if (pageType === 'main') {
+    const empty: MainPagePayload = {
+      page_type: 'main',
+      diagnosis: mf.diagnosis,
+      manifest: mf.manifest,
+      status: 'not_generated',
+      hub: null,
+      raw_md: '',
+      edges: mf.edges,
+      citations_index: {},
+      audit_base: null,
+      runs: mf.runs,
+    };
+    return empty;
+  }
+  if (pageType === 'bibliography') {
+    const empty: BibliographyPagePayload = {
+      page_type: 'bibliography',
+      diagnosis: mf.diagnosis,
+      manifest: mf.manifest,
+      status: 'not_generated',
+      papers: [],
+      extractions: [],
+      raw_md: '',
+      citations_index: {},
+    };
+    return empty;
+  }
+  if (pageType === 'analysis') {
+    const empty: AnalysisPagePayload = {
+      page_type: 'analysis',
+      diagnosis: mf.diagnosis,
+      manifest: mf.manifest,
+      status: 'not_generated',
+      preliminary: false,
+      analysis: null,
+      edges: mf.edges,
+      raw_md: '',
+    };
+    return empty;
+  }
+  if (pageType === 'audit') {
+    const empty: AuditPagePayload = {
+      page_type: 'audit',
+      diagnosis: mf.diagnosis,
+      manifest: mf.manifest,
+      status: 'not_generated',
+      scoped_audit: null,
+      runs: mf.runs,
+    };
+    return empty;
+  }
+  const emptyTier: TierPagePayload = {
+    page_type: pageType,
+    tier: pageType,
+    diagnosis: mf.diagnosis,
+    manifest: mf.manifest,
+    status: 'not_generated',
+    report: null,
+    raw_md: '',
+    citations_index: {},
+    audit: null,
+  };
+  return emptyTier;
 }
 
 export async function fetchShortestPath(
@@ -70,11 +201,11 @@ export async function fetchShortestPath(
   targetId: string,
   edgesFallback?: ComorbidityEdge[]
 ): Promise<{ found: boolean; nodes: string[]; edges: ComorbidityEdge[] }> {
-  if (IS_STATIC_MODE && edgesFallback) {
+  if (isStaticMode() && edgesFallback) {
     return clientSideShortestPath(sourceId, targetId, edgesFallback);
   }
   return fetchJson(
-    `/api/path?source=${encodeURIComponent(sourceId)}&target=${encodeURIComponent(targetId)}`
+    `${apiBase()}/api/path?source=${encodeURIComponent(sourceId)}&target=${encodeURIComponent(targetId)}`
   );
 }
 
@@ -125,10 +256,11 @@ export async function startResearchRun(
     depth: ResearchDepth;
     max_cost_usd?: number;
     start_from_stage?: 'discovery' | 'extraction' | 'analysis' | 'synthesis' | 'audit';
+    include_tiers?: boolean;
   }
 ): Promise<ResearchRun> {
   const data = await fetchJson<{ run: ResearchRun }>(
-    `/api/diagnoses/${encodeURIComponent(diagnosisId)}/research`,
+    `${apiBase()}/api/diagnoses/${encodeURIComponent(diagnosisId)}/research`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -138,11 +270,27 @@ export async function startResearchRun(
   return data.run;
 }
 
+export async function startTierGeneration(
+  diagnosisId: string,
+  tier: ReaderLevel,
+  maxCostUsd?: number
+): Promise<ResearchRun> {
+  const data = await fetchJson<{ run: ResearchRun }>(
+    `${apiBase()}/api/diagnoses/${encodeURIComponent(diagnosisId)}/tiers/${encodeURIComponent(tier)}`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(maxCostUsd ? { max_cost_usd: maxCostUsd } : {}),
+    }
+  );
+  return data.run;
+}
+
 export async function addDiagnosisViaAgent(
   name: string,
   notes: string
 ): Promise<{ diagnosis: DiagnosisNode; edges_added: ComorbidityEdge[]; cost_usd: number }> {
-  return fetchJson('/api/diagnoses', {
+  return fetchJson(`${apiBase()}/api/diagnoses`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ name, notes }),
@@ -154,7 +302,7 @@ export function subscribeRunStream(
   onEvent: (ev: Record<string, unknown>) => void,
   onError?: () => void
 ): () => void {
-  const es = new EventSource(`/api/runs/${encodeURIComponent(runId)}/stream`);
+  const es = new EventSource(`${apiBase()}/api/runs/${encodeURIComponent(runId)}/stream`);
   es.onmessage = (evt) => {
     try {
       const parsed = JSON.parse(evt.data);

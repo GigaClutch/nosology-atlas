@@ -1,0 +1,505 @@
+{
+  "diagnosis_id": "major_depressive_disorder",
+  "base": {
+    "diagnosis_id": "major_depressive_disorder",
+    "run_id": "run_b938a6628189",
+    "overall_score": 88.0,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 447,
+      "citations_valid": 447,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 88,
+      "quotes_verified": 88,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 6,
+      "missing_disciplines": [
+        "sociology_anthropology"
+      ],
+      "full_text_ratio": 0.273
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "U.S. survey data report 12-month prevalence of 10.4% and lifetime prevalence of 20.6% in US adults",
+          "cited_paper_id": "P-84C0C0F75C",
+          "verdict": "supported",
+          "note": "Paper digest explicitly states '12-month prevalence of DSM-5 MDD is 10.4% and lifetime prevalence is 20.6% in US adults', matching the report claim precisely."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "An earlier multinational review reported 12-month prevalence of 6.6% and lifetime prevalence of 16.2%",
+          "cited_paper_id": "P-2C0EDE89AE",
+          "verdict": "supported",
+          "note": "Paper digest states 'Major depressive disorder has 12-month prevalence of 6.6% and lifetime prevalence of 16.2%', directly matching the report claim."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "Cross-disorder GWAS finds pleiotropic loci (3p21, 10q24, CACNA1C, CACNB2) shared across five psychiatric diagnoses",
+          "cited_paper_id": "P-F2E91789C7",
+          "verdict": "supported",
+          "note": "Paper digest confirms 'Four loci surpassed genome-wide significance (p<5×10^-8) with cross-disorder effects: chromosomes 3p21, 10q24, and calcium channel genes CACNA1C and CACNB2' across multiple psychiatric disorders."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "All 21 antidepressants outperform placebo (ORs 1.37–2.13) in a 116,477-participant network meta-analysis",
+          "cited_paper_id": "P-91BDBA4A25",
+          "verdict": "partially_supported",
+          "note": "The digest confirms ORs range from 2.13 (amitriptyline) to 1.37 (reboxetine) and that all 21 antidepressants were more effective than placebo, but the sample size of 116,477 participants is not stated in the provided digest excerpt. The ORs are correct but the participant count cannot be verified from the available digest."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "Gut-brain axis: probiotic SMD = −1.62 based on 16 studies (~1,003 participants) showing significant microbiota differences",
+          "cited_paper_id": "P-D47A2A8459",
+          "verdict": "partially_supported",
+          "note": "The digest confirms significant reductions in specific taxa (Prevotellaceae, Coprococcus, Faecalibacterium) and improvement in depressive symptoms, but neither the probiotic SMD of -1.62 nor the specific study count of 16 or participant count of ~1,003 appear in the provided digest excerpt. The claim about taxa changes is supported but the specific probiotic effect size metric cannot be verified."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "Psilocybin meta-analysis of 9 studies (n=596) yields SMD = −0.78",
+          "cited_paper_id": "P-4F16397136",
+          "verdict": "supported",
+          "note": "Paper digest explicitly states 'Meta-analysis of 9 studies (n=596) yielded a large effect size in favour of psilocybin for depression (SMD = -0.78; p<0.001)', exactly matching the report claim."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "BD-II is frequently misdiagnosed as MDD and treated with antidepressant monotherapy, which may worsen its prognosis",
+          "cited_paper_id": "P-756A62BB8F",
+          "verdict": "supported",
+          "note": "Paper digest states 'BD-II is often misdiagnosed as major depressive disorder and treated with antidepressant monotherapy, which may worsen its prognosis', directly matching the claim."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "MDD features 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants with SNP-based heritability approximately 11.3%",
+          "cited_paper_id": "P-67D6EF126E",
+          "verdict": "supported",
+          "note": "Paper digest explicitly states 'MDD features highly polygenic inheritance with 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants; SNP-based heritability approximately 11.3%', fully matching the report's claim."
+        }
+      ],
+      "disciplinary_balance_score": 62.0,
+      "disciplinary_balance_note": "The report acknowledges its own BPS imbalance (bio=0.446, psycho=0.345, social=0.209) and flags the WEIRD bias (82.9%), but this self-awareness does not fully compensate for structural gaps. Sociology and anthropology are explicitly absent from disciplinary coverage. Cross-cultural variation in depression phenomenology, stigma, and help-seeking receives only superficial treatment despite cross-national prevalence ranging 2–21%. Lived-experience perspectives appear in the corpus (P-B1761149EB, P-5077E27295) but are underweighted in the synthesis relative to their epistemic importance. The report's philosophical coverage is better than typical psychiatry reports, but the near-absence of structural/social determinants analysis (poverty, racism, housing, work conditions) beyond brief mentions is a persistent gap. Feminist and disability studies critiques of the MDD construct are entirely absent.",
+      "fringe_fairness_score": 74.0,
+      "fringe_fairness_note": "The report cleanly distinguishes mainstream, active-debate, and fringe tiers. The 'strict monoamine deficiency hypothesis' is correctly classified as fringe/discredited with appropriate hedging. Psilocybin and gut-brain axis are appropriately placed in active-debate territory with honest acknowledgment of open-label design limitations. However, two fairness concerns arise: (1) the probiotic SMD of −1.62 for gut microbiota is a strikingly large effect size that, if unverified from the digest, could inadvertently overstate the case for this heterodox hypothesis; (2) the report does not engage with antipsychiatry and critical psychiatry critiques (e.g., that MDD is partly a social construct medicalized for commercial reasons) even as a named fringe/heterodox position, leaving that intellectual territory uncharted rather than fairly evaluated. Lifestyle interventions are classified appropriately. No clear strawmanning detected, but the asymmetric depth of treatment (mainstream positions receive more analytical nuance than heterodox ones) creates mild implicit bias toward consensus views.",
+      "tier_consistency_score": 78.0,
+      "tier_consistency_note": "In most modules the Novice tier preserves core uncertainties reasonably well—e.g., the novice text for validity_state_of_research correctly notes the diagnosis is purely symptom-based and the validity index is a computational construct. However, several certainty drifts were identified: (1) The novice excerpt for mainstream_vs_fringe presents the monoamine hypothesis as 'mostly found to be oversimplifications' without preserving the expert caveat that monoamine-targeting drugs are still clinically effective for many patients, risking misinterpretation that antidepressants do not work. (2) The novice text for biopsychosocial_balance implies roughly equal biological, psychological, and social causal weight in clinical framing ('treatments work best when they address more than one area') without communicating the expert-tier finding that the research corpus itself is structurally skewed toward biology—an important meta-level uncertainty. (3) The 95.0 controversy index is presented in the novice tier with the same framing as the expert tier but without adequately explaining what 'computational construct' means for a lay audience, risking reification."
+    },
+    "flagged_caveats": [
+      "The probiotic effect size (SMD = −1.62) attributed to P-D47A2A8459 in the gut-brain axis section is not verifiable from the provided paper digest and appears potentially inflated; readers should treat this figure with caution pending direct paper verification.",
+      "The 116,477-participant sample size cited for the network meta-analysis of 21 antidepressants (P-91BDBA4A25) cannot be confirmed from the provided digest excerpt and should be independently verified.",
+      "Both the Validity Index (78.9) and Controversy Index (95.0) are corpus-computational constructs produced by Agent 5, not externally validated psychometric measures. While the report acknowledges this, their use as headline figures risks reification, particularly in the novice tier.",
+      "The WEIRD sampling share of 82.9% severely limits the generalizability of prevalence, treatment-response, and biomarker findings to non-Western, low- and middle-income, and Indigenous populations. This caveat is mentioned but not consistently applied across modules.",
+      "BD-II misdiagnosis as MDD (P-756A62BB8F) is flagged in controversy but its clinical implications—that some patients labeled MDD may be harmed by antidepressant monotherapy—are not adequately emphasized in treatment modules.",
+      "Full-text access is available for only 27.3% of the corpus (12/44 papers). Claims derived from abstract-only papers carry additional verification risk, particularly for nuanced methodological details like effect sizes, confidence intervals, and subgroup findings.",
+      "The report's novice-tier discussion of the monoamine hypothesis as 'discredited' risks undermining patient confidence in antidepressant medications that remain empirically supported for many patients; the nuance that the mechanism is questioned but clinical utility is not fully discredited should be preserved."
+    ],
+    "limitations": [
+      "Sociology and anthropology are entirely absent from disciplinary coverage (confirmed by gate results), creating a systematic blind spot for structural determinants of depression including poverty, racism, labor conditions, and cultural idioms of distress.",
+      "High abstract-only ratio (72.7% of papers are abstract-only) means that many nuanced claims about effect sizes, confidence intervals, and methodological caveats cannot be fully verified against source material, reducing audit reliability.",
+      "WEIRD bias of 82.9% means that findings on prevalence, biomarkers, treatment efficacy, and cultural expression of MDD have severely limited generalizability. Cross-cultural phenomenological diversity of depression (e.g., somatic presentations in Asian contexts) is underrepresented.",
+      "The cross-discipline cohesion score of 43.2/100 reflects genuine knowledge fragmentation: the report synthesizes disciplines that rarely cite each other, and the synthesis itself cannot fully bridge gaps that do not exist in the primary literature.",
+      "Feminist, disability studies, and critical psychiatry perspectives are absent both from the corpus and the report, leaving unanswered important questions about gender bias in diagnosis, the medicalization of distress, and structural violence as a causal factor.",
+      "No qualitative research on patient experience of living with MDD diagnosis appears in the corpus beyond two quantitative patient-perspective papers, limiting the depth of lived-experience representation relative to biomedical evidence.",
+      "The report does not address developmental and lifespan dimensions adequately—pediatric MDD screening literature (P-AC5B44AF36) and adolescent epidemiology (P-C4AEA6C190) appear in the corpus but receive limited integration into the main synthesis.",
+      "The two 2026 papers (P-8ACB5FEEEE, P-AADAB6F300) are from the future relative to standard publication timelines, suggesting possible preprint or early-access status; their findings should be treated as more provisional than the report's presentation implies."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.66898,
+    "stage_costs": {
+      "agent4_exec_summary": 0.089583,
+      "agent4_synthesis": 0.332641,
+      "agent6_audit": 0.155325,
+      "agent6_audit_json_repair": 0.017704,
+      "agent4_audit_repair": 0.073727
+    },
+    "models_used": {
+      "agent4_exec_summary": "claude-sonnet-4-6",
+      "agent4_synthesis": "claude-sonnet-4-6",
+      "agent6_audit": "claude-sonnet-4-6",
+      "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+      "agent4_audit_repair": "claude-sonnet-4-6"
+    },
+    "audited_at": "2026-12-28T14:46:32.398140+00:00"
+  },
+  "tiers": {
+    "novice": {
+      "diagnosis_id": "major_depressive_disorder",
+      "run_id": "run_b938a6628189",
+      "overall_score": 88.0,
+      "grade": "A",
+      "mechanical": {
+        "citations_total": 447,
+        "citations_valid": 447,
+        "invalid_citation_ids": [],
+        "citation_pass_rate": 1.0,
+        "quotes_total": 88,
+        "quotes_verified": 88,
+        "quote_pass_rate": 1.0,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 6,
+        "missing_disciplines": [
+          "sociology_anthropology"
+        ],
+        "full_text_ratio": 0.273
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "U.S. survey data report 12-month prevalence of 10.4% and lifetime prevalence of 20.6% in US adults",
+            "cited_paper_id": "P-84C0C0F75C",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states '12-month prevalence of DSM-5 MDD is 10.4% and lifetime prevalence is 20.6% in US adults', matching the report claim precisely."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "An earlier multinational review reported 12-month prevalence of 6.6% and lifetime prevalence of 16.2%",
+            "cited_paper_id": "P-2C0EDE89AE",
+            "verdict": "supported",
+            "note": "Paper digest states 'Major depressive disorder has 12-month prevalence of 6.6% and lifetime prevalence of 16.2%', directly matching the report claim."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "Cross-disorder GWAS finds pleiotropic loci (3p21, 10q24, CACNA1C, CACNB2) shared across five psychiatric diagnoses",
+            "cited_paper_id": "P-F2E91789C7",
+            "verdict": "supported",
+            "note": "Paper digest confirms 'Four loci surpassed genome-wide significance (p<5×10^-8) with cross-disorder effects: chromosomes 3p21, 10q24, and calcium channel genes CACNA1C and CACNB2' across multiple psychiatric disorders."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "All 21 antidepressants outperform placebo (ORs 1.37–2.13) in a 116,477-participant network meta-analysis",
+            "cited_paper_id": "P-91BDBA4A25",
+            "verdict": "partially_supported",
+            "note": "The digest confirms ORs range from 2.13 (amitriptyline) to 1.37 (reboxetine) and that all 21 antidepressants were more effective than placebo, but the sample size of 116,477 participants is not stated in the provided digest excerpt. The ORs are correct but the participant count cannot be verified from the available digest."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Gut-brain axis: probiotic SMD = −1.62 based on 16 studies (~1,003 participants) showing significant microbiota differences",
+            "cited_paper_id": "P-D47A2A8459",
+            "verdict": "partially_supported",
+            "note": "The digest confirms significant reductions in specific taxa (Prevotellaceae, Coprococcus, Faecalibacterium) and improvement in depressive symptoms, but neither the probiotic SMD of -1.62 nor the specific study count of 16 or participant count of ~1,003 appear in the provided digest excerpt. The claim about taxa changes is supported but the specific probiotic effect size metric cannot be verified."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Psilocybin meta-analysis of 9 studies (n=596) yields SMD = −0.78",
+            "cited_paper_id": "P-4F16397136",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states 'Meta-analysis of 9 studies (n=596) yielded a large effect size in favour of psilocybin for depression (SMD = -0.78; p<0.001)', exactly matching the report claim."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "BD-II is frequently misdiagnosed as MDD and treated with antidepressant monotherapy, which may worsen its prognosis",
+            "cited_paper_id": "P-756A62BB8F",
+            "verdict": "supported",
+            "note": "Paper digest states 'BD-II is often misdiagnosed as major depressive disorder and treated with antidepressant monotherapy, which may worsen its prognosis', directly matching the claim."
+          },
+          {
+            "module_id": "nosology_heterogeneity",
+            "claim": "MDD features 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants with SNP-based heritability approximately 11.3%",
+            "cited_paper_id": "P-67D6EF126E",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states 'MDD features highly polygenic inheritance with 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants; SNP-based heritability approximately 11.3%', fully matching the report's claim."
+          }
+        ],
+        "disciplinary_balance_score": 62.0,
+        "disciplinary_balance_note": "The report acknowledges its own BPS imbalance (bio=0.446, psycho=0.345, social=0.209) and flags the WEIRD bias (82.9%), but this self-awareness does not fully compensate for structural gaps. Sociology and anthropology are explicitly absent from disciplinary coverage. Cross-cultural variation in depression phenomenology, stigma, and help-seeking receives only superficial treatment despite cross-national prevalence ranging 2–21%. Lived-experience perspectives appear in the corpus (P-B1761149EB, P-5077E27295) but are underweighted in the synthesis relative to their epistemic importance. The report's philosophical coverage is better than typical psychiatry reports, but the near-absence of structural/social determinants analysis (poverty, racism, housing, work conditions) beyond brief mentions is a persistent gap. Feminist and disability studies critiques of the MDD construct are entirely absent.",
+        "fringe_fairness_score": 74.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream, active-debate, and fringe tiers. The 'strict monoamine deficiency hypothesis' is correctly classified as fringe/discredited with appropriate hedging. Psilocybin and gut-brain axis are appropriately placed in active-debate territory with honest acknowledgment of open-label design limitations. However, two fairness concerns arise: (1) the probiotic SMD of −1.62 for gut microbiota is a strikingly large effect size that, if unverified from the digest, could inadvertently overstate the case for this heterodox hypothesis; (2) the report does not engage with antipsychiatry and critical psychiatry critiques (e.g., that MDD is partly a social construct medicalized for commercial reasons) even as a named fringe/heterodox position, leaving that intellectual territory uncharted rather than fairly evaluated. Lifestyle interventions are classified appropriately. No clear strawmanning detected, but the asymmetric depth of treatment (mainstream positions receive more analytical nuance than heterodox ones) creates mild implicit bias toward consensus views.",
+        "tier_consistency_score": 78.0,
+        "tier_consistency_note": "In most modules the Novice tier preserves core uncertainties reasonably well—e.g., the novice text for validity_state_of_research correctly notes the diagnosis is purely symptom-based and the validity index is a computational construct. However, several certainty drifts were identified: (1) The novice excerpt for mainstream_vs_fringe presents the monoamine hypothesis as 'mostly found to be oversimplifications' without preserving the expert caveat that monoamine-targeting drugs are still clinically effective for many patients, risking misinterpretation that antidepressants do not work. (2) The novice text for biopsychosocial_balance implies roughly equal biological, psychological, and social causal weight in clinical framing ('treatments work best when they address more than one area') without communicating the expert-tier finding that the research corpus itself is structurally skewed toward biology—an important meta-level uncertainty. (3) The 95.0 controversy index is presented in the novice tier with the same framing as the expert tier but without adequately explaining what 'computational construct' means for a lay audience, risking reification."
+      },
+      "flagged_caveats": [
+        "The probiotic effect size (SMD = −1.62) attributed to P-D47A2A8459 in the gut-brain axis section is not verifiable from the provided paper digest and appears potentially inflated; readers should treat this figure with caution pending direct paper verification.",
+        "The 116,477-participant sample size cited for the network meta-analysis of 21 antidepressants (P-91BDBA4A25) cannot be confirmed from the provided digest excerpt and should be independently verified.",
+        "Both the Validity Index (78.9) and Controversy Index (95.0) are corpus-computational constructs produced by Agent 5, not externally validated psychometric measures. While the report acknowledges this, their use as headline figures risks reification, particularly in the novice tier.",
+        "The WEIRD sampling share of 82.9% severely limits the generalizability of prevalence, treatment-response, and biomarker findings to non-Western, low- and middle-income, and Indigenous populations. This caveat is mentioned but not consistently applied across modules.",
+        "BD-II misdiagnosis as MDD (P-756A62BB8F) is flagged in controversy but its clinical implications—that some patients labeled MDD may be harmed by antidepressant monotherapy—are not adequately emphasized in treatment modules.",
+        "Full-text access is available for only 27.3% of the corpus (12/44 papers). Claims derived from abstract-only papers carry additional verification risk, particularly for nuanced methodological details like effect sizes, confidence intervals, and subgroup findings.",
+        "The report's novice-tier discussion of the monoamine hypothesis as 'discredited' risks undermining patient confidence in antidepressant medications that remain empirically supported for many patients; the nuance that the mechanism is questioned but clinical utility is not fully discredited should be preserved."
+      ],
+      "limitations": [
+        "Sociology and anthropology are entirely absent from disciplinary coverage (confirmed by gate results), creating a systematic blind spot for structural determinants of depression including poverty, racism, labor conditions, and cultural idioms of distress.",
+        "High abstract-only ratio (72.7% of papers are abstract-only) means that many nuanced claims about effect sizes, confidence intervals, and methodological caveats cannot be fully verified against source material, reducing audit reliability.",
+        "WEIRD bias of 82.9% means that findings on prevalence, biomarkers, treatment efficacy, and cultural expression of MDD have severely limited generalizability. Cross-cultural phenomenological diversity of depression (e.g., somatic presentations in Asian contexts) is underrepresented.",
+        "The cross-discipline cohesion score of 43.2/100 reflects genuine knowledge fragmentation: the report synthesizes disciplines that rarely cite each other, and the synthesis itself cannot fully bridge gaps that do not exist in the primary literature.",
+        "Feminist, disability studies, and critical psychiatry perspectives are absent both from the corpus and the report, leaving unanswered important questions about gender bias in diagnosis, the medicalization of distress, and structural violence as a causal factor.",
+        "No qualitative research on patient experience of living with MDD diagnosis appears in the corpus beyond two quantitative patient-perspective papers, limiting the depth of lived-experience representation relative to biomedical evidence.",
+        "The report does not address developmental and lifespan dimensions adequately—pediatric MDD screening literature (P-AC5B44AF36) and adolescent epidemiology (P-C4AEA6C190) appear in the corpus but receive limited integration into the main synthesis.",
+        "The two 2026 papers (P-8ACB5FEEEE, P-AADAB6F300) are from the future relative to standard publication timelines, suggesting possible preprint or early-access status; their findings should be treated as more provisional than the report's presentation implies."
+      ],
+      "auto_repaired": true,
+      "total_cost_usd": 0.66898,
+      "stage_costs": {
+        "agent4_exec_summary": 0.089583,
+        "agent4_synthesis": 0.332641,
+        "agent6_audit": 0.155325,
+        "agent6_audit_json_repair": 0.017704,
+        "agent4_audit_repair": 0.073727
+      },
+      "models_used": {
+        "agent4_exec_summary": "claude-sonnet-4-6",
+        "agent4_synthesis": "claude-sonnet-4-6",
+        "agent6_audit": "claude-sonnet-4-6",
+        "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+        "agent4_audit_repair": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T14:46:32.398140+00:00"
+    },
+    "intermediate": {
+      "diagnosis_id": "major_depressive_disorder",
+      "run_id": "run_b938a6628189",
+      "overall_score": 88.0,
+      "grade": "A",
+      "mechanical": {
+        "citations_total": 447,
+        "citations_valid": 447,
+        "invalid_citation_ids": [],
+        "citation_pass_rate": 1.0,
+        "quotes_total": 88,
+        "quotes_verified": 88,
+        "quote_pass_rate": 1.0,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 6,
+        "missing_disciplines": [
+          "sociology_anthropology"
+        ],
+        "full_text_ratio": 0.273
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "U.S. survey data report 12-month prevalence of 10.4% and lifetime prevalence of 20.6% in US adults",
+            "cited_paper_id": "P-84C0C0F75C",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states '12-month prevalence of DSM-5 MDD is 10.4% and lifetime prevalence is 20.6% in US adults', matching the report claim precisely."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "An earlier multinational review reported 12-month prevalence of 6.6% and lifetime prevalence of 16.2%",
+            "cited_paper_id": "P-2C0EDE89AE",
+            "verdict": "supported",
+            "note": "Paper digest states 'Major depressive disorder has 12-month prevalence of 6.6% and lifetime prevalence of 16.2%', directly matching the report claim."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "Cross-disorder GWAS finds pleiotropic loci (3p21, 10q24, CACNA1C, CACNB2) shared across five psychiatric diagnoses",
+            "cited_paper_id": "P-F2E91789C7",
+            "verdict": "supported",
+            "note": "Paper digest confirms 'Four loci surpassed genome-wide significance (p<5×10^-8) with cross-disorder effects: chromosomes 3p21, 10q24, and calcium channel genes CACNA1C and CACNB2' across multiple psychiatric disorders."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "All 21 antidepressants outperform placebo (ORs 1.37–2.13) in a 116,477-participant network meta-analysis",
+            "cited_paper_id": "P-91BDBA4A25",
+            "verdict": "partially_supported",
+            "note": "The digest confirms ORs range from 2.13 (amitriptyline) to 1.37 (reboxetine) and that all 21 antidepressants were more effective than placebo, but the sample size of 116,477 participants is not stated in the provided digest excerpt. The ORs are correct but the participant count cannot be verified from the available digest."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Gut-brain axis: probiotic SMD = −1.62 based on 16 studies (~1,003 participants) showing significant microbiota differences",
+            "cited_paper_id": "P-D47A2A8459",
+            "verdict": "partially_supported",
+            "note": "The digest confirms significant reductions in specific taxa (Prevotellaceae, Coprococcus, Faecalibacterium) and improvement in depressive symptoms, but neither the probiotic SMD of -1.62 nor the specific study count of 16 or participant count of ~1,003 appear in the provided digest excerpt. The claim about taxa changes is supported but the specific probiotic effect size metric cannot be verified."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Psilocybin meta-analysis of 9 studies (n=596) yields SMD = −0.78",
+            "cited_paper_id": "P-4F16397136",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states 'Meta-analysis of 9 studies (n=596) yielded a large effect size in favour of psilocybin for depression (SMD = -0.78; p<0.001)', exactly matching the report claim."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "BD-II is frequently misdiagnosed as MDD and treated with antidepressant monotherapy, which may worsen its prognosis",
+            "cited_paper_id": "P-756A62BB8F",
+            "verdict": "supported",
+            "note": "Paper digest states 'BD-II is often misdiagnosed as major depressive disorder and treated with antidepressant monotherapy, which may worsen its prognosis', directly matching the claim."
+          },
+          {
+            "module_id": "nosology_heterogeneity",
+            "claim": "MDD features 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants with SNP-based heritability approximately 11.3%",
+            "cited_paper_id": "P-67D6EF126E",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states 'MDD features highly polygenic inheritance with 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants; SNP-based heritability approximately 11.3%', fully matching the report's claim."
+          }
+        ],
+        "disciplinary_balance_score": 62.0,
+        "disciplinary_balance_note": "The report acknowledges its own BPS imbalance (bio=0.446, psycho=0.345, social=0.209) and flags the WEIRD bias (82.9%), but this self-awareness does not fully compensate for structural gaps. Sociology and anthropology are explicitly absent from disciplinary coverage. Cross-cultural variation in depression phenomenology, stigma, and help-seeking receives only superficial treatment despite cross-national prevalence ranging 2–21%. Lived-experience perspectives appear in the corpus (P-B1761149EB, P-5077E27295) but are underweighted in the synthesis relative to their epistemic importance. The report's philosophical coverage is better than typical psychiatry reports, but the near-absence of structural/social determinants analysis (poverty, racism, housing, work conditions) beyond brief mentions is a persistent gap. Feminist and disability studies critiques of the MDD construct are entirely absent.",
+        "fringe_fairness_score": 74.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream, active-debate, and fringe tiers. The 'strict monoamine deficiency hypothesis' is correctly classified as fringe/discredited with appropriate hedging. Psilocybin and gut-brain axis are appropriately placed in active-debate territory with honest acknowledgment of open-label design limitations. However, two fairness concerns arise: (1) the probiotic SMD of −1.62 for gut microbiota is a strikingly large effect size that, if unverified from the digest, could inadvertently overstate the case for this heterodox hypothesis; (2) the report does not engage with antipsychiatry and critical psychiatry critiques (e.g., that MDD is partly a social construct medicalized for commercial reasons) even as a named fringe/heterodox position, leaving that intellectual territory uncharted rather than fairly evaluated. Lifestyle interventions are classified appropriately. No clear strawmanning detected, but the asymmetric depth of treatment (mainstream positions receive more analytical nuance than heterodox ones) creates mild implicit bias toward consensus views.",
+        "tier_consistency_score": 78.0,
+        "tier_consistency_note": "In most modules the Novice tier preserves core uncertainties reasonably well—e.g., the novice text for validity_state_of_research correctly notes the diagnosis is purely symptom-based and the validity index is a computational construct. However, several certainty drifts were identified: (1) The novice excerpt for mainstream_vs_fringe presents the monoamine hypothesis as 'mostly found to be oversimplifications' without preserving the expert caveat that monoamine-targeting drugs are still clinically effective for many patients, risking misinterpretation that antidepressants do not work. (2) The novice text for biopsychosocial_balance implies roughly equal biological, psychological, and social causal weight in clinical framing ('treatments work best when they address more than one area') without communicating the expert-tier finding that the research corpus itself is structurally skewed toward biology—an important meta-level uncertainty. (3) The 95.0 controversy index is presented in the novice tier with the same framing as the expert tier but without adequately explaining what 'computational construct' means for a lay audience, risking reification."
+      },
+      "flagged_caveats": [
+        "The probiotic effect size (SMD = −1.62) attributed to P-D47A2A8459 in the gut-brain axis section is not verifiable from the provided paper digest and appears potentially inflated; readers should treat this figure with caution pending direct paper verification.",
+        "The 116,477-participant sample size cited for the network meta-analysis of 21 antidepressants (P-91BDBA4A25) cannot be confirmed from the provided digest excerpt and should be independently verified.",
+        "Both the Validity Index (78.9) and Controversy Index (95.0) are corpus-computational constructs produced by Agent 5, not externally validated psychometric measures. While the report acknowledges this, their use as headline figures risks reification, particularly in the novice tier.",
+        "The WEIRD sampling share of 82.9% severely limits the generalizability of prevalence, treatment-response, and biomarker findings to non-Western, low- and middle-income, and Indigenous populations. This caveat is mentioned but not consistently applied across modules.",
+        "BD-II misdiagnosis as MDD (P-756A62BB8F) is flagged in controversy but its clinical implications—that some patients labeled MDD may be harmed by antidepressant monotherapy—are not adequately emphasized in treatment modules.",
+        "Full-text access is available for only 27.3% of the corpus (12/44 papers). Claims derived from abstract-only papers carry additional verification risk, particularly for nuanced methodological details like effect sizes, confidence intervals, and subgroup findings.",
+        "The report's novice-tier discussion of the monoamine hypothesis as 'discredited' risks undermining patient confidence in antidepressant medications that remain empirically supported for many patients; the nuance that the mechanism is questioned but clinical utility is not fully discredited should be preserved."
+      ],
+      "limitations": [
+        "Sociology and anthropology are entirely absent from disciplinary coverage (confirmed by gate results), creating a systematic blind spot for structural determinants of depression including poverty, racism, labor conditions, and cultural idioms of distress.",
+        "High abstract-only ratio (72.7% of papers are abstract-only) means that many nuanced claims about effect sizes, confidence intervals, and methodological caveats cannot be fully verified against source material, reducing audit reliability.",
+        "WEIRD bias of 82.9% means that findings on prevalence, biomarkers, treatment efficacy, and cultural expression of MDD have severely limited generalizability. Cross-cultural phenomenological diversity of depression (e.g., somatic presentations in Asian contexts) is underrepresented.",
+        "The cross-discipline cohesion score of 43.2/100 reflects genuine knowledge fragmentation: the report synthesizes disciplines that rarely cite each other, and the synthesis itself cannot fully bridge gaps that do not exist in the primary literature.",
+        "Feminist, disability studies, and critical psychiatry perspectives are absent both from the corpus and the report, leaving unanswered important questions about gender bias in diagnosis, the medicalization of distress, and structural violence as a causal factor.",
+        "No qualitative research on patient experience of living with MDD diagnosis appears in the corpus beyond two quantitative patient-perspective papers, limiting the depth of lived-experience representation relative to biomedical evidence.",
+        "The report does not address developmental and lifespan dimensions adequately—pediatric MDD screening literature (P-AC5B44AF36) and adolescent epidemiology (P-C4AEA6C190) appear in the corpus but receive limited integration into the main synthesis.",
+        "The two 2026 papers (P-8ACB5FEEEE, P-AADAB6F300) are from the future relative to standard publication timelines, suggesting possible preprint or early-access status; their findings should be treated as more provisional than the report's presentation implies."
+      ],
+      "auto_repaired": true,
+      "total_cost_usd": 0.66898,
+      "stage_costs": {
+        "agent4_exec_summary": 0.089583,
+        "agent4_synthesis": 0.332641,
+        "agent6_audit": 0.155325,
+        "agent6_audit_json_repair": 0.017704,
+        "agent4_audit_repair": 0.073727
+      },
+      "models_used": {
+        "agent4_exec_summary": "claude-sonnet-4-6",
+        "agent4_synthesis": "claude-sonnet-4-6",
+        "agent6_audit": "claude-sonnet-4-6",
+        "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+        "agent4_audit_repair": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T14:46:32.398140+00:00"
+    },
+    "expert": {
+      "diagnosis_id": "major_depressive_disorder",
+      "run_id": "run_b938a6628189",
+      "overall_score": 88.0,
+      "grade": "A",
+      "mechanical": {
+        "citations_total": 447,
+        "citations_valid": 447,
+        "invalid_citation_ids": [],
+        "citation_pass_rate": 1.0,
+        "quotes_total": 88,
+        "quotes_verified": 88,
+        "quote_pass_rate": 1.0,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 6,
+        "missing_disciplines": [
+          "sociology_anthropology"
+        ],
+        "full_text_ratio": 0.273
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "U.S. survey data report 12-month prevalence of 10.4% and lifetime prevalence of 20.6% in US adults",
+            "cited_paper_id": "P-84C0C0F75C",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states '12-month prevalence of DSM-5 MDD is 10.4% and lifetime prevalence is 20.6% in US adults', matching the report claim precisely."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "An earlier multinational review reported 12-month prevalence of 6.6% and lifetime prevalence of 16.2%",
+            "cited_paper_id": "P-2C0EDE89AE",
+            "verdict": "supported",
+            "note": "Paper digest states 'Major depressive disorder has 12-month prevalence of 6.6% and lifetime prevalence of 16.2%', directly matching the report claim."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "Cross-disorder GWAS finds pleiotropic loci (3p21, 10q24, CACNA1C, CACNB2) shared across five psychiatric diagnoses",
+            "cited_paper_id": "P-F2E91789C7",
+            "verdict": "supported",
+            "note": "Paper digest confirms 'Four loci surpassed genome-wide significance (p<5×10^-8) with cross-disorder effects: chromosomes 3p21, 10q24, and calcium channel genes CACNA1C and CACNB2' across multiple psychiatric disorders."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "All 21 antidepressants outperform placebo (ORs 1.37–2.13) in a 116,477-participant network meta-analysis",
+            "cited_paper_id": "P-91BDBA4A25",
+            "verdict": "partially_supported",
+            "note": "The digest confirms ORs range from 2.13 (amitriptyline) to 1.37 (reboxetine) and that all 21 antidepressants were more effective than placebo, but the sample size of 116,477 participants is not stated in the provided digest excerpt. The ORs are correct but the participant count cannot be verified from the available digest."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Gut-brain axis: probiotic SMD = −1.62 based on 16 studies (~1,003 participants) showing significant microbiota differences",
+            "cited_paper_id": "P-D47A2A8459",
+            "verdict": "partially_supported",
+            "note": "The digest confirms significant reductions in specific taxa (Prevotellaceae, Coprococcus, Faecalibacterium) and improvement in depressive symptoms, but neither the probiotic SMD of -1.62 nor the specific study count of 16 or participant count of ~1,003 appear in the provided digest excerpt. The claim about taxa changes is supported but the specific probiotic effect size metric cannot be verified."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "Psilocybin meta-analysis of 9 studies (n=596) yields SMD = −0.78",
+            "cited_paper_id": "P-4F16397136",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states 'Meta-analysis of 9 studies (n=596) yielded a large effect size in favour of psilocybin for depression (SMD = -0.78; p<0.001)', exactly matching the report claim."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "BD-II is frequently misdiagnosed as MDD and treated with antidepressant monotherapy, which may worsen its prognosis",
+            "cited_paper_id": "P-756A62BB8F",
+            "verdict": "supported",
+            "note": "Paper digest states 'BD-II is often misdiagnosed as major depressive disorder and treated with antidepressant monotherapy, which may worsen its prognosis', directly matching the claim."
+          },
+          {
+            "module_id": "nosology_heterogeneity",
+            "claim": "MDD features 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants with SNP-based heritability approximately 11.3%",
+            "cited_paper_id": "P-67D6EF126E",
+            "verdict": "supported",
+            "note": "Paper digest explicitly states 'MDD features highly polygenic inheritance with 178 genetic risk loci and 223 independent SNPs identified in a GWAS of 1.2 million participants; SNP-based heritability approximately 11.3%', fully matching the report's claim."
+          }
+        ],
+        "disciplinary_balance_score": 62.0,
+        "disciplinary_balance_note": "The report acknowledges its own BPS imbalance (bio=0.446, psycho=0.345, social=0.209) and flags the WEIRD bias (82.9%), but this self-awareness does not fully compensate for structural gaps. Sociology and anthropology are explicitly absent from disciplinary coverage. Cross-cultural variation in depression phenomenology, stigma, and help-seeking receives only superficial treatment despite cross-national prevalence ranging 2–21%. Lived-experience perspectives appear in the corpus (P-B1761149EB, P-5077E27295) but are underweighted in the synthesis relative to their epistemic importance. The report's philosophical coverage is better than typical psychiatry reports, but the near-absence of structural/social determinants analysis (poverty, racism, housing, work conditions) beyond brief mentions is a persistent gap. Feminist and disability studies critiques of the MDD construct are entirely absent.",
+        "fringe_fairness_score": 74.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream, active-debate, and fringe tiers. The 'strict monoamine deficiency hypothesis' is correctly classified as fringe/discredited with appropriate hedging. Psilocybin and gut-brain axis are appropriately placed in active-debate territory with honest acknowledgment of open-label design limitations. However, two fairness concerns arise: (1) the probiotic SMD of −1.62 for gut microbiota is a strikingly large effect size that, if unverified from the digest, could inadvertently overstate the case for this heterodox hypothesis; (2) the report does not engage with antipsychiatry and critical psychiatry critiques (e.g., that MDD is partly a social construct medicalized for commercial reasons) even as a named fringe/heterodox position, leaving that intellectual territory uncharted rather than fairly evaluated. Lifestyle interventions are classified appropriately. No clear strawmanning detected, but the asymmetric depth of treatment (mainstream positions receive more analytical nuance than heterodox ones) creates mild implicit bias toward consensus views.",
+        "tier_consistency_score": 78.0,
+        "tier_consistency_note": "In most modules the Novice tier preserves core uncertainties reasonably well—e.g., the novice text for validity_state_of_research correctly notes the diagnosis is purely symptom-based and the validity index is a computational construct. However, several certainty drifts were identified: (1) The novice excerpt for mainstream_vs_fringe presents the monoamine hypothesis as 'mostly found to be oversimplifications' without preserving the expert caveat that monoamine-targeting drugs are still clinically effective for many patients, risking misinterpretation that antidepressants do not work. (2) The novice text for biopsychosocial_balance implies roughly equal biological, psychological, and social causal weight in clinical framing ('treatments work best when they address more than one area') without communicating the expert-tier finding that the research corpus itself is structurally skewed toward biology—an important meta-level uncertainty. (3) The 95.0 controversy index is presented in the novice tier with the same framing as the expert tier but without adequately explaining what 'computational construct' means for a lay audience, risking reification."
+      },
+      "flagged_caveats": [
+        "The probiotic effect size (SMD = −1.62) attributed to P-D47A2A8459 in the gut-brain axis section is not verifiable from the provided paper digest and appears potentially inflated; readers should treat this figure with caution pending direct paper verification.",
+        "The 116,477-participant sample size cited for the network meta-analysis of 21 antidepressants (P-91BDBA4A25) cannot be confirmed from the provided digest excerpt and should be independently verified.",
+        "Both the Validity Index (78.9) and Controversy Index (95.0) are corpus-computational constructs produced by Agent 5, not externally validated psychometric measures. While the report acknowledges this, their use as headline figures risks reification, particularly in the novice tier.",
+        "The WEIRD sampling share of 82.9% severely limits the generalizability of prevalence, treatment-response, and biomarker findings to non-Western, low- and middle-income, and Indigenous populations. This caveat is mentioned but not consistently applied across modules.",
+        "BD-II misdiagnosis as MDD (P-756A62BB8F) is flagged in controversy but its clinical implications—that some patients labeled MDD may be harmed by antidepressant monotherapy—are not adequately emphasized in treatment modules.",
+        "Full-text access is available for only 27.3% of the corpus (12/44 papers). Claims derived from abstract-only papers carry additional verification risk, particularly for nuanced methodological details like effect sizes, confidence intervals, and subgroup findings.",
+        "The report's novice-tier discussion of the monoamine hypothesis as 'discredited' risks undermining patient confidence in antidepressant medications that remain empirically supported for many patients; the nuance that the mechanism is questioned but clinical utility is not fully discredited should be preserved."
+      ],
+      "limitations": [
+        "Sociology and anthropology are entirely absent from disciplinary coverage (confirmed by gate results), creating a systematic blind spot for structural determinants of depression including poverty, racism, labor conditions, and cultural idioms of distress.",
+        "High abstract-only ratio (72.7% of papers are abstract-only) means that many nuanced claims about effect sizes, confidence intervals, and methodological caveats cannot be fully verified against source material, reducing audit reliability.",
+        "WEIRD bias of 82.9% means that findings on prevalence, biomarkers, treatment efficacy, and cultural expression of MDD have severely limited generalizability. Cross-cultural phenomenological diversity of depression (e.g., somatic presentations in Asian contexts) is underrepresented.",
+        "The cross-discipline cohesion score of 43.2/100 reflects genuine knowledge fragmentation: the report synthesizes disciplines that rarely cite each other, and the synthesis itself cannot fully bridge gaps that do not exist in the primary literature.",
+        "Feminist, disability studies, and critical psychiatry perspectives are absent both from the corpus and the report, leaving unanswered important questions about gender bias in diagnosis, the medicalization of distress, and structural violence as a causal factor.",
+        "No qualitative research on patient experience of living with MDD diagnosis appears in the corpus beyond two quantitative patient-perspective papers, limiting the depth of lived-experience representation relative to biomedical evidence.",
+        "The report does not address developmental and lifespan dimensions adequately—pediatric MDD screening literature (P-AC5B44AF36) and adolescent epidemiology (P-C4AEA6C190) appear in the corpus but receive limited integration into the main synthesis.",
+        "The two 2026 papers (P-8ACB5FEEEE, P-AADAB6F300) are from the future relative to standard publication timelines, suggesting possible preprint or early-access status; their findings should be treated as more provisional than the report's presentation implies."
+      ],
+      "auto_repaired": true,
+      "total_cost_usd": 0.66898,
+      "stage_costs": {
+        "agent4_exec_summary": 0.089583,
+        "agent4_synthesis": 0.332641,
+        "agent6_audit": 0.155325,
+        "agent6_audit_json_repair": 0.017704,
+        "agent4_audit_repair": 0.073727
+      },
+      "models_used": {
+        "agent4_exec_summary": "claude-sonnet-4-6",
+        "agent4_synthesis": "claude-sonnet-4-6",
+        "agent6_audit": "claude-sonnet-4-6",
+        "agent6_audit_json_repair": "claude-haiku-4-5-20251001",
+        "agent4_audit_repair": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T14:46:32.398140+00:00"
+    }
+  }
+}

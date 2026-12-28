@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { ArrowRight, BookOpen, Compass, GitFork, ListOrdered, Search, Sparkles } from 'lucide-react';
-import { fetchShortestPath, IS_STATIC_MODE } from '../api';
+import { fetchShortestPath, isStaticMode } from '../api';
 import { GraphCanvas } from '../components/GraphCanvas';
 import type { ComorbidityEdge, DiagnosisNode } from '../types';
 import { CLUSTER_META, RELATIONSHIP_LABELS, STATUS_LABELS } from '../utils/format';
@@ -36,6 +36,14 @@ export function AtlasView({
   const [pathTargetQuery, setPathTargetQuery] = useState('');
   const [pathNodeIds, setPathNodeIds] = useState<string[]>([]);
   const [pathError, setPathError] = useState('');
+
+  const handleGraphSelectNode = useCallback(
+    (id: string) => {
+      setPathNodeIds([]);
+      onSelect(id);
+    },
+    [onSelect]
+  );
 
   const diagMap = useMemo(() => new Map(diagnoses.map((d) => [d.id, d])), [diagnoses]);
 
@@ -260,10 +268,7 @@ export function AtlasView({
                 sizeBy={sizeBy}
                 theme={theme}
                 pathNodeIds={pathNodeIds}
-                onSelectNode={(id) => {
-                  setPathNodeIds([]);
-                  onSelect(id);
-                }}
+                onSelectNode={handleGraphSelectNode}
                 onOpenDossier={onOpenDossier}
               />
               <div className="graph-legend-bar">
@@ -273,7 +278,7 @@ export function AtlasView({
                 <span>■ Historical</span>
                 <span style={{ color: 'var(--status-researched)', fontWeight: 600 }}>◎ Researched Ring</span>
                 <span style={{ marginLeft: 'auto', opacity: 0.85 }}>
-                  Click a node to inspect · Double-click to open full Diagnosis Dossier
+                  Click a node to inspect · Double-click to open Diagnosis Hub
                 </span>
               </div>
             </>
@@ -292,73 +297,83 @@ export function AtlasView({
                   </tr>
                 </thead>
                 <tbody>
-                  {filteredDiagnoses.map((d) => (
-                    <tr
-                      key={d.id}
-                      className={activeNode?.id === d.id ? 'selected' : ''}
-                      onClick={() => onSelect(d.id)}
-                      onDoubleClick={() => onOpenDossier(d.id)}
-                    >
-                      <td style={{ fontFamily: 'var(--mono)', color: 'var(--muted)', width: 52 }}>
-                        #{d.prevalence_rank}
-                      </td>
-                      <td>
-                        <div style={{ fontWeight: 600, color: 'var(--ink)' }}>{d.name}</div>
-                        <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 2 }}>
-                          {d.short_summary.slice(0, 110)}
-                          {d.short_summary.length > 110 ? '…' : ''}
-                        </div>
-                      </td>
-                      <td>
-                        <div className="meta-row">
-                          <span
-                            className={`tag ${
-                              d.status === 'core_dsm_icd'
-                                ? 'tag-core'
-                                : d.status === 'contested_emerging'
-                                  ? 'tag-contested'
-                                  : 'tag-historical'
-                            }`}
+                  {filteredDiagnoses.map((d) => {
+                    const hasPrelim =
+                      d.research_status !== 'researched' &&
+                      (d.available_docs?.bibliography === 'preliminary' ||
+                        d.available_docs?.bibliography === 'ready');
+                    return (
+                      <tr
+                        key={d.id}
+                        className={activeNode?.id === d.id ? 'selected' : ''}
+                        onClick={() => onSelect(d.id)}
+                        onDoubleClick={() => onOpenDossier(d.id)}
+                      >
+                        <td style={{ fontFamily: 'var(--mono)', color: 'var(--muted)', width: 52 }}>
+                          #{d.prevalence_rank}
+                        </td>
+                        <td>
+                          <div style={{ fontWeight: 600, color: 'var(--ink)' }}>{d.name}</div>
+                          <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 2 }}>
+                            {d.short_summary.slice(0, 110)}
+                            {d.short_summary.length > 110 ? '…' : ''}
+                          </div>
+                        </td>
+                        <td>
+                          <div className="meta-row">
+                            <span
+                              className={`tag ${
+                                d.status === 'core_dsm_icd'
+                                  ? 'tag-core'
+                                  : d.status === 'contested_emerging'
+                                    ? 'tag-contested'
+                                    : 'tag-historical'
+                              }`}
+                            >
+                              {STATUS_LABELS[d.status]}
+                            </span>
+                          </div>
+                          <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 4 }}>
+                            <span
+                              className="legend-dot"
+                              style={{ background: CLUSTER_META[d.cluster]?.color || '#666', marginRight: 5 }}
+                            />
+                            {CLUSTER_META[d.cluster]?.label || d.cluster}
+                          </div>
+                        </td>
+                        <td style={{ fontSize: 12.5, maxWidth: 190 }}>{d.prevalence_display}</td>
+                        <td style={{ fontFamily: 'var(--mono)', fontSize: 11.5, color: 'var(--muted)' }}>
+                          <div>{d.dsm5_code || '—'}</div>
+                          <div>{d.icd11_code || '—'}</div>
+                        </td>
+                        <td style={{ fontFamily: 'var(--mono)', fontSize: 12 }}>{d.metrics.degree}</td>
+                        <td>
+                          <button
+                            type="button"
+                            className="btn btn-sm"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              onOpenDossier(d.id);
+                            }}
                           >
-                            {STATUS_LABELS[d.status]}
-                          </span>
-                        </div>
-                        <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 4 }}>
-                          <span
-                            className="legend-dot"
-                            style={{ background: CLUSTER_META[d.cluster]?.color || '#666', marginRight: 5 }}
-                          />
-                          {CLUSTER_META[d.cluster]?.label || d.cluster}
-                        </div>
-                      </td>
-                      <td style={{ fontSize: 12.5, maxWidth: 190 }}>{d.prevalence_display}</td>
-                      <td style={{ fontFamily: 'var(--mono)', fontSize: 11.5, color: 'var(--muted)' }}>
-                        <div>{d.dsm5_code || '—'}</div>
-                        <div>{d.icd11_code || '—'}</div>
-                      </td>
-                      <td style={{ fontFamily: 'var(--mono)', fontSize: 12 }}>{d.metrics.degree}</td>
-                      <td>
-                        <button
-                          type="button"
-                          className="btn btn-sm"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            onOpenDossier(d.id);
-                          }}
-                        >
-                          {d.research_status === 'researched' ? (
-                            <>
-                              Read ({Math.round(d.audit_score ?? 0)}) <ArrowRight size={12} />
-                            </>
-                          ) : (
-                            <>
-                              Open <ArrowRight size={12} />
-                            </>
-                          )}
-                        </button>
-                      </td>
-                    </tr>
-                  ))}
+                            {d.research_status === 'researched' ? (
+                              <>
+                                Hub ({Math.round(d.audit_score ?? 0)}) <ArrowRight size={12} />
+                              </>
+                            ) : hasPrelim ? (
+                              <>
+                                Sources <ArrowRight size={12} />
+                              </>
+                            ) : (
+                              <>
+                                Open <ArrowRight size={12} />
+                              </>
+                            )}
+                          </button>
+                        </td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
@@ -387,6 +402,11 @@ export function AtlasView({
                     Audited {Math.round(activeNode.audit_score ?? 0)}/100
                   </span>
                 )}
+                {activeNode.research_status !== 'researched' &&
+                  (activeNode.available_docs?.bibliography === 'preliminary' ||
+                    activeNode.available_docs?.bibliography === 'ready') && (
+                    <span className="tag tag-core">Bibliography &amp; Data Ready</span>
+                  )}
               </div>
               <h2 className="inspector-title">{activeNode.name}</h2>
               {activeNode.aliases.length > 0 && (
@@ -407,9 +427,9 @@ export function AtlasView({
                 onClick={() => onOpenDossier(activeNode.id)}
               >
                 <BookOpen size={15} />
-                {activeNode.research_status === 'researched' ? 'Read Full Dossier' : 'Open Diagnosis Page'}
+                {activeNode.research_status === 'researched' ? 'Open Executive Hub' : 'Open Diagnosis Page'}
               </button>
-              {!IS_STATIC_MODE && (
+              {!isStaticMode() && (
                 <button
                   type="button"
                   id="btn-research-now"
@@ -531,3 +551,5 @@ export function AtlasView({
     </div>
   );
 }
+
+export default AtlasView;

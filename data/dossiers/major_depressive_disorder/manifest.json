@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "major_depressive_disorder",
+  "run_id": "run_b938a6628189",
+  "updated_at": "2026-12-28T20:44:17.704146+00:00",
+  "manifest_sha256": "19feb31e1ae65396f0c7fe5ce03656f3de0614b39dedf277eb0c9679d8d12379",
+  "research_level": "complete_with_tiers",
+  "paper_count": 44,
+  "full_text_count": 12,
+  "validity_index": 78.9,
+  "controversy_index": 95.0,
+  "bps_overall": {
+    "bio": 0.446,
+    "psycho": 0.345,
+    "social": 0.209
+  },
+  "interdisciplinary_cohesion": 43.2,
+  "audit_score": 88.0,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "969a4452e80bfcbe67c75b16c7ba52e4649dbf26f0affbc2fd466f75456a1c4e",
+      "word_count": 1828,
+      "generated_at": "2026-12-28T14:43:09.311883+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "0f2bb560857ec34fb3ab6fe04d6697b0a38997bf8e0017053fe3f0007227d0dd",
+      "word_count": 8279,
+      "generated_at": "2026-12-28T20:44:17.670970+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "12a937b161db8a50436fc2d7273058d31626babbfc5ea3d2db7a3e1b12a9ad04",
+      "word_count": 329,
+      "generated_at": "2026-12-27T23:43:03.193555+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "ready",
+      "file": "novice.md",
+      "sha256": "607f7fc222f6fce8d27c2af86b6d719dacc46d73b693ef74841a603e0dacda98",
+      "word_count": 2617,
+      "generated_at": "2026-12-28T14:43:09.311883+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "ready",
+      "file": "intermediate.md",
+      "sha256": "76efbb60c5095a6f67e4fdf7f3bcd8ff2980a58c69f51d1579ef05a48c702527",
+      "word_count": 3200,
+      "generated_at": "2026-12-28T14:43:09.311883+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "ready",
+      "file": "expert.md",
+      "sha256": "199f82660fa66ca3ab08f52ab65762bc7bc3edb571828c8ac37bb44fd7a111b2",
+      "word_count": 4481,
+      "generated_at": "2026-12-28T14:43:09.311883+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "eb77a2152174dd8572e5152eded5251972a02db6d50c873ac480df57457b59a8",
+      "word_count": 0,
+      "generated_at": "2026-12-28T14:46:32.398140+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    }
+  }
+}

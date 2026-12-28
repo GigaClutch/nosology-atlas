@@ -330,24 +330,21 @@ class EuropePMCClient:
             for rep_year, y1, y2 in decades:
                 async with self._ncbi_lock:
                     try:
-                        r = await client.get(
-                            f"{NCBI_BASE}/esearch.fcgi",
-                            params=self._ncbi_params(
-                                {
-                                    "db": "pubmed",
-                                    "term": f'"{term}"[Title/Abstract] AND ("{y1}"[PDAT] : "{y2}"[PDAT])',
-                                    "retmode": "json",
-                                    "retmax": 0,
-                                }
-                            ),
+                        r = await self._ncbi_get(
+                            client,
+                            "esearch.fcgi",
+                            {
+                                "db": "pubmed",
+                                "term": f'"{term}"[Title/Abstract] AND ("{y1}"[PDAT] : "{y2}"[PDAT])',
+                                "retmode": "json",
+                                "retmax": 0,
+                            },
                         )
-                        r.raise_for_status()
                         cnt = int(((r.json().get("esearchresult") or {}).get("count")) or 0)
                         if cnt > 0:
                             counts[rep_year] = cnt
                     except Exception:
                         pass
-                    await asyncio.sleep(0.35 if not settings.pubmed_api_key.strip() else 0.12)
         if counts:
             tmp = cache_path.with_suffix(".tmp")
             tmp.write_text(json.dumps(counts), encoding="utf-8")
@@ -375,13 +372,11 @@ class EuropePMCClient:
                 batch = clean_pmids[start : start + batch_size]
                 async with self._ncbi_lock:
                     try:
-                        r = await client.get(
-                            f"{NCBI_BASE}/efetch.fcgi",
-                            params=self._ncbi_params(
-                                {"db": "pubmed", "id": ",".join(batch), "retmode": "xml"}
-                            ),
+                        r = await self._ncbi_get(
+                            client,
+                            "efetch.fcgi",
+                            {"db": "pubmed", "id": ",".join(batch), "retmode": "xml"},
                         )
-                        r.raise_for_status()
                         for art in parse_pubmed_articles_xml(r.text):
                             syn = {
                                 "title": art["title"],
@@ -393,7 +388,6 @@ class EuropePMCClient:
                             resolved[f"PMID:{art['pmid']}"] = disc
                     except Exception:
                         pass
-                    await asyncio.sleep(0.38 if not settings.pubmed_api_key.strip() else 0.12)
 
         if resolved:
             tmp = cache_path.with_suffix(".tmp")
@@ -413,7 +407,7 @@ class EuropePMCClient:
             "pageSize": min(page_size, 25),
             "sort": "CITED desc",
         }
-        async with httpx.AsyncClient(timeout=12.0, headers=self._headers) as client:
+        async with httpx.AsyncClient(timeout=10.0, headers=self._headers) as client:
             try:
                 resp = await client.get(f"{EPMC_BASE}/search", params=params)
                 resp.raise_for_status()
@@ -445,13 +439,14 @@ class EuropePMCClient:
         if cache_path.exists():
             return cache_path.read_text(encoding="utf-8")[:max_chars]
 
-        # Primary: official NCBI PMC efetch full-text XML
+        # Primary: official NCBI PMC efetch full-text XML via paced _ncbi_get()
         async with self._ncbi_lock:
             async with httpx.AsyncClient(timeout=25.0, headers=self._headers) as client:
                 try:
-                    resp = await client.get(
-                        f"{NCBI_BASE}/efetch.fcgi",
-                        params=self._ncbi_params({"db": "pmc", "id": clean_id, "retmode": "xml"}),
+                    resp = await self._ncbi_get(
+                        client,
+                        "efetch.fcgi",
+                        {"db": "pmc", "id": clean_id, "retmode": "xml"},
                     )
                     if resp.status_code == 200 and "<body" in resp.text:
                         parsed = parse_pmc_fulltext_xml(resp.text, max_chars=max_chars)
@@ -459,13 +454,12 @@ class EuropePMCClient:
                             tmp = cache_path.with_suffix(".tmp")
                             tmp.write_text(parsed, encoding="utf-8")
                             tmp.replace(cache_path)
-                            await asyncio.sleep(0.35 if not settings.pubmed_api_key.strip() else 0.12)
                             return parsed
                 except Exception:
                     pass
 
-        # Fallback: Europe PMC fullTextXML
-        async with httpx.AsyncClient(timeout=15.0, headers=self._headers) as client:
+        # Fallback: Europe PMC fullTextXML (short timeout in case TLS/host unavailable)
+        async with httpx.AsyncClient(timeout=6.0, headers=self._headers) as client:
             try:
                 resp = await client.get(f"{EPMC_BASE}/{clean_id}/fullTextXML")
                 if resp.status_code == 200 and resp.text.strip():

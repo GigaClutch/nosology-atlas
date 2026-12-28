@@ -1,0 +1,152 @@
+{
+  "diagnosis_id": "adhd",
+  "run_id": "run_a14cb6ffdfcc",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "ADHD as a valid neurodevelopmental disorder requiring accurate diagnosis and evidence-based pharmacological and multimodal treatment across the lifespan.",
+      "primary_methods": "Clinical trials, longitudinal cohort studies, consensus guidelines, umbrella reviews of interventions.",
+      "blind_spots": "High self-citation rate (0.54) limits uptake of sociological and critical perspectives; diagnostic criteria remain phenotype-based despite known heterogeneity.",
+      "key_citations": [
+        "P-690B639DCC",
+        "P-E4EA738246",
+        "P-98F615A890"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "ADHD symptoms are targets for behavioral, cognitive, and family-system interventions; executive function and reward processing are core psychological constructs.",
+      "primary_methods": "RCTs of behavioral interventions, meta-analyses, psychometric validation, parent training studies.",
+      "blind_spots": "Tends to treat diagnostic category as given; underintegrates genetic heterogeneity findings; limited engagement with structural social determinants.",
+      "key_citations": [
+        "P-AE6F23F960",
+        "P-226D5F76B6",
+        "P-317DFF4643"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "ADHD arises from polygenic, highly heritable neurobiological substrates involving distributed brain networks and dopaminergic/noradrenergic systems.",
+      "primary_methods": "GWAS, twin studies, structural and functional MRI, meta-analyses of neuroimaging.",
+      "blind_spots": "Bio-weight of 0.83 leaves minimal room for psychosocial context; neuroimaging findings do not currently translate to clinical diagnosis or individualized treatment.",
+      "key_citations": [
+        "P-7B09F0ACBD",
+        "P-FE08FA71BF",
+        "P-1A6E7DD617",
+        "P-CBB9DD2238"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "ADHD diagnosis rates reflect cultural norms, educational systems, medicalization pressures, and social power structures as much as biological reality.",
+      "primary_methods": "Cross-national comparative studies, qualitative interviews, discourse analysis, historical sociology of diagnosis.",
+      "blind_spots": "Entirely absent from the current corpus; this gap leaves social construction arguments underrepresented and prevents genuine interdisciplinary synthesis.",
+      "key_citations": []
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Foundational questions about the coherence of 'attention' as a construct, whether ADHD meets criteria for disorder, and the normative dimensions of psychiatric classification.",
+      "primary_methods": "Conceptual analysis, historical philosophy of mind, normative argumentation.",
+      "blind_spots": "Primarily conceptual; limited engagement with large-scale empirical datasets; two papers in corpus represent a narrow slice of a rich ongoing debate.",
+      "key_citations": [
+        "P-143F8E23D0",
+        "P-9ACA0F51E7"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "ADHD prevalence is shaped by methodology, diagnostic criteria, and socioeconomic context; population-level trends require careful disaggregation of artefact from true change.",
+      "primary_methods": "Systematic reviews, meta-analyses, registry studies, survey-based prevalence estimation.",
+      "blind_spots": "Tends to treat diagnosis as a stable endpoint; limited engagement with neurobiological substrates or qualitative illness experience.",
+      "key_citations": [
+        "P-1540409C45",
+        "P-4D6FDD1011",
+        "P-62A7E915C0",
+        "P-46188BEC3B"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "ADHD and neurodivergence are reframed as natural variation; disability and dysfunction are relational outcomes of mismatched environments, not intrinsic deficits.",
+      "primary_methods": "Participatory research, autoethnography, neurodiversity advocacy, critical discourse analysis.",
+      "blind_spots": "Absent from corpus except for one heterodox theoretical paper; risk of dismissing genuine impairment and pharmacological benefit without engagement with clinical evidence.",
+      "key_citations": [
+        "P-5D108AACA8"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "ADHD as a Valid Heritable Neurodevelopmental Disorder",
+      "tier": "mainstream_consensus",
+      "core_claim": "ADHD is a real, biologically grounded condition with ~74% heritability, identifiable genetic risk loci, neurobiological correlates, and evidence-based pharmacological treatments.",
+      "evidence_status": "Strongly supported by twin studies, GWAS, neuroimaging consortia, and RCT-based treatment meta-analyses across the lifespan.",
+      "mainstream_response": "This is the consensus position underpinning DSM-5-TR and ICD-11 classification; not seriously contested in peer-reviewed literature.",
+      "citations": [
+        "P-7B09F0ACBD",
+        "P-FE08FA71BF",
+        "P-E4EA738246",
+        "P-98F615A890"
+      ]
+    },
+    {
+      "theory_name": "ADHD Overdiagnosis and Diminishing Returns Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Rising ADHD diagnosis rates reflect diagnostic expansion and misclassification of milder presentations; treatment benefits may not outweigh harms for borderline cases.",
+      "evidence_status": "Substantiated by a scoping review of 334 studies showing diagnostic reservoir expansion and severity-spectrum dilution; direct benefit-harm data for mild cases remain sparse.",
+      "mainstream_response": "Acknowledged as a legitimate concern requiring careful threshold calibration, but does not negate validity of ADHD for clearly impaired individuals.",
+      "citations": [
+        "P-BEE467CFC1",
+        "P-0BD8FA79FF",
+        "P-62A7E915C0"
+      ]
+    },
+    {
+      "theory_name": "Late-Onset and Adult ADHD as Distinct Nosological Entities",
+      "tier": "active_debate",
+      "core_claim": "ADHD can present or be first identified in adulthood without clear childhood onset, challenging the neurodevelopmental onset requirement and existing diagnostic criteria.",
+      "evidence_status": "Up to 70% of childhood ADHD persists into adulthood, but de novo adult-onset cases are documented and not fully explained by missed childhood diagnosis.",
+      "mainstream_response": "DSM-5-TR already raised age-of-onset criterion to 12; active debate remains about whether adult-onset cases represent a distinct subtype or retrospective recall failures.",
+      "citations": [
+        "P-690B639DCC",
+        "P-AAEC1B9CC4",
+        "P-4D6FDD1011"
+      ]
+    },
+    {
+      "theory_name": "Global Brain Dysfunction Model vs. Localizationist Network Accounts",
+      "tier": "active_debate",
+      "core_claim": "Rather than dysfunction in specific circuits (e.g., frontoparietal, default network), ADHD may reflect distributed global brain dysregulation that defies network-level localization.",
+      "evidence_status": "Recent whole-brain neuroimaging meta-analyses fail to spatially converge, supporting a global dysfunction framing over traditional triple-network or prefrontal models.",
+      "mainstream_response": "The global model is gaining traction in large-scale consortia work but remains empirically contested; both localized and distributed accounts have supporting data.",
+      "citations": [
+        "P-CBB9DD2238",
+        "P-1A6E7DD617",
+        "P-69B46B4A91"
+      ]
+    },
+    {
+      "theory_name": "Neurodiversity as Biodiversity: ADHD as Natural Variation",
+      "tier": "heterodox_minority",
+      "core_claim": "ADHD represents natural neurological variation rather than disorder; dysfunction is relational—a mismatch between neurology and social environment—requiring ecological accommodation, not cure.",
+      "evidence_status": "Theoretically coherent and influential in advocacy contexts; lacks large-scale empirical operationalization within clinical trial or epidemiological frameworks.",
+      "mainstream_response": "Acknowledged as a valuable social perspective but insufficient as a clinical framework; does not account for severe impairment, pharmacological efficacy, or genetic risk architecture.",
+      "citations": [
+        "P-5D108AACA8",
+        "P-9ACA0F51E7"
+      ]
+    },
+    {
+      "theory_name": "ADHD as Fabricated Diagnosis / Pure Social Construct",
+      "tier": "fringe_or_discredited",
+      "core_claim": "ADHD does not reflect a real biological condition but is a socially constructed label serving educational, pharmaceutical, or social-control interests with no meaningful neurobiological basis.",
+      "evidence_status": "Contradicted by robust genetic heritability data, genome-wide association studies, neurobiological findings, and replicated pharmacological efficacy across independent trials.",
+      "mainstream_response": "Rejected by peer-reviewed consensus; absent from the empirical corpus. Social and contextual influences on diagnosis rates are legitimate, but do not negate the biological validity of the construct.",
+      "citations": [
+        "P-7B09F0ACBD",
+        "P-FE08FA71BF",
+        "P-CBB9DD2238"
+      ]
+    }
+  ]
+}

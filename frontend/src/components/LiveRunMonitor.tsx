@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { subscribeRunStream } from '../api';
 import type { ResearchRun } from '../types';
 
@@ -7,21 +7,37 @@ interface LiveRunMonitorProps {
   onFinished: () => void;
 }
 
-const STAGE_META = [
+const CORE_STAGE_META = [
   { key: 'discovery', label: 'Agent 2: Discovery' },
   { key: 'extraction', label: 'Agent 3: Extraction' },
   { key: 'analysis', label: 'Agent 5: Data Analysis' },
-  { key: 'synthesis', label: 'Agent 4: 3-Tier Synthesis' },
-  { key: 'audit', label: 'Agent 6: Independent Audit' },
+  { key: 'synthesis', label: 'Agent 4: Executive Hub' },
+  { key: 'audit', label: 'Agent 6: Base Audit' },
+];
+
+const TIER_STAGE_META = [
+  { key: 'synthesis', label: 'Agent 4: Reading-Level Synthesis' },
+  { key: 'audit', label: 'Agent 6: Scoped Tier Audit' },
 ];
 
 export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
+  const isTierJob = run.job_type === 'tier';
+  const stageMeta = isTierJob ? TIER_STAGE_META : CORE_STAGE_META;
+
   const [progress, setProgress] = useState(run.progress_pct);
   const [stageStatus, setStageStatus] = useState<Record<string, string>>(run.stage_status);
   const [costUsd, setCostUsd] = useState(run.total_cost_usd);
   const [status, setStatus] = useState(run.status);
   const [errorMsg, setErrorMsg] = useState(run.error_message);
-  const [logs, setLogs] = useState<string[]>([`[${run.run_id}] Queued ${run.depth} research run (cap $${run.max_cost_usd.toFixed(2)})`]);
+  const [logs, setLogs] = useState<string[]>([
+    isTierJob
+      ? `[${run.run_id}] Queued on-demand ${run.target_tier || ''} explanation page (reusing verified corpus; cap $${run.max_cost_usd.toFixed(2)})`
+      : `[${run.run_id}] Queued ${run.depth} research run (cap $${run.max_cost_usd.toFixed(2)})`,
+  ]);
+
+  // Bug #4 fix: keep onFinished in a ref so parent re-renders NEVER reconnect SSE EventSource!
+  const onFinishedRef = useRef(onFinished);
+  onFinishedRef.current = onFinished;
 
   useEffect(() => {
     const unsub = subscribeRunStream(run.run_id, (ev) => {
@@ -36,27 +52,35 @@ export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
       if (ev.type === 'completed') {
         setStatus('completed');
         setProgress(100);
-        onFinished();
+        onFinishedRef.current();
       } else if (ev.type === 'failed') {
         setStatus('failed');
         setErrorMsg(String(ev.error || 'Research run failed.'));
-        onFinished();
+        onFinishedRef.current();
       }
     });
     return unsub;
-  }, [run.run_id, onFinished]);
+  }, [run.run_id]);
 
   return (
     <section className="monitor-panel" aria-live="polite">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
         <div>
-          <div className="kv-label">Live 6-Agent Pipeline Run · {run.run_id}</div>
+          <div className="kv-label">
+            {isTierJob
+              ? `On-Demand ${(run.target_tier || '').toUpperCase()} Tier Job · ${run.run_id}`
+              : `Live Research Pipeline Run · ${run.run_id}`}
+          </div>
           <strong style={{ fontSize: 15 }}>
             {status === 'completed'
-              ? 'Research dossier completed and audited'
+              ? isTierJob
+                ? `${(run.target_tier || 'Tier').toUpperCase()} explanation page completed and audited`
+                : 'Executive Hub dossier completed and audited'
               : status === 'failed'
                 ? 'Pipeline encountered an error'
-                : `Running ${run.depth} dossier pipeline (${progress}%)`}
+                : isTierJob
+                  ? `Generating ${run.target_tier} explanation page (${progress}%)`
+                  : `Running ${run.depth} dossier pipeline (${progress}%)`}
           </strong>
         </div>
         <div style={{ fontFamily: 'var(--mono)', fontSize: 12.5 }}>
@@ -75,8 +99,11 @@ export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
         />
       </div>
 
-      <div className="stage-pipeline">
-        {STAGE_META.map((st) => {
+      <div
+        className="stage-pipeline"
+        style={isTierJob ? { gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' } : undefined}
+      >
+        {stageMeta.map((st) => {
           const stState = stageStatus[st.key] || 'pending';
           return (
             <div key={st.key} className={`stage-pill ${stState}`}>

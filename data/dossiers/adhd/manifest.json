@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "adhd",
+  "run_id": "run_a14cb6ffdfcc",
+  "updated_at": "2026-12-28T20:44:17.531364+00:00",
+  "manifest_sha256": "8fe4d614d1b1ab6777e45772b2352c973161cdf29bd4de4e06789fdca62a5b56",
+  "research_level": "complete_with_tiers",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 74.6,
+  "controversy_index": 92.3,
+  "bps_overall": {
+    "bio": 0.434,
+    "psycho": 0.35,
+    "social": 0.216
+  },
+  "interdisciplinary_cohesion": 55.4,
+  "audit_score": 87.8,
+  "audit_grade": "B",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "d0182093a65f5868eb39f39703ac919a48b7025bd6f7fb2bc28c143bffc0b051",
+      "word_count": 1738,
+      "generated_at": "2026-12-28T14:51:25.183665+00:00",
+      "audit_score": 87.8,
+      "audit_grade": "B"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "869342ae10c5661ec67d95ecd4d50d9a46894e17356eeeffa07c4c809bb9ce07",
+      "word_count": 8212,
+      "generated_at": "2026-12-28T20:44:17.487068+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "ce6ace0ff68a0f72848d05336d2fd7756f63e909d193eac38790714a11da8e94",
+      "word_count": 290,
+      "generated_at": "2026-12-28T14:48:54.092347+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "ready",
+      "file": "novice.md",
+      "sha256": "9b70ca4b9609a345a9f6bc81ab8e3bb24b101434df8104d155fd404ac5a31474",
+      "word_count": 2497,
+      "generated_at": "2026-12-28T14:51:25.183665+00:00",
+      "audit_score": 87.8,
+      "audit_grade": "B"
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "ready",
+      "file": "intermediate.md",
+      "sha256": "f06546a6399bb8c847ae8f90e52d519cfade0d2e32f4ac088d886bfc91127916",
+      "word_count": 3345,
+      "generated_at": "2026-12-28T14:51:25.183665+00:00",
+      "audit_score": 87.8,
+      "audit_grade": "B"
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "ready",
+      "file": "expert.md",
+      "sha256": "356d76f54a540efed812b52ac32339d5d7d23903bf3c5cc6128d7da416ce8861",
+      "word_count": 4318,
+      "generated_at": "2026-12-28T14:51:25.183665+00:00",
+      "audit_score": 87.8,
+      "audit_grade": "B"
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "18cf0edd14cd94724ac987daab48384481c5cc3f60fbb0731160dabd23b24a79",
+      "word_count": 0,
+      "generated_at": "2026-12-28T14:55:55.087951+00:00",
+      "audit_score": 87.8,
+      "audit_grade": "B"
+    }
+  }
+}

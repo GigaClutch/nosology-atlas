@@ -1,19 +1,70 @@
-import { useCallback, useEffect, useState } from 'react';
-import { Moon, Plus, Sun } from 'lucide-react';
-import { fetchAtlas, fetchHealth, IS_STATIC_MODE, startResearchRun } from './api';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { Moon, Plug, Plus, Sun, X } from 'lucide-react';
+import {
+  fetchAtlas,
+  fetchHealth,
+  getLiveBackendUrl,
+  IS_STATIC_BUILD,
+  isStaticMode,
+  setLiveBackendUrl,
+  startResearchRun,
+  startTierGeneration,
+} from './api';
 import { AddDiagnosisModal } from './components/AddDiagnosisModal';
 import { ResearchModal } from './components/ResearchModal';
-import type { AtlasPayload, DiagnosisNode, HealthPayload, ResearchDepth, ResearchRun } from './types';
-import { AtlasView } from './views/AtlasView';
+import type {
+  AtlasPayload,
+  DiagnosisNode,
+  DocType,
+  HealthPayload,
+  ReaderLevel,
+  ResearchDepth,
+  ResearchRun,
+} from './types';
 import { DossierView } from './views/DossierView';
 
-function parseHashRoute(): { view: 'atlas' | 'dossier'; diagnosisId: string | null } {
-  const hash = window.location.hash.replace(/^#\/?/, '');
-  if (hash.startsWith('diagnosis/')) {
-    const id = decodeURIComponent(hash.slice('diagnosis/'.length));
-    if (id) return { view: 'dossier', diagnosisId: id };
+const AtlasView = lazy(() => import('./views/AtlasView'));
+
+const VALID_PAGES = new Set<DocType>([
+  'main',
+  'bibliography',
+  'analysis',
+  'novice',
+  'intermediate',
+  'expert',
+  'audit',
+]);
+
+interface ParsedRoute {
+  view: 'atlas' | 'dossier';
+  diagnosisId: string | null;
+  page: DocType;
+  citePaperId: string | null;
+}
+
+function parseHashRoute(): ParsedRoute {
+  const raw = window.location.hash.replace(/^#\/?/, '');
+  const [pathPart, queryPart = ''] = raw.split('?');
+  const params = new URLSearchParams(queryPart);
+  const citePaperId = params.get('cite');
+
+  if (pathPart.startsWith('diagnosis/')) {
+    const rest = pathPart.slice('diagnosis/'.length);
+    const segments = rest.split('/').filter(Boolean);
+    const id = segments[0] ? decodeURIComponent(segments[0]) : null;
+    const rawPage = segments[1] ? (decodeURIComponent(segments[1]) as DocType) : 'main';
+    const page: DocType = VALID_PAGES.has(rawPage) ? rawPage : 'main';
+    if (id) {
+      return { view: 'dossier', diagnosisId: id, page, citePaperId };
+    }
   }
-  return { view: 'atlas', diagnosisId: null };
+  return { view: 'atlas', diagnosisId: null, page: 'main', citePaperId: null };
+}
+
+function buildDossierHash(id: string, page: DocType = 'main', cite?: string | null): string {
+  const slug = encodeURIComponent(id);
+  const base = page === 'main' ? `#/diagnosis/${slug}` : `#/diagnosis/${slug}/${page}`;
+  return cite ? `${base}?cite=${encodeURIComponent(cite)}` : base;
 }
 
 export default function App() {
@@ -25,13 +76,17 @@ export default function App() {
   const [health, setHealth] = useState<HealthPayload | null>(null);
   const [loadError, setLoadError] = useState('');
 
-  const [route, setRoute] = useState(parseHashRoute);
-  const [selectedId, setSelectedId] = useState<string | null>('major_depressive_disorder');
+  const [route, setRoute] = useState<ParsedRoute>(parseHashRoute);
+  const [selectedId, setSelectedId] = useState<string | null>(
+    () => parseHashRoute().diagnosisId || 'major_depressive_disorder'
+  );
   const [researchTarget, setResearchTarget] = useState<{
     node: DiagnosisNode;
     hasExisting: boolean;
   } | null>(null);
   const [showAddModal, setShowAddModal] = useState(false);
+  const [showBackendModal, setShowBackendModal] = useState(false);
+  const [backendUrlInput, setBackendUrlInput] = useState(getLiveBackendUrl);
   const [activeRun, setActiveRun] = useState<ResearchRun | null>(null);
 
   useEffect(() => {
@@ -55,36 +110,64 @@ export default function App() {
   }, [loadData]);
 
   useEffect(() => {
-    const onHash = () => setRoute(parseHashRoute());
+    const onHash = () => {
+      const parsed = parseHashRoute();
+      setRoute(parsed);
+      if (parsed.diagnosisId) setSelectedId(parsed.diagnosisId);
+    };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
-  const openAtlas = () => {
+  const openAtlas = useCallback(() => {
     window.location.hash = '#/atlas';
-    setRoute({ view: 'atlas', diagnosisId: null });
-  };
+    setRoute({ view: 'atlas', diagnosisId: null, page: 'main', citePaperId: null });
+  }, []);
 
-  const openDossier = (id: string) => {
+  const openDossier = useCallback((id: string, page: DocType = 'main', cite?: string | null) => {
     setSelectedId(id);
-    window.location.hash = `#/diagnosis/${encodeURIComponent(id)}`;
-    setRoute({ view: 'dossier', diagnosisId: id });
-  };
+    window.location.hash = buildDossierHash(id, page, cite);
+    setRoute({ view: 'dossier', diagnosisId: id, page, citePaperId: cite || null });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleNavigatePage = useCallback(
+    (page: DocType, cite?: string | null) => {
+      if (!route.diagnosisId) return;
+      openDossier(route.diagnosisId, page, cite);
+    },
+    [route.diagnosisId, openDossier]
+  );
 
   const handleLaunchResearch = async (opts: {
     depth: ResearchDepth;
     max_cost_usd: number;
     start_from_stage?: 'discovery' | 'extraction' | 'analysis' | 'synthesis' | 'audit';
+    include_tiers?: boolean;
   }) => {
     if (!researchTarget) return;
     const run = await startResearchRun(researchTarget.node.id, opts);
     setActiveRun(run);
-    openDossier(researchTarget.node.id);
+    openDossier(researchTarget.node.id, 'main');
   };
+
+  const handleGenerateTier = useCallback(async (diagnosisId: string, tier: ReaderLevel) => {
+    const run = await startTierGeneration(diagnosisId, tier);
+    setActiveRun(run);
+  }, []);
+
+  const handleSaveBackendUrl = () => {
+    setLiveBackendUrl(backendUrlInput);
+    setShowBackendModal(false);
+    loadData();
+  };
+
+  const staticOnly = isStaticMode();
+  const connectedLiveUrl = IS_STATIC_BUILD ? getLiveBackendUrl() : '';
 
   return (
     <div className="app-shell">
-      <header className="topbar">
+      <header className="topbar no-print">
         <button type="button" className="brand" onClick={openAtlas}>
           <span className="brand-title">Nosology Atlas</span>
           <span className="brand-sub">Psychiatric Comorbidity &amp; Meta-Research</span>
@@ -102,9 +185,9 @@ export default function App() {
             <button
               type="button"
               className={`nav-tab ${route.view === 'dossier' ? 'active' : ''}`}
-              onClick={() => openDossier(selectedId)}
+              onClick={() => openDossier(selectedId, 'main')}
             >
-              Active Dossier
+              Active Diagnosis
             </button>
           )}
         </nav>
@@ -113,12 +196,29 @@ export default function App() {
           {atlas && (
             <div className="stat-chip">
               <strong>{atlas.meta.total_diagnoses}</strong> conditions ·{' '}
-              <strong>{atlas.meta.total_edges}</strong> links ·{' '}
-              <strong>{atlas.meta.researched_count}</strong> researched
+              <strong>{atlas.meta.researched_count}</strong> full hubs
+              {(atlas.meta.preliminary_count ?? 0) > 0 && (
+                <>
+                  {' '}· <strong>{atlas.meta.preliminary_count}</strong> indexed
+                </>
+              )}
             </div>
           )}
 
-          {!IS_STATIC_MODE && (
+          {IS_STATIC_BUILD && (
+            <button
+              type="button"
+              id="btn-connect-backend"
+              className="btn btn-sm"
+              onClick={() => setShowBackendModal(true)}
+              title="Connect to a local ./run.sh backend for live agent runs"
+            >
+              <Plug size={13} />
+              {connectedLiveUrl ? 'Live Connected' : 'Connect Backend'}
+            </button>
+          )}
+
+          {!staticOnly && (
             <button
               type="button"
               id="btn-add-condition"
@@ -142,16 +242,18 @@ export default function App() {
         </div>
       </header>
 
-      <div className="disclaimer-strip">
+      <div className="disclaimer-strip no-print">
         <span>
           Interdisciplinary meta-research atlas for scholarly and educational exploration — not clinical diagnosis or medical advice.
         </span>
         <span>
-          {IS_STATIC_MODE
-            ? 'Read-only static edition'
-            : health?.llm_configured
-              ? `Live agents ready (${health.llm_provider})`
-              : 'Local explorer mode · Add API key in .env to run live research agents'}
+          {staticOnly
+            ? 'Public static edition · Connect local backend for live generation'
+            : connectedLiveUrl
+              ? `Connected to live backend (${connectedLiveUrl})`
+              : health?.llm_configured
+                ? `Live agents ready (${health.llm_provider})`
+                : 'Local explorer mode · Add API key in .env for live agents'}
         </span>
       </div>
 
@@ -160,38 +262,61 @@ export default function App() {
           <div className="alert-banner error">
             <strong>Connection Error:</strong> {loadError}
           </div>
-          <button type="button" className="btn" onClick={loadData}>
-            Retry
-          </button>
+          <div style={{ display: 'flex', gap: 8 }}>
+            <button type="button" className="btn" onClick={loadData}>
+              Retry
+            </button>
+            {connectedLiveUrl && (
+              <button
+                type="button"
+                className="btn"
+                onClick={() => {
+                  setLiveBackendUrl('');
+                  setBackendUrlInput('');
+                  loadData();
+                }}
+              >
+                Reset to Static Edition
+              </button>
+            )}
+          </div>
         </div>
       )}
 
       {atlas && route.view === 'atlas' && (
-        <AtlasView
-          diagnoses={atlas.diagnoses}
-          edges={atlas.edges}
-          selectedId={selectedId}
-          theme={theme}
-          onSelect={(id) => setSelectedId(id)}
-          onOpenDossier={openDossier}
-          onRequestResearch={(node) =>
-            setResearchTarget({ node, hasExisting: node.research_status === 'researched' })
-          }
-        />
+        <Suspense fallback={<div className="dossier-page"><p style={{ color: 'var(--muted)' }}>Loading interactive comorbidity atlas…</p></div>}>
+          <AtlasView
+            diagnoses={atlas.diagnoses}
+            edges={atlas.edges}
+            selectedId={selectedId}
+            theme={theme}
+            onSelect={(id) => setSelectedId(id)}
+            onOpenDossier={(id) => openDossier(id, 'main')}
+            onRequestResearch={(node) =>
+              setResearchTarget({ node, hasExisting: node.research_status === 'researched' })
+            }
+          />
+        </Suspense>
       )}
 
       {atlas && route.view === 'dossier' && route.diagnosisId && (
         <DossierView
           diagnosisId={route.diagnosisId}
+          page={route.page}
+          citePaperId={route.citePaperId}
           allDiagnoses={atlas.diagnoses}
+          health={health}
           activeRun={activeRun}
           onBack={openAtlas}
-          onOpenDiagnosis={openDossier}
+          onNavigatePage={handleNavigatePage}
+          onOpenDiagnosis={(id) => openDossier(id, 'main')}
           onRequestResearch={(node, hasExisting) => setResearchTarget({ node, hasExisting })}
+          onGenerateTier={handleGenerateTier}
           onRunFinished={() => {
             loadData();
             setActiveRun(null);
           }}
+          onOpenBackendModal={() => setShowBackendModal(true)}
         />
       )}
 
@@ -214,6 +339,68 @@ export default function App() {
             setSelectedId(newNode.id);
           }}
         />
+      )}
+
+      {showBackendModal && (
+        <div
+          className="modal-backdrop no-print"
+          role="dialog"
+          aria-modal="true"
+          onClick={() => setShowBackendModal(false)}
+        >
+          <div className="modal-card" onClick={(e) => e.stopPropagation()}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
+              <h2 className="modal-title" style={{ margin: 0 }}>
+                Connect Live Local Backend
+              </h2>
+              <button
+                type="button"
+                className="btn btn-icon"
+                onClick={() => setShowBackendModal(false)}
+                aria-label="Close"
+              >
+                <X size={16} />
+              </button>
+            </div>
+            <p style={{ fontSize: 13, color: 'var(--ink-secondary)', lineHeight: 1.55, margin: '0 0 14px' }}>
+              Start <code>./run.sh</code> locally on your computer and enter its URL (default{' '}
+              <code>http://127.0.0.1:8742</code>) to run live 6-agent research and generate Novice, Intermediate, or
+              Expert reading-level pages directly from this web app. Leave blank to return to the read-only static edition.
+            </p>
+            <label style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 12.5 }}>
+              <span style={{ fontWeight: 600 }}>Backend Base URL</span>
+              <input
+                type="url"
+                className="input-field"
+                placeholder="http://127.0.0.1:8742"
+                value={backendUrlInput}
+                onChange={(e) => setBackendUrlInput(e.target.value)}
+              />
+            </label>
+            <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8, marginTop: 18 }}>
+              {connectedLiveUrl && (
+                <button
+                  type="button"
+                  className="btn"
+                  onClick={() => {
+                    setBackendUrlInput('');
+                    setLiveBackendUrl('');
+                    setShowBackendModal(false);
+                    loadData();
+                  }}
+                >
+                  Disconnect
+                </button>
+              )}
+              <button type="button" className="btn" onClick={() => setShowBackendModal(false)}>
+                Cancel
+              </button>
+              <button type="button" className="btn btn-primary" onClick={handleSaveBackendUrl}>
+                Save &amp; Connect
+              </button>
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );

@@ -1,5 +1,5 @@
 import React from 'react';
-import type { DiagnosisStatus, EpistemicTier, RelationshipType } from '../types';
+import type { DiagnosisStatus, EpistemicTier, PaperRecord, RelationshipType } from '../types';
 
 export const CLUSTER_META: Record<string, { label: string; color: string }> = {
   mood: { label: 'Mood', color: '#3b6ea5' },
@@ -60,9 +60,40 @@ export function formatStudyDesign(raw: string): string {
     .replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
+export function downloadTextFile(filename: string, content: string, mime = 'text/markdown;charset=utf-8'): void {
+  const blob = new Blob([content], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+export function buildBibTeX(papers: PaperRecord[]): string {
+  return papers
+    .map((p) => {
+      const key = p.id.replace(/[^a-zA-Z0-9]/g, '');
+      const authors = p.authors.length ? p.authors.join(' and ') : 'Unknown';
+      const fields = [
+        `  title = {${p.title.replace(/[{}]/g, '')}}`,
+        `  author = {${authors.replace(/[{}]/g, '')}}`,
+        p.year ? `  year = {${p.year}}` : null,
+        p.venue ? `  journal = {${p.venue.replace(/[{}]/g, '')}}` : null,
+        p.doi ? `  doi = {${p.doi}}` : null,
+        p.url ? `  url = {${p.url}}` : null,
+        `  note = {Nosology Atlas ID: ${p.id}; Discipline: ${p.primary_discipline}}`,
+      ].filter(Boolean);
+      return `@article{${key},\n${fields.join(',\n')}\n}`;
+    })
+    .join('\n\n');
+}
+
 /**
- * Lightweight, safe Markdown-to-React renderer supporting paragraphs, headings, bold/italic,
- * bullet lists, and interactive clickable `[P-XXXXXXXXXX]` paper citations.
+ * Lightweight, safe Markdown-to-React renderer supporting paragraphs, headings, bold/italic/code,
+ * bullet lists, blockquotes, GFM tables, and interactive clickable `[P-XXXXXXXXXX]` citations.
  */
 export function RichMarkdown({
   text,
@@ -74,8 +105,7 @@ export function RichMarkdown({
   if (!text) return null;
 
   const renderInline = (line: string, keyPrefix: string): React.ReactNode[] => {
-    // Split on citations [P-XXXX], **bold**, and *italic*
-    const tokenRegex = /(\[P-[A-Z0-9]{6,16}\]|\*\*[^*]+\*\*|\*[^*]+\*)/g;
+    const tokenRegex = /(\[P-[A-Z0-9]{6,16}\]|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
     const parts = line.split(tokenRegex);
     return parts.map((part, idx) => {
       const k = `${keyPrefix}-${idx}`;
@@ -99,6 +129,9 @@ export function RichMarkdown({
       if (part.startsWith('*') && part.endsWith('*')) {
         return <em key={k}>{part.slice(1, -1)}</em>;
       }
+      if (part.startsWith('`') && part.endsWith('`')) {
+        return <code key={k}>{part.slice(1, -1)}</code>;
+      }
       return <React.Fragment key={k}>{part}</React.Fragment>;
     });
   };
@@ -108,15 +141,70 @@ export function RichMarkdown({
     <div className="prose">
       {blocks.map((block, bIdx) => {
         const trimmed = block.trim();
+        if (trimmed === '---' || trimmed === '***') {
+          return <hr key={bIdx} className="prose-hr" />;
+        }
         if (trimmed.startsWith('### ')) {
           return <h4 key={bIdx}>{renderInline(trimmed.slice(4), `h4-${bIdx}`)}</h4>;
         }
         if (trimmed.startsWith('## ')) {
           return <h3 key={bIdx}>{renderInline(trimmed.slice(3), `h3-${bIdx}`)}</h3>;
         }
+        if (trimmed.startsWith('# ')) {
+          return <h3 key={bIdx}>{renderInline(trimmed.slice(2), `h2-${bIdx}`)}</h3>;
+        }
         const lines = trimmed.split('\n');
-        const isList = lines.every((l) => /^\s*[-*•]\s+/.test(l));
-        if (isList) {
+        // Blockquotes
+        if (lines.every((l) => /^\s*>\s?/.test(l))) {
+          return (
+            <blockquote key={bIdx} className="quote-block">
+              {renderInline(
+                lines.map((l) => l.replace(/^\s*>\s?/, '')).join(' '),
+                `bq-${bIdx}`
+              )}
+            </blockquote>
+          );
+        }
+        // GFM table
+        if (
+          lines.length >= 2 &&
+          lines[0].trim().startsWith('|') &&
+          /^\|?[\s:-]+\|/.test(lines[1].trim())
+        ) {
+          const splitRow = (r: string) =>
+            r
+              .trim()
+              .replace(/^\|/, '')
+              .replace(/\|$/, '')
+              .split('|')
+              .map((c) => c.trim());
+          const headers = splitRow(lines[0]);
+          const bodyRows = lines.slice(2).map(splitRow);
+          return (
+            <div key={bIdx} style={{ overflowX: 'auto', margin: '12px 0' }}>
+              <table className="data-table">
+                <thead>
+                  <tr>
+                    {headers.map((h, hi) => (
+                      <th key={hi}>{renderInline(h, `th-${bIdx}-${hi}`)}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {bodyRows.map((row, ri) => (
+                    <tr key={ri} style={{ cursor: 'default' }}>
+                      {row.map((cell, ci) => (
+                        <td key={ci}>{renderInline(cell, `td-${bIdx}-${ri}-${ci}`)}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+        // Unordered list
+        if (lines.every((l) => /^\s*[-*•]\s+/.test(l))) {
           return (
             <ul key={bIdx}>
               {lines.map((l, li) => (

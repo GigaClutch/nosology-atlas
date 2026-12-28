@@ -130,6 +130,32 @@ CREATE TABLE IF NOT EXISTS audit_records (
     diagnosis_id TEXT NOT NULL REFERENCES diagnoses(id) ON DELETE CASCADE,
     payload_json TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS diagnosis_documents (
+    diagnosis_id TEXT NOT NULL REFERENCES diagnoses(id) ON DELETE CASCADE,
+    doc_type TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'not_generated',
+    run_id TEXT NOT NULL DEFAULT '',
+    content_md TEXT NOT NULL DEFAULT '',
+    payload_json TEXT NOT NULL DEFAULT '{}',
+    content_sha256 TEXT NOT NULL DEFAULT '',
+    word_count INTEGER NOT NULL DEFAULT 0,
+    audit_score REAL,
+    audit_grade TEXT,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (diagnosis_id, doc_type)
+);
+
+CREATE TABLE IF NOT EXISTS document_audits (
+    diagnosis_id TEXT NOT NULL REFERENCES diagnoses(id) ON DELETE CASCADE,
+    scope TEXT NOT NULL,
+    run_id TEXT NOT NULL DEFAULT '',
+    overall_score REAL NOT NULL DEFAULT 0.0,
+    grade TEXT NOT NULL DEFAULT 'D',
+    payload_json TEXT NOT NULL,
+    audited_at TEXT NOT NULL,
+    PRIMARY KEY (diagnosis_id, scope)
+);
 """
 
 
@@ -162,6 +188,19 @@ class AtlasDB:
     def _init_schema(self) -> None:
         with self.transaction() as conn:
             conn.executescript(SCHEMA_SQL)
+            # Idempotent additive column migrations for existing Phase 1 databases
+            diag_cols = {r["name"] for r in conn.execute("PRAGMA table_info(diagnoses)").fetchall()}
+            if "available_docs_json" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN available_docs_json TEXT NOT NULL DEFAULT '{}'")
+            if "manifest_sha256" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN manifest_sha256 TEXT NOT NULL DEFAULT ''")
+            run_cols = {r["name"] for r in conn.execute("PRAGMA table_info(research_runs)").fetchall()}
+            if "job_type" not in run_cols:
+                conn.execute("ALTER TABLE research_runs ADD COLUMN job_type TEXT NOT NULL DEFAULT 'core'")
+            if "target_tier" not in run_cols:
+                conn.execute("ALTER TABLE research_runs ADD COLUMN target_tier TEXT")
+            if "parent_run_id" not in run_cols:
+                conn.execute("ALTER TABLE research_runs ADD COLUMN parent_run_id TEXT")
 
     # ------------------------------------------------------------------
     # Diagnoses
@@ -170,6 +209,9 @@ class AtlasDB:
     @staticmethod
     def _row_to_diagnosis(row: sqlite3.Row) -> DiagnosisNode:
         metrics_raw = json.loads(row["metrics_json"] or "{}")
+        keys = row.keys()
+        avail_raw = row["available_docs_json"] if "available_docs_json" in keys else "{}"
+        m_sha = row["manifest_sha256"] if "manifest_sha256" in keys else ""
         return DiagnosisNode(
             id=row["id"],
             name=row["name"],
@@ -194,6 +236,8 @@ class AtlasDB:
             bps_bio=row["bps_bio"],
             bps_psycho=row["bps_psycho"],
             bps_social=row["bps_social"],
+            available_docs=json.loads(avail_raw or "{}"),
+            manifest_sha256=m_sha or "",
             metrics=NodeMetrics(**metrics_raw) if metrics_raw else NodeMetrics(),
             created_at=row["created_at"],
             updated_at=row["updated_at"],
@@ -507,10 +551,10 @@ class AtlasDB:
             conn.execute(
                 """
                 INSERT INTO research_runs (
-                    run_id, diagnosis_id, depth, max_cost_usd, status,
-                    current_stage, progress_pct, stage_status_json,
+                    run_id, diagnosis_id, depth, max_cost_usd, job_type, target_tier, parent_run_id,
+                    status, current_stage, progress_pct, stage_status_json,
                     total_cost_usd, error_message, started_at, completed_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(run_id) DO UPDATE SET
                     status = excluded.status,
                     current_stage = excluded.current_stage,
@@ -525,6 +569,9 @@ class AtlasDB:
                     run.diagnosis_id,
                     run.depth.value,
                     run.max_cost_usd,
+                    run.job_type,
+                    run.target_tier.value if run.target_tier else None,
+                    run.parent_run_id,
                     run.status,
                     run.current_stage,
                     run.progress_pct,
@@ -536,27 +583,33 @@ class AtlasDB:
                 ),
             )
 
+    @staticmethod
+    def _row_to_run(row: sqlite3.Row) -> ResearchRun:
+        keys = row.keys()
+        return ResearchRun(
+            run_id=row["run_id"],
+            diagnosis_id=row["diagnosis_id"],
+            depth=row["depth"],
+            max_cost_usd=row["max_cost_usd"],
+            job_type=row["job_type"] if "job_type" in keys and row["job_type"] else "core",
+            target_tier=row["target_tier"] if "target_tier" in keys else None,
+            parent_run_id=row["parent_run_id"] if "parent_run_id" in keys else None,
+            status=row["status"],
+            current_stage=row["current_stage"],
+            progress_pct=row["progress_pct"],
+            stage_status=json.loads(row["stage_status_json"] or "{}"),
+            total_cost_usd=row["total_cost_usd"],
+            error_message=row["error_message"],
+            started_at=row["started_at"],
+            completed_at=row["completed_at"],
+        )
+
     def get_run(self, run_id: str) -> ResearchRun | None:
         with self.transaction() as conn:
             row = conn.execute(
                 "SELECT * FROM research_runs WHERE run_id = ?", (run_id,)
             ).fetchone()
-            if not row:
-                return None
-            return ResearchRun(
-                run_id=row["run_id"],
-                diagnosis_id=row["diagnosis_id"],
-                depth=row["depth"],
-                max_cost_usd=row["max_cost_usd"],
-                status=row["status"],
-                current_stage=row["current_stage"],
-                progress_pct=row["progress_pct"],
-                stage_status=json.loads(row["stage_status_json"] or "{}"),
-                total_cost_usd=row["total_cost_usd"],
-                error_message=row["error_message"],
-                started_at=row["started_at"],
-                completed_at=row["completed_at"],
-            )
+            return self._row_to_run(row) if row else None
 
     def list_runs_for_diagnosis(self, diagnosis_id: str) -> list[ResearchRun]:
         with self.transaction() as conn:
@@ -564,23 +617,7 @@ class AtlasDB:
                 "SELECT * FROM research_runs WHERE diagnosis_id = ? ORDER BY started_at DESC",
                 (diagnosis_id,),
             ).fetchall()
-            return [
-                ResearchRun(
-                    run_id=r["run_id"],
-                    diagnosis_id=r["diagnosis_id"],
-                    depth=r["depth"],
-                    max_cost_usd=r["max_cost_usd"],
-                    status=r["status"],
-                    current_stage=r["current_stage"],
-                    progress_pct=r["progress_pct"],
-                    stage_status=json.loads(r["stage_status_json"] or "{}"),
-                    total_cost_usd=r["total_cost_usd"],
-                    error_message=r["error_message"],
-                    started_at=r["started_at"],
-                    completed_at=r["completed_at"],
-                )
-                for r in rows
-            ]
+            return [self._row_to_run(r) for r in rows]
 
     def save_papers(self, run_id: str, papers: list[PaperRecord]) -> None:
         with self.transaction() as conn:
@@ -667,3 +704,295 @@ class AtlasDB:
                 "SELECT payload_json FROM audit_records WHERE run_id = ?", (run_id,)
             ).fetchone()
             return AuditScorecard.model_validate_json(row["payload_json"]) if row else None
+
+    # ------------------------------------------------------------------
+    # Phase 2 Per-Document & Scoped Audit Tables + Disk Manifest Sync
+    # ------------------------------------------------------------------
+
+    def save_document(
+        self,
+        *,
+        diagnosis_id: str,
+        doc_type: str,
+        status: str,
+        run_id: str = "",
+        content_md: str = "",
+        payload_json: str = "{}",
+        content_sha256: str = "",
+        word_count: int = 0,
+        audit_score: float | None = None,
+        audit_grade: str | None = None,
+    ) -> None:
+        now = utc_now_iso()
+        with self.transaction() as conn:
+            conn.execute(
+                """
+                INSERT INTO diagnosis_documents (
+                    diagnosis_id, doc_type, status, run_id, content_md, payload_json,
+                    content_sha256, word_count, audit_score, audit_grade, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(diagnosis_id, doc_type) DO UPDATE SET
+                    status = excluded.status,
+                    run_id = CASE WHEN excluded.run_id != '' THEN excluded.run_id ELSE diagnosis_documents.run_id END,
+                    content_md = CASE WHEN excluded.content_md != '' THEN excluded.content_md ELSE diagnosis_documents.content_md END,
+                    payload_json = CASE WHEN excluded.payload_json != '{}' THEN excluded.payload_json ELSE diagnosis_documents.payload_json END,
+                    content_sha256 = CASE WHEN excluded.content_sha256 != '' THEN excluded.content_sha256 ELSE diagnosis_documents.content_sha256 END,
+                    word_count = CASE WHEN excluded.word_count > 0 THEN excluded.word_count ELSE diagnosis_documents.word_count END,
+                    audit_score = COALESCE(excluded.audit_score, diagnosis_documents.audit_score),
+                    audit_grade = COALESCE(excluded.audit_grade, diagnosis_documents.audit_grade),
+                    updated_at = excluded.updated_at
+                """,
+                (
+                    diagnosis_id,
+                    doc_type,
+                    status,
+                    run_id,
+                    content_md,
+                    payload_json,
+                    content_sha256,
+                    word_count,
+                    audit_score,
+                    audit_grade,
+                    now,
+                ),
+            )
+
+    def get_document(self, diagnosis_id: str, doc_type: str) -> dict[str, object] | None:
+        with self.transaction() as conn:
+            row = conn.execute(
+                "SELECT * FROM diagnosis_documents WHERE diagnosis_id = ? AND doc_type = ?",
+                (diagnosis_id, doc_type),
+            ).fetchone()
+            return dict(row) if row else None
+
+    def list_documents_for_diagnosis(self, diagnosis_id: str) -> dict[str, dict[str, object]]:
+        with self.transaction() as conn:
+            rows = conn.execute(
+                "SELECT * FROM diagnosis_documents WHERE diagnosis_id = ?",
+                (diagnosis_id,),
+            ).fetchall()
+            return {r["doc_type"]: dict(r) for r in rows}
+
+    def save_scoped_audit(self, diagnosis_id: str, scope: str, audit: AuditScorecard) -> None:
+        with self.transaction() as conn:
+            conn.execute(
+                """
+                INSERT INTO document_audits (
+                    diagnosis_id, scope, run_id, overall_score, grade, payload_json, audited_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(diagnosis_id, scope) DO UPDATE SET
+                    run_id = excluded.run_id,
+                    overall_score = excluded.overall_score,
+                    grade = excluded.grade,
+                    payload_json = excluded.payload_json,
+                    audited_at = excluded.audited_at
+                """,
+                (
+                    diagnosis_id,
+                    scope,
+                    audit.run_id,
+                    audit.overall_score,
+                    audit.grade,
+                    audit.model_dump_json(),
+                    audit.audited_at,
+                ),
+            )
+
+    def get_scoped_audits(self, diagnosis_id: str) -> dict[str, AuditScorecard]:
+        with self.transaction() as conn:
+            rows = conn.execute(
+                "SELECT scope, payload_json FROM document_audits WHERE diagnosis_id = ?",
+                (diagnosis_id,),
+            ).fetchall()
+            return {r["scope"]: AuditScorecard.model_validate_json(r["payload_json"]) for r in rows}
+
+    def update_diagnosis_manifest_state(
+        self,
+        *,
+        diagnosis_id: str,
+        available_docs: dict[str, str],
+        manifest_sha256: str,
+        research_status: str | None = None,
+        latest_run_id: str | None = None,
+        audit_score: float | None = None,
+        validity_index: float | None = None,
+        controversy_index: float | None = None,
+        bps_bio: float | None = None,
+        bps_psycho: float | None = None,
+        bps_social: float | None = None,
+    ) -> None:
+        now = utc_now_iso()
+        with self.transaction() as conn:
+            conn.execute(
+                """
+                UPDATE diagnoses SET
+                    available_docs_json = ?,
+                    manifest_sha256 = ?,
+                    research_status = COALESCE(?, research_status),
+                    latest_run_id = COALESCE(?, latest_run_id),
+                    audit_score = COALESCE(?, audit_score),
+                    validity_index = COALESCE(?, validity_index),
+                    controversy_index = COALESCE(?, controversy_index),
+                    bps_bio = COALESCE(?, bps_bio),
+                    bps_psycho = COALESCE(?, bps_psycho),
+                    bps_social = COALESCE(?, bps_social),
+                    updated_at = ?
+                WHERE id = ?
+                """,
+                (
+                    json.dumps(available_docs),
+                    manifest_sha256,
+                    research_status,
+                    latest_run_id,
+                    audit_score,
+                    validity_index,
+                    controversy_index,
+                    bps_bio,
+                    bps_psycho,
+                    bps_social,
+                    now,
+                    diagnosis_id,
+                ),
+            )
+
+    def sync_dossiers_from_disk(self, store: object) -> int:
+        """SHA-256 incremental startup sync: imports any new or updated `data/dossiers/<slug>/` folder into SQLite."""
+        from backend.storage.dossier_store import DossierStore
+
+        assert isinstance(store, DossierStore)
+        synced = 0
+        for slug in store.list_slugs():
+            node = self.get_diagnosis(slug)
+            if not node:
+                continue
+            manifest = store.read_manifest(slug)
+            if not manifest:
+                continue
+            if node.manifest_sha256 and node.manifest_sha256 == manifest.manifest_sha256:
+                continue
+
+            run_id = manifest.run_id or f"disk_{slug[:12]}"
+            existing_run = self.get_run(run_id)
+            if not existing_run:
+                self.save_run(
+                    ResearchRun(
+                        run_id=run_id,
+                        diagnosis_id=slug,
+                        job_type="ingest",
+                        status="completed",
+                        current_stage="completed",
+                        progress_pct=100,
+                        started_at=manifest.updated_at,
+                        completed_at=manifest.updated_at,
+                    )
+                )
+
+            # Bibliography
+            bib = store.read_bibliography(slug)
+            if bib:
+                papers, exts, bib_md = bib
+                self.save_papers(run_id, papers)
+                self.save_extractions(run_id, exts)
+                entry = manifest.documents.get("bibliography")
+                self.save_document(
+                    diagnosis_id=slug,
+                    doc_type="bibliography",
+                    status=entry.status if entry else "ready",
+                    run_id=run_id,
+                    content_md=bib_md,
+                    payload_json=json.dumps(
+                        {
+                            "papers": [p.model_dump() for p in papers],
+                            "extractions": [e.model_dump() for e in exts],
+                        },
+                        ensure_ascii=False,
+                    ),
+                    content_sha256=entry.sha256 if entry else "",
+                    word_count=entry.word_count if entry else 0,
+                )
+
+            # Analysis
+            an = store.read_analysis(slug)
+            if an:
+                analysis, verified_edges, an_md, prelim = an
+                self.save_analysis(analysis.model_copy(update={"run_id": run_id}))
+                if verified_edges:
+                    self.upsert_edges_bulk(verified_edges)
+                entry = manifest.documents.get("analysis")
+                self.save_document(
+                    diagnosis_id=slug,
+                    doc_type="analysis",
+                    status=entry.status if entry else ("preliminary" if prelim else "ready"),
+                    run_id=run_id,
+                    content_md=an_md,
+                    payload_json=analysis.model_dump_json(),
+                    content_sha256=entry.sha256 if entry else "",
+                    word_count=entry.word_count if entry else 0,
+                )
+
+            # Main Executive Hub
+            hub_res = store.read_core_hub(slug)
+            if hub_res:
+                hub, main_md = hub_res
+                entry = manifest.documents.get("main")
+                self.save_document(
+                    diagnosis_id=slug,
+                    doc_type="main",
+                    status=entry.status if entry else "ready",
+                    run_id=run_id,
+                    content_md=main_md,
+                    payload_json=hub.model_dump_json(),
+                    content_sha256=entry.sha256 if entry else "",
+                    word_count=entry.word_count if entry else 0,
+                    audit_score=entry.audit_score if entry else manifest.audit_score,
+                    audit_grade=entry.audit_grade if entry else manifest.audit_grade,
+                )
+
+            # On-demand Reading-Level Tiers
+            for tier_key in ("novice", "intermediate", "expert"):
+                tr_res = store.read_tier(slug, tier_key)
+                if tr_res:
+                    t_rep, t_md = tr_res
+                    entry = manifest.documents.get(tier_key)
+                    self.save_document(
+                        diagnosis_id=slug,
+                        doc_type=tier_key,
+                        status=entry.status if entry else "ready",
+                        run_id=t_rep.run_id or run_id,
+                        content_md=t_md,
+                        payload_json=t_rep.model_dump_json(),
+                        content_sha256=entry.sha256 if entry else "",
+                        word_count=entry.word_count if entry else 0,
+                        audit_score=entry.audit_score if entry else None,
+                        audit_grade=entry.audit_grade if entry else None,
+                    )
+
+            # Scoped Audits
+            aud = store.read_audit(slug)
+            if aud:
+                if aud.base:
+                    self.save_audit(aud.base.model_copy(update={"run_id": run_id}))
+                    self.save_scoped_audit(slug, "base", aud.base)
+                for scope_key, sc in aud.tiers.items():
+                    self.save_scoped_audit(slug, scope_key, sc)
+
+            avail_map = {k: v.status for k, v in manifest.documents.items()}
+            r_status = "researched" if manifest.research_level in ("core_hub", "complete_with_tiers") else "unresearched"
+            self.update_diagnosis_manifest_state(
+                diagnosis_id=slug,
+                available_docs=avail_map,
+                manifest_sha256=manifest.manifest_sha256,
+                research_status=r_status,
+                latest_run_id=run_id if r_status == "researched" else None,
+                audit_score=manifest.audit_score,
+                validity_index=manifest.validity_index,
+                controversy_index=manifest.controversy_index,
+                bps_bio=manifest.bps_overall.bio if manifest.bps_overall else None,
+                bps_psycho=manifest.bps_overall.psycho if manifest.bps_overall else None,
+                bps_social=manifest.bps_overall.social if manifest.bps_overall else None,
+            )
+            synced += 1
+
+        if synced > 0:
+            self.recompute_graph_metrics()
+        return synced

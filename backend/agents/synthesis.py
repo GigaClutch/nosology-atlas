@@ -21,16 +21,21 @@ from pydantic import BaseModel, Field
 from backend.llm.gateway import CostTracker, LLMGateway
 from backend.models import (
     AnalysisArtifact,
+    CoreHubReport,
     DiagnosisNode,
     DiagnosisReport,
     DISCIPLINE_LABELS,
     DisciplinePerspective,
+    KeyTakeaway,
     PaperExtraction,
     PaperRecord,
+    ReaderLevel,
     REPORT_MODULES,
     ReportModuleContent,
     TheoryComparisonRow,
     TieredSummary,
+    TierModuleContent,
+    TierReport,
 )
 
 MODULE_TITLE_MAP = dict(REPORT_MODULES)
@@ -396,3 +401,432 @@ async def repair_report_modules(
             "model_used": model_used,
         }
     )
+
+
+# ---------------------------------------------------------------------------
+# Phase 2 Decoupled Synthesis: Executive Core Hub + On-Demand Tier Pages
+# ---------------------------------------------------------------------------
+
+
+class _RawCoreHubOutput(BaseModel):
+    overview_md: str
+    key_takeaways: list[dict[str, Any]] = Field(default_factory=list)
+    discipline_perspectives: list[DisciplinePerspective] = Field(default_factory=list)
+    theory_comparisons: list[TheoryComparisonRow] = Field(default_factory=list)
+
+
+class _TierModuleItem(BaseModel):
+    module_id: str
+    title: str
+    summary_takeaway: str
+    body_md: str
+    key_citations: list[str] = Field(default_factory=list)
+
+
+class _TierBatchOutput(BaseModel):
+    executive_summary_md: str = ""
+    modules: list[_TierModuleItem] = Field(default_factory=list)
+
+
+CORE_HUB_SYSTEM_PROMPT = """You are Agent 4 (Executive Synthesis & Interdisciplinary Architect) for Nosology Atlas.
+You produce the concise, high-signal Main Diagnosis Page (Executive Overview & Reference Hub) for a psychiatric diagnosis or mental health construct.
+
+Core Rules:
+1. STRICT CITATION FIDELITY: Only cite paper IDs from the VERIFIED PAPER CATALOG using exact bracket notation like [P-1A2B3C4D5E]. NEVER attach a [P-...] citation unless that paper's digest explicitly supports the claim.
+2. QUANTITATIVE HONESTY: Match the EXACT computed figures from AGENT 5 COMPUTED ANALYTICS (Validity Index, Controversy Index, BPS bio/psycho/social shares, Cross-Discipline Cohesion, WEIRD %). Note that Validity/Controversy indices are corpus-derived Agent 5 indicators.
+3. EXECUTIVE HUB PURPOSE: Readers browse this page to immediately grasp the state of research, controversies, biopsychosocial balance, disciplinary interfaces, and mainstream-vs.-fringe landscape—and then click into separate Bibliography, Data Analysis, or Novice/Intermediate/Expert deep explanation pages.
+4. COMPLETENESS:
+   - `overview_md`: 2–3 authoritative paragraphs (~240–340 words) at a clear, accessible informed-reader level with verified [P-...] citations.
+   - `key_takeaways`: ALL 11 dimensions listed in the prompt, each with `dimension_id`, `title`, a punchy 1–2 sentence `takeaway` (with verified inline [P-...] tags), and `citations` (2–5 bare paper IDs like "P-1A2B3C4D5E").
+   - `discipline_perspectives`: 6–7 entries covering psychiatry_clinical, clinical_psychology, neuroscience_genetics, sociology_anthropology, philosophy_of_psychiatry, epidemiology_public_health, and lived_experience_critical. Explicitly call out corpus gaps where sparse.
+   - `theory_comparisons`: 5–6 entries spanning `mainstream_consensus`, `active_debate` / `heterodox_minority`, and `fringe_or_discredited` without strawmanning or false equivalence."""
+
+
+TIER_REGISTER_GUIDANCE: dict[str, str] = {
+    "novice": (
+        "NOVICE READER TIER (Everyday plain English, warm and clear):\n"
+        "- Target ~170–230 words per module (2 crisp paragraphs) + ~200-word executive summary.\n"
+        "- Zero unexplained technical jargon: briefly explain any clinical/research term in plain everyday words.\n"
+        "- NEVER flatten scientific uncertainty, controversies, or corpus limitations—explain debates honestly in accessible language.\n"
+        "- Include verified [P-...] citations naturally at the ends of key sentences."
+    ),
+    "intermediate": (
+        "INTERMEDIATE READER TIER (Informed university / clinician-adjacent / interdisciplinary depth):\n"
+        "- Target ~230–310 words per module (2–3 focused paragraphs) + ~250-word executive summary.\n"
+        "- Introduce core study designs (GWAS, meta-analyses, RCTs, ethnographies), nosology debates (DSM-5-TR vs. ICD-11, HiTOP/RDoC), and cross-disciplinary tensions.\n"
+        "- Ground empirical claims tightly with verified [P-...] citations."
+    ),
+    "expert": (
+        "EXPERT READER TIER (Specialist academic monograph / philosophy-of-science & methodology rigor):\n"
+        "- Target ~300–400 words per module (3 dense, lucid paragraphs) + ~300-word executive summary.\n"
+        "- Engage deeply with construct validity, taxometrics, pleiotropy, WEIRD sampling biases, citation silos, phenomenological critiques, and philosophy of psychiatry (natural kinds, looping effects, epistemic injustice).\n"
+        "- Dense, strictly accurate [P-...] citation grounding throughout."
+    ),
+}
+
+
+TIER_SYNTHESIS_BATCHES: list[tuple[str, list[str], bool]] = [
+    (
+        "Core Epistemology & Frameworks (Modules 1–6)",
+        [
+            "validity_state_of_research",
+            "controversy_fault_lines",
+            "biopsychosocial_balance",
+            "historical_trajectory",
+            "interdisciplinary_interfaces",
+            "mainstream_vs_fringe",
+        ],
+        True,
+    ),
+    (
+        "Nosology, Evidence, Care & Lived Experience (Modules 7–11)",
+        [
+            "nosology_heterogeneity",
+            "evidence_quality_replication",
+            "treatment_landscape",
+            "cross_cultural_demographic",
+            "lived_experience_epistemic",
+        ],
+        False,
+    ),
+]
+
+
+async def synthesize_core_hub(
+    *,
+    node: DiagnosisNode,
+    run_id: str,
+    papers: list[PaperRecord],
+    extractions: list[PaperExtraction],
+    analysis: AnalysisArtifact,
+    llm: LLMGateway,
+    tracker: CostTracker | None = None,
+    emit: Callable[[str, dict[str, Any]], None] | None = None,
+) -> CoreHubReport:
+    """Generate the concise Main Diagnosis Page (Executive Overview & Reference Hub) without 3-tier bloat."""
+    from backend.models import CoreHubReport, KeyTakeaway
+
+    packet = build_evidence_packet(node, papers, extractions, analysis)
+    if emit:
+        emit("synthesis", {"message": f"Synthesizing Executive Hub for {node.name}..."})
+
+    dims_list = "\n".join(f'- `{mid}`: "{title}"' for mid, title in REPORT_MODULES)
+    prompt = (
+        "=== TASK: GENERATE EXECUTIVE OVERVIEW & REFERENCE HUB ===\n"
+        "Produce the Main Diagnosis Page hub JSON with keys:\n"
+        "- `overview_md`: 2–3 cohesive paragraphs (~260–340 words) with strictly verified [P-...] citations.\n"
+        f"- `key_takeaways`: ALL 11 items matching these exact dimension IDs and titles:\n{dims_list}\n"
+        "  Each item: {dimension_id, title, takeaway, citations: ['P-...']}.\n"
+        f"- `discipline_perspectives`: 6–7 entries covering {list(DISCIPLINE_LABELS.keys())}.\n"
+        "- `theory_comparisons`: 5–6 entries spanning mainstream_consensus, active_debate / heterodox_minority, "
+        "and fringe_or_discredited.\n"
+        "Only cite [P-...] IDs present in the VERIFIED PAPER CATALOG."
+    )
+    raw, model_used = await llm.complete_json(
+        system=CORE_HUB_SYSTEM_PROMPT,
+        cached_context=packet,
+        prompt=prompt,
+        schema=_RawCoreHubOutput,
+        role="synthesis",
+        stage="agent4_core_hub",
+        max_tokens=6400,
+        temperature=0.2,
+        prompt_version="hub-v2",
+        tracker=tracker,
+    )
+
+    by_dim: dict[str, KeyTakeaway] = {}
+    for item in raw.key_takeaways:
+        did = str(item.get("dimension_id") or item.get("module_id") or "").strip()
+        if did in MODULE_TITLE_MAP:
+            cites = [str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()]
+            by_dim[did] = KeyTakeaway(
+                dimension_id=did,
+                title=MODULE_TITLE_MAP[did],
+                takeaway=str(item.get("takeaway") or item.get("summary_takeaway") or "").strip(),
+                citations=cites[:6],
+            )
+    ordered_takeaways = [by_dim[mid] for mid, _ in REPORT_MODULES if mid in by_dim]
+
+    if emit:
+        emit(
+            "synthesis",
+            {
+                "takeaways_count": len(ordered_takeaways),
+                "cost_usd": tracker.total_cost_usd if tracker else 0.0,
+                "message": (
+                    f"Executive Hub synthesized ({len(ordered_takeaways)}/11 takeaways, "
+                    f"{len(raw.discipline_perspectives)} discipline interfaces, "
+                    f"{len(raw.theory_comparisons)} theories)."
+                ),
+            },
+        )
+
+    return CoreHubReport(
+        diagnosis_id=node.id,
+        run_id=run_id,
+        overview_md=raw.overview_md.strip(),
+        key_takeaways=ordered_takeaways,
+        discipline_perspectives=raw.discipline_perspectives,
+        theory_comparisons=raw.theory_comparisons,
+        validity_index=analysis.validity_index,
+        controversy_index=analysis.controversy_index,
+        bps_overall=analysis.bps_overall,
+        interdisciplinary_cohesion=analysis.citation_matrix.cross_discipline_index,
+        model_used=model_used,
+        prompt_version="hub-v2",
+        revision_count=0,
+    )
+
+
+async def repair_core_hub(
+    *,
+    node: DiagnosisNode,
+    hub: CoreHubReport,
+    papers: list[PaperRecord],
+    extractions: list[PaperExtraction],
+    analysis: AnalysisArtifact,
+    audit_feedback: str,
+    llm: LLMGateway,
+    tracker: CostTracker | None = None,
+) -> CoreHubReport:
+    """Single-pass targeted repair of the Executive Core Hub based on Agent 6 feedback."""
+    from backend.models import KeyTakeaway
+
+    packet = build_evidence_packet(node, papers, extractions, analysis)
+    prompt = (
+        f"=== AUDIT FEEDBACK REQUIRING CORE HUB REVISION ===\n{audit_feedback}\n\n"
+        f"=== EXISTING CORE HUB TO REPAIR ===\n{hub.model_dump_json()[:12000]}\n\n"
+        "Fix every invalid citation ID, misattributed claim, or missing dimension takeaway flagged above. "
+        "Return the complete repaired JSON {overview_md, key_takeaways, discipline_perspectives, theory_comparisons} "
+        "citing strictly verified [P-...] IDs from the catalog."
+    )
+    raw, model_used = await llm.complete_json(
+        system=CORE_HUB_SYSTEM_PROMPT,
+        cached_context=packet,
+        prompt=prompt,
+        schema=_RawCoreHubOutput,
+        role="synthesis",
+        stage="agent4_hub_repair",
+        max_tokens=6400,
+        temperature=0.15,
+        prompt_version="hub-repair-v2",
+        tracker=tracker,
+    )
+    by_dim: dict[str, KeyTakeaway] = {}
+    for item in raw.key_takeaways:
+        did = str(item.get("dimension_id") or item.get("module_id") or "").strip()
+        if did in MODULE_TITLE_MAP:
+            cites = [str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()]
+            by_dim[did] = KeyTakeaway(
+                dimension_id=did,
+                title=MODULE_TITLE_MAP[did],
+                takeaway=str(item.get("takeaway") or item.get("summary_takeaway") or "").strip(),
+                citations=cites[:6],
+            )
+    ordered = [by_dim[mid] for mid, _ in REPORT_MODULES if mid in by_dim] or hub.key_takeaways
+    return hub.model_copy(
+        update={
+            "overview_md": raw.overview_md.strip() or hub.overview_md,
+            "key_takeaways": ordered,
+            "discipline_perspectives": raw.discipline_perspectives or hub.discipline_perspectives,
+            "theory_comparisons": raw.theory_comparisons or hub.theory_comparisons,
+            "revision_count": hub.revision_count + 1,
+            "model_used": model_used,
+        }
+    )
+
+
+async def synthesize_tier_report(
+    *,
+    node: DiagnosisNode,
+    run_id: str,
+    tier: ReaderLevel,
+    papers: list[PaperRecord],
+    extractions: list[PaperExtraction],
+    analysis: AnalysisArtifact,
+    core_hub: CoreHubReport | None,
+    based_on_main_sha256: str = "",
+    llm: LLMGateway,
+    tracker: CostTracker | None = None,
+    emit: Callable[[str, dict[str, Any]], None] | None = None,
+) -> TierReport:
+    """Generate a single on-demand reading-level explanation page (Novice, Intermediate, or Expert)."""
+    from backend.models import TierModuleContent, TierReport
+
+    packet = build_evidence_packet(node, papers, extractions, analysis)
+    tier_key = tier.value
+    guidance = TIER_REGISTER_GUIDANCE[tier_key]
+
+    hub_anchor = ""
+    if core_hub:
+        takeaway_lines = "\n".join(
+            f"- {kt.dimension_id}: {kt.takeaway}" for kt in core_hub.key_takeaways
+        )
+        hub_anchor = (
+            "\n\n=== CANONICAL MAIN HUB ANCHOR (PRESERVE ALL CAVEATS & NUMBERS) ===\n"
+            f"Overview:\n{core_hub.overview_md[:1800]}\n\nKey Takeaways:\n{takeaway_lines[:2400]}"
+        )
+
+    tier_system = (
+        f"You are Agent 4 (On-Demand Reading-Level Synthesis Agent) writing the standalone {tier_key.upper()} "
+        "Explanation Page for Nosology Atlas.\n\n"
+        f"{guidance}\n\n"
+        "Core Rules:\n"
+        "1. STRICT CITATION FIDELITY: Only cite paper IDs present in the VERIFIED PAPER CATALOG using [P-...] notation.\n"
+        "2. QUANTITATIVE & EPISTEMIC ALIGNMENT: Match Agent 5 analytics and preserve every key uncertainty and caveat from the Main Hub.\n"
+        "3. Return EVERY requested module_id in full Markdown prose (`body_md`) plus a 1-sentence `summary_takeaway` and `key_citations`."
+    )
+
+    if emit:
+        emit(
+            "synthesis",
+            {"message": f"Synthesizing {tier_key.title()} 11-module explanation page for {node.name}..."},
+        )
+
+    async def run_tier_batch(
+        label: str, mod_ids: list[str], include_exec: bool
+    ) -> tuple[str, list[TierModuleContent], str]:
+        mod_list = "\n".join(f'- module_id: `{mid}` | title: "{MODULE_TITLE_MAP[mid]}"' for mid in mod_ids)
+        exec_note = (
+            f"Also write `executive_summary_md` (2–3 paragraphs calibrated for the {tier_key.upper()} reader)."
+            if include_exec
+            else "Leave `executive_summary_md` as an empty string \"\"."
+        )
+        prompt = (
+            f"=== TASK: {tier_key.upper()} TIER BATCH — {label} ===\n"
+            f"{exec_note}\n"
+            f"Generate ALL {len(mod_ids)} modules below calibrated strictly for the {tier_key.upper()} tier:\n"
+            f"{mod_list}{hub_anchor}\n\n"
+            "Return JSON matching {executive_summary_md, modules: [{module_id, title, summary_takeaway, body_md, key_citations}]}."
+        )
+        out, m_name = await llm.complete_json(
+            system=tier_system,
+            cached_context=packet,
+            prompt=prompt,
+            schema=_TierBatchOutput,
+            role="synthesis",
+            stage=f"agent4_tier_{tier_key}",
+            max_tokens=6800,
+            temperature=0.2,
+            prompt_version=f"tier-{tier_key}-v2",
+            tracker=tracker,
+        )
+        converted = [
+            TierModuleContent(
+                module_id=m.module_id,
+                title=MODULE_TITLE_MAP.get(m.module_id, m.title),
+                summary_takeaway=m.summary_takeaway,
+                body_md=m.body_md,
+                key_citations=[c.strip().strip("[]") for c in m.key_citations if c.strip()],
+            )
+            for m in out.modules
+            if m.module_id in MODULE_TITLE_MAP
+        ]
+        if emit:
+            emit(
+                "synthesis",
+                {
+                    "batch": label,
+                    "tier": tier_key,
+                    "modules_done": len(converted),
+                    "cost_usd": tracker.total_cost_usd if tracker else 0.0,
+                    "message": f"Synthesized {tier_key.title()} '{label}' ({len(converted)}/{len(mod_ids)} modules).",
+                },
+            )
+        return out.executive_summary_md.strip(), converted, m_name
+
+    # Run batch 1 first to prime cache, then batch 2
+    exec_md = ""
+    mods_by_id: dict[str, TierModuleContent] = {}
+    model_used = ""
+    for label, mids, inc_exec in TIER_SYNTHESIS_BATCHES:
+        e_txt, b_mods, m_name = await run_tier_batch(label, mids, inc_exec)
+        if e_txt:
+            exec_md = e_txt
+        model_used = m_name
+        for m in b_mods:
+            mods_by_id[m.module_id] = m
+
+    ordered = [mods_by_id[mid] for mid, _ in REPORT_MODULES if mid in mods_by_id]
+    if not exec_md and core_hub:
+        exec_md = core_hub.overview_md
+
+    return TierReport(
+        diagnosis_id=node.id,
+        run_id=run_id,
+        tier=tier,
+        executive_summary_md=exec_md,
+        modules=ordered,
+        based_on_main_sha256=based_on_main_sha256,
+        model_used=model_used,
+        prompt_version=f"tier-{tier_key}-v2",
+        revision_count=0,
+    )
+
+
+async def repair_tier_report(
+    *,
+    node: DiagnosisNode,
+    tier_report: TierReport,
+    papers: list[PaperRecord],
+    extractions: list[PaperExtraction],
+    analysis: AnalysisArtifact,
+    flagged_module_ids: list[str],
+    audit_feedback: str,
+    llm: LLMGateway,
+    tracker: CostTracker | None = None,
+) -> TierReport:
+    """Single-pass targeted repair of flagged modules (or executive_summary) on a single TierReport."""
+    from backend.models import TierModuleContent
+
+    packet = build_evidence_packet(node, papers, extractions, analysis)
+    tier_key = tier_report.tier.value
+    target_ids = [m for m in flagged_module_ids if m in MODULE_TITLE_MAP][:4]
+    fix_exec = "executive_summary" in flagged_module_ids
+    if not target_ids and not fix_exec:
+        return tier_report
+
+    existing_map = {m.module_id: m for m in tier_report.modules}
+    existing_subset = [existing_map[mid].model_dump() for mid in target_ids if mid in existing_map]
+    mod_list = "\n".join(f'- `{mid}`: "{MODULE_TITLE_MAP[mid]}"' for mid in target_ids)
+
+    prompt = (
+        f"=== AUDIT FEEDBACK FOR {tier_key.upper()} TIER REPAIR ===\n{audit_feedback}\n\n"
+        f"=== EXISTING EXECUTIVE SUMMARY ===\n{tier_report.executive_summary_md if fix_exec else '(unchanged)'}\n\n"
+        f"=== EXISTING MODULES TO REPAIR ===\n{json.dumps(existing_subset, ensure_ascii=False)[:10000]}\n\n"
+        f"Repair the flagged content strictly using verified [P-...] IDs from the catalog. "
+        f"{'Return revised `executive_summary_md`.' if fix_exec else 'Leave `executive_summary_md` empty.'}\n"
+        f"Modules to return:\n{mod_list}"
+    )
+    out, model_used = await llm.complete_json(
+        system=f"You are Agent 4 repairing the {tier_key.upper()} Explanation Page.\n\n{TIER_REGISTER_GUIDANCE[tier_key]}",
+        cached_context=packet,
+        prompt=prompt,
+        schema=_TierBatchOutput,
+        role="synthesis",
+        stage=f"agent4_tier_{tier_key}_repair",
+        max_tokens=5600,
+        temperature=0.15,
+        prompt_version=f"tier-{tier_key}-repair-v2",
+        tracker=tracker,
+    )
+    for m in out.modules:
+        if m.module_id in MODULE_TITLE_MAP:
+            existing_map[m.module_id] = TierModuleContent(
+                module_id=m.module_id,
+                title=MODULE_TITLE_MAP[m.module_id],
+                summary_takeaway=m.summary_takeaway,
+                body_md=m.body_md,
+                key_citations=[c.strip().strip("[]") for c in m.key_citations if c.strip()],
+            )
+    ordered = [existing_map[mid] for mid, _ in REPORT_MODULES if mid in existing_map]
+    return tier_report.model_copy(
+        update={
+            "executive_summary_md": out.executive_summary_md.strip() if (fix_exec and out.executive_summary_md.strip()) else tier_report.executive_summary_md,
+            "modules": ordered,
+            "revision_count": tier_report.revision_count + 1,
+            "model_used": model_used,
+        }
+    )
+

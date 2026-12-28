@@ -1,0 +1,163 @@
+{
+  "diagnosis_id": "major_depressive_disorder",
+  "run_id": "run_b938a6628189",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "MDD as a clinically defined syndrome requiring standardized diagnosis (DSM-5/ICD-11) and evidence-based pharmacological and neuromodulation treatment, with growing interest in treatment-resistant subtypes.",
+      "primary_methods": "Randomized controlled trials, network meta-analyses, clinical guidelines, consensus Delphi panels.",
+      "blind_spots": "High self-citation rate (65.8%) limits engagement with social determinants and lived-experience priorities; treatment-resistance criteria remain contested [P-FDA88855D4].",
+      "key_citations": [
+        "P-91BDBA4A25",
+        "P-E5D81011B8",
+        "P-8770D277ED",
+        "P-25DF4AAEBD",
+        "P-E558794D92"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "MDD understood through cognitive-behavioral, rumination, and emotion-regulation models; intervention focus on psychological therapies and culturally adapted approaches.",
+      "primary_methods": "Psychometric validation, RCTs of psychotherapy, phenomenological cluster analysis, cross-cultural adaptation studies.",
+      "blind_spots": "Relatively limited engagement with genetic or neurobiological mechanisms; small sample sizes in some intervention pilots [P-6465B5FEDD].",
+      "key_citations": [
+        "P-6628A1D044",
+        "P-8B91FDA6F7",
+        "P-8FEDFEA8D4",
+        "P-6465B5FEDD",
+        "P-77C6656BBC"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "MDD as a polygenic, neurobiologically heterogeneous disorder with synaptic, neuroendocrine, epigenetic, and gut-brain axis mechanisms; highest biological BPS weighting at 79%.",
+      "primary_methods": "GWAS, neuroimaging, postmortem and blood biomarker studies, systematic reviews of molecular pathways.",
+      "blind_spots": "Social and psychological weighting combined is only ~20%; translational gap between molecular findings and clinical improvement remains large [P-815E62EECD].",
+      "key_citations": [
+        "P-67D6EF126E",
+        "P-8ACB5FEEEE",
+        "P-63632E18B9",
+        "P-F2E91789C7",
+        "P-D47A2A8459",
+        "P-65D37A72A2"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "MDD prevalence and presentation shaped by social context, cultural norms, and lay causal attributions; pandemic framing can shift public beliefs about disorder etiology.",
+      "primary_methods": "Vignette experiments, population surveys, qualitative cultural analysis.",
+      "blind_spots": "Severely underrepresented in this corpus (1 paper; near-isolated citation position); findings on COVID-19 contextualization showed no significant effect for depression specifically [P-F7696BEB66].",
+      "key_citations": [
+        "P-F7696BEB66"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Critically examines whether MDD constitutes a natural kind, whether DSM folk-psychological categories are scientifically adequate, and whether treatment-resistance labels are conceptually coherent.",
+      "primary_methods": "Conceptual analysis, philosophical review, normative argumentation.",
+      "blind_spots": "Limited empirical grounding; philosophical arguments often not integrated into clinical or neuroscientific workflows.",
+      "key_citations": [
+        "P-9ACA0F51E7",
+        "P-FDA88855D4",
+        "P-FAC4C0E8DD"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "MDD as a major global burden shaped by demographic, socioeconomic, and cross-cultural risk factors; highest social BPS weighting among disciplines at 41.5%.",
+      "primary_methods": "Large-scale population surveys, systematic reviews of prevalence, screening protocol development.",
+      "blind_spots": "High self-citation rate (67.6%); cross-cultural diagnostic validity questioned but not fully resolved [P-C63A8E6C93]; WEIRD over-representation limits global inference.",
+      "key_citations": [
+        "P-84C0C0F75C",
+        "P-C63A8E6C93",
+        "P-C4AEA6C190",
+        "P-BC1CD5FC99"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers patient priorities—daily coping, cognitive symptoms, treatment barriers—arguing that research agendas are misaligned with what patients actually need.",
+      "primary_methods": "Patient surveys, database analyses of symptom burden, commentary and advocacy.",
+      "blind_spots": "Zero self-citation rate indicates isolation; small corpus representation (2 papers) means these perspectives have limited influence on mainstream research priorities.",
+      "key_citations": [
+        "P-B1761149EB",
+        "P-5077E27295"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Polygenic-Synaptic Convergence Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "MDD arises from hundreds of common genetic variants of small effect that converge on synaptic structure, plasticity, and neurotransmission, producing neurobiological heterogeneity rather than a single lesion.",
+      "evidence_status": "Strong: 178 GWAS loci identified in a sample of 1.2 million; SNP-heritability ~9%; top genes (NEGR1, DRD2, CELF4) directly regulate synaptic function.",
+      "mainstream_response": "Broadly accepted as the foundational genetic architecture model; acknowledged limitation is that effect sizes are tiny and polygenic scores explain little individual variance.",
+      "citations": [
+        "P-67D6EF126E",
+        "P-63632E18B9",
+        "P-8ACB5FEEEE",
+        "P-F2E91789C7"
+      ]
+    },
+    {
+      "theory_name": "Cognitive-Behavioral Vulnerability Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "MDD vulnerability stems from a cognitive bias toward global self-blame for failure, generating excessive self-blaming emotions (self-disgust, guilt, shame) that co-occur with depressed mood and hopelessness as a core syndrome.",
+      "evidence_status": "Well-supported: phenomenological cluster analysis (n=132) shows self-blame emotions in >80% of patients; brooding rumination strongly correlated with depressive severity.",
+      "mainstream_response": "Central to clinical guidelines; CBT and related therapies targeting these cognitions show consistent efficacy in RCTs.",
+      "citations": [
+        "P-6628A1D044",
+        "P-8B91FDA6F7",
+        "P-8770D277ED"
+      ]
+    },
+    {
+      "theory_name": "Gut-Brain Axis Dysbiosis Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Alterations in gut microbiota composition—particularly reductions in Lachnospiraceae and Ruminococcaceae—contribute to MDD pathophysiology via immune, vagal, and metabolic signaling pathways, and probiotic restoration may be therapeutic.",
+      "evidence_status": "Preliminary: 16 studies (~1,003 participants) show significant microbiota differences and probiotic SMD = −1.62; evidence base is small and heterogeneous.",
+      "mainstream_response": "Recognized as a plausible mechanism warranting further research; not yet incorporated into clinical guidelines pending larger replication trials.",
+      "citations": [
+        "P-D47A2A8459",
+        "P-67D6EF126E"
+      ]
+    },
+    {
+      "theory_name": "Psilocybin-Assisted Therapy as Transformative Intervention",
+      "tier": "active_debate",
+      "core_claim": "Psilocybin combined with psychological support produces rapid, large-magnitude, and sustained antidepressant effects through altered states of consciousness and cognitive schema modification, distinct from conventional pharmacotherapy.",
+      "evidence_status": "Promising but limited: meta-analysis of 9 studies (n=596) yields SMD = −0.78; open-label designs and unblinding artifacts inflate estimates.",
+      "mainstream_response": "Acknowledged as a high-priority research area; regulatory approval pending; not yet recommended in mainstream clinical guidelines as a first- or second-line treatment.",
+      "citations": [
+        "P-4F16397136",
+        "P-6C11328B13",
+        "P-D169CFE0D2"
+      ]
+    },
+    {
+      "theory_name": "Strict Monoamine Deficiency Hypothesis ('Chemical Imbalance')",
+      "tier": "fringe_or_discredited",
+      "core_claim": "MDD is caused primarily by a deficiency of serotonin (or norepinephrine/dopamine) in synaptic clefts, and antidepressants work by correcting this imbalance—a simple, sufficient causal account.",
+      "evidence_status": "Largely refuted as a sufficient explanation: 1/3–2/3 of patients do not respond to monoamine-targeting drugs; multiple non-monoaminergic treatments (ketamine, psychotherapy, exercise) are effective.",
+      "mainstream_response": "Acknowledged as historically influential but now considered a dramatic oversimplification; contemporary models emphasize polygenic, synaptic, and systems-level mechanisms rather than single neurotransmitter deficits.",
+      "citations": [
+        "P-815E62EECD",
+        "P-67D6EF126E",
+        "P-2C0EDE89AE"
+      ]
+    },
+    {
+      "theory_name": "MDD as Non-Natural Kind (Eliminativist / Revisionist Nosology)",
+      "tier": "heterodox_minority",
+      "core_claim": "The DSM category 'Major Depressive Disorder' does not carve nature at its joints—it is a folk-psychological construct inadequate to scientific taxonomy, and the genetic/neuroimaging evidence of cross-disorder overlap supports replacing or radically restructuring current categorical diagnoses.",
+      "evidence_status": "Philosophically argued and partially supported by GWAS cross-disorder pleiotropy and transdiagnostic neuroimaging; not yet translated into an alternative nosological system with demonstrated clinical utility.",
+      "mainstream_response": "Taken seriously in philosophy of psychiatry and RDoC/HiTOP frameworks; most clinicians retain categorical diagnoses for practical utility while acknowledging their limitations.",
+      "citations": [
+        "P-9ACA0F51E7",
+        "P-F2E91789C7",
+        "P-69B46B4A91",
+        "P-FDA88855D4"
+      ]
+    }
+  ]
+}

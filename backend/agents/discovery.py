@@ -36,9 +36,97 @@ class QueryExpansion(BaseModel):
     philosophical_terms: list[str] = Field(default_factory=list)
 
 
+_STATUS_PAREN_RE = re.compile(
+    r"historical|declassification|former|culture-linked|dsm-i|dsm-ii", re.IGNORECASE
+)
+_SHORT_KEEP_ALIASES = {"ADHD", "PTSD", "ARFID", "OCD"}
+_SINGLE_WORD_PARENS_KEEP = {
+    "dysthymia",
+    "trichotillomania",
+    "dermatillomania",
+    "misophonia",
+    "orthorexia",
+}
+
+
+def _build_search_terms(node: DiagnosisNode) -> tuple[str, str, str]:
+    """Return `(primary_term, oa_term_clause, pm_term_clause)` handling slashes, parentheticals, and aliases."""
+    if node.id == "homosexuality_dsm_historical":
+        oa_clause = '("homosexuality" "DSM") OR ("homosexuality" "declassification") OR "ego-dystonic homosexuality"'
+        pm_clause = '(("homosexuality"[Title/Abstract] AND ("DSM"[Title/Abstract] OR "psychiatry"[Title/Abstract] OR "declassification"[Title/Abstract])) OR "ego-dystonic homosexuality"[Title/Abstract])'
+        return "ego-dystonic homosexuality", oa_clause, pm_clause
+
+    terms: list[str] = []
+
+    def add_term(candidate: str) -> None:
+        cleaned = re.sub(r"\s+", " ", candidate).strip(" \"'")
+        if not cleaned or len(cleaned) < 3:
+            return
+        if cleaned.lower() not in {t.lower() for t in terms}:
+            terms.append(cleaned)
+
+    # 1. Extract meaningful parenthetical synonyms (e.g. Alzheimer's Disease, Sluggish Cognitive Tempo, Dysthymia)
+    parens = re.findall(r"\(([^)]+)\)", node.name)
+    meaningful_parens: list[str] = []
+    for p in parens:
+        p_clean = p.strip()
+        if _STATUS_PAREN_RE.search(p_clean):
+            continue
+        if len(p_clean.split()) >= 2 or p_clean.lower() in _SINGLE_WORD_PARENS_KEEP:
+            meaningful_parens.append(p_clean)
+
+    # 2. Strip parentheticals and handle " / " compound names
+    base = re.sub(r"\s*\([^)]*\)", "", node.name)
+    base = re.sub(r"\s+", " ", base).strip()
+
+    # For Alzheimer's, lead with "Alzheimer's Disease" because "Major Neurocognitive Disorder" only dates to DSM-5 (2013)
+    if node.id == "alzheimers_neurocognitive_disorder":
+        add_term("Alzheimer's Disease")
+
+    if " / " in base:
+        parts = [part.strip() for part in base.split(" / ") if part.strip()]
+        # Multi-word segments are complete clinical names (e.g. "Gender Dysphoria", "Gender Incongruence", "Shell Shock")
+        for part in parts:
+            if len(part.split()) >= 2:
+                add_term(part)
+        # Pull clean aliases to complete modifier-split names (e.g. "Tobacco Use Disorder", "Postpartum Depression")
+        for alias in node.aliases:
+            a_clean = re.sub(r"\s*\([^)]*\)", "", alias).strip()
+            if len(a_clean) >= 6 or a_clean.upper() in _SHORT_KEEP_ALIASES:
+                add_term(a_clean)
+    else:
+        add_term(base)
+
+    for mp in meaningful_parens:
+        add_term(mp)
+
+    # 3. Fold in up to 1–2 high-signal aliases (avoiding ambiguous short acronyms like SAD, PDA, SCT, ODD)
+    for alias in node.aliases:
+        if len(terms) >= 3:
+            break
+        a_clean = re.sub(r"\s*\([^)]*\)", "", alias).strip()
+        if not a_clean:
+            continue
+        if a_clean.upper() in _SHORT_KEEP_ALIASES or (len(a_clean) >= 6 and " " in a_clean):
+            add_term(a_clean)
+        elif a_clean.lower() in _SINGLE_WORD_PARENS_KEEP:
+            add_term(a_clean)
+
+    terms = terms[:3] or [node.short_name]
+    primary_term = terms[0]
+    if len(terms) == 1:
+        oa_clause = f'"{terms[0]}"'
+        pm_clause = f'"{terms[0]}"[Title/Abstract]'
+    else:
+        oa_clause = "(" + " OR ".join(f'"{t}"' for t in terms) + ")"
+        pm_clause = "(" + " OR ".join(f'"{t}"[Title/Abstract]' for t in terms) + ")"
+    return primary_term, oa_clause, pm_clause
+
+
 def _clean_search_name(node: DiagnosisNode) -> str:
-    cleaned = re.sub(r"\s*\([^)]*\)", "", node.name).strip()
-    return cleaned or node.short_name
+    """Return the primary canonical search phrase for a diagnosis."""
+    primary_term, _, _ = _build_search_terms(node)
+    return primary_term
 
 
 def _normalize_title_key(title: str) -> str:
@@ -124,7 +212,7 @@ async def discover_literature(
     oa = openalex or OpenAlexClient()
     pm = epmc or EuropePMCClient()
 
-    term = _clean_search_name(node)
+    term, oa_term, pm_term = _build_search_terms(node)
     target_total = 42 if depth == ResearchDepth.STANDARD else 84
     per_track_quota = max(6, target_total // 6)
     oa_per_page = 14 if depth == ResearchDepth.STANDARD else 22
@@ -165,33 +253,33 @@ async def discover_literature(
     tracks: list[tuple[str, str, str]] = [
         (
             "mainstream_clinical",
-            f'"{term}" (meta-analysis OR "systematic review" OR "DSM-5" OR "ICD-11" OR validity OR comorbidity)',
-            f'"{term}"[Title/Abstract] AND ("meta-analysis"[Title/Abstract] OR "systematic review"[Title/Abstract] OR "DSM-5"[Title/Abstract] OR "ICD-11"[Title/Abstract] OR "comorbidity"[Title/Abstract] OR "prevalence"[Title/Abstract]) AND hasabstract[text]',
+            f'{oa_term} (meta-analysis OR "systematic review" OR "DSM-5" OR "ICD-11" OR validity OR comorbidity)',
+            f'{pm_term} AND ("meta-analysis"[Title/Abstract] OR "systematic review"[Title/Abstract] OR "DSM-5"[Title/Abstract] OR "ICD-11"[Title/Abstract] OR "comorbidity"[Title/Abstract] OR "prevalence"[Title/Abstract]) AND hasabstract[text]',
         ),
         (
             "neurobiology_genetics",
-            f'"{term}" (GWAS OR heritability OR neuroimaging OR neurobiology OR biomarker OR genetics)',
-            f'"{term}"[Title/Abstract] AND ("GWAS"[Title/Abstract] OR "genome-wide"[Title/Abstract] OR "heritability"[Title/Abstract] OR "neuroimaging"[Title/Abstract] OR "neurobiology"[Title/Abstract] OR "biomarker"[Title/Abstract]) AND hasabstract[text]',
+            f'{oa_term} (GWAS OR heritability OR neuroimaging OR neurobiology OR biomarker OR genetics)',
+            f'{pm_term} AND ("GWAS"[Title/Abstract] OR "genome-wide"[Title/Abstract] OR "heritability"[Title/Abstract] OR "neuroimaging"[Title/Abstract] OR "neurobiology"[Title/Abstract] OR "biomarker"[Title/Abstract]) AND hasabstract[text]',
         ),
         (
             "psychology_therapy",
-            f'"{term}" (psychotherapy OR cognitive OR psychodynamic OR heterogeneity OR HiTOP OR treatment)',
-            f'"{term}"[Title/Abstract] AND ("psychotherapy"[Title/Abstract] OR "cognitive behavioral"[Title/Abstract] OR "diagnostic heterogeneity"[Title/Abstract] OR "HiTOP"[Title/Abstract] OR "psychological"[Title/Abstract]) AND (review[PT] OR meta-analysis[PT]) AND hasabstract[text]',
+            f'{oa_term} (psychotherapy OR cognitive OR psychodynamic OR heterogeneity OR HiTOP OR treatment)',
+            f'{pm_term} AND ("psychotherapy"[Title/Abstract] OR "cognitive behavioral"[Title/Abstract] OR "diagnostic heterogeneity"[Title/Abstract] OR "HiTOP"[Title/Abstract] OR "psychological"[Title/Abstract]) AND (review[PT] OR meta-analysis[PT]) AND hasabstract[text]',
         ),
         (
             "social_cultural_historical",
-            f'"{term}" (sociology OR anthropology OR "cross-cultural" OR "social determinants" OR history OR medicalization{hist_extra})',
-            f'"{term}"[Title/Abstract] AND ("Social Science & Medicine"[Journal] OR "Culture, Medicine and Psychiatry"[Journal] OR "Transcultural Psychiatry"[Journal] OR "Sociology of Health & Illness"[Journal] OR "Sociology"[MeSH] OR "Anthropology, Cultural"[MeSH] OR "anthropology"[Title/Abstract] OR "sociology"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "cross-cultural"[Title/Abstract]{hist_pm}) AND hasabstract[text]',
+            f'{oa_term} (sociology OR anthropology OR "cross-cultural" OR "social determinants" OR stigma OR socioeconomic OR history OR medicalization{hist_extra})',
+            f'{pm_term} AND ("Social Science & Medicine"[Journal] OR "Culture, Medicine and Psychiatry"[Journal] OR "Transcultural Psychiatry"[Journal] OR "Sociology of Health & Illness"[Journal] OR "Sociology"[MeSH] OR "Anthropology, Cultural"[MeSH] OR "anthropology"[Title/Abstract] OR "sociology"[Title/Abstract] OR "social determinants"[Title/Abstract] OR "stigma"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "cross-cultural"[Title/Abstract]{hist_pm}) AND hasabstract[text]',
         ),
         (
             "philosophy_epistemology",
-            f'"{term}" (philosophy OR nosology OR "natural kind" OR epistemology OR "conceptual validity" OR classification{phil_extra})',
-            f'"{term}"[Title/Abstract] AND ("philosophy"[Title/Abstract] OR "nosology"[Title/Abstract] OR "natural kind"[Title/Abstract] OR "epistemology"[Title/Abstract] OR "construct validity"[Title/Abstract] OR "phenomenology"[Title/Abstract]{phil_pm}) AND hasabstract[text]',
+            f'{oa_term} (philosophy OR nosology OR "natural kind" OR epistemology OR "conceptual validity" OR phenomenology OR classification{phil_extra})',
+            f'{pm_term} AND ("philosophy"[Title/Abstract] OR "nosology"[Title/Abstract] OR "natural kind"[Title/Abstract] OR "epistemology"[Title/Abstract] OR "construct validity"[Title/Abstract] OR "phenomenology"[Title/Abstract]{phil_pm}) AND hasabstract[text]',
         ),
         (
             "critical_lived_heterodox",
-            f'"{term}" ("critical psychiatry" OR neurodiversity OR "lived experience" OR "patient perspective" OR overdiagnosis OR medicalization OR heterodox{fringe_extra})',
-            f'"{term}"[Title/Abstract] AND ("critical psychiatry"[Title/Abstract] OR "neurodiversity"[Title/Abstract] OR "lived experience"[Title/Abstract] OR "overdiagnosis"[Title/Abstract] OR "epistemic injustice"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "patient perspective"[Title/Abstract] OR "service user"[Title/Abstract]{fringe_pm}) AND hasabstract[text]',
+            f'{oa_term} ("critical psychiatry" OR neurodiversity OR "lived experience" OR "patient perspective" OR qualitative OR overdiagnosis OR medicalization OR heterodox{fringe_extra})',
+            f'{pm_term} AND ("critical psychiatry"[Title/Abstract] OR "neurodiversity"[Title/Abstract] OR "lived experience"[Title/Abstract] OR "overdiagnosis"[Title/Abstract] OR "epistemic injustice"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "patient perspective"[Title/Abstract] OR "qualitative"[Title/Abstract] OR "service user"[Title/Abstract]{fringe_pm}) AND hasabstract[text]',
         ),
     ]
 

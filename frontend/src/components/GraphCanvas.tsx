@@ -30,6 +30,10 @@ export function GraphCanvas({
 }: GraphCanvasProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const cyRef = useRef<Core | null>(null);
+  const onSelectNodeRef = useRef(onSelectNode);
+  onSelectNodeRef.current = onSelectNode;
+  const onOpenDossierRef = useRef(onOpenDossier);
+  onOpenDossierRef.current = onOpenDossier;
 
   useEffect(() => {
     if (!containerRef.current) return;
@@ -274,11 +278,11 @@ export function GraphCanvas({
     });
 
     cy.on('tap', 'node', (evt) => {
-      onSelectNode(evt.target.id());
+      onSelectNodeRef.current(evt.target.id());
     });
 
     cy.on('dbltap', 'node', (evt) => {
-      onOpenDossier(evt.target.id());
+      onOpenDossierRef.current(evt.target.id());
     });
 
     cyRef.current = cy;
@@ -287,7 +291,7 @@ export function GraphCanvas({
       cy.destroy();
       cyRef.current = null;
     };
-  }, [diagnoses, edges, selectedId, viewMode, hops, sizeBy, theme, pathNodeIds, onSelectNode, onOpenDossier]);
+  }, [diagnoses, edges, selectedId, viewMode, hops, sizeBy, theme, pathNodeIds]);
 
   return (
     <div style={{ position: 'relative', flex: 1, display: 'flex', minHeight: 0 }}>

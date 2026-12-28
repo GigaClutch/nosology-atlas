@@ -17,6 +17,8 @@ export type EpistemicTier =
 
 export type ReaderLevel = 'novice' | 'intermediate' | 'expert';
 export type ResearchDepth = 'standard' | 'deep';
+export type DocType = 'main' | 'bibliography' | 'analysis' | 'novice' | 'intermediate' | 'expert' | 'audit';
+export type DocStatus = 'not_generated' | 'preliminary' | 'generating' | 'ready' | 'stale' | 'failed';
 
 export interface NodeMetrics {
   degree: number;
@@ -50,6 +52,8 @@ export interface DiagnosisNode {
   bps_psycho: number | null;
   bps_social: number | null;
   metrics: NodeMetrics;
+  available_docs?: Record<string, string>;
+  manifest_sha256?: string;
 }
 
 export interface ComorbidityEdge {
@@ -76,6 +80,7 @@ export interface AtlasPayload {
     total_diagnoses: number;
     total_edges: number;
     researched_count: number;
+    preliminary_count?: number;
   };
 }
 
@@ -86,7 +91,7 @@ export interface HealthPayload {
   llm_configured: boolean;
   models: { fast: string; synthesis: string; audit: string };
   defaults: { standard_max_cost_usd: number; deep_max_cost_usd: number };
-  counts: { diagnoses: number; researched: number; edges: number };
+  counts: { diagnoses: number; researched: number; preliminary?: number; edges: number };
 }
 
 export interface PaperRecord {
@@ -327,6 +332,9 @@ export interface ResearchRun {
   diagnosis_id: string;
   depth: ResearchDepth;
   max_cost_usd: number;
+  job_type?: 'core' | 'tier' | 'ingest';
+  target_tier?: ReaderLevel | null;
+  parent_run_id?: string | null;
   status: 'queued' | 'running' | 'completed' | 'failed';
   current_stage: string;
   progress_pct: number;
@@ -348,3 +356,174 @@ export interface DossierBundle {
   report: DiagnosisReport | null;
   audit: AuditScorecard | null;
 }
+
+// ---------------------------------------------------------------------------
+// Phase 2 Split Per-Document Types
+// ---------------------------------------------------------------------------
+
+export interface DocumentEntry {
+  doc_type: DocType;
+  status: DocStatus;
+  file: string;
+  sha256: string;
+  word_count: number;
+  generated_at: string;
+  audit_score: number | null;
+  audit_grade: 'A' | 'B' | 'C' | 'D' | null;
+}
+
+export interface DossierManifest {
+  schema_version: number;
+  diagnosis_id: string;
+  run_id: string;
+  updated_at: string;
+  manifest_sha256: string;
+  research_level: 'unresearched' | 'preliminary' | 'core_hub' | 'complete_with_tiers';
+  paper_count: number;
+  full_text_count: number;
+  validity_index: number | null;
+  controversy_index: number | null;
+  bps_overall: BPSBreakdown | null;
+  interdisciplinary_cohesion: number | null;
+  audit_score: number | null;
+  audit_grade: 'A' | 'B' | 'C' | 'D' | null;
+  documents: Record<string, DocumentEntry>;
+}
+
+export interface KeyTakeaway {
+  dimension_id: string;
+  title: string;
+  takeaway: string;
+  citations: string[];
+}
+
+export interface CoreHubReport {
+  diagnosis_id: string;
+  run_id: string;
+  overview_md: string;
+  key_takeaways: KeyTakeaway[];
+  discipline_perspectives: DisciplinePerspective[];
+  theory_comparisons: TheoryComparisonRow[];
+  validity_index: number;
+  controversy_index: number;
+  bps_overall: BPSBreakdown;
+  interdisciplinary_cohesion: number;
+  generated_at: string;
+  model_used: string;
+  prompt_version: string;
+  revision_count: number;
+}
+
+export interface TierModuleContent {
+  module_id: string;
+  title: string;
+  summary_takeaway: string;
+  body_md: string;
+  key_citations: string[];
+}
+
+export interface TierReport {
+  diagnosis_id: string;
+  run_id: string;
+  tier: ReaderLevel;
+  executive_summary_md: string;
+  modules: TierModuleContent[];
+  based_on_main_sha256: string;
+  generated_at: string;
+  model_used: string;
+  prompt_version: string;
+  revision_count: number;
+}
+
+export interface ScopedAuditRecord {
+  diagnosis_id: string;
+  base: AuditScorecard | null;
+  tiers: Record<string, AuditScorecard>;
+}
+
+export interface CitationIndexEntry {
+  id: string;
+  title: string;
+  authors: string[];
+  year: number | null;
+  venue: string;
+  doi: string;
+  url: string;
+  open_access_url: string;
+  primary_discipline: string;
+  text_depth: string;
+  citation_count: number;
+  epistemic_tier?: EpistemicTier | null;
+  study_design?: string;
+  quotes: string[];
+}
+
+export interface ManifestBundle {
+  diagnosis: DiagnosisNode;
+  manifest: DossierManifest;
+  edges: ComorbidityEdge[];
+  runs: ResearchRun[];
+}
+
+export interface MainPagePayload {
+  page_type: 'main';
+  diagnosis: DiagnosisNode;
+  manifest: DossierManifest;
+  status: DocStatus;
+  hub: CoreHubReport | null;
+  raw_md: string;
+  edges: ComorbidityEdge[];
+  citations_index: Record<string, CitationIndexEntry>;
+  audit_base: AuditScorecard | null;
+  runs: ResearchRun[];
+}
+
+export interface BibliographyPagePayload {
+  page_type: 'bibliography';
+  diagnosis: DiagnosisNode;
+  manifest: DossierManifest;
+  status: DocStatus;
+  papers: PaperRecord[];
+  extractions: PaperExtraction[];
+  raw_md: string;
+  citations_index: Record<string, CitationIndexEntry>;
+}
+
+export interface AnalysisPagePayload {
+  page_type: 'analysis';
+  diagnosis: DiagnosisNode;
+  manifest: DossierManifest;
+  status: DocStatus;
+  preliminary: boolean;
+  analysis: AnalysisArtifact | null;
+  edges: ComorbidityEdge[];
+  raw_md: string;
+}
+
+export interface TierPagePayload {
+  page_type: ReaderLevel;
+  tier: ReaderLevel;
+  diagnosis: DiagnosisNode;
+  manifest: DossierManifest;
+  status: DocStatus;
+  report: TierReport | null;
+  raw_md: string;
+  citations_index: Record<string, CitationIndexEntry>;
+  audit: AuditScorecard | null;
+}
+
+export interface AuditPagePayload {
+  page_type: 'audit';
+  diagnosis: DiagnosisNode;
+  manifest: DossierManifest;
+  status: DocStatus;
+  scoped_audit: ScopedAuditRecord | null;
+  runs: ResearchRun[];
+}
+
+export type AnyPagePayload =
+  | MainPagePayload
+  | BibliographyPagePayload
+  | AnalysisPagePayload
+  | TierPagePayload
+  | AuditPagePayload;

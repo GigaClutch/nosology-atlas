@@ -1,0 +1,477 @@
+{
+  "diagnosis_id": "complex_ptsd",
+  "base": {
+    "diagnosis_id": "complex_ptsd",
+    "run_id": "run_df45364a375a",
+    "overall_score": 84.6,
+    "grade": "B",
+    "mechanical": {
+      "citations_total": 326,
+      "citations_valid": 326,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 87,
+      "quotes_verified": 84,
+      "quote_pass_rate": 0.9655,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 3,
+      "missing_disciplines": [
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "full_text_ratio": 0.326
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "A seven-factor model separating affective hyperactivation and hypoactivation consistently outperforms the standard six-factor solution across ITQ versions and symptom severity levels.",
+          "cited_paper_id": "P-D7B3A9ACDB",
+          "verdict": "supported",
+          "note": "Paper findings explicitly state the seven-factor correlated first-order model demonstrated superior fit, outperforming other models across ITQ versions, symptom severity levels, and both PTSD and non-PTSD samples."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Cross-national network analyses replicate symptom centrality of 'feelings of worthlessness' and 'exaggerated startle' across Germany, Israel, UK, and USA.",
+          "cited_paper_id": "P-011257B28E",
+          "verdict": "supported",
+          "note": "Paper findings directly confirm these two symptoms as most central in CPTSD networks replicated across all four named countries."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Neural signatures for negative affect differentiate stimuli categories but fail to discriminate emotion-dysregulated women from healthy controls.",
+          "cited_paper_id": "P-C6A7585573",
+          "verdict": "supported",
+          "note": "Paper findings confirm PINES and discrete emotion signatures showed strong neutral-negative differentiation (Cohen's d=1.17) but failed to distinguish BPD/cPTSD women from healthy controls."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "The ICD-11 advises cPTSD takes diagnostic precedence when both cPTSD and BPD criteria are met.",
+          "cited_paper_id": "P-FFA1269897",
+          "verdict": "partially_supported",
+          "note": "The paper discusses the overlap and differentiation but the specific claim of ICD-11 assigning 'precedence' to cPTSD is a nuanced operational interpretation; the paper notes both diagnoses can coexist and that differentiation is challenging, without unambiguously confirming a formal precedence rule in the ICD-11 text itself."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "BPD demonstrates 40–50% heritability.",
+          "cited_paper_id": "P-F1728DBEDF",
+          "verdict": "partially_supported",
+          "note": "The paper cites family and twin studies demonstrating heritability and discriminant validity for BPD, but the specific 40–50% figure is not confirmed in the extracted findings digest; this numerical claim may be drawn from cited literature within that paper rather than its primary findings."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "The path from child maltreatment to PTSD is direct, not mediated by emotion regulation; the path to disturbances in self-organisation is indirectly mediated by emotion regulation.",
+          "cited_paper_id": "P-E80C17C937",
+          "verdict": "supported",
+          "note": "Paper findings directly confirm this differential mediation pattern, distinguishing pathways to PTSD versus DSO via emotion regulation."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "Meta-analytic CFA across 43,066 participants from 167 studies supports the PTSD+DSO architecture.",
+          "cited_paper_id": "P-15365A603D",
+          "verdict": "overstated",
+          "note": "P-15365A603D is a prevalence systematic review and meta-analysis (138,681 participants, 167 studies) focused on CPTSD prevalence rates, not a CFA of factor structure; the 43,066 CFA figure belongs to P-D7B3A9ACDB, which is misattributed here."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "29.7% of perinatal bereaved women met ICD-11 CPTSD criteria, with CPTSD more common than PTSD (10.8%).",
+          "cited_paper_id": "P-963D6E6E98",
+          "verdict": "supported",
+          "note": "Paper findings directly confirm these percentages for CPTSD (29.7%) and PTSD (10.8%) in the perinatal bereavement sample."
+        }
+      ],
+      "disciplinary_balance_score": 52.0,
+      "disciplinary_balance_note": "Four disciplines are entirely absent from mechanical gate results (sociology/anthropology, philosophy of psychiatry, epidemiology/public health, lived-experience/critical). The lone philosophy paper (P-9ACA0F51E7) is cited but not substantially integrated. Social determinants (poverty, structural racism, community violence) receive only token acknowledgment despite being highly relevant to who experiences prolonged trauma. Lived-experience perspectives are referenced once (P-75F6D118F5) but do not substantively shape any module's conclusions. Neuroscience receives disproportionate space relative to its explanatory maturity for this construct.",
+      "fringe_fairness_score": 74.0,
+      "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus from active debate. MDMA-as-cure is correctly labeled heterodox and caveated. The cPTSD-as-shame-disorder framing is fairly handled. However, the animal-model paper (P-667148AD51) about kiln donkeys is listed in the corpus as 'lived_experience_critical' and cited in the mainstream_vs_fringe module as a 'heterodox outlier'; its inclusion without explanation of its analogy function risks confusing readers. Additionally, the report does not engage with survivor/anti-psychiatry critiques of the diagnostic enterprise itself, which is a meaningful fringe-to-heterodox position in this space.",
+      "tier_consistency_score": 78.0,
+      "tier_consistency_note": "Novice tiers generally preserve core uncertainties (ICD/DSM schism, BPD overlap, WEIRD bias). However, the novice excerpt in validity_state_of_research describes growing research support without adequately conveying the seven-factor challenge to measurement orthodoxy, which is foregrounded in the expert tier. The novice historical_trajectory section omits the DESNOS rejection history that contextualizes the contested status. Some novice sections smooth over the genuine empirical conflicts present in expert tiers, slightly understating uncertainty."
+    },
+    "flagged_caveats": [
+      "The 43,066-participant meta-analytic CFA figure is misattributed in the historical_trajectory module to P-15365A603D (a prevalence meta-analysis); it belongs to P-D7B3A9ACDB. Readers should verify CFA citations carefully.",
+      "The 40–50% BPD heritability figure cited in mainstream_vs_fringe is not directly extractable from the P-F1728DBEDF findings digest and may represent a secondary citation; it should be verified against primary twin-study sources.",
+      "92.5% WEIRD sampling severely limits generalizability claims; the report acknowledges this but continues to present prevalence and factor-structure findings as near-universal without consistent hedging.",
+      "The donkey/mule learned helplessness paper (P-667148AD51) appears in the corpus and is referenced as a 'heterodox outlier'; readers should note this paper is about animal welfare and its relevance to human cPTSD is analogical at best and potentially misleading if taken as empirical evidence.",
+      "ICD-11 diagnostic 'precedence' of cPTSD over BPD is stated as fact in the report but is a contested clinical interpretation; the operational guidance in ICD-11 permits comorbid diagnosis, and the precedence framing may overstate the guidance.",
+      "Treatment effect sizes (e.g., EMDR g=−1.26) are drawn from meta-analyses that include samples defined by older PTSD criteria or clinical risk profiles, not specifically ICD-11 cPTSD; generalization to cPTSD-specific outcomes should be caveated more explicitly."
+    ],
+    "limitations": [
+      "High abstract-only ratio (67.4% of papers abstract-only) substantially constrains the report's ability to verify specific numerical claims, methodological details, and nuanced findings; several spot-checks could not be fully verified against full text.",
+      "Complete absence of sociology/anthropology literature means structural drivers of complex trauma exposure (poverty, racism, displacement, gender-based violence systems) are discussed only superficially, creating a psychologized picture that understates social etiology.",
+      "No philosophy-of-psychiatry engagement beyond one encyclopedia entry means the report does not grapple with foundational debates about whether cPTSD meets threshold criteria for 'disorder' versus adaptive response, natural kind versus social construct, or the validity of trauma-requirement gating.",
+      "Epidemiological and public health perspectives are entirely absent; population-level burden estimates, incidence data, and health-system cost analyses are missing, limiting assessment of the diagnosis's public health significance.",
+      "WEIRD bias at 92.5% is severe and inadequately addressed; the two non-Western validation studies (Afghan refugees, Lithuanian adolescents) are insufficient to generalize factor structures or prevalence estimates globally, particularly to Global South contexts.",
+      "The corpus spans 2008–2026 but the median citation count is 0, indicating many included papers are very recent or low-impact; this may inflate the perceived evidence base for emerging findings.",
+      "Sparse catalog representation (<2 papers) in: Sociology & Anthropology, Philosophy of Psychiatry, Epidemiology & Public Health, Lived Experience & Critical Psychiatry."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.06741,
+    "stage_costs": {
+      "agent6_audit": 0.06741
+    },
+    "models_used": {
+      "agent6_audit": "claude-sonnet-4-6"
+    },
+    "audited_at": "2026-12-28T15:03:29.106196+00:00"
+  },
+  "tiers": {
+    "novice": {
+      "diagnosis_id": "complex_ptsd",
+      "run_id": "run_df45364a375a",
+      "overall_score": 84.6,
+      "grade": "B",
+      "mechanical": {
+        "citations_total": 326,
+        "citations_valid": 326,
+        "invalid_citation_ids": [],
+        "citation_pass_rate": 1.0,
+        "quotes_total": 87,
+        "quotes_verified": 84,
+        "quote_pass_rate": 0.9655,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 3,
+        "missing_disciplines": [
+          "sociology_anthropology",
+          "philosophy_of_psychiatry",
+          "epidemiology_public_health",
+          "lived_experience_critical"
+        ],
+        "full_text_ratio": 0.326
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "A seven-factor model separating affective hyperactivation and hypoactivation consistently outperforms the standard six-factor solution across ITQ versions and symptom severity levels.",
+            "cited_paper_id": "P-D7B3A9ACDB",
+            "verdict": "supported",
+            "note": "Paper findings explicitly state the seven-factor correlated first-order model demonstrated superior fit, outperforming other models across ITQ versions, symptom severity levels, and both PTSD and non-PTSD samples."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Cross-national network analyses replicate symptom centrality of 'feelings of worthlessness' and 'exaggerated startle' across Germany, Israel, UK, and USA.",
+            "cited_paper_id": "P-011257B28E",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm these two symptoms as most central in CPTSD networks replicated across all four named countries."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Neural signatures for negative affect differentiate stimuli categories but fail to discriminate emotion-dysregulated women from healthy controls.",
+            "cited_paper_id": "P-C6A7585573",
+            "verdict": "supported",
+            "note": "Paper findings confirm PINES and discrete emotion signatures showed strong neutral-negative differentiation (Cohen's d=1.17) but failed to distinguish BPD/cPTSD women from healthy controls."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "The ICD-11 advises cPTSD takes diagnostic precedence when both cPTSD and BPD criteria are met.",
+            "cited_paper_id": "P-FFA1269897",
+            "verdict": "partially_supported",
+            "note": "The paper discusses the overlap and differentiation but the specific claim of ICD-11 assigning 'precedence' to cPTSD is a nuanced operational interpretation; the paper notes both diagnoses can coexist and that differentiation is challenging, without unambiguously confirming a formal precedence rule in the ICD-11 text itself."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "BPD demonstrates 40–50% heritability.",
+            "cited_paper_id": "P-F1728DBEDF",
+            "verdict": "partially_supported",
+            "note": "The paper cites family and twin studies demonstrating heritability and discriminant validity for BPD, but the specific 40–50% figure is not confirmed in the extracted findings digest; this numerical claim may be drawn from cited literature within that paper rather than its primary findings."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "The path from child maltreatment to PTSD is direct, not mediated by emotion regulation; the path to disturbances in self-organisation is indirectly mediated by emotion regulation.",
+            "cited_paper_id": "P-E80C17C937",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm this differential mediation pattern, distinguishing pathways to PTSD versus DSO via emotion regulation."
+          },
+          {
+            "module_id": "historical_trajectory",
+            "claim": "Meta-analytic CFA across 43,066 participants from 167 studies supports the PTSD+DSO architecture.",
+            "cited_paper_id": "P-15365A603D",
+            "verdict": "overstated",
+            "note": "P-15365A603D is a prevalence systematic review and meta-analysis (138,681 participants, 167 studies) focused on CPTSD prevalence rates, not a CFA of factor structure; the 43,066 CFA figure belongs to P-D7B3A9ACDB, which is misattributed here."
+          },
+          {
+            "module_id": "nosology_heterogeneity",
+            "claim": "29.7% of perinatal bereaved women met ICD-11 CPTSD criteria, with CPTSD more common than PTSD (10.8%).",
+            "cited_paper_id": "P-963D6E6E98",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm these percentages for CPTSD (29.7%) and PTSD (10.8%) in the perinatal bereavement sample."
+          }
+        ],
+        "disciplinary_balance_score": 52.0,
+        "disciplinary_balance_note": "Four disciplines are entirely absent from mechanical gate results (sociology/anthropology, philosophy of psychiatry, epidemiology/public health, lived-experience/critical). The lone philosophy paper (P-9ACA0F51E7) is cited but not substantially integrated. Social determinants (poverty, structural racism, community violence) receive only token acknowledgment despite being highly relevant to who experiences prolonged trauma. Lived-experience perspectives are referenced once (P-75F6D118F5) but do not substantively shape any module's conclusions. Neuroscience receives disproportionate space relative to its explanatory maturity for this construct.",
+        "fringe_fairness_score": 74.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus from active debate. MDMA-as-cure is correctly labeled heterodox and caveated. The cPTSD-as-shame-disorder framing is fairly handled. However, the animal-model paper (P-667148AD51) about kiln donkeys is listed in the corpus as 'lived_experience_critical' and cited in the mainstream_vs_fringe module as a 'heterodox outlier'; its inclusion without explanation of its analogy function risks confusing readers. Additionally, the report does not engage with survivor/anti-psychiatry critiques of the diagnostic enterprise itself, which is a meaningful fringe-to-heterodox position in this space.",
+        "tier_consistency_score": 78.0,
+        "tier_consistency_note": "Novice tiers generally preserve core uncertainties (ICD/DSM schism, BPD overlap, WEIRD bias). However, the novice excerpt in validity_state_of_research describes growing research support without adequately conveying the seven-factor challenge to measurement orthodoxy, which is foregrounded in the expert tier. The novice historical_trajectory section omits the DESNOS rejection history that contextualizes the contested status. Some novice sections smooth over the genuine empirical conflicts present in expert tiers, slightly understating uncertainty."
+      },
+      "flagged_caveats": [
+        "The 43,066-participant meta-analytic CFA figure is misattributed in the historical_trajectory module to P-15365A603D (a prevalence meta-analysis); it belongs to P-D7B3A9ACDB. Readers should verify CFA citations carefully.",
+        "The 40–50% BPD heritability figure cited in mainstream_vs_fringe is not directly extractable from the P-F1728DBEDF findings digest and may represent a secondary citation; it should be verified against primary twin-study sources.",
+        "92.5% WEIRD sampling severely limits generalizability claims; the report acknowledges this but continues to present prevalence and factor-structure findings as near-universal without consistent hedging.",
+        "The donkey/mule learned helplessness paper (P-667148AD51) appears in the corpus and is referenced as a 'heterodox outlier'; readers should note this paper is about animal welfare and its relevance to human cPTSD is analogical at best and potentially misleading if taken as empirical evidence.",
+        "ICD-11 diagnostic 'precedence' of cPTSD over BPD is stated as fact in the report but is a contested clinical interpretation; the operational guidance in ICD-11 permits comorbid diagnosis, and the precedence framing may overstate the guidance.",
+        "Treatment effect sizes (e.g., EMDR g=−1.26) are drawn from meta-analyses that include samples defined by older PTSD criteria or clinical risk profiles, not specifically ICD-11 cPTSD; generalization to cPTSD-specific outcomes should be caveated more explicitly."
+      ],
+      "limitations": [
+        "High abstract-only ratio (67.4% of papers abstract-only) substantially constrains the report's ability to verify specific numerical claims, methodological details, and nuanced findings; several spot-checks could not be fully verified against full text.",
+        "Complete absence of sociology/anthropology literature means structural drivers of complex trauma exposure (poverty, racism, displacement, gender-based violence systems) are discussed only superficially, creating a psychologized picture that understates social etiology.",
+        "No philosophy-of-psychiatry engagement beyond one encyclopedia entry means the report does not grapple with foundational debates about whether cPTSD meets threshold criteria for 'disorder' versus adaptive response, natural kind versus social construct, or the validity of trauma-requirement gating.",
+        "Epidemiological and public health perspectives are entirely absent; population-level burden estimates, incidence data, and health-system cost analyses are missing, limiting assessment of the diagnosis's public health significance.",
+        "WEIRD bias at 92.5% is severe and inadequately addressed; the two non-Western validation studies (Afghan refugees, Lithuanian adolescents) are insufficient to generalize factor structures or prevalence estimates globally, particularly to Global South contexts.",
+        "The corpus spans 2008–2026 but the median citation count is 0, indicating many included papers are very recent or low-impact; this may inflate the perceived evidence base for emerging findings.",
+        "Sparse catalog representation (<2 papers) in: Sociology & Anthropology, Philosophy of Psychiatry, Epidemiology & Public Health, Lived Experience & Critical Psychiatry."
+      ],
+      "auto_repaired": false,
+      "total_cost_usd": 0.06741,
+      "stage_costs": {
+        "agent6_audit": 0.06741
+      },
+      "models_used": {
+        "agent6_audit": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T15:03:29.106196+00:00"
+    },
+    "intermediate": {
+      "diagnosis_id": "complex_ptsd",
+      "run_id": "run_df45364a375a",
+      "overall_score": 84.6,
+      "grade": "B",
+      "mechanical": {
+        "citations_total": 326,
+        "citations_valid": 326,
+        "invalid_citation_ids": [],
+        "citation_pass_rate": 1.0,
+        "quotes_total": 87,
+        "quotes_verified": 84,
+        "quote_pass_rate": 0.9655,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 3,
+        "missing_disciplines": [
+          "sociology_anthropology",
+          "philosophy_of_psychiatry",
+          "epidemiology_public_health",
+          "lived_experience_critical"
+        ],
+        "full_text_ratio": 0.326
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "A seven-factor model separating affective hyperactivation and hypoactivation consistently outperforms the standard six-factor solution across ITQ versions and symptom severity levels.",
+            "cited_paper_id": "P-D7B3A9ACDB",
+            "verdict": "supported",
+            "note": "Paper findings explicitly state the seven-factor correlated first-order model demonstrated superior fit, outperforming other models across ITQ versions, symptom severity levels, and both PTSD and non-PTSD samples."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Cross-national network analyses replicate symptom centrality of 'feelings of worthlessness' and 'exaggerated startle' across Germany, Israel, UK, and USA.",
+            "cited_paper_id": "P-011257B28E",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm these two symptoms as most central in CPTSD networks replicated across all four named countries."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Neural signatures for negative affect differentiate stimuli categories but fail to discriminate emotion-dysregulated women from healthy controls.",
+            "cited_paper_id": "P-C6A7585573",
+            "verdict": "supported",
+            "note": "Paper findings confirm PINES and discrete emotion signatures showed strong neutral-negative differentiation (Cohen's d=1.17) but failed to distinguish BPD/cPTSD women from healthy controls."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "The ICD-11 advises cPTSD takes diagnostic precedence when both cPTSD and BPD criteria are met.",
+            "cited_paper_id": "P-FFA1269897",
+            "verdict": "partially_supported",
+            "note": "The paper discusses the overlap and differentiation but the specific claim of ICD-11 assigning 'precedence' to cPTSD is a nuanced operational interpretation; the paper notes both diagnoses can coexist and that differentiation is challenging, without unambiguously confirming a formal precedence rule in the ICD-11 text itself."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "BPD demonstrates 40–50% heritability.",
+            "cited_paper_id": "P-F1728DBEDF",
+            "verdict": "partially_supported",
+            "note": "The paper cites family and twin studies demonstrating heritability and discriminant validity for BPD, but the specific 40–50% figure is not confirmed in the extracted findings digest; this numerical claim may be drawn from cited literature within that paper rather than its primary findings."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "The path from child maltreatment to PTSD is direct, not mediated by emotion regulation; the path to disturbances in self-organisation is indirectly mediated by emotion regulation.",
+            "cited_paper_id": "P-E80C17C937",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm this differential mediation pattern, distinguishing pathways to PTSD versus DSO via emotion regulation."
+          },
+          {
+            "module_id": "historical_trajectory",
+            "claim": "Meta-analytic CFA across 43,066 participants from 167 studies supports the PTSD+DSO architecture.",
+            "cited_paper_id": "P-15365A603D",
+            "verdict": "overstated",
+            "note": "P-15365A603D is a prevalence systematic review and meta-analysis (138,681 participants, 167 studies) focused on CPTSD prevalence rates, not a CFA of factor structure; the 43,066 CFA figure belongs to P-D7B3A9ACDB, which is misattributed here."
+          },
+          {
+            "module_id": "nosology_heterogeneity",
+            "claim": "29.7% of perinatal bereaved women met ICD-11 CPTSD criteria, with CPTSD more common than PTSD (10.8%).",
+            "cited_paper_id": "P-963D6E6E98",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm these percentages for CPTSD (29.7%) and PTSD (10.8%) in the perinatal bereavement sample."
+          }
+        ],
+        "disciplinary_balance_score": 52.0,
+        "disciplinary_balance_note": "Four disciplines are entirely absent from mechanical gate results (sociology/anthropology, philosophy of psychiatry, epidemiology/public health, lived-experience/critical). The lone philosophy paper (P-9ACA0F51E7) is cited but not substantially integrated. Social determinants (poverty, structural racism, community violence) receive only token acknowledgment despite being highly relevant to who experiences prolonged trauma. Lived-experience perspectives are referenced once (P-75F6D118F5) but do not substantively shape any module's conclusions. Neuroscience receives disproportionate space relative to its explanatory maturity for this construct.",
+        "fringe_fairness_score": 74.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus from active debate. MDMA-as-cure is correctly labeled heterodox and caveated. The cPTSD-as-shame-disorder framing is fairly handled. However, the animal-model paper (P-667148AD51) about kiln donkeys is listed in the corpus as 'lived_experience_critical' and cited in the mainstream_vs_fringe module as a 'heterodox outlier'; its inclusion without explanation of its analogy function risks confusing readers. Additionally, the report does not engage with survivor/anti-psychiatry critiques of the diagnostic enterprise itself, which is a meaningful fringe-to-heterodox position in this space.",
+        "tier_consistency_score": 78.0,
+        "tier_consistency_note": "Novice tiers generally preserve core uncertainties (ICD/DSM schism, BPD overlap, WEIRD bias). However, the novice excerpt in validity_state_of_research describes growing research support without adequately conveying the seven-factor challenge to measurement orthodoxy, which is foregrounded in the expert tier. The novice historical_trajectory section omits the DESNOS rejection history that contextualizes the contested status. Some novice sections smooth over the genuine empirical conflicts present in expert tiers, slightly understating uncertainty."
+      },
+      "flagged_caveats": [
+        "The 43,066-participant meta-analytic CFA figure is misattributed in the historical_trajectory module to P-15365A603D (a prevalence meta-analysis); it belongs to P-D7B3A9ACDB. Readers should verify CFA citations carefully.",
+        "The 40–50% BPD heritability figure cited in mainstream_vs_fringe is not directly extractable from the P-F1728DBEDF findings digest and may represent a secondary citation; it should be verified against primary twin-study sources.",
+        "92.5% WEIRD sampling severely limits generalizability claims; the report acknowledges this but continues to present prevalence and factor-structure findings as near-universal without consistent hedging.",
+        "The donkey/mule learned helplessness paper (P-667148AD51) appears in the corpus and is referenced as a 'heterodox outlier'; readers should note this paper is about animal welfare and its relevance to human cPTSD is analogical at best and potentially misleading if taken as empirical evidence.",
+        "ICD-11 diagnostic 'precedence' of cPTSD over BPD is stated as fact in the report but is a contested clinical interpretation; the operational guidance in ICD-11 permits comorbid diagnosis, and the precedence framing may overstate the guidance.",
+        "Treatment effect sizes (e.g., EMDR g=−1.26) are drawn from meta-analyses that include samples defined by older PTSD criteria or clinical risk profiles, not specifically ICD-11 cPTSD; generalization to cPTSD-specific outcomes should be caveated more explicitly."
+      ],
+      "limitations": [
+        "High abstract-only ratio (67.4% of papers abstract-only) substantially constrains the report's ability to verify specific numerical claims, methodological details, and nuanced findings; several spot-checks could not be fully verified against full text.",
+        "Complete absence of sociology/anthropology literature means structural drivers of complex trauma exposure (poverty, racism, displacement, gender-based violence systems) are discussed only superficially, creating a psychologized picture that understates social etiology.",
+        "No philosophy-of-psychiatry engagement beyond one encyclopedia entry means the report does not grapple with foundational debates about whether cPTSD meets threshold criteria for 'disorder' versus adaptive response, natural kind versus social construct, or the validity of trauma-requirement gating.",
+        "Epidemiological and public health perspectives are entirely absent; population-level burden estimates, incidence data, and health-system cost analyses are missing, limiting assessment of the diagnosis's public health significance.",
+        "WEIRD bias at 92.5% is severe and inadequately addressed; the two non-Western validation studies (Afghan refugees, Lithuanian adolescents) are insufficient to generalize factor structures or prevalence estimates globally, particularly to Global South contexts.",
+        "The corpus spans 2008–2026 but the median citation count is 0, indicating many included papers are very recent or low-impact; this may inflate the perceived evidence base for emerging findings.",
+        "Sparse catalog representation (<2 papers) in: Sociology & Anthropology, Philosophy of Psychiatry, Epidemiology & Public Health, Lived Experience & Critical Psychiatry."
+      ],
+      "auto_repaired": false,
+      "total_cost_usd": 0.06741,
+      "stage_costs": {
+        "agent6_audit": 0.06741
+      },
+      "models_used": {
+        "agent6_audit": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T15:03:29.106196+00:00"
+    },
+    "expert": {
+      "diagnosis_id": "complex_ptsd",
+      "run_id": "run_df45364a375a",
+      "overall_score": 84.6,
+      "grade": "B",
+      "mechanical": {
+        "citations_total": 326,
+        "citations_valid": 326,
+        "invalid_citation_ids": [],
+        "citation_pass_rate": 1.0,
+        "quotes_total": 87,
+        "quotes_verified": 84,
+        "quote_pass_rate": 0.9655,
+        "all_modules_present": true,
+        "missing_modules": [],
+        "all_tiers_present": true,
+        "disciplinary_coverage_count": 3,
+        "missing_disciplines": [
+          "sociology_anthropology",
+          "philosophy_of_psychiatry",
+          "epidemiology_public_health",
+          "lived_experience_critical"
+        ],
+        "full_text_ratio": 0.326
+      },
+      "epistemic": {
+        "claim_spot_checks": [
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "A seven-factor model separating affective hyperactivation and hypoactivation consistently outperforms the standard six-factor solution across ITQ versions and symptom severity levels.",
+            "cited_paper_id": "P-D7B3A9ACDB",
+            "verdict": "supported",
+            "note": "Paper findings explicitly state the seven-factor correlated first-order model demonstrated superior fit, outperforming other models across ITQ versions, symptom severity levels, and both PTSD and non-PTSD samples."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Cross-national network analyses replicate symptom centrality of 'feelings of worthlessness' and 'exaggerated startle' across Germany, Israel, UK, and USA.",
+            "cited_paper_id": "P-011257B28E",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm these two symptoms as most central in CPTSD networks replicated across all four named countries."
+          },
+          {
+            "module_id": "validity_state_of_research",
+            "claim": "Neural signatures for negative affect differentiate stimuli categories but fail to discriminate emotion-dysregulated women from healthy controls.",
+            "cited_paper_id": "P-C6A7585573",
+            "verdict": "supported",
+            "note": "Paper findings confirm PINES and discrete emotion signatures showed strong neutral-negative differentiation (Cohen's d=1.17) but failed to distinguish BPD/cPTSD women from healthy controls."
+          },
+          {
+            "module_id": "controversy_fault_lines",
+            "claim": "The ICD-11 advises cPTSD takes diagnostic precedence when both cPTSD and BPD criteria are met.",
+            "cited_paper_id": "P-FFA1269897",
+            "verdict": "partially_supported",
+            "note": "The paper discusses the overlap and differentiation but the specific claim of ICD-11 assigning 'precedence' to cPTSD is a nuanced operational interpretation; the paper notes both diagnoses can coexist and that differentiation is challenging, without unambiguously confirming a formal precedence rule in the ICD-11 text itself."
+          },
+          {
+            "module_id": "mainstream_vs_fringe",
+            "claim": "BPD demonstrates 40–50% heritability.",
+            "cited_paper_id": "P-F1728DBEDF",
+            "verdict": "partially_supported",
+            "note": "The paper cites family and twin studies demonstrating heritability and discriminant validity for BPD, but the specific 40–50% figure is not confirmed in the extracted findings digest; this numerical claim may be drawn from cited literature within that paper rather than its primary findings."
+          },
+          {
+            "module_id": "biopsychosocial_balance",
+            "claim": "The path from child maltreatment to PTSD is direct, not mediated by emotion regulation; the path to disturbances in self-organisation is indirectly mediated by emotion regulation.",
+            "cited_paper_id": "P-E80C17C937",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm this differential mediation pattern, distinguishing pathways to PTSD versus DSO via emotion regulation."
+          },
+          {
+            "module_id": "historical_trajectory",
+            "claim": "Meta-analytic CFA across 43,066 participants from 167 studies supports the PTSD+DSO architecture.",
+            "cited_paper_id": "P-15365A603D",
+            "verdict": "overstated",
+            "note": "P-15365A603D is a prevalence systematic review and meta-analysis (138,681 participants, 167 studies) focused on CPTSD prevalence rates, not a CFA of factor structure; the 43,066 CFA figure belongs to P-D7B3A9ACDB, which is misattributed here."
+          },
+          {
+            "module_id": "nosology_heterogeneity",
+            "claim": "29.7% of perinatal bereaved women met ICD-11 CPTSD criteria, with CPTSD more common than PTSD (10.8%).",
+            "cited_paper_id": "P-963D6E6E98",
+            "verdict": "supported",
+            "note": "Paper findings directly confirm these percentages for CPTSD (29.7%) and PTSD (10.8%) in the perinatal bereavement sample."
+          }
+        ],
+        "disciplinary_balance_score": 52.0,
+        "disciplinary_balance_note": "Four disciplines are entirely absent from mechanical gate results (sociology/anthropology, philosophy of psychiatry, epidemiology/public health, lived-experience/critical). The lone philosophy paper (P-9ACA0F51E7) is cited but not substantially integrated. Social determinants (poverty, structural racism, community violence) receive only token acknowledgment despite being highly relevant to who experiences prolonged trauma. Lived-experience perspectives are referenced once (P-75F6D118F5) but do not substantively shape any module's conclusions. Neuroscience receives disproportionate space relative to its explanatory maturity for this construct.",
+        "fringe_fairness_score": 74.0,
+        "fringe_fairness_note": "The report cleanly distinguishes mainstream consensus from active debate. MDMA-as-cure is correctly labeled heterodox and caveated. The cPTSD-as-shame-disorder framing is fairly handled. However, the animal-model paper (P-667148AD51) about kiln donkeys is listed in the corpus as 'lived_experience_critical' and cited in the mainstream_vs_fringe module as a 'heterodox outlier'; its inclusion without explanation of its analogy function risks confusing readers. Additionally, the report does not engage with survivor/anti-psychiatry critiques of the diagnostic enterprise itself, which is a meaningful fringe-to-heterodox position in this space.",
+        "tier_consistency_score": 78.0,
+        "tier_consistency_note": "Novice tiers generally preserve core uncertainties (ICD/DSM schism, BPD overlap, WEIRD bias). However, the novice excerpt in validity_state_of_research describes growing research support without adequately conveying the seven-factor challenge to measurement orthodoxy, which is foregrounded in the expert tier. The novice historical_trajectory section omits the DESNOS rejection history that contextualizes the contested status. Some novice sections smooth over the genuine empirical conflicts present in expert tiers, slightly understating uncertainty."
+      },
+      "flagged_caveats": [
+        "The 43,066-participant meta-analytic CFA figure is misattributed in the historical_trajectory module to P-15365A603D (a prevalence meta-analysis); it belongs to P-D7B3A9ACDB. Readers should verify CFA citations carefully.",
+        "The 40–50% BPD heritability figure cited in mainstream_vs_fringe is not directly extractable from the P-F1728DBEDF findings digest and may represent a secondary citation; it should be verified against primary twin-study sources.",
+        "92.5% WEIRD sampling severely limits generalizability claims; the report acknowledges this but continues to present prevalence and factor-structure findings as near-universal without consistent hedging.",
+        "The donkey/mule learned helplessness paper (P-667148AD51) appears in the corpus and is referenced as a 'heterodox outlier'; readers should note this paper is about animal welfare and its relevance to human cPTSD is analogical at best and potentially misleading if taken as empirical evidence.",
+        "ICD-11 diagnostic 'precedence' of cPTSD over BPD is stated as fact in the report but is a contested clinical interpretation; the operational guidance in ICD-11 permits comorbid diagnosis, and the precedence framing may overstate the guidance.",
+        "Treatment effect sizes (e.g., EMDR g=−1.26) are drawn from meta-analyses that include samples defined by older PTSD criteria or clinical risk profiles, not specifically ICD-11 cPTSD; generalization to cPTSD-specific outcomes should be caveated more explicitly."
+      ],
+      "limitations": [
+        "High abstract-only ratio (67.4% of papers abstract-only) substantially constrains the report's ability to verify specific numerical claims, methodological details, and nuanced findings; several spot-checks could not be fully verified against full text.",
+        "Complete absence of sociology/anthropology literature means structural drivers of complex trauma exposure (poverty, racism, displacement, gender-based violence systems) are discussed only superficially, creating a psychologized picture that understates social etiology.",
+        "No philosophy-of-psychiatry engagement beyond one encyclopedia entry means the report does not grapple with foundational debates about whether cPTSD meets threshold criteria for 'disorder' versus adaptive response, natural kind versus social construct, or the validity of trauma-requirement gating.",
+        "Epidemiological and public health perspectives are entirely absent; population-level burden estimates, incidence data, and health-system cost analyses are missing, limiting assessment of the diagnosis's public health significance.",
+        "WEIRD bias at 92.5% is severe and inadequately addressed; the two non-Western validation studies (Afghan refugees, Lithuanian adolescents) are insufficient to generalize factor structures or prevalence estimates globally, particularly to Global South contexts.",
+        "The corpus spans 2008–2026 but the median citation count is 0, indicating many included papers are very recent or low-impact; this may inflate the perceived evidence base for emerging findings.",
+        "Sparse catalog representation (<2 papers) in: Sociology & Anthropology, Philosophy of Psychiatry, Epidemiology & Public Health, Lived Experience & Critical Psychiatry."
+      ],
+      "auto_repaired": false,
+      "total_cost_usd": 0.06741,
+      "stage_costs": {
+        "agent6_audit": 0.06741
+      },
+      "models_used": {
+        "agent6_audit": "claude-sonnet-4-6"
+      },
+      "audited_at": "2026-12-28T15:03:29.106196+00:00"
+    }
+  }
+}

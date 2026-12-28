@@ -1,5 +1,58 @@
-import type { AuditScorecard } from '../types';
+import { useState } from 'react';
+import type { AuditScorecard, ScopedAuditRecord } from '../types';
 import { DISCIPLINE_META } from '../utils/format';
+
+export function ScopedAuditPanel({
+  scoped,
+  onInspectPaper,
+}: {
+  scoped: ScopedAuditRecord;
+  onInspectPaper?: (paperId: string) => void;
+}) {
+  const scopes: { key: string; label: string; audit: AuditScorecard }[] = [];
+  if (scoped.base) {
+    scopes.push({ key: 'base', label: 'Base Executive Hub', audit: scoped.base });
+  }
+  for (const t of ['novice', 'intermediate', 'expert'] as const) {
+    if (scoped.tiers?.[t]) {
+      scopes.push({
+        key: t,
+        label: `${t[0].toUpperCase() + t.slice(1)} Tier`,
+        audit: scoped.tiers[t],
+      });
+    }
+  }
+  const [selectedScope, setSelectedScope] = useState<string>(scopes[0]?.key || 'base');
+  const active = scopes.find((s) => s.key === selectedScope) || scopes[0];
+  if (!active) {
+    return (
+      <div className="unresearched-hero">
+        <p style={{ margin: 0, color: 'var(--muted)' }}>No audit scorecard recorded yet for this diagnosis.</p>
+      </div>
+    );
+  }
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+      {scopes.length > 1 && (
+        <div className="segmented" role="tablist" aria-label="Audit scope">
+          {scopes.map((sc) => (
+            <button
+              key={sc.key}
+              type="button"
+              role="tab"
+              aria-selected={active.key === sc.key}
+              className={active.key === sc.key ? 'active' : ''}
+              onClick={() => setSelectedScope(sc.key)}
+            >
+              {sc.label} ({sc.audit.grade} · {sc.audit.overall_score.toFixed(0)})
+            </button>
+          ))}
+        </div>
+      )}
+      <AuditPanel audit={active.audit} onInspectPaper={onInspectPaper} />
+    </div>
+  );
+}
 
 interface AuditPanelProps {
   audit: AuditScorecard;

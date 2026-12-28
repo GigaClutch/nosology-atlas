@@ -139,6 +139,8 @@ class DiagnosisNode(BaseModel):
     bps_bio: float | None = None
     bps_psycho: float | None = None
     bps_social: float | None = None
+    available_docs: dict[str, str] = Field(default_factory=dict)
+    manifest_sha256: str = ""
     metrics: NodeMetrics = Field(default_factory=NodeMetrics)
     created_at: str = Field(default_factory=utc_now_iso)
     updated_at: str = Field(default_factory=utc_now_iso)
@@ -410,11 +412,98 @@ class AuditScorecard(BaseModel):
 # ---------------------------------------------------------------------------
 
 
+class KeyTakeaway(BaseModel):
+    dimension_id: str
+    title: str
+    takeaway: str
+    citations: list[str] = Field(default_factory=list)
+
+
+class CoreHubReport(BaseModel):
+    """Concise Executive Overview & Reference Hub powering `main.md` + `core_tables.json`."""
+
+    diagnosis_id: str
+    run_id: str
+    overview_md: str
+    key_takeaways: list[KeyTakeaway] = Field(default_factory=list)
+    discipline_perspectives: list[DisciplinePerspective] = Field(default_factory=list)
+    theory_comparisons: list[TheoryComparisonRow] = Field(default_factory=list)
+    validity_index: float = 50.0
+    controversy_index: float = 50.0
+    bps_overall: BPSBreakdown = Field(default_factory=lambda: BPSBreakdown(bio=0.34, psycho=0.33, social=0.33))
+    interdisciplinary_cohesion: float = 0.0
+    generated_at: str = Field(default_factory=utc_now_iso)
+    model_used: str = ""
+    prompt_version: str = "hub-v1"
+    revision_count: int = 0
+
+
+class TierModuleContent(BaseModel):
+    module_id: str
+    title: str
+    summary_takeaway: str
+    body_md: str
+    key_citations: list[str] = Field(default_factory=list)
+
+
+class TierReport(BaseModel):
+    """Dedicated on-demand explanation page (`novice.md`, `intermediate.md`, or `expert.md`)."""
+
+    diagnosis_id: str
+    run_id: str
+    tier: ReaderLevel
+    executive_summary_md: str
+    modules: list[TierModuleContent] = Field(default_factory=list)
+    based_on_main_sha256: str = ""
+    generated_at: str = Field(default_factory=utc_now_iso)
+    model_used: str = ""
+    prompt_version: str = "tier-v1"
+    revision_count: int = 0
+
+
+class DocumentEntry(BaseModel):
+    doc_type: Literal["main", "bibliography", "analysis", "novice", "intermediate", "expert", "audit"]
+    status: Literal["not_generated", "generating", "preliminary", "ready", "stale", "failed"] = "not_generated"
+    file: str = ""
+    sha256: str = ""
+    word_count: int = 0
+    generated_at: str = ""
+    audit_score: float | None = None
+    audit_grade: Literal["A", "B", "C", "D"] | None = None
+
+
+class DossierManifest(BaseModel):
+    schema_version: int = 2
+    diagnosis_id: str
+    run_id: str = ""
+    updated_at: str = Field(default_factory=utc_now_iso)
+    manifest_sha256: str = ""
+    research_level: Literal["unresearched", "preliminary", "core_hub", "complete_with_tiers"] = "unresearched"
+    paper_count: int = 0
+    full_text_count: int = 0
+    validity_index: float | None = None
+    controversy_index: float | None = None
+    bps_overall: BPSBreakdown | None = None
+    interdisciplinary_cohesion: float | None = None
+    audit_score: float | None = None
+    audit_grade: Literal["A", "B", "C", "D"] | None = None
+    documents: dict[str, DocumentEntry] = Field(default_factory=dict)
+
+
+class ScopedAuditRecord(BaseModel):
+    diagnosis_id: str
+    base: AuditScorecard | None = None
+    tiers: dict[str, AuditScorecard] = Field(default_factory=dict)
+
+
 class ResearchRun(BaseModel):
     run_id: str
     diagnosis_id: str
     depth: ResearchDepth = ResearchDepth.STANDARD
     max_cost_usd: float = 1.00
+    job_type: Literal["core", "tier", "full", "ingest"] = "core"
+    target_tier: ReaderLevel | None = None
+    parent_run_id: str | None = None
     status: Literal["queued", "running", "completed", "failed"] = "queued"
     current_stage: str = "queued"
     progress_pct: int = 0
@@ -429,6 +518,12 @@ class StartResearchRequest(BaseModel):
     depth: ResearchDepth = ResearchDepth.STANDARD
     max_cost_usd: float | None = None
     start_from_stage: Literal["discovery", "extraction", "analysis", "synthesis", "audit"] | None = None
+    include_tiers: bool = False
+
+
+class GenerateTierRequest(BaseModel):
+    max_cost_usd: float | None = None
+    force: bool = False
 
 
 class AddDiagnosisRequest(BaseModel):

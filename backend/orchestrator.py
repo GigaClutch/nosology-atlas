@@ -1,34 +1,70 @@
-"""Async 6-agent pipeline orchestrator with SSE event broadcasting and stage checkpointing."""
+"""Async 6-agent pipeline orchestrator with SSE event broadcasting, Storage v2 persistence, and on-demand tier jobs."""
 
 from __future__ import annotations
 
 import asyncio
+import json
 import uuid
 from collections import defaultdict
 from typing import Any, AsyncIterator
 
 from backend.agents.analysis import compute_bibliometric_analysis
-from backend.agents.audit import audit_diagnosis_report
+from backend.agents.audit import (
+    audit_core_hub,
+    audit_diagnosis_report,
+    audit_tier_report,
+)
 from backend.agents.discovery import discover_literature
 from backend.agents.extraction import extract_corpus
-from backend.agents.synthesis import repair_report_modules, synthesize_diagnosis_report
+from backend.agents.synthesis import (
+    repair_core_hub,
+    repair_report_modules,
+    repair_tier_report,
+    synthesize_core_hub,
+    synthesize_diagnosis_report,
+    synthesize_tier_report,
+)
 from backend.config import settings
 from backend.db import AtlasDB
 from backend.llm.gateway import CostTracker, LLMGateway
-from backend.models import ResearchDepth, ResearchRun, utc_now_iso
+from backend.models import (
+    CoreHubReport,
+    DiagnosisNode,
+    KeyTakeaway,
+    ReaderLevel,
+    ResearchDepth,
+    ResearchRun,
+    TierModuleContent,
+    TierReport,
+    utc_now_iso,
+)
 from backend.sources.openalex import OpenAlexClient
 from backend.sources.pubmed import EuropePMCClient
+from backend.storage.dossier_store import DossierStore
 
 
 STAGES = ["discovery", "extraction", "analysis", "synthesis", "audit"]
+TIER_STAGES = ["synthesis", "audit"]
 
 
 class PipelineOrchestrator:
-    """Runs the autonomous research pipeline in the background and streams SSE progress events."""
+    """Runs core research pipelines and on-demand tier generation jobs with SSE progress streaming."""
 
-    def __init__(self, db: AtlasDB, llm: LLMGateway | None = None) -> None:
+    def __init__(
+        self,
+        db: AtlasDB,
+        llm: LLMGateway | None = None,
+        store: DossierStore | None = None,
+    ) -> None:
         self.db = db
         self.llm = llm or LLMGateway()
+        if store is not None:
+            self.store = store
+        elif db.db_path.resolve() != settings.db_path.resolve():
+            # Keep isolated test DBs writing to their own temp dossier folder rather than real data/dossiers
+            self.store = DossierStore(root_dir=db.db_path.parent / "dossiers")
+        else:
+            self.store = DossierStore()
         self._subscribers: dict[str, list[asyncio.Queue[dict[str, Any]]]] = defaultdict(list)
         self._event_history: dict[str, list[dict[str, Any]]] = defaultdict(list)
         self._active_tasks: dict[str, asyncio.Task[None]] = {}
@@ -44,12 +80,10 @@ class PipelineOrchestrator:
         queue: asyncio.Queue[dict[str, Any]] = asyncio.Queue()
         self._subscribers[run_id].append(queue)
         try:
-            # Replay buffered events first so late-connecting UI clients catch up cleanly
             for past in list(self._event_history.get(run_id, [])):
                 yield past
                 if past.get("type") in ("completed", "failed"):
                     return
-            # If the run already finished before this server instance buffered events, check DB
             run = self.db.get_run(run_id)
             if run and run.status in ("completed", "failed"):
                 yield {"type": run.status, "run": run.model_dump()}
@@ -67,6 +101,98 @@ class PipelineOrchestrator:
             if queue in self._subscribers.get(run_id, []):
                 self._subscribers[run_id].remove(queue)
 
+    def _sync_manifest_to_db(self, diagnosis_id: str, run_id: str) -> None:
+        """Mirror Storage v2 manifest state and document summaries into SQLite immediately."""
+        manifest = self.store.read_manifest(diagnosis_id)
+        if not manifest:
+            return
+        bib = self.store.read_bibliography(diagnosis_id)
+        if bib:
+            papers, exts, bib_md = bib
+            entry = manifest.documents.get("bibliography")
+            self.db.save_document(
+                diagnosis_id=diagnosis_id,
+                doc_type="bibliography",
+                status=entry.status if entry else "ready",
+                run_id=run_id,
+                content_md=bib_md,
+                payload_json=json.dumps(
+                    {
+                        "papers": [p.model_dump() for p in papers],
+                        "extractions": [e.model_dump() for e in exts],
+                    },
+                    ensure_ascii=False,
+                ),
+                content_sha256=entry.sha256 if entry else "",
+                word_count=entry.word_count if entry else 0,
+            )
+        an = self.store.read_analysis(diagnosis_id)
+        if an:
+            analysis, _, an_md, prelim = an
+            entry = manifest.documents.get("analysis")
+            self.db.save_document(
+                diagnosis_id=diagnosis_id,
+                doc_type="analysis",
+                status=entry.status if entry else ("preliminary" if prelim else "ready"),
+                run_id=run_id,
+                content_md=an_md,
+                payload_json=analysis.model_dump_json(),
+                content_sha256=entry.sha256 if entry else "",
+                word_count=entry.word_count if entry else 0,
+            )
+        hub_res = self.store.read_core_hub(diagnosis_id)
+        if hub_res:
+            hub, main_md = hub_res
+            entry = manifest.documents.get("main")
+            self.db.save_document(
+                diagnosis_id=diagnosis_id,
+                doc_type="main",
+                status=entry.status if entry else "ready",
+                run_id=hub.run_id or run_id,
+                content_md=main_md,
+                payload_json=hub.model_dump_json(),
+                content_sha256=entry.sha256 if entry else "",
+                word_count=entry.word_count if entry else 0,
+                audit_score=entry.audit_score if entry else manifest.audit_score,
+                audit_grade=entry.audit_grade if entry else manifest.audit_grade,
+            )
+        for tier_key in ("novice", "intermediate", "expert"):
+            tr_res = self.store.read_tier(diagnosis_id, tier_key)
+            if tr_res:
+                t_rep, t_md = tr_res
+                entry = manifest.documents.get(tier_key)
+                self.db.save_document(
+                    diagnosis_id=diagnosis_id,
+                    doc_type=tier_key,
+                    status=entry.status if entry else "ready",
+                    run_id=t_rep.run_id or run_id,
+                    content_md=t_md,
+                    payload_json=t_rep.model_dump_json(),
+                    content_sha256=entry.sha256 if entry else "",
+                    word_count=entry.word_count if entry else 0,
+                    audit_score=entry.audit_score if entry else None,
+                    audit_grade=entry.audit_grade if entry else None,
+                )
+        avail_map = {k: v.status for k, v in manifest.documents.items()}
+        r_status = "researched" if manifest.research_level in ("core_hub", "complete_with_tiers") else "unresearched"
+        self.db.update_diagnosis_manifest_state(
+            diagnosis_id=diagnosis_id,
+            available_docs=avail_map,
+            manifest_sha256=manifest.manifest_sha256,
+            research_status=r_status,
+            latest_run_id=manifest.run_id or run_id,
+            audit_score=manifest.audit_score,
+            validity_index=manifest.validity_index,
+            controversy_index=manifest.controversy_index,
+            bps_bio=manifest.bps_overall.bio if manifest.bps_overall else None,
+            bps_psycho=manifest.bps_overall.psycho if manifest.bps_overall else None,
+            bps_social=manifest.bps_overall.social if manifest.bps_overall else None,
+        )
+
+    # ------------------------------------------------------------------
+    # Core Research Pipeline (Default: Executive Hub, Tiers On-Demand)
+    # ------------------------------------------------------------------
+
     def start_run(
         self,
         *,
@@ -74,6 +200,7 @@ class PipelineOrchestrator:
         depth: ResearchDepth = ResearchDepth.STANDARD,
         max_cost_usd: float | None = None,
         start_from_stage: str | None = None,
+        include_tiers: bool = False,
     ) -> ResearchRun:
         node = self.db.get_diagnosis(diagnosis_id)
         if not node:
@@ -94,6 +221,7 @@ class PipelineOrchestrator:
             diagnosis_id=diagnosis_id,
             depth=depth,
             max_cost_usd=cap,
+            job_type="core",
             status="queued",
             current_stage="queued",
             progress_pct=0,
@@ -103,7 +231,11 @@ class PipelineOrchestrator:
         self.db.update_diagnosis_research_state(diagnosis_id, research_status="running")
 
         task = asyncio.create_task(
-            self._execute_pipeline(run=run, start_from_stage=start_from_stage)
+            self._execute_pipeline(
+                run=run,
+                start_from_stage=start_from_stage,
+                include_tiers=include_tiers,
+            )
         )
         self._active_tasks[run_id] = task
         return run
@@ -115,10 +247,11 @@ class PipelineOrchestrator:
         depth: ResearchDepth = ResearchDepth.STANDARD,
         max_cost_usd: float | None = None,
         start_from_stage: str | None = None,
+        include_tiers: bool = False,
         openalex: OpenAlexClient | None = None,
         epmc: EuropePMCClient | None = None,
     ) -> ResearchRun:
-        """Run the full pipeline inline (useful for CLI runs and automated end-to-end tests)."""
+        """Run the core pipeline inline (useful for CLI runs and automated tests)."""
         node = self.db.get_diagnosis(diagnosis_id)
         if not node:
             raise KeyError(f"Diagnosis '{diagnosis_id}' not found.")
@@ -137,6 +270,7 @@ class PipelineOrchestrator:
             diagnosis_id=diagnosis_id,
             depth=depth,
             max_cost_usd=cap,
+            job_type="core",
             status="queued",
             current_stage="queued",
             progress_pct=0,
@@ -147,6 +281,7 @@ class PipelineOrchestrator:
         await self._execute_pipeline(
             run=run,
             start_from_stage=start_from_stage,
+            include_tiers=include_tiers,
             openalex=openalex,
             epmc=epmc,
         )
@@ -157,6 +292,7 @@ class PipelineOrchestrator:
         *,
         run: ResearchRun,
         start_from_stage: str | None = None,
+        include_tiers: bool = False,
         openalex: OpenAlexClient | None = None,
         epmc: EuropePMCClient | None = None,
     ) -> None:
@@ -166,6 +302,7 @@ class PipelineOrchestrator:
 
         node = self.db.get_diagnosis(run.diagnosis_id)
         assert node is not None
+        diag_names = {d.id: d.name for d in self.db.list_diagnoses()}
 
         def update_run(stage: str, pct: int, stage_state: str = "running", msg: str = "") -> None:
             run.status = "running"
@@ -244,7 +381,6 @@ class PipelineOrchestrator:
                     tracker=tracker,
                     emit=emit_stage,
                 )
-                # Persist updated paper disciplines alongside extractions
                 self.db.save_papers(run.run_id, papers)
                 self.db.save_extractions(run.run_id, extractions)
                 update_run("extraction", 52, "done", f"Extracted structured evidence from {len(extractions)} papers.")
@@ -255,6 +391,11 @@ class PipelineOrchestrator:
                 ]
                 self.db.save_extractions(run.run_id, extractions)
                 update_run("extraction", 52, "skipped", f"Reused {len(extractions)} paper extractions.")
+
+            # Persist Bibliography document atomically
+            self.store.write_bibliography(
+                node=node, run_id=run.run_id, papers=papers, extractions=extractions, preliminary=False
+            )
 
             # Stage 3 (Agent 5): Deterministic Bibliometrics & Cross-Discipline Citation Matrix
             if start_idx <= 2 or not prev_run_id:
@@ -279,10 +420,131 @@ class PipelineOrchestrator:
                 self.db.save_analysis(analysis)
                 update_run("analysis", 70, "skipped", "Reused previous bibliometric analysis.")
 
-            # Stage 4 (Agent 4): 11-Module Synthesis across Novice / Intermediate / Expert
-            if start_idx <= 3 or not prev_run_id:
-                update_run("synthesis", 74, "running", "Agent 4: Synthesizing 11 modules across 3 reader levels...")
-                report = await synthesize_diagnosis_report(
+            edges = self.db.list_edges_for_diagnosis(node.id)
+            self.store.write_analysis(
+                node=node, analysis=analysis, edges=edges, diag_names=diag_names, preliminary=False
+            )
+
+            # Stage 4 & 5: Decoupled Executive Hub (default) OR Legacy All-Tiers Run
+            if include_tiers:
+                if start_idx <= 3 or not prev_run_id:
+                    update_run("synthesis", 74, "running", "Agent 4: Synthesizing 11 modules across all 3 reader levels...")
+                    report = await synthesize_diagnosis_report(
+                        node=node,
+                        run_id=run.run_id,
+                        papers=papers,
+                        extractions=extractions,
+                        analysis=analysis,
+                        llm=self.llm,
+                        tracker=tracker,
+                        emit=emit_stage,
+                    )
+                    self.db.save_report(report)
+                    update_run("synthesis", 88, "done", f"Synthesized {len(report.modules)} modules across 3 tiers.")
+                else:
+                    prev_report = self.db.get_report(prev_run_id)
+                    assert prev_report is not None
+                    report = prev_report.model_copy(update={"run_id": run.run_id})
+                    self.db.save_report(report)
+                    update_run("synthesis", 88, "skipped", "Reused previous synthesis report.")
+
+                update_run("audit", 92, "running", "Agent 6: Auditing citations, quotes, balance, and tier fidelity...")
+                scorecard, repair_mods = await audit_diagnosis_report(
+                    node=node,
+                    report=report,
+                    papers=papers,
+                    extractions=extractions,
+                    analysis=analysis,
+                    llm=self.llm,
+                    tracker=tracker,
+                    auto_repaired=False,
+                    emit=emit_stage,
+                )
+                if repair_mods and (tracker.total_cost_usd + 0.15 < tracker.max_cost_usd):
+                    emit_stage("audit", {"message": f"Audit flagged {len(repair_mods)} module(s) for targeted auto-repair..."})
+                    feedback_lines = list(scorecard.flagged_caveats)
+                    for sc in scorecard.epistemic.claim_spot_checks:
+                        if sc.verdict in ("unsupported", "overstated"):
+                            feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
+                    report = await repair_report_modules(
+                        node=node,
+                        report=report,
+                        papers=papers,
+                        extractions=extractions,
+                        analysis=analysis,
+                        flagged_module_ids=repair_mods,
+                        audit_feedback="\n".join(feedback_lines),
+                        llm=self.llm,
+                        tracker=tracker,
+                    )
+                    self.db.save_report(report)
+                    scorecard, _ = await audit_diagnosis_report(
+                        node=node,
+                        report=report,
+                        papers=papers,
+                        extractions=extractions,
+                        analysis=analysis,
+                        llm=self.llm,
+                        tracker=tracker,
+                        auto_repaired=True,
+                        emit=emit_stage,
+                    )
+
+                # Mirror legacy full report into Storage v2 Core Hub + 3 separate tier documents
+                mod5 = next((m for m in report.modules if m.module_id == "interdisciplinary_interfaces"), None)
+                mod6 = next((m for m in report.modules if m.module_id == "mainstream_vs_fringe"), None)
+                hub = CoreHubReport(
+                    diagnosis_id=node.id,
+                    run_id=run.run_id,
+                    overview_md=report.executive_summary.intermediate,
+                    key_takeaways=[
+                        KeyTakeaway(
+                            dimension_id=m.module_id,
+                            title=m.title,
+                            takeaway=m.summary_takeaway,
+                            citations=m.key_citations[:5],
+                        )
+                        for m in report.modules
+                    ],
+                    discipline_perspectives=mod5.discipline_perspectives if mod5 else [],
+                    theory_comparisons=mod6.theory_comparisons if mod6 else [],
+                    validity_index=report.validity_index,
+                    controversy_index=report.controversy_index,
+                    bps_overall=report.bps_overall,
+                    interdisciplinary_cohesion=report.interdisciplinary_cohesion,
+                    model_used=report.model_used,
+                    revision_count=report.revision_count,
+                )
+                _, main_sha = self.store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=False)
+                for lvl in (ReaderLevel.NOVICE, ReaderLevel.INTERMEDIATE, ReaderLevel.EXPERT):
+                    t_rep = TierReport(
+                        diagnosis_id=node.id,
+                        run_id=run.run_id,
+                        tier=lvl,
+                        executive_summary_md=getattr(report.executive_summary, lvl.value),
+                        modules=[
+                            TierModuleContent(
+                                module_id=m.module_id,
+                                title=m.title,
+                                summary_takeaway=m.summary_takeaway,
+                                body_md=getattr(m, f"{lvl.value}_md"),
+                                key_citations=m.key_citations,
+                            )
+                            for m in report.modules
+                        ],
+                        based_on_main_sha256=main_sha,
+                        model_used=report.model_used,
+                        revision_count=report.revision_count,
+                    )
+                    self.store.write_tier(node=node, tier_report=t_rep)
+                    self.store.write_audit(diagnosis_id=node.id, scope=lvl.value, scorecard=scorecard)
+                    self.db.save_scoped_audit(node.id, lvl.value, scorecard)
+                self.store.write_audit(diagnosis_id=node.id, scope="base", scorecard=scorecard)
+                self.db.save_scoped_audit(node.id, "base", scorecard)
+            else:
+                # Phase 2 Default: Executive Core Hub ONLY (Novice/Intermediate/Expert generated on demand!)
+                update_run("synthesis", 74, "running", "Agent 4: Synthesizing Executive Hub (on-demand tiers skipped)...")
+                hub = await synthesize_core_hub(
                     node=node,
                     run_id=run.run_id,
                     papers=papers,
@@ -292,64 +554,51 @@ class PipelineOrchestrator:
                     tracker=tracker,
                     emit=emit_stage,
                 )
-                self.db.save_report(report)
-                update_run("synthesis", 88, "done", f"Synthesized {len(report.modules)} modules across 3 reading tiers.")
-            else:
-                prev_report = self.db.get_report(prev_run_id)
-                assert prev_report is not None
-                report = prev_report.model_copy(update={"run_id": run.run_id})
-                self.db.save_report(report)
-                update_run("synthesis", 88, "skipped", "Reused previous synthesis report.")
+                update_run("synthesis", 88, "done", f"Executive Hub synthesized ({len(hub.key_takeaways)}/11 takeaways).")
 
-            # Stage 5 (Agent 6): Independent Audit + Bounded Auto-Repair
-            update_run("audit", 92, "running", "Agent 6: Auditing citations, quotes, balance, and tier fidelity...")
-            scorecard, repair_mods = await audit_diagnosis_report(
-                node=node,
-                report=report,
-                papers=papers,
-                extractions=extractions,
-                analysis=analysis,
-                llm=self.llm,
-                tracker=tracker,
-                auto_repaired=False,
-                emit=emit_stage,
-            )
-
-            # Bounded single auto-repair pass if critical citation/evidence issues surfaced and budget allows
-            if repair_mods and (tracker.total_cost_usd + 0.15 < tracker.max_cost_usd):
-                emit_stage(
-                    "audit",
-                    {
-                        "message": f"Audit flagged {len(repair_mods)} module(s) for targeted auto-repair; revising..."
-                    },
-                )
-                feedback_lines = list(scorecard.flagged_caveats)
-                for sc in scorecard.epistemic.claim_spot_checks:
-                    if sc.verdict in ("unsupported", "overstated"):
-                        feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
-                report = await repair_report_modules(
+                update_run("audit", 92, "running", "Agent 6: Auditing Executive Hub citations, quotes, and epistemic balance...")
+                scorecard, repair_sections = await audit_core_hub(
                     node=node,
-                    report=report,
-                    papers=papers,
-                    extractions=extractions,
-                    analysis=analysis,
-                    flagged_module_ids=repair_mods,
-                    audit_feedback="\n".join(feedback_lines),
-                    llm=self.llm,
-                    tracker=tracker,
-                )
-                self.db.save_report(report)
-                scorecard, _ = await audit_diagnosis_report(
-                    node=node,
-                    report=report,
+                    hub=hub,
                     papers=papers,
                     extractions=extractions,
                     analysis=analysis,
                     llm=self.llm,
                     tracker=tracker,
-                    auto_repaired=True,
+                    auto_repaired=False,
                     emit=emit_stage,
                 )
+                if repair_sections and (tracker.total_cost_usd + 0.12 < tracker.max_cost_usd):
+                    emit_stage("audit", {"message": f"Audit flagged {len(repair_sections)} hub section(s) for targeted auto-repair..."})
+                    feedback_lines = list(scorecard.flagged_caveats)
+                    for sc in scorecard.epistemic.claim_spot_checks:
+                        if sc.verdict in ("unsupported", "overstated"):
+                            feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
+                    hub = await repair_core_hub(
+                        node=node,
+                        hub=hub,
+                        papers=papers,
+                        extractions=extractions,
+                        analysis=analysis,
+                        audit_feedback="\n".join(feedback_lines),
+                        llm=self.llm,
+                        tracker=tracker,
+                    )
+                    scorecard, _ = await audit_core_hub(
+                        node=node,
+                        hub=hub,
+                        papers=papers,
+                        extractions=extractions,
+                        analysis=analysis,
+                        llm=self.llm,
+                        tracker=tracker,
+                        auto_repaired=True,
+                        emit=emit_stage,
+                    )
+
+                self.store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=True)
+                self.store.write_audit(diagnosis_id=node.id, scope="base", scorecard=scorecard)
+                self.db.save_scoped_audit(node.id, "base", scorecard)
 
             self.db.save_audit(scorecard)
             run.stage_status["audit"] = "done"
@@ -360,17 +609,7 @@ class PipelineOrchestrator:
             run.completed_at = utc_now_iso()
             self.db.save_run(run)
 
-            self.db.update_diagnosis_research_state(
-                diagnosis_id=node.id,
-                research_status="researched",
-                latest_run_id=run.run_id,
-                audit_score=scorecard.overall_score,
-                validity_index=analysis.validity_index,
-                controversy_index=analysis.controversy_index,
-                bps_bio=analysis.bps_overall.bio,
-                bps_psycho=analysis.bps_overall.psycho,
-                bps_social=analysis.bps_overall.social,
-            )
+            self._sync_manifest_to_db(node.id, run.run_id)
 
             self._publish(
                 run.run_id,
@@ -393,13 +632,260 @@ class PipelineOrchestrator:
             if run.current_stage in run.stage_status:
                 run.stage_status[run.current_stage] = "failed"
             self.db.save_run(run)
-            # Restore prior researched state if one existed, otherwise mark failed
             prev_status = "researched" if node.latest_run_id else "failed"
             self.db.update_diagnosis_research_state(node.id, research_status=prev_status)
             self._publish(
                 run.run_id,
                 "failed",
                 {
+                    "error": str(exc),
+                    "total_cost_usd": tracker.total_cost_usd,
+                    "run": run.model_dump(),
+                },
+            )
+        finally:
+            self._active_tasks.pop(run.run_id, None)
+
+    # ------------------------------------------------------------------
+    # On-Demand Reading-Level Tier Generation (Novice / Intermediate / Expert)
+    # ------------------------------------------------------------------
+
+    def _resolve_base_corpus(self, diagnosis_id: str) -> tuple[DiagnosisNode, str, list[Any], list[Any], Any, CoreHubReport | None, str]:
+        node = self.db.get_diagnosis(diagnosis_id)
+        if not node:
+            raise KeyError(f"Diagnosis '{diagnosis_id}' not found.")
+
+        parent_run_id = node.latest_run_id
+        manifest = self.store.read_manifest(diagnosis_id)
+        if not parent_run_id and manifest and manifest.run_id:
+            parent_run_id = manifest.run_id
+
+        papers = self.db.get_papers(parent_run_id) if parent_run_id else []
+        extractions = self.db.get_extractions(parent_run_id) if parent_run_id else []
+        analysis = self.db.get_analysis(parent_run_id) if parent_run_id else None
+
+        if not papers:
+            bib = self.store.read_bibliography(diagnosis_id)
+            if bib:
+                papers, extractions, _ = bib
+        if analysis is None:
+            an = self.store.read_analysis(diagnosis_id)
+            if an:
+                analysis = an[0]
+        if not papers or analysis is None:
+            raise ValueError(
+                f"Diagnosis '{diagnosis_id}' does not yet have a researched base corpus & analysis. "
+                "Run core research first before generating reading-level tiers."
+            )
+
+        hub_res = self.store.read_core_hub(diagnosis_id)
+        core_hub = hub_res[0] if hub_res else None
+        main_sha = manifest.documents["main"].sha256 if (manifest and manifest.documents.get("main")) else ""
+        return node, (parent_run_id or f"base_{diagnosis_id[:10]}"), papers, extractions, analysis, core_hub, main_sha
+
+    def start_tier_run(
+        self,
+        *,
+        diagnosis_id: str,
+        tier: ReaderLevel,
+        max_cost_usd: float | None = None,
+    ) -> ResearchRun:
+        _node, parent_run_id, *_ = self._resolve_base_corpus(diagnosis_id)
+        cap = max_cost_usd if max_cost_usd is not None else 0.75
+        run_id = f"tier_{tier.value[:3]}_{uuid.uuid4().hex[:10]}"
+        run = ResearchRun(
+            run_id=run_id,
+            diagnosis_id=diagnosis_id,
+            depth=ResearchDepth.STANDARD,
+            max_cost_usd=cap,
+            job_type="tier",
+            target_tier=tier,
+            parent_run_id=parent_run_id,
+            status="queued",
+            current_stage="queued",
+            progress_pct=0,
+            stage_status={s: "pending" for s in TIER_STAGES},
+        )
+        self.db.save_run(run)
+        task = asyncio.create_task(self._execute_tier_job(run=run, tier=tier))
+        self._active_tasks[run_id] = task
+        return run
+
+    async def execute_tier_sync(
+        self,
+        *,
+        diagnosis_id: str,
+        tier: ReaderLevel,
+        max_cost_usd: float | None = None,
+    ) -> ResearchRun:
+        _node, parent_run_id, *_ = self._resolve_base_corpus(diagnosis_id)
+        cap = max_cost_usd if max_cost_usd is not None else 0.75
+        run_id = f"tier_{tier.value[:3]}_{uuid.uuid4().hex[:10]}"
+        run = ResearchRun(
+            run_id=run_id,
+            diagnosis_id=diagnosis_id,
+            depth=ResearchDepth.STANDARD,
+            max_cost_usd=cap,
+            job_type="tier",
+            target_tier=tier,
+            parent_run_id=parent_run_id,
+            status="queued",
+            current_stage="queued",
+            progress_pct=0,
+            stage_status={s: "pending" for s in TIER_STAGES},
+        )
+        self.db.save_run(run)
+        await self._execute_tier_job(run=run, tier=tier)
+        return self.db.get_run(run_id) or run
+
+    async def _execute_tier_job(self, *, run: ResearchRun, tier: ReaderLevel) -> None:
+        tracker = CostTracker(max_cost_usd=run.max_cost_usd)
+        tier_key = tier.value
+
+        def update_run(stage: str, pct: int, stage_state: str = "running", msg: str = "") -> None:
+            run.status = "running"
+            run.current_stage = stage
+            run.progress_pct = pct
+            if stage in run.stage_status:
+                run.stage_status[stage] = stage_state
+            run.total_cost_usd = tracker.total_cost_usd
+            self.db.save_run(run)
+            self._publish(
+                run.run_id,
+                "progress",
+                {
+                    "stage": stage,
+                    "tier": tier_key,
+                    "progress_pct": pct,
+                    "stage_status": dict(run.stage_status),
+                    "total_cost_usd": tracker.total_cost_usd,
+                    "max_cost_usd": run.max_cost_usd,
+                    "message": msg,
+                },
+            )
+
+        def emit_stage(stage: str, payload: dict[str, Any]) -> None:
+            run.total_cost_usd = tracker.total_cost_usd
+            self._publish(
+                run.run_id,
+                "log",
+                {
+                    "stage": stage,
+                    "tier": tier_key,
+                    "total_cost_usd": tracker.total_cost_usd,
+                    "max_cost_usd": run.max_cost_usd,
+                    **payload,
+                },
+            )
+
+        try:
+            node, parent_run_id, papers, extractions, analysis, core_hub, main_sha = self._resolve_base_corpus(
+                run.diagnosis_id
+            )
+            update_run(
+                "synthesis",
+                20,
+                "running",
+                f"Agent 4: Generating standalone {tier_key.title()} 11-module page (reusing verified corpus)...",
+            )
+            tier_report = await synthesize_tier_report(
+                node=node,
+                run_id=run.run_id,
+                tier=tier,
+                papers=papers,
+                extractions=extractions,
+                analysis=analysis,
+                core_hub=core_hub,
+                based_on_main_sha256=main_sha,
+                llm=self.llm,
+                tracker=tracker,
+                emit=emit_stage,
+            )
+            update_run("synthesis", 70, "done", f"Synthesized {len(tier_report.modules)}/11 {tier_key.title()} modules.")
+
+            update_run("audit", 80, "running", f"Agent 6: Auditing {tier_key.title()} citations and register fidelity...")
+            scorecard, repair_mods = await audit_tier_report(
+                node=node,
+                tier_report=tier_report,
+                core_hub=core_hub,
+                papers=papers,
+                extractions=extractions,
+                analysis=analysis,
+                llm=self.llm,
+                tracker=tracker,
+                auto_repaired=False,
+                emit=emit_stage,
+            )
+            if repair_mods and (tracker.total_cost_usd + 0.12 < tracker.max_cost_usd):
+                emit_stage("audit", {"message": f"Repairing {len(repair_mods)} flagged {tier_key} module(s)..."})
+                feedback_lines = list(scorecard.flagged_caveats)
+                for sc in scorecard.epistemic.claim_spot_checks:
+                    if sc.verdict in ("unsupported", "overstated"):
+                        feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
+                tier_report = await repair_tier_report(
+                    node=node,
+                    tier_report=tier_report,
+                    papers=papers,
+                    extractions=extractions,
+                    analysis=analysis,
+                    flagged_module_ids=repair_mods,
+                    audit_feedback="\n".join(feedback_lines),
+                    llm=self.llm,
+                    tracker=tracker,
+                )
+                scorecard, _ = await audit_tier_report(
+                    node=node,
+                    tier_report=tier_report,
+                    core_hub=core_hub,
+                    papers=papers,
+                    extractions=extractions,
+                    analysis=analysis,
+                    llm=self.llm,
+                    tracker=tracker,
+                    auto_repaired=True,
+                    emit=emit_stage,
+                )
+
+            self.store.write_tier(node=node, tier_report=tier_report)
+            self.store.write_audit(diagnosis_id=node.id, scope=tier_key, scorecard=scorecard)
+            self.db.save_scoped_audit(node.id, tier_key, scorecard)
+            self._sync_manifest_to_db(node.id, parent_run_id)
+
+            run.stage_status["audit"] = "done"
+            run.status = "completed"
+            run.current_stage = "completed"
+            run.progress_pct = 100
+            run.total_cost_usd = tracker.total_cost_usd
+            run.completed_at = utc_now_iso()
+            self.db.save_run(run)
+
+            self._publish(
+                run.run_id,
+                "completed",
+                {
+                    "run": run.model_dump(),
+                    "tier": tier_key,
+                    "audit_score": scorecard.overall_score,
+                    "audit_grade": scorecard.grade,
+                    "message": (
+                        f"{tier_key.title()} page ready! Audit Grade {scorecard.grade} "
+                        f"({scorecard.overall_score}/100) · Cost ${tracker.total_cost_usd:.4f}."
+                    ),
+                },
+            )
+        except Exception as exc:
+            run.status = "failed"
+            run.error_message = str(exc)
+            run.total_cost_usd = tracker.total_cost_usd
+            run.completed_at = utc_now_iso()
+            if run.current_stage in run.stage_status:
+                run.stage_status[run.current_stage] = "failed"
+            self.db.save_run(run)
+            self._publish(
+                run.run_id,
+                "failed",
+                {
+                    "tier": tier_key,
                     "error": str(exc),
                     "total_cost_usd": tracker.total_cost_usd,
                     "run": run.model_dump(),

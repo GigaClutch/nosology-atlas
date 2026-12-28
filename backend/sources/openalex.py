@@ -240,6 +240,10 @@ def short_openalex_id(oa_id: str | None) -> str:
     return str(oa_id).rstrip("/").split("/")[-1]
 
 
+class _OpenAlexBudgetExhausted(RuntimeError):
+    """Raised when unkeyed OpenAlex IP budget is exhausted so callers fall back immediately."""
+
+
 class OpenAlexClient:
     """Async polite client for OpenAlex with local file caching."""
 
@@ -276,7 +280,9 @@ class OpenAlexClient:
                     resp = await client.get(url, params=req_params)
                     if resp.status_code == 429:
                         if "Insufficient budget" in resp.text:
-                            raise RuntimeError("OpenAlex unkeyed IP budget exhausted; falling back to NCBI PubMed/PMC.")
+                            raise _OpenAlexBudgetExhausted(
+                                "OpenAlex unkeyed IP budget exhausted; falling back to NCBI PubMed/PMC."
+                            )
                         await asyncio.sleep(1.5 * (attempt + 1))
                         continue
                     resp.raise_for_status()
@@ -285,6 +291,8 @@ class OpenAlexClient:
                     tmp.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
                     tmp.replace(cache_path)
                     return data
+                except _OpenAlexBudgetExhausted:
+                    raise
                 except Exception as exc:
                     last_err = exc
                     if attempt < 2:
