@@ -132,11 +132,17 @@ class LLMGateway:
         self._anthropic_client: anthropic.AsyncAnthropic | None = None
 
     def model_for_role(self, role: Literal["fast", "synthesis", "audit"]) -> str:
-        if role == "fast":
-            return settings.llm_fast_model
-        if role == "audit":
-            return settings.llm_audit_model
-        return settings.llm_synthesis_model
+        raw = (
+            settings.llm_fast_model
+            if role == "fast"
+            else (settings.llm_audit_model if role == "audit" else settings.llm_synthesis_model)
+        )
+        # If user switched LLM_PROVIDER without manually changing default Claude model strings, map sensibly
+        if self.provider == "gemini" and raw.startswith("claude-"):
+            return "gemini-2.5-flash" if role == "fast" else "gemini-2.5-pro"
+        if self.provider == "openai" and raw.startswith("claude-"):
+            return "gpt-4.1-mini" if role == "fast" else "gpt-4.1"
+        return raw
 
     def _cache_path(self, key_material: dict[str, Any]) -> Path:
         digest = hashlib.sha256(
@@ -158,6 +164,7 @@ class LLMGateway:
         *,
         system: str,
         prompt: str,
+        cached_context: str = "",
         role: Literal["fast", "synthesis", "audit"] = "synthesis",
         stage: str = "general",
         max_tokens: int = 4096,
@@ -166,16 +173,14 @@ class LLMGateway:
         tracker: CostTracker | None = None,
         use_cache: bool = True,
     ) -> tuple[str, str]:
-        """Run a text completion with disk caching, retry backoff, and cost tracking.
-
-        Returns `(text, model_used)`.
-        """
+        """Run a text completion with disk caching, optional Anthropic prompt caching, retry backoff, and cost tracking."""
         model = self.model_for_role(role)
         cache_file = self._cache_path(
             {
                 "provider": self.provider,
                 "model": model,
                 "system": system,
+                "cached_context": cached_context,
                 "prompt": prompt,
                 "max_tokens": max_tokens,
                 "temperature": temperature,
@@ -190,22 +195,27 @@ class LLMGateway:
             return cached["text"], model
 
         if tracker:
-            # Conservative pre-flight input estimate (~4 chars/token)
-            est_in = max(100, (len(system) + len(prompt)) // 4)
+            est_in = max(100, (len(system) + len(cached_context) + len(prompt)) // 4)
             est_cost = estimate_cost_usd(model, est_in, min(max_tokens, 1000))
             tracker.check_budget(estimated_extra=est_cost)
 
         last_err: Exception | None = None
         for attempt in range(4):
             try:
-                text, in_tok, out_tok = await self._dispatch(
+                text, in_tok, out_tok, cw_tok, cr_tok = await self._dispatch(
                     model=model,
                     system=system,
+                    cached_context=cached_context,
                     prompt=prompt,
                     max_tokens=max_tokens,
                     temperature=temperature,
                 )
-                cost = estimate_cost_usd(model, in_tok, out_tok)
+                base_cost = estimate_cost_usd(model, in_tok, out_tok)
+                in_rate = estimate_cost_usd(model, 1_000_000, 0)
+                cache_cost = (cw_tok / 1_000_000.0) * (in_rate * 1.25) + (
+                    cr_tok / 1_000_000.0
+                ) * (in_rate * 0.10)
+                cost = round(base_cost + cache_cost, 6)
                 if tracker:
                     tracker.record(stage=stage, model=model, cost_usd=cost, cached=False)
                 if use_cache:
@@ -217,6 +227,8 @@ class LLMGateway:
                                 "model": model,
                                 "input_tokens": in_tok,
                                 "output_tokens": out_tok,
+                                "cache_write_tokens": cw_tok,
+                                "cache_read_tokens": cr_tok,
                                 "cost_usd": cost,
                                 "text": text,
                             },
@@ -244,6 +256,7 @@ class LLMGateway:
         system: str,
         prompt: str,
         schema: type[T],
+        cached_context: str = "",
         role: Literal["fast", "synthesis", "audit"] = "synthesis",
         stage: str = "general",
         max_tokens: int = 4096,
@@ -262,6 +275,7 @@ class LLMGateway:
         )
         raw, model = await self.complete_text(
             system=json_system,
+            cached_context=cached_context,
             prompt=prompt,
             role=role,
             stage=stage,
@@ -275,7 +289,6 @@ class LLMGateway:
             parsed = extract_json_payload(raw)
             return schema.model_validate(parsed), model
         except Exception as first_err:
-            # One bounded JSON repair call with explicit validation error + schema
             repair_prompt = (
                 "The previous JSON output failed schema validation.\n"
                 f"Validation error: {str(first_err)[:1200]}\n\n"
@@ -284,6 +297,7 @@ class LLMGateway:
             )
             repaired, model = await self.complete_text(
                 system=json_system,
+                cached_context=cached_context,
                 prompt=repair_prompt,
                 role="fast",
                 stage=f"{stage}_json_repair",
@@ -301,16 +315,28 @@ class LLMGateway:
         *,
         model: str,
         system: str,
+        cached_context: str,
         prompt: str,
         max_tokens: int,
         temperature: float,
-    ) -> tuple[str, int, int]:
+    ) -> tuple[str, int, int, int, int]:
         if self.provider == "anthropic":
             client = self._get_anthropic()
+            if cached_context:
+                system_payload: Any = [
+                    {
+                        "type": "text",
+                        "text": cached_context,
+                        "cache_control": {"type": "ephemeral"},
+                    },
+                    {"type": "text", "text": system},
+                ]
+            else:
+                system_payload = system
             kwargs: dict[str, Any] = {
                 "model": model,
                 "max_tokens": max_tokens,
-                "system": system,
+                "system": system_payload,
                 "messages": [{"role": "user", "content": prompt}],
             }
             if "temperature" in inspect.signature(client.messages.create).parameters:
@@ -319,7 +345,11 @@ class LLMGateway:
             blocks = [b.text for b in resp.content if getattr(b, "type", "") == "text"]
             in_tok = int(getattr(resp.usage, "input_tokens", 0) or 0)
             out_tok = int(getattr(resp.usage, "output_tokens", 0) or 0)
-            return "\n".join(blocks).strip(), in_tok, out_tok
+            cw_tok = int(getattr(resp.usage, "cache_creation_input_tokens", 0) or 0)
+            cr_tok = int(getattr(resp.usage, "cache_read_input_tokens", 0) or 0)
+            return "\n".join(blocks).strip(), in_tok, out_tok, cw_tok, cr_tok
+
+        full_prompt = f"{cached_context}\n\n{prompt}" if cached_context else prompt
 
         if self.provider in ("openai", "openai_compatible"):
             api_key = settings.openai_api_key.strip()
@@ -339,7 +369,7 @@ class LLMGateway:
                         "max_tokens": max_tokens,
                         "messages": [
                             {"role": "system", "content": system},
-                            {"role": "user", "content": prompt},
+                            {"role": "user", "content": full_prompt},
                         ],
                     },
                 )
@@ -347,25 +377,32 @@ class LLMGateway:
                 data = r.json()
             text = data["choices"][0]["message"]["content"]
             usage = data.get("usage", {})
-            return text.strip(), int(usage.get("prompt_tokens", 0)), int(usage.get("completion_tokens", 0))
+            return (
+                text.strip(),
+                int(usage.get("prompt_tokens", 0)),
+                int(usage.get("completion_tokens", 0)),
+                0,
+                0,
+            )
 
         if self.provider == "gemini":
             api_key = settings.gemini_api_key.strip()
             if not api_key:
                 raise LLMNotConfiguredError("GEMINI_API_KEY is not set in .env.")
-            url = (
-                f"https://generativelanguage.googleapis.com/v1beta/models/"
-                f"{model}:generateContent?key={api_key}"
-            )
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             async with httpx.AsyncClient(timeout=120.0) as client:
                 r = await client.post(
                     url,
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-goog-api-key": api_key,
+                    },
                     json={
                         "systemInstruction": {"parts": [{"text": system}]},
-                        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                        "contents": [{"role": "user", "parts": [{"text": full_prompt}]}],
                         "generationConfig": {
                             "temperature": temperature,
-                            "maxOutputTokens": max_tokens,
+                            "maxOutputTokens": max(max_tokens, 4096),
                         },
                     },
                 )
@@ -378,6 +415,8 @@ class LLMGateway:
                 text.strip(),
                 int(usage.get("promptTokenCount", 0)),
                 int(usage.get("candidatesTokenCount", 0)),
+                0,
+                0,
             )
 
         raise ValueError(f"Unsupported LLM_PROVIDER: {self.provider}")

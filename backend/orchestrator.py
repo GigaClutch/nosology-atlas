@@ -114,6 +114,7 @@ class PipelineOrchestrator:
         diagnosis_id: str,
         depth: ResearchDepth = ResearchDepth.STANDARD,
         max_cost_usd: float | None = None,
+        start_from_stage: str | None = None,
         openalex: OpenAlexClient | None = None,
         epmc: EuropePMCClient | None = None,
     ) -> ResearchRun:
@@ -143,7 +144,12 @@ class PipelineOrchestrator:
         )
         self.db.save_run(run)
         self.db.update_diagnosis_research_state(diagnosis_id, research_status="running")
-        await self._execute_pipeline(run=run, openalex=openalex, epmc=epmc)
+        await self._execute_pipeline(
+            run=run,
+            start_from_stage=start_from_stage,
+            openalex=openalex,
+            epmc=epmc,
+        )
         return self.db.get_run(run_id) or run
 
     async def _execute_pipeline(
@@ -198,6 +204,11 @@ class PipelineOrchestrator:
         try:
             start_idx = STAGES.index(start_from_stage) if start_from_stage in STAGES else 0
             prev_run_id = node.latest_run_id
+            if not prev_run_id and start_idx > 0:
+                for past in self.db.list_runs_for_diagnosis(node.id):
+                    if past.run_id != run.run_id and self.db.get_papers(past.run_id):
+                        prev_run_id = past.run_id
+                        break
 
             # Stage 1 (Agent 2): Stratified Literature Discovery
             global_hist: dict[int, int] = {}

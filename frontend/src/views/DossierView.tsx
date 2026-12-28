@@ -81,6 +81,27 @@ export function DossierView({
     setInspectedPaper(null);
   }, [diagnosisId]);
 
+  useEffect(() => {
+    if (tab !== 'report' || !bundle?.report?.modules?.length) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          const mid = visible[0].target.id.replace(/^mod-/, '');
+          if (mid) setActiveModId(mid);
+        }
+      },
+      { rootMargin: '-120px 0px -55% 0px', threshold: 0.05 }
+    );
+    for (const mod of bundle.report.modules) {
+      const el = document.getElementById(`mod-${mod.module_id}`);
+      if (el) observer.observe(el);
+    }
+    return () => observer.disconnect();
+  }, [tab, bundle?.report?.modules]);
+
   const paperMap = useMemo(
     () => new Map((bundle?.papers || []).map((p) => [p.id, p])),
     [bundle?.papers]
@@ -455,15 +476,21 @@ export function DossierView({
                                   />
                                   {DISCIPLINE_META[dp.discipline]?.label || dp.discipline}
                                 </h4>
-                                <p>
-                                  <strong>Framing:</strong> {dp.framing}
-                                </p>
+                                <div style={{ fontSize: 12.5, lineHeight: 1.5, color: 'var(--ink-secondary)', marginBottom: 6 }}>
+                                  <strong style={{ color: 'var(--ink)' }}>Framing:</strong>
+                                  <div style={{ fontSize: 12.5, marginTop: 2 }}>
+                                    <RichMarkdown text={dp.framing} onCiteClick={handleCiteClick} />
+                                  </div>
+                                </div>
                                 <p>
                                   <strong>Methods:</strong> {dp.primary_methods}
                                 </p>
-                                <p>
-                                  <strong>Blind Spots:</strong> {dp.blind_spots}
-                                </p>
+                                <div style={{ fontSize: 12.5, lineHeight: 1.5, color: 'var(--ink-secondary)', marginTop: 6 }}>
+                                  <strong style={{ color: 'var(--ink)' }}>Blind Spots:</strong>
+                                  <div style={{ fontSize: 12.5, marginTop: 2 }}>
+                                    <RichMarkdown text={dp.blind_spots} onCiteClick={handleCiteClick} />
+                                  </div>
+                                </div>
                               </div>
                             ))}
                           </div>

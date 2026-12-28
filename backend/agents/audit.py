@@ -243,13 +243,13 @@ async def audit_diagnosis_report(
 
     raw_epistemic, _model = await llm.complete_json(
         system=AUDIT_SYSTEM_PROMPT,
-        prompt=prompt,
+        prompt=prompt + " Keep each spot-check note and caveat crisp (1–2 sentences).",
         schema=RawEpistemicAudit,
         role="audit",
         stage="agent6_audit",
-        max_tokens=3000,
+        max_tokens=5200,
         temperature=0.1,
-        prompt_version="aud-v1",
+        prompt_version="aud-v2",
         tracker=tracker,
     )
 

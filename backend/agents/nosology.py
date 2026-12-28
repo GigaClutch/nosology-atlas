@@ -39,8 +39,10 @@ def make_edge_id(source_id: str, target_id: str, rel_type: str) -> str:
     return f"{a}__{rel_type.lower()}__{b}"
 
 
-def seed_atlas_if_empty(db: AtlasDB, force: bool = False) -> dict[str, int]:
+def seed_atlas_if_empty(db: AtlasDB, force: bool = False, include_bundled: bool | None = None) -> dict[str, int]:
     """Populate the database with Agent 1's prevalence-ranked baseline catalog and comorbidity network."""
+    import os
+
     existing_count = db.count_diagnoses()
     if existing_count > 0 and not force:
         return {"diagnoses": existing_count, "edges": len(db.list_edges()), "seeded": 0}
@@ -92,8 +94,68 @@ def seed_atlas_if_empty(db: AtlasDB, force: bool = False) -> dict[str, int]:
 
     db.upsert_edges_bulk(edges)
     db.recompute_prevalence_ranks()
+    should_bundle = (not bool(os.environ.get("PYTEST_CURRENT_TEST"))) if include_bundled is None else include_bundled
+    bundled = load_bundled_dossiers(db) if should_bundle else 0
     db.recompute_graph_metrics()
-    return {"diagnoses": len(nodes), "edges": len(edges), "seeded": 1}
+    return {"diagnoses": len(nodes), "edges": len(edges), "bundled_dossiers": bundled, "seeded": 1}
+
+
+def load_bundled_dossiers(db: AtlasDB) -> int:
+    """Import any bundled pilot dossier snapshots from data/pilot_dossiers/ without overwriting live runs."""
+    import json
+    from backend.config import ROOT_DIR
+    from backend.models import (
+        AnalysisArtifact,
+        AuditScorecard,
+        DiagnosisReport,
+        PaperExtraction,
+        PaperRecord,
+        ResearchRun,
+    )
+
+    pilot_dir = ROOT_DIR / "data" / "pilot_dossiers"
+    if not pilot_dir.exists():
+        return 0
+
+    loaded = 0
+    for jf in sorted(pilot_dir.glob("*.json")):
+        try:
+            payload = json.loads(jf.read_text(encoding="utf-8"))
+            diag_id = payload["diagnosis_id"]
+            node = db.get_diagnosis(diag_id)
+            if not node or node.latest_run_id:
+                continue
+            run = ResearchRun.model_validate(payload["run"])
+            papers = [PaperRecord.model_validate(p) for p in payload.get("papers", [])]
+            extractions = [PaperExtraction.model_validate(e) for e in payload.get("extractions", [])]
+            analysis = AnalysisArtifact.model_validate(payload["analysis"])
+            report = DiagnosisReport.model_validate(payload["report"])
+            audit = AuditScorecard.model_validate(payload["audit"])
+            extra_edges = [ComorbidityEdge.model_validate(ed) for ed in payload.get("verified_edges", [])]
+
+            db.save_run(run)
+            db.save_papers(run.run_id, papers)
+            db.save_extractions(run.run_id, extractions)
+            db.save_analysis(analysis)
+            db.save_report(report)
+            db.save_audit(audit)
+            if extra_edges:
+                db.upsert_edges_bulk(extra_edges)
+            db.update_diagnosis_research_state(
+                diagnosis_id=diag_id,
+                research_status="researched",
+                latest_run_id=run.run_id,
+                audit_score=audit.overall_score,
+                validity_index=analysis.validity_index,
+                controversy_index=analysis.controversy_index,
+                bps_bio=analysis.bps_overall.bio,
+                bps_psycho=analysis.bps_overall.psycho,
+                bps_social=analysis.bps_overall.social,
+            )
+            loaded += 1
+        except Exception:
+            continue
+    return loaded
 
 
 # ---------------------------------------------------------------------------

@@ -899,6 +899,7 @@ a:focus-visible {
   color: var(--accent);
   cursor: pointer;
   vertical-align: 1px;
+  white-space: nowrap;
 }
 .cite-btn:hover {
   background: var(--accent);
@@ -930,6 +931,15 @@ a:focus-visible {
   font-size: 12.5px;
   line-height: 1.5;
   color: var(--ink-secondary);
+}
+.perspective-card .prose {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+.perspective-card .prose p {
+  margin: 0 0 6px;
 }
 
 /* Charts Grid */

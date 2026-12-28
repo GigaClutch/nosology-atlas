@@ -319,8 +319,32 @@ async def compute_bibliometric_analysis(
         if by_era_groups.get(era)
     }
 
-    # 6. Evidence pyramid & epistemic tier counts
-    evidence_pyramid = dict(Counter(e.study_design for e in extractions))
+    # 6. Evidence pyramid & epistemic tier counts (canonicalize free-text variants cleanly)
+    def _canonical_design(raw: str) -> str:
+        s = raw.strip().lower().replace("-", "_").replace(" ", "_")
+        if "meta_anal" in s or "umbrella" in s:
+            return "meta_analysis"
+        if "systematic" in s or "scoping" in s or "cochrane" in s:
+            return "systematic_review"
+        if "rct" in s or "random" in s or "clinical_trial" in s:
+            return "rct"
+        if "gwas" in s or "genet" in s or "genom" in s or "mendelian" in s or "twin" in s:
+            return "genetics_gwas"
+        if "neuroimag" in s or "mri" in s or "eeg" in s or "pet" in s or "neurobio" in s:
+            return "neuroimaging"
+        if "cohort" in s or "epidemiol" in s or "longitudinal" in s or "survey" in s or "cross_sectional" in s:
+            return "epidemiological_cohort"
+        if "qualitat" in s or "ethnograph" in s or "interview" in s or "phenomenolog" in s:
+            return "qualitative"
+        if "philosoph" in s or "concept" in s or "epistem" in s or "theoret" in s:
+            return "philosophical_conceptual"
+        if "histor" in s:
+            return "historical"
+        if "guideline" in s or "consensus" in s or "delphi" in s:
+            return "clinical_guideline"
+        return "review_or_commentary"
+
+    evidence_pyramid = dict(Counter(_canonical_design(e.study_design) for e in extractions))
     epistemic_distribution = dict(Counter(e.epistemic_tier.value for e in extractions))
 
     # 7. Geographic / WEIRD bias analysis

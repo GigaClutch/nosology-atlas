@@ -27,6 +27,12 @@ def main() -> None:
     res_p.add_argument("diagnosis_id", help="Diagnosis slug ID (e.g. major_depressive_disorder, adhd)")
     res_p.add_argument("--depth", choices=["standard", "deep"], default="standard")
     res_p.add_argument("--max-cost", type=float, default=None, help="Hard USD budget cap")
+    res_p.add_argument(
+        "--from-stage",
+        choices=["discovery", "extraction", "analysis", "synthesis", "audit"],
+        default=None,
+        help="Optional stage to resume from, reusing earlier stages from the latest run",
+    )
 
     exp_p = sub.add_parser("export-static", help="Build a deployable read-only static website bundle")
     exp_p.add_argument("--out", default=None)
@@ -50,6 +56,7 @@ def main() -> None:
                 diagnosis_id=args.diagnosis_id,
                 depth=ResearchDepth(args.depth),
                 max_cost_usd=args.max_cost,
+                start_from_stage=args.from_stage,
             )
         )
         print(run.model_dump_json(indent=2))

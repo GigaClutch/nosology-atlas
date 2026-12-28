@@ -181,7 +181,7 @@ async def discover_literature(
         (
             "social_cultural_historical",
             f'"{term}" (sociology OR anthropology OR "cross-cultural" OR "social determinants" OR history OR medicalization{hist_extra})',
-            f'"{term}"[Title/Abstract] AND ("sociology"[Title/Abstract] OR "anthropology"[Title/Abstract] OR "cross-cultural"[Title/Abstract] OR "social determinants"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "cultural"[Title/Abstract]{hist_pm}) AND hasabstract[text]',
+            f'"{term}"[Title/Abstract] AND ("Social Science & Medicine"[Journal] OR "Culture, Medicine and Psychiatry"[Journal] OR "Transcultural Psychiatry"[Journal] OR "Sociology of Health & Illness"[Journal] OR "Sociology"[MeSH] OR "Anthropology, Cultural"[MeSH] OR "anthropology"[Title/Abstract] OR "sociology"[Title/Abstract] OR "medicalization"[Title/Abstract] OR "cross-cultural"[Title/Abstract]{hist_pm}) AND hasabstract[text]',
         ),
         (
             "philosophy_epistemology",

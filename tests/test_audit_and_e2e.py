@@ -180,7 +180,7 @@ class StubLLMGateway:
                 }
             }), "mock-sonnet"
 
-        if name == "ModuleBatchOutput":
+        if name in ("ModuleBatchOutput", "ProseBatchOutput", "InterfaceAndFringeBatchOutput"):
             cid = self.valid_paper_ids[0] if self.valid_paper_ids else "P-0000000000"
             mods = []
             for mid, title in REPORT_MODULES:
