@@ -134,7 +134,7 @@ SEP_ENTRIES_BY_DIAGNOSIS: dict[str, list[tuple[str, str]]] = {
     ],
     "brief_psychotic_disorder": [
         ("delusion", "Delusion"),
-        ("mental-illness", "Mental Illness"),
+        ("mental-disorder", "Mental Disorder"),
     ],
     # Substance & Addictive
     "alcohol_use_disorder": [
@@ -257,18 +257,18 @@ SEP_ENTRIES_BY_DIAGNOSIS: dict[str, list[tuple[str, str]]] = {
     ],
     "hysteria_historical": [
         ("feminist-body", "Feminist Perspectives on the Body"),
-        ("mental-illness", "Mental Illness"),
+        ("mental-disorder", "Mental Disorder"),
     ],
     "homosexuality_dsm_historical": [
         ("homosexuality", "Homosexuality"),
         ("health-disease", "Concepts of Disease and Health"),
     ],
     "dementia_praecox_historical": [
-        ("mental-illness", "Mental Illness"),
+        ("mental-disorder", "Mental Disorder"),
         ("natural-kinds", "Natural Kinds"),
     ],
     "melancholia_historical": [
-        ("mental-illness", "Mental Illness"),
+        ("mental-disorder", "Mental Disorder"),
         ("emotion", "Emotion"),
     ],
     "neurasthenia_historical": [
@@ -276,12 +276,12 @@ SEP_ENTRIES_BY_DIAGNOSIS: dict[str, list[tuple[str, str]]] = {
         ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction"),
     ],
     "shell_shock_historical": [
-        ("mental-illness", "Mental Illness"),
+        ("mental-disorder", "Mental Disorder"),
         ("memory", "Memory"),
     ],
     "monomania_historical": [
         ("delusion", "Delusion"),
-        ("mental-illness", "Mental Illness"),
+        ("mental-disorder", "Mental Disorder"),
     ],
 }
 
@@ -301,7 +301,7 @@ SEP_ENTRIES_BY_CLUSTER: dict[str, list[tuple[str, str]]] = {
     "neurocognitive": [("memory", "Memory"), ("neuroscience", "Philosophy of Neuroscience")],
     "impulse_disruptive": [("agency", "Agency"), ("moral-responsibility", "Moral Responsibility")],
     "contested_emerging": [("health-disease", "Concepts of Disease and Health"), ("natural-kinds", "Natural Kinds")],
-    "historical": [("mental-illness", "Mental Illness"), ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction")],
+    "historical": [("mental-disorder", "Mental Disorder"), ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction")],
 }
 
 DEFAULT_SEP_ENTRIES: list[tuple[str, str]] = [
@@ -381,6 +381,9 @@ async def fetch_sep_philosophy_sources(
             title, author, clean_text, year = _extract_sep_main_text(raw_html)
             if len(clean_text) < 400:
                 continue
+            header_check = f"{title} {clean_text[:600]}".lower()
+            if "document retired" in header_check or "document not found" in header_check:
+                continue
 
             # Skip generic non-nosology SEP articles (e.g. 'desire', 'emotion') if they never mention the diagnosis
             from backend.agents.relevance import _FOUNDATIONAL_SEP_SLUGS, build_target_matchers
@@ -412,7 +415,7 @@ async def fetch_sep_philosophy_sources(
                     secondary_disciplines=[Discipline.PSYCHIATRY.value],
                     retrieval_track="philosophy_epistemology",
                     study_type_hint="philosophical_conceptual",
-                    author_countries=["US"],
+                    author_countries=[],
                     abstract=clean_text[:1200],
                     text_depth="full_text",
                     cached_text_path=str(text_file),

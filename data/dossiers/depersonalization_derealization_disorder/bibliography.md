@@ -5,7 +5,7 @@ name: "Depersonalization/Derealization Disorder"
 paper_count: 177
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "f2192437a6c1887ae41872f05629cd63a754afbdd6375e935ae0fa5fb5d2b777"
+generated_from_sha256: "43f236639705f7bf97551e6fa8f8794fe3969076221ded3bd0d84454b91e2c27"
 ---
 
 # Depersonalization/Derealization Disorder — Verified Bibliography & Source Catalog
@@ -176,8 +176,6 @@ Total verified works: **177** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (11) {#philosophy_of_psychiatry}
 
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
-- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
 - **`P-BD7257D6FB`** Sierra M, Berrios GE (2001). *The phenomenological stability of depersonalization: comparing the old with the new*. The Journal of nervous and mental disease · 39 cites · `10.1097/00005053-200109000-00010` ([Source](https://doi.org/10.1097/00005053-200109000-00010))
 - **`P-060DA61F61`** Michal M, Beutel ME (2009). *[Depersonalisation/derealization - clinical picture, diagnostics and therapy]*. Zeitschrift fur Psychosomatische Medizin und Psychotherapie · 13 cites · `10.13109/zptm.2009.55.2.113` ([Source](https://doi.org/10.13109/zptm.2009.55.2.113))
 - **`P-99C0E788FA`** Værnes TG, Røssberg JI, Møller P (2018). *Anomalous Self-Experiences: Markers of Schizophrenia Vulnerability or Symptoms of Depersonalization Disorder? A Phenomenological Investigation of Two Cases*. Psychopathology · 12 cites · `10.1159/000488462` ([Source](https://doi.org/10.1159/000488462))
@@ -187,6 +185,8 @@ Total verified works: **177** · Extracted: **0** · Open-access full texts: **2
 - **`P-4064DB677E`** Evkoski B, Letina S, Kralj Novak P (2026). *The Structure of Psychopathology on Reddit: Network Analysis of Mental Health Communities in Relation to the ICD Diagnostic System*. Journal of medical Internet research · 0 cites · `10.2196/80958` ([Source](https://doi.org/10.2196/80958))
 - **`P-5D9914981A`** Lebovitz JG, Park S (2026). *Depersonalization, Emotion Embodiment, and Alexithymia in the General Population*. Psychopathology · 0 cites · `10.1159/000553161` ([Source](https://doi.org/10.1159/000553161))
 - **`P-F364220B80`** Mirjat MH, Kamran M, Ashraf H et al. (2024). *A Case Report of Primary Derealization Disorder: Diagnostic and Treatment Challenges in a Pakistani Healthcare Setting*. Cureus · 0 cites · `10.7759/cureus.55419` ([Source](https://doi.org/10.7759/cureus.55419))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
+- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
 
 ## Epidemiology & Public Health (13) {#epidemiology_public_health}
 

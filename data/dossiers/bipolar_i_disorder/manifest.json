@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "bipolar_i_disorder",
   "run_id": "wave0_bipolar_i_di",
-  "updated_at": "2026-12-29T16:01:56.134796+00:00",
-  "manifest_sha256": "57ee90e9c39b8b5a8928a6c043cc0546822acd56e835a22cb189be710fde0ffc",
+  "updated_at": "2026-12-29T16:56:04.669416+00:00",
+  "manifest_sha256": "8d1bea7a13c3bdae4e8da8483356410329dc0ea3dcd48bad7c46314b6b99be64",
   "research_level": "core_hub",
   "paper_count": 309,
   "extracted_count": 44,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 309 works); 15 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "864539ac306cb91e314d170d4b500380d85362da9d03ece9b6be50417f5a1517",
+      "sha256": "1b7f8f6832c3dc59bbc7d0750e21f3123e93fdaa5d1094725edbb1e19566959e",
       "word_count": 19172,
-      "generated_at": "2026-12-29T16:01:56.131909+00:00",
+      "generated_at": "2026-12-29T16:56:04.661688+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "864539ac306cb91e314d170d4b500380d85362da9d03ece9b6be50417f5a1517",
+      "source_bib_sha256": "1b7f8f6832c3dc59bbc7d0750e21f3123e93fdaa5d1094725edbb1e19566959e",
       "source_bib_paper_count": 309,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "a1af078434d789570635caa88bfb3889d4bf916167468b77176ae0fac07a8835",
-      "word_count": 259,
+      "sha256": "4a59b4481fa0108bc32ea9be3d17ab405db250e80fc5bb74e57b3fe48e367348",
+      "word_count": 341,
       "generated_at": "2026-12-29T14:15:23.257775+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "864539ac306cb91e314d170d4b500380d85362da9d03ece9b6be50417f5a1517",
+      "source_bib_sha256": "1b7f8f6832c3dc59bbc7d0750e21f3123e93fdaa5d1094725edbb1e19566959e",
       "source_bib_paper_count": 309,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 309 works); 15 off-topic core source(s) flagged by relevance triage"
     }
   }

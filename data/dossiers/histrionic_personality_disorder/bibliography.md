@@ -5,7 +5,7 @@ name: "Histrionic Personality Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "db73f36d1dcf1a25d29c6b5e675825945a7cf87105f295f44d48120a9169a0d3"
+generated_from_sha256: "fc632c54a41c3393c9ff376e7a1e7e422ae59fc4399bf08e887ce38bca36c1eb"
 ---
 
 # Histrionic Personality Disorder — Verified Bibliography & Source Catalog
@@ -60,9 +60,9 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-CDF10D7E9C`** Przemysław Kardas, Paweł Lewek, Michał Matyjaszczyk (2013). *Determinants of patient adherence: a review of systematic reviews*. Frontiers in Pharmacology · 1044 cites · `10.3389/fphar.2013.00091` ([Source](https://doi.org/10.3389/fphar.2013.00091))
 - **`P-7192BC556F`** Harrison Graham Pope, J M Jonas, James I. Hudson et al. (1983). *The Validity of DSM-III Borderline Personality Disorder: A Phenomenologic, Family History, Treatment Response, and Long-term Follow-up Study*. Archives of General Psychiatry · 517 cites · `10.1001/archpsyc.1983.01790010025003` ([Source](https://doi.org/10.1001/archpsyc.1983.01790010025003))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 - **`P-98FE70A116`** Rajeev Misra, Monika Agarwal, Divyanshi Singh et al. (2025). *Construction and Validation of the Identity Crisis and Histrionic Personality Disorder Scale for Young Adult Girls*. Cureus · 0 cites · `10.7759/cureus.85822` ([Source](https://doi.org/10.7759/cureus.85822))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (7) {#epidemiology_public_health}
 

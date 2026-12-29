@@ -5,7 +5,7 @@ name: "Conduct Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "f022ba9acbf259a992d93b116f52a41606d34d66e1be7011be782dc2ab05164b"
+generated_from_sha256: "101bc9633828728dc1b98351a58957a2b12123a51d3e325dd98c6ab06a6b2448"
 ---
 
 # Conduct Disorder — Verified Bibliography & Source Catalog
@@ -228,11 +228,11 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (5) {#philosophy_of_psychiatry}
 
-- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-66549501EA`** Jaffee SR, Caspi A, Moffitt TE et al. (2005). *Nature X nurture: genetic vulnerabilities interact with physical maltreatment to promote conduct problems*. Development and psychopathology · 157 cites · `10.1017/s0954579405050042` ([Source](https://doi.org/10.1017/s0954579405050042))
 - **`P-393010D40D`** Tor HT, Ooi CP, Lim-Ashworth NS et al. (2021). *Automated detection of conduct disorder and attention deficit hyperactivity disorder using decomposition and nonlinear techniques with EEG signals*. Computer methods and programs in biomedicine · 41 cites · `10.1016/j.cmpb.2021.105941` ([Source](https://doi.org/10.1016/j.cmpb.2021.105941))
 - **`P-E89CFAC804`** Thomson KC, Richardson CG, Gadermann AM et al. (2019). *Association of Childhood Social-Emotional Functioning Profiles at School Entry With Early-Onset Mental Health Conditions*. JAMA network open · 40 cites · `10.1001/jamanetworkopen.2018.6694` ([Source](https://doi.org/10.1001/jamanetworkopen.2018.6694))
+- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (61) {#epidemiology_public_health}
 

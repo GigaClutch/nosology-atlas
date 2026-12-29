@@ -11,7 +11,7 @@
       "full_text_count": 30,
       "abstract_only_count": 239,
       "full_text_pct": 10.3,
-      "total_citations": 328500,
+      "total_citations": 328000,
       "median_citations": 428.5,
       "median_sample_size": 668,
       "empirical_with_sample_n": 13,
@@ -385,12 +385,12 @@
       "rct": 4
     },
     "weird_analysis": {
-      "weird_pct": 94.1,
-      "non_weird_pct": 5.9,
-      "unknown_geo_count": 6,
-      "known_geo_count": 286,
+      "weird_pct": 94.0,
+      "non_weird_pct": 6.0,
+      "unknown_geo_count": 8,
+      "known_geo_count": 284,
       "by_region": {
-        "North America": 192,
+        "North America": 190,
         "Western & Northern Europe": 54,
         "Oceania": 17,
         "East & Southeast Asia": 8,
@@ -403,7 +403,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 177
+          "count": 175
         },
         {
           "country": "GB",
@@ -467,7 +467,96 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "tobacco_nicotine_use_disorder",
+        "target_name": "Tobacco / Nicotine Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-474608E1AD"
+        ],
+        "description": "Siblings of drug-dependent probands show ~1.7-fold higher risk across substance classes"
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.8,
+        "supporting_paper_count": 4,
+        "supporting_paper_ids": [
+          "P-0930F03180",
+          "P-3B7FD626D3",
+          "P-3F49F4CD76",
+          "P-10110C904D"
+        ],
+        "description": "Individuals with AUD are noted as at high risk of anxiety, depression, cognitive impairment, and illicit drug use"
+      },
+      {
+        "target_id": "opioid_use_disorder",
+        "target_name": "Opioid Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-26DFA2C1D8"
+        ],
+        "description": "Co-managed within inpatient addiction medicine consult services"
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-9F50819FB4"
+        ],
+        "description": "PTSD symptoms linked to alcohol dependence via affect lability in veteran cohort"
+      },
+      {
+        "target_id": "cannabis_use_disorder",
+        "target_name": "Cannabis Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-770B4403C8",
+          "P-3F49F4CD76"
+        ],
+        "description": "Subtype structure remained robust when including AUD participants with comorbid cannabis dependence"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-10110C904D"
+        ],
+        "description": "Evaluated alongside AUD in homeless psychiatric clinic comparison"
+      },
+      {
+        "target_id": "antisocial_personality_disorder",
+        "target_name": "Antisocial Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-10110C904D"
+        ],
+        "description": "Evaluated alongside AUD in homeless psychiatric clinic comparison"
+      }
+    ],
     "computed_at": "2026-12-29T14:00:36.734280+00:00"
   },
   "verified_edges": [
@@ -476,52 +565,35 @@
       "source_id": "alcohol_use_disorder",
       "target_id": "tobacco_nicotine_use_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.65,
-      "odds_ratio": 5.8,
-      "co_occurrence_pct": 50.0,
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Compared alongside nicotine dependence regarding ALDH2 vs nAChR susceptibility loci and missing heritability.",
+      "description": "Siblings of drug-dependent probands show ~1.7-fold higher risk across substance classes",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-474608E1AD",
-        "P-BA47B98002",
-        "P-A81FDDB1AB",
-        "P-A8890B0590"
+        "P-474608E1AD"
       ],
-      "updated_at": "2026-12-28T21:10:40.852457+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__cannabis_use_disorder",
-      "source_id": "alcohol_use_disorder",
-      "target_id": "cannabis_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 4.5,
-      "co_occurrence_pct": 35.0,
-      "directionality": "bidirectional",
-      "description": "Subtype structure remained robust when including AUD participants with comorbid cannabis dependence",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-770B4403C8",
-        "P-3F49F4CD76"
-      ],
-      "updated_at": "2026-12-28T21:09:32.905398+00:00"
+      "updated_at": "2026-12-29T16:55:58.408625+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "alcohol_use_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.61,
-      "odds_ratio": 1.8,
-      "co_occurrence_pct": 28.0,
+      "likelihood_score": 0.8,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Lowest substance use disorder comorbidity",
+      "description": "Individuals with AUD are noted as at high risk of anxiety, depression, cognitive impairment, and illicit drug use",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-84C0C0F75C"
+        "P-0930F03180",
+        "P-3B7FD626D3",
+        "P-3F49F4CD76",
+        "P-10110C904D"
       ],
-      "updated_at": "2026-12-27T23:43:03.090775+00:00"
+      "updated_at": "2026-12-29T16:55:58.408663+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__opioid_use_disorder",
@@ -529,128 +601,80 @@
       "target_id": "opioid_use_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 4.2,
-      "co_occurrence_pct": 32.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Co-managed within inpatient addiction medicine consult services",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-26DFA2C1D8"
       ],
-      "updated_at": "2026-12-28T21:09:32.905337+00:00"
+      "updated_at": "2026-12-29T16:55:58.408682+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "post_traumatic_stress_disorder",
-      "target_id": "alcohol_use_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "post_traumatic_stress_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 4.1,
-      "co_occurrence_pct": 42.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "PTSD symptoms linked to alcohol dependence via affect lability in veteran cohort",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-9F50819FB4"
       ],
-      "updated_at": "2026-12-28T21:09:32.905370+00:00"
+      "updated_at": "2026-12-29T16:55:58.408697+00:00"
+    },
+    {
+      "id": "alcohol_use_disorder__comorbid_with__cannabis_use_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "cannabis_use_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Subtype structure remained robust when including AUD participants with comorbid cannabis dependence",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-770B4403C8",
+        "P-3F49F4CD76"
+      ],
+      "updated_at": "2026-12-29T16:55:58.408712+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "alcohol_use_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "schizophrenia",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 3.3,
-      "co_occurrence_pct": 24.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Evaluated alongside AUD in homeless psychiatric clinic comparison",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-10110C904D"
       ],
-      "updated_at": "2026-12-28T21:09:32.905422+00:00"
+      "updated_at": "2026-12-29T16:55:58.408726+00:00"
     },
     {
-      "id": "alcohol_use_disorder__comorbid_with__borderline_personality_disorder",
-      "source_id": "borderline_personality_disorder",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.4,
-      "co_occurrence_pct": 48.0,
-      "directionality": "bidirectional",
-      "description": "NESARC-III (N=36,309) found significant associations between DSM-5 AUD and BPD across all severity levels (OR range 1.2–6.4 across comorbid conditions)",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-8F089D6792"
-      ],
-      "updated_at": "2026-12-29T08:50:16.058292+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__specific_phobia",
-      "source_id": "specific_phobia",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 1.3,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Co-ranked with simple phobia as the four most prevalent disorders in US NCS with concentrated multimorbidity",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A085556276",
-        "P-8F089D6792"
-      ],
-      "updated_at": "2026-12-28T21:14:23.178246+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__panic_disorder",
-      "source_id": "panic_disorder",
-      "target_id": "alcohol_use_disorder",
+      "id": "alcohol_use_disorder__comorbid_with__antisocial_personality_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "antisocial_personality_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Comorbid AUD with panic disorder elevated suicide hazard (HR = 2.99, 95% CI 2.41–3.72).",
+      "description": "Evaluated alongside AUD in homeless psychiatric clinic comparison",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-77DA53C20D"
+        "P-10110C904D"
       ],
-      "updated_at": "2026-12-28T21:22:25.776062+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__binge_eating_disorder",
-      "source_id": "binge_eating_disorder",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Review notes shared genetic, cellular, behavioral, and neurophysiological features proposed between food addiction and alcohol dependence.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-D5E5FDF8F1"
-      ],
-      "updated_at": "2026-12-29T08:50:16.068283+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__bulimia_nervosa",
-      "source_id": "bulimia_nervosa",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Preclinical alcohol and cocaine exposure induced lasting compulsive appetite",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-09CE6F7084"
-      ],
-      "updated_at": "2026-12-29T08:56:08.969673+00:00"
+      "updated_at": "2026-12-29T16:55:58.408740+00:00"
     }
   ]
 }

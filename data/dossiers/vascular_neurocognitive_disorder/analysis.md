@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "vascular_neurocognitive_disorder"
 name: "Vascular Neurocognitive Disorder"
 run_id: "wave0_vascular_neu"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 53.4
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 86.1
-generated_from_sha256: "1087e588bf27555b1c3980f0809a93422451d41aac0b5e1ecb32ab37d21bc258"
+research_depth_score: 57.6
+research_depth_tier: "Moderate"
+weird_pct: 85.3
+generated_from_sha256: "606432ba80c949616cc5d0363484afa9d870bad3fd16d7be69e2b3843435bf51"
 computed_at: "2026-12-28T21:28:39.192380+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:28:39.192380+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 57.6 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 53.4 / 100 (309 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 86.1% WEIRD / 13.9% Non-WEIRD |
+| WEIRD Institutional Share | 85.3% WEIRD / 14.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -64,4 +64,3 @@ computed_at: "2026-12-28T21:28:39.192380+00:00"
 |---|---|---|---|
 | Delirium | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
 | Major Depressive Disorder | `COMORBID_WITH` | OR 2.6 | `baseline_nosology` |
-| Major Neurocognitive Disorder (Alzheimer's Disease) | `COMORBID_WITH` | OR 6.0 | `literature_verified` |

@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 52.6
 research_depth_score: 98.8
 research_depth_tier: "Comprehensive"
-weird_pct: 89.2
-generated_from_sha256: "14ed51f930ff6ecf6f610d6ddc72721f484a5d28ccdd635fbe709c9632387d1e"
+weird_pct: 89.1
+generated_from_sha256: "ae5a4c470d27a6daab09935b98536faf3d006822dafc720f6a4c388f3b2f4979"
 computed_at: "2026-12-29T14:01:08.011842+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:01:08.011842+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 52.6 / 100 (1300 resolved links) |
 | BPS Framing Divergence | 72.8 / 100 |
-| WEIRD Institutional Share | 89.2% WEIRD / 10.8% Non-WEIRD |
+| WEIRD Institutional Share | 89.1% WEIRD / 10.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -72,8 +72,8 @@ computed_at: "2026-12-29T14:01:08.011842+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Schizophrenia | `COMORBID_WITH` | OR 6.5 | `literature_verified` |
-| Bipolar I Disorder | `COMORBID_WITH` | 72.6% | `literature_verified` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 80.0% | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 32.0% | `literature_verified` |
+| Alcohol Use Disorder | `COMORBID_WITH` | 50.0% | `literature_verified` |
+| Bipolar I Disorder | `COMORBID_WITH` | 72.6% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | OR 2.4 | `baseline_nosology` |

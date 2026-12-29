@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "homosexuality_dsm_historical",
   "run_id": "wave0_homosexualit",
-  "updated_at": "2026-12-29T16:01:58.233257+00:00",
-  "manifest_sha256": "3d8d34744a1fa3fc6c2e5ebb9914f500db1129bebb7604c3e840d4fe127d4dce",
+  "updated_at": "2026-12-29T16:56:06.515845+00:00",
+  "manifest_sha256": "a71bb0d20de30cf8e5cf5086cd138eb23d0c0a8e04160aac23499dc77518dec9",
   "research_level": "core_hub",
   "paper_count": 96,
   "extracted_count": 42,
@@ -16,7 +16,7 @@
     "social": 0.506
   },
   "interdisciplinary_cohesion": 74.2,
-  "weird_pct": 88.2,
+  "weird_pct": 87.9,
   "research_depth_score": 90.7,
   "research_depth_tier": "Comprehensive",
   "audit_score": 95.3,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 42,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (42 → 96 works); 30 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "dd7b45e71810c47d72e8a071f28a67af78df63042f2a713e5227180c366291e7",
+      "sha256": "e92be0214843e876e1cfb9624772175e17a934ef12e4ccb4e2aaa5f1df29a207",
       "word_count": 7699,
-      "generated_at": "2026-12-29T16:01:58.231145+00:00",
+      "generated_at": "2026-12-29T16:56:06.509040+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "dd7b45e71810c47d72e8a071f28a67af78df63042f2a713e5227180c366291e7",
+      "source_bib_sha256": "e92be0214843e876e1cfb9624772175e17a934ef12e4ccb4e2aaa5f1df29a207",
       "source_bib_paper_count": 96,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "bf6ab674b54fdf478295bbd5a1d90d3c14678977ac1cd401c1c5c5c67c7f1682",
+      "sha256": "38ff8b7415d2d8b18f5dce36e28d51b8c2103fdb94604d9b38bcbc93614a3845",
       "word_count": 236,
       "generated_at": "2026-12-29T14:18:04.836233+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "dd7b45e71810c47d72e8a071f28a67af78df63042f2a713e5227180c366291e7",
+      "source_bib_sha256": "e92be0214843e876e1cfb9624772175e17a934ef12e4ccb4e2aaa5f1df29a207",
       "source_bib_paper_count": 96,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 42,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (42 → 96 works); 30 off-topic core source(s) flagged by relevance triage"
     }
   }

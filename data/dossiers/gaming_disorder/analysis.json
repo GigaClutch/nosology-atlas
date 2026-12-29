@@ -11,8 +11,8 @@
       "full_text_count": 32,
       "abstract_only_count": 222,
       "full_text_pct": 12.4,
-      "total_citations": 55035,
-      "median_citations": 88.0,
+      "total_citations": 54535,
+      "median_citations": 87.5,
       "median_sample_size": 2052,
       "empirical_with_sample_n": 20,
       "year_min": 2005,
@@ -345,14 +345,14 @@
       "rct": 5
     },
     "weird_analysis": {
-      "weird_pct": 61.8,
-      "non_weird_pct": 38.2,
-      "unknown_geo_count": 17,
-      "known_geo_count": 241,
+      "weird_pct": 61.5,
+      "non_weird_pct": 38.5,
+      "unknown_geo_count": 19,
+      "known_geo_count": 239,
       "by_region": {
         "East & Southeast Asia": 86,
         "Western & Northern Europe": 79,
-        "North America": 36,
+        "North America": 34,
         "Oceania": 16,
         "Southern & Eastern Europe": 16,
         "Middle East & North Africa": 6,
@@ -366,7 +366,7 @@
         },
         {
           "country": "US",
-          "count": 31
+          "count": 29
         },
         {
           "country": "DE",
@@ -427,29 +427,71 @@
       "has_global_timeline": false,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.8,
+        "supporting_paper_count": 4,
+        "supporting_paper_ids": [
+          "P-A1CAC06DC6",
+          "P-A302B69EFD",
+          "P-692BB2457C",
+          "P-D0221280E5"
+        ],
+        "description": "Executive control network alterations in ADHD may increase susceptibility to developing IGD."
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.8,
+        "supporting_paper_count": 4,
+        "supporting_paper_ids": [
+          "P-A302B69EFD",
+          "P-692BB2457C",
+          "P-E18B814641",
+          "P-D0221280E5"
+        ],
+        "description": "Frequently co-occurs with behavioral addictions."
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-6D25247629"
+        ],
+        "description": "Identified as a risk factor predicting higher IGDS9-SF scores among female gamers."
+      }
+    ],
     "computed_at": "2026-12-29T14:17:46.644661+00:00"
   },
   "verified_edges": [
     {
-      "id": "gaming_disorder__comorbid_with__social_anxiety_disorder",
+      "id": "adhd__comorbid_with__gaming_disorder",
       "source_id": "gaming_disorder",
-      "target_id": "social_anxiety_disorder",
+      "target_id": "adhd",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
+      "likelihood_score": 0.8,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Frequently co-occurs with behavioral addictions.",
+      "description": "Executive control network alterations in ADHD may increase susceptibility to developing IGD.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
+        "P-A1CAC06DC6",
         "P-A302B69EFD",
         "P-692BB2457C",
-        "P-E18B814641",
-        "P-D0221280E5",
-        "P-6D25247629"
+        "P-D0221280E5"
       ],
-      "updated_at": "2026-12-29T09:15:38.213245+00:00"
+      "updated_at": "2026-12-29T16:56:06.142093+00:00"
     },
     {
       "id": "gaming_disorder__comorbid_with__major_depressive_disorder",
@@ -468,7 +510,23 @@
         "P-E18B814641",
         "P-D0221280E5"
       ],
-      "updated_at": "2026-12-29T09:15:38.213176+00:00"
+      "updated_at": "2026-12-29T16:56:06.142134+00:00"
+    },
+    {
+      "id": "gaming_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "gaming_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Identified as a risk factor predicting higher IGDS9-SF scores among female gamers.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-6D25247629"
+      ],
+      "updated_at": "2026-12-29T16:56:06.142152+00:00"
     }
   ]
 }

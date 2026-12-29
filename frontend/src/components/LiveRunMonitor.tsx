@@ -5,6 +5,7 @@ import type { ResearchRun } from '../types';
 interface LiveRunMonitorProps {
   run: ResearchRun;
   onFinished: () => void;
+  onDismiss?: () => void;
 }
 
 const CORE_STAGE_META = [
@@ -20,7 +21,7 @@ const TIER_STAGE_META = [
   { key: 'audit', label: 'Agent 6: Scoped Tier Audit' },
 ];
 
-export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
+export function LiveRunMonitor({ run, onFinished, onDismiss }: LiveRunMonitorProps) {
   const isTierJob = run.job_type === 'tier';
   const stageMeta = isTierJob ? TIER_STAGE_META : CORE_STAGE_META;
 
@@ -35,7 +36,7 @@ export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
       : `[${run.run_id}] Queued ${run.depth} research run (cap $${run.max_cost_usd.toFixed(2)})`,
   ]);
 
-  // Bug #4 fix: keep onFinished in a ref so parent re-renders NEVER reconnect SSE EventSource!
+  // Keep onFinished in a ref so parent re-renders NEVER reconnect SSE EventSource
   const onFinishedRef = useRef(onFinished);
   onFinishedRef.current = onFinished;
 
@@ -56,7 +57,6 @@ export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
       } else if (ev.type === 'failed') {
         setStatus('failed');
         setErrorMsg(String(ev.error || 'Research run failed.'));
-        onFinishedRef.current();
       }
     });
     return unsub;
@@ -83,8 +83,19 @@ export function LiveRunMonitor({ run, onFinished }: LiveRunMonitorProps) {
                   : `Running ${run.depth} dossier pipeline (${progress}%)`}
           </strong>
         </div>
-        <div style={{ fontFamily: 'var(--mono)', fontSize: 12.5 }}>
-          Spend: <strong>${costUsd.toFixed(4)}</strong> / ${run.max_cost_usd.toFixed(2)} cap
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <div style={{ fontFamily: 'var(--mono)', fontSize: 12.5 }}>
+            Spend: <strong>${costUsd.toFixed(4)}</strong> / ${run.max_cost_usd.toFixed(2)} cap
+          </div>
+          {status === 'failed' && (
+            <button
+              type="button"
+              className="btn btn-sm"
+              onClick={() => (onDismiss ? onDismiss() : onFinishedRef.current())}
+            >
+              Dismiss
+            </button>
+          )}
         </div>
       </div>
 

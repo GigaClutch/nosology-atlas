@@ -11,7 +11,7 @@
       "full_text_count": 20,
       "abstract_only_count": 222,
       "full_text_pct": 8.0,
-      "total_citations": 8063,
+      "total_citations": 7563,
       "median_citations": 13.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
@@ -296,11 +296,7 @@
       "resolved_reference_edges": 834,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -315,12 +311,12 @@
       "historical": 7
     },
     "weird_analysis": {
-      "weird_pct": 91.1,
-      "non_weird_pct": 8.9,
-      "unknown_geo_count": 47,
-      "known_geo_count": 202,
+      "weird_pct": 91.0,
+      "non_weird_pct": 9.0,
+      "unknown_geo_count": 49,
+      "known_geo_count": 200,
       "by_region": {
-        "North America": 102,
+        "North America": 100,
         "Western & Northern Europe": 50,
         "Southern & Eastern Europe": 26,
         "Middle East & North Africa": 11,
@@ -330,7 +326,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 96
+          "count": 94
         },
         {
           "country": "IT",
@@ -371,8 +367,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 72.3,
       "tier": "Substantial",

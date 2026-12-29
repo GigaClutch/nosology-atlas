@@ -5,7 +5,7 @@ name: "Hoarding Disorder"
 paper_count: 265
 extracted_count: 44
 full_text_count: 20
-generated_from_sha256: "51500924c815f089479444246835bf03172d12908b7f8aa4698bf2879bc01524"
+generated_from_sha256: "e38a37aad5dafaac5c4469bf844d768c0b11f6959b0818b3a2b398f18fe09155"
 ---
 
 # Hoarding Disorder — Verified Bibliography & Source Catalog
@@ -479,7 +479,7 @@ Total verified works: **265** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 35% Psy / 35% Soc
 - *controversy fault lines:* Terminology for mental disorder is highly contentious, and some question whether these mental differences are illnesses or disorders at all.
 - *historical trajectory:* DSM and ICD revisions have regularly introduced new classificatory titles, often solely to reduce negative and stigmatizing associations.
@@ -487,7 +487,7 @@ Total verified works: **265** · Extracted: **44** · Open-access full texts: **
 > “would question whether these mental differences are forms of illness” *(verified verbatim)*
 
 ### `P-AF7B58367E` Desire (Stanford Encyclopedia of Philosophy)
-*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/desire/)
+*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/desire/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 80% Psy / 10% Soc
 - *interdisciplinary interfaces:* The action-based theory, on which desires are essentially dispositions to act, is described as the most widely held theory of desire; the excerpt does not discuss hoarding.
 - *controversy fault lines:* Action-based theories are criticized as insufficiently restrictive because they appear to attribute desires on the basis of mere behavioral tics.

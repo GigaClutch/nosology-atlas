@@ -11,8 +11,8 @@
       "full_text_count": 19,
       "abstract_only_count": 258,
       "full_text_pct": 6.8,
-      "total_citations": 22721,
-      "median_citations": 44.0,
+      "total_citations": 22221,
+      "median_citations": 43.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1984,
@@ -295,11 +295,7 @@
       "resolved_reference_edges": 982,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -316,10 +312,10 @@
     "weird_analysis": {
       "weird_pct": 89.8,
       "non_weird_pct": 10.2,
-      "unknown_geo_count": 34,
-      "known_geo_count": 246,
+      "unknown_geo_count": 36,
+      "known_geo_count": 244,
       "by_region": {
-        "North America": 123,
+        "North America": 121,
         "Western & Northern Europe": 79,
         "East & Southeast Asia": 19,
         "Southern & Eastern Europe": 15,
@@ -330,7 +326,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 101
+          "count": 99
         },
         {
           "country": "CA",
@@ -371,8 +367,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.3,
       "tier": "Substantial",
@@ -394,26 +390,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:28:50.639382+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "major_depressive_disorder__comorbid_with__seasonal_affective_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "seasonal_affective_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "BD-II frequently misdiagnosed as MDD due to predominance of depressive episodes",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-756A62BB8F",
-        "P-B56AD9E6B6",
-        "P-463DC5F8B4",
-        "P-69B46B4A91",
-        "P-2593564660"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090678+00:00"
-    }
-  ]
+  "verified_edges": []
 }

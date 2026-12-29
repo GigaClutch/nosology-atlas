@@ -5,7 +5,7 @@ name: "Catatonia"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "d358dbf273f9788cdde43ceb0071451e7e741445ab9c17c997c463398712303d"
+generated_from_sha256: "7c7dbbc99c6ed09f990d315ee4848a597a0a932178211535d5bdd5d47d234a8b"
 ---
 
 # Catatonia — Verified Bibliography & Source Catalog
@@ -60,12 +60,12 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-C954E17961`** Paul Charles Fletcher, Chris Frith (2008). *Perceiving is believing: a Bayesian approach to explaining the positive symptoms of schizophrenia*. Nature reviews. Neuroscience · 1747 cites · `10.1038/nrn2536` ([Source](https://doi.org/10.1038/nrn2536))
 - **`P-CEA4E59C44`** Andrea Antal, Ivan Alekseichuk, Marom Bikson et al. (2017). *Low intensity transcranial electric stimulation: Safety, ethical, legal regulatory and application guidelines*. Clinical Neurophysiology · 1527 cites · `10.1016/j.clinph.2017.06.001` ([Source](https://doi.org/10.1016/j.clinph.2017.06.001))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/delusion/))
 - **`P-462C369555`** Xavier Benarous, Angèle Consoli, Marie Raffin et al. (2016). *Validation of the Pediatric Catatonia Rating Scale (PCRS)*. Schizophrenia research · 80 cites · `10.1016/j.schres.2016.06.020` ([Source](https://doi.org/10.1016/j.schres.2016.06.020))
 - **`P-66617A8F43`** Andreas Rosén Rasmussen, Josef Parnas (2022). *What is obsession? Differentiating obsessive-compulsive disorder and the schizophrenia spectrum*. Schizophrenia research · 31 cites · `10.1016/j.schres.2022.02.014` ([Source](https://doi.org/10.1016/j.schres.2022.02.014))
 - **`P-8CA028E8BA`** Suraj Rajan, Bonnie Kaas, Emile Moukheiber (2019). *Movement Disorders Emergencies*. Seminars in neurology · 26 cites · `10.1055/s-0038-1677050` ([Source](https://doi.org/10.1055/s-0038-1677050))
 - **`P-0539858CDE`** Jesús Ramirez-Bermudez, Rodrigo Perez-Esparza, Luis Carlos Aguilar-Venegas et al. (2017). *Neuropsychiatry: Towards a Philosophy of Praxis*. Revista colombiana de psiquiatria · 4 cites · `10.1016/j.rcp.2017.07.001` ([Source](https://doi.org/10.1016/j.rcp.2017.07.001))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/delusion/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

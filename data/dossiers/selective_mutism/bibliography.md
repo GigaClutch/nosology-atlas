@@ -5,7 +5,7 @@ name: "Selective Mutism"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "e960d12d0b3c9e702321e6ade835292dd87c8e15f4cd7aa7d9541c2047b9a790"
+generated_from_sha256: "1e86a33ac7ade02c27cf945c955c383fdf8bb7cbd53cf0d51b1f15f1ca662b5c"
 ---
 
 # Selective Mutism — Verified Bibliography & Source Catalog
@@ -62,8 +62,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 ## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 
 - **`P-6EB4B5918E`** Geoffrey M. Reed, Michael B. First, Cary S. Kogan et al. (2019). *Innovations and changes in the ICD‐11 classification of mental, behavioural and neurodevelopmental disorders*. World Psychiatry · 1028 cites · `10.1002/wps.20611` ([Source](https://doi.org/10.1002/wps.20611))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

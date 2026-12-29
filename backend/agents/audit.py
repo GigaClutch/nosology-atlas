@@ -311,11 +311,11 @@ def run_mechanical_audit_tier(
 
 class RawEpistemicAudit(BaseModel):
     claim_spot_checks: list[ClaimSpotCheck] = Field(default_factory=list)
-    disciplinary_balance_score: float = Field(ge=0.0, le=100.0, default=80.0)
+    disciplinary_balance_score: float = Field(ge=0.0, le=100.0)
     disciplinary_balance_note: str = ""
-    fringe_fairness_score: float = Field(ge=0.0, le=100.0, default=80.0)
+    fringe_fairness_score: float = Field(ge=0.0, le=100.0)
     fringe_fairness_note: str = ""
-    tier_consistency_score: float = Field(ge=0.0, le=100.0, default=80.0)
+    tier_consistency_score: float = Field(ge=0.0, le=100.0)
     tier_consistency_note: str = ""
     flagged_caveats: list[str] = Field(default_factory=list)
     limitations: list[str] = Field(default_factory=list)
@@ -332,8 +332,8 @@ class RawEpistemicAudit(BaseModel):
                 try:
                     num = float(str(val).replace("%", "").strip())
                     out[score_key] = max(0.0, min(100.0, num))
-                except ValueError:
-                    out[score_key] = 80.0
+                except ValueError as exc:
+                    raise ValueError(f"Invalid numeric audit score for {score_key}: {val!r}") from exc
 
         valid_verdicts = {"supported", "partially_supported", "overstated", "unsupported"}
         raw_checks = out.get("claim_spot_checks")
@@ -343,16 +343,30 @@ class RawEpistemicAudit(BaseModel):
                 if not isinstance(item, dict):
                     continue
                 c = dict(item)
-                v = str(c.get("verdict") or "partially_supported").strip().lower().replace(" ", "_")
+                raw_v = c.get("verdict")
+                if not raw_v or not str(raw_v).strip():
+                    raise ValueError("Audit claim_spot_checks item missing 'verdict'")
+                v = str(raw_v).strip().lower().replace("-", "_").replace(" ", "_")
                 if v not in valid_verdicts:
                     if "partial" in v:
                         v = "partially_supported"
-                    elif "over" in v or "exagger" in v:
-                        v = "overstated"
-                    elif "unsupport" in v or "false" in v or "inaccur" in v:
+                    elif any(
+                        k in v
+                        for k in (
+                            "unsupport",
+                            "not_support",
+                            "contradict",
+                            "refut",
+                            "false",
+                            "inaccur",
+                            "incorrect",
+                        )
+                    ):
                         v = "unsupported"
+                    elif "overst" in v or "overclaim" in v or "exagger" in v:
+                        v = "overstated"
                     else:
-                        v = "supported"
+                        raise ValueError(f"Unknown audit verdict: {raw_v!r}")
                 c["verdict"] = v
                 c["cited_paper_id"] = str(c.get("cited_paper_id") or "").strip().strip("[]")
                 c["module_id"] = str(c.get("module_id") or "overview").strip()

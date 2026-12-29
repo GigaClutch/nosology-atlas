@@ -5,7 +5,7 @@ name: "Problematic Internet / Social Media Use"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "04c2e250ab3732d9c9d5e5cc6d635ecd16d9dfc25da510de0b8ddc691f5b4b8b"
+generated_from_sha256: "13ba2d739e7116a9203a06be8034fda7c08456b39b18472fdf511bb4244037d6"
 ---
 
 # Problematic Internet / Social Media Use — Verified Bibliography & Source Catalog
@@ -57,11 +57,11 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 ## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
 - **`P-BEDA69EB4F`** Jon E Grant, Marc N Potenza, Aviv Weinstein et al. (2010). *Introduction to behavioral addictions*. The American journal of drug and alcohol abuse · 579 cites · `10.3109/00952990.2010.491884` ([Source](https://doi.org/10.3109/00952990.2010.491884))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-81297B32DD`** Era Buck, Courtney West, Lori Graham et al. (2019). *Challenges to assessing professional identity in medical students: a tale of two measures*. Medical education online · 9 cites · `10.1080/10872981.2019.1649571` ([Source](https://doi.org/10.1080/10872981.2019.1649571))
 - **`P-B68788F29A`** Mitika Kanabar, Preethy Kathiresan, Hussien Elkholy et al. (2024). *Spirituality and behavioural addictions: narrative review*. BJPsych international · 7 cites · `10.1192/bji.2024.9` ([Source](https://doi.org/10.1192/bji.2024.9))
 - **`P-F85901A593`** Deeepa Nathan, Lekhansh Shukla, Arun Kandasamy et al. (2016). *Facebook Role Play Addiction - A Comorbidity with Multiple Compulsive-Impulsive Spectrum Disorders*. Journal of behavioral addictions · 1 cites · `10.1556/2006.5.2016.020` ([Source](https://doi.org/10.1556/2006.5.2016.020))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

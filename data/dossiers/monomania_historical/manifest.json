@@ -2,23 +2,19 @@
   "schema_version": 2,
   "diagnosis_id": "monomania_historical",
   "run_id": "wave0_monomania_hi",
-  "updated_at": "2026-12-29T16:01:58.547788+00:00",
-  "manifest_sha256": "662cc48484b4fc4eb1558b80140b2041fcbdf795741c28895a45c68cf5899107",
+  "updated_at": "2026-12-29T16:56:06.692677+00:00",
+  "manifest_sha256": "4d2c8c87a327d43043bcfda73f5df84b63ff8da9d904b9e35a383d6583b8bf22",
   "research_level": "preliminary",
-  "paper_count": 42,
+  "paper_count": 41,
   "extracted_count": 0,
-  "full_text_count": 13,
-  "validity_index": 35.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "full_text_count": 12,
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 60.6,
-  "weird_pct": 84.8,
-  "research_depth_score": null,
-  "research_depth_tier": "",
+  "weird_pct": 83.9,
+  "research_depth_score": 54.9,
+  "research_depth_tier": "Moderate",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "cb78fbc0313f0f7ed5e464eb7307b48c85cd5d097630205c2dd6d39d64eba34d",
-      "word_count": 1717,
-      "generated_at": "2026-12-29T16:01:58.545890+00:00",
+      "sha256": "7b3260eb5f35db39bd76fd26e3b374673316f7ffc4f37708430b1b7462cb48f3",
+      "word_count": 1690,
+      "generated_at": "2026-12-29T16:56:06.688083+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "cb78fbc0313f0f7ed5e464eb7307b48c85cd5d097630205c2dd6d39d64eba34d",
-      "source_bib_paper_count": 42,
+      "source_bib_sha256": "7b3260eb5f35db39bd76fd26e3b374673316f7ffc4f37708430b1b7462cb48f3",
+      "source_bib_paper_count": 41,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "e615a5617c5862d393513e4d4e66b7208afa8ecf1c9dc2c77ebb8ecdef1fa7f6",
-      "word_count": 196,
+      "sha256": "278c36f6c03437d3fa1794311d41f2af79a026f56027627aff1c221beaf6907b",
+      "word_count": 195,
       "generated_at": "2026-12-29T08:54:40.332073+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "cb78fbc0313f0f7ed5e464eb7307b48c85cd5d097630205c2dd6d39d64eba34d",
-      "source_bib_paper_count": 42,
+      "source_bib_sha256": "7b3260eb5f35db39bd76fd26e3b374673316f7ffc4f37708430b1b7462cb48f3",
+      "source_bib_paper_count": 41,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

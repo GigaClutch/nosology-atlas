@@ -5,7 +5,7 @@ name: "Generalized Anxiety Disorder"
 paper_count: 299
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "f7105890341e1be465655cdc6cbf85afcceb372686451aba4f83f9adc35fc997"
+generated_from_sha256: "87d1f53ac324fb1e17a6a75ebe0263c58af9e5618b0ac79cc41c6cd8fd48c9ca"
 ---
 
 # Generalized Anxiety Disorder — Verified Bibliography & Source Catalog
@@ -435,8 +435,15 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (13) {#philosophy_of_psychiatry}
 
+### `P-8DF6B84CE4` A history of anxiety: from Hippocrates to DSM
+*Marc-Antoine Crocq* (2015). **Dialogues in clinical neuroscience**. Abstract · 80 citations · DOI: `10.31887/dcns.2015.17.3/macrocq` — [Source](https://doi.org/10.31887/dcns.2015.17.3/macrocq)
+- **Design:** `historical` · **Epistemic Tier:** `historical` · **BPS:** 20% Bio / 45% Psy / 35% Soc
+- *historical trajectory:* Classical antiquity distinguished anxiety as a medical condition alongside Stoic/Epicurean cognitive-like techniques, whereas between antiquity and the late 19th century GAD-like states appeared under shifting constructs including Burton's melancholia, Boissier de Sauvages' 18th-century 'panophobias,' and 19th-century neurasthenia.
+> “Panic attacks and generalized anxiety disorder may be recognized in the "panophobias" in the nosology published by Boissier de Sauvages in the 18(th) century.” *(verified verbatim)*
+> “A pitfall to consider is that the meaning of common medical terms, such as melancholia, evolves according to places and epochs.” *(verified verbatim)*
+
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 35% Psy / 40% Soc
 - *controversy fault lines:* Philosophers of psychiatry question whether DSM/ICD categories mirror common-sense folk psychology rather than hidden causal structures, noting boundary ambiguity where bodily and emotional complaints overlap.
 > “Concepts of mental disorder are understood differently in the
@@ -445,18 +452,11 @@ understandings) and medical psychiatry (which privilege scientific
 understandings).” *(verified verbatim)*
 
 ### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
-*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/emotion/)
+*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/emotion/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 50% Psy / 25% Soc
 - *controversy fault lines:* Philosophy of emotion debates whether folk emotion categories like fear or anxiety constitute unified natural/theoretical kinds or heterogeneous groupings spanning brief occurrences, chronic dispositions, and diverse cognitive processes.
 > “This multi-dimensional heterogeneity has led some to conclude that
 folk emotion categories do not designate natural kinds” *(verified verbatim)*
-
-### `P-8DF6B84CE4` A history of anxiety: from Hippocrates to DSM
-*Marc-Antoine Crocq* (2015). **Dialogues in clinical neuroscience**. Abstract · 80 citations · DOI: `10.31887/dcns.2015.17.3/macrocq` — [Source](https://doi.org/10.31887/dcns.2015.17.3/macrocq)
-- **Design:** `historical` · **Epistemic Tier:** `historical` · **BPS:** 20% Bio / 45% Psy / 35% Soc
-- *historical trajectory:* Classical antiquity distinguished anxiety as a medical condition alongside Stoic/Epicurean cognitive-like techniques, whereas between antiquity and the late 19th century GAD-like states appeared under shifting constructs including Burton's melancholia, Boissier de Sauvages' 18th-century 'panophobias,' and 19th-century neurasthenia.
-> “Panic attacks and generalized anxiety disorder may be recognized in the "panophobias" in the nosology published by Boissier de Sauvages in the 18(th) century.” *(verified verbatim)*
-> “A pitfall to consider is that the meaning of common medical terms, such as melancholia, evolves according to places and epochs.” *(verified verbatim)*
 
 ### Additional Surveyed Works (10)
 

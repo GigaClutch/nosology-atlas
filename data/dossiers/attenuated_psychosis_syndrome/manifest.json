@@ -2,23 +2,19 @@
   "schema_version": 2,
   "diagnosis_id": "attenuated_psychosis_syndrome",
   "run_id": "wave0_attenuated_p",
-  "updated_at": "2026-12-29T16:01:58.018430+00:00",
-  "manifest_sha256": "18bf945a32b9443f70cebbaa6476d9e1b02b96732974f765e3349abff9adeaba",
+  "updated_at": "2026-12-29T16:56:06.282438+00:00",
+  "manifest_sha256": "48dfc48dbcdf71cb3757413ccf3d1e7dd1afd7a18606543c25e074f310cca1fb",
   "research_level": "preliminary",
   "paper_count": 44,
   "extracted_count": 0,
   "full_text_count": 13,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 64.9,
-  "weird_pct": 97.6,
-  "research_depth_score": null,
-  "research_depth_tier": "",
+  "weird_pct": 97.5,
+  "research_depth_score": 53.0,
+  "research_depth_tier": "Moderate",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "8b99b139a07ca05cdde1404a5419b3cf20f2dcb0c030362ebb7667a039a3208e",
+      "sha256": "b3be2d4cb4a50a63f278ddbb1c9a599c336f49fa676f2ff3b73aefb7b3c8df0c",
       "word_count": 2155,
-      "generated_at": "2026-12-29T16:01:58.016961+00:00",
+      "generated_at": "2026-12-29T16:56:06.277480+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "8b99b139a07ca05cdde1404a5419b3cf20f2dcb0c030362ebb7667a039a3208e",
+      "source_bib_sha256": "b3be2d4cb4a50a63f278ddbb1c9a599c336f49fa676f2ff3b73aefb7b3c8df0c",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "5dc9985a89d1770c757c9c5a6722b9d2e741b5c6cc46ba4aca83e951cadc158f",
-      "word_count": 183,
+      "sha256": "54c3a88a014756266efd169342c806e3737d3b0316706e933657f6b015bf9a43",
+      "word_count": 182,
       "generated_at": "2026-12-29T08:53:34.733264+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "8b99b139a07ca05cdde1404a5419b3cf20f2dcb0c030362ebb7667a039a3208e",
+      "source_bib_sha256": "b3be2d4cb4a50a63f278ddbb1c9a599c336f49fa676f2ff3b73aefb7b3c8df0c",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

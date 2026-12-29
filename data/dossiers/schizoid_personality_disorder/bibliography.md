@@ -5,7 +5,7 @@ name: "Schizoid Personality Disorder"
 paper_count: 103
 extracted_count: 0
 full_text_count: 12
-generated_from_sha256: "d6bfc62d291b290b8f3249f51217721f1cd18b2f9760053ca24093580c3ed693"
+generated_from_sha256: "efa3dc52443e26bb7642792e2723798c76f0678abe54b2fe2df1fde7479940ba"
 ---
 
 # Schizoid Personality Disorder — Verified Bibliography & Source Catalog
@@ -119,8 +119,8 @@ Total verified works: **103** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (6) {#epidemiology_public_health}
 

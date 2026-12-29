@@ -5,7 +5,7 @@ name: "Alcohol Use Disorder"
 paper_count: 292
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "6ee5ed1e53cf02303670f4ddbb1c65004e8f4b872de496c74b0ae4e203bdac16"
+generated_from_sha256: "6736fe0a4d4d2b09016ac2c3e7a0cd9f55c5b56e99f2128902dafbd10e591121"
 ---
 
 # Alcohol Use Disorder — Verified Bibliography & Source Catalog
@@ -377,20 +377,6 @@ Total verified works: **292** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
-*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/agency/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 75% Psy / 20% Soc
-- *interdisciplinary interfaces:* Philosophical action theory (Anscombe, Davidson) ties agency to intentional action performed for reasons, while recent debates distinguish multiple kinds of agency—a conceptual foundation directly relevant to impaired control in addiction.
-> “Usually, though, the term ‘agency’ is used in a much narrower sense to denote the performance of intentional actions.” *(verified verbatim)*
-> “action is to be explained in terms of the intentionality of intentional action.” *(verified verbatim)*
-
-### `P-094A80997C` Free Will (Stanford Encyclopedia of Philosophy)
-*O’Connor, Timothy* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/freewill/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 70% Psy / 20% Soc
-- *controversy fault lines:* Classical philosophical debates (Plato, Aristotle, Stoics) over self-mastery versus enslavement to passions, habit-shaped character, and compatibilism versus determinism underpin enduring moral-versus-disease tensions in AUD.
-> “well (poorly), and a virtuous (vicious) character will form over time,” *(verified verbatim)*
-> “determinism or of fate in governing human actions and lives.” *(verified verbatim)*
-
 ### `P-E43004C75B` The dappled nature of causes of psychiatric illness: replacing the organic-functional/hardware-software dichotomy with empirically based pluralism
 *K S Kendler* (2012). **Molecular psychiatry**. Abstract · 154 citations · DOI: `10.1038/mp.2011.182` — [Source](https://doi.org/10.1038/mp.2011.182)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 35% Bio / 30% Psy / 35% Soc
@@ -398,6 +384,20 @@ Total verified works: **292** · Extracted: **44** · Open-access full texts: **
 - *interdisciplinary interfaces:* Cartesian dualism, 19th-century organic-functional splits, and computer functionalism impede integration of psychiatric research and should be replaced by empirically based explanatory pluralism.
 > “In no case do these distributions resemble that predicted by the organic-functional/hardware-software dichotomy. Instead, the causes of psychiatric illness are dappled, distributed widely across multiple categories.” *(verified verbatim)*
 > “We should abandon Cartesian and computer-functionalism-based dichotomies as scientifically inadequate and an impediment to our ability to integrate the diverse information” *(verified verbatim)*
+
+### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
+*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/agency/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 75% Psy / 20% Soc
+- *interdisciplinary interfaces:* Philosophical action theory (Anscombe, Davidson) ties agency to intentional action performed for reasons, while recent debates distinguish multiple kinds of agency—a conceptual foundation directly relevant to impaired control in addiction.
+> “Usually, though, the term ‘agency’ is used in a much narrower sense to denote the performance of intentional actions.” *(verified verbatim)*
+> “action is to be explained in terms of the intentionality of intentional action.” *(verified verbatim)*
+
+### `P-094A80997C` Free Will (Stanford Encyclopedia of Philosophy)
+*O’Connor, Timothy* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/freewill/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 70% Psy / 20% Soc
+- *controversy fault lines:* Classical philosophical debates (Plato, Aristotle, Stoics) over self-mastery versus enslavement to passions, habit-shaped character, and compatibilism versus determinism underpin enduring moral-versus-disease tensions in AUD.
+> “well (poorly), and a virtuous (vicious) character will form over time,” *(verified verbatim)*
+> “determinism or of fate in governing human actions and lives.” *(verified verbatim)*
 
 ### Additional Surveyed Works (6)
 

@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 242,
       "full_text_pct": 7.6,
-      "total_citations": 33293,
-      "median_citations": 90.0,
+      "total_citations": 32793,
+      "median_citations": 87.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1996,
@@ -282,11 +282,7 @@
       "resolved_reference_edges": 549,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -304,10 +300,10 @@
     "weird_analysis": {
       "weird_pct": 98.0,
       "non_weird_pct": 2.0,
-      "unknown_geo_count": 10,
-      "known_geo_count": 252,
+      "unknown_geo_count": 12,
+      "known_geo_count": 250,
       "by_region": {
-        "North America": 181,
+        "North America": 179,
         "Western & Northern Europe": 43,
         "Oceania": 17,
         "Southern & Eastern Europe": 4,
@@ -318,7 +314,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 158
+          "count": 156
         },
         {
           "country": "CA",
@@ -359,8 +355,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 73.2,
       "tier": "Substantial",
@@ -382,39 +378,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:23:19.376469+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "alcohol_use_disorder__comorbid_with__cannabis_use_disorder",
-      "source_id": "alcohol_use_disorder",
-      "target_id": "cannabis_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 4.5,
-      "co_occurrence_pct": 35.0,
-      "directionality": "bidirectional",
-      "description": "Subtype structure remained robust when including AUD participants with comorbid cannabis dependence",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-770B4403C8",
-        "P-3F49F4CD76"
-      ],
-      "updated_at": "2026-12-28T21:09:32.905398+00:00"
-    },
-    {
-      "id": "cannabis_use_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "cannabis_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.2,
-      "co_occurrence_pct": 27.0,
-      "directionality": "bidirectional",
-      "description": "About 5% of adults are current cannabis users and 1.2% are dependent; cannabis can induce psychoses and delusional disorders",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-98C927EE31"
-      ],
-      "updated_at": "2026-12-28T21:19:18.703927+00:00"
-    }
-  ]
+  "verified_edges": []
 }

@@ -5,7 +5,7 @@ name: "Homosexuality (DSM-I / DSM-II Declassification)"
 paper_count: 96
 extracted_count: 42
 full_text_count: 15
-generated_from_sha256: "dd7b45e71810c47d72e8a071f28a67af78df63042f2a713e5227180c366291e7"
+generated_from_sha256: "e92be0214843e876e1cfb9624772175e17a934ef12e4ccb4e2aaa5f1df29a207"
 ---
 
 # Homosexuality (DSM-I / DSM-II Declassification) — Verified Bibliography & Source Catalog
@@ -235,22 +235,6 @@ Total verified works: **96** · Extracted: **42** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
-### `P-FD9B0498AB` Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)
-*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 35% Bio / 15% Psy / 50% Soc
-- *interdisciplinary interfaces:* Philosophy of health contrasts naturalistic dysfunction models with social-constructivist views treating human variation as 'mere difference' analogous to sexuality, gender, and race.
-> “Disability
-in itself is just variation, analogous to features like sexuality,
-gender and race.” *(verified verbatim)*
-
-### `P-5BC1FF1C01` Homosexuality (Stanford Encyclopedia of Philosophy)
-*Pickett, Brent* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/homosexuality/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `historical` · **BPS:** 5% Bio / 20% Psy / 75% Soc
-- *historical trajectory:* Classical antiquity lacked the modern 'heterosexual/homosexual' binary, organizing erotic norms around citizenship status and moderation rather than biological sex of partners—underscoring the historical contingency of 19th- and 20th-century medicalized categories.
-> “As has been frequently noted, the ancient Greeks did not have terms or
-concepts that correspond to the contemporary dichotomy of
-‘heterosexual’ and ‘homosexual’” *(verified verbatim)*
-
 ### `P-5460070530` The biostatistical theory versus the harmful dysfunction analysis, part 1: is part-dysfunction a sufficient condition for medical disorder?
 *Jerome C Wakefield* (2014). **The Journal of medicine and philosophy**. Abstract · 44 citations · DOI: `10.1093/jmp/jhu038` — [Source](https://doi.org/10.1093/jmp/jhu038)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 45% Bio / 25% Psy / 30% Soc
@@ -281,6 +265,22 @@ concepts that correspond to the contemporary dichotomy of
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 0% Bio / 30% Psy / 70% Soc
 - *lived experience epistemic:* Queer bioethics critiques argue that purely instructive clinical guidelines fail to address structural urgency in LGBTQ youth suicide without confronting deeper epistemic dynamics of stigma and 'the closet.'
 > “merely offering practical guidelines at the level of the demonstrative and the instructive may not be sufficient models to address the urgency of suicide rates in LGBTQ youth populations.” *(verified verbatim)*
+
+### `P-FD9B0498AB` Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)
+*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 35% Bio / 15% Psy / 50% Soc
+- *interdisciplinary interfaces:* Philosophy of health contrasts naturalistic dysfunction models with social-constructivist views treating human variation as 'mere difference' analogous to sexuality, gender, and race.
+> “Disability
+in itself is just variation, analogous to features like sexuality,
+gender and race.” *(verified verbatim)*
+
+### `P-5BC1FF1C01` Homosexuality (Stanford Encyclopedia of Philosophy)
+*Pickett, Brent* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/homosexuality/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `historical` · **BPS:** 5% Bio / 20% Psy / 75% Soc
+- *historical trajectory:* Classical antiquity lacked the modern 'heterosexual/homosexual' binary, organizing erotic norms around citizenship status and moderation rather than biological sex of partners—underscoring the historical contingency of 19th- and 20th-century medicalized categories.
+> “As has been frequently noted, the ancient Greeks did not have terms or
+concepts that correspond to the contemporary dichotomy of
+‘heterosexual’ and ‘homosexual’” *(verified verbatim)*
 
 ### Additional Surveyed Works (3)
 

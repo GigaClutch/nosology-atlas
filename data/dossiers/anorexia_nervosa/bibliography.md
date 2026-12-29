@@ -5,7 +5,7 @@ name: "Anorexia Nervosa"
 paper_count: 304
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "36f0d8715737d40e3b70702f963cfce0a5eafc8fd62a0efda6fa8e6b54a5e5ad"
+generated_from_sha256: "5efeab81a97b352c28f6044fa1fbe66a31ddb8f52ec52ef59b155d41963b9826"
 ---
 
 # Anorexia Nervosa — Verified Bibliography & Source Catalog
@@ -363,24 +363,6 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (13) {#philosophy_of_psychiatry}
 
-### `P-944D2E6425` Bodily Awareness (Stanford Encyclopedia of Philosophy)
-*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 60% Psy / 15% Soc
-- *interdisciplinary interfaces:* Philosophical theories of bodily awareness distinguish first-person 'inside' access (such as hunger, proprioception, and interoception) from third-person 'outside' bodily perception, clarifying conceptual foundations of body-image disturbance.
-> “They thus assume a
-unified account for bodily awareness, as if it made no difference
-whether one feels pain, touch or hunger, while remaining relatively
-vague of their precise definition.” *(verified verbatim)*
-
-### `P-6EFB8A8001` Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)
-*Lennon, Kathleen* (2010). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/feminist-body/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 20% Psy / 70% Soc
-- *historical trajectory:* Feminist philosophical genealogies from Wollstonecraft (1792) and nineteenth-century bodily-rights campaigns to Bordo (1993) conceptualize cultural beauty norms as historically entrenched disciplining and objectification of the female body.
-> “Women’s attention to their bodies therefore took the form of
-producing them as objects for others’ appraisal, and the dangers
-which Wollstonecraft saw in this have been echoed in feminist work up
-to the present day.” *(verified verbatim)*
-
 ### `P-BD238B0AE0` The Ethical Defensibility of Harm Reduction and Eating Disorders
 *Andria Bianchi, Katherine Stanley, Kalam Sutandar* (2021). **The American journal of bioethics : AJOB**. Abstract · 22 citations · DOI: `10.1080/15265161.2020.1863509` — [Source](https://doi.org/10.1080/15265161.2020.1863509)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 35% Psy / 40% Soc
@@ -392,6 +374,24 @@ to the present day.” *(verified verbatim)*
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 55% Psy / 30% Soc
 - *interdisciplinary interfaces:* Bioethical analysis applies a non-ideal authenticity framework of personal autonomy to anorexia nervosa—a paradigm test case where competent patients' treatment refusals may nonetheless reflect inauthentic, illness-distorted valuation.
 > “The theory is then tested on a paradigm case which has concerned theorists and practitioners for some time, namely the possible inauthenticity of anorexia nervosa patients' decision-making.” *(verified verbatim)*
+
+### `P-944D2E6425` Bodily Awareness (Stanford Encyclopedia of Philosophy)
+*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 60% Psy / 15% Soc
+- *interdisciplinary interfaces:* Philosophical theories of bodily awareness distinguish first-person 'inside' access (such as hunger, proprioception, and interoception) from third-person 'outside' bodily perception, clarifying conceptual foundations of body-image disturbance.
+> “They thus assume a
+unified account for bodily awareness, as if it made no difference
+whether one feels pain, touch or hunger, while remaining relatively
+vague of their precise definition.” *(verified verbatim)*
+
+### `P-6EFB8A8001` Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)
+*Lennon, Kathleen* (2010). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/feminist-body/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 20% Psy / 70% Soc
+- *historical trajectory:* Feminist philosophical genealogies from Wollstonecraft (1792) and nineteenth-century bodily-rights campaigns to Bordo (1993) conceptualize cultural beauty norms as historically entrenched disciplining and objectification of the female body.
+> “Women’s attention to their bodies therefore took the form of
+producing them as objects for others’ appraisal, and the dangers
+which Wollstonecraft saw in this have been echoed in feminist work up
+to the present day.” *(verified verbatim)*
 
 ### Additional Surveyed Works (9)
 

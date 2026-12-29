@@ -5,7 +5,7 @@ name: "Post-Traumatic Stress Disorder"
 paper_count: 293
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "236453c2a770682d9e825b5c90a32bfe232b06a051270ce89b8052c90d543308"
+generated_from_sha256: "45215c5ccd998b9a2994a1cf79feab28566e3f0e06443b0fca820e687f6d393c"
 ---
 
 # Post-Traumatic Stress Disorder — Verified Bibliography & Source Catalog
@@ -446,7 +446,7 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 35% Psy / 40% Soc
 - *controversy fault lines:* Philosophers of psychiatry contest whether DSM/ICD diagnostic labels carve hidden causal structures or mirror folk-psychological intuitions revised primarily to reduce stigma.
 > “Concepts of mental disorder are understood differently in the
@@ -455,7 +455,7 @@ understandings) and medical psychiatry (which privilege scientific
 understandings).” *(verified verbatim)*
 
 ### `P-AC362D1B39` Memory (Stanford Encyclopedia of Philosophy)
-*Michaelian, Kourken* (2017). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/memory/)
+*Michaelian, Kourken* (2017). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/memory/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 50% Psy / 25% Soc
 - *interdisciplinary interfaces:* Philosophy of memory distinguishes declarative/episodic from nondeclarative memory and increasingly challenges purely individualistic models through collective memory and distributed/extended cognition—directly informing conceptualizations of traumatic recall.
 > “Due, perhaps, to their focus on episodic memory, philosophers have

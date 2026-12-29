@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "cognitive_disengagement_syndrome"
 name: "Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo)"
 run_id: "wave0_cognitive_di"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 65.0
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 90.2
-generated_from_sha256: "bc719c5efce379ee8d90b0cba4c52a433089b2dffec5bb0194c80390c7011fc9"
+research_depth_score: 54.2
+research_depth_tier: "Moderate"
+weird_pct: 89.7
+generated_from_sha256: "43cfa52c0b4b70c3e73638afe3da231313f3098d33badda0124a89124fdc4a0e"
 computed_at: "2026-12-29T08:52:01.593839+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:52:01.593839+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 54.2 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 65.0 / 100 (532 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 90.2% WEIRD / 9.8% Non-WEIRD |
+| WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

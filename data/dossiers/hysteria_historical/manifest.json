@@ -2,21 +2,21 @@
   "schema_version": 2,
   "diagnosis_id": "hysteria_historical",
   "run_id": "wave0_hysteria_his",
-  "updated_at": "2026-12-29T16:01:58.472790+00:00",
-  "manifest_sha256": "6b996c3f360f5d9f117703e689ded95193a53bc44592cc9c1773261aaa6d4328",
+  "updated_at": "2026-12-29T16:56:06.642404+00:00",
+  "manifest_sha256": "b4384277e8071777399ce9fb97f44219860a6a01b91440b4601dc6bf10f8a03c",
   "research_level": "core_hub",
-  "paper_count": 314,
-  "extracted_count": 44,
-  "full_text_count": 28,
+  "paper_count": 313,
+  "extracted_count": 43,
+  "full_text_count": 27,
   "validity_index": 31.6,
-  "controversy_index": 93.6,
+  "controversy_index": 93.5,
   "bps_overall": {
-    "bio": 0.252,
-    "psycho": 0.388,
+    "bio": 0.253,
+    "psycho": 0.387,
     "social": 0.36
   },
   "interdisciplinary_cohesion": 86.4,
-  "weird_pct": 76.3,
+  "weird_pct": 76.1,
   "research_depth_score": 99.3,
   "research_depth_tier": "Comprehensive",
   "audit_score": 92.7,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 314 works); 38 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5",
-      "word_count": 16186,
-      "generated_at": "2026-12-29T16:01:58.468632+00:00",
+      "sha256": "8665eead15f327b356657a6d2c8dcd718c324e13f7248b43245a58fb5747f810",
+      "word_count": 16109,
+      "generated_at": "2026-12-29T16:56:06.635705+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5",
-      "source_bib_paper_count": 314,
+      "source_bib_sha256": "8665eead15f327b356657a6d2c8dcd718c324e13f7248b43245a58fb5747f810",
+      "source_bib_paper_count": 313,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "a419b3c2802a084a1c9627a13badd7817079728260e9915e4ddb8ab68aef18b5",
-      "word_count": 256,
+      "sha256": "632c4737556f2df75c3de7f68211c15c1e192e7cb3eac071ddf6e6f6dc0a889e",
+      "word_count": 262,
       "generated_at": "2026-12-29T14:19:19.912375+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5",
-      "source_bib_paper_count": 314,
+      "source_bib_sha256": "8665eead15f327b356657a6d2c8dcd718c324e13f7248b43245a58fb5747f810",
+      "source_bib_paper_count": 313,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 314 works); 38 off-topic core source(s) flagged by relevance triage"
     }
   }

@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 222,
       "full_text_pct": 8.2,
-      "total_citations": 13591,
-      "median_citations": 23,
+      "total_citations": 13091,
+      "median_citations": 23.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1983,
@@ -291,11 +291,7 @@
       "resolved_reference_edges": 1025,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -311,12 +307,12 @@
       "philosophical_conceptual": 10
     },
     "weird_analysis": {
-      "weird_pct": 81.4,
-      "non_weird_pct": 18.6,
-      "unknown_geo_count": 23,
-      "known_geo_count": 220,
+      "weird_pct": 81.2,
+      "non_weird_pct": 18.8,
+      "unknown_geo_count": 25,
+      "known_geo_count": 218,
       "by_region": {
-        "North America": 91,
+        "North America": 89,
         "Western & Northern Europe": 54,
         "Southern & Eastern Europe": 25,
         "Middle East & North Africa": 14,
@@ -329,7 +325,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 84
+          "count": 82
         },
         {
           "country": "GB",
@@ -370,8 +366,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 73.7,
       "tier": "Substantial",
@@ -393,39 +389,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:24:45.324206+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "complex_ptsd__comorbid_with__obsessive_compulsive_personality_disorder",
-      "source_id": "complex_ptsd",
-      "target_id": "obsessive_compulsive_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Formally recognized as co-occurring with C-PTSD in ICD-11; distinction based on presence of trauma history and PTSD symptoms in C-PTSD",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FFA1269897",
-        "P-D52015E8CE"
-      ],
-      "updated_at": "2026-12-28T14:57:48.117496+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__obsessive_compulsive_personality_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "obsessive_compulsive_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Comorbid personality disorder confers worse prognosis and poorer treatment response than MDD alone",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-2C0EDE89AE"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090955+00:00"
-    }
-  ]
+  "verified_edges": []
 }

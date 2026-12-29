@@ -5,7 +5,7 @@ name: "Major Depressive Disorder"
 paper_count: 300
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "d52e52c8521ab09e15791f493dea6653aee803a12ccbe4347c701714df5732ae"
+generated_from_sha256: "a37afc18fb3c6a11b774e6b70bad557a5ed88abd6ed5c07f09225c711acdf87f"
 ---
 
 # Major Depressive Disorder — Verified Bibliography & Source Catalog
@@ -533,24 +533,6 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
 
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-- **Design:** `philosophical_review` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
-- *Conceptual heterogeneity:* The concept of mental disorder is understood differently across folk psychology, common-sense understandings, and scientific psychiatry, with inconsistencies at conceptual boundaries.
-- *Taxonomy debates:* Folk psychological categories may be inadequate to scientific taxonomical tasks of discovering hidden causal structure, potentially rendering current disorder classifications obsolete.
-- *Biopsychosocial integration:* Modern definitions (e.g., DSM-5) acknowledge that mental disorders involve psychological, biological, and developmental processes, moving beyond dichotomous internal-external models.
-> “a syndrome characterized by clinically significant disturbance in an individual's cognition, emotion regulation, or behavior, that reflects a dysfunction in the psychological, biological or developmental processes underlying mental functioning.” *(verified verbatim)*
-> “folk psychology is inadequate to the scientific taxonomical task of discovering the "hidden causal structure" of mental disorders, since there is no assurance that common sense understandings correspond to scientifically tractable concepts.” *(verified verbatim)*
-
-### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
-*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/emotion/)
-- **Design:** `philosophical review and conceptual analysis` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 50% Psy / 25% Soc
-- *Conceptual heterogeneity of emotions:* Emotions differ along multiple dimensions (occurrences vs. dispositions, short-lived vs. long-lived, primitive vs. sophisticated cognitive processing, conscious vs. unconscious, presence/absence of facial expressions, motivational strength, cross-species vs. human-exclusive), leading some theorists to question whether folk emotion categories designate natural kinds.
-- *Prototypical organization of emotion concepts:* Emotion concepts are prototypically organized with better and worse examples (fear as better example than awe) and borderline cases (boredom); folk emotion categories show heterogeneity in membership criteria.
-- *Component-based model of emotions:* Emotions comprise multiple jointly instantiated components: evaluative, physiological, phenomenological, expressive, behavioral, and mental components, with disagreement over which subset is essential.
-> “emotions have components, and that such components are jointly instantiated in prototypical episodes of emotions” *(verified verbatim)*
-> “Whether folk emotion categories are homogeneous enough to qualify as theoretical kinds has important methodological implications.” *(verified verbatim)*
-
 ### `P-FDA88855D4` We all know what we mean by treatment-resistant depression - don't we?
 *Ian M Anderson* (2018). **The British journal of psychiatry : the journal of mental science**. Abstract · 11 citations · DOI: `10.1192/bjp.2018.56` — [Source](https://doi.org/10.1192/bjp.2018.56)
 - **Design:** `opinion_editorial` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 50% Psy / 25% Soc
@@ -559,6 +541,24 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 - *clinical caution:* The new terminology should not automatically trigger further, more invasive treatments
 > “Although in common use, treatment-resistant depression is unhelpful both conceptually and practically.” *(verified verbatim)*
 > “it should not be an automatic trigger for further, more invasive treatments.” *(verified verbatim)*
+
+### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+- **Design:** `philosophical_review` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
+- *Conceptual heterogeneity:* The concept of mental disorder is understood differently across folk psychology, common-sense understandings, and scientific psychiatry, with inconsistencies at conceptual boundaries.
+- *Taxonomy debates:* Folk psychological categories may be inadequate to scientific taxonomical tasks of discovering hidden causal structure, potentially rendering current disorder classifications obsolete.
+- *Biopsychosocial integration:* Modern definitions (e.g., DSM-5) acknowledge that mental disorders involve psychological, biological, and developmental processes, moving beyond dichotomous internal-external models.
+> “a syndrome characterized by clinically significant disturbance in an individual's cognition, emotion regulation, or behavior, that reflects a dysfunction in the psychological, biological or developmental processes underlying mental functioning.” *(verified verbatim)*
+> “folk psychology is inadequate to the scientific taxonomical task of discovering the "hidden causal structure" of mental disorders, since there is no assurance that common sense understandings correspond to scientifically tractable concepts.” *(verified verbatim)*
+
+### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
+*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/emotion/)
+- **Design:** `philosophical review and conceptual analysis` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 50% Psy / 25% Soc
+- *Conceptual heterogeneity of emotions:* Emotions differ along multiple dimensions (occurrences vs. dispositions, short-lived vs. long-lived, primitive vs. sophisticated cognitive processing, conscious vs. unconscious, presence/absence of facial expressions, motivational strength, cross-species vs. human-exclusive), leading some theorists to question whether folk emotion categories designate natural kinds.
+- *Prototypical organization of emotion concepts:* Emotion concepts are prototypically organized with better and worse examples (fear as better example than awe) and borderline cases (boredom); folk emotion categories show heterogeneity in membership criteria.
+- *Component-based model of emotions:* Emotions comprise multiple jointly instantiated components: evaluative, physiological, phenomenological, expressive, behavioral, and mental components, with disagreement over which subset is essential.
+> “emotions have components, and that such components are jointly instantiated in prototypical episodes of emotions” *(verified verbatim)*
+> “Whether folk emotion categories are homogeneous enough to qualify as theoretical kinds has important methodological implications.” *(verified verbatim)*
 
 ### Additional Surveyed Works (9)
 

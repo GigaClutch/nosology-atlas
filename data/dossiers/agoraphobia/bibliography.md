@@ -5,7 +5,7 @@ name: "Agoraphobia"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "158c5833da7b074c4ea4a1c3c24f0a3da2c5057cba72c84c88d090ce226fe6c0"
+generated_from_sha256: "340a65ff3c009f5e30f9afb74b6c9623e7dbce1c658d0b2a67faf9c704eed55b"
 ---
 
 # Agoraphobia — Verified Bibliography & Source Catalog
@@ -218,14 +218,14 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 - **`P-CAD9BF8FA2`** Chou T, Asnaani A, Hofmann SG (2012). *Perception of racial discrimination and psychopathology across three U.S. ethnic minority groups*. Cultural diversity & ethnic minority psychology · 122 cites · `10.1037/a0025432` ([Source](https://doi.org/10.1037/a0025432))
 - **`P-74501EECF0`** Donker T, van Straten A, Marks I et al. (2009). *A brief Web-based screening questionnaire for common mental disorders: development and validation*. Journal of medical Internet research · 118 cites · `10.2196/jmir.1134` ([Source](https://doi.org/10.2196/jmir.1134))
 - **`P-A40D21A3CA`** Chawla N, Anothaisintawee T, Charoenrungrueangchai K et al. (2022). *Drug treatment for panic disorder with or without agoraphobia: systematic review and network meta-analysis of randomised controlled trials*. BMJ (Clinical research ed.) · 45 cites · `10.1136/bmj-2021-066084` ([Source](https://doi.org/10.1136/bmj-2021-066084))
 - **`P-F017CA779F`** Balon R, Starcevic V (2020). *Role of Benzodiazepines in Anxiety Disorders*. Advances in experimental medicine and biology · 41 cites · `10.1007/978-981-32-9705-0_20` ([Source](https://doi.org/10.1007/978-981-32-9705-0_20))
 - **`P-70B84E8FFC`** Miller ML, O'Hara MW (2023). *The structure of mood and anxiety disorder symptoms in the perinatal period*. Journal of affective disorders · 13 cites · `10.1016/j.jad.2022.12.111` ([Source](https://doi.org/10.1016/j.jad.2022.12.111))
 - **`P-B3B1F2FC80`** Polak M, Tanzer NK, Bauernhofer K et al. (2021). *Disorder-specific internet-based cognitive-behavioral therapy in treating panic disorder, comorbid symptoms and improving quality of life: A meta-analytic evaluation of randomized controlled trials*. Internet interventions · 13 cites · `10.1016/j.invent.2021.100364` ([Source](https://doi.org/10.1016/j.invent.2021.100364))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 
 ## Epidemiology & Public Health (68) {#epidemiology_public_health}
 

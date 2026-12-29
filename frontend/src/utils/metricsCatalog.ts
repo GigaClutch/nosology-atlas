@@ -341,9 +341,9 @@ export const METRICS_CATALOG: Record<MetricId, MetricDefinition> = {
     id: 'audit_trust_score',
     title: 'Agent 6 Independent Trust Score (0–100)',
     shortWhat:
-      'Composite reliability grade combining deterministic mechanical verification (citations, verbatim quotes, coverage) with a skeptical fresh-context epistemic audit.',
+      'Composite reliability grade combining deterministic mechanical verification (citations, verbatim quotes, module coverage) with a skeptical fresh-context epistemic audit.',
     shortFormula:
-      'Weighted blend of Layer 1 Mechanical Gates (citation validity, verbatim quote pass rate, 11/11 coverage, disciplinary breadth) and Layer 2 Independent Epistemic scores (claim spot-checks, balance, fringe fairness).',
+      'Weighted blend of Layer 1 Mechanical Gates (citation validity, verbatim quote pass rate, structural completeness) and Layer 2 Independent Epistemic scores (claim spot-checks, balance, fringe fairness, analytical consistency).',
     caveat:
       'Measures faithful grounding of the synthesis in its cited literature — NOT endorsement of any single school of psychiatry.',
     hasDeepModal: true,
@@ -351,11 +351,11 @@ export const METRICS_CATALOG: Record<MetricId, MetricDefinition> = {
       'Layer 1 (Deterministic Python Gates):\n' +
       '• Citation Pass Rate: 100% of [P-...] tags must resolve to verified catalog entries (hard commit gate).\n' +
       '• Verbatim Quote Rate: Exact normalized substring match against cached source text.\n' +
-      '• Structural Completeness & 7-Discipline Breadth.\n\n' +
+      '• Structural Completeness (required sections & takeaways present).\n\n' +
       'Layer 2 (Independent Fresh-Context Agent 6):\n' +
       '• Claim-to-Source Spot Checks (supported / partially_supported / overstated / unsupported).\n' +
       '• Disciplinary Balance (0–100), Mainstream vs. Fringe Fairness (0–100), and Analytical Consistency (0–100).\n\n' +
-      'Grades: A (≥85) · B (72–84.9) · C (58–71.9) · D (<58).',
+      'Grades: A (≥88) · B (75–87.9) · C (60–74.9) · D (<60).',
     dataSource: 'Programmatic Python gates + independent fresh-context Agent 6 review.',
   },
 

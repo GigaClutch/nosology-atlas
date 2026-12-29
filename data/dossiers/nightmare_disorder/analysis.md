@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "nightmare_disorder"
 name: "Nightmare Disorder"
 run_id: "survey_nightmare_di"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 74.0
 research_depth_score: 68.1
 research_depth_tier: "Moderate"
-weird_pct: 85.1
-generated_from_sha256: "9b88cf3981eb8d4adacb1dfb1556a35f03f2ea3440860b4de1d0125823976ee4"
+weird_pct: 84.8
+generated_from_sha256: "69489674194b48db9daee9c19ba192f199e3f23aa55d503a37daabefb1476fee"
 computed_at: "2026-12-29T14:24:30.566334+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:24:30.566334+00:00"
 | Open-Access Full Text | 19 (15.6%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 68.1 / 100 (Moderate) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 74.0 / 100 (1079 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 85.1% WEIRD / 14.9% Non-WEIRD |
+| WEIRD Institutional Share | 84.8% WEIRD / 15.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

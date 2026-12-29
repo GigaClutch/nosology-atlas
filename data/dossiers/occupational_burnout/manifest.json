@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "occupational_burnout",
   "run_id": "wave0_occupational",
-  "updated_at": "2026-12-29T16:01:57.337249+00:00",
-  "manifest_sha256": "9c4291fc907c1ec5b3477776fc4cecdad2a59d6bdffeb8501e4439abfe8f48a7",
+  "updated_at": "2026-12-29T16:56:05.682684+00:00",
+  "manifest_sha256": "801c12970b2edd15aeccdf680d8888edfc9e0c7736b6d2b92ddfb137fa62ccea",
   "research_level": "core_hub",
   "paper_count": 249,
   "extracted_count": 44,
@@ -16,7 +16,7 @@
     "social": 0.433
   },
   "interdisciplinary_cohesion": 81.4,
-  "weird_pct": 77.1,
+  "weird_pct": 76.9,
   "research_depth_score": 99.0,
   "research_depth_tier": "Comprehensive",
   "audit_score": 90.3,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 249 works); 12 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "b37e716359454844c2437991f59958dbaff514ff577ec40403d9fe99d152fd65",
+      "sha256": "78b458b98742281151c4aeb3e2523ed9358f133a90a624647ca88ea3ebdb6884",
       "word_count": 15715,
-      "generated_at": "2026-12-29T16:01:57.334691+00:00",
+      "generated_at": "2026-12-29T16:56:05.674766+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "b37e716359454844c2437991f59958dbaff514ff577ec40403d9fe99d152fd65",
+      "source_bib_sha256": "78b458b98742281151c4aeb3e2523ed9358f133a90a624647ca88ea3ebdb6884",
       "source_bib_paper_count": 249,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "cb5ae9eed84b44ba78bc007a9c856cc08e453a676a93f24520e5c7c35775b8f7",
-      "word_count": 238,
+      "sha256": "44113ef3591a143974d7bbf9a35e2d5cb796387c3dced7b02f0228fd8164bd12",
+      "word_count": 257,
       "generated_at": "2026-12-29T14:16:51.887470+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "b37e716359454844c2437991f59958dbaff514ff577ec40403d9fe99d152fd65",
+      "source_bib_sha256": "78b458b98742281151c4aeb3e2523ed9358f133a90a624647ca88ea3ebdb6884",
       "source_bib_paper_count": 249,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 249 works); 12 off-topic core source(s) flagged by relevance triage"
     }
   }

@@ -5,7 +5,7 @@ name: "Social Anxiety Disorder"
 paper_count: 297
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "966f3a70b97f38ea19141fd4b76191316f1268593808009172d69b49a180c0fa"
+generated_from_sha256: "153e83aa10db0f815a42f6cda35e082631a10ee74af1c8f9e89f7f797d9e8d71"
 ---
 
 # Social Anxiety Disorder — Verified Bibliography & Source Catalog
@@ -501,7 +501,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 > “The network theory holds that this is a general feature of mental disorders, which can therefore be understood as alternative stable states of strongly connected symptom networks.” *(verified verbatim)*
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 35% Psy / 40% Soc
 - *controversy fault lines:* Psychiatric nomenclature ('disorder' vs. 'illness' vs. 'mental difference') is philosophically contested, with DSM/ICD revisions frequently reflecting stigma management rather than settled causal ontology.
 - *validity state of research:* Philosophers of psychiatry debate whether clinical taxonomies remain overly anchored in folk-psychological categories that fail to map onto hidden causal structures.
@@ -516,7 +516,7 @@ apparently without a consistent rationale beyond avoiding explicitly
 medical associations.” *(verified verbatim)*
 
 ### `P-A18DAF0441` Social Norms (Stanford Encyclopedia of Philosophy)
-*Bicchieri, Cristina* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/social-norms/)
+*Bicchieri, Cristina* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/social-norms/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 0% Bio / 25% Psy / 75% Soc
 - *interdisciplinary interfaces:* Philosophical analysis defines social norms as an unplanned grammar of interaction backed by mutual accountability, praise, blame, and sanctions—illuminating the social evaluative matrix within which social anxiety occurs.
 > “Norms function to hold us accountable to each other

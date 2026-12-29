@@ -9,7 +9,7 @@ cross_discipline_index: 79.0
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 94.3
-generated_from_sha256: "2bbc5bd97f7d0390761264ff17e7fd7976aeddebb3b760ac7ba23e1581f8c651"
+generated_from_sha256: "31883ff4a88042189dab9ab895590bd91c5b68e2ee0f1d4c900eaf20fb4d0a61"
 computed_at: "2026-12-29T14:16:03.712669+00:00"
 ---
 
@@ -74,7 +74,12 @@ computed_at: "2026-12-29T14:16:03.712669+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Bulimia Nervosa | `COMORBID_WITH` | 85% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 4.0 | `literature_verified` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
-| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bulimia Nervosa | `COMORBID_WITH` | 72% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Bulimia Nervosa | `SPECTRUM_OF` | 35.0% | `baseline_nosology` |
+| Orthorexia Nervosa | `SYMPTOM_OVERLAP` | 78% | `baseline_nosology` |
+| Body Dysmorphic Disorder | `SYMPTOM_OVERLAP` | OR 4.6 | `baseline_nosology` |
+| Obsessive-Compulsive Personality Disorder | `COMORBID_WITH` | OR 5.5 | `baseline_nosology` |
+| Avoidant/Restrictive Food Intake Disorder | `DIFFERENTIAL_BOUNDARY` | 71% | `baseline_nosology` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.4 | `baseline_nosology` |

@@ -5,7 +5,7 @@ name: "Disruptive Mood Dysregulation Disorder"
 paper_count: 182
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "8f08fa47158d85c5641ef8bf33d93fac3add552a0a335b64f6cd07a6f922f3d8"
+generated_from_sha256: "8aefd6496dd491c34b9734da0db553fd7c9a8b9a3c7b335ddb937ceaa23442db"
 ---
 
 # Disruptive Mood Dysregulation Disorder — Verified Bibliography & Source Catalog
@@ -179,14 +179,14 @@ Total verified works: **182** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 - **`P-3FA771BEAE`** Ambrosini PJ, Bennett DS, Elia J (2013). *Attention deficit hyperactivity disorder characteristics: II. Clinical correlates of irritable mood*. Journal of affective disorders · 47 cites · `10.1016/j.jad.2012.07.014` ([Source](https://doi.org/10.1016/j.jad.2012.07.014))
 - **`P-4521D0E50D`** Hatsu IE, Eiterman L, Stern M et al. (2022). *Household Food Insecurity Is Associated with Symptoms of Emotional Dysregulation in Children with Attention Deficit Hyperactivity Disorder: The MADDY Study*. Nutrients · 14 cites · `10.3390/nu14061306` ([Source](https://doi.org/10.3390/nu14061306))
 - **`P-9418B8CAEC`** Sekhon S, Gupta V (2023). *Mood Disorder*. Scholarly source · 4 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32644337/))
 - **`P-BCCED14F39`** Gupta M, Gupta N (2022). *Disruptive mood dysregulation disorder: does variance in treatment responses also add to the conundrum? The widening gap in the evidence is a signal needing attention*. CNS spectrums · 3 cites · `10.1017/s1092852921000985` ([Source](https://doi.org/10.1017/s1092852921000985))
 - **`P-2DF4A4EB8E`** Hong JS, Bettencourt AF, Luby J et al. (2026). *Characterizing Early Childhood Disruptive Mood Dysregulation Disorder*. JAACAP open · 0 cites · `10.1016/j.jaacop.2026.04.002` ([Source](https://doi.org/10.1016/j.jaacop.2026.04.002))
 - **`P-78B7AFE504`** Bekiropoulou A, Eyre O, Heron J et al. (2026). *Using a Developmental Approach to Investigate Behavioral, Neurodevelopmental, and Depressive Irritability Types*. JAACAP open · 0 cites · `10.1016/j.jaacop.2026.02.006` ([Source](https://doi.org/10.1016/j.jaacop.2026.02.006))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 
 ## Epidemiology & Public Health (20) {#epidemiology_public_health}
 

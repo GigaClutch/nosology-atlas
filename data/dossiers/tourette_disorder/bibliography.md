@@ -5,7 +5,7 @@ name: "Tourette's Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "90e2a61a3a4391e286ff175fc9303cf556e46b2678d40efdc11b34da6187f748"
+generated_from_sha256: "b86a35dc8a827aa9c02f3084f6bd348395f7da3e903ef5de3954e5aee9a85dec"
 ---
 
 # Tourette's Disorder — Verified Bibliography & Source Catalog
@@ -65,8 +65,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 ## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 
 - **`P-3710831A20`** Madeleine White Cunningham (2000). *Pathogenesis of Group A Streptococcal Infections*. Clinical Microbiology Reviews · 2508 cites · `10.1128/cmr.13.3.470` ([Source](https://doi.org/10.1128/cmr.13.3.470))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
-- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 
 ## Lived Experience & Critical Psychiatry (3) {#lived_experience_critical}
 

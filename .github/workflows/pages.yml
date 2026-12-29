@@ -3,6 +3,8 @@ name: Build & Deploy Nosology Atlas to GitHub Pages
 on:
   push:
     branches: ["main"]
+  pull_request:
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -46,22 +48,27 @@ jobs:
       - name: Run Backend Test Suite
         run: pytest -v
 
-      - name: Type-check Frontend
+      - name: Lint & Type-check Frontend
         working-directory: frontend
-        run: npx tsc -b
+        run: |
+          npm run lint
+          npx tsc -b
 
       - name: Export Split Static Website Bundle
         run: python -m backend.cli export-static --out dist-static
 
       - name: Setup GitHub Pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist-static
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:

@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 191,
       "full_text_pct": 9.3,
-      "total_citations": 23653,
-      "median_citations": 81.0,
+      "total_citations": 23153,
+      "median_citations": 79.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1979,
@@ -298,11 +298,7 @@
       "resolved_reference_edges": 1116,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -318,11 +314,11 @@
     "weird_analysis": {
       "weird_pct": 94.4,
       "non_weird_pct": 5.6,
-      "unknown_geo_count": 16,
-      "known_geo_count": 198,
+      "unknown_geo_count": 18,
+      "known_geo_count": 196,
       "by_region": {
         "Western & Northern Europe": 105,
-        "North America": 55,
+        "North America": 53,
         "Southern & Eastern Europe": 15,
         "Oceania": 11,
         "East & Southeast Asia": 6,
@@ -336,7 +332,7 @@
         },
         {
           "country": "US",
-          "count": 41
+          "count": 39
         },
         {
           "country": "SE",
@@ -373,8 +369,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 73.1,
       "tier": "Substantial",
@@ -396,22 +392,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:31:43.818964+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "illness_anxiety_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "illness_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Patients with pathological health anxiety are assigned to SSD or IAD depending on somatic symptom intensity.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-91F92FCA8C"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412199+00:00"
-    }
-  ]
+  "verified_edges": []
 }

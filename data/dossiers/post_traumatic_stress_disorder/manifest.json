@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "post_traumatic_stress_disorder",
   "run_id": "wave0_post_traumat",
-  "updated_at": "2026-12-29T16:01:47.816636+00:00",
-  "manifest_sha256": "131e5ba53e46d3d2160c3173e125da320828e19f651b4eb02e6c8cceee3bca56",
+  "updated_at": "2026-12-29T16:55:59.473834+00:00",
+  "manifest_sha256": "5b69f22ca5006ef0fa55d1f0b25af674655151c85b34279e0efd22d856438d69",
   "research_level": "core_hub",
   "paper_count": 293,
   "extracted_count": 44,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 293 works); 16 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "236453c2a770682d9e825b5c90a32bfe232b06a051270ce89b8052c90d543308",
+      "sha256": "45215c5ccd998b9a2994a1cf79feab28566e3f0e06443b0fca820e687f6d393c",
       "word_count": 17916,
-      "generated_at": "2026-12-29T16:01:47.813892+00:00",
+      "generated_at": "2026-12-29T16:55:59.465159+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "236453c2a770682d9e825b5c90a32bfe232b06a051270ce89b8052c90d543308",
+      "source_bib_sha256": "45215c5ccd998b9a2994a1cf79feab28566e3f0e06443b0fca820e687f6d393c",
       "source_bib_paper_count": 293,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "39811c6ca76009ccb207b63cc2545f055be4e6ef08fc7c48a543b82721864664",
-      "word_count": 306,
+      "sha256": "7fd68ef3b1cbd1f7ad7e311754a137efd277a9a612db1e02f583fa6ca41051b5",
+      "word_count": 338,
       "generated_at": "2026-12-29T14:03:42.136175+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "236453c2a770682d9e825b5c90a32bfe232b06a051270ce89b8052c90d543308",
+      "source_bib_sha256": "45215c5ccd998b9a2994a1cf79feab28566e3f0e06443b0fca820e687f6d393c",
       "source_bib_paper_count": 293,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 293 works); 16 off-topic core source(s) flagged by relevance triage"
     }
   }

@@ -5,7 +5,7 @@ name: "Obsessive-Compulsive Disorder"
 paper_count: 370
 extracted_count: 44
 full_text_count: 42
-generated_from_sha256: "6c2210454aa043c0bb92c591bfe1337cc3ec91a18e5947f2932e47a669451376"
+generated_from_sha256: "7a42976be404b0c727e6b5a84f42985932e9b4cddf23bfd0220391c88ab81ac7"
 ---
 
 # Obsessive-Compulsive Disorder — Verified Bibliography & Source Catalog
@@ -529,7 +529,7 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 > “The network theory holds that this is a general feature of mental disorders, which can therefore be understood as alternative stable states of strongly connected symptom networks.” *(verified verbatim)*
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 35% Psy / 45% Soc
 - *controversy fault lines:* Diagnostic terminology (illness, disorder, behavioral health, mental difference) is deeply contested, with philosophers such as Dominic Murphy contending folk-psychological concepts fail to track hidden causal structures.
 - *historical trajectory:* Mental disorders have shifted historically from moralized labels ('evil', 'sinful') through recurring DSM and ICD renamings often intended to reduce stigma.
@@ -543,7 +543,7 @@ as “evil”, “sinful”, and “willful
 error”” *(verified verbatim)*
 
 ### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
-*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/agency/)
+*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/agency/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 70% Psy / 25% Soc
 - *interdisciplinary interfaces:* Analytic philosophy of agency debates whether agency reduces to intentional action for reasons (Anscombe/Davidson) or encompasses distinct kinds of agency, informing philosophical analysis of ego-dystonic compulsions.
 > “that action is to be explained in terms of the intentionality of intentional action.” *(verified verbatim)*

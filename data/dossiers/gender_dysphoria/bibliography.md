@@ -5,7 +5,7 @@ name: "Gender Dysphoria / Gender Incongruence"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "ed09032798a619228b425ac2721d97ceb4bfbc618b3ee86d6f247609e42d8cd5"
+generated_from_sha256: "ffa34126f077cee4efcd6685be0778debee0e0e68efb78abbafe1b3c7e104a5e"
 ---
 
 # Gender Dysphoria / Gender Incongruence — Verified Bibliography & Source Catalog
@@ -57,8 +57,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-A6FADA13C4`** Darrel A. Regier, Emily A. Kuhl, David J. Kupfer (2013). *The DSM‐5: Classification and criteria changes*. World Psychiatry · 1587 cites · `10.1002/wps.20050` ([Source](https://doi.org/10.1002/wps.20050))
 - **`P-DF79515A39`** Mohamed Elgendi (2012). *On the Analysis of Fingertip Photoplethysmogram Signals*. Current Cardiology Reviews · 1533 cites · `10.2174/157340312801215782` ([Source](https://doi.org/10.2174/157340312801215782))
-- **`P-6EFB8A8001`** Lennon, Kathleen (2010). *Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/feminist-body/))
-- **`P-5BCD9B1972`** Mallon, Ron (2008). *Naturalistic Approaches to Social Construction (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/social-construction-naturalistic/))
+- **`P-6EFB8A8001`** Lennon, Kathleen (2010). *Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/feminist-body/))
+- **`P-5BCD9B1972`** Mallon, Ron (2008). *Naturalistic Approaches to Social Construction (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/social-construction-naturalistic/))
 
 ## Epidemiology & Public Health (4) {#epidemiology_public_health}
 

@@ -5,7 +5,7 @@ name: "Intermittent Explosive Disorder"
 paper_count: 234
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "7ec5919e2066094489bbb4f91bda9ff7bf2ee97d9f0acd5e71f3c32267c1a89f"
+generated_from_sha256: "943b068c2c3c31b676dd7b41ce6c549458d52a06cc9ce4566df57bd4ea6518ae"
 ---
 
 # Intermittent Explosive Disorder — Verified Bibliography & Source Catalog
@@ -225,8 +225,6 @@ Total verified works: **234** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-8A07AB17E6`** Budman CL, Rockmore L, Stokes J et al. (2003). *Clinical phenomenology of episodic rage in children with Tourette syndrome*. Journal of psychosomatic research · 78 cites · `10.1016/s0022-3999(02)00584-6` ([Source](https://doi.org/10.1016/s0022-3999(02)00584-6))
 - **`P-F9B1810713`** O'Leary KD, Tintle N, Bromet E (2014). *Risk Factors for Physical Violence against Partners in the U.S*. Psychology of violence · 23 cites · `10.1037/a0034537` ([Source](https://doi.org/10.1037/a0034537))
 - **`P-0F9BC32F4D`** Saini HS, Sayre M, Saini I et al. (2019). *Neurosyphilis Presenting as Intermittent Explosive Disorder and Acute Psychosis*. Cureus · 4 cites · `10.7759/cureus.6337` ([Source](https://doi.org/10.7759/cureus.6337))
@@ -234,6 +232,8 @@ Total verified works: **234** · Extracted: **0** · Open-access full texts: **2
 - **`P-2D2FEBB952`** Liu F, Lennox C, Leonard S (2026). *Cognitive distortions and emotion dysregulation in the association between intermittent explosive disorder symptom severity and violent behaviour*. BMC psychology · 0 cites · `10.1186/s40359-026-05402-8` ([Source](https://doi.org/10.1186/s40359-026-05402-8))
 - **`P-7071FF7F00`** Calabrese WR, Martin Lopez M, Koenigsberg HW et al. (2023). *The structure of antagonism: A hierarchical model of self- and interview-rated psychopathology*. Personality disorders · 0 cites · `10.1037/per0000603` ([Source](https://doi.org/10.1037/per0000603))
 - **`P-B90CF93E8E`** Fariba KA, Gokarakonda SB (2023). *Impulse Control Disorders*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32965950/))
+- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (25) {#epidemiology_public_health}
 

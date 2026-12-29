@@ -5,7 +5,7 @@ name: "Binge-Eating Disorder"
 paper_count: 350
 extracted_count: 44
 full_text_count: 44
-generated_from_sha256: "5d5e88c5240cccedf46469af6ed8008045cee66c5299ba86376258e06bf1776a"
+generated_from_sha256: "3a709084a112182382df62a4e36183b1fdf8f9522d098aed5327f24469d4352e"
 ---
 
 # Binge-Eating Disorder — Verified Bibliography & Source Catalog
@@ -422,13 +422,13 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (28) {#philosophy_of_psychiatry}
 
 ### `P-AF7B58367E` Desire (Stanford Encyclopedia of Philosophy)
-*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/desire/)
+*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/desire/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 85% Psy / 10% Soc
 - *interdisciplinary interfaces:* Philosophical analyses distinguish behavioral dispositions, cravings, and evaluative judgments of the good, highlighting conceptual difficulties in inferring desire or agency solely from involuntary or conflicted actions.
 > “And a number of philosophers have suggested that desires are only one psychological state able to initiate action, so that it is a mistake to identify desires with psychological states disposing us to actions.” *(verified verbatim)*
 
 ### `P-FD9B0498AB` Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)
-*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
+*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 25% Psy / 45% Soc
 - *controversy fault lines:* Philosophical debates divide naturalistic models defining disease as biological malfunction from constructivist and social models viewing normal-vs-abnormal boundaries as reflections of social norms and structural disadvantage.
 > “In addition, it is very difficult to find a philosophically or scientifically interesting cleavage between diseases and other complaints (Reznek 1987, 71–73).” *(verified verbatim)*

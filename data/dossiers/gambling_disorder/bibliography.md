@@ -5,7 +5,7 @@ name: "Gambling Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "21ff7a31a8a6a0c7143c5e930bab9bafe0c0a6e740813c986e3f09975568a701"
+generated_from_sha256: "074e4d0a7faef3ec6a40329ba6758e978aa7d56dc97dfae0cd82dffd69879102"
 ---
 
 # Gambling Disorder — Verified Bibliography & Source Catalog
@@ -242,8 +242,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 - **`P-FABD7D736B`** Lowe MR, Butryn ML (2007). *Hedonic hunger: a new dimension of appetite?*. Physiology & behavior · 433 cites · `10.1016/j.physbeh.2007.04.006` ([Source](https://doi.org/10.1016/j.physbeh.2007.04.006))
 - **`P-DA02AA16E5`** Stinchfield R (2002). *Reliability, validity, and classification accuracy of the South Oaks Gambling Screen (SOGS)*. Addictive behaviors · 286 cites · `10.1016/s0306-4603(00)00158-1` ([Source](https://doi.org/10.1016/s0306-4603(00)00158-1))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
-- **`P-AF7B58367E`** Schroeder, Tim (2009). *Desire (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/desire/))
 - **`P-AAD4641A2D`** Evans AH, Strafella AP, Weintraub D et al. (2009). *Impulsive and compulsive behaviors in Parkinson's disease*. Movement disorders : official journal of the Movement Disorder Society · 158 cites · `10.1002/mds.22505` ([Source](https://doi.org/10.1002/mds.22505))
 - **`P-4902D7F23A`** Choi SW, Kim HS, Kim GY et al. (2014). *Similarities and differences among Internet gaming disorder, gambling disorder and alcohol use disorder: a focus on impulsivity and compulsivity*. Journal of behavioral addictions · 121 cites · `10.1556/jba.3.2014.4.6` ([Source](https://doi.org/10.1556/jba.3.2014.4.6))
 - **`P-68C175C046`** Karlsson A, Håkansson A (2018). *Gambling disorder, increased mortality, suicidality, and associated comorbidity: A longitudinal nationwide register study*. Journal of behavioral addictions · 112 cites · `10.1556/2006.7.2018.112` ([Source](https://doi.org/10.1556/2006.7.2018.112))
@@ -251,6 +249,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-751B7E85AA`** Brand M, Müller A, Stark R et al. (2021). *Addiction Research Unit: Affective and cognitive mechanisms of specific Internet-use disorders*. Addiction biology · 41 cites · `10.1111/adb.13087` ([Source](https://doi.org/10.1111/adb.13087))
 - **`P-A3A04E95BE`** Gartner C, Bickl A, Härtl S et al. (2022). *Differences in problem and pathological gambling: A narrative review considering sex and gender*. Journal of behavioral addictions · 31 cites · `10.1556/2006.2022.00019` ([Source](https://doi.org/10.1556/2006.2022.00019))
 - **`P-8E99EA3EA1`** Rumpf HJ, Montag C (2022). *Where to put Compulsive Sexual Behavior Disorder (CSBD)? Phenomenology matters •*. Journal of behavioral addictions · 21 cites · `10.1556/2006.2022.00039` ([Source](https://doi.org/10.1556/2006.2022.00039))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-AF7B58367E`** Schroeder, Tim (2009). *Desire (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/desire/))
 
 ## Epidemiology & Public Health (44) {#epidemiology_public_health}
 

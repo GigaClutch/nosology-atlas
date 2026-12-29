@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "antisocial_personality_disorder"
 name: "Antisocial Personality Disorder"
 run_id: "survey_antisocial_p"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 88.5
 research_depth_score: 73.0
 research_depth_tier: "Substantial"
-weird_pct: 92.8
-generated_from_sha256: "f86abf098851ae30d3e9271168a2264a548a5ef7467e71af85cc04d9a82fa10e"
+weird_pct: 92.7
+generated_from_sha256: "1c2261a2bbdf7f14bd6f93dbba32bbf21948caf00b7bba42f31aa51ce0d5f020"
 computed_at: "2026-12-29T14:29:43.352023+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:29:43.352023+00:00"
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 73.0 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 88.5 / 100 (374 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 92.8% WEIRD / 7.2% Non-WEIRD |
+| WEIRD Institutional Share | 92.7% WEIRD / 7.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -74,5 +74,3 @@ computed_at: "2026-12-29T14:29:43.352023+00:00"
 | Intermittent Explosive Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
 | Gambling Disorder | `COMORBID_WITH` | OR 4.6 | `baseline_nosology` |
 | Borderline Personality Disorder | `COMORBID_WITH` | OR 5.0 | `baseline_nosology` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |

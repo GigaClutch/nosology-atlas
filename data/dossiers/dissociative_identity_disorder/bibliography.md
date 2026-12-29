@@ -5,7 +5,7 @@ name: "Dissociative Identity Disorder"
 paper_count: 269
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "709eadffb7d3000387c2acd019acc2ba42194a5961c882a184db9936194d1aa7"
+generated_from_sha256: "fd645549cb0c82e7c4610e5863e415d4f6d147ac62271a7539b06eb4ead32438"
 ---
 
 # Dissociative Identity Disorder — Verified Bibliography & Source Catalog
@@ -266,14 +266,14 @@ Total verified works: **269** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 - **`P-5421F9F6DB`** Putnam FW, Guroff JJ, Silberman EK et al. (1986). *The clinical phenomenology of multiple personality disorder: review of 100 recent cases*. The Journal of clinical psychiatry · 209 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/3711025/))
 - **`P-C1B5785958`** Hornstein NL, Putnam FW (1992). *Clinical phenomenology of child and adolescent dissociative disorders*. Journal of the American Academy of Child and Adolescent Psychiatry · 75 cites · `10.1097/00004583-199211000-00013` ([Source](https://doi.org/10.1097/00004583-199211000-00013))
 - **`P-B3402F5B46`** Dell PF (2002). *Dissociative phenomenology of dissociative identity disorder*. The Journal of nervous and mental disease · 29 cites · `10.1097/00005053-200201000-00003` ([Source](https://doi.org/10.1097/00005053-200201000-00003))
 - **`P-F49ADDFDFE`** Mitterauer B (1998). *An interdisciplinary approach towards a theory of consciousness*. Bio Systems · 14 cites · `10.1016/s0303-2647(97)00070-1` ([Source](https://doi.org/10.1016/s0303-2647(97)00070-1))
 - **`P-B7BDB86D3F`** Kabene SM, Balkir Neftci N, Papatzikis E (2022). *Dissociative Identity Disorder and the Law: Guilty or Not Guilty?*. Frontiers in psychology · 4 cites · `10.3389/fpsyg.2022.891941` ([Source](https://doi.org/10.3389/fpsyg.2022.891941))
 - **`P-06D1094B14`** Ergun AF, Yanık M (2026). *Inner worlds in dissociative identity disorder: An interpretative phenomenological analysis of spatial, relational and agentic organisation*. Psychology and psychotherapy · 0 cites · `10.1111/papt.70116` ([Source](https://doi.org/10.1111/papt.70116))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (12) {#epidemiology_public_health}
 

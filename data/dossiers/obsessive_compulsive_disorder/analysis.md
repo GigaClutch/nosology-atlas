@@ -8,8 +8,8 @@ controversy_index: 90.6
 cross_discipline_index: 80.0
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 88.8
-generated_from_sha256: "e4185bf2d02fd5a768247f9a10eabbe05b530f15e8b6c924efb32ffc9b6630f9"
+weird_pct: 88.7
+generated_from_sha256: "6e0c7c9b957b8f29f4dd455c813127a8e488498814c80c4d08727a74c44b9657"
 computed_at: "2026-12-29T14:13:48.640052+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:13:48.640052+00:00"
 | Corpus Controversy Index | 90.6 / 100 |
 | Interdisciplinary Cohesion | 80.0 / 100 (1166 resolved links) |
 | BPS Framing Divergence | 53.6 / 100 |
-| WEIRD Institutional Share | 88.8% WEIRD / 11.2% Non-WEIRD |
+| WEIRD Institutional Share | 88.7% WEIRD / 11.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -73,11 +73,20 @@ computed_at: "2026-12-29T14:13:48.640052+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
+| Major Depressive Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
-| Tourette's Disorder | `COMORBID_WITH` | OR 10.5 | `literature_verified` |
-| Anorexia Nervosa | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
+| Tourette's Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Anorexia Nervosa | `COMORBID_WITH` | 64% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Maladaptive Daydreaming | `COMORBID_WITH` | 56% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 4.6 | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | OR 4.8 | `literature_verified` |
-| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Autism Spectrum Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | 9.0% | `literature_verified` |
+| Body Dysmorphic Disorder | `SPECTRUM_OF` | OR 6.2 | `baseline_nosology` |
+| Hoarding Disorder | `SPECTRUM_OF` | OR 5.4 | `baseline_nosology` |
+| Orthorexia Nervosa | `SYMPTOM_OVERLAP` | 74% | `baseline_nosology` |
+| Obsessive-Compulsive Personality Disorder | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
+| Illness Anxiety Disorder | `SYMPTOM_OVERLAP` | OR 4.2 | `baseline_nosology` |
+| Excoriation (Skin-Picking) Disorder | `SPECTRUM_OF` | OR 4.7 | `baseline_nosology` |
+| Trichotillomania (Hair-Pulling Disorder) | `SPECTRUM_OF` | OR 4.5 | `baseline_nosology` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |
+| Misophonia | `COMORBID_WITH` | OR 3.1 | `baseline_nosology` |
+| Kleptomania | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |

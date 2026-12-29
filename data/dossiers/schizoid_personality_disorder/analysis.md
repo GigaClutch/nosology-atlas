@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "schizoid_personality_disorder"
 name: "Schizoid Personality Disorder"
 run_id: "survey_schizoid_per"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 63.0
 research_depth_score: 63.1
 research_depth_tier: "Moderate"
-weird_pct: 92.2
-generated_from_sha256: "befde44c61f5909f540b3f665c9b4b6fd7db775c734be91a3180782ae1c639df"
+weird_pct: 92.0
+generated_from_sha256: "04d024581e944beab05da3c7bbae49e3eee4ff207a2c2f3550f39c4440db9411"
 computed_at: "2026-12-29T14:36:44.260280+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:36:44.260280+00:00"
 | Open-Access Full Text | 12 (11.7%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 63.1 / 100 (Moderate) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 63.0 / 100 (654 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 92.2% WEIRD / 7.8% Non-WEIRD |
+| WEIRD Institutional Share | 92.0% WEIRD / 8.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

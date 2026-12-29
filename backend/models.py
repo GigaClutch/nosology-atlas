@@ -322,14 +322,14 @@ class AnalysisArtifact(BaseModel):
     publication_timeline: list[DecadePoint] = Field(default_factory=list)
     discipline_counts: dict[str, int] = Field(default_factory=dict)
     citation_matrix: CitationMatrixData
-    bps_overall: BPSBreakdown
+    bps_overall: BPSBreakdown | None = None
     bps_by_discipline: dict[str, BPSBreakdown] = Field(default_factory=dict)
     bps_by_era: dict[str, BPSBreakdown] = Field(default_factory=dict)
     evidence_pyramid: dict[str, int] = Field(default_factory=dict)
     weird_analysis: dict[str, Any] = Field(default_factory=dict)
     epistemic_distribution: dict[str, int] = Field(default_factory=dict)
-    validity_index: float = 50.0  # 0..100
-    controversy_index: float = 50.0  # 0..100
+    validity_index: float | None = None  # 0..100 (None until extractions exist)
+    controversy_index: float | None = None  # 0..100 (None until extractions exist)
     research_depth: ResearchDepthBreakdown | None = None
     comorbidity_updates: list[dict[str, Any]] = Field(default_factory=list)
     computed_at: str = Field(default_factory=utc_now_iso)
@@ -511,6 +511,7 @@ class DocumentEntry(BaseModel):
     source_bib_sha256: str = ""
     source_bib_paper_count: int | None = None
     source_main_sha256: str = ""
+    source_analysis_sha256: str = ""
     stale_reason: str = ""
 
 
@@ -562,19 +563,19 @@ class ResearchRun(BaseModel):
 
 class StartResearchRequest(BaseModel):
     depth: ResearchDepth = ResearchDepth.STANDARD
-    max_cost_usd: float | None = None
+    max_cost_usd: float | None = Field(default=None, gt=0, le=10, allow_inf_nan=False)
     start_from_stage: Literal["discovery", "extraction", "analysis", "synthesis", "audit"] | None = None
     include_tiers: bool = False
 
 
 class GenerateTierRequest(BaseModel):
-    max_cost_usd: float | None = None
+    max_cost_usd: float | None = Field(default=None, gt=0, le=10, allow_inf_nan=False)
     force: bool = False
 
 
 class RefreshRequest(BaseModel):
     target: Literal["all_stale", "analysis", "main", "novice", "intermediate", "expert", "audit"] = "all_stale"
-    max_cost_usd: float | None = None
+    max_cost_usd: float | None = Field(default=None, gt=0, le=10, allow_inf_nan=False)
 
 
 class AddDiagnosisRequest(BaseModel):

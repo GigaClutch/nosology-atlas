@@ -5,7 +5,7 @@ name: "Kleptomania"
 paper_count: 44
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "39e314ec4ddc7a99e8402995f31c156b9395ecb73ee8ca4df8a4bd5bd56ed5dd"
+generated_from_sha256: "d9b78f288aaf1796bae10016b82a8ba1f2f5507fcaf384adc9e70df526733a06"
 ---
 
 # Kleptomania — Verified Bibliography & Source Catalog
@@ -65,8 +65,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **13
 
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 
-- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

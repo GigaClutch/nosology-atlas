@@ -5,7 +5,7 @@ name: "Paranoid Personality Disorder"
 paper_count: 131
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "99f6d121a41608437eeddfe4bd2a20d59949a320b1a8ad2f1f2fe89b6a48c32a"
+generated_from_sha256: "50e295193dd7a93446572da6322fa2f5ae3b8b388f543d496ebee4be4d51c7c0"
 ---
 
 # Paranoid Personality Disorder — Verified Bibliography & Source Catalog
@@ -136,12 +136,12 @@ Total verified works: **131** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 - **`P-03FB3DA6A9`** de Portugal E, González N, del Amo V et al. (2013). *Empirical redefinition of delusional disorder and its phenomenology: the DELIREMP study*. Comprehensive psychiatry · 27 cites · `10.1016/j.comppsych.2012.08.002` ([Source](https://doi.org/10.1016/j.comppsych.2012.08.002))
 - **`P-D453FFA9E3`** Gladis MM, Levinson DF, Mowry BJ (1994). *Delusions in schizophrenia spectrum disorders: diagnostic issues*. Schizophrenia bulletin · 2 cites · `10.1093/schbul/20.4.747` ([Source](https://doi.org/10.1093/schbul/20.4.747))
 - **`P-DCBE60BB81`** Haider II, Bukharie F, Hamid F et al. (2014). *Reliability of the ICD-10 International Personality Disorder Examination (Urdu Translation): A preliminary study*. Pakistan journal of medical sciences · 1 cites · `10.12669/pjms.306.5692` ([Source](https://doi.org/10.12669/pjms.306.5692))
 - **`P-C13219976A`** Francois Z, Torrico TJ (2024). *Schizotypal Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/38753930/))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (15) {#epidemiology_public_health}
 

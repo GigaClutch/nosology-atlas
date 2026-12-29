@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 233,
       "full_text_pct": 7.8,
-      "total_citations": 67032,
-      "median_citations": 186,
+      "total_citations": 66532,
+      "median_citations": 185.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1988,
@@ -290,11 +290,7 @@
       "resolved_reference_edges": 1121,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -312,10 +308,10 @@
     "weird_analysis": {
       "weird_pct": 98.7,
       "non_weird_pct": 1.3,
-      "unknown_geo_count": 32,
-      "known_geo_count": 225,
+      "unknown_geo_count": 34,
+      "known_geo_count": 223,
       "by_region": {
-        "North America": 196,
+        "North America": 194,
         "Western & Northern Europe": 18,
         "Southern & Eastern Europe": 5,
         "Oceania": 4,
@@ -325,7 +321,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 190
+          "count": 188
         },
         {
           "country": "GB",
@@ -366,8 +362,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.1,
       "tier": "Substantial",
@@ -389,22 +385,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:38:01.739077+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "alcohol_use_disorder__comorbid_with__opioid_use_disorder",
-      "source_id": "alcohol_use_disorder",
-      "target_id": "opioid_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.2,
-      "co_occurrence_pct": 32.0,
-      "directionality": "bidirectional",
-      "description": "Co-managed within inpatient addiction medicine consult services",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-26DFA2C1D8"
-      ],
-      "updated_at": "2026-12-28T21:09:32.905337+00:00"
-    }
-  ]
+  "verified_edges": []
 }

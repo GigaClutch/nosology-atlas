@@ -5,7 +5,7 @@ name: "Vascular Neurocognitive Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "98e6003b896393e3b88dff76de7c894cd5768843a6412726d315abf9a41ebc45"
+generated_from_sha256: "466fcf20aecc782cd582e7b29bb1c68c584302ef90ab20acd3911e08ed47c0b8"
 ---
 
 # Vascular Neurocognitive Disorder — Verified Bibliography & Source Catalog
@@ -49,8 +49,6 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **13
 
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/memory/))
-- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 - **`P-2996D9AF07`** Sasha Elbaz, Karin Cinalioglu, Kerman Sekhon et al. (2021). *A Systematic Review of Telemedicine for Older Adults With Dementia During COVID-19: An Alternative to In-person Health Services?*. Frontiers in Neurology · 132 cites · `10.3389/fneur.2021.761965` ([Source](https://doi.org/10.3389/fneur.2021.761965))
 - **`P-BCF45D5A4D`** Hagar Ben-Ari, Tzuri Lifschytz, Gilly Wolf et al. (2019). *White matter lesions, cerebral inflammation and cognitive function in a mouse model of cerebral hypoperfusion*. Brain research · 35 cites · `10.1016/j.brainres.2019.01.017` ([Source](https://doi.org/10.1016/j.brainres.2019.01.017))
 - **`P-9D0A7CD449`** Helena Bárrios, Ana Verdelho, Sofia Narciso et al. (2013). *Quality of life in patients with cognitive impairment: validation of the Quality of Life-Alzheimer's Disease scale in Portugal*. International psychogeriatrics · 32 cites · `10.1017/s1041610213000379` ([Source](https://doi.org/10.1017/s1041610213000379))
@@ -58,6 +56,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **13
 - **`P-A1037CFC3A`** Zhongwei Guo, Xiaozheng Liu, Yulin Cao et al. (2017). *Common 1H-MRS Characteristics in Patients With Alzheimer's Disease and Vascular Dementia Diagnosed With Kidney Essence Deficiency Syndrome: A Preliminary Study*. Alternative therapies in health and medicine · 5 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28236618/))
 - **`P-B70C12F338`** John Maltby, Mahathir Chan, David Anderson et al. (2020). *Validation of the Salzburg Dementia Test Prediction (SDTP) as a Cognitive Screening Tool in an English-Speaking Inpatient Medical Setting*. Journal of Alzheimer's disease : JAD · 2 cites · `10.3233/jad-200183` ([Source](https://doi.org/10.3233/jad-200183))
 - **`P-C871333A0D`** Alberto J Mimenza-Alvarado, Paulina Bombón-Albán, J Octavio Duarte-Flores et al. (2021). *Five-Word Test, Screening of Mixed Dementia in Older Adults. Validation Study*. Revista Colombiana de psiquiatria · 0 cites · `10.1016/j.rcp.2021.04.009` ([Source](https://doi.org/10.1016/j.rcp.2021.04.009))
+- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/memory/))
+- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 
 ## Epidemiology & Public Health (10) {#epidemiology_public_health}
 

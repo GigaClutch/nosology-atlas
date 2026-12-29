@@ -2,15 +2,15 @@
 doc_type: "bibliography"
 diagnosis_id: "brief_psychotic_disorder"
 name: "Brief Psychotic Disorder"
-paper_count: 42
+paper_count: 41
 extracted_count: 0
-full_text_count: 14
-generated_from_sha256: "4dc9539032683db1fe8d6b950cdce56a67ce29bff67b3dd445457b25897da453"
+full_text_count: 13
+generated_from_sha256: "5cc52fcfbd2602e0f90b4c86947a1592277fd67589f21559f4caf52b5d8bc987"
 ---
 
 # Brief Psychotic Disorder — Verified Bibliography & Source Catalog
 
-Total verified works: **42** · Extracted: **0** · Open-access full texts: **14**
+Total verified works: **41** · Extracted: **0** · Open-access full texts: **13**
 
 ## Psychiatry & Clinical Medicine (21) {#psychiatry}
 
@@ -53,13 +53,11 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-A225F1BCB1`** Colin M. Smith, Jonathan R. Komisar, Ahmad Mourad et al. (2020). *COVID-19-associated brief psychotic disorder*. BMJ Case Reports · 122 cites · `10.1136/bcr-2020-236940` ([Source](https://doi.org/10.1136/bcr-2020-236940))
 
-## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (11) {#philosophy_of_psychiatry}
 
 - **`P-0529AE0517`** Michael John Owen, Akira Sawa, Preben Bo Mortensen (2016). *Schizophrenia*. The Lancet · 2520 cites · `10.1016/s0140-6736(15)01121-6` ([Source](https://doi.org/10.1016/s0140-6736(15)01121-6))
 - **`P-2333E2F14A`** Tandy J. Miller, Thomas H. McGlashan, Joanna Lifshey Rosen et al. (2003). *Prodromal Assessment With the Structured Interview for Prodromal Syndromes and the Scale of Prodromal Symptoms: Predictive Validity, Interrater Reliability, and Training to Reliability*. Schizophrenia Bulletin · 2014 cites · `10.1093/oxfordjournals.schbul.a007040` ([Source](https://doi.org/10.1093/oxfordjournals.schbul.a007040))
 - **`P-E1679E9A37`** James Bowes Kirkbride, Antonia Errázuriz, Tim J. Croudace et al. (2012). *Incidence of Schizophrenia and Other Psychoses in England, 1950–2009: A Systematic Review and Meta-Analyses*. PLoS ONE · 699 cites · `10.1371/journal.pone.0031660` ([Source](https://doi.org/10.1371/journal.pone.0031660))
-- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/delusion/))
-- **`P-328EB3EB9A`** SEP Editorial Authors (n.d.). *Document Retired (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-illness/))
 - **`P-98910A61EA`** Armando D’Agostino, Simone D’Angelo, Barbara Giordano et al. (2020). *Brief Psychotic Disorder During the National Lockdown in Italy: An Emerging Clinical Phenomenon of the COVID-19 Pandemic*. Schizophrenia Bulletin · 90 cites · `10.1093/schbul/sbaa112` ([Source](https://doi.org/10.1093/schbul/sbaa112))
 - **`P-E89026141B`** Katharina Hüfner, Marika Falla, Hermann Brugger et al. (2023). *Isolated high altitude psychosis, delirium at high altitude, and high altitude cerebral edema: are these diagnoses valid?*. Frontiers in Psychiatry · 19 cites · `10.3389/fpsyt.2023.1221047` ([Source](https://doi.org/10.3389/fpsyt.2023.1221047))
 - **`P-AF712DA92C`** Saeed Farooq (2012). *Is acute and transient psychotic disorder (ATPD) mini schizophrenia? The evidence from phenomenology and epidemiology*. Psychiatria Danubina · 8 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/23114808/))
@@ -67,6 +65,7 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 - **`P-44F5CDCF6E`** Augusto C Castagnini, German E Berrios (2022). *Conceptual Issues in Acute and Transient Psychotic Disorders*. Psychopathology · 2 cites · `10.1159/000520087` ([Source](https://doi.org/10.1159/000520087))
 - **`P-9DA237746B`** William S. Stone, Stephen V. Faraone, Ming T. Tsuang (2020). *Schizoaffective and schizotypal disorders/acute and transient psychotic disorders*. Scholarly source · 1 cites · `10.1093/med/9780198713005.003.0061` ([Source](https://doi.org/10.1093/med/9780198713005.003.0061))
 - **`P-9AF2A0A210`** Andreas Marneros (2010). *The psychotic "continuum"*. Psychiatrike = Psychiatriki · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/21914609/))
+- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/delusion/))
 
 ## Epidemiology & Public Health (1) {#epidemiology_public_health}
 

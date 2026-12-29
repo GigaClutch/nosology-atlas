@@ -11,7 +11,7 @@
       "full_text_count": 29,
       "abstract_only_count": 249,
       "full_text_pct": 9.5,
-      "total_citations": 724256,
+      "total_citations": 723756,
       "median_citations": 1169.0,
       "median_sample_size": 180,
       "empirical_with_sample_n": 14,
@@ -395,10 +395,10 @@
     "weird_analysis": {
       "weird_pct": 87.2,
       "non_weird_pct": 12.8,
-      "unknown_geo_count": 15,
-      "known_geo_count": 290,
+      "unknown_geo_count": 17,
+      "known_geo_count": 288,
       "by_region": {
-        "North America": 147,
+        "North America": 145,
         "Western & Northern Europe": 79,
         "Oceania": 20,
         "East & Southeast Asia": 16,
@@ -411,7 +411,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 137
+          "count": 135
         },
         {
           "country": "GB",
@@ -476,129 +476,98 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "cannabis_use_disorder",
+        "target_name": "Cannabis Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-98C927EE31"
+        ],
+        "description": "About 5% of adults are current cannabis users and 1.2% are dependent; cannabis can induce psychoses and delusional disorders"
+      },
+      {
+        "target_id": "obsessive_compulsive_disorder",
+        "target_name": "Obsessive-Compulsive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-66617A8F43"
+        ],
+        "description": "Obsessive-compulsive symptoms are frequent in schizophrenia-spectrum disorders and create first-contact differential diagnosis challenges"
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-E92F2B9E59"
+        ],
+        "description": "Shares anhedonia, anergia, and avolition with negative symptoms in schizophrenia; low mood, suicidal ideation, and pessimism are more specific to depression"
+      },
+      {
+        "target_id": "schizoaffective_disorder",
+        "target_name": "Schizoaffective Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-6F82CCEC82"
+        ],
+        "description": "Boundaries between schizophrenia and schizoaffective disorder have been imprecisely demarcated, addressed by DSM-5 refinements"
+      },
+      {
+        "target_id": "catatonia",
+        "target_name": "Catatonia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-6F82CCEC82"
+        ],
+        "description": "DSM-5 clarified catatonia's relationship as a specifier rather than exclusively a schizophrenia subtype"
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-310C8EBEA8"
+        ],
+        "description": "Contrasted with schizophrenia spectrum as complementary neurodiverse cognitive bias and compensation strategies"
+      }
+    ],
     "computed_at": "2026-12-29T10:04:42.528773+00:00"
   },
   "verified_edges": [
-    {
-      "id": "adhd__comorbid_with__schizophrenia",
-      "source_id": "adhd",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Genetic research supports hypothesis these lie on neurodevelopmental continuum",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FEDAA22C14",
-        "P-A64AD3458A",
-        "P-A9F3A56515",
-        "P-FE08FA71BF",
-        "P-72E661EF9B",
-        "P-E2BAF7167A"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961195+00:00"
-    },
-    {
-      "id": "schizophrenia__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "schizophrenia",
-      "target_id": "tobacco_nicotine_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.83,
-      "odds_ratio": 6.5,
-      "co_occurrence_pct": 80.0,
-      "directionality": "bidirectional",
-      "description": "Analyzed in relation to nicotine dependence and self-medication of subjective distress.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-EFCBDB0846",
-        "P-085B5F2494"
-      ],
-      "updated_at": "2026-12-28T21:10:40.852395+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "One of the seven common familial diseases studied, yielding 1 genome-wide significant association signal at P<5x10-7",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-15B69D3212",
-        "P-DA8773309F"
-      ],
-      "updated_at": "2026-12-28T21:19:18.703891+00:00"
-    },
-    {
-      "id": "complex_ptsd__comorbid_with__schizophrenia",
-      "source_id": "complex_ptsd",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "58 participants with cPTSD + psychosis; 50 control participants with psychosis only",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-BE69C23838",
-        "P-790F8361DD"
-      ],
-      "updated_at": "2026-12-28T14:57:48.117524+00:00"
-    },
     {
       "id": "cannabis_use_disorder__comorbid_with__schizophrenia",
       "source_id": "schizophrenia",
       "target_id": "cannabis_use_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 4.2,
-      "co_occurrence_pct": 27.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "About 5% of adults are current cannabis users and 1.2% are dependent; cannabis can induce psychoses and delusional disorders",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-98C927EE31"
       ],
-      "updated_at": "2026-12-28T21:19:18.703927+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 3.3,
-      "co_occurrence_pct": 24.0,
-      "directionality": "bidirectional",
-      "description": "Evaluated alongside AUD in homeless psychiatric clinic comparison",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-10110C904D"
-      ],
-      "updated_at": "2026-12-28T21:09:32.905422+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "major_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 3.8,
-      "co_occurrence_pct": 40.0,
-      "directionality": "bidirectional",
-      "description": "Shares anhedonia, anergia, and avolition with negative symptoms in schizophrenia; low mood, suicidal ideation, and pessimism are more specific to depression",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-E92F2B9E59"
-      ],
-      "updated_at": "2026-12-28T21:19:18.704007+00:00"
+      "updated_at": "2026-12-29T16:56:04.882176+00:00"
     },
     {
       "id": "obsessive_compulsive_disorder__comorbid_with__schizophrenia",
@@ -606,31 +575,31 @@
       "target_id": "obsessive_compulsive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 4.8,
-      "co_occurrence_pct": 13.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Obsessive-compulsive symptoms are frequent in schizophrenia-spectrum disorders and create first-contact differential diagnosis challenges",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-66617A8F43"
       ],
-      "updated_at": "2026-12-28T21:19:18.703989+00:00"
+      "updated_at": "2026-12-29T16:56:04.882218+00:00"
     },
     {
-      "id": "catatonia__comorbid_with__schizophrenia",
+      "id": "major_depressive_disorder__comorbid_with__schizophrenia",
       "source_id": "schizophrenia",
-      "target_id": "catatonia",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 6.0,
-      "co_occurrence_pct": 10.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "DSM-5 clarified catatonia's relationship as a specifier rather than exclusively a schizophrenia subtype",
+      "description": "Shares anhedonia, anergia, and avolition with negative symptoms in schizophrenia; low mood, suicidal ideation, and pessimism are more specific to depression",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-6F82CCEC82"
+        "P-E92F2B9E59"
       ],
-      "updated_at": "2026-12-28T21:19:18.704034+00:00"
+      "updated_at": "2026-12-29T16:56:04.882234+00:00"
     },
     {
       "id": "schizoaffective_disorder__comorbid_with__schizophrenia",
@@ -646,7 +615,23 @@
       "supporting_paper_ids": [
         "P-6F82CCEC82"
       ],
-      "updated_at": "2026-12-28T21:19:18.704021+00:00"
+      "updated_at": "2026-12-29T16:56:04.882250+00:00"
+    },
+    {
+      "id": "catatonia__comorbid_with__schizophrenia",
+      "source_id": "schizophrenia",
+      "target_id": "catatonia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "DSM-5 clarified catatonia's relationship as a specifier rather than exclusively a schizophrenia subtype",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-6F82CCEC82"
+      ],
+      "updated_at": "2026-12-29T16:56:04.882263+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__schizophrenia",
@@ -662,71 +647,7 @@
       "supporting_paper_ids": [
         "P-310C8EBEA8"
       ],
-      "updated_at": "2026-12-28T21:19:18.704046+00:00"
-    },
-    {
-      "id": "insomnia_disorder__comorbid_with__schizophrenia",
-      "source_id": "insomnia_disorder",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Cited in background as frequent psychiatric and metabolic comorbidities among patients with insomnia.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-1204B65C0F"
-      ],
-      "updated_at": "2026-12-28T21:15:33.521443+00:00"
-    },
-    {
-      "id": "bipolar_i_disorder__comorbid_with__schizophrenia",
-      "source_id": "bipolar_i_disorder",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Bipolar I disorder shares closer genetic association with schizophrenia relative to bipolar II",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-96463487DA"
-      ],
-      "updated_at": "2026-12-28T21:20:51.580236+00:00"
-    },
-    {
-      "id": "bulimia_nervosa__comorbid_with__schizophrenia",
-      "source_id": "bulimia_nervosa",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Higher polygenic scores for schizophrenia among individuals with binge-type eating disorders",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-71917ED4A4"
-      ],
-      "updated_at": "2026-12-29T08:56:08.969645+00:00"
-    },
-    {
-      "id": "pathological_demand_avoidance__comorbid_with__schizophrenia",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "PDD-NOS showed less associated disorder than Autistic Disorder except for schizophrenia and mood disorder.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0AB9BD41A3"
-      ],
-      "updated_at": "2026-12-29T09:18:59.294532+00:00"
+      "updated_at": "2026-12-29T16:56:04.882277+00:00"
     }
   ]
 }

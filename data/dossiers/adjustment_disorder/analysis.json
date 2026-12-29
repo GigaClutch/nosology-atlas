@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 260,
       "full_text_pct": 7.1,
-      "total_citations": 23965,
-      "median_citations": 45.0,
+      "total_citations": 23465,
+      "median_citations": 44.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1981,
@@ -291,11 +291,7 @@
       "resolved_reference_edges": 1071,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -310,13 +306,13 @@
       "philosophical_conceptual": 4
     },
     "weird_analysis": {
-      "weird_pct": 84.6,
-      "non_weird_pct": 15.4,
-      "unknown_geo_count": 33,
-      "known_geo_count": 247,
+      "weird_pct": 84.5,
+      "non_weird_pct": 15.5,
+      "unknown_geo_count": 35,
+      "known_geo_count": 245,
       "by_region": {
         "Western & Northern Europe": 96,
-        "North America": 71,
+        "North America": 69,
         "East & Southeast Asia": 27,
         "Southern & Eastern Europe": 20,
         "Middle East & North Africa": 14,
@@ -327,7 +323,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 59
+          "count": 57
         },
         {
           "country": "DE",
@@ -368,8 +364,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.4,
       "tier": "Substantial",
@@ -391,23 +387,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:22:24.587215+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "adjustment_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "post_traumatic_stress_disorder",
-      "target_id": "adjustment_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Highlighted as an essential differential diagnosis when evaluating cancer-related distress.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0FB7BDF36E",
-        "P-9FBE6C0A4F"
-      ],
-      "updated_at": "2026-12-28T21:19:51.062055+00:00"
-    }
-  ]
+  "verified_edges": []
 }

@@ -11,8 +11,8 @@
       "full_text_count": 19,
       "abstract_only_count": 220,
       "full_text_pct": 7.9,
-      "total_citations": 10259,
-      "median_citations": 23.0,
+      "total_citations": 9759,
+      "median_citations": 21.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1968,
@@ -299,11 +299,7 @@
       "resolved_reference_edges": 765,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -318,12 +314,12 @@
       "historical": 5
     },
     "weird_analysis": {
-      "weird_pct": 89.5,
-      "non_weird_pct": 10.5,
-      "unknown_geo_count": 32,
-      "known_geo_count": 209,
+      "weird_pct": 89.4,
+      "non_weird_pct": 10.6,
+      "unknown_geo_count": 34,
+      "known_geo_count": 207,
       "by_region": {
-        "North America": 102,
+        "North America": 100,
         "Western & Northern Europe": 66,
         "Southern & Eastern Europe": 11,
         "East & Southeast Asia": 10,
@@ -335,7 +331,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 95
+          "count": 93
         },
         {
           "country": "NO",
@@ -376,8 +372,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 72.1,
       "tier": "Substantial",
@@ -399,40 +395,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:25:30.196146+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "avoidant_personality_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "social_anxiety_disorder",
-      "target_id": "avoidant_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.6,
-      "odds_ratio": null,
-      "co_occurrence_pct": 41.5,
-      "directionality": "bidirectional",
-      "description": "In community studies ~2/3 of AVPD cases do not meet SAD criteria (~33% overlap); clinical samples report 29% (MDD sample) to 48% (PD day hospital) SAD overlap in AVPD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-790D8C90EF",
-        "P-B36FDD9E70",
-        "P-8CACE98C43"
-      ],
-      "updated_at": "2026-12-28T21:15:44.086420+00:00"
-    },
-    {
-      "id": "avoidant_personality_disorder__comorbid_with__borderline_personality_disorder",
-      "source_id": "borderline_personality_disorder",
-      "target_id": "avoidant_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Among the most common co-occurring diagnoses in BPD families",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-30918BFFC8"
-      ],
-      "updated_at": "2026-12-29T08:50:16.058414+00:00"
-    }
-  ]
+  "verified_edges": []
 }

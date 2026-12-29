@@ -5,7 +5,7 @@ name: "Dissociative Amnesia"
 paper_count: 221
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "bc4410053ae95220e7c438addb408406bf6018d321bca1bc32e9c8980e1e4988"
+generated_from_sha256: "0f48774d34d82c4822acd424b672c4e2be0f3da506ac2822457f315a3c009c18"
 ---
 
 # Dissociative Amnesia — Verified Bibliography & Source Catalog
@@ -233,8 +233,6 @@ Total verified works: **221** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
-- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 - **`P-BF4C554992`** Iselin G, Le Brocque R, Kenardy J et al. (2010). *Which method of posttraumatic stress disorder classification best predicts psychosocial function in children with traumatic brain injury?*. Journal of anxiety disorders · 14 cites · `10.1016/j.janxdis.2010.05.011` ([Source](https://doi.org/10.1016/j.janxdis.2010.05.011))
 - **`P-E49BA7F440`** MCCALDON RJ (1964). *AUTOMATISM*. Canadian Medical Association journal · 6 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/14199824/))
 - **`P-512A4C2567`** Montant J, Adida M, Belzeaux R et al. (2014). *[Dissociative disorders and affective disorders]*. L'Encephale · 2 cites · `10.1016/s0013-7006(14)70133-2` ([Source](https://doi.org/10.1016/s0013-7006(14)70133-2))
@@ -243,6 +241,8 @@ Total verified works: **221** · Extracted: **0** · Open-access full texts: **2
 - **`P-3C5A76E109`** Larner AJ (2025). *An "Engram-Centric" Approach to Transient Global Amnesia (TGA) and Other Acute-Onset Amnesias*. Neurology international · 0 cites · `10.3390/neurolint17010008` ([Source](https://doi.org/10.3390/neurolint17010008))
 - **`P-30B3AA5A05`** Menicucci D, Cesari V, Cipriani E et al. (2022). *Sleep Deprivation Induces Acute Dissociation via Altered EEG Rhythms Expression and Connectivity*. Scholarly source · 0 cites · `10.1101/2022.03.21.485177` ([Source](https://doi.org/10.1101/2022.03.21.485177))
 - **`P-05ABA3817B`** Iskanderova R, Vasilyev VV (2021). *Dissociation in Patients with Non-Psychotic Mental Disorders*. Psychology in Russia : state of the art · 0 cites · `10.11621/pir2021.0201` ([Source](https://doi.org/10.11621/pir2021.0201))
+- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

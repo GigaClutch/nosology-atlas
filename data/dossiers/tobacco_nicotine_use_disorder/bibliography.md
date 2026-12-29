@@ -5,7 +5,7 @@ name: "Tobacco / Nicotine Use Disorder"
 paper_count: 302
 extracted_count: 44
 full_text_count: 22
-generated_from_sha256: "b35d85f80686bde4faecf95cfe1c0e9d188e8fcf5a14b3f9a0282cc53703849b"
+generated_from_sha256: "6a2c1bd280d50b939f9f5dffae0647a6b82de7fe04285998f743292cbc356e7b"
 ---
 
 # Tobacco / Nicotine Use Disorder — Verified Bibliography & Source Catalog
@@ -364,14 +364,14 @@ Total verified works: **302** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 
 ### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
-*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/agency/)
+*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/agency/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 85% Psy / 10% Soc
 - *interdisciplinary interfaces:* Philosophical analyses of agency contrast the standard Anscombe–Davidson model of acting intentionally for reasons with broader non-standard forms of agency, framing foundational debates over impaired volition in addiction.
 > “Usually, though, the term ‘agency’ is used in a much narrower sense to denote the performance of intentional actions.” *(verified verbatim)*
 > “At the core of the standard conception are the following two claims. First, the notion of intentional action is more fundamental than the notion of action.” *(verified verbatim)*
 
 ### `P-AF7B58367E` Desire (Stanford Encyclopedia of Philosophy)
-*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/desire/)
+*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/desire/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 90% Psy / 5% Soc
 - *interdisciplinary interfaces:* Philosophical critiques of action-based theories of desire argue that mere behavioral dispositions (such as tics or automatic routines) do not constitute genuine desires or evaluative judgments, paralleling addiction distinctions between habitual compulsion and wanting.
 > “There is a simple, conservative theory of desire according to which having a desire is a matter of having dispositions to act.” *(verified verbatim)*

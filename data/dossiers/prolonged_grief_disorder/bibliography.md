@@ -5,7 +5,7 @@ name: "Prolonged Grief Disorder"
 paper_count: 268
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "fd3567986db29c547cdc6dc9cb2dd961ef9db31c19e9cf47a964c27450b7b7ec"
+generated_from_sha256: "e2a62533d8109c8d3754f0d3d6cdfbb9c5a6f5ceb39a495e1eda718dec8e15bf"
 ---
 
 # Prolonged Grief Disorder — Verified Bibliography & Source Catalog
@@ -239,8 +239,6 @@ Total verified works: **268** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-7D2C310BDB`** Melhem NM, Moritz G, Walker M et al. (2007). *Phenomenology and correlates of complicated grief in children and adolescents*. Journal of the American Academy of Child and Adolescent Psychiatry · 96 cites · `10.1097/chi.0b013e31803062a9` ([Source](https://doi.org/10.1097/chi.0b013e31803062a9))
 - **`P-6202A642F2`** Eisma MC, Stroebe MS (2021). *Emotion Regulatory Strategies in Complicated Grief: A Systematic Review*. Behavior therapy · 80 cites · `10.1016/j.beth.2020.04.004` ([Source](https://doi.org/10.1016/j.beth.2020.04.004))
 - **`P-82B1FBF2D5`** Lenferink LIM, de Keijser J, Smid GE et al. (2017). *Prolonged grief, depression, and posttraumatic stress in disaster-bereaved individuals: latent class analysis*. European journal of psychotraumatology · 64 cites · `10.1080/20008198.2017.1298311` ([Source](https://doi.org/10.1080/20008198.2017.1298311))
@@ -249,6 +247,8 @@ Total verified works: **268** · Extracted: **0** · Open-access full texts: **2
 - **`P-C3BE27F371`** Alvis L, Zhang N, Sandler IN et al. (2023). *Developmental Manifestations of Grief in Children and Adolescents: Caregivers as Key Grief Facilitators*. Journal of child & adolescent trauma · 46 cites · `10.1007/s40653-021-00435-0` ([Source](https://doi.org/10.1007/s40653-021-00435-0))
 - **`P-BE775EE84C`** O'Connor MF, Arizmendi BJ (2014). *Neuropsychological correlates of complicated grief in older spousally bereaved adults*. The journals of gerontology. Series B, Psychological sciences and social sciences · 22 cites · `10.1093/geronb/gbt025` ([Source](https://doi.org/10.1093/geronb/gbt025))
 - **`P-5BE3DD7257`** Holland JM, Rozalski V, Thompson KL et al. (2014). *The unique impact of late-life bereavement and prolonged grief on diurnal cortisol*. The journals of gerontology. Series B, Psychological sciences and social sciences · 17 cites · `10.1093/geronb/gbt051` ([Source](https://doi.org/10.1093/geronb/gbt051))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (28) {#epidemiology_public_health}
 

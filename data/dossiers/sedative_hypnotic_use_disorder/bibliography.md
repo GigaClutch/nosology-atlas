@@ -5,7 +5,7 @@ name: "Sedative, Hypnotic, or Anxiolytic Use Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "a60371f19777f579b44e694baecc73a0fdbbf1fc736c97381ee247ca81e45965"
+generated_from_sha256: "43e137c60f5af0dc582e71f4ff2d2370b615d166919cce0a43627a02b1c0e330"
 ---
 
 # Sedative, Hypnotic, or Anxiolytic Use Disorder — Verified Bibliography & Source Catalog
@@ -53,10 +53,10 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (4) {#philosophy_of_psychiatry}
 
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
-- **`P-AF7B58367E`** Schroeder, Tim (2009). *Desire (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/desire/))
 - **`P-689C8DF872`** C C Kan, M H Breteler, A H van der Ven et al. (1998). *An evaluation of DSM-III-R and ICD-10 benzodiazepine dependence criteria using Rasch modelling*. Addiction (Abingdon, England) · 18 cites · `10.1046/j.1360-0443.1998.9333494.x` ([Source](https://doi.org/10.1046/j.1360-0443.1998.9333494.x))
 - **`P-98694B1DFA`** Angélica Maravillas-Estrada, Ivonne Analí Roy-García, Rodolfo Rivas-Ruíz et al. (2023). *[Factors associated with benzodiazepines dependence in insomnia patients]*. Revista Médica del Instituto Mexicano del Seguro Social · 9 cites · `10.5281/zenodo.8319758` ([Source](https://doi.org/10.5281/zenodo.8319758))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-AF7B58367E`** Schroeder, Tim (2009). *Desire (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/desire/))
 
 ## Epidemiology & Public Health (10) {#epidemiology_public_health}
 

@@ -2,23 +2,19 @@
   "schema_version": 2,
   "diagnosis_id": "dementia_praecox_historical",
   "run_id": "wave0_dementia_pra",
-  "updated_at": "2026-12-29T16:01:58.162879+00:00",
-  "manifest_sha256": "b81e4980e619a22f78327ebc37d8bb693e862eddcb8f5b55188b5caf5e060909",
+  "updated_at": "2026-12-29T16:56:06.458064+00:00",
+  "manifest_sha256": "63c84536603e160195b6bacc273ffbd79e551f40069b210a68c28489a86330e3",
   "research_level": "preliminary",
-  "paper_count": 42,
+  "paper_count": 41,
   "extracted_count": 0,
-  "full_text_count": 12,
-  "validity_index": 35.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "full_text_count": 11,
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 62.7,
-  "weird_pct": 97.4,
-  "research_depth_score": null,
-  "research_depth_tier": "",
+  "weird_pct": 97.2,
+  "research_depth_score": 53.3,
+  "research_depth_tier": "Moderate",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "9bea5025c8a1fa092670458866864629b363157de893f8802837a00a19630e06",
-      "word_count": 1707,
-      "generated_at": "2026-12-29T16:01:58.161519+00:00",
+      "sha256": "ba45ae66f37403782462030d3cc4844026d5875ed83365d6f02e0fb113874515",
+      "word_count": 1680,
+      "generated_at": "2026-12-29T16:56:06.452500+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "9bea5025c8a1fa092670458866864629b363157de893f8802837a00a19630e06",
-      "source_bib_paper_count": 42,
+      "source_bib_sha256": "ba45ae66f37403782462030d3cc4844026d5875ed83365d6f02e0fb113874515",
+      "source_bib_paper_count": 41,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "b4d3337454177158141d2a3c9524330e5a246c0a1d26c37adb7828512dbbb7fe",
-      "word_count": 193,
+      "sha256": "8cfda8bb09d2984a481a4060f1484e454c09b2bfb5915c2b3e09998ee0c22b69",
+      "word_count": 192,
       "generated_at": "2026-12-29T08:53:51.864528+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "9bea5025c8a1fa092670458866864629b363157de893f8802837a00a19630e06",
-      "source_bib_paper_count": 42,
+      "source_bib_sha256": "ba45ae66f37403782462030d3cc4844026d5875ed83365d6f02e0fb113874515",
+      "source_bib_paper_count": 41,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

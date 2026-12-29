@@ -2,21 +2,17 @@
   "schema_version": 2,
   "diagnosis_id": "trichotillomania",
   "run_id": "survey_trichotillom",
-  "updated_at": "2026-12-29T16:01:53.423354+00:00",
-  "manifest_sha256": "932bfa2bddf13e78c7027588159f08c13c4f860460252f8f79cefa69dc813604",
+  "updated_at": "2026-12-29T16:56:03.117484+00:00",
+  "manifest_sha256": "3346b0cb9ff8057e77559d37ea0a3bc08a82ea1a07f08542fd976596a8ad9219",
   "research_level": "preliminary",
   "paper_count": 280,
   "extracted_count": 0,
   "full_text_count": 20,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 82.1,
-  "weird_pct": 80.4,
+  "weird_pct": 80.2,
   "research_depth_score": 74.1,
   "research_depth_tier": "Substantial",
   "audit_score": null,
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "8a4afc1cb36ea21605f04e487fb751444fd6af0669b15ab945c631cb9b6e9ff3",
+      "sha256": "e68415573637a9d71e8f7a0448d55baaba0e580978a826fd3a2f72cf5941d7f8",
       "word_count": 11877,
-      "generated_at": "2026-12-29T16:01:53.421094+00:00",
+      "generated_at": "2026-12-29T16:56:03.110583+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "8a4afc1cb36ea21605f04e487fb751444fd6af0669b15ab945c631cb9b6e9ff3",
+      "source_bib_sha256": "e68415573637a9d71e8f7a0448d55baaba0e580978a826fd3a2f72cf5941d7f8",
       "source_bib_paper_count": 280,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "6dbb38d637ad60fa4042d62722753299020b6baa06e7cfe130175905f541e35e",
-      "word_count": 219,
+      "sha256": "96c1ab421ec606f8fad4d547b323f64183f06fd9fa664a099349dd9407f83e0b",
+      "word_count": 208,
       "generated_at": "2026-12-29T14:34:24.885872+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "8a4afc1cb36ea21605f04e487fb751444fd6af0669b15ab945c631cb9b6e9ff3",
+      "source_bib_sha256": "e68415573637a9d71e8f7a0448d55baaba0e580978a826fd3a2f72cf5941d7f8",
       "source_bib_paper_count": 280,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

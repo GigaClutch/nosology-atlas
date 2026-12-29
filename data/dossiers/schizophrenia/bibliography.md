@@ -5,7 +5,7 @@ name: "Schizophrenia"
 paper_count: 305
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "b0f280ebfccdc87aa0f55ce1f30b6cd12a3cafd2a23c0f3730dae7103aee9500"
+generated_from_sha256: "e93c58692f191237cbb12ff0a50a9de992c125588c4cd07c7f958cc46ad422bb"
 ---
 
 # Schizophrenia — Verified Bibliography & Source Catalog
@@ -437,22 +437,6 @@ Total verified works: **305** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (38) {#philosophy_of_psychiatry}
 
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
-- *controversy fault lines:* Philosophical analysis highlights deep controversy over whether labels like 'schizophrenia' denote genuine medical illnesses, disorders, or non-pathological mental differences.
-- *validity state of research:* Critics such as Dominic Murphy argue that psychiatric classifications remain overly tethered to folk psychology rather than discovering the hidden causal structure of scientifically tractable disorders.
-> “Because some would question whether these mental differences are forms of illness or disorder at all, the more neutral but rarely used, “mental difference” perhaps better accommodates each side of this controversy” *(verified verbatim)*
-> “Dominic Murphy (2006) argues that folk psychology is inadequate to the scientific taxonomical task of discovering the “hidden causal structure” of mental disorders” *(verified verbatim)*
-
-### `P-23B6EC4126` Delusion (Stanford Encyclopedia of Philosophy)
-*Bortolotti, Lisa* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/delusion/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 65% Psy / 20% Soc
-- *interdisciplinary interfaces:* Philosophy of mind and cognitive neuropsychology debate whether delusions are true beliefs, in-between dispositional states, or affective/experiential/social phenomena, and whether anomalous perception precedes belief.
-- *lived experience epistemic:* Passivity delusions and thought insertion raise fundamental questions about agency, personal boundaries, rationality, and autobiographical self-knowledge.
-> “Another debated issue is whether delusions should be characterized as beliefs at all, given that they share features with acts of imagination (Currie 2000), desires (Egan 2009), acceptances (Frankish 2009), and perceptual states” *(verified verbatim)*
-> “More recently, the doxastic nature of delusions has been further discussed and called into question by authors emphasising the experiential, affective and social nature of delusions” *(verified verbatim)*
-
 ### `P-543B33F313` Phenomenology in nursing studies: New perspectives
 *Dan Zahavi, Kristian M M Martiny* (2019). **International journal of nursing studies**. Abstract · 51 citations · DOI: `10.1016/j.ijnurstu.2019.01.014` — [Source](https://doi.org/10.1016/j.ijnurstu.2019.01.014)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 60% Psy / 30% Soc
@@ -466,6 +450,22 @@ Total verified works: **305** · Extracted: **44** · Open-access full texts: **
 - *interdisciplinary interfaces:* Phenomenological psychopathology distinguishes classic OCD intrusions (intact resistance and insight) from schizophrenia-spectrum anomalies rooted in disturbances of basic structures of experience.
 > “By contrast, the notions of obsession and compulsion are broader and conceptually vague in current diagnostic systems and research instruments.” *(verified verbatim)*
 > “Furthermore, we examine a link between obsessive-compulsive phenomena and disturbances of basic structures of experience in schizophrenia-spectrum disorders addressed in contemporary psychopathological research.” *(verified verbatim)*
+
+### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
+- *controversy fault lines:* Philosophical analysis highlights deep controversy over whether labels like 'schizophrenia' denote genuine medical illnesses, disorders, or non-pathological mental differences.
+- *validity state of research:* Critics such as Dominic Murphy argue that psychiatric classifications remain overly tethered to folk psychology rather than discovering the hidden causal structure of scientifically tractable disorders.
+> “Because some would question whether these mental differences are forms of illness or disorder at all, the more neutral but rarely used, “mental difference” perhaps better accommodates each side of this controversy” *(verified verbatim)*
+> “Dominic Murphy (2006) argues that folk psychology is inadequate to the scientific taxonomical task of discovering the “hidden causal structure” of mental disorders” *(verified verbatim)*
+
+### `P-23B6EC4126` Delusion (Stanford Encyclopedia of Philosophy)
+*Bortolotti, Lisa* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/delusion/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 65% Psy / 20% Soc
+- *interdisciplinary interfaces:* Philosophy of mind and cognitive neuropsychology debate whether delusions are true beliefs, in-between dispositional states, or affective/experiential/social phenomena, and whether anomalous perception precedes belief.
+- *lived experience epistemic:* Passivity delusions and thought insertion raise fundamental questions about agency, personal boundaries, rationality, and autobiographical self-knowledge.
+> “Another debated issue is whether delusions should be characterized as beliefs at all, given that they share features with acts of imagination (Currie 2000), desires (Egan 2009), acceptances (Frankish 2009), and perceptual states” *(verified verbatim)*
+> “More recently, the doxastic nature of delusions has been further discussed and called into question by authors emphasising the experiential, affective and social nature of delusions” *(verified verbatim)*
 
 ### Additional Surveyed Works (34)
 

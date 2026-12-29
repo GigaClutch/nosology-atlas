@@ -5,7 +5,7 @@ name: "Schizoaffective Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 12
-generated_from_sha256: "8b1fdb66b15ec099c82e2030be12993798c1d076b449c4ad9c4127fe9f8f1bc7"
+generated_from_sha256: "3deeedbe54d909a61785b5cf6dee6c7cafcacf1a1fbf4b5f97a4931c338a3966"
 ---
 
 # Schizoaffective Disorder — Verified Bibliography & Source Catalog
@@ -59,14 +59,14 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **12
 
 - **`P-E09AA3D3C2`** Jeffrey Alan Lieberman, T. Scott Stroup, Joseph P. McEvoy et al. (2005). *Effectiveness of Antipsychotic Drugs in Patients with Chronic Schizophrenia*. New England Journal of Medicine · 6358 cites · `10.1056/nejmoa051688` ([Source](https://doi.org/10.1056/nejmoa051688))
 - **`P-495DF8CCE6`** Roman Kotov, Katherine Grace Jonas, William T. Carpenter et al. (2020). *Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): I. Psychosis superspectrum*. World Psychiatry · 350 cites · `10.1002/wps.20730` ([Source](https://doi.org/10.1002/wps.20730))
-- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/delusion/))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 - **`P-DDD85DE291`** Verinder Sharma, Dwight S. Mazmanian, Laura Palagini et al. (2022). *Postpartum psychosis: Revisiting the phenomenology, nosology, and treatment*. Journal of Affective Disorders Reports · 37 cites · `10.1016/j.jadr.2022.100378` ([Source](https://doi.org/10.1016/j.jadr.2022.100378))
 - **`P-89344A3C03`** Paul Doyen (2021). *The Overdiagnosis of Bipolar Disorder Within Marginalized Communities: A Call to Action*. Columbia Social Work Review · 27 cites · `10.52214/cswr.v19i1.7388` ([Source](https://doi.org/10.52214/cswr.v19i1.7388))
 - **`P-695F8B8208`** Faith M Hanlon, Ronald A Yeo, Nicholas A Shaff et al. (2019). *A symptom-based continuum of psychosis explains cognitive and real-world functional deficits better than traditional diagnoses*. Schizophrenia research · 19 cites · `10.1016/j.schres.2019.01.024` ([Source](https://doi.org/10.1016/j.schres.2019.01.024))
 - **`P-02633C8A21`** Feten Fekih‐Romdhane, Romy Hajje, Chadia Haddad et al. (2023). *Exploring negative symptoms heterogeneity in patients diagnosed with schizophrenia and schizoaffective disorder using cluster analysis*. BMC Psychiatry · 7 cites · `10.1186/s12888-023-05101-3` ([Source](https://doi.org/10.1186/s12888-023-05101-3))
 - **`P-3F6ABD37A1`** E V Snedkov, A. E. Veraksa, P. Y. Muchnik (2022). *Schizoaffective disorder: the past and the future of hybrid construction*. V M BEKHTEREV REVIEW OF PSYCHIATRY AND MEDICAL PSYCHOLOGY · 2 cites · `10.31363/2313-7053-2022-56-2-8-20` ([Source](https://doi.org/10.31363/2313-7053-2022-56-2-8-20))
 - **`P-AAA607FB98`** V. A. Sedelkova, Yu G Tikhonova, Marina Arkadievna Kinkulkina et al. (2024). *Differential diagnosis and nosology issues of disorders with affective and psychotic symptoms: a clinical case report*. Vestnik nevrologii psihiatrii i nejrohirurgii (Bulletin of Neurology Psychiatry and Neurosurgery) · 0 cites · `10.33920/med-01-2406-09` ([Source](https://doi.org/10.33920/med-01-2406-09))
+- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/delusion/))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

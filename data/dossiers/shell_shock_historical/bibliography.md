@@ -2,15 +2,15 @@
 doc_type: "bibliography"
 diagnosis_id: "shell_shock_historical"
 name: "Shell Shock / War Neurosis (Historical)"
-paper_count: 42
+paper_count: 41
 extracted_count: 0
-full_text_count: 12
-generated_from_sha256: "12f96c259649a618bb9656938f8d2ff7f157b94cd1c3655a11ba8d581db14903"
+full_text_count: 11
+generated_from_sha256: "4639da11a9dbcc2b873c2f273e2f0f3ccc774e0788cff1c54436747bb452b599"
 ---
 
 # Shell Shock / War Neurosis (Historical) — Verified Bibliography & Source Catalog
 
-Total verified works: **42** · Extracted: **0** · Open-access full texts: **12**
+Total verified works: **41** · Extracted: **0** · Open-access full texts: **11**
 
 ## Psychiatry & Clinical Medicine (8) {#psychiatry}
 
@@ -58,10 +58,9 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **12
 - **`P-F92838FBDE`** Laura McKenzie (2021). *"Through blackening pools of blood": Trauma and Translation in Robert Graves's The Anger of Achilles*. The Journal of medical humanities · 0 cites · `10.1007/s10912-020-09620-y` ([Source](https://doi.org/10.1007/s10912-020-09620-y))
 - **`P-5D601B7543`** Matthew Rubery (2015). *From Shell Shock to Shellac: The Great War, Blindness, and Britain's Talking Book Library*. 20 century British history · 0 cites · `10.1093/tcbh/hwu017` ([Source](https://doi.org/10.1093/tcbh/hwu017))
 
-## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (1) {#philosophy_of_psychiatry}
 
-- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/memory/))
-- **`P-328EB3EB9A`** SEP Editorial Authors (n.d.). *Document Retired (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-illness/))
+- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/memory/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

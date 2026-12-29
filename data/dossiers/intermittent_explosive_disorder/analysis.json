@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 213,
       "full_text_pct": 8.5,
-      "total_citations": 10037,
-      "median_citations": 27.0,
+      "total_citations": 9537,
+      "median_citations": 26.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1983,
@@ -285,11 +285,7 @@
       "resolved_reference_edges": 196,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -305,12 +301,12 @@
       "genetics_gwas": 1
     },
     "weird_analysis": {
-      "weird_pct": 89.9,
-      "non_weird_pct": 10.1,
-      "unknown_geo_count": 26,
-      "known_geo_count": 208,
+      "weird_pct": 89.8,
+      "non_weird_pct": 10.2,
+      "unknown_geo_count": 28,
+      "known_geo_count": 206,
       "by_region": {
-        "North America": 137,
+        "North America": 135,
         "Western & Northern Europe": 38,
         "Oceania": 7,
         "Latin America": 6,
@@ -323,7 +319,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 131
+          "count": 129
         },
         {
           "country": "GB",
@@ -364,8 +360,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 68.8,
       "tier": "Moderate",

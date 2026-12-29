@@ -5,7 +5,7 @@ name: "Avoidant Personality Disorder"
 paper_count: 241
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "dcce5740c2c936c4c34abaf65578b5efefd45243d03cde43144c73684f08a4a5"
+generated_from_sha256: "8e237ce0600c46aaa7a8a59fbd26b850b296819064635dedf0fdbf7968aa467f"
 ---
 
 # Avoidant Personality Disorder — Verified Bibliography & Source Catalog
@@ -227,8 +227,6 @@ Total verified works: **241** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-A18DAF0441`** Bicchieri, Cristina (2011). *Social Norms (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/social-norms/))
 - **`P-BCB07767F6`** Iverach L, Menzies R, Jones M et al. (2011). *Further development and validation of the Unhelpful Thoughts and Beliefs About Stuttering (UTBAS) scales: relationship to anxiety and social phobia among adults who stutter*. International journal of language & communication disorders · 34 cites · `10.3109/13682822.2010.495369` ([Source](https://doi.org/10.3109/13682822.2010.495369))
 - **`P-AEAE5E9F98`** Chambless DL, Fydrich T, Rodebaugh TL (2008). *Generalized social phobia and avoidant personality disorder: meaningful distinction or useless duplication?*. Depression and anxiety · 30 cites · `10.1002/da.20266` ([Source](https://doi.org/10.1002/da.20266))
 - **`P-18CDE85464`** Brown C, Schulberg HC, Shear MK (1996). *Phenomenology and severity of major depression and comorbid lifetime anxiety disorders in primary medical care practice*. Anxiety · 24 cites · `10.1002/(sici)1522-7154(1996)2:5<210::aid-anxi2>3.0.co;2-q` ([Source](https://doi.org/10.1002/(sici)1522-7154(1996)2:5<210::aid-anxi2>3.0.co;2-q))
@@ -236,6 +234,8 @@ Total verified works: **241** · Extracted: **0** · Open-access full texts: **1
 - **`P-59A26D2287`** Pallanti S, Quercioli L, Pazzagli A (2000). *Social anxiety and premorbid personality disorders in paranoid schizophrenic patients treated with clozapine*. CNS spectrums · 15 cites · `10.1017/s1092852900021635` ([Source](https://doi.org/10.1017/s1092852900021635))
 - **`P-EAC2901B2A`** Rosenthal MZ, Kim K, Herr NR et al. (2011). *Speed and accuracy of facial expression classification in avoidant personality disorder: a preliminary study*. Personality disorders · 12 cites · `10.1037/a0023672` ([Source](https://doi.org/10.1037/a0023672))
 - **`P-A2B5E6F13F`** Havranek MM, Volkart F, Bolliger B et al. (2017). *The fear of being laughed at as additional diagnostic criterion in social anxiety disorder and avoidant personality disorder?*. PloS one · 10 cites · `10.1371/journal.pone.0188024` ([Source](https://doi.org/10.1371/journal.pone.0188024))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-A18DAF0441`** Bicchieri, Cristina (2011). *Social Norms (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/social-norms/))
 
 ## Epidemiology & Public Health (28) {#epidemiology_public_health}
 

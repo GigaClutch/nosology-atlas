@@ -2,23 +2,19 @@
   "schema_version": 2,
   "diagnosis_id": "orthorexia_nervosa",
   "run_id": "wave0_orthorexia_n",
-  "updated_at": "2026-12-29T16:01:57.983071+00:00",
-  "manifest_sha256": "20170a05e2926b726eb7a0f58de7da33a93ae88ff53ab677c28534cbf6c0e053",
+  "updated_at": "2026-12-29T16:56:06.253065+00:00",
+  "manifest_sha256": "413505ffeeea8788ffd2d9ad591f99668ba06e84f38877c5e7ac4ff2d5c8e77d",
   "research_level": "preliminary",
   "paper_count": 44,
   "extracted_count": 0,
   "full_text_count": 14,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 71.9,
-  "weird_pct": 77.5,
-  "research_depth_score": null,
-  "research_depth_tier": "",
+  "weird_pct": 76.3,
+  "research_depth_score": 60.4,
+  "research_depth_tier": "Moderate",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "6c85250c7de6fbab5e183f75498e7e480867d75b198c6eebf4b67b837b669de0",
+      "sha256": "f20bf32f9c7d0610cd03860fafaf66202bf7f4f1e64ac5f763eeba7292413b50",
       "word_count": 1973,
-      "generated_at": "2026-12-29T16:01:57.981716+00:00",
+      "generated_at": "2026-12-29T16:56:06.247772+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "6c85250c7de6fbab5e183f75498e7e480867d75b198c6eebf4b67b837b669de0",
+      "source_bib_sha256": "f20bf32f9c7d0610cd03860fafaf66202bf7f4f1e64ac5f763eeba7292413b50",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "afb98263f887d99e8694476b3c3c960ef51e70527a03db6b2c3c54140e9b466f",
-      "word_count": 185,
+      "sha256": "31f72a3ab190c616a17e1755524d3981e434ef66ee9d29c422a0be9d23907eeb",
+      "word_count": 184,
       "generated_at": "2026-12-29T08:52:11.025919+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "6c85250c7de6fbab5e183f75498e7e480867d75b198c6eebf4b67b837b669de0",
+      "source_bib_sha256": "f20bf32f9c7d0610cd03860fafaf66202bf7f4f1e64ac5f763eeba7292413b50",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

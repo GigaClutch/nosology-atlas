@@ -5,7 +5,7 @@ name: "Major Neurocognitive Disorder (Alzheimer's Disease)"
 paper_count: 308
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "d83969088898ac5e1d298d567a2def4d40753bf25422a4f7320ea628b8a4e5b5"
+generated_from_sha256: "dd80b8d1344e78befd3470965971e99a3cb7eea079d94be4aac604cddc4610a6"
 ---
 
 # Major Neurocognitive Disorder (Alzheimer's Disease) — Verified Bibliography & Source Catalog
@@ -441,14 +441,14 @@ Total verified works: **308** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (16) {#philosophy_of_psychiatry}
 
 ### `P-AC362D1B39` Memory (Stanford Encyclopedia of Philosophy)
-*Michaelian, Kourken* (2017). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/memory/)
+*Michaelian, Kourken* (2017). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/memory/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 55% Psy / 20% Soc
 - *interdisciplinary interfaces:* Philosophy of memory aligns with Squire's declarative (episodic/semantic) versus nondeclarative taxonomy while expanding beyond individualistic brain-bound models toward distributed, extended, and collective memory scaffolding.
 > “Episodic memory is, roughly, memory for the events of the personal past, and,” *(verified verbatim)*
 > “divides the overarching category of memory into declarative” *(verified verbatim)*
 
 ### `P-FD6D7E8316` Personal Identity (Stanford Encyclopedia of Philosophy)
-*Olson, Eric T.* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/identity-personal/)
+*Olson, Eric T.* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/identity-personal/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 60% Psy / 20% Soc
 - *interdisciplinary interfaces:* Philosophical analyses separate characterization identity, personhood (often tied to Lockean reason and self-reflection), and numerical persistence over time—framing ethical and conceptual debates over advance directives and selfhood during severe cognitive decline.
 > “There is no single problem of personal identity, but rather a wide” *(verified verbatim)*

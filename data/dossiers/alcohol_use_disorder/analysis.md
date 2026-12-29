@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 60.6
 research_depth_score: 99.9
 research_depth_tier: "Comprehensive"
-weird_pct: 94.1
-generated_from_sha256: "ff937a1bdcb6a7ff9230d88b65703c02db10276e0a6a6f3a8cf63146ca7fcee1"
+weird_pct: 94.0
+generated_from_sha256: "d66349d2346f7c96c1b3d357e716795b5ea011136969aec063ff192c7f74af23"
 computed_at: "2026-12-29T14:00:36.734280+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:00:36.734280+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 60.6 / 100 (1412 resolved links) |
 | BPS Framing Divergence | 48.6 / 100 |
-| WEIRD Institutional Share | 94.1% WEIRD / 5.9% Non-WEIRD |
+| WEIRD Institutional Share | 94.0% WEIRD / 6.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -74,14 +74,17 @@ computed_at: "2026-12-29T14:00:36.734280+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
-| Cannabis Use Disorder | `COMORBID_WITH` | OR 4.5 | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 1.8 | `literature_verified` |
-| Opioid Use Disorder | `COMORBID_WITH` | OR 4.2 | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 4.1 | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | OR 3.3 | `literature_verified` |
-| Borderline Personality Disorder | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
-| Specific Phobia | `COMORBID_WITH` | OR 1.3 | `literature_verified` |
-| Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
+| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 80% | `literature_verified` |
+| Opioid Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Cannabis Use Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Antisocial Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Antisocial Personality Disorder | `COMORBID_WITH` | OR 6.2 | `baseline_nosology` |
+| Bipolar I Disorder | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
+| Insomnia Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |
+| Stimulant Use Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
+| Gambling Disorder | `COMORBID_WITH` | OR 4.3 | `baseline_nosology` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 2.9 | `baseline_nosology` |
+| Social Anxiety Disorder | `COMORBID_WITH` | OR 2.8 | `baseline_nosology` |

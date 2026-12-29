@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "pyromania"
 name: "Pyromania"
 run_id: "wave0_pyromania"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 63.7
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 84.2
-generated_from_sha256: "0dafc4820c580b897bb5b8cbfa6482adbf84a7f2f79db17f7e4c304f7da58034"
+research_depth_score: 56.1
+research_depth_tier: "Moderate"
+weird_pct: 83.3
+generated_from_sha256: "f70eb2c38dbdb9c18f5947f66557dd2fb5f95bddc6bff0c853961d1151178d86"
 computed_at: "2026-12-28T21:31:29.698185+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:31:29.698185+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 56.1 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 63.7 / 100 (300 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
+| WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

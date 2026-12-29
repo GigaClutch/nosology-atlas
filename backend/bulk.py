@@ -19,11 +19,12 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
 
-from backend.agents.analysis import compute_bibliometric_analysis
+from backend.agents.analysis import build_verified_edges_from_updates, compute_bibliometric_analysis
 from backend.agents.audit import (
     RawEpistemicAudit,
     compute_base_scorecard,
@@ -38,9 +39,10 @@ from backend.agents.discovery import (
 from backend.agents.extraction import RawExtractionPayload, verify_verbatim_quote
 from backend.agents.nosology import seed_atlas_if_empty
 from backend.agents.synthesis import build_evidence_packet
-from backend.config import settings
+from backend.config import ROOT_DIR, settings
 from backend.db import AtlasDB
 from backend.models import (
+    BPSBreakdown,
     CoreHubReport,
     DisciplinePerspective,
     KeyTakeaway,
@@ -463,7 +465,23 @@ async def cmd_discover(
     }
 
 
-async def cmd_analyze(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
+def _bundle_source_texts(slug: str) -> dict[str, str]:
+    """Extract embedded SOURCE_TEXT blocks from a committed handoff bundle for fresh-clone quote checks (Finding #13)."""
+    bundle = ROOT_DIR / "handoff" / "outbox" / slug / "01_extraction_bundle.md"
+    if not bundle.exists():
+        return {}
+    pattern = r"- \*\*paper_id:\*\* `(P-[A-F0-9]+)`[\s\S]*?```text\n([\s\S]*?)\n```"
+    return dict(re.findall(pattern, bundle.read_text(encoding="utf-8")))
+
+
+async def cmd_analyze(
+    db: AtlasDB,
+    store: DossierStore,
+    slug: str,
+    *,
+    persist_edges: bool = True,
+    default_model_used: str = "",
+) -> dict[str, Any]:
     """Validate extraction JSONs, run hard programmatic verbatim quote verification, compute full Agent 5 analytics, and emit evidence_packet.md."""
     node = db.get_diagnosis(slug)
     if not node:
@@ -508,6 +526,7 @@ async def cmd_analyze(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, 
         )
 
     texts_dir = settings.cache_dir / "texts" / slug
+    bundle_texts = _bundle_source_texts(slug)
     extractions_by_id: dict[str, PaperExtraction] = {}
     quotes_total = 0
     quotes_verified = 0
@@ -519,9 +538,15 @@ async def cmd_analyze(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, 
         paper = paper_by_id[pid]
         payload = RawExtractionPayload.model_validate(item)
 
-        # Load exact source text for HARD programmatic verbatim quote verification
+        # Load exact source text for HARD programmatic verbatim quote verification:
+        # 1. Local full-text cache -> 2. Committed handoff bundle excerpt -> 3. Abstract/title
         txt_file = texts_dir / f"{pid}.txt"
-        source_text = txt_file.read_text(encoding="utf-8") if txt_file.exists() else (paper.abstract or paper.title)
+        if txt_file.exists():
+            source_text = txt_file.read_text(encoding="utf-8")
+        elif pid in bundle_texts:
+            source_text = bundle_texts[pid]
+        else:
+            source_text = paper.abstract or paper.title
 
         verified_excerpts: list[VerbatimExcerpt] = []
         for ex in payload.verbatim_excerpts[:3]:
@@ -539,6 +564,7 @@ async def cmd_analyze(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, 
         paper.primary_discipline = payload.primary_discipline
         paper.secondary_disciplines = payload.secondary_disciplines
 
+        item_model = str(item.get("model_used") or default_model_used or "antigravity-bulk-agent").strip()
         extractions_by_id[pid] = PaperExtraction(
             paper_id=pid,
             diagnosis_id=slug,
@@ -558,6 +584,7 @@ async def cmd_analyze(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, 
             fringe_or_heterodox_theories=payload.fringe_or_heterodox_theories[:4],
             comorbidity_mentions=payload.comorbidity_mentions[:6],
             verbatim_excerpts=verified_excerpts,
+            model_used=item_model,
         )
 
     extractions = list(extractions_by_id.values())
@@ -574,8 +601,12 @@ async def cmd_analyze(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, 
         db=db,
         openalex=oa,
         epmc=pm,
+        persist_edges=persist_edges,
     )
-    edges = db.list_edges_for_diagnosis(slug)
+    if persist_edges:
+        edges = db.list_edges_for_diagnosis(slug)
+    else:
+        edges = build_verified_edges_from_updates(slug, analysis.comorbidity_updates)
     store.write_bibliography(
         node=node, run_id=run_id, papers=papers, extractions=extractions, preliminary=False
     )
@@ -635,9 +666,9 @@ def _parse_hub_draft(slug: str, run_id: str, analysis: Any, draft_data: dict[str
         key_takeaways=ordered_takeaways,
         discipline_perspectives=perspectives,
         theory_comparisons=theories,
-        validity_index=analysis.validity_index,
-        controversy_index=analysis.controversy_index,
-        bps_overall=analysis.bps_overall,
+        validity_index=analysis.validity_index if analysis.validity_index is not None else 50.0,
+        controversy_index=analysis.controversy_index if analysis.controversy_index is not None else 50.0,
+        bps_overall=analysis.bps_overall or BPSBreakdown(bio=0.34, psycho=0.33, social=0.33),
         interdisciplinary_cohesion=analysis.citation_matrix.cross_discipline_index,
         model_used=str(draft_data.get("model_used") or "antigravity-bulk-agent"),
         prompt_version="hub-bulk-v2",
@@ -765,7 +796,17 @@ def cmd_commit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
     if not mech.all_modules_present:
         raise ValueError(f"HARD GATE FAILED: missing takeaways in {slug}: {mech.missing_modules}")
 
-    raw_ep = RawEpistemicAudit.model_validate(json.loads(audit_path.read_text(encoding="utf-8")))
+    raw_audit_json = json.loads(audit_path.read_text(encoding="utf-8"))
+    raw_ep = RawEpistemicAudit.model_validate(raw_audit_json)
+    if len(raw_ep.claim_spot_checks) < 6:
+        raise ValueError(
+            f"HARD GATE FAILED: audit for '{slug}' has only {len(raw_ep.claim_spot_checks)} claim spot-checks (minimum 6 required)."
+        )
+    unsupported_checks = [sc for sc in raw_ep.claim_spot_checks if sc.verdict == "unsupported"]
+    if unsupported_checks:
+        raise ValueError(
+            f"HARD GATE FAILED: audit for '{slug}' flagged {len(unsupported_checks)} unsupported claim(s); repair before commit."
+        )
     scorecard, _ = compute_base_scorecard(
         diagnosis_id=slug,
         run_id=analysis.run_id,
@@ -774,6 +815,10 @@ def cmd_commit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
         papers=papers,
         auto_repaired=hub.revision_count > 0,
     )
+    scorecard.models_used = {
+        "synthesis": hub.model_used or "antigravity-bulk-agent",
+        "audit": str(raw_audit_json.get("model_used") or "independent-auditor"),
+    }
 
     _, main_sha = store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=True)
     manifest = store.write_audit(diagnosis_id=slug, scope="base", scorecard=scorecard)
@@ -979,7 +1024,16 @@ async def cmd_repair_citations(db: AtlasDB, store: DossierStore) -> dict[str, An
         papers = [PaperRecord.model_validate(p) for p in raw.get("papers", [])]
         exts = [PaperExtraction.model_validate(e) for e in raw.get("extractions", [])]
         run_id = str(raw.get("run_id") or f"repair_{slug[:12]}")
-        prelim = bool(raw.get("preliminary", False))
+        prev_mf = store.read_manifest(slug)
+        prev_bib = prev_mf.documents.get("bibliography") if prev_mf else None
+        has_hub = bool(
+            prev_mf and prev_mf.documents.get("main") and prev_mf.documents["main"].status in ("ready", "stale")
+        )
+        prelim = (
+            True
+            if (len(exts) == 0 and not has_hub)
+            else (prev_bib.status == "preliminary" if prev_bib else False)
+        )
         loaded[slug] = (papers, exts, run_id, prelim)
         fixed_here = 0
         for p in papers:
@@ -1149,15 +1203,21 @@ def cmd_audit_relevance(db: AtlasDB, store: DossierStore, *, sync_freshness: boo
         papers = [PaperRecord.model_validate(p) for p in raw.get("papers", [])]
         exts = [PaperExtraction.model_validate(e) for e in raw.get("extractions", [])]
         run_id = str(raw.get("run_id") or f"rel_{slug[:12]}")
-        prelim = bool(raw.get("preliminary", False))
-
-        counts = score_corpus_relevance(papers, node)
-        for k, v in counts.items():
-            totals[k] = totals.get(k, 0) + v
 
         # Snapshot pre-write main/tier metadata so we preserve truthful staleness accurately
         prev_manifest = store.read_manifest(slug)
         prev_docs = prev_manifest.documents if prev_manifest else {}
+        prev_bib = prev_docs.get("bibliography")
+        has_hub = bool(prev_docs.get("main") and prev_docs["main"].status in ("ready", "stale"))
+        prelim = (
+            True
+            if (len(exts) == 0 and not has_hub)
+            else (prev_bib.status == "preliminary" if prev_bib else False)
+        )
+
+        counts = score_corpus_relevance(papers, node)
+        for k, v in counts.items():
+            totals[k] = totals.get(k, 0) + v
 
         # Write scored bibliography without blindly overwriting historical provenance
         manifest = store.write_bibliography(
@@ -1243,6 +1303,245 @@ def cmd_audit_relevance(db: AtlasDB, store: DossierStore, *, sync_freshness: boo
     }
 
 
+def cmd_repair_audit_data(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
+    """Deterministic $0 repair across all 100 dossiers for Audit Findings #7, #8, #9, and preliminary status hygiene."""
+    import statistics as _stats
+    from collections import defaultdict as _defaultdict
+    from backend.agents.analysis import (
+        _avg_bps,
+        _era_label,
+        compute_comorbidity_edges,
+        compute_extraction_scores,
+        compute_research_depth,
+        compute_weird_analysis,
+    )
+    from backend.models import BPSBreakdown, ComorbidityEdge, Discipline
+
+    all_nodes = db.list_diagnoses()
+    nodes_by_id = {d.id: d for d in all_nodes}
+    diag_names = {d.id: d.name for d in all_nodes}
+    disc_order = [d.value for d in Discipline]
+
+    retired_sep_removed = 0
+    retired_exts_removed = 0
+    sep_entries_cleaned = 0
+    unextracted_scores_cleared = 0
+    prelim_bibs_reset = 0
+    dossiers_touched = 0
+    all_valid_edge_ids: set[str] = set()
+    all_valid_edges: list[ComorbidityEdge] = []
+
+    for slug, node in nodes_by_id.items():
+        bib = store.read_bibliography(slug)
+        if not bib:
+            continue
+        papers, exts, _ = bib
+        prev_manifest = store.read_manifest(slug)
+        prev_docs = prev_manifest.documents if prev_manifest else {}
+        has_hub = bool(prev_docs.get("main") and prev_docs["main"].status in ("ready", "stale"))
+        bib_raw = json.loads((store.diag_dir(slug) / "bibliography.json").read_text(encoding="utf-8"))
+        run_id = str(bib_raw.get("run_id") or (prev_manifest.run_id if prev_manifest else f"repair_{slug[:12]}"))
+
+        # 1. Finding #9: remove retired SEP error page (P-328EB3EB9A / "Document Retired") and clear invented SEP citations/geo
+        clean_papers: list[PaperRecord] = []
+        removed_ids: set[str] = set()
+        bib_changed = False
+        for p in papers:
+            is_sep = (
+                p.venue == "Stanford Encyclopedia of Philosophy"
+                or "plato.stanford.edu/entries/" in (p.url or "")
+            )
+            low_check = f"{p.title} {p.abstract[:500]}".lower()
+            if p.id == "P-328EB3EB9A" or (
+                is_sep and ("document retired" in low_check or "document not found" in low_check)
+            ):
+                removed_ids.add(p.id)
+                retired_sep_removed += 1
+                bib_changed = True
+                continue
+            if is_sep and (p.citation_count != 0 or p.author_countries):
+                p = p.model_copy(update={"citation_count": 0, "author_countries": []})
+                sep_entries_cleaned += 1
+                bib_changed = True
+            clean_papers.append(p)
+
+        clean_exts: list[PaperExtraction] = []
+        for e in exts:
+            if e.paper_id in removed_ids:
+                retired_exts_removed += 1
+                bib_changed = True
+                continue
+            clean_exts.append(e)
+
+        # Determine truthful preliminary status for bibliography & analysis
+        is_prelim = len(clean_exts) == 0 and not has_hub
+        prev_bib_status = prev_docs.get("bibliography").status if prev_docs.get("bibliography") else ""
+        if is_prelim and prev_bib_status != "preliminary":
+            prelim_bibs_reset += 1
+            bib_changed = True
+
+        # Re-read analysis & recompute affected fields cleanly
+        an_res = store.read_analysis(slug)
+        an_changed = False
+        recomputed_edges: list[ComorbidityEdge] = []
+        if an_res:
+            analysis, old_verified_edges, _, old_an_prelim = an_res
+
+            cites = [p.citation_count for p in clean_papers]
+            full_text_count = sum(1 for p in clean_papers if p.text_depth == "full_text")
+            abstract_only_count = sum(1 for p in clean_papers if p.text_depth == "abstract_only")
+            disc_counts = {d: 0 for d in disc_order}
+            for p in clean_papers:
+                disc_counts[p.primary_discipline] = disc_counts.get(p.primary_discipline, 0) + 1
+
+            new_weird = compute_weird_analysis(clean_papers)
+
+            new_corpus_stats = dict(analysis.corpus_stats)
+            new_corpus_stats["total_papers"] = len(clean_papers)
+            new_corpus_stats["extracted_papers"] = len(clean_exts)
+            new_corpus_stats["full_text_count"] = full_text_count
+            new_corpus_stats["abstract_only_count"] = abstract_only_count
+            new_corpus_stats["full_text_pct"] = (
+                round((full_text_count / len(clean_papers)) * 100, 1) if clean_papers else 0.0
+            )
+            new_corpus_stats["total_citations"] = int(sum(cites))
+            new_corpus_stats["median_citations"] = round(float(_stats.median(cites)), 1) if cites else 0.0
+
+            # Finding #7 + #9: recompute validity/controversy/BPS cleanly (None when unextracted!)
+            new_val, new_cont = compute_extraction_scores(node, clean_exts)
+            if len(clean_exts) == 0:
+                if (
+                    analysis.validity_index is not None
+                    or analysis.controversy_index is not None
+                    or analysis.bps_overall is not None
+                ):
+                    unextracted_scores_cleared += 1
+                    an_changed = True
+                new_bps: BPSBreakdown | None = None
+                new_bps_disc: dict[str, BPSBreakdown] = {}
+                new_bps_era: dict[str, BPSBreakdown] = {}
+                new_corpus_stats["bps_framing_divergence"] = 0.0
+            elif len(clean_exts) != len(exts):
+                paper_by_id = {p.id: p for p in clean_papers}
+                new_bps = _avg_bps(clean_exts)
+                by_d: dict[str, list[PaperExtraction]] = _defaultdict(list)
+                by_e: dict[str, list[PaperExtraction]] = _defaultdict(list)
+                for ex in clean_exts:
+                    by_d[ex.primary_discipline].append(ex)
+                    pp = paper_by_id.get(ex.paper_id)
+                    by_e[_era_label(pp.year if pp else None)].append(ex)
+                new_bps_disc = {d: b for d, items in by_d.items() if (b := _avg_bps(items)) is not None}
+                new_bps_era = {
+                    era: b
+                    for era in ("Pre-2000", "2000–2014", "2015–Present")
+                    if by_e.get(era) and (b := _avg_bps(by_e[era])) is not None
+                }
+                if len(new_bps_disc) >= 2:
+                    b_sd = _stats.pstdev([v.bio for v in new_bps_disc.values()])
+                    p_sd = _stats.pstdev([v.psycho for v in new_bps_disc.values()])
+                    s_sd = _stats.pstdev([v.social for v in new_bps_disc.values()])
+                    new_corpus_stats["bps_framing_divergence"] = round(min(100.0, ((b_sd + p_sd + s_sd) / 3.0) * 300.0), 1)
+                else:
+                    new_corpus_stats["bps_framing_divergence"] = 0.0
+            else:
+                new_bps = analysis.bps_overall
+                new_bps_disc = analysis.bps_by_discipline
+                new_bps_era = analysis.bps_by_era
+
+            # Finding #8: rebuild strict literature-verified comorbidities from clean_exts
+            recomputed_edges, new_comorb_updates = compute_comorbidity_edges(slug, clean_exts, all_nodes)
+            for edge in recomputed_edges:
+                all_valid_edge_ids.add(edge.id)
+                all_valid_edges.append(edge)
+
+            is_audited = bool(
+                prev_manifest and prev_manifest.research_level in ("core_hub", "complete_with_tiers")
+            )
+            new_rd = compute_research_depth(
+                papers_scanned=len(clean_papers),
+                papers_deep_extracted=len(clean_exts),
+                full_text_count=full_text_count,
+                discipline_counts=disc_counts,
+                resolved_reference_edges=analysis.citation_matrix.resolved_reference_edges,
+                has_global_timeline=len(analysis.publication_timeline) >= 4,
+                is_audited=is_audited,
+            )
+
+            updated_analysis = analysis.model_copy(
+                update={
+                    "corpus_stats": new_corpus_stats,
+                    "discipline_counts": disc_counts,
+                    "weird_analysis": new_weird,
+                    "validity_index": new_val,
+                    "controversy_index": new_cont,
+                    "bps_overall": new_bps,
+                    "bps_by_discipline": new_bps_disc,
+                    "bps_by_era": new_bps_era,
+                    "research_depth": new_rd,
+                    "comorbidity_updates": new_comorb_updates,
+                }
+            )
+            if (
+                updated_analysis.model_dump() != analysis.model_dump()
+                or [e.id for e in recomputed_edges] != [e.id for e in old_verified_edges]
+                or old_an_prelim != is_prelim
+            ):
+                an_changed = True
+
+        if not bib_changed and not an_changed:
+            continue
+
+        dossiers_touched += 1
+        manifest = store.write_bibliography(
+            node=node,
+            run_id=run_id,
+            papers=clean_papers,
+            extractions=clean_exts,
+            preliminary=is_prelim,
+            mark_downstream_stale=False,
+        )
+        if an_res:
+            curated_edges = [
+                e for e in db.list_edges_for_diagnosis(slug) if e.evidence_source != "literature_verified"
+            ]
+            manifest = store.write_analysis(
+                node=node,
+                analysis=updated_analysis,
+                edges=recomputed_edges + curated_edges,
+                diag_names=diag_names,
+                preliminary=is_prelim,
+                mark_main_stale=False,
+            )
+        if prev_manifest:
+            for dt in ("main", "novice", "intermediate", "expert", "audit"):
+                old_e = prev_docs.get(dt)
+                cur_e = manifest.documents.get(dt)
+                if old_e and cur_e and old_e.status == "stale":
+                    cur_e.status = "stale"
+                    cur_e.stale_reason = old_e.stale_reason
+                    cur_e.source_bib_paper_count = old_e.source_bib_paper_count
+            store._save_manifest(manifest)
+
+    # Replace literature_verified edges in SQLite cleanly with strictly matched set
+    if all_valid_edges:
+        db.upsert_edges_bulk(all_valid_edges)
+    pruned_edges = db.delete_literature_edges_not_in(all_valid_edge_ids)
+    db.recompute_graph_metrics()
+    synced = db.sync_dossiers_from_disk(store)
+
+    return {
+        "dossiers_touched": dossiers_touched,
+        "retired_sep_removed": retired_sep_removed,
+        "retired_exts_removed": retired_exts_removed,
+        "sep_entries_cleaned": sep_entries_cleaned,
+        "unextracted_scores_cleared": unextracted_scores_cleared,
+        "prelim_bibs_reset": prelim_bibs_reset,
+        "strict_verified_edges": len(all_valid_edge_ids),
+        "obsolete_verified_edges_pruned": pruned_edges,
+        "synced_to_db": synced,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="nosology-bulk", description="Zero-API-credit bulk dossier CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -1255,6 +1554,10 @@ def main() -> None:
     sub.add_parser(
         "audit-relevance",
         help="Run Agent 2.5 primary relevance triage across all 100 dossiers ($0) and sync truthful page freshness provenance",
+    )
+    sub.add_parser(
+        "repair-audit-data",
+        help="Deterministic $0 data repair across all 100 dossiers (SEP cleanup, strict comorbidities, blank unextracted scores, preliminary statuses)",
     )
 
     disc = sub.add_parser("discover", help="Run $0 discovery + preliminary analysis + extraction chunks")
@@ -1293,6 +1596,10 @@ def main() -> None:
 
     if args.cmd == "audit-relevance":
         print(json.dumps(cmd_audit_relevance(db, store), indent=2))
+        return
+
+    if args.cmd == "repair-audit-data":
+        print(json.dumps(cmd_repair_audit_data(db, store), indent=2))
         return
 
     if args.cmd == "discover":

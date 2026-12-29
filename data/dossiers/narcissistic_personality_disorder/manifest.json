@@ -2,21 +2,17 @@
   "schema_version": 2,
   "diagnosis_id": "narcissistic_personality_disorder",
   "run_id": "survey_narcissistic",
-  "updated_at": "2026-12-29T16:01:52.825382+00:00",
-  "manifest_sha256": "57144335d29ddf0560a5401ed145220294baee34ad496d980ab443cf32815e26",
+  "updated_at": "2026-12-29T16:56:02.728674+00:00",
+  "manifest_sha256": "c56c87060ff5aaadae3615f7579e994e43f80cc012bab2df0834d84b557bf19e",
   "research_level": "preliminary",
   "paper_count": 249,
   "extracted_count": 0,
   "full_text_count": 20,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 83.6,
-  "weird_pct": 91.1,
+  "weird_pct": 91.0,
   "research_depth_score": 72.3,
   "research_depth_tier": "Substantial",
   "audit_score": null,
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "473dd14abbb1689765198a352b23efc110e15f83b8ea5ebe2d899d51b65af894",
+      "sha256": "c341652a0eff1f486d0692fca3a13e2f70ee0d988306956278856cdb346babd5",
       "word_count": 10411,
-      "generated_at": "2026-12-29T16:01:52.823096+00:00",
+      "generated_at": "2026-12-29T16:56:02.722389+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "473dd14abbb1689765198a352b23efc110e15f83b8ea5ebe2d899d51b65af894",
+      "source_bib_sha256": "c341652a0eff1f486d0692fca3a13e2f70ee0d988306956278856cdb346babd5",
       "source_bib_paper_count": 249,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "072b5309b43b14b6eda1733896c5380cfd3aa8108b1065fe0669c96b11e9ec8d",
-      "word_count": 204,
+      "sha256": "70179e4050293eca1d5c5160350ec2ee15c865e47a2d970e67aece8fc4b87362",
+      "word_count": 199,
       "generated_at": "2026-12-29T14:31:57.794019+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "473dd14abbb1689765198a352b23efc110e15f83b8ea5ebe2d899d51b65af894",
+      "source_bib_sha256": "c341652a0eff1f486d0692fca3a13e2f70ee0d988306956278856cdb346babd5",
       "source_bib_paper_count": 249,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

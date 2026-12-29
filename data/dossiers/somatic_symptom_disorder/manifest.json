@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "somatic_symptom_disorder",
   "run_id": "wave0_somatic_symp",
-  "updated_at": "2026-12-29T16:01:47.356090+00:00",
-  "manifest_sha256": "aacd3a4c55d1ea58409197e898fcfc52ee76ac5ec6e620ff8deb5d7fd142c668",
+  "updated_at": "2026-12-29T16:55:59.135752+00:00",
+  "manifest_sha256": "6237843a0e2d2d1d160bfb69ee2ac542eece837648addeacfec95fc29621974c",
   "research_level": "core_hub",
   "paper_count": 292,
   "extracted_count": 44,
@@ -16,7 +16,7 @@
     "social": 0.225
   },
   "interdisciplinary_cohesion": 67.0,
-  "weird_pct": 84.2,
+  "weird_pct": 84.1,
   "research_depth_score": 99.9,
   "research_depth_tier": "Comprehensive",
   "audit_score": 91.6,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 292 works); 19 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "11ae8b1e2579342f2eaf6768a76686f271f10d8af852a3a4b27c21eac899980f",
+      "sha256": "99441956b6185f5807b062201f9e247f5be0d39da4ebbfbcf49d1bdaea7f44a7",
       "word_count": 18086,
-      "generated_at": "2026-12-29T16:01:47.353322+00:00",
+      "generated_at": "2026-12-29T16:55:59.126169+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "11ae8b1e2579342f2eaf6768a76686f271f10d8af852a3a4b27c21eac899980f",
+      "source_bib_sha256": "99441956b6185f5807b062201f9e247f5be0d39da4ebbfbcf49d1bdaea7f44a7",
       "source_bib_paper_count": 292,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "870b91b687bbd80a937445bb26579faa44595c49ba985fa69b88bdff0ac125a2",
-      "word_count": 275,
+      "sha256": "ed52076b59b4af97275a4751656a3b64255fc519a863d31bef53b7c00925ff95",
+      "word_count": 285,
       "generated_at": "2026-12-29T14:02:38.379700+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "11ae8b1e2579342f2eaf6768a76686f271f10d8af852a3a4b27c21eac899980f",
+      "source_bib_sha256": "99441956b6185f5807b062201f9e247f5be0d39da4ebbfbcf49d1bdaea7f44a7",
       "source_bib_paper_count": 292,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 292 works); 19 off-topic core source(s) flagged by relevance triage"
     }
   }

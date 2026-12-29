@@ -11,12 +11,13 @@
       "full_text_count": 14,
       "abstract_only_count": 27,
       "full_text_pct": 31.8,
-      "total_citations": 38582,
-      "median_citations": 50.5,
+      "total_citations": 38082,
+      "median_citations": 43.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 2001,
-      "year_max": 2026
+      "year_max": 2026,
+      "bps_framing_divergence": 0.0
     },
     "publication_timeline": [
       {
@@ -284,11 +285,7 @@
       "resolved_reference_edges": 366,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -302,13 +299,13 @@
       "qualitative": 3
     },
     "weird_analysis": {
-      "weird_pct": 88.4,
-      "non_weird_pct": 11.6,
-      "unknown_geo_count": 1,
-      "known_geo_count": 43,
+      "weird_pct": 87.8,
+      "non_weird_pct": 12.2,
+      "unknown_geo_count": 3,
+      "known_geo_count": 41,
       "by_region": {
-        "North America": 15,
         "Western & Northern Europe": 13,
+        "North America": 13,
         "Southern & Eastern Europe": 5,
         "Oceania": 4,
         "Latin America": 2,
@@ -319,7 +316,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 14
+          "count": 12
         },
         {
           "country": "GB",
@@ -360,28 +357,28 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
-    "research_depth": null,
+    "validity_index": null,
+    "controversy_index": null,
+    "research_depth": {
+      "score": 57.6,
+      "tier": "Moderate",
+      "corpus_scale_pts": 20.0,
+      "deep_extraction_pts": 0.0,
+      "full_text_pts": 14.0,
+      "disciplinary_breadth_pts": 10.3,
+      "citation_graph_pts": 8.3,
+      "context_audit_pts": 5.0,
+      "papers_scanned": 44,
+      "papers_deep_extracted": 0,
+      "full_text_count": 14,
+      "disciplines_covered": 7,
+      "disciplines_well_covered": 3,
+      "resolved_reference_edges": 366,
+      "has_global_timeline": true,
+      "is_audited": false
+    },
     "comorbidity_updates": [],
     "computed_at": "2026-12-28T21:31:26.325175+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "catatonia__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "catatonia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.0,
-      "co_occurrence_pct": 10.0,
-      "directionality": "bidirectional",
-      "description": "DSM-5 clarified catatonia's relationship as a specifier rather than exclusively a schizophrenia subtype",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-6F82CCEC82"
-      ],
-      "updated_at": "2026-12-28T21:19:18.704034+00:00"
-    }
-  ]
+  "verified_edges": []
 }

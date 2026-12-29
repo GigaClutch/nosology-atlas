@@ -5,7 +5,7 @@ name: "Intellectual Developmental Disorder"
 paper_count: 229
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "03e508b0b116bf4f9e8f9987eb38c33d619643ffcb90c1032e3165eea213bfa7"
+generated_from_sha256: "6a077808c510f5540ca61b70e009b085dc2d820d7908459d3460b3e364590527"
 ---
 
 # Intellectual Developmental Disorder — Verified Bibliography & Source Catalog
@@ -202,8 +202,8 @@ Total verified works: **229** · Extracted: **0** · Open-access full texts: **2
 - **`P-905E8223E5`** Goines PE, Croen LA, Braunschweig D et al. (2011). *Increased midgestational IFN-γ, IL-4 and IL-5 in women bearing a child with autism: A case-control study*. Molecular autism · 299 cites · `10.1186/2040-2392-2-13` ([Source](https://doi.org/10.1186/2040-2392-2-13))
 - **`P-8195A1F683`** Brancati F, Dallapiccola B, Valente EM (2010). *Joubert Syndrome and related disorders*. Orphanet journal of rare diseases · 298 cites · `10.1186/1750-1172-5-20` ([Source](https://doi.org/10.1186/1750-1172-5-20))
 - **`P-7611C55351`** Soorya L, Kolevzon A, Zweifach J et al. (2013). *Prospective investigation of autism and genotype-phenotype correlations in 22q13 deletion syndrome and SHANK3 deficiency*. Molecular autism · 279 cites · `10.1186/2040-2392-4-18` ([Source](https://doi.org/10.1186/2040-2392-4-18))
-- **`P-DD32C36265`** Wasserman, David (2012). *Cognitive Disability and Moral Status (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/cognitive-disability/))
-- **`P-C51631D3C6`** Wasserman, David (2011). *Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/disability/))
+- **`P-DD32C36265`** Wasserman, David (2012). *Cognitive Disability and Moral Status (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/cognitive-disability/))
+- **`P-C51631D3C6`** Wasserman, David (2011). *Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/disability/))
 
 ## Epidemiology & Public Health (31) {#epidemiology_public_health}
 

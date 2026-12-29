@@ -9,7 +9,7 @@ cross_discipline_index: 59.3
 research_depth_score: 96.1
 research_depth_tier: "Comprehensive"
 weird_pct: 97.2
-generated_from_sha256: "85b595e3f198e56cfc29d47d61303b4ba5803d68db5e259ccf24747467b95186"
+generated_from_sha256: "0af5b67c7286a8ef9db98e5a26f38079eac5e11a7a60cd0840767679ca14d17a"
 computed_at: "2026-12-29T14:06:48.907527+00:00"
 ---
 
@@ -72,14 +72,18 @@ computed_at: "2026-12-29T14:06:48.907527+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
+| Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
 | Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Avoidant Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 6.8 | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.4 | `literature_verified` |
-| Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | OR 5.6 | `literature_verified` |
+| Complex Post-Traumatic Stress Disorder | `DIFFERENTIAL_BOUNDARY` | OR 7.5 | `baseline_nosology` |
+| Non-Suicidal Self-Injury Disorder | `COMORBID_WITH` | OR 8.8 | `baseline_nosology` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 5.2 | `baseline_nosology` |
+| Bulimia Nervosa | `COMORBID_WITH` | OR 4.1 | `baseline_nosology` |
+| Antisocial Personality Disorder | `COMORBID_WITH` | OR 5.0 | `baseline_nosology` |
+| Narcissistic Personality Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
+| Nightmare Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |
+| Histrionic Personality Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |

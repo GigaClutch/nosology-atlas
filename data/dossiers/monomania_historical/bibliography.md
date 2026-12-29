@@ -2,15 +2,15 @@
 doc_type: "bibliography"
 diagnosis_id: "monomania_historical"
 name: "Monomania (Historical Construct)"
-paper_count: 42
+paper_count: 41
 extracted_count: 0
-full_text_count: 13
-generated_from_sha256: "cb78fbc0313f0f7ed5e464eb7307b48c85cd5d097630205c2dd6d39d64eba34d"
+full_text_count: 12
+generated_from_sha256: "7b3260eb5f35db39bd76fd26e3b374673316f7ffc4f37708430b1b7462cb48f3"
 ---
 
 # Monomania (Historical Construct) — Verified Bibliography & Source Catalog
 
-Total verified works: **42** · Extracted: **0** · Open-access full texts: **13**
+Total verified works: **41** · Extracted: **0** · Open-access full texts: **12**
 
 ## Psychiatry & Clinical Medicine (11) {#psychiatry}
 
@@ -53,18 +53,17 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **13
 - **`P-6999A75CD4`** Augusto Castagnini (2016). *'Paranoia and its historical development (systematized delusion)', by Eugenio Tanzi (1884)*. History of psychiatry · 0 cites · `10.1177/0957154x16630501` ([Source](https://doi.org/10.1177/0957154x16630501))
 - **`P-D7480EA098`** Michel Gourévitch (2006). *[Obsession-impulsion infanticide]*. Histoire des sciences medicales · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/17526415/))
 
-## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
 - **`P-AA62649E4A`** Vihang N. Vahia (2013). *Diagnostic and statistical manual of mental disorders 5: A quick glance*. Indian Journal of Psychiatry · 789 cites · `10.4103/0019-5545.117131` ([Source](https://doi.org/10.4103/0019-5545.117131))
 - **`P-E99271D78A`** Samuli I. Saarni, Satu Viertiö, Jonna Perälä et al. (2010). *Quality of life of people with schizophrenia, bipolar disorder and other psychotic disorders*. The British Journal of Psychiatry · 297 cites · `10.1192/bjp.bp.109.076489` ([Source](https://doi.org/10.1192/bjp.bp.109.076489))
-- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/delusion/))
-- **`P-328EB3EB9A`** SEP Editorial Authors (n.d.). *Document Retired (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-illness/))
 - **`P-E02C295616`** Aubrey Julian Lewis (1934). *Melancholia: A Historical Review*. Journal of Mental Science · 246 cites · `10.1192/bjp.80.328.1` ([Source](https://doi.org/10.1192/bjp.80.328.1))
 - **`P-157E43DDCD`** Edward Shorter (2015). *The history of nosology and the rise of the Diagnostic and Statistical Manual of Mental Disorders*. Dialogues in Clinical Neuroscience · 164 cites · `10.31887/dcns.2015.17.1/eshorter` ([Source](https://doi.org/10.31887/dcns.2015.17.1/eshorter))
 - **`P-D2F5C807DA`** Daniel Benenson Markovits (2004). *Contract and Collaboration*. The Yale Law Journal · 116 cites · `10.2307/4135772` ([Source](https://doi.org/10.2307/4135772))
 - **`P-1660CFF4D5`** Assen V Jablensky (1986). *Epidemiology of Schizophrenia: A European Perspective*. Schizophrenia Bulletin · 103 cites · `10.1093/schbul/12.1.52` ([Source](https://doi.org/10.1093/schbul/12.1.52))
 - **`P-A4A420E356`** Tito Sena (2014). *Manual Diagnóstico e Estatístico de Transtornos Mentais - DSM-5, estatísticas e ciências humanas: inflexões sobre normalizações e normatizações*. Revista Internacional Interdisciplinar INTERthesis · 102 cites · `10.5007/1807-1384.2014v11n2p96` ([Source](https://doi.org/10.5007/1807-1384.2014v11n2p96))
 - **`P-C8FF8CA3A4`** Emmanuel Drouin (2026). *Laennec and the vesanias: A crossroad of medicine, philosophy, and modern psychiatry*. History of psychiatry · 0 cites · `10.1177/0957154x261449445` ([Source](https://doi.org/10.1177/0957154x261449445))
+- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/delusion/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

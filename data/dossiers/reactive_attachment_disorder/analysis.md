@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "reactive_attachment_disorder"
 name: "Reactive Attachment Disorder"
 run_id: "wave0_reactive_att"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 63.2
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 95.1
-generated_from_sha256: "ea19d967dc998953211ea83ffdbd181d7705d767a7a06ba839a414bd0e05fa8e"
+research_depth_score: 57.6
+research_depth_tier: "Moderate"
+weird_pct: 94.9
+generated_from_sha256: "829c8ade56f11a7434fb3199baa3c02fe45e903582963340834fd66c6c5cf1a3"
 computed_at: "2026-12-28T21:30:28.000700+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:30:28.000700+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (32.6%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 57.6 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 63.2 / 100 (397 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 95.1% WEIRD / 4.9% Non-WEIRD |
+| WEIRD Institutional Share | 94.9% WEIRD / 5.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

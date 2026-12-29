@@ -51,21 +51,30 @@ class LLMNotConfiguredError(RuntimeError):
 
 @dataclass
 class CostTracker:
-    """Tracks per-stage and total USD spend across a pipeline run."""
+    """Tracks per-stage, reserved in-flight, and total USD spend across a pipeline run."""
 
     max_cost_usd: float = 1.00
     total_cost_usd: float = 0.0
+    reserved_cost_usd: float = 0.0
     stage_costs: dict[str, float] = field(default_factory=dict)
     models_used: dict[str, str] = field(default_factory=dict)
     cache_hits: int = 0
     api_calls: int = 0
 
     def check_budget(self, estimated_extra: float = 0.0) -> None:
-        if self.total_cost_usd + estimated_extra > self.max_cost_usd:
+        if self.total_cost_usd + self.reserved_cost_usd + estimated_extra > self.max_cost_usd:
             raise BudgetExceededError(
                 f"Budget cap reached: spent ${self.total_cost_usd:.4f} "
-                f"(+ est ${estimated_extra:.4f}) > cap ${self.max_cost_usd:.2f}"
+                f"(+ reserved ${self.reserved_cost_usd:.4f} + est ${estimated_extra:.4f}) > cap ${self.max_cost_usd:.2f}"
             )
+
+    def reserve(self, estimated_extra: float) -> float:
+        self.check_budget(estimated_extra=estimated_extra)
+        self.reserved_cost_usd = round(self.reserved_cost_usd + estimated_extra, 6)
+        return estimated_extra
+
+    def release(self, reserved_amount: float) -> None:
+        self.reserved_cost_usd = max(0.0, round(self.reserved_cost_usd - reserved_amount, 6))
 
     def record(self, stage: str, model: str, cost_usd: float, cached: bool = False) -> None:
         self.models_used[stage] = model
@@ -80,7 +89,8 @@ class CostTracker:
 def estimate_cost_usd(model: str, input_tokens: int, output_tokens: int) -> float:
     key = model.lower()
     in_rate, out_rate = (3.00, 15.00)
-    for prefix, rates in MODEL_PRICING_PER_M.items():
+    # Match longest prefix first so e.g. 'gpt-4.1-mini' matches before 'gpt-4.1'
+    for prefix, rates in sorted(MODEL_PRICING_PER_M.items(), key=lambda kv: -len(kv[0])):
         if key.startswith(prefix):
             in_rate, out_rate = rates
             break
@@ -104,16 +114,18 @@ def extract_json_payload(raw_text: str) -> Any:
         except json.JSONDecodeError:
             pass
 
-    # Balanced brace/bracket extraction fallback
+    # Balanced brace/bracket extraction fallback (prefer whichever delimiter opens earlier)
+    candidates: list[tuple[int, str]] = []
     for open_ch, close_ch in (("{", "}"), ("[", "]")):
         start = text.find(open_ch)
         end = text.rfind(close_ch)
         if start != -1 and end != -1 and end > start:
-            candidate = text[start : end + 1]
-            try:
-                return json.loads(candidate)
-            except json.JSONDecodeError:
-                pass
+            candidates.append((start, text[start : end + 1]))
+    for _, candidate in sorted(candidates, key=lambda pair: pair[0]):
+        try:
+            return json.loads(candidate)
+        except json.JSONDecodeError:
+            pass
 
     raise ValueError(f"Could not parse JSON payload from LLM output (len={len(raw_text)}).")
 
@@ -194,59 +206,64 @@ class LLMGateway:
                 tracker.record(stage=stage, model=model, cost_usd=0.0, cached=True)
             return cached["text"], model
 
+        reserved = 0.0
         if tracker:
             est_in = max(100, (len(system) + len(cached_context) + len(prompt)) // 4)
-            est_cost = estimate_cost_usd(model, est_in, min(max_tokens, 1000))
-            tracker.check_budget(estimated_extra=est_cost)
+            est_cost = estimate_cost_usd(model, est_in, max_tokens)
+            reserved = tracker.reserve(est_cost)
 
         last_err: Exception | None = None
-        for attempt in range(4):
-            try:
-                text, in_tok, out_tok, cw_tok, cr_tok = await self._dispatch(
-                    model=model,
-                    system=system,
-                    cached_context=cached_context,
-                    prompt=prompt,
-                    max_tokens=max_tokens,
-                    temperature=temperature,
-                )
-                base_cost = estimate_cost_usd(model, in_tok, out_tok)
-                in_rate = estimate_cost_usd(model, 1_000_000, 0)
-                cache_cost = (cw_tok / 1_000_000.0) * (in_rate * 1.25) + (
-                    cr_tok / 1_000_000.0
-                ) * (in_rate * 0.10)
-                cost = round(base_cost + cache_cost, 6)
-                if tracker:
-                    tracker.record(stage=stage, model=model, cost_usd=cost, cached=False)
-                if use_cache:
-                    tmp = cache_file.with_suffix(".tmp")
-                    tmp.write_text(
-                        json.dumps(
-                            {
-                                "provider": self.provider,
-                                "model": model,
-                                "input_tokens": in_tok,
-                                "output_tokens": out_tok,
-                                "cache_write_tokens": cw_tok,
-                                "cache_read_tokens": cr_tok,
-                                "cost_usd": cost,
-                                "text": text,
-                            },
-                            ensure_ascii=False,
-                        ),
-                        encoding="utf-8",
+        try:
+            for attempt in range(4):
+                try:
+                    text, in_tok, out_tok, cw_tok, cr_tok = await self._dispatch(
+                        model=model,
+                        system=system,
+                        cached_context=cached_context,
+                        prompt=prompt,
+                        max_tokens=max_tokens,
+                        temperature=temperature,
                     )
-                    tmp.replace(cache_file)
-                return text, model
-            except (LLMNotConfiguredError, BudgetExceededError):
-                raise
-            except Exception as exc:
-                last_err = exc
-                status_code = getattr(exc, "status_code", None)
-                if status_code in (400, 401, 403, 404):
-                    raise RuntimeError(f"LLM call rejected ({self.provider}/{model}): {exc}") from exc
-                if attempt < 3:
-                    await asyncio.sleep(1.5 * (2**attempt))
+                    base_cost = estimate_cost_usd(model, in_tok, out_tok)
+                    in_rate = estimate_cost_usd(model, 1_000_000, 0)
+                    cache_cost = (cw_tok / 1_000_000.0) * (in_rate * 1.25) + (
+                        cr_tok / 1_000_000.0
+                    ) * (in_rate * 0.10)
+                    cost = round(base_cost + cache_cost, 6)
+                    if tracker:
+                        tracker.record(stage=stage, model=model, cost_usd=cost, cached=False)
+                    if use_cache:
+                        tmp = cache_file.with_suffix(".tmp")
+                        tmp.write_text(
+                            json.dumps(
+                                {
+                                    "provider": self.provider,
+                                    "model": model,
+                                    "input_tokens": in_tok,
+                                    "output_tokens": out_tok,
+                                    "cache_write_tokens": cw_tok,
+                                    "cache_read_tokens": cr_tok,
+                                    "cost_usd": cost,
+                                    "text": text,
+                                },
+                                ensure_ascii=False,
+                            ),
+                            encoding="utf-8",
+                        )
+                        tmp.replace(cache_file)
+                    return text, model
+                except (LLMNotConfiguredError, BudgetExceededError):
+                    raise
+                except Exception as exc:
+                    last_err = exc
+                    status_code = getattr(exc, "status_code", None)
+                    if status_code in (400, 401, 403, 404):
+                        raise RuntimeError(f"LLM call rejected ({self.provider}/{model}): {exc}") from exc
+                    if attempt < 3:
+                        await asyncio.sleep(1.5 * (2**attempt))
+        finally:
+            if tracker and reserved > 0.0:
+                tracker.release(reserved)
 
         raise RuntimeError(f"LLM call failed after retries ({self.provider}/{model}): {last_err}")
 

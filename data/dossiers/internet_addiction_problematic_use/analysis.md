@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "internet_addiction_problematic_use"
 name: "Problematic Internet / Social Media Use"
 run_id: "wave0_internet_add"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 52.4
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 71.4
-generated_from_sha256: "436f4cb9496905220b89aa887311221349cd15c4027e1d8ff5116e07f813487c"
+research_depth_score: 60.0
+research_depth_tier: "Moderate"
+weird_pct: 70.0
+generated_from_sha256: "754bc10f18028b260967a4fbad07171c0a9e7e8e776963b2e0a99bac09bf7f6f"
 computed_at: "2026-12-29T08:50:42.457918+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:50:42.457918+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 60.0 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 52.4 / 100 (374 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 71.4% WEIRD / 28.6% Non-WEIRD |
+| WEIRD Institutional Share | 70.0% WEIRD / 30.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

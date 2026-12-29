@@ -5,7 +5,7 @@ name: "Premenstrual Dysphoric Disorder"
 paper_count: 259
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "2d4f401c12befc2f5a627b0950ca35cf9957dd1d6751f14dc2487e0fd0bf1879"
+generated_from_sha256: "6596713f5e57c2f30fda9eef55c39793b5bc98ab58e3f945b94b2ef906b24218"
 ---
 
 # Premenstrual Dysphoric Disorder — Verified Bibliography & Source Catalog
@@ -209,8 +209,6 @@ Total verified works: **259** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (19) {#philosophy_of_psychiatry}
 
-- **`P-6EFB8A8001`** Lennon, Kathleen (2010). *Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/feminist-body/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-2657A99214`** Halbreich U, Backstrom T, Eriksson E et al. (2007). *Clinical diagnostic criteria for premenstrual syndrome and guidelines for their quantification for research studies*. Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology · 107 cites · `10.1080/09513590601167969` ([Source](https://doi.org/10.1080/09513590601167969))
 - **`P-9711418CAF`** Young EA, Kornstein SG, Harvey AT et al. (2007). *Influences of hormone-based contraception on depressive symptoms in premenopausal women with major depression*. Psychoneuroendocrinology · 57 cites · `10.1016/j.psyneuen.2007.05.013` ([Source](https://doi.org/10.1016/j.psyneuen.2007.05.013))
 - **`P-49129ECDFE`** Henz A, Ferreira CF, Oderich CL et al. (2018). *Premenstrual Syndrome Diagnosis: A Comparative Study between the Daily Record of Severity of Problems (DRSP) and the Premenstrual Symptoms Screening Tool (PSST)*. Revista brasileira de ginecologia e obstetricia : revista da Federacao Brasileira das Sociedades de Ginecologia e Obstetricia · 56 cites · `10.1055/s-0037-1608672` ([Source](https://doi.org/10.1055/s-0037-1608672))
@@ -228,6 +226,8 @@ Total verified works: **259** · Extracted: **0** · Open-access full texts: **1
 - **`P-C856E2E412`** Lu D, Aleknaviciute J, Kamperman AM et al. (2022). *Association Between Childhood Body Size and Premenstrual Disorders in Young Adulthood*. JAMA network open · 20 cites · `10.1001/jamanetworkopen.2022.1256` ([Source](https://doi.org/10.1001/jamanetworkopen.2022.1256))
 - **`P-096BF6FFAB`** Dinh Trieu Ngo V, Bui LP, Hoang LB et al. (2023). *Associated factors with Premenstrual syndrome and Premenstrual dysphoric disorder among female medical students: A cross-sectional study*. PloS one · 14 cites · `10.1371/journal.pone.0278702` ([Source](https://doi.org/10.1371/journal.pone.0278702))
 - **`P-BD9FAAC1B5`** Eldeeb SM, Eladl AM, Elshabrawy A et al. (2021). *Prevalence, phenomenology and personality characteristics of premenstrual dysphoric disorder among female students at Zagazig University, Egypt*. African journal of primary health care & family medicine · 14 cites · `10.4102/phcfm.v13i1.2924` ([Source](https://doi.org/10.4102/phcfm.v13i1.2924))
+- **`P-6EFB8A8001`** Lennon, Kathleen (2010). *Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/feminist-body/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (47) {#epidemiology_public_health}
 

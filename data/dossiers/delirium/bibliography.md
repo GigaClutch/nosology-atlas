@@ -5,7 +5,7 @@ name: "Delirium"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "f0a69fa97dfac1461e9ec5ea446630836fc9b948c7f4df23ecd86d507a992752"
+generated_from_sha256: "fcd2aba9a0a5456630f394e60c9d67fa09b44a8e6dae6f1569119a271c55bb18"
 ---
 
 # Delirium — Verified Bibliography & Source Catalog
@@ -57,9 +57,9 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-68D4FEBB81`** Alfonso José Cruz-Jentoft, Jean‐Pierre Baeyens, Jürgen Martin Bauer et al. (2010). *Sarcopenia: European consensus on definition and diagnosis: Report of the European Working Group on Sarcopenia in Older People*. Age and Ageing · 14457 cites · `10.1093/ageing/afq034` ([Source](https://doi.org/10.1093/ageing/afq034))
 - **`P-9CE3E588C1`** Kenneth J. Rockwood, Xiaowei Song, Chris MacKnight et al. (2005). *A global clinical measure of fitness and frailty in elderly people*. Canadian Medical Association Journal · 10774 cites · `10.1503/cmaj.050051` ([Source](https://doi.org/10.1503/cmaj.050051))
 - **`P-1D579EC8BC`** Jo Ellen Wilson, Matthew F. Mart, Colm M. Cunningham et al. (2020). *Delirium*. Nature Reviews Disease Primers · 1634 cites · `10.1038/s41572-020-00223-4` ([Source](https://doi.org/10.1038/s41572-020-00223-4))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 - **`P-5B9899B380`** Alfonso Canabal Berlanga, Claudia Alvargonzález Riera, Beatriz Abad Santamaría et al. (2026). *Phenomenology of a Biographical Disruption: Delirium in the Critically Ill Patient*. Journal of Evaluation in Clinical Practice · 0 cites · `10.1111/jep.70583` ([Source](https://doi.org/10.1111/jep.70583))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 
 ## Epidemiology & Public Health (4) {#epidemiology_public_health}
 

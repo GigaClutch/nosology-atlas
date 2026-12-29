@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "illness_anxiety_disorder"
 name: "Illness Anxiety Disorder"
 run_id: "survey_illness_anxi"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 83.4
 research_depth_score: 73.1
 research_depth_tier: "Substantial"
 weird_pct: 94.4
-generated_from_sha256: "1770857ef2cc1188422a9a558dbdcac0464ed4cfa162835c792ee8397c3fa0a1"
+generated_from_sha256: "ad2751fb52db14763809d9d592da5e6299dd89eac2525e01dc2a13a18a9d274a"
 computed_at: "2026-12-29T14:31:43.818964+00:00"
 ---
 
@@ -24,8 +24,8 @@ computed_at: "2026-12-29T14:31:43.818964+00:00"
 | Open-Access Full Text | 20 (9.3%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 73.1 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 83.4 / 100 (1116 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.4% WEIRD / 5.6% Non-WEIRD |
@@ -34,7 +34,7 @@ computed_at: "2026-12-29T14:31:43.818964+00:00"
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -67,4 +67,3 @@ computed_at: "2026-12-29T14:31:43.818964+00:00"
 | Somatic Symptom Disorder | `DIFFERENTIAL_BOUNDARY` | 82% | `baseline_nosology` |
 | Generalized Anxiety Disorder | `COMORBID_WITH` | OR 4.7 | `baseline_nosology` |
 | Obsessive-Compulsive Disorder | `SYMPTOM_OVERLAP` | OR 4.2 | `baseline_nosology` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

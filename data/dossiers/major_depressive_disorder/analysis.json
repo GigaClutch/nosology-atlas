@@ -11,7 +11,7 @@
       "full_text_count": 28,
       "abstract_only_count": 242,
       "full_text_pct": 9.3,
-      "total_citations": 302504,
+      "total_citations": 302004,
       "median_citations": 690.5,
       "median_sample_size": 4619,
       "empirical_with_sample_n": 18,
@@ -379,12 +379,12 @@
       "qualitative": 12
     },
     "weird_analysis": {
-      "weird_pct": 85.6,
-      "non_weird_pct": 14.4,
-      "unknown_geo_count": 8,
-      "known_geo_count": 292,
+      "weird_pct": 85.5,
+      "non_weird_pct": 14.5,
+      "unknown_geo_count": 10,
+      "known_geo_count": 290,
       "by_region": {
-        "North America": 149,
+        "North America": 147,
         "Western & Northern Europe": 73,
         "Oceania": 22,
         "East & Southeast Asia": 21,
@@ -398,7 +398,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 133
+          "count": 131
         },
         {
           "country": "GB",
@@ -462,110 +462,166 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-756A62BB8F"
+        ],
+        "description": "Symptom overlap complicates recognition of BD-II"
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": 5.7,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.83,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-84C0C0F75C",
+          "P-2C0EDE89AE"
+        ],
+        "description": "Highest comorbid psychiatric disorder association with MDD"
+      },
+      {
+        "target_id": "specific_phobia",
+        "target_name": "Specific Phobia",
+        "odds_ratio": 2.1,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.63,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-84C0C0F75C"
+        ],
+        "description": "Lowest comorbid psychiatric disorder association with MDD among those reported"
+      },
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": 1.8,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.61,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-84C0C0F75C"
+        ],
+        "description": "Lowest substance use disorder comorbidity"
+      },
+      {
+        "target_id": "persistent_depressive_disorder",
+        "target_name": "Persistent Depressive Disorder (Dysthymia)",
+        "odds_ratio": null,
+        "co_occurrence_pct": 4.0,
+        "likelihood_score": 0.37,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C4AEA6C190"
+        ],
+        "description": "Point prevalence of dysthymia among adolescents: 4% (95% CI: 0.01-0.07)"
+      },
+      {
+        "target_id": "alzheimers_neurocognitive_disorder",
+        "target_name": "Major Neurocognitive Disorder (Alzheimer's Disease)",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-815E62EECD"
+        ],
+        "description": "Patent applications include drugs for neurodegenerative diseases such as dementia comorbid with depression; clinical trials examine depression comorbid with AD"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-815E62EECD",
+          "P-B56AD9E6B6",
+          "P-63632E18B9",
+          "P-65D37A72A2",
+          "P-F2E91789C7",
+          "P-69B46B4A91"
+        ],
+        "description": "Clinical trials include depression comorbid with schizophrenia"
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-2C0EDE89AE"
+        ],
+        "description": "Regarded as important and consistent risk factor for severe depression"
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-77C6656BBC",
+          "P-8F4842D1A5",
+          "P-2593564660"
+        ],
+        "description": "Described as comorbid with traumatic grief/PCBD; current evidence-based treatments for PTSD do not focus on traumatic grief"
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-F2E91789C7"
+        ],
+        "description": "Analyzed alongside bipolar disorder, ADHD, major depressive disorder, and schizophrenia for shared genetic variants"
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-F2E91789C7"
+        ],
+        "description": "Included in five-disorder cross-disorder genetic analysis"
+      }
+    ],
     "computed_at": "2026-12-29T14:03:13.005078+00:00"
   },
   "verified_edges": [
     {
-      "id": "insomnia_disorder__comorbid_with__major_depressive_disorder",
+      "id": "borderline_personality_disorder__comorbid_with__major_depressive_disorder",
       "source_id": "major_depressive_disorder",
-      "target_id": "insomnia_disorder",
+      "target_id": "borderline_personality_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.95,
-      "odds_ratio": 39.8,
-      "co_occurrence_pct": 65.0,
-      "directionality": "bidirectional",
-      "description": "Sleep disturbance acts as a modifiable source of chronic low-grade inflammation mediating depression risk and neuroprogression.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-62EFE2515E",
-        "P-490FD201B4",
-        "P-57342D3456",
-        "P-36BA9F0AFB"
-      ],
-      "updated_at": "2026-12-28T21:15:33.521421+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "somatic_symptom_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": 4.1,
-      "co_occurrence_pct": 40.0,
-      "directionality": "bidirectional",
-      "description": "Chronic stress and burnout predict increased depression (4% to 77% moderate to severe prevalence).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-9F97D3DFA6",
-        "P-2198BEBB4E",
-        "P-80431EE330",
-        "P-7FCECC7CD6",
-        "P-AABD0D4DC0",
-        "P-D798CD89B7",
-        "P-055C152B39"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412063+00:00"
-    },
-    {
-      "id": "bulimia_nervosa__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "bulimia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": 4.4,
-      "co_occurrence_pct": 50.0,
-      "directionality": "bidirectional",
-      "description": "Higher polygenic scores for depression among individuals with binge-type eating disorders",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-71917ED4A4",
-        "P-A29B77ED04",
-        "P-CAA1697C05",
-        "P-E15088FF95",
-        "P-77B32F3452"
-      ],
-      "updated_at": "2026-12-29T08:56:08.969628+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__seasonal_affective_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "seasonal_affective_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
+      "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "BD-II frequently misdiagnosed as MDD due to predominance of depressive episodes",
+      "description": "Symptom overlap complicates recognition of BD-II",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-756A62BB8F",
-        "P-B56AD9E6B6",
-        "P-463DC5F8B4",
-        "P-69B46B4A91",
-        "P-2593564660"
+        "P-756A62BB8F"
       ],
-      "updated_at": "2026-12-27T23:43:03.090678+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Mentioned as sharing aetiological relationships with schizophrenia and major depressive disorder",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-63632E18B9",
-        "P-91BDBA4A25",
-        "P-65D37A72A2",
-        "P-F2E91789C7",
-        "P-69B46B4A91"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090975+00:00"
+      "updated_at": "2026-12-29T16:55:58.851949+00:00"
     },
     {
       "id": "generalized_anxiety_disorder__comorbid_with__major_depressive_disorder",
@@ -574,7 +630,7 @@
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.83,
       "odds_ratio": 5.7,
-      "co_occurrence_pct": 58.0,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Highest comorbid psychiatric disorder association with MDD",
       "evidence_source": "literature_verified",
@@ -582,118 +638,7 @@
         "P-84C0C0F75C",
         "P-2C0EDE89AE"
       ],
-      "updated_at": "2026-12-27T23:43:03.090736+00:00"
-    },
-    {
-      "id": "gaming_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "gaming_disorder",
-      "target_id": "major_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.8,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Frequently co-occurs with behavioral addictions.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A302B69EFD",
-        "P-692BB2457C",
-        "P-E18B814641",
-        "P-D0221280E5"
-      ],
-      "updated_at": "2026-12-29T09:15:38.213176+00:00"
-    },
-    {
-      "id": "complex_ptsd__comorbid_with__major_depressive_disorder",
-      "source_id": "complex_ptsd",
-      "target_id": "major_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.69,
-      "odds_ratio": null,
-      "co_occurrence_pct": 57.0,
-      "directionality": "bidirectional",
-      "description": "Psychological interventions effective for associated depression symptoms; trauma-focused therapies most effective for depression across populations",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-25B1628AE9",
-        "P-C6A7585573",
-        "P-DED0A08CCB",
-        "P-C98810D32C",
-        "P-667148AD51",
-        "P-F94D71D5E0",
-        "P-CB2F7B9678",
-        "P-8FD6270C32"
-      ],
-      "updated_at": "2026-12-28T14:57:48.117460+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "social_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.68,
-      "odds_ratio": 4.5,
-      "co_occurrence_pct": 55.0,
-      "directionality": "bidirectional",
-      "description": "Frequently comorbid alongside social phobia in selective mutism.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-8C71BDFFC1",
-        "P-E933648C5C",
-        "P-A29B77ED04"
-      ],
-      "updated_at": "2026-12-28T21:15:44.086198+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 6.2,
-      "co_occurrence_pct": 50.0,
-      "directionality": "bidirectional",
-      "description": "CES-D depression correlated strongly with PC-PTSD (r = 0.538, p < 0.001) among Eritrean refugees.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-C027DD3EF4",
-        "P-D0EAB83F5A"
-      ],
-      "updated_at": "2026-12-28T21:19:51.062036+00:00"
-    },
-    {
-      "id": "binge_eating_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "binge_eating_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 3.3,
-      "co_occurrence_pct": 32.0,
-      "directionality": "bidirectional",
-      "description": "Listed alongside chronic stress and BED as mental factors associated with adult obesity.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-48C894EDF1",
-        "P-77B32F3452"
-      ],
-      "updated_at": "2026-12-29T08:50:16.068269+00:00"
-    },
-    {
-      "id": "anorexia_nervosa__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "anorexia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 4.0,
-      "co_occurrence_pct": 45.0,
-      "directionality": "bidirectional",
-      "description": "Part of the eight-disorder PGC cross-disorder genomic architecture alongside anorexia nervosa.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A9F3A56515",
-        "P-72CBF944DA"
-      ],
-      "updated_at": "2026-12-28T21:25:54.721055+00:00"
+      "updated_at": "2026-12-29T16:55:58.852004+00:00"
     },
     {
       "id": "major_depressive_disorder__comorbid_with__specific_phobia",
@@ -704,12 +649,12 @@
       "odds_ratio": 2.1,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Adjusted odds ratio 2.1 (95% CI, 1.84–2.35) between DSM-5 MDD and specific phobia in NESARC-III",
+      "description": "Lowest comorbid psychiatric disorder association with MDD among those reported",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-84C0C0F75C"
       ],
-      "updated_at": "2026-12-28T21:14:23.178319+00:00"
+      "updated_at": "2026-12-29T16:55:58.852027+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__major_depressive_disorder",
@@ -718,46 +663,30 @@
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.61,
       "odds_ratio": 1.8,
-      "co_occurrence_pct": 28.0,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Lowest substance use disorder comorbidity",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-84C0C0F75C"
       ],
-      "updated_at": "2026-12-27T23:43:03.090775+00:00"
+      "updated_at": "2026-12-29T16:55:58.852045+00:00"
     },
     {
-      "id": "major_depressive_disorder__comorbid_with__obsessive_compulsive_disorder",
+      "id": "major_depressive_disorder__comorbid_with__persistent_depressive_disorder",
       "source_id": "major_depressive_disorder",
-      "target_id": "obsessive_compulsive_disorder",
+      "target_id": "persistent_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.6,
-      "co_occurrence_pct": 42.0,
+      "likelihood_score": 0.37,
+      "odds_ratio": null,
+      "co_occurrence_pct": 4.0,
       "directionality": "bidirectional",
-      "description": "Commonest mood disorder comorbidity, predominating in adults",
+      "description": "Point prevalence of dysthymia among adolescents: 4% (95% CI: 0.01-0.07)",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-8C82207524"
+        "P-C4AEA6C190"
       ],
-      "updated_at": "2026-12-28T21:16:53.374968+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.8,
-      "co_occurrence_pct": 60.0,
-      "directionality": "bidirectional",
-      "description": "Symptom overlap complicates recognition of BD-II",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-756A62BB8F"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090637+00:00"
+      "updated_at": "2026-12-29T16:55:58.852063+00:00"
     },
     {
       "id": "alzheimers_neurocognitive_disorder__comorbid_with__major_depressive_disorder",
@@ -765,47 +694,70 @@
       "target_id": "alzheimers_neurocognitive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 2.1,
-      "co_occurrence_pct": 25.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Patent applications include drugs for neurodegenerative diseases such as dementia comorbid with depression; clinical trials examine depression comorbid with AD",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-815E62EECD"
       ],
-      "updated_at": "2026-12-27T23:43:03.090815+00:00"
+      "updated_at": "2026-12-29T16:55:58.852079+00:00"
     },
     {
-      "id": "major_depressive_disorder__comorbid_with__obsessive_compulsive_personality_disorder",
+      "id": "major_depressive_disorder__comorbid_with__schizophrenia",
       "source_id": "major_depressive_disorder",
-      "target_id": "obsessive_compulsive_personality_disorder",
+      "target_id": "schizophrenia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Clinical trials include depression comorbid with schizophrenia",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-815E62EECD",
+        "P-B56AD9E6B6",
+        "P-63632E18B9",
+        "P-65D37A72A2",
+        "P-F2E91789C7",
+        "P-69B46B4A91"
+      ],
+      "updated_at": "2026-12-29T16:55:58.852096+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "major_depressive_disorder",
+      "target_id": "social_anxiety_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Comorbid personality disorder confers worse prognosis and poorer treatment response than MDD alone",
+      "description": "Regarded as important and consistent risk factor for severe depression",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-2C0EDE89AE"
       ],
-      "updated_at": "2026-12-27T23:43:03.090955+00:00"
+      "updated_at": "2026-12-29T16:55:58.852122+00:00"
     },
     {
-      "id": "major_depressive_disorder__comorbid_with__persistent_depressive_disorder",
+      "id": "major_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
       "source_id": "major_depressive_disorder",
-      "target_id": "persistent_depressive_disorder",
+      "target_id": "post_traumatic_stress_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
+      "likelihood_score": 0.72,
       "odds_ratio": null,
-      "co_occurrence_pct": 4.0,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Dysthymia commonly escapes clinical detection until intensified by a superimposed major depressive episode.",
+      "description": "Described as comorbid with traumatic grief/PCBD; current evidence-based treatments for PTSD do not focus on traumatic grief",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-C021D83359"
+        "P-77C6656BBC",
+        "P-8F4842D1A5",
+        "P-2593564660"
       ],
-      "updated_at": "2026-12-29T09:08:59.275328+00:00"
+      "updated_at": "2026-12-29T16:55:58.852141+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__major_depressive_disorder",
@@ -821,85 +773,23 @@
       "supporting_paper_ids": [
         "P-F2E91789C7"
       ],
-      "updated_at": "2026-12-27T23:43:03.091006+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "major_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 3.8,
-      "co_occurrence_pct": 40.0,
-      "directionality": "bidirectional",
-      "description": "Shares anhedonia, anergia, and avolition with negative symptoms in schizophrenia; low mood, suicidal ideation, and pessimism are more specific to depression",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-E92F2B9E59"
-      ],
-      "updated_at": "2026-12-28T21:19:18.704007+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__panic_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.47,
-      "odds_ratio": 4.8,
-      "co_occurrence_pct": 20.8,
-      "directionality": "bidirectional",
-      "description": "Evaluated as a primary discriminant comparison group against panic disorder and GAD on the BAI (r = .25 with Hamilton Depression Rating Scale).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FC17883B18",
-        "P-DADEA872C2",
-        "P-C6E9330442",
-        "P-77DA53C20D",
-        "P-15E7C9BE32",
-        "P-09AA77D563"
-      ],
-      "updated_at": "2026-12-28T21:22:25.775876+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__occupational_burnout",
-      "source_id": "occupational_burnout",
-      "target_id": "major_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.47,
-      "odds_ratio": null,
-      "co_occurrence_pct": 20.0,
-      "directionality": "bidirectional",
-      "description": "ED and MDD showed indistinguishable cortisol/ACTH DEX-CRH non-suppression and oxidative stress profiles, though MDD had higher distress severity.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0639845651",
-        "P-CB6EF34145",
-        "P-FB7B6B1DF0"
-      ],
-      "updated_at": "2026-12-29T09:12:55.128398+00:00"
+      "updated_at": "2026-12-29T16:55:58.852162+00:00"
     },
     {
       "id": "adhd__comorbid_with__major_depressive_disorder",
       "source_id": "major_depressive_disorder",
       "target_id": "adhd",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.37,
-      "odds_ratio": 3.4,
-      "co_occurrence_pct": 2.6,
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Girls with ADHD at increased risk for depression",
+      "description": "Included in five-disorder cross-disorder genetic analysis",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-1A2391749D",
-        "P-CBB9DD2238",
-        "P-A9F3A56515",
-        "P-FE08FA71BF",
-        "P-463DC5F8B4",
-        "P-AFAD5C6BB5",
-        "P-E2BAF7167A",
-        "P-FB418F9502"
+        "P-F2E91789C7"
       ],
-      "updated_at": "2026-12-28T14:48:53.961080+00:00"
+      "updated_at": "2026-12-29T16:55:58.852176+00:00"
     }
   ]
 }

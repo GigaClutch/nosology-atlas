@@ -5,7 +5,7 @@ name: "Delusional Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "6b019df3a858b97102c2574126a999efedf4576b948432beba4ba0b231475cb5"
+generated_from_sha256: "28011fe24363c3cd2a88b1cf05157e3c1a20524f8a744d7b7993c42a8de479cc"
 ---
 
 # Delusional Disorder — Verified Bibliography & Source Catalog
@@ -55,8 +55,6 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-6EB4B5918E`** Geoffrey M. Reed, Michael B. First, Cary S. Kogan et al. (2019). *Innovations and changes in the ICD‐11 classification of mental, behavioural and neurodevelopmental disorders*. World Psychiatry · 1028 cites · `10.1002/wps.20611` ([Source](https://doi.org/10.1002/wps.20611))
 - **`P-886953E7BC`** Cherrie Ann Galletly, David Jonathan Castle, Frances Louise Dark et al. (2016). *Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for the management of schizophrenia and related disorders*. Australian & New Zealand Journal of Psychiatry · 997 cites · `10.1177/0004867416641195` ([Source](https://doi.org/10.1177/0004867416641195))
 - **`P-495DF8CCE6`** Roman Kotov, Katherine Grace Jonas, William T. Carpenter et al. (2020). *Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): I. Psychosis superspectrum*. World Psychiatry · 350 cites · `10.1002/wps.20730` ([Source](https://doi.org/10.1002/wps.20730))
-- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/delusion/))
-- **`P-7530FE3450`** Schwitzgebel, Eric (2006). *Belief (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/belief/))
 - **`P-ECDC7084E9`** B Shailaja, Nishtha Gupta, Supriya Davis et al. (2021). *Induced delusional disorder: A case series*. Industrial Psychiatry Journal · 7 cites · `10.4103/0972-6748.328825` ([Source](https://doi.org/10.4103/0972-6748.328825))
 - **`P-A78152DF72`** Arum Pratiwi, Joko Sri Pujianto, Sukardi Sukardi et al. (2025). *Magical Thinking and Mystical Experience: An Exploration of Delusional Disorder in Schizophrenic Patients*. Iranian Journal of Nursing and Midwifery Research · 5 cites · `10.4103/ijnmr.ijnmr_18_23` ([Source](https://doi.org/10.4103/ijnmr.ijnmr_18_23))
 - **`P-92AE4A4DE2`** Daniele Rossi Grauenfels, Mads Gram Henriksen, Julie Nordgaard (2026). *Delusional disorder and its differentiation from schizophrenia: A narrative review*. Psychological Medicine · 2 cites · `10.1017/s0033291726103663` ([Source](https://doi.org/10.1017/s0033291726103663))
@@ -64,6 +62,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-DE4E2BF190`** Paul Edward Mullen, Michele T. Pathé, Frank R. Farnham et al. (2026). *Overlooked and misunderstood: delusional disorders revisited*. The British Journal of Psychiatry · 0 cites · `10.1192/bjp.2026.10877` ([Source](https://doi.org/10.1192/bjp.2026.10877))
 - **`P-A35372F19F`** Shawn M. Joseph, Waquar Siddiqui (2023). *Delusional Disorder*. PubMed · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/30969677))
 - **`P-4614C17BF0`** Chayanika Choudhury, Utpal Bora (2021). *A COMPARATIVE STUDY OF PHENOMENOLOGY BETWEEN EARLY ONSET AND LATE ONSET PSYCHOSIS*. Indian Journal Of Applied Research · 0 cites · `10.36106/ijar/4807842` ([Source](https://doi.org/10.36106/ijar/4807842))
+- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/delusion/))
+- **`P-7530FE3450`** Schwitzgebel, Eric (2006). *Belief (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/belief/))
 
 ## Epidemiology & Public Health (4) {#epidemiology_public_health}
 

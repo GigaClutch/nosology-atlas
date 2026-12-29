@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "delirium"
 name: "Delirium"
 run_id: "wave0_delirium"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 62.5
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 90.2
-generated_from_sha256: "970bfb474e3ef89a89f3597f6bc5ed84160e8f14fb0c7895bba5b9cfe1679277"
+research_depth_score: 60.1
+research_depth_tier: "Moderate"
+weird_pct: 89.7
+generated_from_sha256: "f1a083eb0828a7f7a8511e707004a112c0bd9ff6b0840bdb08bb67a9e018a02d"
 computed_at: "2026-12-28T21:27:28.420330+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:27:28.420330+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 60.1 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 62.5 / 100 (400 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 90.2% WEIRD / 9.8% Non-WEIRD |
+| WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

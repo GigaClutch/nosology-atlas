@@ -5,7 +5,7 @@ name: "Borderline Personality Disorder"
 paper_count: 187
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "3397125b1091924881fcfd7399f9fe4039f49f4595f2399a7eff6d65ca42f206"
+generated_from_sha256: "532a52a725a10276d2da9481b6638cd2c04401dd9ff2930a27da65af72ae48e4"
 ---
 
 # Borderline Personality Disorder — Verified Bibliography & Source Catalog
@@ -380,13 +380,13 @@ Total verified works: **187** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (11) {#philosophy_of_psychiatry}
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
 - *controversy fault lines:* Philosophy of psychiatry questions how 'behavioral' conditions such as personality disorders fit under medical disorder taxonomies, warning that diagnostic labels frequently carry stigmatizing associations and remain overly tethered to folk psychology.
 > “Dominic Murphy (2006) argues that folk psychology is inadequate to the scientific taxonomical task of discovering the “hidden causal structure” of mental disorders” *(verified verbatim)*
 
 ### `P-FD6D7E8316` Personal Identity (Stanford Encyclopedia of Philosophy)
-*Olson, Eric T.* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/identity-personal/)
+*Olson, Eric T.* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/identity-personal/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 15% Bio / 65% Psy / 20% Soc
 - *interdisciplinary interfaces:* Philosophical analysis distinguishes contingent narrative 'characterization' identity (whose disruption constitutes an identity crisis) from numerical diachronic persistence and personhood, clarifying conceptual ambiguity behind 'identity disturbance' criteria.
 > “To have an “identity crisis” is to become unsure about my most characteristic properties—about what sort of person I am in some deep sense.” *(verified verbatim)*

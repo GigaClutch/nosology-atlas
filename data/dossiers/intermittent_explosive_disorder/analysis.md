@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "intermittent_explosive_disorder"
 name: "Intermittent Explosive Disorder"
 run_id: "survey_intermittent"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 53.1
 research_depth_score: 68.8
 research_depth_tier: "Moderate"
-weird_pct: 89.9
-generated_from_sha256: "07a0d7a94567cdd6708f3c60ec9648d297f2943a98199b6955b487c6c5336420"
+weird_pct: 89.8
+generated_from_sha256: "4e131c85d937d5a86ad77c6c967ee81970e38c49f03010e85110deb776238a59"
 computed_at: "2026-12-29T14:29:42.481315+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:29:42.481315+00:00"
 | Open-Access Full Text | 20 (8.5%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 68.8 / 100 (Moderate) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 53.1 / 100 (196 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 89.9% WEIRD / 10.1% Non-WEIRD |
+| WEIRD Institutional Share | 89.8% WEIRD / 10.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

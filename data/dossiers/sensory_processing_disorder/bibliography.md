@@ -5,7 +5,7 @@ name: "Sensory Processing Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "8f85f3088675efcbe7303ad207aedf124402dd50088c664f09ed2f15d549eee9"
+generated_from_sha256: "ee33e00a37774fb2563f8ce10b1f32dd0aaacb7a36b118ee1676af7f20b401af"
 ---
 
 # Sensory Processing Disorder — Verified Bibliography & Source Catalog
@@ -58,8 +58,8 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-3317714466`** Dolores Elaine Battle (2013). *[NO TITLE AVAILABLE]*. CoDAS · 1554 cites · `10.1590/s2317-17822013000200017` ([Source](https://doi.org/10.1590/s2317-17822013000200017))
 - **`P-8F20C5119C`** Daniel C. Javitt, Robert Freedman (2014). *Sensory Processing Dysfunction in the Personal Experience and Neuronal Machinery of Schizophrenia*. American Journal of Psychiatry · 445 cites · `10.1176/appi.ajp.2014.13121691` ([Source](https://doi.org/10.1176/appi.ajp.2014.13121691))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (1) {#epidemiology_public_health}
 

@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "gambling_disorder"
 name: "Gambling Disorder"
 run_id: "survey_gambling_dis"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 85.4
 research_depth_score: 74.3
 research_depth_tier: "Substantial"
-weird_pct: 94.7
-generated_from_sha256: "9d308dfec1fe506da06184d5f277777ccc542e4ffbc424433040c4d7e11d8882"
+weird_pct: 94.6
+generated_from_sha256: "a50950c8e13dc6981c02c7a827c223a45eed603322397c4528fa20187452cbbf"
 computed_at: "2026-12-29T14:38:04.535441+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:38:04.535441+00:00"
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.3 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 85.4 / 100 (947 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 94.7% WEIRD / 5.3% Non-WEIRD |
+| WEIRD Institutional Share | 94.6% WEIRD / 5.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "specific_learning_disorder"
 name: "Specific Learning Disorder"
 run_id: "survey_specific_lea"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 65.3
 research_depth_score: 74.4
 research_depth_tier: "Substantial"
 weird_pct: 88.3
-generated_from_sha256: "9cef77929dd7e317f39b7df81534837eb8d5f12cb9e33001c19ca76c0080e0dc"
+generated_from_sha256: "94afb1f37603b375a84e3ab63cdea79aaf92fdce9cb3e471ae2899e634d856ee"
 computed_at: "2026-12-29T10:04:36.287392+00:00"
 ---
 
@@ -24,8 +24,8 @@ computed_at: "2026-12-29T10:04:36.287392+00:00"
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.4 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 65.3 / 100 (1027 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 88.3% WEIRD / 11.7% Non-WEIRD |
@@ -34,7 +34,7 @@ computed_at: "2026-12-29T10:04:36.287392+00:00"
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -67,4 +67,4 @@ computed_at: "2026-12-29T10:04:36.287392+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 6.2 | `literature_verified` |
+| Developmental Coordination Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |

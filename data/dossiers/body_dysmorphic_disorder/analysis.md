@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "body_dysmorphic_disorder"
 name: "Body Dysmorphic Disorder"
 run_id: "survey_body_dysmorp"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 86.3
 research_depth_score: 74.4
 research_depth_tier: "Substantial"
-weird_pct: 91.2
-generated_from_sha256: "89ef738fec2d6a451445cd41b07ba18d6d37bf5f37238c616fe9ac83e40b385b"
+weird_pct: 91.1
+generated_from_sha256: "af7344473a1717e87284160088cc12e88e434c3658ea3e7d162dc5f6974c633b"
 computed_at: "2026-12-29T14:29:17.687383+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:29:17.687383+00:00"
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.4 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 86.3 / 100 (1038 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 91.2% WEIRD / 8.8% Non-WEIRD |
+| WEIRD Institutional Share | 91.1% WEIRD / 8.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

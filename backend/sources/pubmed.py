@@ -361,7 +361,7 @@ class EuropePMCClient:
         if not clean_pmids:
             return {}
 
-        cache_path = self._cache_file("ncbi_ref_disc|" + ",".join(sorted(clean_pmids)), "json")
+        cache_path = self._cache_file("ncbi_ref_disc_v2|" + ",".join(sorted(clean_pmids)), "json")
         if cache_path.exists():
             return json.loads(cache_path.read_text(encoding="utf-8"))
 
@@ -384,7 +384,9 @@ class EuropePMCClient:
                                 "topics": [],
                                 "primary_location": {"source": {"display_name": art.get("venue") or ""}},
                             }
-                            disc, _ = classify_openalex_discipline(syn)
+                            disc, _ = classify_openalex_discipline(
+                                syn, allow_unclassified=True, use_track_hint=False
+                            )
                             resolved[f"PMID:{art['pmid']}"] = disc
                     except Exception:
                         pass
@@ -512,7 +514,7 @@ class EuropePMCClient:
         clean_pmid = pmid.strip()
         if not clean_pmid or not clean_pmid.isdigit():
             return [], {}
-        cache_path = self._cache_file(f"epmc_refs_v1|{clean_pmid}|{page_size}", "json")
+        cache_path = self._cache_file(f"epmc_refs_v2|{clean_pmid}|{page_size}", "json")
         if cache_path.exists():
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
             return list(cached.get("ref_ids") or []), dict(cached.get("disc_map") or {})
@@ -541,7 +543,9 @@ class EuropePMCClient:
                                 "topics": [],
                                 "primary_location": {"source": {"display_name": rjournal}},
                             }
-                            disc, _ = classify_openalex_discipline(syn)
+                            disc, _ = classify_openalex_discipline(
+                                syn, allow_unclassified=True, use_track_hint=False
+                            )
                             disc_map[key] = disc
                             ref_ids.append(key)
             except Exception:

@@ -5,7 +5,7 @@ name: "Functional Neurological Symptom Disorder (Conversion)"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "4774adf808ee8f85d97444074e0e1eb7f696de3a6bbcd05af5db5b154cb75c78"
+generated_from_sha256: "c673b3669aa80a8374144ea16ca6a1b6e0a8d28aae98b0cb5ec789fbed9cfd15"
 ---
 
 # Functional Neurological Symptom Disorder (Conversion) — Verified Bibliography & Source Catalog
@@ -53,12 +53,12 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-9294AC5660`** Masafumi Oizumi, Larissa Albantakis, Giulio Tononi (2014). *From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0*. PLoS Computational Biology · 1841 cites · `10.1371/journal.pcbi.1003588` ([Source](https://doi.org/10.1371/journal.pcbi.1003588))
 - **`P-21BBEA000A`** Giulio Tononi, Christof Koch (2015). *Consciousness: here, there and everywhere?*. Philosophical Transactions of the Royal Society B: Biological Sciences · 1392 cites · `10.1098/rstb.2014.0167` ([Source](https://doi.org/10.1098/rstb.2014.0167))
-- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 - **`P-7194DD031E`** Benedetta Demartini, Diana Goeta, Valentina Barbieri et al. (2016). *Psychogenic non-epileptic seizures and functional motor symptoms: A common phenomenology?*. Journal of the neurological sciences · 34 cites · `10.1016/j.jns.2016.06.045` ([Source](https://doi.org/10.1016/j.jns.2016.06.045))
 - **`P-37558DD702`** Jung E Park (2018). *Clinical Characteristics of Functional Movement Disorders: A Clinic-based Study*. Tremor and other hyperkinetic movements (New York, N.Y.) · 11 cites · `10.7916/d81n9hk4` ([Source](https://doi.org/10.7916/d81n9hk4))
 - **`P-EFC86DE676`** Ana I González-Vázquez, Lucía Del Río-Casanova, Natalia Seijo-Ameneiros et al. (2017). *Validity and reliability of the Spanish version of the Somatoform Dissociation Questionnaire (SDQ-20)*. Psicothema · 7 cites · `10.7334/psicothema2016.346` ([Source](https://doi.org/10.7334/psicothema2016.346))
 - **`P-D070F80011`** Jarosław Sławek, Hubert M Wichowicz, Wiesław Jerzy Cubała et al. (2010). *Psychogenic axial myoclonus: report on two cases*. Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology · 4 cites · `10.1007/s10072-010-0219-3` ([Source](https://doi.org/10.1007/s10072-010-0219-3))
+- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 
 ## Epidemiology & Public Health (5) {#epidemiology_public_health}
 

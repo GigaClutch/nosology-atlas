@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "melancholia_historical"
 name: "Melancholia (Historical Construct)"
 run_id: "wave0_melancholia_"
-validity_index: 35.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 49.0
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 92.1
-generated_from_sha256: "0b1afcefd586190cb84d608981b23dd32925ce49d5bc7c4de6557d1433b3e84a"
+research_depth_score: 57.6
+research_depth_tier: "Moderate"
+weird_pct: 91.7
+generated_from_sha256: "938af7076f07bce339aa1c78f162e53e1b8a91f5b01dd6ad5d286034de101fd7"
 computed_at: "2026-12-29T08:54:46.081818+00:00"
 ---
 
@@ -19,22 +19,22 @@ computed_at: "2026-12-29T08:54:46.081818+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
+| Total Cataloged Works | 43 |
 | Deeply Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Open-Access Full Text | 13 (30.2%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 35.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 57.6 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 49.0 / 100 (339 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 92.1% WEIRD / 7.9% Non-WEIRD |
+| WEIRD Institutional Share | 91.7% WEIRD / 8.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

@@ -5,7 +5,7 @@ name: "Bipolar I Disorder"
 paper_count: 309
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "864539ac306cb91e314d170d4b500380d85362da9d03ece9b6be50417f5a1517"
+generated_from_sha256: "1b7f8f6832c3dc59bbc7d0750e21f3123e93fdaa5d1094725edbb1e19566959e"
 ---
 
 # Bipolar I Disorder — Verified Bibliography & Source Catalog
@@ -459,22 +459,6 @@ Total verified works: **309** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (20) {#philosophy_of_psychiatry}
 
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 35% Psy / 45% Soc
-- *controversy fault lines:* Terminology surrounding mental illness versus disorder remains deeply contested, with philosophers like Dominic Murphy arguing folk-psychological diagnostic concepts fail to carve the hidden causal structure of psychiatric conditions.
-> “Dominic Murphy (2006) argues that folk
-psychology is inadequate to the scientific taxonomical task of
-discovering the “hidden causal structure” of mental
-disorders” *(verified verbatim)*
-
-### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
-*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/emotion/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 55% Psy / 25% Soc
-- *interdisciplinary interfaces:* Philosophy of affective science debates whether heterogeneous folk emotion categories qualify as natural or theoretical kinds, illuminating conceptual tensions between descriptive clinical phenomenology and prescriptive scientific mood taxonomies.
-> “This multi-dimensional heterogeneity has led some to conclude that
-folk emotion categories do not designate natural kinds” *(verified verbatim)*
-
 ### `P-8DF6B84CE4` A history of anxiety: from Hippocrates to DSM
 *Marc-Antoine Crocq* (2015). **Dialogues in clinical neuroscience**. OA Full Text · 80 citations · DOI: `10.31887/dcns.2015.17.3/macrocq` — [Source](https://doi.org/10.31887/dcns.2015.17.3/macrocq)
 - **Design:** `historical` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 45% Psy / 35% Soc
@@ -488,6 +472,15 @@ folk emotion categories do not designate natural kinds” *(verified verbatim)*
 > “Following the publication of Kraepelin's fundamental handbook, the debate was shaped as pro or against the Kraepelinian dichotomy between dementia praecox and manic-depressive illness.” *(verified verbatim)*
 > “The pluralist position allows us to recognize the qualitative differences between phenomena and structures of experience, while the unitary model prevents us from reifying them.” *(verified verbatim)*
 
+### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 35% Psy / 45% Soc
+- *controversy fault lines:* Terminology surrounding mental illness versus disorder remains deeply contested, with philosophers like Dominic Murphy arguing folk-psychological diagnostic concepts fail to carve the hidden causal structure of psychiatric conditions.
+> “Dominic Murphy (2006) argues that folk
+psychology is inadequate to the scientific taxonomical task of
+discovering the “hidden causal structure” of mental
+disorders” *(verified verbatim)*
+
 ### `P-F35A455E07` A brief history of polarity in mood and its diagnostic evolution
 *Omar Khan, Nagy A Youssef* (2018). **Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists**. Abstract · 0 citations · DOI: `10.1177/154733251803000109` — [Source](https://pubmed.ncbi.nlm.nih.gov/29373619/)
 - **Design:** `historical` · **Epistemic Tier:** `active_debate` · **BPS:** 35% Bio / 35% Psy / 30% Soc
@@ -495,6 +488,13 @@ folk emotion categories do not designate natural kinds” *(verified verbatim)*
 - *controversy fault lines:* Advocates of a mood spectrum argue that empirical biological anchors and zones of rarity are scientifically superior to arbitrary DSM symptom counts, episode durations, and artificial unipolar-bipolar separation.
 > “The current diagnostic system blurs some of the boundaries between bipolar and unipolar disorders, as in the case of changing nomenclature to "mixed features" in both types of illnesses.” *(verified verbatim)*
 > “This would be more fruitful than the arbitrary DSM number of criteria or episode durations and the artificial separation of manic-depressive illness.” *(verified verbatim)*
+
+### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
+*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/emotion/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 55% Psy / 25% Soc
+- *interdisciplinary interfaces:* Philosophy of affective science debates whether heterogeneous folk emotion categories qualify as natural or theoretical kinds, illuminating conceptual tensions between descriptive clinical phenomenology and prescriptive scientific mood taxonomies.
+> “This multi-dimensional heterogeneity has led some to conclude that
+folk emotion categories do not designate natural kinds” *(verified verbatim)*
 
 ### Additional Surveyed Works (15)
 

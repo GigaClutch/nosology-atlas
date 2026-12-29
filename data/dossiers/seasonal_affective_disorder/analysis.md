@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "seasonal_affective_disorder"
 name: "Major Depressive Disorder with Seasonal Pattern"
 run_id: "survey_seasonal_aff"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 87.5
 research_depth_score: 74.3
 research_depth_tier: "Substantial"
 weird_pct: 89.8
-generated_from_sha256: "4cf9ced9b722b43da72200a7dadeda608897d2b8d353a4a461c819908c564c08"
+generated_from_sha256: "055488ac0c8e5e0fad01c494d6c315cc70315794accc0293bd3436be8c799465"
 computed_at: "2026-12-29T14:28:50.639382+00:00"
 ---
 
@@ -24,8 +24,8 @@ computed_at: "2026-12-29T14:28:50.639382+00:00"
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.3 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 87.5 / 100 (982 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.8% WEIRD / 10.2% Non-WEIRD |
@@ -34,7 +34,7 @@ computed_at: "2026-12-29T14:28:50.639382+00:00"
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -65,4 +65,3 @@ computed_at: "2026-12-29T14:28:50.639382+00:00"
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Major Depressive Disorder | `SUBTYPE_OF` | 85% | `baseline_nosology` |
-| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |

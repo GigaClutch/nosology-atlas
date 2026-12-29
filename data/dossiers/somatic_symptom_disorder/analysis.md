@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 67.0
 research_depth_score: 99.9
 research_depth_tier: "Comprehensive"
-weird_pct: 84.2
-generated_from_sha256: "870b91b687bbd80a937445bb26579faa44595c49ba985fa69b88bdff0ac125a2"
+weird_pct: 84.1
+generated_from_sha256: "ed52076b59b4af97275a4751656a3b64255fc519a863d31bef53b7c00925ff95"
 computed_at: "2026-12-29T14:02:38.379700+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:02:38.379700+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 67.0 / 100 (1393 resolved links) |
 | BPS Framing Divergence | 46.8 / 100 |
-| WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
+| WEIRD Institutional Share | 84.1% WEIRD / 15.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -71,10 +71,12 @@ computed_at: "2026-12-29T14:02:38.379700+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Major Depressive Disorder | `COMORBID_WITH` | OR 4.1 | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Functional Neurological Symptom Disorder (Conversion) | `COMORBID_WITH` | OR 5.0 | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
 | Illness Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Dissociative Identity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 12.0% | `literature_verified` |
+| Dissociative Identity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Functional Neurological Symptom Disorder (Conversion) | `COMORBID_WITH` | 56% | `literature_verified` |
+| Hysteria (Historical Construct) | `HISTORICAL_PREDECESSOR` | 86% | `baseline_nosology` |
+| Illness Anxiety Disorder | `DIFFERENTIAL_BOUNDARY` | 82% | `baseline_nosology` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |

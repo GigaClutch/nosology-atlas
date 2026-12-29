@@ -11,8 +11,8 @@
       "full_text_count": 31,
       "abstract_only_count": 217,
       "full_text_pct": 12.4,
-      "total_citations": 111716,
-      "median_citations": 79.0,
+      "total_citations": 111216,
+      "median_citations": 76.0,
       "median_sample_size": 805,
       "empirical_with_sample_n": 21,
       "year_min": 1986,
@@ -369,14 +369,14 @@
       "neuroimaging": 1
     },
     "weird_analysis": {
-      "weird_pct": 77.1,
-      "non_weird_pct": 22.9,
-      "unknown_geo_count": 39,
-      "known_geo_count": 210,
+      "weird_pct": 76.9,
+      "non_weird_pct": 23.1,
+      "unknown_geo_count": 41,
+      "known_geo_count": 208,
       "by_region": {
         "Western & Northern Europe": 80,
         "Southern & Eastern Europe": 57,
-        "North America": 28,
+        "North America": 26,
         "East & Southeast Asia": 22,
         "Middle East & North Africa": 10,
         "Latin America": 7,
@@ -389,12 +389,12 @@
           "count": 35
         },
         {
-          "country": "US",
+          "country": "SE",
           "count": 25
         },
         {
-          "country": "SE",
-          "count": 25
+          "country": "US",
+          "count": 23
         },
         {
           "country": "CN",
@@ -452,10 +452,93 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 20.0,
+        "likelihood_score": 0.47,
+        "supporting_paper_count": 9,
+        "supporting_paper_ids": [
+          "P-F237C8A03B",
+          "P-A4B2522E4F",
+          "P-4626DC5194",
+          "P-0639845651",
+          "P-0106B67858",
+          "P-BD1C2FA309",
+          "P-9F97D3DFA6",
+          "P-4787456DDC"
+        ],
+        "description": "Prior meta-analyses link nurse burnout with sleep problems, depression, and turnover intention."
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A4B2522E4F"
+        ],
+        "description": "Co-assessed in Italian COVID-19 healthcare workers (57.9% depression, 65.2% anxiety, 55% PTSD, 25.61% burnout)."
+      },
+      {
+        "target_id": "insomnia_disorder",
+        "target_name": "Insomnia Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A79544B975"
+        ],
+        "description": "Prospective cohorts identify burnout as a predictor of depressive symptoms, insomnia, psychotropic medication use, and mental disorder hospitalization."
+      }
+    ],
     "computed_at": "2026-12-29T14:16:51.887470+00:00"
   },
   "verified_edges": [
+    {
+      "id": "major_depressive_disorder__comorbid_with__occupational_burnout",
+      "source_id": "occupational_burnout",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.47,
+      "odds_ratio": null,
+      "co_occurrence_pct": 20.0,
+      "directionality": "bidirectional",
+      "description": "Prior meta-analyses link nurse burnout with sleep problems, depression, and turnover intention.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-F237C8A03B",
+        "P-A4B2522E4F",
+        "P-4626DC5194",
+        "P-0639845651",
+        "P-0106B67858",
+        "P-BD1C2FA309",
+        "P-9F97D3DFA6",
+        "P-4787456DDC"
+      ],
+      "updated_at": "2026-12-29T16:56:05.623156+00:00"
+    },
+    {
+      "id": "occupational_burnout__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "occupational_burnout",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Co-assessed in Italian COVID-19 healthcare workers (57.9% depression, 65.2% anxiety, 55% PTSD, 25.61% burnout).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A4B2522E4F"
+      ],
+      "updated_at": "2026-12-29T16:56:05.623197+00:00"
+    },
     {
       "id": "insomnia_disorder__comorbid_with__occupational_burnout",
       "source_id": "occupational_burnout",
@@ -470,25 +553,7 @@
       "supporting_paper_ids": [
         "P-A79544B975"
       ],
-      "updated_at": "2026-12-29T09:12:55.128467+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__occupational_burnout",
-      "source_id": "occupational_burnout",
-      "target_id": "major_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.47,
-      "odds_ratio": null,
-      "co_occurrence_pct": 20.0,
-      "directionality": "bidirectional",
-      "description": "ED and MDD showed indistinguishable cortisol/ACTH DEX-CRH non-suppression and oxidative stress profiles, though MDD had higher distress severity.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0639845651",
-        "P-CB6EF34145",
-        "P-FB7B6B1DF0"
-      ],
-      "updated_at": "2026-12-29T09:12:55.128398+00:00"
+      "updated_at": "2026-12-29T16:56:05.623215+00:00"
     }
   ]
 }

@@ -5,7 +5,7 @@ name: "Persistent Depressive Disorder (Dysthymia)"
 paper_count: 299
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "56842dcac9cfa87a410722e0ed5535175d198203085f17989635c4bcf2c69ce8"
+generated_from_sha256: "99840317941502beb17d407d37ed11ad4f9f218db5c8c1966f05c074b49cb58a"
 ---
 
 # Persistent Depressive Disorder (Dysthymia) — Verified Bibliography & Source Catalog
@@ -381,20 +381,6 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (14) {#philosophy_of_psychiatry}
 
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 45% Psy / 30% Soc
-- *controversy fault lines:* Philosophy of psychiatry questions whether DSM/ICD categories—shaped by folk psychology and stigma-driven terminology shifts ('illness' to 'disorder' to 'behavioral')—successfully capture scientifically tractable hidden causal structures.
-> “Concepts of mental disorder are understood differently in the” *(verified verbatim)*
-> “Controversy attaches to these terms, as it does to particular” *(verified verbatim)*
-
-### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
-*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/emotion/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 65% Psy / 15% Soc
-- *interdisciplinary interfaces:* Philosophical analysis of emotion highlights multi-dimensional heterogeneity across transient episodes versus long-lived dispositions, debating whether folk affective categories designate natural kinds or merely interest-dependent theoretical kinds.
-> “This multi-dimensional heterogeneity has led some to conclude that” *(verified verbatim)*
-> “folk emotion categories do not designate natural kinds, either with” *(verified verbatim)*
-
 ### `P-7A83FC5C46` Creativity and Psychopathology: An Interdisciplinary View
 *Rainer M Holm-Hadulla, Frank-Hagen Hofmann, Michael Sperth, Claude-Hélène Mayer* (2021). **Psychopathology**. Abstract · 9 citations · DOI: `10.1159/000511981` — [Source](https://doi.org/10.1159/000511981)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `heterodox_minority` · **BPS:** 20% Bio / 50% Psy / 30% Soc
@@ -406,6 +392,20 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `heterodox_minority` · **BPS:** 40% Bio / 20% Psy / 40% Soc
 - *mainstream vs fringe:* Bioethical analysis notes minority proposals to develop long-acting depot antidepressant injections for chronic depression to overcome adherence barriers, raising complex tensions among beneficence, patient autonomy, nonmaleficence, and socioeconomic justice.
 > “In addition, proposals for depot medication for antidepressants have been made as a possible treatment for chronic depression.” *(verified verbatim)*
+
+### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 45% Psy / 30% Soc
+- *controversy fault lines:* Philosophy of psychiatry questions whether DSM/ICD categories—shaped by folk psychology and stigma-driven terminology shifts ('illness' to 'disorder' to 'behavioral')—successfully capture scientifically tractable hidden causal structures.
+> “Concepts of mental disorder are understood differently in the” *(verified verbatim)*
+> “Controversy attaches to these terms, as it does to particular” *(verified verbatim)*
+
+### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
+*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/emotion/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 65% Psy / 15% Soc
+- *interdisciplinary interfaces:* Philosophical analysis of emotion highlights multi-dimensional heterogeneity across transient episodes versus long-lived dispositions, debating whether folk affective categories designate natural kinds or merely interest-dependent theoretical kinds.
+> “This multi-dimensional heterogeneity has led some to conclude that” *(verified verbatim)*
+> “folk emotion categories do not designate natural kinds, either with” *(verified verbatim)*
 
 ### Additional Surveyed Works (10)
 

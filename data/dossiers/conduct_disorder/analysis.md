@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "conduct_disorder"
 name: "Conduct Disorder"
 run_id: "survey_conduct_diso"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 84.3
 research_depth_score: 74.2
 research_depth_tier: "Substantial"
-weird_pct: 93.4
-generated_from_sha256: "9ac21126a04c73423f1086bcd2b7d9547152e19e8c4fc2517c413446f05cd425"
+weird_pct: 93.3
+generated_from_sha256: "1f8c8633117bf9e159cbce97686a0ebdf19c6f1435b0bd8bcfda98f8b75a6031"
 computed_at: "2026-12-29T14:23:35.616468+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:23:35.616468+00:00"
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.2 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 84.3 / 100 (880 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 93.4% WEIRD / 6.6% Non-WEIRD |
+| WEIRD Institutional Share | 93.3% WEIRD / 6.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -69,8 +69,3 @@ computed_at: "2026-12-29T14:23:35.616468+00:00"
 |---|---|---|---|
 | Antisocial Personality Disorder | `SPECTRUM_OF` | OR 16.0 | `baseline_nosology` |
 | Oppositional Defiant Disorder | `SPECTRUM_OF` | OR 9.5 | `baseline_nosology` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 5.1 | `literature_verified` |
-| Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 56% | `literature_verified` |

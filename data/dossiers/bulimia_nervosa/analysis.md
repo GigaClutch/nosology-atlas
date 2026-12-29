@@ -9,7 +9,7 @@ cross_discipline_index: 81.5
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 94.4
-generated_from_sha256: "39a1bf46c899a496847f92d04e116f2ddbe285715f04d92f03181deedb2b8069"
+generated_from_sha256: "cf966f246206f2be7ae53fa6075d7ef4c9561f93347722f765686b7608b1315b"
 computed_at: "2026-12-29T14:14:45.328733+00:00"
 ---
 
@@ -73,10 +73,12 @@ computed_at: "2026-12-29T14:14:45.328733+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Major Depressive Disorder | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
 | Anorexia Nervosa | `COMORBID_WITH` | 85% | `literature_verified` |
 | Binge-Eating Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
 | Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Anorexia Nervosa | `SPECTRUM_OF` | 35.0% | `baseline_nosology` |
+| Binge-Eating Disorder | `SPECTRUM_OF` | 30.0% | `baseline_nosology` |
+| Borderline Personality Disorder | `COMORBID_WITH` | OR 4.1 | `baseline_nosology` |

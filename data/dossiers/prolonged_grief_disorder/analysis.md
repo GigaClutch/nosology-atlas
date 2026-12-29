@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "prolonged_grief_disorder"
 name: "Prolonged Grief Disorder"
 run_id: "survey_prolonged_gr"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 83.2
 research_depth_score: 74.4
 research_depth_tier: "Substantial"
 weird_pct: 93.4
-generated_from_sha256: "f0b0dc8e49a1ed215129998e62db592bdbbaca33ec0ccf5cf25d425939022f68"
+generated_from_sha256: "95136a20ae8d3306fe4ecdde09c238a794d23bc940d721961aca439c31f4db15"
 computed_at: "2026-12-29T14:36:25.983272+00:00"
 ---
 
@@ -24,8 +24,8 @@ computed_at: "2026-12-29T14:36:25.983272+00:00"
 | Open-Access Full Text | 20 (7.5%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.4 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 83.2 / 100 (1161 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 93.4% WEIRD / 6.6% Non-WEIRD |
@@ -34,7 +34,7 @@ computed_at: "2026-12-29T14:36:25.983272+00:00"
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

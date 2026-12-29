@@ -11,8 +11,8 @@
       "full_text_count": 28,
       "abstract_only_count": 271,
       "full_text_pct": 9.3,
-      "total_citations": 36624,
-      "median_citations": 49.0,
+      "total_citations": 36124,
+      "median_citations": 48.0,
       "median_sample_size": 113,
       "empirical_with_sample_n": 20,
       "year_min": 1984,
@@ -374,12 +374,12 @@
       "meta_analysis": 8
     },
     "weird_analysis": {
-      "weird_pct": 79.4,
-      "non_weird_pct": 20.6,
-      "unknown_geo_count": 19,
-      "known_geo_count": 282,
+      "weird_pct": 79.3,
+      "non_weird_pct": 20.7,
+      "unknown_geo_count": 21,
+      "known_geo_count": 280,
       "by_region": {
-        "North America": 118,
+        "North America": 116,
         "Western & Northern Europe": 61,
         "East & Southeast Asia": 47,
         "Southern & Eastern Europe": 31,
@@ -392,7 +392,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 99
+          "count": 97
         },
         {
           "country": "GB",
@@ -457,102 +457,168 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 20.0,
+        "likelihood_score": 0.47,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-756A62BB8F",
+          "P-374A9B3E9A",
+          "P-DFB53149AA"
+        ],
+        "description": "Major source of symptom overlap complicating clinical recognition of BD-II"
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-96463487DA",
+          "P-687AA84F38",
+          "P-B56AD9E6B6"
+        ],
+        "description": "Shares closer genetic risk correlation with BD-II than with BD-I"
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": 3.34,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-A7203309A3",
+          "P-8CFCEFB090"
+        ],
+        "description": "Significantly more prevalent in BD-II (n=706) than MDD (n=2,540)"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-687AA84F38"
+        ],
+        "description": "Of 33 novel BD loci, 10 overlapped with schizophrenia and 4 with major depression"
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-0D68B88E2A"
+        ],
+        "description": "Co-occurred with BD-II in a Fukushima disaster relief worker, initially masked by hypomania"
+      },
+      {
+        "target_id": "bulimia_nervosa",
+        "target_name": "Bulimia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C2D0D289DB"
+        ],
+        "description": "Strongest eating-disorder overlap observed with hypomania and BD-II spectrum"
+      },
+      {
+        "target_id": "binge_eating_disorder",
+        "target_name": "Binge-Eating Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C2D0D289DB"
+        ],
+        "description": "Strongest eating-disorder overlap observed with hypomania and BD-II spectrum"
+      }
+    ],
     "computed_at": "2026-12-29T14:12:48.648117+00:00"
   },
   "verified_edges": [
     {
+      "id": "bipolar_ii_disorder__comorbid_with__borderline_personality_disorder",
+      "source_id": "bipolar_ii_disorder",
+      "target_id": "borderline_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.47,
+      "odds_ratio": null,
+      "co_occurrence_pct": 20.0,
+      "directionality": "bidirectional",
+      "description": "Major source of symptom overlap complicating clinical recognition of BD-II",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-756A62BB8F",
+        "P-374A9B3E9A",
+        "P-DFB53149AA"
+      ],
+      "updated_at": "2026-12-29T16:56:04.106164+00:00"
+    },
+    {
       "id": "bipolar_ii_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Mentioned as sharing aetiological relationships with schizophrenia and major depressive disorder",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-63632E18B9",
-        "P-91BDBA4A25",
-        "P-65D37A72A2",
-        "P-F2E91789C7",
-        "P-69B46B4A91"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090975+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__bipolar_ii_disorder",
-      "source_id": "adhd",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Bidirectional comorbidity; >95% of bipolar disorder risk variants influence depression risk",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A64AD3458A",
-        "P-A9F3A56515",
-        "P-FE08FA71BF",
-        "P-72E661EF9B",
-        "P-E2BAF7167A",
-        "P-42E9BB058D"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961226+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__complex_ptsd",
-      "source_id": "complex_ptsd",
-      "target_id": "bipolar_ii_disorder",
+      "source_id": "bipolar_ii_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.72,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Exclusion criterion and reason for withdrawal of 2 CPTSD participants from study",
+      "description": "Shares closer genetic risk correlation with BD-II than with BD-I",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-6432F499FE",
-        "P-F1728DBEDF",
-        "P-D52015E8CE"
+        "P-96463487DA",
+        "P-687AA84F38",
+        "P-B56AD9E6B6"
       ],
-      "updated_at": "2026-12-28T14:57:48.117510+00:00"
+      "updated_at": "2026-12-29T16:56:04.106206+00:00"
     },
     {
-      "id": "bipolar_ii_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "social_anxiety_disorder",
-      "target_id": "bipolar_ii_disorder",
+      "id": "adhd__comorbid_with__bipolar_ii_disorder",
+      "source_id": "bipolar_ii_disorder",
+      "target_id": "adhd",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
+      "likelihood_score": 0.72,
+      "odds_ratio": 3.34,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "High comorbidity of anxiety disorders including SAD reported in bipolar disorders.",
+      "description": "Significantly more prevalent in BD-II (n=706) than MDD (n=2,540)",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-E933648C5C",
-        "P-E8EBF4C75C"
+        "P-A7203309A3",
+        "P-8CFCEFB090"
       ],
-      "updated_at": "2026-12-28T21:15:44.086246+00:00"
+      "updated_at": "2026-12-29T16:56:04.106232+00:00"
     },
     {
       "id": "bipolar_ii_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "bipolar_ii_disorder",
+      "source_id": "bipolar_ii_disorder",
+      "target_id": "schizophrenia",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
+      "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "One of the seven common familial diseases studied, yielding 1 genome-wide significant association signal at P<5x10-7",
+      "description": "Of 33 novel BD loci, 10 overlapped with schizophrenia and 4 with major depression",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-15B69D3212",
-        "P-DA8773309F"
+        "P-687AA84F38"
       ],
-      "updated_at": "2026-12-28T21:19:18.703891+00:00"
+      "updated_at": "2026-12-29T16:56:04.106248+00:00"
     },
     {
       "id": "bipolar_ii_disorder__comorbid_with__post_traumatic_stress_disorder",
@@ -568,7 +634,7 @@
       "supporting_paper_ids": [
         "P-0D68B88E2A"
       ],
-      "updated_at": "2026-12-28T21:24:40.930002+00:00"
+      "updated_at": "2026-12-29T16:56:04.106262+00:00"
     },
     {
       "id": "bipolar_ii_disorder__comorbid_with__bulimia_nervosa",
@@ -584,73 +650,23 @@
       "supporting_paper_ids": [
         "P-C2D0D289DB"
       ],
-      "updated_at": "2026-12-28T21:24:40.930016+00:00"
+      "updated_at": "2026-12-29T16:56:04.106276+00:00"
     },
     {
-      "id": "bipolar_ii_disorder__comorbid_with__panic_disorder",
-      "source_id": "panic_disorder",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Comorbid bipolar disorder with panic disorder elevated suicide hazard (HR = 3.20, 95% CI 2.71–3.79).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-77DA53C20D"
-      ],
-      "updated_at": "2026-12-28T21:22:25.776043+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__bipolar_ii_disorder",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Shares genome-wide pleiotropic calcium-channel risk architecture with ASD and other major psychiatric disorders",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-F2E91789C7"
-      ],
-      "updated_at": "2026-12-28T21:23:29.674469+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "tobacco_nicotine_use_disorder",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.54,
-      "odds_ratio": null,
-      "co_occurrence_pct": 32.0,
-      "directionality": "bidirectional",
-      "description": "32% of Costa Rican pedigree sample met bipolar disorder criteria and 32% met lifetime nicotine dependence, with significant genetic correlation.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A8890B0590"
-      ],
-      "updated_at": "2026-12-28T21:10:40.852492+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__borderline_personality_disorder",
+      "id": "binge_eating_disorder__comorbid_with__bipolar_ii_disorder",
       "source_id": "bipolar_ii_disorder",
-      "target_id": "borderline_personality_disorder",
+      "target_id": "binge_eating_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.47,
-      "odds_ratio": 5.6,
-      "co_occurrence_pct": 20.0,
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Major source of symptom overlap complicating clinical recognition of BD-II",
+      "description": "Strongest eating-disorder overlap observed with hypomania and BD-II spectrum",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-756A62BB8F",
-        "P-374A9B3E9A",
-        "P-DFB53149AA"
+        "P-C2D0D289DB"
       ],
-      "updated_at": "2026-12-28T21:24:40.929904+00:00"
+      "updated_at": "2026-12-29T16:56:04.106290+00:00"
     }
   ]
 }

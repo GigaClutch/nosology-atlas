@@ -5,7 +5,7 @@ name: "Gaming Disorder (Internet Gaming Disorder)"
 paper_count: 258
 extracted_count: 44
 full_text_count: 32
-generated_from_sha256: "29d46e3e518a8b4c95de5f34ac5db8d629375fb4da5736125540cb90973956b8"
+generated_from_sha256: "8b349944f6984e5449af97aa2597cf70e54c7eca5f268019d46eda15362f584d"
 ---
 
 # Gaming Disorder (Internet Gaming Disorder) — Verified Bibliography & Source Catalog
@@ -366,7 +366,7 @@ Total verified works: **258** · Extracted: **44** · Open-access full texts: **
 > “We propose an operational definition of behavioural addiction together with a number of exclusion criteria, to avoid pathologizing common behaviours and provide a common ground for further research.” *(verified verbatim)*
 
 ### `P-FD9B0498AB` Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)
-*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
+*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 35% Bio / 15% Psy / 50% Soc
 - *controversy fault lines:* Philosophy of medicine highlights persistent difficulty drawing a clean scientific boundary between disease dysfunction (naturalism) and socially disvalued variation (constructivism and the social model).
 > “Medical model adherents judge disability to be the
@@ -375,7 +375,7 @@ product of a functional impairment or failure in human physiology.” *(verified
 departure from normal or healthy human functioning” *(verified verbatim)*
 
 ### `P-8915286C17` Pleasure (Stanford Encyclopedia of Philosophy)
-*Katz, Leonard D.* (2005). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/pleasure/)
+*Katz, Leonard D.* (2005). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/pleasure/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 15% Bio / 65% Psy / 20% Soc
 - *interdisciplinary interfaces:* Philosophical analyses of pleasure distinguish sensory stimulation from context-dependent hedonic reaction shaped by mood, personal history, and social meaning.
 > “Pleasure most commonly backgrounds the experience of someone cheerful

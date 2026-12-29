@@ -11,12 +11,13 @@
       "full_text_count": 14,
       "abstract_only_count": 29,
       "full_text_pct": 31.8,
-      "total_citations": 23740,
-      "median_citations": 54.5,
+      "total_citations": 23240,
+      "median_citations": 41.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1994,
-      "year_max": 2022
+      "year_max": 2022,
+      "bps_framing_divergence": 0.0
     },
     "publication_timeline": [
       {
@@ -291,11 +292,7 @@
       "resolved_reference_edges": 282,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -309,13 +306,13 @@
       "philosophical_conceptual": 2
     },
     "weird_analysis": {
-      "weird_pct": 78.6,
-      "non_weird_pct": 21.4,
-      "unknown_geo_count": 2,
-      "known_geo_count": 42,
+      "weird_pct": 77.5,
+      "non_weird_pct": 22.5,
+      "unknown_geo_count": 4,
+      "known_geo_count": 40,
       "by_region": {
         "Western & Northern Europe": 13,
-        "North America": 12,
+        "North America": 10,
         "Southern & Eastern Europe": 5,
         "Oceania": 5,
         "East & Southeast Asia": 4,
@@ -326,7 +323,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 12
+          "count": 10
         },
         {
           "country": "GB",
@@ -367,28 +364,28 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
-    "research_depth": null,
+    "validity_index": null,
+    "controversy_index": null,
+    "research_depth": {
+      "score": 62.0,
+      "tier": "Moderate",
+      "corpus_scale_pts": 20.0,
+      "deep_extraction_pts": 0.0,
+      "full_text_pts": 14.0,
+      "disciplinary_breadth_pts": 15.0,
+      "citation_graph_pts": 8.0,
+      "context_audit_pts": 5.0,
+      "papers_scanned": 44,
+      "papers_deep_extracted": 0,
+      "full_text_count": 14,
+      "disciplines_covered": 7,
+      "disciplines_well_covered": 7,
+      "resolved_reference_edges": 282,
+      "has_global_timeline": true,
+      "is_audited": false
+    },
     "comorbidity_updates": [],
     "computed_at": "2026-12-28T21:29:54.788073+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "functional_neurological_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "functional_neurological_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.0,
-      "co_occurrence_pct": 32.0,
-      "directionality": "bidirectional",
-      "description": "Complex conversion disorders share elevated hypnotizability and dissociative features with somatization disorder.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-520D60CC8E"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412394+00:00"
-    }
-  ]
+  "verified_edges": []
 }

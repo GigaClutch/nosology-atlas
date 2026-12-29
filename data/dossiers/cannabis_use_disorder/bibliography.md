@@ -5,7 +5,7 @@ name: "Cannabis Use Disorder"
 paper_count: 262
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "e4d80fd097d61b1a4ae5ad0716a0499820ac914b2a9fb30d88bdc4d1efb5100f"
+generated_from_sha256: "ab4042415a9750c80e13f2b699ecb417de732e25842c6044f1a6d1d09554495f"
 ---
 
 # Cannabis Use Disorder — Verified Bibliography & Source Catalog
@@ -207,8 +207,6 @@ Total verified works: **262** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (14) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-73FD956DD2`** Pacek LR, Martins SS, Crum RM (2013). *The bidirectional relationships between alcohol, cannabis, co-occurring alcohol and cannabis use disorders with major depressive disorder: results from a national sample*. Journal of affective disorders · 121 cites · `10.1016/j.jad.2012.11.059` ([Source](https://doi.org/10.1016/j.jad.2012.11.059))
 - **`P-57F74A67E5`** Bonn-Miller MO, Heinz AJ, Smith EV et al. (2016). *Preliminary Development of a Brief Cannabis Use Disorder Screening Tool: The Cannabis Use Disorder Identification Test Short-Form*. Cannabis and cannabinoid research · 99 cites · `10.1089/can.2016.0022` ([Source](https://doi.org/10.1089/can.2016.0022))
 - **`P-B7C754C947`** Goel A, McGuinness B, Jivraj NK et al. (2020). *Cannabis Use Disorder and Perioperative Outcomes in Major Elective Surgeries: A Retrospective Cohort Analysis*. Anesthesiology · 93 cites · `10.1097/aln.0000000000003067` ([Source](https://doi.org/10.1097/aln.0000000000003067))
@@ -221,6 +219,8 @@ Total verified works: **262** · Extracted: **0** · Open-access full texts: **2
 - **`P-4406A19A0E`** Potnuru PP, Jonna S, Williams GW 2nd (2023). *Cannabis Use Disorder and Perioperative Complications*. JAMA surgery · 51 cites · `10.1001/jamasurg.2023.2403` ([Source](https://doi.org/10.1001/jamasurg.2023.2403))
 - **`P-DB0F6FA17B`** Sultan RS, Zhang AW, Olfson M et al. (2023). *Nondisordered Cannabis Use Among US Adolescents*. JAMA network open · 48 cites · `10.1001/jamanetworkopen.2023.11294` ([Source](https://doi.org/10.1001/jamanetworkopen.2023.11294))
 - **`P-F839E61FF9`** Matson TE, Lapham GT, Bobb JF et al. (2022). *Validity of the Single-Item Screen-Cannabis (SIS-C) for Cannabis Use Disorder Screening in Routine Care*. JAMA network open · 42 cites · `10.1001/jamanetworkopen.2022.39772` ([Source](https://doi.org/10.1001/jamanetworkopen.2022.39772))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (38) {#epidemiology_public_health}
 

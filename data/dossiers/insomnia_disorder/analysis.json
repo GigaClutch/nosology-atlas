@@ -11,7 +11,7 @@
       "full_text_count": 30,
       "abstract_only_count": 188,
       "full_text_pct": 10.7,
-      "total_citations": 181405,
+      "total_citations": 180905,
       "median_citations": 325.0,
       "median_sample_size": 602,
       "empirical_with_sample_n": 19,
@@ -382,12 +382,12 @@
       "genetics_gwas": 1
     },
     "weird_analysis": {
-      "weird_pct": 83.0,
-      "non_weird_pct": 17.0,
-      "unknown_geo_count": 10,
-      "known_geo_count": 271,
+      "weird_pct": 82.9,
+      "non_weird_pct": 17.1,
+      "unknown_geo_count": 12,
+      "known_geo_count": 269,
       "by_region": {
-        "North America": 132,
+        "North America": 130,
         "Western & Northern Europe": 70,
         "East & Southeast Asia": 33,
         "Oceania": 15,
@@ -400,7 +400,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 106
+          "count": 104
         },
         {
           "country": "CA",
@@ -466,60 +466,158 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": 39.8,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.95,
+        "supporting_paper_count": 10,
+        "supporting_paper_ids": [
+          "P-37D8EBFF5A",
+          "P-7CB550AE37",
+          "P-76CD5DAF9C",
+          "P-62EFE2515E",
+          "P-1204B65C0F",
+          "P-490FD201B4",
+          "P-78FB2A757C",
+          "P-52EBF903AB"
+        ],
+        "description": "Considerable proportions of COVID-19 healthcare workers (n=1,257) co-reported symptoms of depression, anxiety, insomnia, and distress."
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-1204B65C0F",
+          "P-52EBF903AB"
+        ],
+        "description": "Cited in background as frequent psychiatric and metabolic comorbidities among patients with insomnia."
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-52EBF903AB"
+        ],
+        "description": "Clinical validation cohort (n=125) spanned GAD (n=37), major depression (n=35), schizophrenia (n=28), and primary insomnia (n=25); PSQI correlated strongly with GHQ-12 psychiatric morbidity (r=0.54)."
+      },
+      {
+        "target_id": "alzheimers_neurocognitive_disorder",
+        "target_name": "Major Neurocognitive Disorder (Alzheimer's Disease)",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-9E84E037B9"
+        ],
+        "description": "Review claims Heartfulness meditation suppresses Alzheimer's risk alongside improving chronic insomnia."
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-26E3A84E1C"
+        ],
+        "description": "Transdiagnostic outpatient cohort (n=400) comprised 72% depression, 20% primary insomnia (n=81), 18% PTSD, 12% panic disorder, and 9% agoraphobia."
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-26E3A84E1C"
+        ],
+        "description": "Transdiagnostic outpatient cohort (n=400) comprised 72% depression, 20% primary insomnia (n=81), 18% PTSD, 12% panic disorder, and 9% agoraphobia."
+      },
+      {
+        "target_id": "agoraphobia",
+        "target_name": "Agoraphobia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-26E3A84E1C"
+        ],
+        "description": "Transdiagnostic outpatient cohort (n=400) comprised 72% depression, 20% primary insomnia (n=81), 18% PTSD, 12% panic disorder, and 9% agoraphobia."
+      }
+    ],
     "computed_at": "2026-12-29T14:01:44.247276+00:00"
   },
   "verified_edges": [
     {
       "id": "insomnia_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "insomnia_disorder",
+      "source_id": "insomnia_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.95,
       "odds_ratio": 39.8,
-      "co_occurrence_pct": 65.0,
-      "directionality": "bidirectional",
-      "description": "Sleep disturbance acts as a modifiable source of chronic low-grade inflammation mediating depression risk and neuroprogression.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-62EFE2515E",
-        "P-490FD201B4",
-        "P-57342D3456",
-        "P-36BA9F0AFB"
-      ],
-      "updated_at": "2026-12-28T21:15:33.521421+00:00"
-    },
-    {
-      "id": "insomnia_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "insomnia_disorder",
-      "target_id": "social_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Grouped directly with insomnia as a unified 'anxiety and insomnia' factor in the 28-item General Health Questionnaire.",
+      "description": "Considerable proportions of COVID-19 healthcare workers (n=1,257) co-reported symptoms of depression, anxiety, insomnia, and distress.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-591CA207B0"
+        "P-37D8EBFF5A",
+        "P-7CB550AE37",
+        "P-76CD5DAF9C",
+        "P-62EFE2515E",
+        "P-1204B65C0F",
+        "P-490FD201B4",
+        "P-78FB2A757C",
+        "P-52EBF903AB"
       ],
-      "updated_at": "2026-12-28T21:15:33.521346+00:00"
+      "updated_at": "2026-12-29T16:55:58.099456+00:00"
     },
     {
       "id": "insomnia_disorder__comorbid_with__schizophrenia",
       "source_id": "insomnia_disorder",
       "target_id": "schizophrenia",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
+      "likelihood_score": 0.64,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Cited in background as frequent psychiatric and metabolic comorbidities among patients with insomnia.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-1204B65C0F"
+        "P-1204B65C0F",
+        "P-52EBF903AB"
       ],
-      "updated_at": "2026-12-28T21:15:33.521443+00:00"
+      "updated_at": "2026-12-29T16:55:58.099494+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__insomnia_disorder",
+      "source_id": "insomnia_disorder",
+      "target_id": "generalized_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Clinical validation cohort (n=125) spanned GAD (n=37), major depression (n=35), schizophrenia (n=28), and primary insomnia (n=25); PSQI correlated strongly with GHQ-12 psychiatric morbidity (r=0.54).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-52EBF903AB"
+      ],
+      "updated_at": "2026-12-29T16:55:58.099512+00:00"
     },
     {
       "id": "alzheimers_neurocognitive_disorder__comorbid_with__insomnia_disorder",
@@ -535,7 +633,23 @@
       "supporting_paper_ids": [
         "P-9E84E037B9"
       ],
-      "updated_at": "2026-12-28T21:15:33.521518+00:00"
+      "updated_at": "2026-12-29T16:55:58.099527+00:00"
+    },
+    {
+      "id": "insomnia_disorder__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "insomnia_disorder",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Transdiagnostic outpatient cohort (n=400) comprised 72% depression, 20% primary insomnia (n=81), 18% PTSD, 12% panic disorder, and 9% agoraphobia.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-26E3A84E1C"
+      ],
+      "updated_at": "2026-12-29T16:55:58.099541+00:00"
     },
     {
       "id": "insomnia_disorder__comorbid_with__panic_disorder",
@@ -551,39 +665,23 @@
       "supporting_paper_ids": [
         "P-26E3A84E1C"
       ],
-      "updated_at": "2026-12-28T21:15:33.521531+00:00"
+      "updated_at": "2026-12-29T16:55:58.099555+00:00"
     },
     {
-      "id": "generalized_anxiety_disorder__comorbid_with__insomnia_disorder",
-      "source_id": "generalized_anxiety_disorder",
-      "target_id": "insomnia_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.0,
-      "co_occurrence_pct": 60.0,
-      "directionality": "bidirectional",
-      "description": "Clinical validation cohort (n=125) spanned GAD (n=37), major depression (n=35), schizophrenia (n=28), and primary insomnia (n=25); PSQI correlated strongly with GHQ-12 psychiatric morbidity (r=0.54).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-52EBF903AB"
-      ],
-      "updated_at": "2026-12-28T21:15:33.521503+00:00"
-    },
-    {
-      "id": "insomnia_disorder__comorbid_with__occupational_burnout",
-      "source_id": "occupational_burnout",
-      "target_id": "insomnia_disorder",
+      "id": "agoraphobia__comorbid_with__insomnia_disorder",
+      "source_id": "insomnia_disorder",
+      "target_id": "agoraphobia",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Prospective cohorts identify burnout as a predictor of depressive symptoms, insomnia, psychotropic medication use, and mental disorder hospitalization.",
+      "description": "Transdiagnostic outpatient cohort (n=400) comprised 72% depression, 20% primary insomnia (n=81), 18% PTSD, 12% panic disorder, and 9% agoraphobia.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-A79544B975"
+        "P-26E3A84E1C"
       ],
-      "updated_at": "2026-12-29T09:12:55.128467+00:00"
+      "updated_at": "2026-12-29T16:55:58.099568+00:00"
     }
   ]
 }

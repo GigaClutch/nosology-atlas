@@ -9,7 +9,7 @@ cross_discipline_index: 64.1
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 87.2
-generated_from_sha256: "27e1ac05c3a8135974513d9ab3f7a35b23c8a5bcb94ea1d242a77f40f9b57d37"
+generated_from_sha256: "7696892beaacd0e7b18d26523e9d3e558fd8585b302dad2092898a9769945e72"
 computed_at: "2026-12-29T10:04:42.528773+00:00"
 ---
 
@@ -73,18 +73,18 @@ computed_at: "2026-12-29T10:04:42.528773+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | OR 6.5 | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Cannabis Use Disorder | `COMORBID_WITH` | OR 4.2 | `literature_verified` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 3.3 | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 3.8 | `literature_verified` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 4.8 | `literature_verified` |
-| Catatonia | `COMORBID_WITH` | OR 6.0 | `literature_verified` |
+| Cannabis Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Schizoaffective Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Catatonia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 56% | `literature_verified` |
+| Dementia Praecox (Historical Construct) | `HISTORICAL_PREDECESSOR` | 95% | `baseline_nosology` |
+| Schizoaffective Disorder | `SPECTRUM_OF` | 88% | `baseline_nosology` |
+| Schizophreniform Disorder | `SPECTRUM_OF` | 86% | `baseline_nosology` |
+| Schizotypal Personality Disorder | `SPECTRUM_OF` | OR 7.2 | `baseline_nosology` |
+| Attenuated Psychosis Syndrome | `SPECTRUM_OF` | 22.0% | `baseline_nosology` |
+| Bipolar I Disorder | `SPECTRUM_OF` | OR 5.8 | `baseline_nosology` |
+| Delusional Disorder | `SPECTRUM_OF` | 74% | `baseline_nosology` |
+| Brief Psychotic Disorder | `DIFFERENTIAL_BOUNDARY` | 72% | `baseline_nosology` |
+| Narcolepsy | `DIFFERENTIAL_BOUNDARY` | 56% | `baseline_nosology` |

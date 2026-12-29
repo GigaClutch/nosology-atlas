@@ -11,7 +11,7 @@
       "full_text_count": 28,
       "abstract_only_count": 137,
       "full_text_pct": 15.0,
-      "total_citations": 151323,
+      "total_citations": 150823,
       "median_citations": 629.0,
       "median_sample_size": 174,
       "empirical_with_sample_n": 14,
@@ -376,10 +376,10 @@
     "weird_analysis": {
       "weird_pct": 97.2,
       "non_weird_pct": 2.8,
-      "unknown_geo_count": 7,
-      "known_geo_count": 180,
+      "unknown_geo_count": 9,
+      "known_geo_count": 178,
       "by_region": {
-        "North America": 98,
+        "North America": 96,
         "Western & Northern Europe": 65,
         "Oceania": 7,
         "Southern & Eastern Europe": 5,
@@ -391,7 +391,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 88
+          "count": 86
         },
         {
           "country": "GB",
@@ -455,45 +455,155 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-8F089D6792"
+        ],
+        "description": "NESARC-III (N=36,309) found significant associations between DSM-5 AUD and BPD across all severity levels (OR range 1.2–6.4 across comorbid conditions)"
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 5,
+        "supporting_paper_ids": [
+          "P-424BD732C5",
+          "P-BAC5D08169",
+          "P-D5AE628346",
+          "P-4C7C54BDC1",
+          "P-30918BFFC8"
+        ],
+        "description": "Significantly associated with BPD; severe comorbid depression may warrant targeted pharmacotherapy"
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-424BD732C5",
+          "P-30918BFFC8",
+          "P-46428463FF"
+        ],
+        "description": "Significantly associated with BPD alongside depressive, substance use, ADHD, bipolar, and bulimia disorders"
+      },
+      {
+        "target_id": "conduct_disorder",
+        "target_name": "Conduct Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-D5AE628346"
+        ],
+        "description": "Externalizing symptoms frequently precede or co-develop with BPD in adolescence"
+      },
+      {
+        "target_id": "avoidant_personality_disorder",
+        "target_name": "Avoidant Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-30918BFFC8"
+        ],
+        "description": "Among the most common co-occurring diagnoses in BPD families"
+      },
+      {
+        "target_id": "complex_ptsd",
+        "target_name": "Complex Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-46428463FF",
+          "P-25B1628AE9"
+        ],
+        "description": "Potentially comorbid yet empirically distinct from BPD along a stress-response and dissociation continuum"
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-76E496165E"
+        ],
+        "description": "Overlapping behavioral presentations lead to frequent perceived misdiagnosis of autistic adults (especially women) with BPD/EUPD"
+      }
+    ],
     "computed_at": "2026-12-29T14:06:48.907527+00:00"
   },
   "verified_edges": [
-    {
-      "id": "borderline_personality_disorder__comorbid_with__complex_ptsd",
-      "source_id": "complex_ptsd",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Marked overlap with DID; better-researched with validated treatment options",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-59A59864FE",
-        "P-25B1628AE9",
-        "P-617D9A7253",
-        "P-C6A7585573",
-        "P-455ACA7813"
-      ],
-      "updated_at": "2026-12-28T14:57:48.117435+00:00"
-    },
     {
       "id": "alcohol_use_disorder__comorbid_with__borderline_personality_disorder",
       "source_id": "borderline_personality_disorder",
       "target_id": "alcohol_use_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 4.4,
-      "co_occurrence_pct": 48.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "NESARC-III (N=36,309) found significant associations between DSM-5 AUD and BPD across all severity levels (OR range 1.2–6.4 across comorbid conditions)",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-8F089D6792"
       ],
-      "updated_at": "2026-12-29T08:50:16.058292+00:00"
+      "updated_at": "2026-12-29T16:56:01.498720+00:00"
+    },
+    {
+      "id": "borderline_personality_disorder__comorbid_with__major_depressive_disorder",
+      "source_id": "borderline_personality_disorder",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Significantly associated with BPD; severe comorbid depression may warrant targeted pharmacotherapy",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-424BD732C5",
+        "P-BAC5D08169",
+        "P-D5AE628346",
+        "P-4C7C54BDC1",
+        "P-30918BFFC8"
+      ],
+      "updated_at": "2026-12-29T16:56:01.498763+00:00"
+    },
+    {
+      "id": "borderline_personality_disorder__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "borderline_personality_disorder",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Significantly associated with BPD alongside depressive, substance use, ADHD, bipolar, and bulimia disorders",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-424BD732C5",
+        "P-30918BFFC8",
+        "P-46428463FF"
+      ],
+      "updated_at": "2026-12-29T16:56:01.498782+00:00"
     },
     {
       "id": "borderline_personality_disorder__comorbid_with__conduct_disorder",
@@ -509,7 +619,7 @@
       "supporting_paper_ids": [
         "P-D5AE628346"
       ],
-      "updated_at": "2026-12-29T08:50:16.058401+00:00"
+      "updated_at": "2026-12-29T16:56:01.498797+00:00"
     },
     {
       "id": "avoidant_personality_disorder__comorbid_with__borderline_personality_disorder",
@@ -525,7 +635,24 @@
       "supporting_paper_ids": [
         "P-30918BFFC8"
       ],
-      "updated_at": "2026-12-29T08:50:16.058414+00:00"
+      "updated_at": "2026-12-29T16:56:01.498811+00:00"
+    },
+    {
+      "id": "borderline_personality_disorder__comorbid_with__complex_ptsd",
+      "source_id": "borderline_personality_disorder",
+      "target_id": "complex_ptsd",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Potentially comorbid yet empirically distinct from BPD along a stress-response and dissociation continuum",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-46428463FF",
+        "P-25B1628AE9"
+      ],
+      "updated_at": "2026-12-29T16:56:01.498826+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__borderline_personality_disorder",
@@ -541,105 +668,7 @@
       "supporting_paper_ids": [
         "P-76E496165E"
       ],
-      "updated_at": "2026-12-29T08:50:16.058435+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.8,
-      "co_occurrence_pct": 60.0,
-      "directionality": "bidirectional",
-      "description": "Symptom overlap complicates recognition of BD-II",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-756A62BB8F"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090637+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "post_traumatic_stress_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.4,
-      "co_occurrence_pct": 48.0,
-      "directionality": "bidirectional",
-      "description": "Highlighted as a primary differential diagnosis requiring differentiation from complex PTSD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-617D9A7253"
-      ],
-      "updated_at": "2026-12-28T21:19:51.061995+00:00"
-    },
-    {
-      "id": "bipolar_i_disorder__comorbid_with__borderline_personality_disorder",
-      "source_id": "bipolar_i_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Symptom overlap complicates diagnostic differentiation from bipolar II disorder",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-756A62BB8F"
-      ],
-      "updated_at": "2026-12-28T21:20:51.580153+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Present in the reported 31-year-old emergency department SSD case.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-C7A34C7D45"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412257+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__pathological_demand_avoidance",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Frequent differential misdiagnosis in autistic girls and women.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-20DF1EB389"
-      ],
-      "updated_at": "2026-12-29T09:18:59.294851+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__borderline_personality_disorder",
-      "source_id": "bipolar_ii_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.47,
-      "odds_ratio": 5.6,
-      "co_occurrence_pct": 20.0,
-      "directionality": "bidirectional",
-      "description": "Major source of symptom overlap complicating clinical recognition of BD-II",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-756A62BB8F",
-        "P-374A9B3E9A",
-        "P-DFB53149AA"
-      ],
-      "updated_at": "2026-12-28T21:24:40.929904+00:00"
+      "updated_at": "2026-12-29T16:56:01.498840+00:00"
     }
   ]
 }

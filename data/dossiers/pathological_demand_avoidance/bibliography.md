@@ -5,7 +5,7 @@ name: "Pathological Demand Avoidance (Extreme Demand Avoidance)"
 paper_count: 73
 extracted_count: 42
 full_text_count: 18
-generated_from_sha256: "7b0a4770487d8627a61fe059d112258b06c6683aaf78b71fbaa9212d9c7055ab"
+generated_from_sha256: "c9e61ceb26e20a0e3a20dd0c4348f4a26d9dfdda88903b7556575e9572dcad83"
 ---
 
 # Pathological Demand Avoidance (Extreme Demand Avoidance) — Verified Bibliography & Source Catalog
@@ -235,21 +235,6 @@ Total verified works: **73** · Extracted: **42** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (5) {#philosophy_of_psychiatry}
 
-### `P-C51631D3C6` Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)
-*Wasserman, David* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/disability/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 15% Psy / 55% Soc
-- *controversy fault lines:* Contrasting medical and social models of disability highlights the epistemic clash between locating impairment inside an individual's pathology versus locating disablement in unaccommodating institutional environments.
-> “The medical model explains disability disadvantage in terms
-of pathological states of the body and mind themselves.” *(verified verbatim)*
-
-### `P-D2F3665B4B` Natural Kinds (Stanford Encyclopedia of Philosophy)
-*Bird, Alexander* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/natural-kinds/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 25% Psy / 50% Soc
-- *interdisciplinary interfaces:* Philosophy of science distinguishes genuinely natural kinds existing independently of human interests from conventional categories whose boundaries are drawn by observers—directly framing debates over whether PDA is a natural kind.
-> “As regards the first question, the general problem is to determine
-which of the kinds to which science makes appeal, if any, correspond
-to real natural kinds” *(verified verbatim)*
-
 ### `P-35D089D3BF` Pioneering, prodigious and perspicacious: Grunya Efimovna Sukhareva’s life and contribution to conceptualising autism and schizophrenia
 *David Ariel Sher, Jenny Louise Gibson* (2021). **European Child & Adolescent Psychiatry**. OA Full Text · 90 citations · DOI: `10.1007/s00787-021-01875-7` — [Source](https://doi.org/10.1007/s00787-021-01875-7)
 - **Design:** `historical` · **Epistemic Tier:** `historical` · **BPS:** 15% Bio / 35% Psy / 50% Soc
@@ -261,6 +246,21 @@ to real natural kinds” *(verified verbatim)*
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 45% Bio / 35% Psy / 20% Soc
 - *interdisciplinary interfaces:* Comparing Newson's PDA, Wing's Asperger's syndrome, and Asperger's autistic psychopathy illustrates competing nosological styles—emphasizing rare idiosyncratic versus common traits—and reveals why rare ASD genetic diagnoses still cannot identify specific psychopathological natural kinds.
 > “A comparison of Newson's pathological demand avoidance and Wing's Asperger's syndrome with Asperger's autistic psychopathy highlights different ways of approaching psychopathological descriptions and diagnosis” *(verified verbatim)*
+
+### `P-C51631D3C6` Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)
+*Wasserman, David* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/disability/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 15% Psy / 55% Soc
+- *controversy fault lines:* Contrasting medical and social models of disability highlights the epistemic clash between locating impairment inside an individual's pathology versus locating disablement in unaccommodating institutional environments.
+> “The medical model explains disability disadvantage in terms
+of pathological states of the body and mind themselves.” *(verified verbatim)*
+
+### `P-D2F3665B4B` Natural Kinds (Stanford Encyclopedia of Philosophy)
+*Bird, Alexander* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/natural-kinds/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 25% Psy / 50% Soc
+- *interdisciplinary interfaces:* Philosophy of science distinguishes genuinely natural kinds existing independently of human interests from conventional categories whose boundaries are drawn by observers—directly framing debates over whether PDA is a natural kind.
+> “As regards the first question, the general problem is to determine
+which of the kinds to which science makes appeal, if any, correspond
+to real natural kinds” *(verified verbatim)*
 
 ### Additional Surveyed Works (1)
 

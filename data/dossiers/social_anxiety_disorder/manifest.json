@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "social_anxiety_disorder",
   "run_id": "wave0_social_anxie",
-  "updated_at": "2026-12-29T16:01:47.566982+00:00",
-  "manifest_sha256": "1b315dd4a95a428d78bc32119aa52e433ac75dd45e8bdb1def4324025b7c89db",
+  "updated_at": "2026-12-29T16:55:59.313840+00:00",
+  "manifest_sha256": "7c0fbf00c29f15c8e72e932042c17f9979bbd2cbed38471ffd5e0c9f1ec966c4",
   "research_level": "core_hub",
   "paper_count": 297,
   "extracted_count": 44,
@@ -16,7 +16,7 @@
     "social": 0.247
   },
   "interdisciplinary_cohesion": 57.6,
-  "weird_pct": 84.4,
+  "weird_pct": 84.3,
   "research_depth_score": 98.7,
   "research_depth_tier": "Comprehensive",
   "audit_score": 88.0,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 297 works); 27 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "966f3a70b97f38ea19141fd4b76191316f1268593808009172d69b49a180c0fa",
+      "sha256": "153e83aa10db0f815a42f6cda35e082631a10ee74af1c8f9e89f7f797d9e8d71",
       "word_count": 18817,
-      "generated_at": "2026-12-29T16:01:47.564178+00:00",
+      "generated_at": "2026-12-29T16:55:59.304314+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "966f3a70b97f38ea19141fd4b76191316f1268593808009172d69b49a180c0fa",
+      "source_bib_sha256": "153e83aa10db0f815a42f6cda35e082631a10ee74af1c8f9e89f7f797d9e8d71",
       "source_bib_paper_count": 297,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "61a09534a7a9d2ae9accd52ba5d5d10fb25d11b96bf26fff43e14894643f679b",
-      "word_count": 328,
+      "sha256": "799a494f0d263a1988c174f40e8d7ba1cfedf78d12d76feae7f19d59ceb79b77",
+      "word_count": 321,
       "generated_at": "2026-12-29T14:03:01.442796+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "966f3a70b97f38ea19141fd4b76191316f1268593808009172d69b49a180c0fa",
+      "source_bib_sha256": "153e83aa10db0f815a42f6cda35e082631a10ee74af1c8f9e89f7f797d9e8d71",
       "source_bib_paper_count": 297,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 297 works); 27 off-topic core source(s) flagged by relevance triage"
     }
   }

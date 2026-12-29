@@ -193,6 +193,16 @@ class DossierStore:
                         entry.stale_reason = reason
         return self._save_manifest(manifest)
 
+    def write_node_metadata(self, node: DiagnosisNode) -> str:
+        """Persist DiagnosisNode definition in the dossier folder so custom conditions survive DB rebuilds."""
+        return atomic_write_json(self.diag_dir(node.id) / "node.json", node.model_dump())
+
+    def read_node_metadata(self, diagnosis_id: str) -> DiagnosisNode | None:
+        nf = self.diag_dir(diagnosis_id) / "node.json"
+        if not nf.exists():
+            return None
+        return DiagnosisNode.model_validate_json(nf.read_text(encoding="utf-8"))
+
     def write_analysis(
         self,
         *,
@@ -201,6 +211,7 @@ class DossierStore:
         edges: list[ComorbidityEdge],
         diag_names: dict[str, str],
         preliminary: bool = False,
+        mark_main_stale: bool = True,
     ) -> DossierManifest:
         verified_edges = [e for e in edges if e.evidence_source == "literature_verified"]
         payload = {
@@ -216,6 +227,8 @@ class DossierStore:
         atomic_write_text(ddir / "analysis.md", md_text)
 
         manifest = self._get_or_create_manifest(node.id)
+        prev_an_entry = manifest.documents.get("analysis")
+        prev_an_sha = prev_an_entry.sha256 if prev_an_entry else ""
         bib_entry = manifest.documents.get("bibliography")
         bib_sha = bib_entry.sha256 if bib_entry else ""
         if analysis.run_id:
@@ -240,6 +253,12 @@ class DossierStore:
             source_bib_paper_count=manifest.paper_count or None,
             stale_reason="",
         )
+        if mark_main_stale and prev_an_sha and prev_an_sha != json_sha:
+            main_entry = manifest.documents.get("main")
+            if main_entry and main_entry.status == "ready" and main_entry.source_analysis_sha256 != json_sha:
+                main_entry.status = "stale"
+                if not main_entry.stale_reason:
+                    main_entry.stale_reason = "Bibliometric analysis statistics updated"
         return self._save_manifest(manifest)
 
     def write_core_hub(
@@ -263,6 +282,8 @@ class DossierStore:
         manifest = self._get_or_create_manifest(node.id)
         bib_entry = manifest.documents.get("bibliography")
         bib_sha = bib_entry.sha256 if bib_entry else ""
+        an_entry = manifest.documents.get("analysis")
+        an_sha = an_entry.sha256 if an_entry else ""
         manifest.run_id = hub.run_id
         manifest.validity_index = hub.validity_index
         manifest.controversy_index = hub.controversy_index
@@ -278,6 +299,7 @@ class DossierStore:
             generated_at=hub.generated_at,
             source_bib_sha256=bib_sha,
             source_bib_paper_count=manifest.paper_count or None,
+            source_analysis_sha256=an_sha,
             stale_reason="",
         )
         if mark_existing_tiers_stale and prev_main_sha and prev_main_sha != md_sha:

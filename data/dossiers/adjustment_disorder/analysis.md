@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "adjustment_disorder"
 name: "Adjustment Disorder"
 run_id: "survey_adjustment_d"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 84.4
 research_depth_score: 74.4
 research_depth_tier: "Substantial"
-weird_pct: 84.6
-generated_from_sha256: "eb986ce1e5c99e05bad823e39f9d3115392ece7378eb870d148b300550b46366"
+weird_pct: 84.5
+generated_from_sha256: "64c8f96e08d3833c83951327e1546cf2070e0f0fecaf6a8ec6e173faf7123006"
 computed_at: "2026-12-29T14:22:24.587215+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:22:24.587215+00:00"
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.4 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 84.4 / 100 (1071 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 84.6% WEIRD / 15.4% Non-WEIRD |
+| WEIRD Institutional Share | 84.5% WEIRD / 15.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -66,4 +66,3 @@ computed_at: "2026-12-29T14:22:24.587215+00:00"
 |---|---|---|---|
 | Occupational Burnout | `SYMPTOM_OVERLAP` | 73% | `baseline_nosology` |
 | Major Depressive Disorder | `DIFFERENTIAL_BOUNDARY` | 70% | `baseline_nosology` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |

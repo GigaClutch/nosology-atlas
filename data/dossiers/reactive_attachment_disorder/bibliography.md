@@ -5,7 +5,7 @@ name: "Reactive Attachment Disorder"
 paper_count: 43
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "d7f98d1dc690df0accd729a6dfd7aa633c39f18aaa8d76c9988de1ddfe4a4562"
+generated_from_sha256: "c4bd52a243631a24ad5a4ba320ee18547bc19964e62f97b7abe4419c25452e29"
 ---
 
 # Reactive Attachment Disorder — Verified Bibliography & Source Catalog
@@ -62,8 +62,8 @@ Total verified works: **43** · Extracted: **0** · Open-access full texts: **14
 ## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 
 - **`P-B9F0499DE5`** D. Corydon Hammond (2011). *What is Neurofeedback: An Update*. Journal of Neurotherapy · 463 cites · `10.1080/10874208.2011.623090` ([Source](https://doi.org/10.1080/10874208.2011.623090))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/memory/))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/memory/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

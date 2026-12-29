@@ -5,7 +5,7 @@ name: "Opioid Use Disorder"
 paper_count: 257
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "5bc458e94d4459c90a913743b00f0032782f1ee4f5c7e2a18486f6ba372d62a9"
+generated_from_sha256: "6e579de1510270da385799ec18acb069234b5924aa005e3433eda7cfde6d8381"
 ---
 
 # Opioid Use Disorder — Verified Bibliography & Source Catalog
@@ -217,8 +217,6 @@ Total verified works: **257** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (18) {#philosophy_of_psychiatry}
 
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
-- **`P-F5850C4B82`** Aydede, Murat (2005). *Pain (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/pain/))
 - **`P-D23EE20B4A`** Goedel WC, Shapiro A, Cerdá M et al. (2020). *Association of Racial/Ethnic Segregation With Treatment Capacity for Opioid Use Disorder in Counties in the United States*. JAMA network open · 241 cites · `10.1001/jamanetworkopen.2020.3711` ([Source](https://doi.org/10.1001/jamanetworkopen.2020.3711))
 - **`P-3E9BCD1816`** Hadland SE, Bagley SM, Rodean J et al. (2018). *Receipt of Timely Addiction Treatment and Association of Early Medication Treatment With Retention in Care Among Youths With Opioid Use Disorder*. JAMA pediatrics · 186 cites · `10.1001/jamapediatrics.2018.2143` ([Source](https://doi.org/10.1001/jamapediatrics.2018.2143))
 - **`P-42D72E2C03`** Rich JD, McKenzie M, Larney S et al. (2015). *Methadone continuation versus forced withdrawal on incarceration in a combined US prison and jail: a randomised, open-label trial*. Lancet (London, England) · 168 cites · `10.1016/s0140-6736(14)62338-2` ([Source](https://doi.org/10.1016/s0140-6736(14)62338-2))
@@ -235,6 +233,8 @@ Total verified works: **257** · Extracted: **0** · Open-access full texts: **2
 - **`P-AADEF46F1E`** Luo F, Li M, Florence C (2021). *State-Level Economic Costs of Opioid Use Disorder and Fatal Opioid Overdose - United States, 2017*. MMWR. Morbidity and mortality weekly report · 117 cites · `10.15585/mmwr.mm7015a1` ([Source](https://doi.org/10.15585/mmwr.mm7015a1))
 - **`P-FC68299F48`** Klimas J, Gorfinkel L, Fairbairn N et al. (2019). *Strategies to Identify Patient Risks of Prescription Opioid Addiction When Initiating Opioids for Pain: A Systematic Review*. JAMA network open · 116 cites · `10.1001/jamanetworkopen.2019.3365` ([Source](https://doi.org/10.1001/jamanetworkopen.2019.3365))
 - **`P-DDD3A8A7BA`** Medicaid Outcomes Distributed Research Network (MODRN), Donohue JM, Jarlenski MP et al. (2021). *Use of Medications for Treatment of Opioid Use Disorder Among US Medicaid Enrollees in 11 States, 2014-2018*. JAMA · 115 cites · `10.1001/jama.2021.7374` ([Source](https://doi.org/10.1001/jama.2021.7374))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-F5850C4B82`** Aydede, Murat (2005). *Pain (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/pain/))
 
 ## Epidemiology & Public Health (27) {#epidemiology_public_health}
 

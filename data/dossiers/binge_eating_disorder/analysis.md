@@ -8,8 +8,8 @@ controversy_index: 89.1
 cross_discipline_index: 81.0
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 95.2
-generated_from_sha256: "a5d562a32cf0a014aecfc3d53259aae2b136502712764c19b58bc82d26c31d45"
+weird_pct: 95.1
+generated_from_sha256: "4bc9d4153440779ca44fef9514ba729907d4dc7b30982da1d0bba0861e8b693d"
 computed_at: "2026-12-29T14:13:12.825781+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:13:12.825781+00:00"
 | Corpus Controversy Index | 89.1 / 100 |
 | Interdisciplinary Cohesion | 81.0 / 100 (1666 resolved links) |
 | BPS Framing Divergence | 56.3 / 100 |
-| WEIRD Institutional Share | 95.2% WEIRD / 4.8% Non-WEIRD |
+| WEIRD Institutional Share | 95.1% WEIRD / 4.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -72,9 +72,10 @@ computed_at: "2026-12-29T14:13:12.825781+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Bulimia Nervosa | `COMORBID_WITH` | 85% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 3.3 | `literature_verified` |
 | Anorexia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
 | Obsessive-Compulsive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bulimia Nervosa | `SPECTRUM_OF` | 30.0% | `baseline_nosology` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 3.1 | `baseline_nosology` |

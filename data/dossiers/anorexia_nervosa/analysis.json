@@ -11,8 +11,8 @@
       "full_text_count": 31,
       "abstract_only_count": 267,
       "full_text_pct": 10.2,
-      "total_citations": 244632,
-      "median_citations": 205.0,
+      "total_citations": 244132,
+      "median_citations": 203.0,
       "median_sample_size": 86,
       "empirical_with_sample_n": 11,
       "year_min": 1962,
@@ -397,10 +397,10 @@
     "weird_analysis": {
       "weird_pct": 94.3,
       "non_weird_pct": 5.7,
-      "unknown_geo_count": 22,
-      "known_geo_count": 282,
+      "unknown_geo_count": 24,
+      "known_geo_count": 280,
       "by_region": {
-        "North America": 126,
+        "North America": 124,
         "Western & Northern Europe": 103,
         "Oceania": 19,
         "Southern & Eastern Europe": 18,
@@ -411,7 +411,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 108
+          "count": 106
         },
         {
           "country": "GB",
@@ -477,7 +477,47 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "bulimia_nervosa",
+        "target_name": "Bulimia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-FE08BD579D",
+          "P-0BEB7C7F4B",
+          "P-69B46B4A91"
+        ],
+        "description": "Alongside anorexia nervosa, the only mental disorder modeled as a direct underlying cause of death in GBD 2019."
+      },
+      {
+        "target_id": "obsessive_compulsive_disorder",
+        "target_name": "Obsessive-Compulsive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A9F3A56515"
+        ],
+        "description": "Analyzed jointly with anorexia nervosa and six other psychiatric disorders showing extensive shared pleiotropic loci."
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-A9F3A56515",
+          "P-72CBF944DA"
+        ],
+        "description": "Part of the eight-disorder PGC cross-disorder genomic architecture alongside anorexia nervosa."
+      }
+    ],
     "computed_at": "2026-12-29T14:16:03.712669+00:00"
   },
   "verified_edges": [
@@ -486,32 +526,43 @@
       "source_id": "anorexia_nervosa",
       "target_id": "bulimia_nervosa",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
+      "likelihood_score": 0.72,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Alongside bulimia nervosa, the only two mental disorders identified as underlying causes of death in GBD 2019",
+      "description": "Alongside anorexia nervosa, the only mental disorder modeled as a direct underlying cause of death in GBD 2019.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-FE08BD579D",
         "P-0BEB7C7F4B",
-        "P-543CBF6E15",
-        "P-43D946470A",
-        "P-C61CD2813A",
-        "P-BDDA916CBA",
-        "P-CAA1697C05",
-        "P-77B32F3452"
+        "P-69B46B4A91"
       ],
-      "updated_at": "2026-12-29T08:56:08.969533+00:00"
+      "updated_at": "2026-12-29T16:56:05.015578+00:00"
+    },
+    {
+      "id": "anorexia_nervosa__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "anorexia_nervosa",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Analyzed jointly with anorexia nervosa and six other psychiatric disorders showing extensive shared pleiotropic loci.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A9F3A56515"
+      ],
+      "updated_at": "2026-12-29T16:56:05.015618+00:00"
     },
     {
       "id": "anorexia_nervosa__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "anorexia_nervosa",
+      "source_id": "anorexia_nervosa",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.64,
-      "odds_ratio": 4.0,
-      "co_occurrence_pct": 45.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Part of the eight-disorder PGC cross-disorder genomic architecture alongside anorexia nervosa.",
       "evidence_source": "literature_verified",
@@ -519,39 +570,7 @@
         "P-A9F3A56515",
         "P-72CBF944DA"
       ],
-      "updated_at": "2026-12-28T21:25:54.721055+00:00"
-    },
-    {
-      "id": "anorexia_nervosa__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "obsessive_compulsive_disorder",
-      "target_id": "anorexia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.8,
-      "co_occurrence_pct": 30.0,
-      "directionality": "bidirectional",
-      "description": "Shared genetic risk with OCD in twin and genome-wide studies",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-5A6BFD61B0"
-      ],
-      "updated_at": "2026-12-28T21:16:53.375023+00:00"
-    },
-    {
-      "id": "anorexia_nervosa__comorbid_with__binge_eating_disorder",
-      "source_id": "binge_eating_disorder",
-      "target_id": "anorexia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "One of only two mental disorders identified as underlying causes of death in GBD 2019.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FE08BD579D"
-      ],
-      "updated_at": "2026-12-29T08:50:16.068157+00:00"
+      "updated_at": "2026-12-29T16:56:05.015636+00:00"
     }
   ]
 }

@@ -5,7 +5,7 @@ name: "Illness Anxiety Disorder"
 paper_count: 214
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "fb1db64c9f98a23576a15a33a3dae2a05bfe9c884114a3430fdbbf80bdd7e55a"
+generated_from_sha256: "15a20e340c142c9ba63d84b8fdb02b39f5d6571a9171adbe75e51e7b9d890ffd"
 ---
 
 # Illness Anxiety Disorder — Verified Bibliography & Source Catalog
@@ -188,8 +188,6 @@ Total verified works: **214** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (19) {#philosophy_of_psychiatry}
 
-- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 - **`P-767B50E46F`** Nikopoulou VA, Holeva V, Parlapani E et al. (2022). *Mental Health Screening for COVID-19: a Proposed Cutoff Score for the Greek Version of the Fear of COVID-19 Scale (FCV-19S)*. International journal of mental health and addiction · 63 cites · `10.1007/s11469-020-00414-w` ([Source](https://doi.org/10.1007/s11469-020-00414-w))
 - **`P-F7F14C4498`** Quittkat HL, Düsing R, Holtmann FJ et al. (2020). *Perceived Impact of Covid-19 Across Different Mental Disorders: A Study on Disorder-Specific Symptoms, Psychosocial Stress and Behavior*. Frontiers in psychology · 63 cites · `10.3389/fpsyg.2020.586246` ([Source](https://doi.org/10.3389/fpsyg.2020.586246))
 - **`P-215C2FA478`** Talal AH, Markatou M, Liu A et al. (2024). *Integrated Hepatitis C-Opioid Use Disorder Care Through Facilitated Telemedicine: A Randomized Trial*. JAMA · 60 cites · `10.1001/jama.2024.2452` ([Source](https://doi.org/10.1001/jama.2024.2452))
@@ -207,6 +205,8 @@ Total verified works: **214** · Extracted: **0** · Open-access full texts: **2
 - **`P-7F79BA7F1F`** Williams MJ, McManus F, Muse K et al. (2011). *Mindfulness-based cognitive therapy for severe health anxiety (hypochondriasis): an interpretative phenomenological analysis of patients' experiences*. The British journal of clinical psychology · 36 cites · `10.1111/j.2044-8260.2010.02000.x` ([Source](https://doi.org/10.1111/j.2044-8260.2010.02000.x))
 - **`P-192DB8F725`** Khazaal Y, Chatton A, Rochat L et al. (2021). *Compulsive Health-Related Internet Use and Cyberchondria*. European addiction research · 35 cites · `10.1159/000510922` ([Source](https://doi.org/10.1159/000510922))
 - **`P-757DCBCF15`** Li X, Liu M, Lin J et al. (2021). *A questionnaire-based study to comprehensively assess the status quo of rare disease patients and care-givers in China*. Orphanet journal of rare diseases · 25 cites · `10.1186/s13023-021-01954-7` ([Source](https://doi.org/10.1186/s13023-021-01954-7))
+- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 
 ## Epidemiology & Public Health (19) {#epidemiology_public_health}
 

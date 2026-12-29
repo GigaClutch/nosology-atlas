@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "functional_neurological_disorder"
 name: "Functional Neurological Symptom Disorder (Conversion)"
 run_id: "wave0_functional_n"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 60.6
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 78.6
-generated_from_sha256: "b06954f5e93e17055af0b52331ec9ef086fbf12b25b4aea645614854383aae25"
+research_depth_score: 62.0
+research_depth_tier: "Moderate"
+weird_pct: 77.5
+generated_from_sha256: "fa4244a2e7353a6e24c29944d1734b444bc5cc405687261dc0daf5b1e97cf8b6"
 computed_at: "2026-12-28T21:29:54.788073+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:29:54.788073+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 62.0 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 60.6 / 100 (282 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 78.6% WEIRD / 21.4% Non-WEIRD |
+| WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -66,4 +66,3 @@ computed_at: "2026-12-28T21:29:54.788073+00:00"
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Hysteria (Historical Construct) | `HISTORICAL_PREDECESSOR` | 93% | `baseline_nosology` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | OR 5.0 | `literature_verified` |

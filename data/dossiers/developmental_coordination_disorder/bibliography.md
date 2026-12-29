@@ -5,7 +5,7 @@ name: "Developmental Coordination Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "b8073975407fa353b36f842c5fc49baf00ba4fac611caa15acf9b994687557f1"
+generated_from_sha256: "aed71374dbcc93ba9a9493270d6ebdd1013cb6810f133008b74e57cc556e66a7"
 ---
 
 # Developmental Coordination Disorder — Verified Bibliography & Source Catalog
@@ -231,8 +231,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (26) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-C51631D3C6`** Wasserman, David (2011). *Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/disability/))
 - **`P-074021CCE6`** Mandich AD, Polatajko HJ, Rodger S (2003). *Rites of passage: understanding participation of children with developmental coordination disorder*. Human movement science · 135 cites · `10.1016/j.humov.2003.09.011` ([Source](https://doi.org/10.1016/j.humov.2003.09.011))
 - **`P-C850F227A6`** Cantell MH, Smyth MM, Ahonen TP (2003). *Two distinct pathways for developmental coordination disorder: persistence and resolution*. Human movement science · 130 cites · `10.1016/j.humov.2003.09.002` ([Source](https://doi.org/10.1016/j.humov.2003.09.002))
 - **`P-7AAA7C0DD8`** Magalhães LC, Cardoso AA, Missiuna C (2011). *Activities and participation in children with developmental coordination disorder: a systematic review*. Research in developmental disabilities · 95 cites · `10.1016/j.ridd.2011.01.029` ([Source](https://doi.org/10.1016/j.ridd.2011.01.029))
@@ -257,6 +255,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-66D8DF00EB`** Gao J, Yang Y, Xu X et al. (2025). *Motor-Based Interventions in Children with Developmental Coordination Disorder: A Systematic Review and Meta-analysis of Randomised Controlled Trials*. Sports medicine - open · 17 cites · `10.1186/s40798-025-00833-w` ([Source](https://doi.org/10.1186/s40798-025-00833-w))
 - **`P-3A34EB2135`** Lino F, Arcangeli V, Chieffo DPR (2021). *The Virtual Challenge: Virtual Reality Tools for Intervention in Children with Developmental Coordination Disorder*. Children (Basel, Switzerland) · 17 cites · `10.3390/children8040270` ([Source](https://doi.org/10.3390/children8040270))
 - **`P-7F7790A63C`** Walker E, Shaw SCK, Reed M et al. (2021). *The experiences of foundation doctors with dyspraxia: a phenomenological study*. Advances in health sciences education : theory and practice · 14 cites · `10.1007/s10459-021-10029-y` ([Source](https://doi.org/10.1007/s10459-021-10029-y))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-C51631D3C6`** Wasserman, David (2011). *Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/disability/))
 
 ## Epidemiology & Public Health (30) {#epidemiology_public_health}
 

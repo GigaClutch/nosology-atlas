@@ -25,11 +25,13 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from backend.agents.analysis import build_verified_edges_from_updates
 from backend.agents.discovery import select_stratified_core_papers
 from backend.agents.nosology import seed_atlas_if_empty
 from backend.bulk import cmd_analyze, cmd_commit, cmd_mech_audit, slug_work_dir
 from backend.config import ROOT_DIR, settings
 from backend.db import AtlasDB
+from backend.llm.gateway import extract_json_payload
 from backend.models import DISCIPLINE_LABELS, PaperRecord, utc_now_iso
 from backend.storage.dossier_store import DossierStore, atomic_write_json, atomic_write_text
 
@@ -47,31 +49,27 @@ def _ensure_dirs() -> None:
     TO_REVIEW_DIR.mkdir(parents=True, exist_ok=True)
 
 
+def _staging_root() -> Path:
+    root = settings.cache_dir / "staging"
+    root.mkdir(parents=True, exist_ok=True)
+    return root
+
+
+def _get_staging_store(live_store: DossierStore, slug: str) -> DossierStore:
+    """Return a staging DossierStore under `data/cache/staging/`, seeded from live_store if needed."""
+    staging_store = DossierStore(root_dir=_staging_root())
+    staged_dir = staging_store.diag_dir(slug)
+    live_dir = live_store.diag_dir(slug)
+    if not (staged_dir / "manifest.json").exists() and live_dir.exists():
+        if staged_dir.exists():
+            shutil.rmtree(staged_dir)
+        shutil.copytree(live_dir, staged_dir)
+    return staging_store
+
+
 def strip_json_fences(raw_text: str) -> Any:
     """Parse JSON cleanly even when pasted from Gemini/Claude with ```json markdown fences or notes."""
-    txt = raw_text.strip()
-    fence_m = re.search(r"```(?:json)?\s*([\s\S]*?)\s*```", txt, flags=re.IGNORECASE)
-    if fence_m:
-        txt = fence_m.group(1).strip()
-    try:
-        return json.loads(txt)
-    except json.JSONDecodeError:
-        # Fallback: locate outermost JSON array or object
-        arr_start, arr_end = txt.find("["), txt.rfind("]")
-        obj_start, obj_end = txt.find("{"), txt.rfind("}")
-        candidates: list[str] = []
-        if arr_start != -1 and arr_end > arr_start:
-            candidates.append(txt[arr_start : arr_end + 1])
-        if obj_start != -1 and obj_end > obj_start:
-            candidates.append(txt[obj_start : obj_end + 1])
-        # Prefer whichever opens earlier in the text
-        candidates.sort(key=lambda s: txt.find(s))
-        for cand in candidates:
-            try:
-                return json.loads(cand)
-            except json.JSONDecodeError:
-                continue
-        raise
+    return extract_json_payload(raw_text)
 
 
 def _load_queue_state() -> dict[str, Any]:
@@ -456,7 +454,7 @@ async def _verify_and_merge_scout_sources(
     if added:
         merged = existing_papers + added
         score_corpus_relevance(merged, node)
-        # Writing updated bibliography automatically marks downstream pages stale!
+        # Writing updated bibliography automatically marks downstream pages stale in staging
         store.write_bibliography(
             node=node,
             run_id=f"scout_{slug[:10]}",
@@ -465,7 +463,6 @@ async def _verify_and_merge_scout_sources(
             preliminary=(len(existing_exts) == 0),
             mark_downstream_stale=True,
         )
-        db.sync_dossiers_from_disk(store)
 
     return {
         "slug": slug,
@@ -478,37 +475,45 @@ async def _verify_and_merge_scout_sources(
 
 
 async def ingest_to_review(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
-    """Scan `handoff/to_review/` for dropped external JSONs (`scout`, `extractions`, `hub_draft`, `audit_draft`), validate deterministically, and advance bundles."""
+    """Scan `handoff/to_review/` for dropped external JSONs (`scout`, `extractions`, `hub_draft`, `audit_draft`), validate deterministically in staging (leaving live `data/dossiers/` and SQLite untouched), and advance bundles."""
     _ensure_dirs()
     state = _load_queue_state()
     processed: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
 
-    # 0. Track A: *.scout.json (External Deep Research Scout primary sources!)
+    # 0. Track A: *.scout.json (External Deep Research Scout primary sources — staged!)
     for f in sorted(TO_REVIEW_DIR.glob("*.scout.json")):
         slug = f.name[: -len(".scout.json")]
         try:
             parsed = strip_json_fences(f.read_text(encoding="utf-8"))
             items = parsed if isinstance(parsed, list) else parsed.get("sources", [])
-            res = await _verify_and_merge_scout_sources(db, store, slug, items)
+            staging_store = _get_staging_store(store, slug)
+            res = await _verify_and_merge_scout_sources(db, staging_store, slug, items)
             entry = state["items"].setdefault(slug, {"slug": slug})
             entry["review_status"] = "scout_merged_to_review"
             entry["scout"] = {**res, "ingested_at": utc_now_iso()}
             entry["next_action"] = (
-                f"Merged {res['added']} curated works (downstream pages marked outdated) -> refresh analysis/hub"
+                f"Staged {res['added']} curated works under staging/ -> review and approve or proceed to Stage 1"
             )
             processed.append({"stage": "trackA_research_scout", **res})
         except Exception as exc:
             errors.append({"file": f.name, "error": str(exc)})
 
-    # 1. Stage 1: *.extractions.json
+    # 1. Stage 1: *.extractions.json (staged in data/cache/staging/ with persist_edges=False!)
     for f in sorted(TO_REVIEW_DIR.glob("*.extractions.json")):
         slug = f.name[: -len(".extractions.json")]
         try:
             parsed = strip_json_fences(f.read_text(encoding="utf-8"))
             wdir = slug_work_dir(slug)
             atomic_write_json(wdir / "extractions.json", parsed)
-            res = await cmd_analyze(db, store, slug)
+            staging_store = _get_staging_store(store, slug)
+            res = await cmd_analyze(
+                db,
+                staging_store,
+                slug,
+                persist_edges=False,
+                default_model_used="external-handoff",
+            )
             syn_bundle = _export_synthesis_bundle(slug)
             entry = state["items"].setdefault(slug, {"slug": slug})
             entry["review_status"] = "to_review_stage1"
@@ -531,14 +536,15 @@ async def ingest_to_review(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
         except Exception as exc:
             errors.append({"file": f.name, "error": str(exc)})
 
-    # 2. Stage 2: *.hub_draft.json
+    # 2. Stage 2: *.hub_draft.json (reads staged bibliography & analysis)
     for f in sorted(TO_REVIEW_DIR.glob("*.hub_draft.json")):
         slug = f.name[: -len(".hub_draft.json")]
         try:
             parsed = strip_json_fences(f.read_text(encoding="utf-8"))
             wdir = slug_work_dir(slug)
             atomic_write_json(wdir / "hub_draft.json", parsed)
-            res = cmd_mech_audit(db, store, slug)
+            staging_store = _get_staging_store(store, slug)
+            res = cmd_mech_audit(db, staging_store, slug)
             aud_bundle = _export_audit_bundle(slug)
             entry = state["items"].setdefault(slug, {"slug": slug})
             entry["review_status"] = "to_review_stage2" if res["passed"] else "needs_fix_stage2"
@@ -561,21 +567,21 @@ async def ingest_to_review(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
         except Exception as exc:
             errors.append({"file": f.name, "error": str(exc)})
 
-    # 3. Stage 3: *.audit_draft.json
+    # 3. Stage 3: *.audit_draft.json (validates against staged dossier; NEVER writes live)
     for f in sorted(TO_REVIEW_DIR.glob("*.audit_draft.json")):
         slug = f.name[: -len(".audit_draft.json")]
         try:
             parsed = strip_json_fences(f.read_text(encoding="utf-8"))
             wdir = slug_work_dir(slug)
             atomic_write_json(wdir / "audit_draft.json", parsed)
-            # Validate schema + preview score WITHOUT committing yet (stays `to_review`!)
             from backend.agents.audit import RawEpistemicAudit, compute_base_scorecard, run_mechanical_audit_core_hub
             from backend.bulk import _parse_hub_draft
 
-            bib = store.read_bibliography(slug)
-            an = store.read_analysis(slug)
+            staging_store = _get_staging_store(store, slug)
+            bib = staging_store.read_bibliography(slug)
+            an = staging_store.read_analysis(slug)
             if not bib or not an:
-                raise ValueError(f"Missing bibliography/analysis for {slug}.")
+                raise ValueError(f"Missing staged bibliography/analysis for {slug}.")
             papers, exts, _ = bib
             analysis = an[0]
             hub_data = json.loads((wdir / "hub_draft.json").read_text(encoding="utf-8"))
@@ -688,18 +694,78 @@ def benchmark_review(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, A
     }
 
 
-def approve_handoff(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
-    """Commit a reviewed external dossier into Storage v2 + SQLite and archive its to_review files."""
+def approve_handoff(
+    db: AtlasDB,
+    store: DossierStore,
+    slug: str,
+    *,
+    force: bool = False,
+) -> dict[str, Any]:
+    """Promote a reviewed staged handoff dossier into live Storage v2 + SQLite and archive its to_review files."""
+    state = _load_queue_state()
+    entry = (state.get("items") or {}).get(slug)
+    if not entry:
+        raise ValueError(f"'{slug}' is not in the handoff review queue. Run `handoff ingest` first.")
+
+    review = benchmark_review(db, store, slug)
+    if not force:
+        if entry.get("review_status") != "to_review_ready":
+            raise ValueError(
+                f"Cannot approve '{slug}': review_status is '{entry.get('review_status')}', expected 'to_review_ready'. "
+                "Complete Stages 1–3 or pass --force to override."
+            )
+        if not str(review.get("recommendation", "")).startswith("PASS"):
+            raise ValueError(
+                f"Cannot approve '{slug}': benchmark review did not pass ({review.get('recommendation')}). "
+                "Address the flagged issues or pass --force to override."
+            )
+
+    # Promote staged dossier folder atomically over live data/dossiers/<slug>/
+    staging_store = DossierStore(root_dir=_staging_root())
+    staged_dir = staging_store.diag_dir(slug)
+    live_dir = store.diag_dir(slug)
+    if staged_dir.exists() and (staged_dir / "manifest.json").exists():
+        live_dir.parent.mkdir(parents=True, exist_ok=True)
+        tmp_live = live_dir.parent / f".{slug}.promote_tmp"
+        if tmp_live.exists():
+            shutil.rmtree(tmp_live)
+        shutil.copytree(staged_dir, tmp_live)
+        backup_dir = live_dir.parent / f".{slug}.promote_bak"
+        if backup_dir.exists():
+            shutil.rmtree(backup_dir)
+        if live_dir.exists():
+            live_dir.replace(backup_dir)
+        try:
+            tmp_live.replace(live_dir)
+        except Exception:
+            if backup_dir.exists() and not live_dir.exists():
+                backup_dir.replace(live_dir)
+            raise
+        if backup_dir.exists():
+            shutil.rmtree(backup_dir)
+
+    # Persist literature-verified comorbidity edges from the promoted analysis into SQLite
+    an_res = store.read_analysis(slug)
+    if an_res:
+        analysis, verified_edges, _, _ = an_res
+        edges_to_save = verified_edges or build_verified_edges_from_updates(slug, analysis.comorbidity_updates)
+        if edges_to_save:
+            db.upsert_edges_bulk(edges_to_save)
+            db.recompute_graph_metrics()
+
     res = cmd_commit(db, store, slug)
+
+    # Clean up staged copy now that live dossier is committed
+    if staged_dir.exists():
+        shutil.rmtree(staged_dir)
+
     archive_dir = TO_REVIEW_DIR / "approved"
     archive_dir.mkdir(parents=True, exist_ok=True)
-    for suffix in (".extractions.json", ".hub_draft.json", ".audit_draft.json"):
+    for suffix in (".scout.json", ".extractions.json", ".hub_draft.json", ".audit_draft.json"):
         src = TO_REVIEW_DIR / f"{slug}{suffix}"
         if src.exists():
             shutil.move(str(src), str(archive_dir / src.name))
 
-    state = _load_queue_state()
-    entry = state["items"].setdefault(slug, {"slug": slug})
     entry["review_status"] = "approved_committed"
     entry["approved_at"] = utc_now_iso()
     entry["next_action"] = f"Committed to `data/dossiers/{slug}/` (Grade {res['audit_grade']} · {res['audit_score']})"
@@ -718,7 +784,7 @@ def main() -> None:
     sct = sub.add_parser("scout", help="Export Deep Research Scout prompt (00_research_scout_prompt.md) only")
     sct.add_argument("slugs", nargs="+", help="Diagnosis slug(s) to export scout prompt for")
 
-    sub.add_parser("ingest", help="Validate dropped files in handoff/to_review/ and export next-stage bundles")
+    sub.add_parser("ingest", help="Validate dropped files in handoff/to_review/ in staging and export next-stage bundles")
     sub.add_parser("status", help="Show all items in the external handoff review queue")
 
     rev = sub.add_parser("review", help="Benchmark an external handoff run against internal Wave 1 baseline")
@@ -726,6 +792,7 @@ def main() -> None:
 
     app = sub.add_parser("approve", help="Commit a reviewed handoff dossier into Storage v2 + SQLite")
     app.add_argument("slug", help="Diagnosis slug")
+    app.add_argument("--force", action="store_true", help="Override review_status / benchmark recommendation gate")
 
     args = parser.parse_args()
     db = AtlasDB()
@@ -756,7 +823,7 @@ def main() -> None:
         return
 
     if args.cmd == "approve":
-        print(json.dumps(approve_handoff(db, store, args.slug), indent=2))
+        print(json.dumps(approve_handoff(db, store, args.slug, force=args.force), indent=2))
         return
 
 

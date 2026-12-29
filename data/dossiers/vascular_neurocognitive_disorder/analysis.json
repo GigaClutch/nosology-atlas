@@ -11,12 +11,13 @@
       "full_text_count": 13,
       "abstract_only_count": 31,
       "full_text_pct": 29.5,
-      "total_citations": 159603,
-      "median_citations": 184.0,
+      "total_citations": 159103,
+      "median_citations": 119.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1984,
-      "year_max": 2023
+      "year_max": 2023,
+      "bps_framing_divergence": 0.0
     },
     "publication_timeline": [
       {
@@ -281,11 +282,7 @@
       "resolved_reference_edges": 309,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -298,12 +295,12 @@
       "qualitative": 2
     },
     "weird_analysis": {
-      "weird_pct": 86.1,
-      "non_weird_pct": 13.9,
-      "unknown_geo_count": 8,
-      "known_geo_count": 36,
+      "weird_pct": 85.3,
+      "non_weird_pct": 14.7,
+      "unknown_geo_count": 10,
+      "known_geo_count": 34,
       "by_region": {
-        "North America": 14,
+        "North America": 12,
         "Western & Northern Europe": 11,
         "Oceania": 3,
         "East & Southeast Asia": 2,
@@ -315,7 +312,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 13
+          "count": 11
         },
         {
           "country": "NL",
@@ -356,28 +353,28 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
-    "research_depth": null,
+    "validity_index": null,
+    "controversy_index": null,
+    "research_depth": {
+      "score": 57.6,
+      "tier": "Moderate",
+      "corpus_scale_pts": 20.0,
+      "deep_extraction_pts": 0.0,
+      "full_text_pts": 13.0,
+      "disciplinary_breadth_pts": 11.5,
+      "citation_graph_pts": 8.1,
+      "context_audit_pts": 5.0,
+      "papers_scanned": 44,
+      "papers_deep_extracted": 0,
+      "full_text_count": 13,
+      "disciplines_covered": 7,
+      "disciplines_well_covered": 4,
+      "resolved_reference_edges": 309,
+      "has_global_timeline": true,
+      "is_audited": false
+    },
     "comorbidity_updates": [],
     "computed_at": "2026-12-28T21:28:39.192380+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "alzheimers_neurocognitive_disorder__comorbid_with__vascular_neurocognitive_disorder",
-      "source_id": "alzheimers_neurocognitive_disorder",
-      "target_id": "vascular_neurocognitive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.0,
-      "co_occurrence_pct": 45.0,
-      "directionality": "bidirectional",
-      "description": "Identified as a major aging-related dementing condition requiring distinction from AD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-49A9EE44B5"
-      ],
-      "updated_at": "2026-12-29T09:05:15.790447+00:00"
-    }
-  ]
+  "verified_edges": []
 }

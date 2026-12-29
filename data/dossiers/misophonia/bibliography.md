@@ -5,7 +5,7 @@ name: "Misophonia"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "84db207c443acc23a92ef990cd2c499d1fcfcce874f7665cecd8003ac19cc0fe"
+generated_from_sha256: "b6b933c6ccb09899648b338f07857377281ccf1bdc03a0f61e3a8a0c37644f04"
 ---
 
 # Misophonia — Verified Bibliography & Source Catalog
@@ -62,8 +62,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (6) {#epidemiology_public_health}
 

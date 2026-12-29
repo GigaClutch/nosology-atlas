@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 256,
       "full_text_pct": 7.1,
-      "total_citations": 19700,
-      "median_citations": 44.5,
+      "total_citations": 19200,
+      "median_citations": 39.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1965,
@@ -304,11 +304,7 @@
       "resolved_reference_edges": 825,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -324,12 +320,12 @@
       "genetics_gwas": 1
     },
     "weird_analysis": {
-      "weird_pct": 80.4,
-      "non_weird_pct": 19.6,
-      "unknown_geo_count": 30,
-      "known_geo_count": 250,
+      "weird_pct": 80.2,
+      "non_weird_pct": 19.8,
+      "unknown_geo_count": 32,
+      "known_geo_count": 248,
       "by_region": {
-        "North America": 134,
+        "North America": 132,
         "Western & Northern Europe": 49,
         "Sub-Saharan Africa": 19,
         "Southern & Eastern Europe": 14,
@@ -342,7 +338,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 125
+          "count": 123
         },
         {
           "country": "GB",
@@ -383,8 +379,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.1,
       "tier": "Substantial",
@@ -406,22 +402,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:34:24.885872+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "generalized_anxiety_disorder__comorbid_with__trichotillomania",
-      "source_id": "generalized_anxiety_disorder",
-      "target_id": "trichotillomania",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "GAD listed among core comorbidities in 858 individuals with trichotillomania.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0F658BD642"
-      ],
-      "updated_at": "2026-12-28T21:24:16.600169+00:00"
-    }
-  ]
+  "verified_edges": []
 }

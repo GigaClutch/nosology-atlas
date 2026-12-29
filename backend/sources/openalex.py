@@ -40,8 +40,19 @@ def reconstruct_abstract(inverted_index: dict[str, list[int]] | None) -> str:
     return " ".join(t for t in tokens if t).strip()
 
 
-def classify_openalex_discipline(work: dict[str, Any], retrieval_track: str = "") -> tuple[str, list[str]]:
-    """Map OpenAlex topic/field/venue metadata into our standardized 7-discipline taxonomy."""
+def classify_openalex_discipline(
+    work: dict[str, Any],
+    retrieval_track: str = "",
+    *,
+    allow_unclassified: bool = False,
+    use_track_hint: bool = True,
+) -> tuple[str, list[str]]:
+    """Map OpenAlex topic/field/venue metadata into our standardized 7-discipline taxonomy.
+
+    When `allow_unclassified=True` and `use_track_hint=False` (used symmetrically for
+    cross-discipline citation matrices), works matching no discipline keywords are
+    returned as `"unclassified"` instead of defaulting into Psychiatry.
+    """
     texts: list[str] = []
     primary_topic = work.get("primary_topic") or {}
     for key in ("display_name",):
@@ -192,7 +203,7 @@ def classify_openalex_discipline(work: dict[str, Any], retrieval_track: str = ""
         weight=2,
     )
 
-    # Track hint gentle tiebreaker
+    # Track hint gentle tiebreaker (disabled for symmetric citation matrix classification)
     track_map = {
         "mainstream_clinical": Discipline.PSYCHIATRY.value,
         "neurobiology_genetics": Discipline.NEUROSCIENCE_GENETICS.value,
@@ -201,11 +212,18 @@ def classify_openalex_discipline(work: dict[str, Any], retrieval_track: str = ""
         "philosophy_epistemology": Discipline.PHILOSOPHY_OF_PSYCHIATRY.value,
         "critical_lived_heterodox": Discipline.LIVED_EXPERIENCE_CRITICAL.value,
     }
-    if retrieval_track in track_map:
+    if use_track_hint and retrieval_track in track_map:
         scores[track_map[retrieval_track]] += 1
 
     ranked = sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))
-    primary = ranked[0][0] if ranked[0][1] > 0 else track_map.get(retrieval_track, Discipline.PSYCHIATRY.value)
+    if ranked[0][1] > 0:
+        primary = ranked[0][0]
+    elif allow_unclassified:
+        primary = "unclassified"
+    elif use_track_hint and retrieval_track in track_map:
+        primary = track_map[retrieval_track]
+    else:
+        primary = Discipline.PSYCHIATRY.value
     secondary = [d for d, s in ranked[1:3] if s >= 2]
     return primary, secondary
 
@@ -437,7 +455,9 @@ class OpenAlexClient:
             for work in data.get("results") or []:
                 wid = short_openalex_id(work.get("id"))
                 if wid:
-                    primary, _ = classify_openalex_discipline(work)
+                    primary, _ = classify_openalex_discipline(
+                        work, allow_unclassified=True, use_track_hint=False
+                    )
                     resolved[wid] = primary
             await asyncio.sleep(delay)
         return resolved

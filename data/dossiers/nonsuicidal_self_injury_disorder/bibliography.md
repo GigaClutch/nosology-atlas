@@ -5,7 +5,7 @@ name: "Non-Suicidal Self-Injury Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "d305194775364e900567de062d8ea137da1cc0041968dc528287d3d2e5683288"
+generated_from_sha256: "0d01531e9c94bc10645c37dbf669a7e02e0b080dcfcf2b9f58a918e1c8849c76"
 ---
 
 # Non-Suicidal Self-Injury Disorder — Verified Bibliography & Source Catalog
@@ -60,8 +60,8 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (5) {#epidemiology_public_health}
 

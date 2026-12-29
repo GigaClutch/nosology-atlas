@@ -5,7 +5,7 @@ name: "Avoidant/Restrictive Food Intake Disorder"
 paper_count: 192
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "74744b34fe5e91487a90f86365b50e99df67ad61a4e858eba5fbfdfae806218e"
+generated_from_sha256: "cecf37edcfb32aa8261ab09e30c8936c08e9ca810caaa82cb3f4e188abc2d7bc"
 ---
 
 # Avoidant/Restrictive Food Intake Disorder — Verified Bibliography & Source Catalog
@@ -151,8 +151,6 @@ Total verified works: **192** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (14) {#philosophy_of_psychiatry}
 
-- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-02E33B9D83`** Kauer J, Pelchat ML, Rozin P et al. (2015). *Adult picky eating. Phenomenology, taste sensitivity, and psychological correlates*. Appetite · 101 cites · `10.1016/j.appet.2015.03.001` ([Source](https://doi.org/10.1016/j.appet.2015.03.001))
 - **`P-26FD8B710B`** Strand M, von Hausswolff-Juhlin Y, Welch E (2019). *A systematic scoping review of diagnostic validity in avoidant/restrictive food intake disorder*. The International journal of eating disorders · 43 cites · `10.1002/eat.22962` ([Source](https://doi.org/10.1002/eat.22962))
 - **`P-92403F282C`** Nygren G, Linnsand P, Hermansson J et al. (2021). *Feeding Problems Including Avoidant Restrictive Food Intake Disorder in Young Children With Autism Spectrum Disorder in a Multiethnic Population*. Frontiers in pediatrics · 40 cites · `10.3389/fped.2021.780680` ([Source](https://doi.org/10.3389/fped.2021.780680))
@@ -165,6 +163,8 @@ Total verified works: **192** · Extracted: **0** · Open-access full texts: **2
 - **`P-17D3B4BC11`** Watts R, Archibald T, Hembry P et al. (2023). *The clinical presentation of avoidant restrictive food intake disorder in children and adolescents is largely independent of sex, autism spectrum disorder and anxiety traits*. EClinicalMedicine · 34 cites · `10.1016/j.eclinm.2023.102190` ([Source](https://doi.org/10.1016/j.eclinm.2023.102190))
 - **`P-894C62F602`** Friars D, Walsh O, McNicholas F (2023). *Assessment and management of cardiovascular complications in eating disorders*. Journal of eating disorders · 33 cites · `10.1186/s40337-022-00724-5` ([Source](https://doi.org/10.1186/s40337-022-00724-5))
 - **`P-E5478B5163`** Białek-Dratwa A, Szymańska D, Grajek M et al. (2022). *ARFID-Strategies for Dietary Management in Children*. Nutrients · 33 cites · `10.3390/nu14091739` ([Source](https://doi.org/10.3390/nu14091739))
+- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (32) {#epidemiology_public_health}
 

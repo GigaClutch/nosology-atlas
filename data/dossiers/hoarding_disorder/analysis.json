@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 241,
       "full_text_pct": 7.5,
-      "total_citations": 11051,
-      "median_citations": 22,
+      "total_citations": 10551,
+      "median_citations": 22.0,
       "median_sample_size": 272,
       "empirical_with_sample_n": 27,
       "year_min": 1987,
@@ -369,12 +369,12 @@
       "genetics_gwas": 2
     },
     "weird_analysis": {
-      "weird_pct": 92.9,
-      "non_weird_pct": 7.1,
-      "unknown_geo_count": 12,
-      "known_geo_count": 253,
+      "weird_pct": 92.8,
+      "non_weird_pct": 7.2,
+      "unknown_geo_count": 14,
+      "known_geo_count": 251,
       "by_region": {
-        "North America": 147,
+        "North America": 145,
         "Western & Northern Europe": 62,
         "Oceania": 16,
         "Southern & Eastern Europe": 10,
@@ -387,7 +387,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 138
+          "count": 136
         },
         {
           "country": "GB",
@@ -463,7 +463,8 @@
         "supporting_paper_ids": [
           "P-CD95CC1546",
           "P-9E3AF3FB49"
-        ]
+        ],
+        "description": "304 of 3039 participants in the included OCD studies had hoarding symptoms; the reported OR of 0.50 is for treatment response, not co-occurrence."
       },
       {
         "target_id": "major_depressive_disorder",
@@ -475,7 +476,8 @@
         "supporting_paper_ids": [
           "P-9E3AF3FB49",
           "P-2EC3143994"
-        ]
+        ],
+        "description": "High rates in HD and higher than among OCD participants; exact percentage not in the source text."
       },
       {
         "target_id": "kleptomania",
@@ -486,30 +488,20 @@
         "supporting_paper_count": 1,
         "supporting_paper_ids": [
           "P-9E3AF3FB49"
-        ]
+        ],
+        "description": "Among the acquisition-related impulse control disorders with high rates in HD."
       },
       {
         "target_id": "social_anxiety_disorder",
         "target_name": "Social Anxiety Disorder",
         "odds_ratio": null,
         "co_occurrence_pct": null,
-        "likelihood_score": 0.64,
-        "supporting_paper_count": 2,
-        "supporting_paper_ids": [
-          "P-9E3AF3FB49",
-          "P-2EC3143994"
-        ]
-      },
-      {
-        "target_id": "schizophrenia",
-        "target_name": "Schizophrenia",
-        "odds_ratio": null,
-        "co_occurrence_pct": null,
         "likelihood_score": 0.56,
         "supporting_paper_count": 1,
         "supporting_paper_ids": [
-          "P-FCEAAC9B8E"
-        ]
+          "P-9E3AF3FB49"
+        ],
+        "description": "More frequent among men with HD than among men with OCD."
       },
       {
         "target_id": "autism_spectrum_disorder",
@@ -520,7 +512,8 @@
         "supporting_paper_count": 1,
         "supporting_paper_ids": [
           "P-A45D303328"
-        ]
+        ],
+        "description": "The single patient had a former diagnosis of autism."
       }
     ],
     "computed_at": "2026-12-29T15:54:42.773284+00:00"
@@ -541,7 +534,7 @@
         "P-CD95CC1546",
         "P-9E3AF3FB49"
       ],
-      "updated_at": "2026-12-29T15:54:42.612003+00:00"
+      "updated_at": "2026-12-29T16:56:00.759097+00:00"
     },
     {
       "id": "hoarding_disorder__comorbid_with__major_depressive_disorder",
@@ -558,24 +551,7 @@
         "P-9E3AF3FB49",
         "P-2EC3143994"
       ],
-      "updated_at": "2026-12-29T15:54:42.614158+00:00"
-    },
-    {
-      "id": "hoarding_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "hoarding_disorder",
-      "target_id": "social_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "More frequent among men with HD than among men with OCD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-9E3AF3FB49",
-        "P-2EC3143994"
-      ],
-      "updated_at": "2026-12-29T15:54:42.614268+00:00"
+      "updated_at": "2026-12-29T16:56:00.759136+00:00"
     },
     {
       "id": "hoarding_disorder__comorbid_with__kleptomania",
@@ -591,23 +567,23 @@
       "supporting_paper_ids": [
         "P-9E3AF3FB49"
       ],
-      "updated_at": "2026-12-29T15:54:42.614244+00:00"
+      "updated_at": "2026-12-29T16:56:00.759154+00:00"
     },
     {
-      "id": "hoarding_disorder__comorbid_with__schizophrenia",
+      "id": "hoarding_disorder__comorbid_with__social_anxiety_disorder",
       "source_id": "hoarding_disorder",
-      "target_id": "schizophrenia",
+      "target_id": "social_anxiety_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "All 13 patients were selected for having both a schizophrenia spectrum diagnosis and hoarding behavior; no rate is reported.",
+      "description": "More frequent among men with HD than among men with OCD.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-FCEAAC9B8E"
+        "P-9E3AF3FB49"
       ],
-      "updated_at": "2026-12-29T15:54:42.614294+00:00"
+      "updated_at": "2026-12-29T16:56:00.759169+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__hoarding_disorder",
@@ -623,7 +599,7 @@
       "supporting_paper_ids": [
         "P-A45D303328"
       ],
-      "updated_at": "2026-12-29T15:54:42.614310+00:00"
+      "updated_at": "2026-12-29T16:56:00.759184+00:00"
     }
   ]
 }

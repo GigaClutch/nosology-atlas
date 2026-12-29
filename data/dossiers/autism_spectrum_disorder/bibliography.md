@@ -5,7 +5,7 @@ name: "Autism Spectrum Disorder"
 paper_count: 304
 extracted_count: 44
 full_text_count: 44
-generated_from_sha256: "7e4d6bd9960102bef81cca96116322f12421ec7b76fc8b916da5433d99e0dbd9"
+generated_from_sha256: "153f65fe18069c429ff89a82ef620ec3d3d13edd5798eb47d62174631630564e"
 ---
 
 # Autism Spectrum Disorder — Verified Bibliography & Source Catalog
@@ -425,20 +425,6 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
-### `P-DD32C36265` Cognitive Disability and Moral Status (Stanford Encyclopedia of Philosophy)
-*Wasserman, David* (2012). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/cognitive-disability/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 45% Psy / 40% Soc
-- *lived experience epistemic:* Philosophical bioethics debates highlight deep uncertainty in attributing severe cognitive impairment to actual individuals, warning that both psychometric and functional assessments can fail to detect genuine intellectual and moral capacities.
-> “These limitations are more likely to be captured by functional than psychometric tests, though as we discuss later, the former as well as the latter may fail to detect significant intellectual capacities.” *(verified verbatim)*
-> “it does not remove the daunting uncertainty of attributing radical cognitive impairment to any actual human being.” *(verified verbatim)*
-
-### `P-C51631D3C6` Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)
-*Wasserman, David* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/disability/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 20% Psy / 60% Soc
-- *controversy fault lines:* Philosophy of disability contrasts the medical model (explaining disadvantage via internal bodily/mental pathology) with the social model (locating disability in exclusionary environments and social organization), while noting historical neglect of cognitive and psychiatric conditions like autism.
-> “The medical model explains disability disadvantage in terms of pathological states of the body and mind themselves.” *(verified verbatim)*
-> “In contrast, the social model explains the characteristic features of disability in terms of a relation between an individual and her social environment” *(verified verbatim)*
-
 ### `P-244A676226` History of the Autism Diagnosis- How the Perspectives Have Changed
 *Heldi Marleen Lang* (2025). **Health care analysis : HCA : journal of health philosophy and policy**. Abstract · 0 citations · DOI: `10.1007/s10728-025-00527-0` — [Source](https://doi.org/10.1007/s10728-025-00527-0)
 - **Design:** `historical` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 35% Psy / 50% Soc
@@ -446,6 +432,20 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 - *controversy fault lines:* Traditional psychiatry's naturalist disease model clashes with the Neurodiversity Movement's normative framework favoring societal accommodation, though severity differences remain crucial tensions.
 > “Initially conceptualised as a symptom of schizophrenia, autism later emerged as a distinct diagnosis, evolving into the broader classification of autism spectrum disorder (ASD).” *(verified verbatim)*
 > “While the traditional psychiatric perspective aligns with a naturalist view of disease, the Neurodiversity Movement advocates for a normative approach, emphasising societal adaptation over medical intervention.” *(verified verbatim)*
+
+### `P-DD32C36265` Cognitive Disability and Moral Status (Stanford Encyclopedia of Philosophy)
+*Wasserman, David* (2012). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/cognitive-disability/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 45% Psy / 40% Soc
+- *lived experience epistemic:* Philosophical bioethics debates highlight deep uncertainty in attributing severe cognitive impairment to actual individuals, warning that both psychometric and functional assessments can fail to detect genuine intellectual and moral capacities.
+> “These limitations are more likely to be captured by functional than psychometric tests, though as we discuss later, the former as well as the latter may fail to detect significant intellectual capacities.” *(verified verbatim)*
+> “it does not remove the daunting uncertainty of attributing radical cognitive impairment to any actual human being.” *(verified verbatim)*
+
+### `P-C51631D3C6` Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)
+*Wasserman, David* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/disability/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 20% Psy / 60% Soc
+- *controversy fault lines:* Philosophy of disability contrasts the medical model (explaining disadvantage via internal bodily/mental pathology) with the social model (locating disability in exclusionary environments and social organization), while noting historical neglect of cognitive and psychiatric conditions like autism.
+> “The medical model explains disability disadvantage in terms of pathological states of the body and mind themselves.” *(verified verbatim)*
+> “In contrast, the social model explains the characteristic features of disability in terms of a relation between an individual and her social environment” *(verified verbatim)*
 
 ### Additional Surveyed Works (5)
 

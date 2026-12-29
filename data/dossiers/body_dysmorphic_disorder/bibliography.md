@@ -5,7 +5,7 @@ name: "Body Dysmorphic Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "2c352dfa8591ae7f5cb01a306565aa4c7f3cb1ab72f66dae7bc5330f0b05e75b"
+generated_from_sha256: "19e4bc94654a72fab22b8420a79d9edd4daf114541aacf99c232a23dc3bcce31"
 ---
 
 # Body Dysmorphic Disorder — Verified Bibliography & Source Catalog
@@ -234,8 +234,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 ## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
 
 - **`P-D0ADD5FF07`** Phillips KA, Menard W, Fay C et al. (2005). *Demographic characteristics, phenomenology, comorbidity, and family history in 200 individuals with body dysmorphic disorder*. Psychosomatics · 275 cites · `10.1176/appi.psy.46.4.317` ([Source](https://doi.org/10.1176/appi.psy.46.4.317))
-- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
-- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
 - **`P-D7E6D8ABD5`** Coles ME, Phillips KA, Menard W et al. (2006). *Body dysmorphic disorder and social phobia: cross-sectional and prospective data*. Depression and anxiety · 56 cites · `10.1002/da.20132` ([Source](https://doi.org/10.1002/da.20132))
 - **`P-3B47260058`** Feusner JD, Phillips KA, Stein DJ (2010). *Olfactory reference syndrome: issues for DSM-V*. Depression and anxiety · 54 cites · `10.1002/da.20688` ([Source](https://doi.org/10.1002/da.20688))
 - **`P-D4BD9DDF8D`** Stein DJ, Hollander E (1992). *Dermatology and conditions related to obsessive-compulsive disorder*. Journal of the American Academy of Dermatology · 46 cites · `10.1016/0190-9622(92)70033-c` ([Source](https://doi.org/10.1016/0190-9622(92)70033-c))
@@ -245,6 +243,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-3E6E320E52`** Rabaioli L, Oppermann PO, Pilati NP et al. (2022). *Evaluation of postoperative satisfaction with rhinoseptoplasty in patients with symptoms of body dysmorphic disorder*. Brazilian journal of otorhinolaryngology · 19 cites · `10.1016/j.bjorl.2020.07.013` ([Source](https://doi.org/10.1016/j.bjorl.2020.07.013))
 - **`P-DEB81E74CB`** Weingarden H, Renshaw KD, Davidson E et al. (2017). *Relative relationships of general shame and body shame with body dysmorphic phenomenology and psychosocial outcomes*. Journal of obsessive-compulsive and related disorders · 19 cites · `10.1016/j.jocrd.2017.04.003` ([Source](https://doi.org/10.1016/j.jocrd.2017.04.003))
 - **`P-145501FFCF`** Lee AD, Hale EW, Mundra L et al. (2023). *The heart of it all: Body dysmorphic disorder in cosmetic surgery*. Journal of plastic, reconstructive & aesthetic surgery : JPRAS · 16 cites · `10.1016/j.bjps.2023.10.068` ([Source](https://doi.org/10.1016/j.bjps.2023.10.068))
+- **`P-944D2E6425`** de Vignemont, Frédérique (2011). *Bodily Awareness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/bodily-awareness/))
+- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
 
 ## Epidemiology & Public Health (44) {#epidemiology_public_health}
 

@@ -5,7 +5,7 @@ name: "Maladaptive Daydreaming"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "3a2796678c89e6cce9c9a0c6bb8ef4f5bc42b1d3369216bf937fe7350bd400cf"
+generated_from_sha256: "ec44893de09f47b9ed5d8407c8f18ff21eda333ddf105cdc3bf881199416b846"
 ---
 
 # Maladaptive Daydreaming — Verified Bibliography & Source Catalog
@@ -61,12 +61,12 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-CBBAD124A6`** Eli Somer, Liora Somer, Daniela S. Jopp (2016). *Parallel lives: A phenomenological study of the lived experience of maladaptive daydreaming*. Journal of Trauma & Dissociation · 121 cites · `10.1080/15299732.2016.1160463` ([Source](https://doi.org/10.1080/15299732.2016.1160463))
 - **`P-DBECB522D4`** C. Thorburn (2022). *‘MALADAPTIVE DAYDREAMING’: An introduction to a new condition*. European Psychiatry · 6 cites · `10.1192/j.eurpsy.2022.473` ([Source](https://doi.org/10.1192/j.eurpsy.2022.473))
 - **`P-F9601D4BA3`** Nitzan Theodor-Katz, Nirit Soffer-Dudek (2025). *Differential diagnosis between maladaptive daydreaming and ADHD: Immersive daydreaming is not simply inattention*. International journal of clinical and health psychology : IJCHP · 2 cites · `10.1016/j.ijchp.2025.100616` ([Source](https://doi.org/10.1016/j.ijchp.2025.100616))
 - **`P-FD8012157A`** Igor J Pietkiewicz, Radosław Tomalski (2026). *Imaginative absorption in schizophrenia: a phenomenological case series and comparison with maladaptive daydreaming*. International journal of clinical and health psychology : IJCHP · 0 cites · `10.1016/j.ijchp.2026.100729` ([Source](https://doi.org/10.1016/j.ijchp.2026.100729))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Lived Experience & Critical Psychiatry (3) {#lived_experience_critical}
 

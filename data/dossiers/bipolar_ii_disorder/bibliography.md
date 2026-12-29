@@ -5,7 +5,7 @@ name: "Bipolar II Disorder"
 paper_count: 301
 extracted_count: 43
 full_text_count: 28
-generated_from_sha256: "33e311867ff60054f5419a58a3df85db27b8ed1d1c519cd629f414d0e73f209e"
+generated_from_sha256: "3fd985ea87f725f64a874ce58479b815b659ebbcbf1986d6f32d7ad6a48503b4"
 ---
 
 # Bipolar II Disorder — Verified Bibliography & Source Catalog
@@ -465,23 +465,6 @@ Total verified works: **301** · Extracted: **43** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (19) {#philosophy_of_psychiatry}
 
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 35% Psy / 45% Soc
-- *controversy fault lines:* Philosophical analysis of psychiatric classification highlights contentious illness/disorder terminology and Dominic Murphy's argument that taxonomies grounded in folk psychology cannot reliably uncover hidden causal structures.
-> “Dominic Murphy (2006) argues that folk
-psychology is inadequate to the scientific taxonomical task of
-discovering the “hidden causal structure” of mental
-disorders” *(verified verbatim)*
-
-### `P-D2F3665B4B` Natural Kinds (Stanford Encyclopedia of Philosophy)
-*Bird, Alexander* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/natural-kinds/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 35% Psy / 40% Soc
-- *interdisciplinary interfaces:* Philosophical metaphysics of natural kinds contrasts essentialist, homeostatic property-cluster, weak realist, and conventionalist accounts, providing rigorous conceptual tools to evaluate whether BD-II reflects a natural division or a human-interest convention.
-> “As regards the first question, the general problem is to determine
-which of the kinds to which science makes appeal, if any, correspond
-to real natural kinds” *(verified verbatim)*
-
 ### `P-5C4B2C6F48` French antecedents of "contemporary" concepts in the American Psychiatric Association's classification of bipolar (mood) disorders
 *Thierry Haustgen, Hagop Akiskal* (2006). **Journal of affective disorders**. Abstract · 12 citations · DOI: `10.1016/j.jad.2006.09.014` — [Source](https://doi.org/10.1016/j.jad.2006.09.014)
 - **Design:** `historical` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 40% Psy / 30% Soc
@@ -494,6 +477,23 @@ to real natural kinds” *(verified verbatim)*
 - *historical trajectory:* Historical critique from Japanese psychiatry argues DSM-III's RDC-derived amalgamation of non-melancholic neurotic depression and Kraepelinian melancholia into 'major depression'—subsequently split into MDD and BD-II in DSM-IV—contaminated both categories, undermining strong therapeutic evidence for BD-II.
 > “DSM-IV divided major depression into major depressive disorder and bipolar II disorder. Consequently, some depression and some melancholia were moved from unipolar depression to bipolar disorder” *(verified verbatim)*
 > “Our proposals are as follows: give up the unitarian view of depression and melancholia and accept the binarian view; and restrict the bipolar-unipolar dichotomy to manic-depressive illness and unipolar melancholia.” *(verified verbatim)*
+
+### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 35% Psy / 45% Soc
+- *controversy fault lines:* Philosophical analysis of psychiatric classification highlights contentious illness/disorder terminology and Dominic Murphy's argument that taxonomies grounded in folk psychology cannot reliably uncover hidden causal structures.
+> “Dominic Murphy (2006) argues that folk
+psychology is inadequate to the scientific taxonomical task of
+discovering the “hidden causal structure” of mental
+disorders” *(verified verbatim)*
+
+### `P-D2F3665B4B` Natural Kinds (Stanford Encyclopedia of Philosophy)
+*Bird, Alexander* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/natural-kinds/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 35% Psy / 40% Soc
+- *interdisciplinary interfaces:* Philosophical metaphysics of natural kinds contrasts essentialist, homeostatic property-cluster, weak realist, and conventionalist accounts, providing rigorous conceptual tools to evaluate whether BD-II reflects a natural division or a human-interest convention.
+> “As regards the first question, the general problem is to determine
+which of the kinds to which science makes appeal, if any, correspond
+to real natural kinds” *(verified verbatim)*
 
 ### Additional Surveyed Works (15)
 

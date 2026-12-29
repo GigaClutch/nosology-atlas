@@ -5,7 +5,7 @@ name: "Separation Anxiety Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "333149a4452ff9b081138728be5c6d11ea42a32c6f4e14f7a9cc865c3a635d8f"
+generated_from_sha256: "83c6df282e99c00774d162336c3e4850a7d6b8748dbad934071f9274c5018362"
 ---
 
 # Separation Anxiety Disorder — Verified Bibliography & Source Catalog
@@ -233,8 +233,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 - **`P-980DE1BD1C`** Maldonado L, Huang Y, Chen R et al. (2013). *Impact of early adolescent anxiety disorders on self-esteem development from adolescence to young adulthood*. The Journal of adolescent health : official publication of the Society for Adolescent Medicine · 34 cites · `10.1016/j.jadohealth.2013.02.025` ([Source](https://doi.org/10.1016/j.jadohealth.2013.02.025))
 - **`P-DFA8016E93`** Guttmann-Steinmetz S, Gadow KD, DeVincent CJ et al. (2010). *Anxiety symptoms in boys with autism spectrum disorder, attention-deficit hyperactivity disorder, or chronic multiple tic disorder and community controls*. Journal of autism and developmental disorders · 34 cites · `10.1007/s10803-010-0950-x` ([Source](https://doi.org/10.1007/s10803-010-0950-x))
 - **`P-3DB2DC872C`** Strickland J, Keller J, Lavigne JV et al. (2011). *The structure of psychopathology in a community sample of preschoolers*. Journal of abnormal child psychology · 29 cites · `10.1007/s10802-011-9487-5` ([Source](https://doi.org/10.1007/s10802-011-9487-5))
@@ -245,6 +243,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-E6FED05561`** Domschke K, Zwanzger P (2025). *Taxonomy of anxiety disorders-a comparison of ICD‑10 and ICD‑11*. Der Nervenarzt · 4 cites · `10.1007/s00115-025-01842-6` ([Source](https://doi.org/10.1007/s00115-025-01842-6))
 - **`P-766E163860`** Stade EC, DeRubeis RJ, Ungar L et al. (2023). *A transdiagnostic, dimensional classification of anxiety shows improved parsimony and predictive noninferiority to DSM*. Journal of psychopathology and clinical science · 2 cites · `10.1037/abn0000863` ([Source](https://doi.org/10.1037/abn0000863))
 - **`P-60BBC87CBA`** Dhote VS, Dharmadhikari PM, Bahadure RN et al. (2021). *Separation Anxiety-An Unseen Cause for Development of Abnormal Oral and Paraoral Habits and Malocclusion: A Review of Literature and Report of Two Cases*. International journal of clinical pediatric dentistry · 2 cites · `10.5005/jp-journals-10005-2091` ([Source](https://doi.org/10.5005/jp-journals-10005-2091))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 
 ## Epidemiology & Public Health (49) {#epidemiology_public_health}
 

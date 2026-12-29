@@ -11,7 +11,7 @@
       "full_text_count": 30,
       "abstract_only_count": 217,
       "full_text_pct": 10.3,
-      "total_citations": 342761,
+      "total_citations": 342261,
       "median_citations": 757.5,
       "median_sample_size": 24977,
       "empirical_with_sample_n": 11,
@@ -366,12 +366,12 @@
       "genetics_gwas": 2
     },
     "weird_analysis": {
-      "weird_pct": 88.7,
-      "non_weird_pct": 11.3,
-      "unknown_geo_count": 15,
-      "known_geo_count": 275,
+      "weird_pct": 88.6,
+      "non_weird_pct": 11.4,
+      "unknown_geo_count": 17,
+      "known_geo_count": 273,
       "by_region": {
-        "North America": 129,
+        "North America": 127,
         "Western & Northern Europe": 90,
         "Oceania": 15,
         "East & Southeast Asia": 13,
@@ -384,7 +384,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 115
+          "count": 113
         },
         {
           "country": "GB",
@@ -450,89 +450,237 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 7,
+        "supporting_paper_ids": [
+          "P-1A2391749D",
+          "P-CBB9DD2238",
+          "P-A9F3A56515",
+          "P-FE08FA71BF",
+          "P-463DC5F8B4",
+          "P-AFAD5C6BB5",
+          "P-E2BAF7167A"
+        ],
+        "description": "Girls with ADHD at increased risk for depression"
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 52.5,
+        "likelihood_score": 0.67,
+        "supporting_paper_count": 9,
+        "supporting_paper_ids": [
+          "P-74F3C1ABEC",
+          "P-FEDAA22C14",
+          "P-1A6E7DD617",
+          "P-7B09F0ACBD",
+          "P-A9F3A56515",
+          "P-FE08FA71BF",
+          "P-AFAD5C6BB5",
+          "P-317DFF4643"
+        ],
+        "description": "Paper focuses on comorbidity between ASD and ADHD; states they 'commonly co-occur' and prevalence of both is increasing"
+      },
+      {
+        "target_id": "intellectual_developmental_disorder",
+        "target_name": "Intellectual Developmental Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-FEDAA22C14",
+          "P-CB61C5180D"
+        ],
+        "description": "Accompanying intellectual or language impairments are frequent in ASD"
+      },
+      {
+        "target_id": "obsessive_compulsive_disorder",
+        "target_name": "Obsessive-Compulsive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-1A6E7DD617",
+          "P-AFAD5C6BB5",
+          "P-E2BAF7167A"
+        ],
+        "description": "Included in ENIGMA comparative neuroimaging study of psychiatric disorders"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 5,
+        "supporting_paper_ids": [
+          "P-A64AD3458A",
+          "P-A9F3A56515",
+          "P-FE08FA71BF",
+          "P-72E661EF9B",
+          "P-E2BAF7167A"
+        ],
+        "description": "Bidirectional comorbidity; >95% of schizophrenia risk variants influence depression risk"
+      },
+      {
+        "target_id": "oppositional_defiant_disorder",
+        "target_name": "Oppositional Defiant Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-7B09F0ACBD",
+          "P-42E9BB058D"
+        ],
+        "description": "Genetic overlap documented through twin and family studies"
+      },
+      {
+        "target_id": "conduct_disorder",
+        "target_name": "Conduct Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-7B09F0ACBD"
+        ],
+        "description": "Genetic overlap documented; externalizing-specific genetic factors"
+      },
+      {
+        "target_id": "antisocial_personality_disorder",
+        "target_name": "Antisocial Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-FE08FA71BF"
+        ],
+        "description": "Genetic overlap reported from family and twin studies"
+      },
+      {
+        "target_id": "premenstrual_dysphoric_disorder",
+        "target_name": "Premenstrual Dysphoric Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-CE51D4A4B3"
+        ],
+        "description": "Increased vulnerability in undiagnosed women with ADHD"
+      },
+      {
+        "target_id": "peripartum_postpartum_depression",
+        "target_name": "Peripartum / Postpartum Depression",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-CE51D4A4B3"
+        ],
+        "description": "Increased vulnerability in undiagnosed women with ADHD"
+      },
+      {
+        "target_id": "specific_learning_disorder",
+        "target_name": "Specific Learning Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-5D108AACA8"
+        ],
+        "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement"
+      },
+      {
+        "target_id": "developmental_coordination_disorder",
+        "target_name": "Developmental Coordination Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-5D108AACA8"
+        ],
+        "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement"
+      }
+    ],
     "computed_at": "2026-12-29T14:04:34.615896+00:00"
   },
   "verified_edges": [
     {
-      "id": "adhd__comorbid_with__pathological_demand_avoidance",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "adhd",
+      "id": "adhd__comorbid_with__major_depressive_disorder",
+      "source_id": "adhd",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.95,
+      "likelihood_score": 0.85,
       "odds_ratio": null,
-      "co_occurrence_pct": 100.0,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "All 4 children with PDA symptoms in the epilepsy cohort met DSM-IV-TR ADHD criteria.",
+      "description": "Girls with ADHD at increased risk for depression",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-F358AA29F4"
+        "P-1A2391749D",
+        "P-CBB9DD2238",
+        "P-A9F3A56515",
+        "P-FE08FA71BF",
+        "P-463DC5F8B4",
+        "P-AFAD5C6BB5",
+        "P-E2BAF7167A"
       ],
-      "updated_at": "2026-12-29T09:18:59.294819+00:00"
+      "updated_at": "2026-12-29T16:55:59.865751+00:00"
     },
     {
       "id": "adhd__comorbid_with__autism_spectrum_disorder",
       "source_id": "adhd",
       "target_id": "autism_spectrum_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": 8.5,
+      "likelihood_score": 0.67,
+      "odds_ratio": null,
       "co_occurrence_pct": 52.5,
       "directionality": "bidirectional",
-      "description": "Shows considerable comorbidity, phenotypic overlap, and shared neurodevelopmental genetic continuum with ASD",
+      "description": "Paper focuses on comorbidity between ASD and ADHD; states they 'commonly co-occur' and prevalence of both is increasing",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-FEDAA22C14",
-        "P-A9F3A56515",
-        "P-317DFF4643",
-        "P-F2E91789C7",
         "P-74F3C1ABEC",
-        "P-26AD530901",
-        "P-2A1BA672BD"
+        "P-FEDAA22C14",
+        "P-1A6E7DD617",
+        "P-7B09F0ACBD",
+        "P-A9F3A56515",
+        "P-FE08FA71BF",
+        "P-AFAD5C6BB5",
+        "P-317DFF4643"
       ],
-      "updated_at": "2026-12-28T21:23:29.674414+00:00"
+      "updated_at": "2026-12-29T16:55:59.865797+00:00"
     },
     {
-      "id": "adhd__comorbid_with__schizophrenia",
+      "id": "adhd__comorbid_with__intellectual_developmental_disorder",
       "source_id": "adhd",
-      "target_id": "schizophrenia",
+      "target_id": "intellectual_developmental_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
+      "likelihood_score": 0.64,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Genetic research supports hypothesis these lie on neurodevelopmental continuum",
+      "description": "Accompanying intellectual or language impairments are frequent in ASD",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-FEDAA22C14",
-        "P-A64AD3458A",
-        "P-A9F3A56515",
-        "P-FE08FA71BF",
-        "P-72E661EF9B",
-        "P-E2BAF7167A"
+        "P-CB61C5180D"
       ],
-      "updated_at": "2026-12-28T14:48:53.961195+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__bipolar_ii_disorder",
-      "source_id": "adhd",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Bidirectional comorbidity; >95% of bipolar disorder risk variants influence depression risk",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A64AD3458A",
-        "P-A9F3A56515",
-        "P-FE08FA71BF",
-        "P-72E661EF9B",
-        "P-E2BAF7167A",
-        "P-42E9BB058D"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961226+00:00"
+      "updated_at": "2026-12-29T16:55:59.865816+00:00"
     },
     {
       "id": "adhd__comorbid_with__obsessive_compulsive_disorder",
@@ -550,56 +698,44 @@
         "P-AFAD5C6BB5",
         "P-E2BAF7167A"
       ],
-      "updated_at": "2026-12-28T14:48:53.961211+00:00"
+      "updated_at": "2026-12-29T16:55:59.865833+00:00"
     },
     {
-      "id": "adhd__comorbid_with__intellectual_developmental_disorder",
+      "id": "adhd__comorbid_with__schizophrenia",
       "source_id": "adhd",
-      "target_id": "intellectual_developmental_disorder",
+      "target_id": "schizophrenia",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
+      "likelihood_score": 0.85,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Accompanying intellectual or language impairments are frequent in ASD",
+      "description": "Bidirectional comorbidity; >95% of schizophrenia risk variants influence depression risk",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-FEDAA22C14",
-        "P-CB61C5180D"
+        "P-A64AD3458A",
+        "P-A9F3A56515",
+        "P-FE08FA71BF",
+        "P-72E661EF9B",
+        "P-E2BAF7167A"
       ],
-      "updated_at": "2026-12-28T14:48:53.961178+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__specific_learning_disorder",
-      "source_id": "adhd",
-      "target_id": "specific_learning_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.2,
-      "co_occurrence_pct": 40.0,
-      "directionality": "bidirectional",
-      "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-5D108AACA8"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961311+00:00"
+      "updated_at": "2026-12-29T16:55:59.865849+00:00"
     },
     {
       "id": "adhd__comorbid_with__oppositional_defiant_disorder",
       "source_id": "adhd",
       "target_id": "oppositional_defiant_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 7.8,
-      "co_occurrence_pct": 45.0,
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Clinical differentiation from DMDD discussed as exemplar of boundary clarification problem",
+      "description": "Genetic overlap documented through twin and family studies",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
+        "P-7B09F0ACBD",
         "P-42E9BB058D"
       ],
-      "updated_at": "2026-12-28T14:48:53.961269+00:00"
+      "updated_at": "2026-12-29T16:55:59.865907+00:00"
     },
     {
       "id": "adhd__comorbid_with__conduct_disorder",
@@ -607,31 +743,15 @@
       "target_id": "conduct_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 5.1,
-      "co_occurrence_pct": 22.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Genetic overlap documented; externalizing-specific genetic factors",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-7B09F0ACBD"
       ],
-      "updated_at": "2026-12-28T14:48:53.961240+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__developmental_coordination_disorder",
-      "source_id": "adhd",
-      "target_id": "developmental_coordination_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.5,
-      "co_occurrence_pct": 38.0,
-      "directionality": "bidirectional",
-      "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-5D108AACA8"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961326+00:00"
+      "updated_at": "2026-12-29T16:55:59.865927+00:00"
     },
     {
       "id": "adhd__comorbid_with__antisocial_personality_disorder",
@@ -647,7 +767,7 @@
       "supporting_paper_ids": [
         "P-FE08FA71BF"
       ],
-      "updated_at": "2026-12-28T14:48:53.961255+00:00"
+      "updated_at": "2026-12-29T16:55:59.865943+00:00"
     },
     {
       "id": "adhd__comorbid_with__premenstrual_dysphoric_disorder",
@@ -663,7 +783,7 @@
       "supporting_paper_ids": [
         "P-CE51D4A4B3"
       ],
-      "updated_at": "2026-12-28T14:48:53.961283+00:00"
+      "updated_at": "2026-12-29T16:55:59.865956+00:00"
     },
     {
       "id": "adhd__comorbid_with__peripartum_postpartum_depression",
@@ -679,84 +799,39 @@
       "supporting_paper_ids": [
         "P-CE51D4A4B3"
       ],
-      "updated_at": "2026-12-28T14:48:53.961298+00:00"
+      "updated_at": "2026-12-29T16:55:59.865971+00:00"
     },
     {
-      "id": "adhd__comorbid_with__bulimia_nervosa",
-      "source_id": "bulimia_nervosa",
-      "target_id": "adhd",
+      "id": "adhd__comorbid_with__specific_learning_disorder",
+      "source_id": "adhd",
+      "target_id": "specific_learning_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Higher polygenic scores for ADHD among individuals with binge-type eating disorders",
+      "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-71917ED4A4"
+        "P-5D108AACA8"
       ],
-      "updated_at": "2026-12-29T08:56:08.969659+00:00"
+      "updated_at": "2026-12-29T16:55:59.865986+00:00"
     },
     {
-      "id": "adhd__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "adhd",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.42,
-      "odds_ratio": null,
-      "co_occurrence_pct": 12.0,
-      "directionality": "bidirectional",
-      "description": "Most common psychiatric diagnosis (12%) among HIV+ youths in the cohort.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-00C77E2ADC"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412317+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__social_anxiety_disorder",
+      "id": "adhd__comorbid_with__developmental_coordination_disorder",
       "source_id": "adhd",
-      "target_id": "social_anxiety_disorder",
+      "target_id": "developmental_coordination_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.39,
+      "likelihood_score": 0.56,
       "odds_ratio": null,
-      "co_occurrence_pct": 6.5,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Girls with ADHD at increased risk for anxiety",
+      "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-1A2391749D",
-        "P-CBB9DD2238",
-        "P-A64AD3458A",
-        "P-AFAD5C6BB5",
-        "P-E2BAF7167A",
-        "P-FB418F9502",
-        "P-CB61C5180D"
+        "P-5D108AACA8"
       ],
-      "updated_at": "2026-12-28T14:48:53.961134+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "adhd",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.37,
-      "odds_ratio": 3.4,
-      "co_occurrence_pct": 2.6,
-      "directionality": "bidirectional",
-      "description": "Girls with ADHD at increased risk for depression",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-1A2391749D",
-        "P-CBB9DD2238",
-        "P-A9F3A56515",
-        "P-FE08FA71BF",
-        "P-463DC5F8B4",
-        "P-AFAD5C6BB5",
-        "P-E2BAF7167A",
-        "P-FB418F9502"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961080+00:00"
+      "updated_at": "2026-12-29T16:55:59.865999+00:00"
     }
   ]
 }

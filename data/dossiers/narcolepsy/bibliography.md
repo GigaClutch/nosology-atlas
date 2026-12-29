@@ -5,7 +5,7 @@ name: "Narcolepsy"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "05facafa0a064e6b6e15351b02845f511bcb435aac97252f4ff89e3384c3941a"
+generated_from_sha256: "004b6ec6eb07734f5fa1fdacfeecc0d460f636a7bb676791e1dd5485c92801bf"
 ---
 
 # Narcolepsy — Verified Bibliography & Source Catalog
@@ -58,10 +58,10 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-02F3153E7E`** David J. Newman, Gordon M. L. Cragg (2016). *Natural Products as Sources of New Drugs from 1981 to 2014*. Journal of Natural Products · 7025 cites · `10.1021/acs.jnatprod.5b01055` ([Source](https://doi.org/10.1021/acs.jnatprod.5b01055))
 - **`P-C1E275E50A`** Lawrence J. Epstein, David A. Kristo, Patrick J. Strollo Jr. et al. (2009). *Clinical Guideline for the Evaluation, Management and Long-term Care of Obstructive Sleep Apnea in Adults*. Journal of Clinical Sleep Medicine · 4039 cites · `10.5664/jcsm.27497` ([Source](https://doi.org/10.5664/jcsm.27497))
 - **`P-C428E6832D`** Henry Klar Yaggi, John Concato, Walter N. Kernan et al. (2005). *Obstructive Sleep Apnea as a Risk Factor for Stroke and Death*. New England Journal of Medicine · 3469 cites · `10.1056/nejmoa043104` ([Source](https://doi.org/10.1056/nejmoa043104))
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
-- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 - **`P-35F7B85C31`** Lichao Chen, Ritchie E Brown, James T McKenna et al. (2009). *Animal models of narcolepsy*. CNS & neurological disorders drug targets · 25 cites · `10.2174/187152709788921717` ([Source](https://doi.org/10.2174/187152709788921717))
 - **`P-0BC53E9FC9`** Ee-Rah Sung, Caroline B Maness, Jesse D Cook et al. (2024). *Validation and performance of the sleep inertia questionnaire in central disorders of hypersomnolence*. Sleep medicine · 5 cites · `10.1016/j.sleep.2024.07.024` ([Source](https://doi.org/10.1016/j.sleep.2024.07.024))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
+- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

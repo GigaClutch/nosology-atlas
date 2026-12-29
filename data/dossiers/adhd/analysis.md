@@ -8,8 +8,8 @@ controversy_index: 92.3
 cross_discipline_index: 68.7
 research_depth_score: 99.8
 research_depth_tier: "Comprehensive"
-weird_pct: 88.7
-generated_from_sha256: "208d6097a4e507644310457d093907f9aa44ec70ad92a4070135e88aef66753e"
+weird_pct: 88.6
+generated_from_sha256: "828298e465d8db214a0555f4f39d0f5380287b8fce480d7062cb424b52c5ebb1"
 computed_at: "2026-12-29T14:04:34.615896+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:04:34.615896+00:00"
 | Corpus Controversy Index | 92.3 / 100 |
 | Interdisciplinary Cohesion | 68.7 / 100 (1395 resolved links) |
 | BPS Framing Divergence | 57.0 / 100 |
-| WEIRD Institutional Share | 88.7% WEIRD / 11.3% Non-WEIRD |
+| WEIRD Institutional Share | 88.6% WEIRD / 11.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -73,20 +73,23 @@ computed_at: "2026-12-29T14:04:34.615896+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 100.0% | `literature_verified` |
-| Autism Spectrum Disorder | `COMORBID_WITH` | OR 8.5 | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 85% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | 52.5% | `literature_verified` |
 | Intellectual Developmental Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Specific Learning Disorder | `COMORBID_WITH` | OR 6.2 | `literature_verified` |
-| Oppositional Defiant Disorder | `COMORBID_WITH` | OR 7.8 | `literature_verified` |
-| Conduct Disorder | `COMORBID_WITH` | OR 5.1 | `literature_verified` |
-| Developmental Coordination Disorder | `COMORBID_WITH` | OR 6.5 | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 85% | `literature_verified` |
+| Oppositional Defiant Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Antisocial Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Premenstrual Dysphoric Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Peripartum / Postpartum Depression | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | 12.0% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 6.5% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 3.4 | `literature_verified` |
+| Specific Learning Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Developmental Coordination Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo) | `SYMPTOM_OVERLAP` | OR 6.0 | `baseline_nosology` |
+| Circadian Rhythm Sleep-Wake Disorders | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
+| Tourette's Disorder | `COMORBID_WITH` | OR 8.0 | `baseline_nosology` |
+| Borderline Personality Disorder | `COMORBID_WITH` | OR 5.2 | `baseline_nosology` |
+| Maladaptive Daydreaming | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Problematic Internet / Social Media Use | `COMORBID_WITH` | OR 3.4 | `baseline_nosology` |
+| Cannabis Use Disorder | `COMORBID_WITH` | OR 3.2 | `baseline_nosology` |
+| Sensory Processing Disorder | `SYMPTOM_OVERLAP` | 40.0% | `baseline_nosology` |

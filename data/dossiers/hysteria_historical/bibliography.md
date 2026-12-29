@@ -2,15 +2,15 @@
 doc_type: "bibliography"
 diagnosis_id: "hysteria_historical"
 name: "Hysteria (Historical Construct)"
-paper_count: 314
-extracted_count: 44
-full_text_count: 28
-generated_from_sha256: "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5"
+paper_count: 313
+extracted_count: 43
+full_text_count: 27
+generated_from_sha256: "8665eead15f327b356657a6d2c8dcd718c324e13f7248b43245a58fb5747f810"
 ---
 
 # Hysteria (Historical Construct) — Verified Bibliography & Source Catalog
 
-Total verified works: **314** · Extracted: **44** · Open-access full texts: **28**
+Total verified works: **313** · Extracted: **43** · Open-access full texts: **27**
 
 ## Psychiatry & Clinical Medicine (115) {#psychiatry}
 
@@ -428,29 +428,13 @@ Total verified works: **314** · Extracted: **44** · Open-access full texts: **
 - **`P-746D8D9C25`** Denby A (2021). *Toxicity and Femininity in Love Island: How Reality Dating Shows Perpetuate Sexist Attitudes Towards Women*. Frontiers in sociology · 1 cites · `10.3389/fsoc.2021.641216` ([Source](https://doi.org/10.3389/fsoc.2021.641216))
 - **`P-2F4D339C95`** Ion A (2020). *Keeping secrets, disclosing health information: an institutional ethnography of the social organisation of perinatal care for women living with HIV in Canada*. Culture, health & sexuality · 1 cites · `10.1080/13691058.2019.1604996` ([Source](https://doi.org/10.1080/13691058.2019.1604996))
 
-## Philosophy of Psychiatry (20) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (19) {#philosophy_of_psychiatry}
 
 ### `P-6E48E7E087` Construct validity in psychological tests.
 *Lee J. Cronbach, Paul E. Meehl* (1955). **Psychological Bulletin**. Abstract · 15284 citations · DOI: `10.1037/h0040957` — [Source](https://doi.org/10.1037/h0040957)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `historical` · **BPS:** 5% Bio / 85% Psy / 10% Soc
 - *validity state of research:* Cronbach and Meehl's foundational 1955 paper established the methodological framework of construct validity used to evaluate whether clinical and psychological categories correspond to valid constructs.
 > “Cronbach, L. J.; Meehl, Paul E.. (1956). Construct validity in psychological tests.” *(verified verbatim)*
-
-### `P-6EFB8A8001` Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)
-*Lennon, Kathleen* (2010). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/feminist-body/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 20% Psy / 70% Soc
-- *controversy fault lines:* Feminist philosophy documents centuries of medical and social disciplining of women's bodies—from Wollstonecraft's 1792 critique of enforced sedentary sensibility to 19th-century campaigns against forced medical inspections—contextualizing how hysteria medicalized gender inequality.
-> “The campaign of inspection was viewed as
-a particularly outrageous violation of such rights and the women were
-perceived as victims of male and medical appropriation of their
-bodies.” *(verified verbatim)*
-
-### `P-328EB3EB9A` Document Retired (Stanford Encyclopedia of Philosophy)
-*SEP Editorial Authors* (n.d.). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-illness/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 40% Psy / 40% Soc
-- *nosology heterogeneity:* Reference encyclopedia retirement of 'Mental Illness' in favor of 'Mental Disorder (Illness)' reflects ongoing conceptual shifts in psychiatric terminology.
-> “The entry titled “Mental Illness” has been superseded
-by the new entry” *(verified verbatim)*
 
 ### `P-8FB6799ACF` The Body in Question in the Existence of Hysteric Persons: A Phenomenological Perspective
 *Cecilia Maria Esposito, Giovanni Stanghellini* (2023). **Psychopathology**. Abstract · 6 citations · DOI: `10.1159/000530355` — [Source](https://doi.org/10.1159/000530355)
@@ -463,6 +447,15 @@ by the new entry” *(verified verbatim)*
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `heterodox_minority` · **BPS:** 5% Bio / 55% Psy / 40% Soc
 - *mainstream vs fringe:* Contemporary phenomenological psychiatry explores a minority revival of 'hysteria' as an intersubjective mode of 'affective permeability' to social atmospheres and gender scripts rather than a biomedical disease.
 > “Affective permeability to environmental atmospheres and manipulation of the environment are the two sides of the same coin.” *(verified verbatim)*
+
+### `P-6EFB8A8001` Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)
+*Lennon, Kathleen* (2010). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/feminist-body/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 20% Psy / 70% Soc
+- *controversy fault lines:* Feminist philosophy documents centuries of medical and social disciplining of women's bodies—from Wollstonecraft's 1792 critique of enforced sedentary sensibility to 19th-century campaigns against forced medical inspections—contextualizing how hysteria medicalized gender inequality.
+> “The campaign of inspection was viewed as
+a particularly outrageous violation of such rights and the women were
+perceived as victims of male and medical appropriation of their
+bodies.” *(verified verbatim)*
 
 ### Additional Surveyed Works (15)
 

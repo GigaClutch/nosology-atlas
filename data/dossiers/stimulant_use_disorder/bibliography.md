@@ -5,7 +5,7 @@ name: "Stimulant Use Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "2a178b4e8e7983e61902ba83b82e8435d428f8aa2e584b5b526fb4f5e3a9e490"
+generated_from_sha256: "9795a4f62959eac84c566c3390800f76d8f38d3e036c6821a2820d172d56c610"
 ---
 
 # Stimulant Use Disorder — Verified Bibliography & Source Catalog
@@ -46,10 +46,10 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **13
 
 ## Philosophy of Psychiatry (4) {#philosophy_of_psychiatry}
 
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
-- **`P-8915286C17`** Katz, Leonard D. (2005). *Pleasure (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/pleasure/))
 - **`P-4BEF04EA6D`** Amelie Zacher, Lina Dietiker, Victoria Häffner et al. (2026). *Substance-related intrusive memories in cocaine use disorder are different from but associated with craving*. Addiction (Abingdon, England) · 3 cites · `10.1111/add.70449` ([Source](https://doi.org/10.1111/add.70449))
 - **`P-740139DDF1`** M Sanchez-Garcia, A de la Rosa-Cáceres, C Díaz-Batanero et al. (2022). *Cocaine use disorder criteria in a clinical sample: an analysis using Item Response Theory, factor analysis, and network analysis*. The American journal of drug and alcohol abuse · 1 cites · `10.1080/00952990.2021.2012185` ([Source](https://doi.org/10.1080/00952990.2021.2012185))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-8915286C17`** Katz, Leonard D. (2005). *Pleasure (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/pleasure/))
 
 ## Epidemiology & Public Health (17) {#epidemiology_public_health}
 

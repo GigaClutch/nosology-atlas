@@ -5,7 +5,7 @@ name: "Obsessive-Compulsive Personality Disorder"
 paper_count: 243
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "de904ec8d760f3b64c60a3d8350cf68b20584bc2fda941358ca51b447ff5e7a6"
+generated_from_sha256: "6825f29fb26bd407194ebec91172fe5d691df044d6339c82c26db511377138d0"
 ---
 
 # Obsessive-Compulsive Personality Disorder — Verified Bibliography & Source Catalog
@@ -229,12 +229,12 @@ Total verified works: **243** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 - **`P-765DCE11B4`** Jager I, de Koning P, Bost T et al. (2020). *Misophonia: Phenomenology, comorbidity and demographics in a large sample*. PloS one · 190 cites · `10.1371/journal.pone.0231390` ([Source](https://doi.org/10.1371/journal.pone.0231390))
 - **`P-1D0958D83F`** Nicoletti A, Luca A, Raciti L et al. (2013). *Obsessive compulsive personality disorder and Parkinson's disease*. PloS one · 24 cites · `10.1371/journal.pone.0054822` ([Source](https://doi.org/10.1371/journal.pone.0054822))
 - **`P-FEFE2C271A`** Seretis D, Hart CM, Maguire T (2023). *Validity of a Revised Obsessive-Compulsive Personality Disorder (OCPD) Trait Profile and Its Relationship with Social Interaction Anxiety and Coping*. Journal of personality assessment · 6 cites · `10.1080/00223891.2022.2145963` ([Source](https://doi.org/10.1080/00223891.2022.2145963))
 - **`P-25F2732ACE`** Luca A, Cicero CE, Giuliano L et al. (2022). *Obsessive-compulsive personality disorder in rapid eye movement sleep behavior disorder*. Scientific reports · 2 cites · `10.1038/s41598-022-06424-z` ([Source](https://doi.org/10.1038/s41598-022-06424-z))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (29) {#epidemiology_public_health}
 

@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "monomania_historical"
 name: "Monomania (Historical Construct)"
 run_id: "wave0_monomania_hi"
-validity_index: 35.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 60.6
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 84.8
-generated_from_sha256: "e615a5617c5862d393513e4d4e66b7208afa8ecf1c9dc2c77ebb8ecdef1fa7f6"
+research_depth_score: 54.9
+research_depth_tier: "Moderate"
+weird_pct: 83.9
+generated_from_sha256: "278c36f6c03437d3fa1794311d41f2af79a026f56027627aff1c221beaf6907b"
 computed_at: "2026-12-29T08:54:40.332073+00:00"
 ---
 
@@ -19,22 +19,22 @@ computed_at: "2026-12-29T08:54:40.332073+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
+| Total Cataloged Works | 41 |
 | Deeply Extracted Works | 0 |
-| Open-Access Full Text | 13 (31.0%) |
+| Open-Access Full Text | 12 (29.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 35.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 54.9 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 60.6 / 100 (251 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 84.8% WEIRD / 15.2% Non-WEIRD |
+| WEIRD Institutional Share | 83.9% WEIRD / 16.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

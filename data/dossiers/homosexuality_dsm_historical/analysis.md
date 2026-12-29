@@ -8,8 +8,8 @@ controversy_index: 88.5
 cross_discipline_index: 74.2
 research_depth_score: 90.7
 research_depth_tier: "Comprehensive"
-weird_pct: 88.2
-generated_from_sha256: "bf6ab674b54fdf478295bbd5a1d90d3c14678977ac1cd401c1c5c5c67c7f1682"
+weird_pct: 87.9
+generated_from_sha256: "38ff8b7415d2d8b18f5dce36e28d51b8c2103fdb94604d9b38bcbc93614a3845"
 computed_at: "2026-12-29T14:18:04.836233+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:18:04.836233+00:00"
 | Corpus Controversy Index | 88.5 / 100 |
 | Interdisciplinary Cohesion | 74.2 / 100 (651 resolved links) |
 | BPS Framing Divergence | 50.4 / 100 |
-| WEIRD Institutional Share | 88.2% WEIRD / 11.8% Non-WEIRD |
+| WEIRD Institutional Share | 87.9% WEIRD / 12.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 

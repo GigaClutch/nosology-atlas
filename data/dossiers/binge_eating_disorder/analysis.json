@@ -11,8 +11,8 @@
       "full_text_count": 44,
       "abstract_only_count": 305,
       "full_text_pct": 12.6,
-      "total_citations": 105268,
-      "median_citations": 106.5,
+      "total_citations": 104768,
+      "median_citations": 105.5,
       "median_sample_size": 201,
       "empirical_with_sample_n": 20,
       "year_min": 1966,
@@ -373,12 +373,12 @@
       "rct": 21
     },
     "weird_analysis": {
-      "weird_pct": 95.2,
-      "non_weird_pct": 4.8,
-      "unknown_geo_count": 19,
-      "known_geo_count": 331,
+      "weird_pct": 95.1,
+      "non_weird_pct": 4.9,
+      "unknown_geo_count": 21,
+      "known_geo_count": 329,
       "by_region": {
-        "North America": 172,
+        "North America": 170,
         "Western & Northern Europe": 94,
         "Southern & Eastern Europe": 27,
         "Oceania": 25,
@@ -390,7 +390,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 156
+          "count": 154
         },
         {
           "country": "GB",
@@ -455,48 +455,72 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "anorexia_nervosa",
+        "target_name": "Anorexia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-FE08BD579D"
+        ],
+        "description": "One of only two mental disorders identified as underlying causes of death in GBD 2019."
+      },
+      {
+        "target_id": "bulimia_nervosa",
+        "target_name": "Bulimia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-FE08BD579D"
+        ],
+        "description": "One of only two mental disorders identified as underlying causes of death in GBD 2019."
+      },
+      {
+        "target_id": "obsessive_compulsive_disorder",
+        "target_name": "Obsessive-Compulsive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-BE6EB78D31"
+        ],
+        "description": "Extensive genetic overlap noted between anorexia nervosa and OCD."
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-48C894EDF1",
+          "P-77B32F3452"
+        ],
+        "description": "Listed alongside chronic stress and BED as mental factors associated with adult obesity."
+      },
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-D5E5FDF8F1"
+        ],
+        "description": "Review notes shared genetic, cellular, behavioral, and neurophysiological features proposed between food addiction and alcohol dependence."
+      }
+    ],
     "computed_at": "2026-12-29T14:13:12.825781+00:00"
   },
   "verified_edges": [
-    {
-      "id": "binge_eating_disorder__comorbid_with__bulimia_nervosa",
-      "source_id": "binge_eating_disorder",
-      "target_id": "bulimia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Shares 17–22 year median onset continuum with bulimia nervosa",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0BEB7C7F4B",
-        "P-543CBF6E15",
-        "P-09CE6F7084",
-        "P-EAEB676596",
-        "P-4757A925C9",
-        "P-4B0B759071"
-      ],
-      "updated_at": "2026-12-29T08:56:08.969609+00:00"
-    },
-    {
-      "id": "binge_eating_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "binge_eating_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 3.3,
-      "co_occurrence_pct": 32.0,
-      "directionality": "bidirectional",
-      "description": "Listed alongside chronic stress and BED as mental factors associated with adult obesity.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-48C894EDF1",
-        "P-77B32F3452"
-      ],
-      "updated_at": "2026-12-29T08:50:16.068269+00:00"
-    },
     {
       "id": "anorexia_nervosa__comorbid_with__binge_eating_disorder",
       "source_id": "binge_eating_disorder",
@@ -511,7 +535,23 @@
       "supporting_paper_ids": [
         "P-FE08BD579D"
       ],
-      "updated_at": "2026-12-29T08:50:16.068157+00:00"
+      "updated_at": "2026-12-29T16:56:02.246043+00:00"
+    },
+    {
+      "id": "binge_eating_disorder__comorbid_with__bulimia_nervosa",
+      "source_id": "binge_eating_disorder",
+      "target_id": "bulimia_nervosa",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "One of only two mental disorders identified as underlying causes of death in GBD 2019.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-FE08BD579D"
+      ],
+      "updated_at": "2026-12-29T16:56:02.246084+00:00"
     },
     {
       "id": "binge_eating_disorder__comorbid_with__obsessive_compulsive_disorder",
@@ -527,7 +567,24 @@
       "supporting_paper_ids": [
         "P-BE6EB78D31"
       ],
-      "updated_at": "2026-12-29T08:50:16.068254+00:00"
+      "updated_at": "2026-12-29T16:56:02.246101+00:00"
+    },
+    {
+      "id": "binge_eating_disorder__comorbid_with__major_depressive_disorder",
+      "source_id": "binge_eating_disorder",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Listed alongside chronic stress and BED as mental factors associated with adult obesity.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-48C894EDF1",
+        "P-77B32F3452"
+      ],
+      "updated_at": "2026-12-29T16:56:02.246116+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__binge_eating_disorder",
@@ -543,23 +600,7 @@
       "supporting_paper_ids": [
         "P-D5E5FDF8F1"
       ],
-      "updated_at": "2026-12-29T08:50:16.068283+00:00"
-    },
-    {
-      "id": "binge_eating_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "binge_eating_disorder",
-      "target_id": "social_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Nine studies documented increased anxiety symptoms among eating disorder patients during the pandemic.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-77B32F3452"
-      ],
-      "updated_at": "2026-12-29T08:50:16.068297+00:00"
+      "updated_at": "2026-12-29T16:56:02.246131+00:00"
     }
   ]
 }

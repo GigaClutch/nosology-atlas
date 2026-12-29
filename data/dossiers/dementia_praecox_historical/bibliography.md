@@ -2,15 +2,15 @@
 doc_type: "bibliography"
 diagnosis_id: "dementia_praecox_historical"
 name: "Dementia Praecox (Historical Construct)"
-paper_count: 42
+paper_count: 41
 extracted_count: 0
-full_text_count: 12
-generated_from_sha256: "9bea5025c8a1fa092670458866864629b363157de893f8802837a00a19630e06"
+full_text_count: 11
+generated_from_sha256: "ba45ae66f37403782462030d3cc4844026d5875ed83365d6f02e0fb113874515"
 ---
 
 # Dementia Praecox (Historical Construct) — Verified Bibliography & Source Catalog
 
-Total verified works: **42** · Extracted: **0** · Open-access full texts: **12**
+Total verified works: **41** · Extracted: **0** · Open-access full texts: **11**
 
 ## Psychiatry & Clinical Medicine (9) {#psychiatry}
 
@@ -48,7 +48,7 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **12
 
 - **`P-86FBB03687`** Birk Engmann (2022). *On the origins of the concept of 'latent schizophrenia' in Russian psychiatry*. History of psychiatry · 1 cites · `10.1177/0957154x211035328` ([Source](https://doi.org/10.1177/0957154x211035328))
 
-## Philosophy of Psychiatry (16) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (15) {#philosophy_of_psychiatry}
 
 - **`P-9021A9C333`** Stanley R. Kay, Abraham Fiszbein, Lewis A. Opler (1987). *The Positive and Negative Syndrome Scale (PANSS) for Schizophrenia*. Schizophrenia Bulletin · 23645 cites · `10.1093/schbul/13.2.261` ([Source](https://doi.org/10.1093/schbul/13.2.261))
 - **`P-C3A9E2CE72`** Martha Elizabeth Shenton, Chandlee C. Dickey, Melissa Frumin et al. (2001). *A review of MRI findings in schizophrenia*. Schizophrenia Research · 2699 cites · `10.1016/s0920-9964(01)00163-3` ([Source](https://doi.org/10.1016/s0920-9964(01)00163-3))
@@ -61,11 +61,10 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **12
 - **`P-236EB68206`** Keith H. Nuechterlein, Michael E. Dawson (1984). *Information Processing and Attentional Functioning in the Developmental Course of Schizophrenic Disorders*. Schizophrenia Bulletin · 1283 cites · `10.1093/schbul/10.2.160` ([Source](https://doi.org/10.1093/schbul/10.2.160))
 - **`P-6C64B9A6A1`** Steven E. Hyman (2010). *The Diagnosis of Mental Disorders: The Problem of Reification*. Annual Review of Clinical Psychology · 1274 cites · `10.1146/annurev.clinpsy.3.022806.091532` ([Source](https://doi.org/10.1146/annurev.clinpsy.3.022806.091532))
 - **`P-27C220CD82`** Thomas Munk Laursen, Merete Nordentoft, Preben Bo Mortensen (2013). *Excess Early Mortality in Schizophrenia*. Annual Review of Clinical Psychology · 1227 cites · `10.1146/annurev-clinpsy-032813-153657` ([Source](https://doi.org/10.1146/annurev-clinpsy-032813-153657))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-328EB3EB9A`** SEP Editorial Authors (n.d.). *Document Retired (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-illness/))
 - **`P-5E74CF8B3F`** Kenneth S. Kendler (2020). *The Development of Kraepelin’s Concept of Dementia Praecox: A Close Reading of Relevant Texts*. JAMA Psychiatry · 50 cites · `10.1001/jamapsychiatry.2020.1266` ([Source](https://doi.org/10.1001/jamapsychiatry.2020.1266))
 - **`P-D3BF092507`** Kenneth S. Kendler (2020). *Kraepelin’s Final Views on Dementia Praecox*. Schizophrenia Bulletin · 38 cites · `10.1093/schbul/sbaa177` ([Source](https://doi.org/10.1093/schbul/sbaa177))
 - **`P-B3C04B5C88`** G Stotz-Ingenlath (2000). *Epistemological aspects of Eugen Bleuler's conception of schizophrenia in 1911*. Medicine, health care, and philosophy · 12 cites · `10.1023/a:1009919309015` ([Source](https://doi.org/10.1023/a:1009919309015))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 
 ## Lived Experience & Critical Psychiatry (2) {#lived_experience_critical}
 

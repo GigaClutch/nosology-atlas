@@ -6,18 +6,18 @@
     "diagnosis_id": "hysteria_historical",
     "run_id": "wave0_hysteria_his",
     "corpus_stats": {
-      "total_papers": 314,
-      "extracted_papers": 44,
-      "full_text_count": 28,
+      "total_papers": 313,
+      "extracted_papers": 43,
+      "full_text_count": 27,
       "abstract_only_count": 267,
-      "full_text_pct": 8.9,
-      "total_citations": 82758,
+      "full_text_pct": 8.6,
+      "total_citations": 82258,
       "median_citations": 26.0,
       "median_sample_size": 97,
       "empirical_with_sample_n": 5,
       "year_min": 1955,
       "year_max": 2026,
-      "bps_framing_divergence": 53.2,
+      "bps_framing_divergence": 53.8,
       "extracted_evidence_pyramid": {
         "review_or_commentary": 17,
         "systematic_review": 4,
@@ -120,7 +120,7 @@
       "clinical_psychology": 65,
       "neuroscience_genetics": 41,
       "sociology_anthropology": 26,
-      "philosophy_of_psychiatry": 20,
+      "philosophy_of_psychiatry": 19,
       "epidemiology_public_health": 28,
       "lived_experience_critical": 19
     },
@@ -331,8 +331,8 @@
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
     "bps_overall": {
-      "bio": 0.252,
-      "psycho": 0.388,
+      "bio": 0.253,
+      "psycho": 0.387,
       "social": 0.36
     },
     "bps_by_discipline": {
@@ -347,8 +347,8 @@
         "social": 0.591
       },
       "philosophy_of_psychiatry": {
-        "bio": 0.1,
-        "psycho": 0.5,
+        "bio": 0.075,
+        "psycho": 0.525,
         "social": 0.4
       },
       "psychiatry": {
@@ -401,12 +401,12 @@
       "rct": 2
     },
     "weird_analysis": {
-      "weird_pct": 76.3,
-      "non_weird_pct": 23.7,
-      "unknown_geo_count": 99,
-      "known_geo_count": 215,
+      "weird_pct": 76.1,
+      "non_weird_pct": 23.9,
+      "unknown_geo_count": 100,
+      "known_geo_count": 213,
       "by_region": {
-        "North America": 74,
+        "North America": 72,
         "Western & Northern Europe": 60,
         "Southern & Eastern Europe": 25,
         "East & Southeast Asia": 22,
@@ -419,7 +419,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 65
+          "count": 63
         },
         {
           "country": "GB",
@@ -466,7 +466,7 @@
       "heterodox_minority": 2
     },
     "validity_index": 31.6,
-    "controversy_index": 93.6,
+    "controversy_index": 93.5,
     "research_depth": {
       "score": 99.3,
       "tier": "Comprehensive",
@@ -476,17 +476,49 @@
       "disciplinary_breadth_pts": 15.0,
       "citation_graph_pts": 9.3,
       "context_audit_pts": 10.0,
-      "papers_scanned": 314,
-      "papers_deep_extracted": 44,
-      "full_text_count": 28,
+      "papers_scanned": 313,
+      "papers_deep_extracted": 43,
+      "full_text_count": 27,
       "disciplines_covered": 7,
       "disciplines_well_covered": 7,
       "resolved_reference_edges": 727,
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-157172D2CE",
+          "P-87E8657D7D"
+        ],
+        "description": "Patients with modern FND (formerly hysteria) exhibit high rates of anxiety, depression, pain, and fatigue."
+      }
+    ],
     "computed_at": "2026-12-29T14:19:19.912375+00:00"
   },
-  "verified_edges": []
+  "verified_edges": [
+    {
+      "id": "hysteria_historical__comorbid_with__major_depressive_disorder",
+      "source_id": "hysteria_historical",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Patients with modern FND (formerly hysteria) exhibit high rates of anxiety, depression, pain, and fatigue.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-157172D2CE",
+        "P-87E8657D7D"
+      ],
+      "updated_at": "2026-12-29T16:56:06.566526+00:00"
+    }
+  ]
 }

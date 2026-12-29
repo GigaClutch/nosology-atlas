@@ -5,7 +5,7 @@ name: "Oppositional Defiant Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "7a73af0b6dc4c5d9a115a5efc733ef5966bf6072c2e4083e6ca37a279f4d0a17"
+generated_from_sha256: "dcc90443210477f5c9736d6ad4275b59ca26a987b8674ab345841ddc43a3b306"
 ---
 
 # Oppositional Defiant Disorder — Verified Bibliography & Source Catalog
@@ -233,8 +233,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-F4ACED95E0`** Stepp SD, Burke JD, Hipwell AE et al. (2012). *Trajectories of attention deficit hyperactivity disorder and oppositional defiant disorder symptoms as precursors of borderline personality disorder symptoms in adolescent girls*. Journal of abnormal child psychology · 119 cites · `10.1007/s10802-011-9530-6` ([Source](https://doi.org/10.1007/s10802-011-9530-6))
 - **`P-E8659359B0`** Leslie LK, Weckerly J, Plemmons D et al. (2004). *Implementing the American Academy of Pediatrics attention-deficit/hyperactivity disorder diagnostic guidelines in primary care settings*. Pediatrics · 118 cites · `10.1542/peds.114.1.129` ([Source](https://doi.org/10.1542/peds.114.1.129))
 - **`P-61564FC4DF`** Chin M, Robson DA, Woodbridge H et al. (2025). *Irritability as a Transdiagnostic Construct Across Childhood and Adolescence: A Systematic Review and Meta-analysis*. Clinical child and family psychology review · 24 cites · `10.1007/s10567-024-00512-4` ([Source](https://doi.org/10.1007/s10567-024-00512-4))
@@ -242,6 +240,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-872A1799B7`** Mennies RJ, Birk SL, Norris LA et al. (2021). *The Main and Interactive Associations between Demographic Factors and Psychopathology and Treatment Utilization in Youth: A Test of Intersectionality in the ABCD Study*. Research on child and adolescent psychopathology · 22 cites · `10.1007/s10802-020-00687-8` ([Source](https://doi.org/10.1007/s10802-020-00687-8))
 - **`P-35EDE9E3A5`** Vetri L (2020). *Autism and Migraine: An Unexplored Association?*. Brain sciences · 22 cites · `10.3390/brainsci10090615` ([Source](https://doi.org/10.3390/brainsci10090615))
 - **`P-87E5A7147D`** Sesso G, Brancati GE, Masi G (2023). *Comorbidities in Youth with Bipolar Disorder: Clinical Features and Pharmacological Management*. Current neuropharmacology · 18 cites · `10.2174/1570159x20666220706104117` ([Source](https://doi.org/10.2174/1570159x20666220706104117))
+- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (50) {#epidemiology_public_health}
 

@@ -8,8 +8,8 @@ controversy_index: 87.6
 cross_discipline_index: 74.1
 research_depth_score: 91.3
 research_depth_tier: "Comprehensive"
-weird_pct: 92.9
-generated_from_sha256: "d8389c867d7dd58483fab3c14c771bb943ed907af9ae6af0f89f1c532352307a"
+weird_pct: 92.8
+generated_from_sha256: "e99313ac5b0db7a5d92e94621295292d8f97ee599552d6000d99548123475565"
 computed_at: "2026-12-29T15:54:42.773284+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T15:54:42.773284+00:00"
 | Corpus Controversy Index | 87.6 / 100 |
 | Interdisciplinary Cohesion | 74.1 / 100 (721 resolved links) |
 | BPS Framing Divergence | 58.3 / 100 |
-| WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
+| WEIRD Institutional Share | 92.8% WEIRD / 7.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -72,10 +72,9 @@ computed_at: "2026-12-29T15:54:42.773284+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Obsessive-Compulsive Disorder | `SPECTRUM_OF` | OR 5.4 | `baseline_nosology` |
 | Obsessive-Compulsive Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Major Depressive Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Kleptomania | `COMORBID_WITH` | 56% | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `SPECTRUM_OF` | OR 5.4 | `baseline_nosology` |

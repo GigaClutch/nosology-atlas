@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "major_depressive_disorder",
   "run_id": "run_b938a6628189",
-  "updated_at": "2026-12-29T16:01:47.109467+00:00",
-  "manifest_sha256": "ae8b60175e0f6dc082535e45d75299ba8b707eb0166805884c592fafe8720add",
+  "updated_at": "2026-12-29T16:55:58.938566+00:00",
+  "manifest_sha256": "c4018d1439803133e2b097c10c3ae286a614ff06aa2a3b823533eb9aad678506",
   "research_level": "complete_with_tiers",
   "paper_count": 300,
   "extracted_count": 44,
@@ -16,7 +16,7 @@
     "social": 0.209
   },
   "interdisciplinary_cohesion": 60.6,
-  "weird_pct": 85.6,
+  "weird_pct": 85.5,
   "research_depth_score": 100.0,
   "research_depth_tier": "Comprehensive",
   "audit_score": 88.0,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 300 works); 6 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "d52e52c8521ab09e15791f493dea6653aee803a12ccbe4347c701714df5732ae",
+      "sha256": "a37afc18fb3c6a11b774e6b70bad557a5ed88abd6ed5c07f09225c711acdf87f",
       "word_count": 20036,
-      "generated_at": "2026-12-29T16:01:47.106351+00:00",
+      "generated_at": "2026-12-29T16:55:58.929770+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "d52e52c8521ab09e15791f493dea6653aee803a12ccbe4347c701714df5732ae",
+      "source_bib_sha256": "a37afc18fb3c6a11b774e6b70bad557a5ed88abd6ed5c07f09225c711acdf87f",
       "source_bib_paper_count": 300,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "bbbe30ce32b9f8b6e33f46e5636c2762028b18e560e4a30575f5581839041c78",
-      "word_count": 397,
+      "sha256": "01affb2a49fb89ab5b23f67a61ccaa6fd9469b25cdbd5ab29c7140dd173b03f4",
+      "word_count": 382,
       "generated_at": "2026-12-29T14:03:13.005078+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "d52e52c8521ab09e15791f493dea6653aee803a12ccbe4347c701714df5732ae",
+      "source_bib_sha256": "a37afc18fb3c6a11b774e6b70bad557a5ed88abd6ed5c07f09225c711acdf87f",
       "source_bib_paper_count": 300,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 300 works); 6 off-topic core source(s) flagged by relevance triage"
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 300 works); 6 off-topic core source(s) flagged by relevance triage"
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 300 works); 6 off-topic core source(s) flagged by relevance triage"
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 300 works); 6 off-topic core source(s) flagged by relevance triage"
     }
   }

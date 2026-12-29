@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "agoraphobia"
 name: "Agoraphobia"
 run_id: "survey_agoraphobia"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 82.6
 research_depth_score: 74.4
 research_depth_tier: "Substantial"
-weird_pct: 93.0
-generated_from_sha256: "9b89035ae5a8ee69fcfbb735875f5b7f2bbd06b021f98621d5185cd4bbea748e"
+weird_pct: 92.9
+generated_from_sha256: "cfccf83db5ea1db31d06a2bc8f4e2a36b340b90f3abab9c1bc0e103e1ce7acc6"
 computed_at: "2026-12-29T14:28:57.562182+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:28:57.562182+00:00"
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.4 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 82.6 / 100 (1070 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 93.0% WEIRD / 7.0% Non-WEIRD |
+| WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -68,4 +68,3 @@ computed_at: "2026-12-29T14:28:57.562182+00:00"
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Specific Phobia | `SYMPTOM_OVERLAP` | OR 4.2 | `baseline_nosology` |
-| Panic Disorder | `COMORBID_WITH` | OR 14.5 | `literature_verified` |

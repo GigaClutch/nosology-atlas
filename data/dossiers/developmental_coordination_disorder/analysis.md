@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "developmental_coordination_disorder"
 name: "Developmental Coordination Disorder"
 run_id: "survey_developmenta"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 84.5
 research_depth_score: 74.1
 research_depth_tier: "Substantial"
-weird_pct: 89.8
-generated_from_sha256: "979e3093c1c9932ab4c1889fb64f97d40aabde3be7541b49a742eade203de704"
+weird_pct: 89.7
+generated_from_sha256: "fb199e116fc0f649261cc3071b4bdf0bf0f2d3608774708029dcbb36038eec04"
 computed_at: "2026-12-29T14:22:06.812582+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:22:06.812582+00:00"
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.1 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 84.5 / 100 (839 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 89.8% WEIRD / 10.2% Non-WEIRD |
+| WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -66,4 +66,3 @@ computed_at: "2026-12-29T14:22:06.812582+00:00"
 |---|---|---|---|
 | Autism Spectrum Disorder | `COMORBID_WITH` | OR 6.0 | `baseline_nosology` |
 | Specific Learning Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 6.5 | `literature_verified` |

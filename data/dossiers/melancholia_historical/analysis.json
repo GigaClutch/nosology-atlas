@@ -6,17 +6,18 @@
     "diagnosis_id": "melancholia_historical",
     "run_id": "wave0_melancholia_",
     "corpus_stats": {
-      "total_papers": 44,
+      "total_papers": 43,
       "extracted_papers": 0,
-      "full_text_count": 14,
+      "full_text_count": 13,
       "abstract_only_count": 28,
-      "full_text_pct": 31.8,
-      "total_citations": 40155,
-      "median_citations": 89.0,
+      "full_text_pct": 30.2,
+      "total_citations": 39655,
+      "median_citations": 36.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1991,
-      "year_max": 2025
+      "year_max": 2025,
+      "bps_framing_divergence": 0.0
     },
     "publication_timeline": [
       {
@@ -85,7 +86,7 @@
       "clinical_psychology": 4,
       "neuroscience_genetics": 11,
       "sociology_anthropology": 5,
-      "philosophy_of_psychiatry": 9,
+      "philosophy_of_psychiatry": 8,
       "epidemiology_public_health": 2,
       "lived_experience_critical": 2
     },
@@ -292,11 +293,7 @@
       "resolved_reference_edges": 339,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -309,12 +306,12 @@
       "qualitative": 5
     },
     "weird_analysis": {
-      "weird_pct": 92.1,
-      "non_weird_pct": 7.9,
-      "unknown_geo_count": 6,
-      "known_geo_count": 38,
+      "weird_pct": 91.7,
+      "non_weird_pct": 8.3,
+      "unknown_geo_count": 7,
+      "known_geo_count": 36,
       "by_region": {
-        "North America": 17,
+        "North America": 15,
         "Western & Northern Europe": 15,
         "Southern & Eastern Europe": 2,
         "Latin America": 2,
@@ -324,7 +321,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 16
+          "count": 14
         },
         {
           "country": "GB",
@@ -365,9 +362,26 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 35.0,
-    "controversy_index": 50.0,
-    "research_depth": null,
+    "validity_index": null,
+    "controversy_index": null,
+    "research_depth": {
+      "score": 57.6,
+      "tier": "Moderate",
+      "corpus_scale_pts": 19.9,
+      "deep_extraction_pts": 0.0,
+      "full_text_pts": 13.0,
+      "disciplinary_breadth_pts": 11.5,
+      "citation_graph_pts": 8.2,
+      "context_audit_pts": 5.0,
+      "papers_scanned": 43,
+      "papers_deep_extracted": 0,
+      "full_text_count": 13,
+      "disciplines_covered": 7,
+      "disciplines_well_covered": 4,
+      "resolved_reference_edges": 339,
+      "has_global_timeline": true,
+      "is_audited": false
+    },
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T08:54:46.081818+00:00"
   },

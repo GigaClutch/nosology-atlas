@@ -11,7 +11,7 @@
       "full_text_count": 30,
       "abstract_only_count": 236,
       "full_text_pct": 10.1,
-      "total_citations": 269110,
+      "total_citations": 268610,
       "median_citations": 271.0,
       "median_sample_size": 3021,
       "empirical_with_sample_n": 15,
@@ -388,10 +388,10 @@
     "weird_analysis": {
       "weird_pct": 87.5,
       "non_weird_pct": 12.5,
-      "unknown_geo_count": 8,
-      "known_geo_count": 289,
+      "unknown_geo_count": 10,
+      "known_geo_count": 287,
       "by_region": {
-        "North America": 150,
+        "North America": 148,
         "Western & Northern Europe": 81,
         "Oceania": 15,
         "East & Southeast Asia": 13,
@@ -405,7 +405,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 132
+          "count": 130
         },
         {
           "country": "DE",
@@ -470,153 +470,113 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 20.8,
+        "likelihood_score": 0.47,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-FC17883B18",
+          "P-DADEA872C2",
+          "P-C6E9330442",
+          "P-77DA53C20D",
+          "P-15E7C9BE32",
+          "P-09AA77D563"
+        ],
+        "description": "Evaluated as a primary discriminant comparison group against panic disorder and GAD on the BAI (r = .25 with Hamilton Depression Rating Scale)."
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 32.2,
+        "likelihood_score": 0.54,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-DADEA872C2"
+        ],
+        "description": "Post-illness point prevalence following severe coronavirus infection (95% CI 23.7–42.0%)."
+      },
+      {
+        "target_id": "agoraphobia",
+        "target_name": "Agoraphobia",
+        "odds_ratio": null,
+        "co_occurrence_pct": 6.0,
+        "likelihood_score": 0.39,
+        "supporting_paper_count": 5,
+        "supporting_paper_ids": [
+          "P-2198BEBB4E",
+          "P-9D8EA5931F",
+          "P-A315233BDE",
+          "P-FC807101D9",
+          "P-3C2641B06B"
+        ],
+        "description": "Panic disorder is classically classified with or without agoraphobia and shows high comorbidity with other anxiety and mental disorders."
+      },
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-77DA53C20D"
+        ],
+        "description": "Comorbid AUD with panic disorder elevated suicide hazard (HR = 2.99, 95% CI 2.41–3.72)."
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-CC7185CEFA",
+          "P-09AA77D563"
+        ],
+        "description": "Evaluated alongside panic disorder (n = 619), OCD (n = 645), and MDD (n = 619) in Japanese transdiagnostic validation."
+      },
+      {
+        "target_id": "peripartum_postpartum_depression",
+        "target_name": "Peripartum / Postpartum Depression",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-0BA34DC9CD"
+        ],
+        "description": "Most mothers with postpartum anxiety disorders (including postpartum panic disorder) suffered from multiple anxiety disorders plus postpartum depression."
+      }
+    ],
     "computed_at": "2026-12-29T14:04:47.461562+00:00"
   },
   "verified_edges": [
     {
-      "id": "bipolar_ii_disorder__comorbid_with__panic_disorder",
+      "id": "major_depressive_disorder__comorbid_with__panic_disorder",
       "source_id": "panic_disorder",
-      "target_id": "bipolar_ii_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
+      "likelihood_score": 0.47,
       "odds_ratio": null,
-      "co_occurrence_pct": null,
+      "co_occurrence_pct": 20.8,
       "directionality": "bidirectional",
-      "description": "Comorbid bipolar disorder with panic disorder elevated suicide hazard (HR = 3.20, 95% CI 2.71–3.79).",
+      "description": "Evaluated as a primary discriminant comparison group against panic disorder and GAD on the BAI (r = .25 with Hamilton Depression Rating Scale).",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-77DA53C20D"
+        "P-FC17883B18",
+        "P-DADEA872C2",
+        "P-C6E9330442",
+        "P-77DA53C20D",
+        "P-15E7C9BE32",
+        "P-09AA77D563"
       ],
-      "updated_at": "2026-12-28T21:22:25.776043+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__panic_disorder",
-      "source_id": "panic_disorder",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Comorbid AUD with panic disorder elevated suicide hazard (HR = 2.99, 95% CI 2.41–3.72).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-77DA53C20D"
-      ],
-      "updated_at": "2026-12-28T21:22:25.776062+00:00"
-    },
-    {
-      "id": "panic_disorder__comorbid_with__peripartum_postpartum_depression",
-      "source_id": "panic_disorder",
-      "target_id": "peripartum_postpartum_depression",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Most mothers with postpartum anxiety disorders (including postpartum panic disorder) suffered from multiple anxiety disorders plus postpartum depression.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0BA34DC9CD"
-      ],
-      "updated_at": "2026-12-28T21:22:25.776160+00:00"
-    },
-    {
-      "id": "generalized_anxiety_disorder__comorbid_with__panic_disorder",
-      "source_id": "generalized_anxiety_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.5,
-      "co_occurrence_pct": 34.0,
-      "directionality": "bidirectional",
-      "description": "Early life stress and prolonged HPA-axis activation confer shared vulnerability across GAD, depression, panic, and phobias.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FC8BFE706C"
-      ],
-      "updated_at": "2026-12-28T21:24:16.600151+00:00"
-    },
-    {
-      "id": "complex_ptsd__comorbid_with__panic_disorder",
-      "source_id": "complex_ptsd",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Associated with DTD but not PTSD in this sample",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-716095059E"
-      ],
-      "updated_at": "2026-12-28T14:57:48.117565+00:00"
-    },
-    {
-      "id": "insomnia_disorder__comorbid_with__panic_disorder",
-      "source_id": "insomnia_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Transdiagnostic outpatient cohort (n=400) comprised 72% depression, 20% primary insomnia (n=81), 18% PTSD, 12% panic disorder, and 9% agoraphobia.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-26E3A84E1C"
-      ],
-      "updated_at": "2026-12-28T21:15:33.521531+00:00"
-    },
-    {
-      "id": "panic_disorder__comorbid_with__social_anxiety_disorder",
-      "source_id": "social_anxiety_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Substantial cumulative impairment as number of co-occurring anxiety disorders increases (P < 0.001).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-D6587A7961"
-      ],
-      "updated_at": "2026-12-28T21:15:44.086267+00:00"
-    },
-    {
-      "id": "bipolar_i_disorder__comorbid_with__panic_disorder",
-      "source_id": "bipolar_i_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-B12C6808CC"
-      ],
-      "updated_at": "2026-12-28T21:20:51.580250+00:00"
-    },
-    {
-      "id": "panic_disorder__comorbid_with__persistent_depressive_disorder",
-      "source_id": "persistent_depressive_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Contrasted with dysthymia in 9-year qualitative recovery processes ('as a coach' vs. 'as a parent').",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-30BD3E5579"
-      ],
-      "updated_at": "2026-12-29T09:08:59.275355+00:00"
+      "updated_at": "2026-12-29T16:56:00.983629+00:00"
     },
     {
       "id": "panic_disorder__comorbid_with__post_traumatic_stress_disorder",
@@ -632,28 +592,7 @@
       "supporting_paper_ids": [
         "P-DADEA872C2"
       ],
-      "updated_at": "2026-12-28T21:22:25.775958+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__panic_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.47,
-      "odds_ratio": 4.8,
-      "co_occurrence_pct": 20.8,
-      "directionality": "bidirectional",
-      "description": "Evaluated as a primary discriminant comparison group against panic disorder and GAD on the BAI (r = .25 with Hamilton Depression Rating Scale).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FC17883B18",
-        "P-DADEA872C2",
-        "P-C6E9330442",
-        "P-77DA53C20D",
-        "P-15E7C9BE32",
-        "P-09AA77D563"
-      ],
-      "updated_at": "2026-12-28T21:22:25.775876+00:00"
+      "updated_at": "2026-12-29T16:56:00.983673+00:00"
     },
     {
       "id": "agoraphobia__comorbid_with__panic_disorder",
@@ -661,7 +600,7 @@
       "target_id": "agoraphobia",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.39,
-      "odds_ratio": 14.5,
+      "odds_ratio": null,
       "co_occurrence_pct": 6.0,
       "directionality": "bidirectional",
       "description": "Panic disorder is classically classified with or without agoraphobia and shows high comorbidity with other anxiety and mental disorders.",
@@ -673,7 +612,56 @@
         "P-FC807101D9",
         "P-3C2641B06B"
       ],
-      "updated_at": "2026-12-28T21:22:25.775983+00:00"
+      "updated_at": "2026-12-29T16:56:00.983692+00:00"
+    },
+    {
+      "id": "alcohol_use_disorder__comorbid_with__panic_disorder",
+      "source_id": "panic_disorder",
+      "target_id": "alcohol_use_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Comorbid AUD with panic disorder elevated suicide hazard (HR = 2.99, 95% CI 2.41–3.72).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-77DA53C20D"
+      ],
+      "updated_at": "2026-12-29T16:56:00.983709+00:00"
+    },
+    {
+      "id": "panic_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "panic_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Evaluated alongside panic disorder (n = 619), OCD (n = 645), and MDD (n = 619) in Japanese transdiagnostic validation.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-CC7185CEFA",
+        "P-09AA77D563"
+      ],
+      "updated_at": "2026-12-29T16:56:00.983725+00:00"
+    },
+    {
+      "id": "panic_disorder__comorbid_with__peripartum_postpartum_depression",
+      "source_id": "panic_disorder",
+      "target_id": "peripartum_postpartum_depression",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Most mothers with postpartum anxiety disorders (including postpartum panic disorder) suffered from multiple anxiety disorders plus postpartum depression.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-0BA34DC9CD"
+      ],
+      "updated_at": "2026-12-29T16:56:00.983740+00:00"
     }
   ]
 }

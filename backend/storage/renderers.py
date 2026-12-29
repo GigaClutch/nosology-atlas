@@ -464,6 +464,12 @@ def render_analysis_markdown(
         }
     )
 
+    val_str = f"{analysis.validity_index:.1f} / 100" if analysis.validity_index is not None else "Not yet extracted"
+    cont_str = (
+        f"{analysis.controversy_index:.1f} / 100"
+        if analysis.controversy_index is not None
+        else "Not yet extracted"
+    )
     lines: list[str] = [
         fm,
         "",
@@ -478,8 +484,8 @@ def render_analysis_markdown(
         f"| Open-Access Full Text | {cs.get('full_text_count', 0)} ({cs.get('full_text_pct', 0)}%) |",
         f"| Median Empirical Sample N | {cs.get('median_sample_size') or 'N/A'} |",
         f"| Research Depth Score | {f'{rd.score:.1f} / 100 ({rd.tier})' if rd else 'N/A'} |",
-        f"| Corpus Validity Index | {analysis.validity_index:.1f} / 100 |",
-        f"| Corpus Controversy Index | {analysis.controversy_index:.1f} / 100 |",
+        f"| Corpus Validity Index | {val_str} |",
+        f"| Corpus Controversy Index | {cont_str} |",
         f"| Interdisciplinary Cohesion | {cm.cross_discipline_index:.1f} / 100 ({cm.resolved_reference_edges} resolved links) |",
         f"| BPS Framing Divergence | {cs.get('bps_framing_divergence', 0.0)} / 100 |",
         f"| WEIRD Institutional Share | {wa.get('weird_pct', 0.0)}% WEIRD / {wa.get('non_weird_pct', 0.0)}% Non-WEIRD |",
@@ -488,7 +494,11 @@ def render_analysis_markdown(
         "",
         "| Discipline | Biological | Psychological | Social / Structural |",
         "|---|---:|---:|---:|",
-        f"| **Overall Corpus** | {round(analysis.bps_overall.bio * 100)}% | {round(analysis.bps_overall.psycho * 100)}% | {round(analysis.bps_overall.social * 100)}% |",
+        (
+            f"| **Overall Corpus** | {round(analysis.bps_overall.bio * 100)}% | {round(analysis.bps_overall.psycho * 100)}% | {round(analysis.bps_overall.social * 100)}% |"
+            if analysis.bps_overall is not None
+            else "| **Overall Corpus** | — | — | — |"
+        ),
     ]
     for disc, bps in analysis.bps_by_discipline.items():
         lines.append(

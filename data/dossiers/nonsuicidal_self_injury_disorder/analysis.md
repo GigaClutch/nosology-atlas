@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "nonsuicidal_self_injury_disorder"
 name: "Non-Suicidal Self-Injury Disorder"
 run_id: "wave0_nonsuicidal_"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 60.0
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 78.6
-generated_from_sha256: "69c9bf2378270d8fbfff2a3828dfb0e5ef09cdd2cf48cf60776eeac39608a6df"
+research_depth_score: 52.7
+research_depth_tier: "Moderate"
+weird_pct: 77.5
+generated_from_sha256: "7c10ee024d55551fb0172429e0181ce05ec74a843dabe8877b29c7be1418b3c8"
 computed_at: "2026-12-29T08:51:59.739345+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:51:59.739345+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 52.7 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 60.0 / 100 (442 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 78.6% WEIRD / 21.4% Non-WEIRD |
+| WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

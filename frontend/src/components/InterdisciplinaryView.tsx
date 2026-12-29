@@ -275,7 +275,27 @@ export function InterdisciplinaryView({ onOpenDossier }: InterdisciplinaryViewPr
               <span>Widest One-Way Wall</span>
               <MetricInfo metricId="asymmetric_boundary" />
             </div>
-            {topWall ? (
+            {s.citation_matrix_recalibration ? (
+              <>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4, flexWrap: 'wrap' }}>
+                  <span
+                    className="tag"
+                    style={{
+                      background: 'color-mix(in srgb, #b45309 14%, var(--surface))',
+                      color: '#b45309',
+                      borderColor: 'color-mix(in srgb, #b45309 35%, var(--border))',
+                      fontWeight: 600,
+                    }}
+                  >
+                    Under Methodology Review
+                  </span>
+                </div>
+                <div style={{ fontSize: 11.5, color: 'var(--muted)', lineHeight: 1.4 }}>
+                  Reference classifier updated to symmetric unclassified-aware matching; re-resolving corpus edges before
+                  publishing headline wall figures.
+                </div>
+              </>
+            ) : topWall ? (
               <>
                 <div style={{ fontFamily: 'var(--serif)', fontSize: 17, fontWeight: 600, lineHeight: 1.2, marginBottom: 4 }}>
                   {DISCIPLINE_META[topWall.citing_discipline]?.short} → {DISCIPLINE_META[topWall.cited_discipline]?.short}
@@ -491,12 +511,41 @@ export function InterdisciplinaryView({ onOpenDossier }: InterdisciplinaryViewPr
         {/* Asymmetric Boundary Detector Cards */}
         {data.asymmetric_boundaries.length > 0 && (
           <div style={{ marginTop: 22 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 7, marginBottom: 10 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 10, flexWrap: 'wrap' }}>
               <h3 className="chart-title" style={{ fontSize: 17, margin: 0 }}>
                 Asymmetric Boundary Detector — Starkest One-Way Citation Walls
               </h3>
               <MetricInfo metricId="asymmetric_boundary" />
+              {s.citation_matrix_recalibration && (
+                <span
+                  className="tag"
+                  style={{
+                    background: 'color-mix(in srgb, #b45309 14%, var(--surface))',
+                    color: '#b45309',
+                    borderColor: 'color-mix(in srgb, #b45309 35%, var(--border))',
+                    fontWeight: 600,
+                  }}
+                >
+                  Under Methodology Review
+                </span>
+              )}
             </div>
+            {s.citation_matrix_recalibration && s.citation_matrix_recalibration_note && (
+              <div
+                style={{
+                  background: 'color-mix(in srgb, #b45309 8%, var(--surface))',
+                  border: '1px solid color-mix(in srgb, #b45309 30%, var(--border))',
+                  borderRadius: 8,
+                  padding: '10px 14px',
+                  fontSize: 12.5,
+                  lineHeight: 1.5,
+                  color: 'var(--ink-secondary)',
+                  marginBottom: 12,
+                }}
+              >
+                <strong style={{ color: '#b45309' }}>Methodology note:</strong> {s.citation_matrix_recalibration_note}
+              </div>
+            )}
             <div className="obs-walls-grid">
               {data.asymmetric_boundaries.slice(0, 6).map((wall) => {
                 const srcMeta = DISCIPLINE_META[wall.citing_discipline];
@@ -834,14 +883,20 @@ export function InterdisciplinaryView({ onOpenDossier }: InterdisciplinaryViewPr
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, marginBottom: 4 }}>
                   <span>Avg Causal Ontology (BPS)</span>
                   <span style={{ fontFamily: 'var(--mono)' }}>
-                    B {profA.avg_bps.bio.toFixed(0)}% · P {profA.avg_bps.psycho.toFixed(0)}% · S {profA.avg_bps.social.toFixed(0)}%
+                    {profA.avg_bps
+                      ? `B ${profA.avg_bps.bio.toFixed(0)}% · P ${profA.avg_bps.psycho.toFixed(0)}% · S ${profA.avg_bps.social.toFixed(0)}%`
+                      : 'No data'}
                   </span>
                 </div>
-                <div className="meter-track" style={{ height: 9 }}>
-                  <div style={{ width: `${profA.avg_bps.bio}%`, background: 'var(--bio)' }} />
-                  <div style={{ width: `${profA.avg_bps.psycho}%`, background: 'var(--psycho)' }} />
-                  <div style={{ width: `${profA.avg_bps.social}%`, background: 'var(--social)' }} />
-                </div>
+                {profA.avg_bps ? (
+                  <div className="meter-track" style={{ height: 9 }}>
+                    <div style={{ width: `${profA.avg_bps.bio}%`, background: 'var(--bio)' }} />
+                    <div style={{ width: `${profA.avg_bps.psycho}%`, background: 'var(--psycho)' }} />
+                    <div style={{ width: `${profA.avg_bps.social}%`, background: 'var(--social)' }} />
+                  </div>
+                ) : (
+                  <div style={{ fontSize: 11.5, color: 'var(--muted)' }}>No extracted papers in this discipline yet.</div>
+                )}
               </div>
               <div style={{ fontSize: 12, color: 'var(--ink-secondary)' }}>
                 Cites <strong>{DISCIPLINE_META[discB]?.short}</strong>:{' '}
@@ -867,14 +922,20 @@ export function InterdisciplinaryView({ onOpenDossier }: InterdisciplinaryViewPr
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, marginBottom: 4 }}>
                   <span>Avg Causal Ontology (BPS)</span>
                   <span style={{ fontFamily: 'var(--mono)' }}>
-                    B {profB.avg_bps.bio.toFixed(0)}% · P {profB.avg_bps.psycho.toFixed(0)}% · S {profB.avg_bps.social.toFixed(0)}%
+                    {profB.avg_bps
+                      ? `B ${profB.avg_bps.bio.toFixed(0)}% · P ${profB.avg_bps.psycho.toFixed(0)}% · S ${profB.avg_bps.social.toFixed(0)}%`
+                      : 'No data'}
                   </span>
                 </div>
-                <div className="meter-track" style={{ height: 9 }}>
-                  <div style={{ width: `${profB.avg_bps.bio}%`, background: 'var(--bio)' }} />
-                  <div style={{ width: `${profB.avg_bps.psycho}%`, background: 'var(--psycho)' }} />
-                  <div style={{ width: `${profB.avg_bps.social}%`, background: 'var(--social)' }} />
-                </div>
+                {profB.avg_bps ? (
+                  <div className="meter-track" style={{ height: 9 }}>
+                    <div style={{ width: `${profB.avg_bps.bio}%`, background: 'var(--bio)' }} />
+                    <div style={{ width: `${profB.avg_bps.psycho}%`, background: 'var(--psycho)' }} />
+                    <div style={{ width: `${profB.avg_bps.social}%`, background: 'var(--social)' }} />
+                  </div>
+                ) : (
+                  <div style={{ fontSize: 11.5, color: 'var(--muted)' }}>No extracted papers in this discipline yet.</div>
+                )}
               </div>
               <div style={{ fontSize: 12, color: 'var(--ink-secondary)' }}>
                 Cites <strong>{DISCIPLINE_META[discA]?.short}</strong>:{' '}

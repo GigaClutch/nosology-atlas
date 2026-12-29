@@ -5,7 +5,7 @@ name: "Nightmare Disorder"
 paper_count: 122
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "016ff991a142933fd84aea55b41871df084953efb727738548fa26084ce0110a"
+generated_from_sha256: "953f283fd8ce7590c7c0dd875c8af5d27dd5b1c942820939293bf15dc1997061"
 ---
 
 # Nightmare Disorder — Verified Bibliography & Source Catalog
@@ -134,11 +134,11 @@ Total verified works: **122** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (5) {#philosophy_of_psychiatry}
 
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
-- **`P-81C5A858EF`** Windt, Jennifer M. (2015). *Dreams and Dreaming (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/dreams-dreaming/))
 - **`P-30FA565125`** Stefani A, Holzknecht E, Högl B (2019). *Clinical neurophysiology of REM parasomnias*. Handbook of clinical neurology · 9 cites · `10.1016/b978-0-444-64142-7.00062-x` ([Source](https://doi.org/10.1016/b978-0-444-64142-7.00062-x))
 - **`P-01597D2F93`** Pallesen S, Hamre HS, Lang N et al. (2020). *Doxazosin for the treatment of nightmare disorder: A diary-based case study*. SAGE open medical case reports · 6 cites · `10.1177/2050313x20936079` ([Source](https://doi.org/10.1177/2050313x20936079))
 - **`P-5BFE3D9073`** Radtke A, Tchopev Z, Cushman P et al. (2026). *Enhancing identification and diagnosis of nightmare disorder in active duty patients at a sleep disorders center: A quality improvement initiative*. Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine · 0 cites · `10.1007/s44470-025-00016-0` ([Source](https://doi.org/10.1007/s44470-025-00016-0))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
+- **`P-81C5A858EF`** Windt, Jennifer M. (2015). *Dreams and Dreaming (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/dreams-dreaming/))
 
 ## Epidemiology & Public Health (9) {#epidemiology_public_health}
 

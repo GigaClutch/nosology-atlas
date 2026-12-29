@@ -3,14 +3,16 @@
 from __future__ import annotations
 
 import json
+import re
 from contextlib import asynccontextmanager
 from typing import Any, AsyncIterator
 
 import uvicorn
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from backend.agents.nosology import expand_catalog_with_agent, seed_atlas_if_empty
 from backend.config import ROOT_DIR, settings
@@ -27,6 +29,7 @@ from backend.models import (
     PaperRecord,
     REPORT_MODULES,
     ReaderLevel,
+    ResearchDepth,
     ScopedAuditRecord,
     StartResearchRequest,
     TierReport,
@@ -40,10 +43,14 @@ store = DossierStore()
 llm_gateway = LLMGateway()
 orchestrator = PipelineOrchestrator(db=db, llm=llm_gateway, store=store)
 
+ALLOWED_WRITE_ORIGINS = {"https://gigaclutch.github.io"}
+LOCAL_ORIGIN_RE = re.compile(r"^http://(localhost|127\.0\.0\.1)(:\d+)?$")
+
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
     seed_atlas_if_empty(db)
+    db.mark_interrupted_runs_failed("Interrupted by a server restart")
     yield
 
 
@@ -53,6 +60,10 @@ app = FastAPI(
     description="Psychiatric diagnosis mapper and autonomous 6-agent interdisciplinary meta-research platform.",
     lifespan=lifespan,
 )
+
+# Restrict Host header to known local addresses to prevent DNS rebinding
+_trusted_hosts = sorted({"localhost", "127.0.0.1", settings.host})
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=_trusted_hosts)
 
 # Allow localhost dev servers AND public GitHub Pages frontend to connect optionally to local live backend
 app.add_middleware(
@@ -69,6 +80,16 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
+
+
+@app.middleware("http")
+async def block_cross_site_writes(request: Request, call_next: Any) -> Any:
+    """Reject cross-site state-changing requests from unknown origins."""
+    origin = request.headers.get("origin")
+    if request.method not in ("GET", "HEAD", "OPTIONS") and origin:
+        if origin not in ALLOWED_WRITE_ORIGINS and not LOCAL_ORIGIN_RE.match(origin):
+            return JSONResponse({"detail": "Cross-site request blocked."}, status_code=403)
+    return await call_next(request)
 
 
 def _effective_manifest(diagnosis_id: str) -> DossierManifest:
@@ -229,6 +250,7 @@ async def add_diagnosis(req: AddDiagnosisRequest) -> dict[str, Any]:
         node, edges = await expand_catalog_with_agent(
             db=db, llm=llm_gateway, name=req.name, notes=req.notes, tracker=tracker
         )
+        store.write_node_metadata(node)
     except LLMNotConfiguredError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     return {
@@ -601,10 +623,11 @@ if FRONTEND_DIST.exists() and (FRONTEND_DIST / "index.html").exists():
     def serve_spa(full_path: str) -> FileResponse:
         if full_path.startswith("api/"):
             raise HTTPException(status_code=404, detail="API route not found.")
-        candidate = FRONTEND_DIST / full_path
-        if full_path and candidate.is_file():
+        root = FRONTEND_DIST.resolve()
+        candidate = (root / full_path).resolve()
+        if full_path and candidate.is_relative_to(root) and candidate.is_file():
             return FileResponse(str(candidate))
-        return FileResponse(str(FRONTEND_DIST / "index.html"))
+        return FileResponse(str(root / "index.html"))
 
 
 def main() -> None:

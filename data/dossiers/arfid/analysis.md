@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "arfid"
 name: "Avoidant/Restrictive Food Intake Disorder"
 run_id: "survey_arfid"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 85.0
 research_depth_score: 67.7
 research_depth_tier: "Moderate"
-weird_pct: 92.9
-generated_from_sha256: "c122daf155015695db9cb80f9dc8bed7ae7b6b556e7c8664a0c161d0070ac4a7"
+weird_pct: 92.8
+generated_from_sha256: "7e5863917ce807043cdafb2737b6d314bd1fe75a2f47a0cd8b699bd2b60e7da7"
 computed_at: "2026-12-29T14:38:14.570840+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:38:14.570840+00:00"
 | Open-Access Full Text | 20 (10.4%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 67.7 / 100 (Moderate) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 85.0 / 100 (1211 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
+| WEIRD Institutional Share | 92.8% WEIRD / 7.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

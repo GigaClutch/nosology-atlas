@@ -11,8 +11,8 @@
       "full_text_count": 18,
       "abstract_only_count": 52,
       "full_text_pct": 24.7,
-      "total_citations": 5524,
-      "median_citations": 7.0,
+      "total_citations": 5024,
+      "median_citations": 6.0,
       "median_sample_size": 139,
       "empirical_with_sample_n": 24,
       "year_min": 2003,
@@ -347,11 +347,11 @@
     "weird_analysis": {
       "weird_pct": 100.0,
       "non_weird_pct": 0.0,
-      "unknown_geo_count": 11,
-      "known_geo_count": 62,
+      "unknown_geo_count": 13,
+      "known_geo_count": 60,
       "by_region": {
         "Western & Northern Europe": 52,
-        "North America": 6,
+        "North America": 4,
         "Oceania": 3,
         "Southern & Eastern Europe": 1
       },
@@ -362,7 +362,7 @@
         },
         {
           "country": "US",
-          "count": 6
+          "count": 4
         },
         {
           "country": "FR",
@@ -406,27 +406,125 @@
     "validity_index": 56.6,
     "controversy_index": 91.0,
     "research_depth": {
-      "score": 91.2,
+      "score": 86.2,
       "tier": "Comprehensive",
       "corpus_scale_pts": 22.6,
       "deep_extraction_pts": 20.0,
       "full_text_pts": 15.0,
       "disciplinary_breadth_pts": 13.8,
       "citation_graph_pts": 9.8,
-      "context_audit_pts": 10.0,
+      "context_audit_pts": 5.0,
       "papers_scanned": 73,
       "papers_deep_extracted": 42,
       "full_text_count": 18,
       "disciplines_covered": 7,
       "disciplines_well_covered": 6,
       "resolved_reference_edges": 1038,
-      "has_global_timeline": true,
+      "has_global_timeline": false,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-0AB9BD41A3"
+        ],
+        "description": "PDD-NOS showed less associated disorder than Autistic Disorder except for schizophrenia and mood disorder."
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": 46.61,
+        "co_occurrence_pct": 79.2,
+        "likelihood_score": 0.95,
+        "supporting_paper_count": 8,
+        "supporting_paper_ids": [
+          "P-09C4AA73BF",
+          "P-186FC4CD2B",
+          "P-FCC9852351",
+          "P-CD05D78BAC",
+          "P-B3DE549266",
+          "P-964A92736D",
+          "P-296E82069C",
+          "P-F358AA29F4"
+        ],
+        "description": "9 of 50 DISCO-interviewed autistic youth had childhood possible PDA (0.18% of total population), but only 1 of 9 met full criteria at follow-up."
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 100.0,
+        "likelihood_score": 0.95,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-186FC4CD2B",
+          "P-3F0049DE66",
+          "P-F358AA29F4"
+        ],
+        "description": "Co-occurred with severe autism and PDA in the SHANK3 case report."
+      },
+      {
+        "target_id": "obsessive_compulsive_disorder",
+        "target_name": "Obsessive-Compulsive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-2EA7215DE8"
+        ],
+        "description": "Existing classification systems capture PDA features via these common ASD comorbidities."
+      },
+      {
+        "target_id": "oppositional_defiant_disorder",
+        "target_name": "Oppositional Defiant Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 50.0,
+        "likelihood_score": 0.65,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-F358AA29F4"
+        ],
+        "description": "2 of 4 children with PDA symptoms met ODD criteria."
+      },
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-20DF1EB389"
+        ],
+        "description": "Frequent differential misdiagnosis in autistic girls and women."
+      }
+    ],
     "computed_at": "2026-12-29T14:17:41.855395+00:00"
   },
   "verified_edges": [
+    {
+      "id": "pathological_demand_avoidance__comorbid_with__schizophrenia",
+      "source_id": "pathological_demand_avoidance",
+      "target_id": "schizophrenia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "PDD-NOS showed less associated disorder than Autistic Disorder except for schizophrenia and mood disorder.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-0AB9BD41A3"
+      ],
+      "updated_at": "2026-12-29T16:56:06.371531+00:00"
+    },
     {
       "id": "autism_spectrum_disorder__comorbid_with__pathological_demand_avoidance",
       "source_id": "pathological_demand_avoidance",
@@ -448,7 +546,7 @@
         "P-296E82069C",
         "P-F358AA29F4"
       ],
-      "updated_at": "2026-12-29T09:18:59.294749+00:00"
+      "updated_at": "2026-12-29T16:56:06.371588+00:00"
     },
     {
       "id": "adhd__comorbid_with__pathological_demand_avoidance",
@@ -459,31 +557,30 @@
       "odds_ratio": null,
       "co_occurrence_pct": 100.0,
       "directionality": "bidirectional",
-      "description": "All 4 children with PDA symptoms in the epilepsy cohort met DSM-IV-TR ADHD criteria.",
+      "description": "Co-occurred with severe autism and PDA in the SHANK3 case report.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
+        "P-186FC4CD2B",
+        "P-3F0049DE66",
         "P-F358AA29F4"
       ],
-      "updated_at": "2026-12-29T09:18:59.294819+00:00"
+      "updated_at": "2026-12-29T16:56:06.371609+00:00"
     },
     {
-      "id": "pathological_demand_avoidance__comorbid_with__social_anxiety_disorder",
+      "id": "obsessive_compulsive_disorder__comorbid_with__pathological_demand_avoidance",
       "source_id": "pathological_demand_avoidance",
-      "target_id": "social_anxiety_disorder",
+      "target_id": "obsessive_compulsive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.91,
+      "likelihood_score": 0.56,
       "odds_ratio": null,
-      "co_occurrence_pct": 92.5,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Highlighted as a neglected potential underlying or contributing cause of demand-avoidant behavior.",
+      "description": "Existing classification systems capture PDA features via these common ASD comorbidities.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-AAB6E41865",
-        "P-FCC9852351",
-        "P-CD05D78BAC",
-        "P-296E82069C"
+        "P-2EA7215DE8"
       ],
-      "updated_at": "2026-12-29T09:18:59.294781+00:00"
+      "updated_at": "2026-12-29T16:56:06.371627+00:00"
     },
     {
       "id": "oppositional_defiant_disorder__comorbid_with__pathological_demand_avoidance",
@@ -499,39 +596,7 @@
       "supporting_paper_ids": [
         "P-F358AA29F4"
       ],
-      "updated_at": "2026-12-29T09:18:59.294836+00:00"
-    },
-    {
-      "id": "pathological_demand_avoidance__comorbid_with__schizophrenia",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "schizophrenia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "PDD-NOS showed less associated disorder than Autistic Disorder except for schizophrenia and mood disorder.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0AB9BD41A3"
-      ],
-      "updated_at": "2026-12-29T09:18:59.294532+00:00"
-    },
-    {
-      "id": "conduct_disorder__comorbid_with__pathological_demand_avoidance",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "conduct_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Existing classification systems capture PDA features via these common ASD comorbidities.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-2EA7215DE8"
-      ],
-      "updated_at": "2026-12-29T09:18:59.294799+00:00"
+      "updated_at": "2026-12-29T16:56:06.371645+00:00"
     },
     {
       "id": "borderline_personality_disorder__comorbid_with__pathological_demand_avoidance",
@@ -547,7 +612,7 @@
       "supporting_paper_ids": [
         "P-20DF1EB389"
       ],
-      "updated_at": "2026-12-29T09:18:59.294851+00:00"
+      "updated_at": "2026-12-29T16:56:06.371660+00:00"
     }
   ]
 }

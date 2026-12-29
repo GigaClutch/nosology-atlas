@@ -2,15 +2,15 @@
 doc_type: "bibliography"
 diagnosis_id: "melancholia_historical"
 name: "Melancholia (Historical Construct)"
-paper_count: 44
+paper_count: 43
 extracted_count: 0
-full_text_count: 14
-generated_from_sha256: "6684c079857faa4a9432afb8040f8a9f3151c65ea4da38ce3d93e86e52985391"
+full_text_count: 13
+generated_from_sha256: "12f14e453cb1cb0f978c38002d98b5097a58f193c321ca8369606f24807aacee"
 ---
 
 # Melancholia (Historical Construct) — Verified Bibliography & Source Catalog
 
-Total verified works: **44** · Extracted: **0** · Open-access full texts: **14**
+Total verified works: **43** · Extracted: **0** · Open-access full texts: **13**
 
 ## Psychiatry & Clinical Medicine (11) {#psychiatry}
 
@@ -55,17 +55,16 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-9B236CAB80`** Marta Coll-Florit, Salvador Climent, Marco Sanfilippo et al. (2021). *Metaphors of Depression. Studying First Person Accounts of Life with Depression Published in Blogs*. Metaphor and Symbol · 98 cites · `10.1080/10926488.2020.1845096` ([Source](https://doi.org/10.1080/10926488.2020.1845096))
 - **`P-E5410D6AED`** Nicole Vitellone (2015). *Syringe sociology*. The British journal of sociology · 4 cites · `10.1111/1468-4446.12124` ([Source](https://doi.org/10.1111/1468-4446.12124))
 
-## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
 - **`P-3D87BBE7A2`** Dan German Blazer III (2003). *Depression in Late Life: Review and Commentary*. The Journals of Gerontology Series A · 2685 cites · `10.1093/gerona/58.3.m249` ([Source](https://doi.org/10.1093/gerona/58.3.m249))
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
-- **`P-328EB3EB9A`** SEP Editorial Authors (n.d.). *Document Retired (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-illness/))
 - **`P-1BB81851C3`** Kenneth S. Kendler (2020). *The Origin of Our Modern Concept of Depression—The History of Melancholia From 1780-1880: A Review*. JAMA Psychiatry · 141 cites · `10.1001/jamapsychiatry.2019.4709` ([Source](https://doi.org/10.1001/jamapsychiatry.2019.4709))
 - **`P-E2165FD2F2`** Matthew P Hyett, Alistair Perry, Michael Breakspear et al. (2018). *White matter alterations in the internal capsule and psychomotor impairment in melancholic depression*. PloS one · 33 cites · `10.1371/journal.pone.0195672` ([Source](https://doi.org/10.1371/journal.pone.0195672))
 - **`P-7A83FC5C46`** Rainer M Holm-Hadulla, Frank-Hagen Hofmann, Michael Sperth et al. (2021). *Creativity and Psychopathology: An Interdisciplinary View*. Psychopathology · 9 cites · `10.1159/000511981` ([Source](https://doi.org/10.1159/000511981))
 - **`P-16F08AB997`** H Kuhs (1991). *Time experience in melancholia: a comparison between findings based on phenomenology and experimental psychology*. Comprehensive psychiatry · 4 cites · `10.1016/0010-440x(91)90081-m` ([Source](https://doi.org/10.1016/0010-440x(91)90081-m))
 - **`P-8975432B09`** Anca Sava, Marius Dumitrescu, Gabriela Florenţa Dumitrescu et al. (2019). *The mysterious "mental illness" of a philosopher: the case of Blaise Pascal*. Romanian journal of morphology and embryology = Revue roumaine de morphologie et embryologie · 1 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32239123/))
 - **`P-1DB9E4FD86`** A Kraus (1995). *[Phenomenologic analysis of somatic symptoms in melancholia]*. L'Encephale · 1 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/8929673/))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

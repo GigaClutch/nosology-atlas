@@ -11,8 +11,8 @@
       "full_text_count": 29,
       "abstract_only_count": 279,
       "full_text_pct": 9.4,
-      "total_citations": 119606,
-      "median_citations": 123.0,
+      "total_citations": 119106,
+      "median_citations": 121.0,
       "median_sample_size": 342,
       "empirical_with_sample_n": 18,
       "year_min": 1977,
@@ -385,10 +385,10 @@
     "weird_analysis": {
       "weird_pct": 91.1,
       "non_weird_pct": 8.9,
-      "unknown_geo_count": 27,
-      "known_geo_count": 282,
+      "unknown_geo_count": 29,
+      "known_geo_count": 280,
       "by_region": {
-        "North America": 177,
+        "North America": 175,
         "Western & Northern Europe": 59,
         "Southern & Eastern Europe": 16,
         "East & Southeast Asia": 14,
@@ -402,7 +402,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 162
+          "count": 160
         },
         {
           "country": "GB",
@@ -466,26 +466,83 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-756A62BB8F"
+        ],
+        "description": "Symptom overlap complicates diagnostic differentiation from bipolar II disorder"
+      },
+      {
+        "target_id": "conduct_disorder",
+        "target_name": "Conduct Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-7120823CA7"
+        ],
+        "description": "Co-segregates familially with pediatric bipolar I disorder in first-degree relatives"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-96463487DA"
+        ],
+        "description": "Bipolar I disorder shares closer genetic association with schizophrenia relative to bipolar II"
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-B12C6808CC"
+        ],
+        "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts"
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-B12C6808CC"
+        ],
+        "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts"
+      },
+      {
+        "target_id": "bulimia_nervosa",
+        "target_name": "Bulimia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-B12C6808CC"
+        ],
+        "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts"
+      }
+    ],
     "computed_at": "2026-12-29T14:15:23.257775+00:00"
   },
   "verified_edges": [
-    {
-      "id": "bipolar_i_disorder__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "tobacco_nicotine_use_disorder",
-      "target_id": "bipolar_i_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.79,
-      "odds_ratio": null,
-      "co_occurrence_pct": 72.6,
-      "directionality": "bidirectional",
-      "description": "Bidirectional onset risk; 72.6% of comorbid BD-I+ND cases were BD-prior (n=386) vs. ND-prior (n=135).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A81FDDB1AB"
-      ],
-      "updated_at": "2026-12-28T21:10:40.852475+00:00"
-    },
     {
       "id": "bipolar_i_disorder__comorbid_with__borderline_personality_disorder",
       "source_id": "bipolar_i_disorder",
@@ -500,7 +557,7 @@
       "supporting_paper_ids": [
         "P-756A62BB8F"
       ],
-      "updated_at": "2026-12-28T21:20:51.580153+00:00"
+      "updated_at": "2026-12-29T16:56:04.603160+00:00"
     },
     {
       "id": "bipolar_i_disorder__comorbid_with__conduct_disorder",
@@ -516,7 +573,7 @@
       "supporting_paper_ids": [
         "P-7120823CA7"
       ],
-      "updated_at": "2026-12-28T21:20:51.580217+00:00"
+      "updated_at": "2026-12-29T16:56:04.603197+00:00"
     },
     {
       "id": "bipolar_i_disorder__comorbid_with__schizophrenia",
@@ -532,7 +589,23 @@
       "supporting_paper_ids": [
         "P-96463487DA"
       ],
-      "updated_at": "2026-12-28T21:20:51.580236+00:00"
+      "updated_at": "2026-12-29T16:56:04.603215+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__generalized_anxiety_disorder",
+      "source_id": "bipolar_i_disorder",
+      "target_id": "generalized_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-B12C6808CC"
+      ],
+      "updated_at": "2026-12-29T16:56:04.603228+00:00"
     },
     {
       "id": "bipolar_i_disorder__comorbid_with__panic_disorder",
@@ -548,7 +621,23 @@
       "supporting_paper_ids": [
         "P-B12C6808CC"
       ],
-      "updated_at": "2026-12-28T21:20:51.580250+00:00"
+      "updated_at": "2026-12-29T16:56:04.603241+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__bulimia_nervosa",
+      "source_id": "bipolar_i_disorder",
+      "target_id": "bulimia_nervosa",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-B12C6808CC"
+      ],
+      "updated_at": "2026-12-29T16:56:04.603255+00:00"
     }
   ]
 }

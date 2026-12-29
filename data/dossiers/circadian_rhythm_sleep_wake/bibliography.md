@@ -5,7 +5,7 @@ name: "Circadian Rhythm Sleep-Wake Disorders"
 paper_count: 209
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "7745c6eff0b04242cb4a52b814982e699bb9931fa274c847e84fd6d743bc4ca2"
+generated_from_sha256: "f3eec28306636618a7a625ef56df63e16b064b4f71398a4b7f4c0b60677e9487"
 ---
 
 # Circadian Rhythm Sleep-Wake Disorders — Verified Bibliography & Source Catalog
@@ -190,8 +190,6 @@ Total verified works: **209** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
-- **`P-81C5A858EF`** Windt, Jennifer M. (2015). *Dreams and Dreaming (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/dreams-dreaming/))
-- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 - **`P-795A231AF6`** Archer SN, Carpen JD, Gibson M et al. (2010). *Polymorphism in the PER3 promoter associates with diurnal preference and delayed sleep phase disorder*. Sleep · 90 cites · `10.1093/sleep/33.5.695` ([Source](https://doi.org/10.1093/sleep/33.5.695))
 - **`P-31826D9675`** Barger LK, Ogeil RP, Drake CL et al. (2012). *Validation of a questionnaire to screen for shift work disorder*. Sleep · 78 cites · `10.5665/sleep.2246` ([Source](https://doi.org/10.5665/sleep.2246))
 - **`P-F61EDC9D6D`** Gumenyuk V, Roth T, Drake CL (2012). *Circadian phase, sleepiness, and light exposure assessment in night workers with and without shift work disorder*. Chronobiology international · 67 cites · `10.3109/07420528.2012.699356` ([Source](https://doi.org/10.3109/07420528.2012.699356))
@@ -200,6 +198,8 @@ Total verified works: **209** · Extracted: **0** · Open-access full texts: **1
 - **`P-BDBF314205`** Vanttola P, Härmä M, Viitasalo K et al. (2019). *Sleep and alertness in shift work disorder: findings of a field study*. International archives of occupational and environmental health · 29 cites · `10.1007/s00420-018-1386-4` ([Source](https://doi.org/10.1007/s00420-018-1386-4))
 - **`P-468F61309C`** Hiestand S, Forthun I, Waage S et al. (2023). *Associations between excessive fatigue and pain, sleep, mental-health and work factors in Norwegian nurses*. PloS one · 20 cites · `10.1371/journal.pone.0282734` ([Source](https://doi.org/10.1371/journal.pone.0282734))
 - **`P-850B95A8E9`** Taylor DJ, Dietch JR, Wardle-Pinkston S et al. (2022). *Shift Work Disorder Index: initial validation and psychosocial associations in a sample of nurses*. Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine · 14 cites · `10.5664/jcsm.10108` ([Source](https://doi.org/10.5664/jcsm.10108))
+- **`P-81C5A858EF`** Windt, Jennifer M. (2015). *Dreams and Dreaming (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/dreams-dreaming/))
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
 
 ## Epidemiology & Public Health (26) {#epidemiology_public_health}
 

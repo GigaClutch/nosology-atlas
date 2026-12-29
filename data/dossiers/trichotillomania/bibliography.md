@@ -5,7 +5,7 @@ name: "Trichotillomania (Hair-Pulling Disorder)"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "8a4afc1cb36ea21605f04e487fb751444fd6af0669b15ab945c631cb9b6e9ff3"
+generated_from_sha256: "e68415573637a9d71e8f7a0448d55baaba0e580978a826fd3a2f72cf5941d7f8"
 ---
 
 # Trichotillomania (Hair-Pulling Disorder) — Verified Bibliography & Source Catalog
@@ -240,8 +240,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (25) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-A4700645D3`** Woods DW, Flessner CA, Franklin ME et al. (2006). *The Trichotillomania Impact Project (TIP): exploring phenomenology, functional impairment, and treatment utilization*. The Journal of clinical psychiatry · 186 cites · `10.4088/jcp.v67n1207` ([Source](https://doi.org/10.4088/jcp.v67n1207))
 - **`P-D31DF082C9`** Stein DJ, Grant JE, Franklin ME et al. (2010). *Trichotillomania (hair pulling disorder), skin picking disorder, and stereotypic movement disorder: toward DSM-V*. Depression and anxiety · 109 cites · `10.1002/da.20700` ([Source](https://doi.org/10.1002/da.20700))
 - **`P-A270F4D8FB`** Flessner CA, Woods DW (2006). *Phenomenological characteristics, social problems, and the economic impact associated with chronic skin picking*. Behavior modification · 99 cites · `10.1177/0145445506294083` ([Source](https://doi.org/10.1177/0145445506294083))
@@ -265,6 +263,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-E92A557EE4`** Farhat LC, Isomura K, Fernández de la Cruz L et al. (2025). *Sociodemographic and clinical characteristics of 1,234 individuals diagnosed with trichotillomania in the Swedish National Patient Register*. Scientific reports · 5 cites · `10.1038/s41598-025-95416-w` ([Source](https://doi.org/10.1038/s41598-025-95416-w))
 - **`P-F400BBB777`** Grant JE, Collins M, Chamberlain SR (2024). *Borderline personality disorder in Trichotillomania and skin picking disorder: a survey study*. BMC psychology · 5 cites · `10.1186/s40359-024-02258-8` ([Source](https://doi.org/10.1186/s40359-024-02258-8))
 - **`P-979BB32F90`** Madjar S, Sripada CS (2016). *The Phenomenology of Hair Pulling Urges in Trichotillomania: A Comparative Approach*. Frontiers in psychology · 2 cites · `10.3389/fpsyg.2016.00199` ([Source](https://doi.org/10.3389/fpsyg.2016.00199))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (25) {#epidemiology_public_health}
 

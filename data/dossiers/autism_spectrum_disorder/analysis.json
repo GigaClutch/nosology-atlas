@@ -11,7 +11,7 @@
       "full_text_count": 44,
       "abstract_only_count": 260,
       "full_text_pct": 14.5,
-      "total_citations": 255299,
+      "total_citations": 254799,
       "median_citations": 350.0,
       "median_sample_size": 15995,
       "empirical_with_sample_n": 10,
@@ -365,12 +365,12 @@
       "rct": 5
     },
     "weird_analysis": {
-      "weird_pct": 91.6,
-      "non_weird_pct": 8.4,
-      "unknown_geo_count": 19,
-      "known_geo_count": 285,
+      "weird_pct": 91.5,
+      "non_weird_pct": 8.5,
+      "unknown_geo_count": 21,
+      "known_geo_count": 283,
       "by_region": {
-        "North America": 159,
+        "North America": 157,
         "Western & Northern Europe": 73,
         "Southern & Eastern Europe": 19,
         "East & Southeast Asia": 13,
@@ -384,7 +384,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 144
+          "count": 142
         },
         {
           "country": "GB",
@@ -450,41 +450,150 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "intellectual_developmental_disorder",
+        "target_name": "Intellectual Developmental Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 31.0,
+        "likelihood_score": 0.54,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-07FF51DB61",
+          "P-FEDAA22C14",
+          "P-5F45B8ACAE",
+          "P-96A82ECF44",
+          "P-DD32C36265",
+          "P-5C92857A65"
+        ],
+        "description": "Cited alongside ASD as a key comorbidity informed by epilepsy classification"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-40CEFF72FB",
+          "P-FEDAA22C14",
+          "P-70F6402F4A",
+          "P-A9F3A56515",
+          "P-F2E91789C7",
+          "P-244A676226"
+        ],
+        "description": "Youth with ASD are three to six times more likely to develop schizophrenia than neurotypical counterparts"
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 7,
+        "supporting_paper_ids": [
+          "P-FEDAA22C14",
+          "P-A9F3A56515",
+          "P-317DFF4643",
+          "P-F2E91789C7",
+          "P-74F3C1ABEC",
+          "P-26AD530901",
+          "P-2A1BA672BD"
+        ],
+        "description": "Shows considerable comorbidity, phenotypic overlap, and shared neurodevelopmental genetic continuum with ASD"
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-70F6402F4A",
+          "P-A9F3A56515"
+        ],
+        "description": "Significantly overlapping common genetic architecture with ASD yielding shared genome-wide significant loci"
+      },
+      {
+        "target_id": "obsessive_compulsive_disorder",
+        "target_name": "Obsessive-Compulsive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-8908DAF3CD"
+        ],
+        "description": "Shares repetitive behavior translational paradigms (rodent self-grooming) with ASD"
+      },
+      {
+        "target_id": "maladaptive_daydreaming",
+        "target_name": "Maladaptive Daydreaming",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-AFAD5C6BB5"
+        ],
+        "description": "Positively associated with ASD alongside depression, anxiety, ADHD, OCD, dissociation, and trauma across 40 studies (N=24,977)"
+      }
+    ],
     "computed_at": "2026-12-29T14:13:04.489744+00:00"
   },
   "verified_edges": [
     {
-      "id": "autism_spectrum_disorder__comorbid_with__pathological_demand_avoidance",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "autism_spectrum_disorder",
+      "id": "autism_spectrum_disorder__comorbid_with__intellectual_developmental_disorder",
+      "source_id": "autism_spectrum_disorder",
+      "target_id": "intellectual_developmental_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.95,
-      "odds_ratio": 46.61,
-      "co_occurrence_pct": 79.2,
+      "likelihood_score": 0.54,
+      "odds_ratio": null,
+      "co_occurrence_pct": 31.0,
       "directionality": "bidirectional",
-      "description": "9 of 50 DISCO-interviewed autistic youth had childhood possible PDA (0.18% of total population), but only 1 of 9 met full criteria at follow-up.",
+      "description": "Cited alongside ASD as a key comorbidity informed by epilepsy classification",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-09C4AA73BF",
-        "P-186FC4CD2B",
-        "P-FCC9852351",
-        "P-CD05D78BAC",
-        "P-B3DE549266",
-        "P-964A92736D",
-        "P-296E82069C",
-        "P-F358AA29F4"
+        "P-07FF51DB61",
+        "P-FEDAA22C14",
+        "P-5F45B8ACAE",
+        "P-96A82ECF44",
+        "P-DD32C36265",
+        "P-5C92857A65"
       ],
-      "updated_at": "2026-12-29T09:18:59.294749+00:00"
+      "updated_at": "2026-12-29T16:56:02.851548+00:00"
+    },
+    {
+      "id": "autism_spectrum_disorder__comorbid_with__schizophrenia",
+      "source_id": "autism_spectrum_disorder",
+      "target_id": "schizophrenia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Youth with ASD are three to six times more likely to develop schizophrenia than neurotypical counterparts",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-40CEFF72FB",
+        "P-FEDAA22C14",
+        "P-70F6402F4A",
+        "P-A9F3A56515",
+        "P-F2E91789C7",
+        "P-244A676226"
+      ],
+      "updated_at": "2026-12-29T16:56:02.851586+00:00"
     },
     {
       "id": "adhd__comorbid_with__autism_spectrum_disorder",
-      "source_id": "adhd",
-      "target_id": "autism_spectrum_disorder",
+      "source_id": "autism_spectrum_disorder",
+      "target_id": "adhd",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.85,
-      "odds_ratio": 8.5,
-      "co_occurrence_pct": 52.5,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Shows considerable comorbidity, phenotypic overlap, and shared neurodevelopmental genetic continuum with ASD",
       "evidence_source": "literature_verified",
@@ -497,7 +606,40 @@
         "P-26AD530901",
         "P-2A1BA672BD"
       ],
-      "updated_at": "2026-12-28T21:23:29.674414+00:00"
+      "updated_at": "2026-12-29T16:56:02.851604+00:00"
+    },
+    {
+      "id": "autism_spectrum_disorder__comorbid_with__major_depressive_disorder",
+      "source_id": "autism_spectrum_disorder",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Significantly overlapping common genetic architecture with ASD yielding shared genome-wide significant loci",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-70F6402F4A",
+        "P-A9F3A56515"
+      ],
+      "updated_at": "2026-12-29T16:56:02.851621+00:00"
+    },
+    {
+      "id": "autism_spectrum_disorder__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "autism_spectrum_disorder",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Shares repetitive behavior translational paradigms (rodent self-grooming) with ASD",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-8908DAF3CD"
+      ],
+      "updated_at": "2026-12-29T16:56:02.851637+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__maladaptive_daydreaming",
@@ -513,124 +655,7 @@
       "supporting_paper_ids": [
         "P-AFAD5C6BB5"
       ],
-      "updated_at": "2026-12-28T21:23:29.674457+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__bipolar_ii_disorder",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "bipolar_ii_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Shares genome-wide pleiotropic calcium-channel risk architecture with ASD and other major psychiatric disorders",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-F2E91789C7"
-      ],
-      "updated_at": "2026-12-28T21:23:29.674469+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "autism_spectrum_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Analyzed alongside bipolar disorder, ADHD, major depressive disorder, and schizophrenia for shared genetic variants",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-F2E91789C7"
-      ],
-      "updated_at": "2026-12-27T23:43:03.091006+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "autism_spectrum_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Contrasted with schizophrenia spectrum as complementary neurodiverse cognitive bias and compensation strategies",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-310C8EBEA8"
-      ],
-      "updated_at": "2026-12-28T21:19:18.704046+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__borderline_personality_disorder",
-      "source_id": "borderline_personality_disorder",
-      "target_id": "autism_spectrum_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Overlapping behavioral presentations lead to frequent perceived misdiagnosis of autistic adults (especially women) with BPD/EUPD",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-76E496165E"
-      ],
-      "updated_at": "2026-12-29T08:50:16.058435+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__persistent_depressive_disorder",
-      "source_id": "persistent_depressive_disorder",
-      "target_id": "autism_spectrum_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Grouped with treatment-resistant/chronic depression as transdiagnostic targets of RO DBT overcontrol interventions.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-966FAB6AFD"
-      ],
-      "updated_at": "2026-12-29T09:08:59.275368+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__intellectual_developmental_disorder",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "intellectual_developmental_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.54,
-      "odds_ratio": 7.5,
-      "co_occurrence_pct": 31.0,
-      "directionality": "bidirectional",
-      "description": "Cited alongside ASD as a key comorbidity informed by epilepsy classification",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-07FF51DB61",
-        "P-FEDAA22C14",
-        "P-5F45B8ACAE",
-        "P-96A82ECF44",
-        "P-DD32C36265",
-        "P-5C92857A65"
-      ],
-      "updated_at": "2026-12-28T21:23:29.674353+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "obsessive_compulsive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.4,
-      "odds_ratio": 5.2,
-      "co_occurrence_pct": 9.0,
-      "directionality": "bidirectional",
-      "description": "Pooled 9% (95% CI 7-10%) co-occurring OCD prevalence in autism across 96 meta-analyzed studies",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-F651D720DA"
-      ],
-      "updated_at": "2026-12-28T21:16:53.375071+00:00"
+      "updated_at": "2026-12-29T16:56:02.851651+00:00"
     }
   ]
 }

@@ -5,7 +5,7 @@ name: "Attenuated Psychosis Syndrome"
 paper_count: 44
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "8b99b139a07ca05cdde1404a5419b3cf20f2dcb0c030362ebb7667a039a3208e"
+generated_from_sha256: "b3be2d4cb4a50a63f278ddbb1c9a599c336f49fa676f2ff3b73aefb7b3c8df0c"
 ---
 
 # Attenuated Psychosis Syndrome — Verified Bibliography & Source Catalog
@@ -61,12 +61,12 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **13
 - **`P-1258EE3BAF`** Michael Foster Green, David L. Penn, Richard P. Bentall et al. (2008). *Social Cognition in Schizophrenia: An NIMH Workshop on Definitions, Assessment, and Research Opportunities*. Schizophrenia Bulletin · 1333 cites · `10.1093/schbul/sbm145` ([Source](https://doi.org/10.1093/schbul/sbm145))
 - **`P-27C220CD82`** Thomas Munk Laursen, Merete Nordentoft, Preben Bo Mortensen (2013). *Excess Early Mortality in Schizophrenia*. Annual Review of Clinical Psychology · 1227 cites · `10.1146/annurev-clinpsy-032813-153657` ([Source](https://doi.org/10.1146/annurev-clinpsy-032813-153657))
 - **`P-13A3D2F27E`** Inez Myin‐Germeys, Zuzana Kasanova, Thomas Vaessen et al. (2018). *Experience sampling methodology in mental health research: new insights and technical developments*. World Psychiatry · 896 cites · `10.1002/wps.20513` ([Source](https://doi.org/10.1002/wps.20513))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-BB86535A96`** Andrea Raballo, Michele Poletti, Antonio Preti et al. (2021). *The Self in the Spectrum: A Meta-analysis of the Evidence Linking Basic Self-Disorders and Schizophrenia*. Schizophrenia bulletin · 93 cites · `10.1093/schbul/sbaa201` ([Source](https://doi.org/10.1093/schbul/sbaa201))
 - **`P-D5F2CE3389`** Marjorie Solomon, Emily Olsen, Tara Niendam et al. (2011). *From lumping to splitting and back again: atypical social and language development in individuals with clinical-high-risk for psychosis, first episode schizophrenia, and autism spectrum disorders*. Schizophrenia research · 69 cites · `10.1016/j.schres.2011.03.005` ([Source](https://doi.org/10.1016/j.schres.2011.03.005))
 - **`P-02A31E2DFD`** Matilda Azis, Gregory P Strauss, Elaine Walker et al. (2019). *Factor Analysis of Negative Symptom Items in the Structured Interview for Prodromal Syndromes*. Schizophrenia bulletin · 27 cites · `10.1093/schbul/sby177` ([Source](https://doi.org/10.1093/schbul/sby177))
 - **`P-36BAD7560D`** Gary Brucato, Paul S Appelbaum, Michael D Masucci et al. (2019). *Prevalence and phenomenology of violent ideation and behavior among 200 young people at clinical high-risk for psychosis: an emerging model of violence and psychotic illness*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 16 cites · `10.1038/s41386-018-0304-5` ([Source](https://doi.org/10.1038/s41386-018-0304-5))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (1) {#epidemiology_public_health}
 

@@ -354,7 +354,7 @@ export function DossierView({
 
       {/* Live SSE Pipeline Monitor (Core Hub or On-Demand Tier job) */}
       {showMonitor && activeRun && (
-        <LiveRunMonitor run={activeRun} onFinished={handleRunDone} />
+        <LiveRunMonitor key={activeRun.run_id} run={activeRun} onFinished={handleRunDone} onDismiss={handleRunDone} />
       )}
 
       {/* Raw Markdown Source View when toggled */}

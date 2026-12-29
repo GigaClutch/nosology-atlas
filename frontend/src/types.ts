@@ -240,7 +240,7 @@ export interface AnalysisArtifact {
   publication_timeline: DecadePoint[];
   discipline_counts: Record<string, number>;
   citation_matrix: CitationMatrixData;
-  bps_overall: BPSBreakdown;
+  bps_overall: BPSBreakdown | null;
   bps_by_discipline: Record<string, BPSBreakdown>;
   bps_by_era: Record<string, BPSBreakdown>;
   evidence_pyramid: Record<string, number>;
@@ -253,8 +253,8 @@ export interface AnalysisArtifact {
     top_countries: { country: string; count: number }[];
   };
   epistemic_distribution: Record<string, number>;
-  validity_index: number;
-  controversy_index: number;
+  validity_index: number | null;
+  controversy_index: number | null;
   research_depth?: ResearchDepthBreakdown | null;
   comorbidity_updates: {
     target_id: string;
@@ -408,6 +408,7 @@ export interface DocumentEntry {
   source_bib_sha256?: string;
   source_bib_paper_count?: number | null;
   source_main_sha256?: string;
+  source_analysis_sha256?: string;
   stale_reason?: string;
 }
 
@@ -617,7 +618,7 @@ export interface DisciplineProfileItem {
   self_citation_pct: number;
   outgoing_refs: number;
   incoming_refs: number;
-  avg_bps: { bio: number; psycho: number; social: number };
+  avg_bps: { bio: number; psycho: number; social: number } | null;
   top_outgoing: { discipline: string; share_pct: number; count: number }[];
   top_incoming: { discipline: string; share_pct: number; count: number }[];
   top_conditions: { id: string; name: string; count: number }[];
@@ -674,6 +675,8 @@ export interface InterdisciplinaryAtlasPayload {
     median_research_depth: number;
     mean_framing_divergence: number;
     widest_asymmetric_wall: AsymmetricBoundaryItem | null;
+    citation_matrix_recalibration?: boolean;
+    citation_matrix_recalibration_note?: string;
   };
   global_matrix: AggregatedMatrixBlock;
   cluster_matrices: Record<string, AggregatedMatrixBlock>;

@@ -5,7 +5,7 @@ name: "Dependent Personality Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "9031b43dd7b644e05c8bde91b95b6bba99030efbe34a86071c102a6332a20c9e"
+generated_from_sha256: "d2fb534de6cafe233a46375a793f77724669080f8188d83c4340802c20bf57b9"
 ---
 
 # Dependent Personality Disorder — Verified Bibliography & Source Catalog
@@ -62,8 +62,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-6FC9060C08`** Bo Sayyad Bach, Michael B. First (2018). *Application of the ICD-11 classification of personality disorders*. BMC Psychiatry · 387 cites · `10.1186/s12888-018-1908-3` ([Source](https://doi.org/10.1186/s12888-018-1908-3))
 - **`P-495DF8CCE6`** Roman Kotov, Katherine Grace Jonas, William T. Carpenter et al. (2020). *Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): I. Psychosis superspectrum*. World Psychiatry · 350 cites · `10.1002/wps.20730` ([Source](https://doi.org/10.1002/wps.20730))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (5) {#epidemiology_public_health}
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import re
 import uuid
 from collections import defaultdict
 from typing import Any, AsyncIterator
@@ -346,6 +347,19 @@ class PipelineOrchestrator:
 
         try:
             start_idx = STAGES.index(start_from_stage) if start_from_stage in STAGES else 0
+            has_existing_hub = self.store.read_core_hub(node.id) is not None
+            prev_bib_on_disk = self.store.read_bibliography(node.id)
+
+            # Collect any paper IDs already cited in existing hub or tier pages so re-runs never break citations
+            existing_cited_ids: set[str] = set()
+            ddir = self.store.diag_dir(node.id)
+            for fname in ("main.md", "novice.md", "intermediate.md", "expert.md"):
+                fpath = ddir / fname
+                if fpath.exists():
+                    existing_cited_ids.update(
+                        re.findall(r"\bP-[A-Z0-9]{6,16}\b", fpath.read_text(encoding="utf-8"))
+                    )
+
             prev_run_id = node.latest_run_id
             if not prev_run_id and start_idx > 0:
                 for past in self.db.list_runs_for_diagnosis(node.id):
@@ -367,6 +381,13 @@ class PipelineOrchestrator:
                     tracker=tracker,
                     emit=emit_stage,
                 )
+                # Preserve any papers still cited by existing hub or reading-level pages
+                if prev_bib_on_disk and existing_cited_ids:
+                    cur_ids = {p.id for p in papers}
+                    for old_p in prev_bib_on_disk[0]:
+                        if old_p.id in existing_cited_ids and old_p.id not in cur_ids:
+                            papers.append(old_p.model_copy(update={"run_id": run.run_id}))
+                            cur_ids.add(old_p.id)
                 self.db.save_papers(run.run_id, papers)
                 update_run("discovery", 22, "done", f"Cataloged {len(papers)} verified papers.")
             else:
@@ -387,6 +408,13 @@ class PipelineOrchestrator:
                     tracker=tracker,
                     emit=emit_stage,
                 )
+                # Preserve prior extractions for retained cited papers if not re-extracted in this run
+                if prev_bib_on_disk and existing_cited_ids:
+                    ext_ids = {e.paper_id for e in extractions}
+                    for old_e in prev_bib_on_disk[1]:
+                        if old_e.paper_id in existing_cited_ids and old_e.paper_id not in ext_ids:
+                            extractions.append(old_e.model_copy(update={"run_id": run.run_id}))
+                            ext_ids.add(old_e.paper_id)
                 self.db.save_papers(run.run_id, papers)
                 self.db.save_extractions(run.run_id, extractions)
                 update_run("extraction", 52, "done", f"Extracted structured evidence from {len(extractions)} papers.")
@@ -398,10 +426,12 @@ class PipelineOrchestrator:
                 self.db.save_extractions(run.run_id, extractions)
                 update_run("extraction", 52, "skipped", f"Reused {len(extractions)} paper extractions.")
 
-            # Persist Bibliography document atomically
-            self.store.write_bibliography(
-                node=node, run_id=run.run_id, papers=papers, extractions=extractions, preliminary=False
-            )
+            # When no hub exists yet, persist Bibliography early so paid discovery/extraction work isn't lost.
+            # When a hub already exists, hold back live disk writes until synthesis & audit succeed (Finding #11).
+            if not has_existing_hub:
+                self.store.write_bibliography(
+                    node=node, run_id=run.run_id, papers=papers, extractions=extractions, preliminary=False
+                )
 
             # Stage 3 (Agent 5): Deterministic Bibliometrics & Cross-Discipline Citation Matrix
             if start_idx <= 2 or not prev_run_id:
@@ -415,6 +445,7 @@ class PipelineOrchestrator:
                     db=self.db,
                     openalex=oa,
                     epmc=pm,
+                    persist_edges=(not has_existing_hub),
                     emit=emit_stage,
                 )
                 self.db.save_analysis(analysis)
@@ -426,10 +457,39 @@ class PipelineOrchestrator:
                 self.db.save_analysis(analysis)
                 update_run("analysis", 70, "skipped", "Reused previous bibliometric analysis.")
 
-            edges = self.db.list_edges_for_diagnosis(node.id)
-            self.store.write_analysis(
-                node=node, analysis=analysis, edges=edges, diag_names=diag_names, preliminary=False
-            )
+            if not has_existing_hub:
+                edges = self.db.list_edges_for_diagnosis(node.id)
+                self.store.write_analysis(
+                    node=node, analysis=analysis, edges=edges, diag_names=diag_names, preliminary=False
+                )
+
+            def _commit_deferred_base_docs() -> None:
+                """Persist bibliography, verified edges, and analysis atomically once a re-run finishes audit."""
+                if not has_existing_hub:
+                    return
+                from backend.agents.analysis import build_verified_edges_from_updates
+
+                deferred_edges = build_verified_edges_from_updates(node.id, analysis.comorbidity_updates)
+                if deferred_edges:
+                    self.db.upsert_edges_bulk(deferred_edges)
+                    self.db.recompute_graph_metrics()
+                all_node_edges = self.db.list_edges_for_diagnosis(node.id)
+                self.store.write_bibliography(
+                    node=node,
+                    run_id=run.run_id,
+                    papers=papers,
+                    extractions=extractions,
+                    preliminary=False,
+                    mark_downstream_stale=False,
+                )
+                self.store.write_analysis(
+                    node=node,
+                    analysis=analysis,
+                    edges=all_node_edges,
+                    diag_names=diag_names,
+                    preliminary=False,
+                    mark_main_stale=False,
+                )
 
             # Stage 4 & 5: Decoupled Executive Hub (default) OR Legacy All-Tiers Run
             if include_tiers:
@@ -495,6 +555,8 @@ class PipelineOrchestrator:
                         auto_repaired=True,
                         emit=emit_stage,
                     )
+
+                _commit_deferred_base_docs()
 
                 # Mirror legacy full report into Storage v2 Core Hub + 3 separate tier documents
                 mod5 = next((m for m in report.modules if m.module_id == "interdisciplinary_interfaces"), None)
@@ -602,6 +664,7 @@ class PipelineOrchestrator:
                         emit=emit_stage,
                     )
 
+                _commit_deferred_base_docs()
                 self.store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=True)
                 self.store.write_audit(diagnosis_id=node.id, scope="base", scorecard=scorecard)
                 self.db.save_scoped_audit(node.id, "base", scorecard)

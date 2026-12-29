@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 60.6
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 85.6
-generated_from_sha256: "bbbe30ce32b9f8b6e33f46e5636c2762028b18e560e4a30575f5581839041c78"
+weird_pct: 85.5
+generated_from_sha256: "01affb2a49fb89ab5b23f67a61ccaa6fd9469b25cdbd5ab29c7140dd173b03f4"
 computed_at: "2026-12-29T14:03:13.005078+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:03:13.005078+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 60.6 / 100 (1235 resolved links) |
 | BPS Framing Divergence | 51.3 / 100 |
-| WEIRD Institutional Share | 85.6% WEIRD / 14.4% Non-WEIRD |
+| WEIRD Institutional Share | 85.5% WEIRD / 14.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -75,23 +75,23 @@ computed_at: "2026-12-29T14:03:13.005078+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Insomnia Disorder | `COMORBID_WITH` | OR 39.8 | `literature_verified` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | OR 4.1 | `literature_verified` |
-| Bulimia Nervosa | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
-| Major Depressive Disorder with Seasonal Pattern | `COMORBID_WITH` | 85% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
+| Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.7 | `literature_verified` |
-| Gaming Disorder (Internet Gaming Disorder) | `COMORBID_WITH` | 80% | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 57.0% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | OR 4.5 | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.2 | `literature_verified` |
-| Binge-Eating Disorder | `COMORBID_WITH` | OR 3.3 | `literature_verified` |
-| Anorexia Nervosa | `COMORBID_WITH` | OR 4.0 | `literature_verified` |
 | Specific Phobia | `COMORBID_WITH` | OR 2.1 | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | OR 1.8 | `literature_verified` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 4.6 | `literature_verified` |
-| Borderline Personality Disorder | `COMORBID_WITH` | OR 6.8 | `literature_verified` |
-| Major Neurocognitive Disorder (Alzheimer's Disease) | `COMORBID_WITH` | OR 2.1 | `literature_verified` |
-| Obsessive-Compulsive Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 4.0% | `literature_verified` |
+| Major Neurocognitive Disorder (Alzheimer's Disease) | `COMORBID_WITH` | 56% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 85% | `literature_verified` |
+| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Melancholia (Historical Construct) | `HISTORICAL_PREDECESSOR` | 90% | `baseline_nosology` |
+| Persistent Depressive Disorder (Dysthymia) | `SPECTRUM_OF` | OR 9.5 | `baseline_nosology` |
+| Major Depressive Disorder with Seasonal Pattern | `SUBTYPE_OF` | 85% | `baseline_nosology` |
+| Peripartum / Postpartum Depression | `SUBTYPE_OF` | 85% | `baseline_nosology` |
+| Occupational Burnout | `SYMPTOM_OVERLAP` | 55.0% | `baseline_nosology` |
+| Bipolar II Disorder | `DIFFERENTIAL_BOUNDARY` | 82% | `baseline_nosology` |
+| Neurasthenia (Historical / Culture-Linked) | `HISTORICAL_PREDECESSOR` | 78% | `baseline_nosology` |
+| Prolonged Grief Disorder | `SYMPTOM_OVERLAP` | OR 4.9 | `baseline_nosology` |
+| Disruptive Mood Dysregulation Disorder | `COMORBID_WITH` | OR 4.6 | `baseline_nosology` |

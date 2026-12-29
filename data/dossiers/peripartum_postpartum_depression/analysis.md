@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "peripartum_postpartum_depression"
 name: "Peripartum / Postpartum Depression"
 run_id: "survey_peripartum_p"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 81.7
 research_depth_score: 74.5
 research_depth_tier: "Substantial"
-weird_pct: 87.0
-generated_from_sha256: "0bd5f749b883160cbf5afd907f92dca13a777330b1f1080a5c3af199131e0d93"
+weird_pct: 86.9
+generated_from_sha256: "a7fc3de4d0917d8819eb593b4f597ef8d1572ada55cb43beff5d63cee306ab0b"
 computed_at: "2026-12-29T14:32:10.748861+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:32:10.748861+00:00"
 | Open-Access Full Text | 20 (7.2%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.5 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 81.7 / 100 (1111 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 87.0% WEIRD / 13.0% Non-WEIRD |
+| WEIRD Institutional Share | 86.9% WEIRD / 13.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -69,6 +69,3 @@ computed_at: "2026-12-29T14:32:10.748861+00:00"
 |---|---|---|---|
 | Major Depressive Disorder | `SUBTYPE_OF` | 85% | `baseline_nosology` |
 | Bipolar I Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

@@ -5,7 +5,7 @@ name: "Moral Injury"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "35a7d3a23834dd53657d24d3f455973654c989f83fb8535779332899a86fbcf8"
+generated_from_sha256: "a813343eb2d298dc4f2b938fdcd0d6cede5d6210514f00ea5bca6a51a6ae65c1"
 ---
 
 # Moral Injury — Verified Bibliography & Source Catalog
@@ -58,14 +58,14 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-153E38097C`** Hannah Murray, Yasmin Pethania, Evelina Medin (2021). *Survivor Guilt: A Cognitive Approach*. Cognitive behaviour therapist · 22 cites · `10.1017/s1754470x21000246` ([Source](https://doi.org/10.1017/s1754470x21000246))
 - **`P-15CDF576E4`** Jon C Schommer, Caroline A Gaither, Nancy A Alvarez et al. (2022). *Pharmacy Workplace Wellbeing and Resilience: Themes Identified from a Hermeneutic Phenomenological Analysis with Future Recommendations*. Pharmacy (Basel, Switzerland) · 18 cites · `10.3390/pharmacy10060158` ([Source](https://doi.org/10.3390/pharmacy10060158))
 - **`P-7D98E0BA0F`** Megan E L Brown, Amy Proudfoot, Nabilah Y Mayat et al. (2021). *A phenomenological study of new doctors' transition to practice, utilising participant-voiced poetry*. Advances in health sciences education : theory and practice · 18 cites · `10.1007/s10459-021-10046-x` ([Source](https://doi.org/10.1007/s10459-021-10046-x))
 - **`P-DB94CD2DC7`** Jose Joaquin Mira, Angel Cobos, Olga Martínez García et al. (2021). *An Acute Stress Scale for Health Care Professionals Caring for Patients With COVID-19: Validation Study*. JMIR formative research · 12 cites · `10.2196/27107` ([Source](https://doi.org/10.2196/27107))
 - **`P-891A7EC6ED`** Bindu Menon, Sunil K Narayan, Sushruth Bhade (2021). *COVID-19, Moral Injury and the Bhagvad Gita*. Journal of religion and health · 6 cites · `10.1007/s10943-021-01210-z` ([Source](https://doi.org/10.1007/s10943-021-01210-z))
 - **`P-B81E0D5856`** Patricia K Kerig (2023). *Introduction to the Special Section: Developmental Perspectives on Trauma Exposure and Posttraumatic Stress*. Journal of child & adolescent trauma · 2 cites · `10.1007/s40653-023-00557-7` ([Source](https://doi.org/10.1007/s40653-023-00557-7))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

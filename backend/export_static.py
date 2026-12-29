@@ -58,18 +58,23 @@ def export_static_site(
         atlas_db.sync_dossiers_from_disk(dossier_store)
 
     target = Path(out_dir or (ROOT_DIR / "dist-static")).resolve()
-    if target.exists():
+    if target.exists() and any(target.iterdir()):
+        if not (target / ".nojekyll").exists() or not (target / "static-data").is_dir():
+            raise ValueError(f"{target} is not empty and is not a previous export.")
         shutil.rmtree(target)
     target.mkdir(parents=True, exist_ok=True)
 
     frontend_dir = ROOT_DIR / "frontend"
 
     if build_frontend and (frontend_dir / "package.json").exists():
-        # Bug #2 fix: compile static mode straight into `target` without touching `frontend/dist/`!
+        # Compile static mode straight into `target` without touching `frontend/dist/`
+        npx = shutil.which("npx")
+        if npx is None:
+            raise RuntimeError("npx was not found. Install Node.js first.")
         env = dict(os.environ)
         env["VITE_STATIC_MODE"] = "true"
         subprocess.run(
-            ["npx", "vite", "build", "--outDir", str(target), "--emptyOutDir"],
+            [npx, "vite", "build", "--outDir", str(target), "--emptyOutDir"],
             cwd=str(frontend_dir),
             env=env,
             check=True,

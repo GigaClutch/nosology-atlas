@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "schizoaffective_disorder"
 name: "Schizoaffective Disorder"
 run_id: "wave0_schizoaffect"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 55.3
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 84.2
-generated_from_sha256: "fc96dfc0beb6542d16cdec0be960b0707e893e623e052fc224e00e5212c887bc"
+research_depth_score: 56.8
+research_depth_tier: "Moderate"
+weird_pct: 83.3
+generated_from_sha256: "9689737e9078fff6af877598fc0b23ea1533d64208c73ebe41a4e517aad89161"
 computed_at: "2026-12-28T21:29:08.252956+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:29:08.252956+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 12 (27.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 56.8 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 55.3 / 100 (371 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
+| WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -66,4 +66,4 @@ computed_at: "2026-12-28T21:29:08.252956+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Schizophrenia | `SPECTRUM_OF` | 88% | `baseline_nosology` |

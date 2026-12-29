@@ -9,7 +9,7 @@ cross_discipline_index: 61.8
 research_depth_score: 99.9
 research_depth_tier: "Comprehensive"
 weird_pct: 90.2
-generated_from_sha256: "39811c6ca76009ccb207b63cc2545f055be4e6ef08fc7c48a543b82721864664"
+generated_from_sha256: "7fd68ef3b1cbd1f7ad7e311754a137efd277a9a612db1e02f583fa6ca41051b5"
 computed_at: "2026-12-29T14:03:42.136175+00:00"
 ---
 
@@ -73,13 +73,17 @@ computed_at: "2026-12-29T14:03:42.136175+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 50.0% | `literature_verified` |
+| Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
 | Adjustment Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 6.2 | `literature_verified` |
-| Borderline Personality Disorder | `COMORBID_WITH` | OR 6.4 | `literature_verified` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 4.1 | `literature_verified` |
-| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Specific Phobia | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
-| Panic Disorder | `COMORBID_WITH` | 32.2% | `literature_verified` |
+| Complex Post-Traumatic Stress Disorder | `SPECTRUM_OF` | 60.0% | `baseline_nosology` |
+| Shell Shock / War Neurosis (Historical) | `HISTORICAL_PREDECESSOR` | 92% | `baseline_nosology` |
+| Nightmare Disorder | `COMORBID_WITH` | OR 9.0 | `baseline_nosology` |
+| Insomnia Disorder | `COMORBID_WITH` | OR 6.5 | `baseline_nosology` |
+| Acute Stress Disorder | `SPECTRUM_OF` | OR 8.0 | `baseline_nosology` |
+| Dissociative Identity Disorder | `COMORBID_WITH` | OR 9.2 | `baseline_nosology` |
+| Moral Injury | `SYMPTOM_OVERLAP` | 45.0% | `baseline_nosology` |
+| Dissociative Amnesia | `COMORBID_WITH` | OR 5.5 | `baseline_nosology` |
+| Cannabis Use Disorder | `COMORBID_WITH` | OR 3.6 | `baseline_nosology` |
+| Prolonged Grief Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Opioid Use Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |

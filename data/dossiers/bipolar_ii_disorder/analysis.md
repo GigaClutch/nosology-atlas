@@ -8,8 +8,8 @@ controversy_index: 94.0
 cross_discipline_index: 80.1
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 79.4
-generated_from_sha256: "1db05f574ddd05d5fe4a25a9963d501783e7340eb7be3b525caa9b5e304f7db4"
+weird_pct: 79.3
+generated_from_sha256: "910aefa2df14ea96f841508ec4ac5fa86f67eea902b8358b617df452b9a8ead1"
 computed_at: "2026-12-29T14:12:48.648117+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:12:48.648117+00:00"
 | Corpus Controversy Index | 94.0 / 100 |
 | Interdisciplinary Cohesion | 80.1 / 100 (1415 resolved links) |
 | BPS Framing Divergence | 51.0 / 100 |
-| WEIRD Institutional Share | 79.4% WEIRD / 20.6% Non-WEIRD |
+| WEIRD Institutional Share | 79.3% WEIRD / 20.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -72,14 +72,13 @@ computed_at: "2026-12-29T14:12:48.648117+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Major Depressive Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 64% | `literature_verified` |
+| Borderline Personality Disorder | `COMORBID_WITH` | 20.0% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 3.34 | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
-| Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | 32.0% | `literature_verified` |
-| Borderline Personality Disorder | `COMORBID_WITH` | OR 5.6 | `literature_verified` |
+| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bipolar I Disorder | `SPECTRUM_OF` | 90% | `baseline_nosology` |
+| Major Depressive Disorder | `DIFFERENTIAL_BOUNDARY` | 82% | `baseline_nosology` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 4.7 | `baseline_nosology` |

@@ -5,7 +5,7 @@ name: "Orthorexia Nervosa"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "6c85250c7de6fbab5e183f75498e7e480867d75b198c6eebf4b67b837b669de0"
+generated_from_sha256: "f20bf32f9c7d0610cd03860fafaf66202bf7f4f1e64ac5f763eeba7292413b50"
 ---
 
 # Orthorexia Nervosa — Verified Bibliography & Source Catalog
@@ -55,12 +55,12 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
-- **`P-A18DAF0441`** Bicchieri, Cristina (2011). *Social Norms (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/social-norms/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-3582C7D42D`** Caterina Novara, Susanna Pardini, Eleonora Maggio et al. (2021). *Orthorexia Nervosa: over concern or obsession about healthy food?*. Eating and weight disorders : EWD · 28 cites · `10.1007/s40519-021-01110-x` ([Source](https://doi.org/10.1007/s40519-021-01110-x))
 - **`P-D5C564D0A3`** Wan-Lin Li, Si-Xian Tan, Rui-Qing Ouyang et al. (2022). *Translation and validation of the Chinese version of the orthorexia nervosa assessment questionnaires among college students*. Eating and weight disorders : EWD · 5 cites · `10.1007/s40519-022-01469-5` ([Source](https://doi.org/10.1007/s40519-022-01469-5))
 - **`P-63EF545DE1`** Xiaolu Zhou, Sophie C Schneider, Sandra L Cepeda et al. (2020). *Orthorexia Nervosa in China: An Exploration of Phenomenology and Clinical Correlates Among University Students*. Journal of cognitive psychotherapy · 5 cites · `10.1891/jcpsy-d-19-00027` ([Source](https://doi.org/10.1891/jcpsy-d-19-00027))
 - **`P-DF9564DA23`** Ginés Mateo-Martínez, Antonio Vázquez-Sellán, María Luisa Díaz-Martínez et al. (2025). *Orthorexia nervosa: Healthy habit or pathology? Experiences and expansion of the consciousness of the correct diet*. Heliyon · 4 cites · `10.1016/j.heliyon.2025.e42254` ([Source](https://doi.org/10.1016/j.heliyon.2025.e42254))
+- **`P-A18DAF0441`** Bicchieri, Cristina (2011). *Social Norms (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/social-norms/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (4) {#epidemiology_public_health}
 

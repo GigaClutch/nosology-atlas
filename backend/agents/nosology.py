@@ -168,9 +168,9 @@ def load_bundled_dossiers(db: AtlasDB) -> int:
                 audit_score=audit.overall_score,
                 validity_index=analysis.validity_index,
                 controversy_index=analysis.controversy_index,
-                bps_bio=analysis.bps_overall.bio,
-                bps_psycho=analysis.bps_overall.psycho,
-                bps_social=analysis.bps_overall.social,
+                bps_bio=analysis.bps_overall.bio if analysis.bps_overall else None,
+                bps_psycho=analysis.bps_overall.psycho if analysis.bps_overall else None,
+                bps_social=analysis.bps_overall.social if analysis.bps_overall else None,
             )
             loaded += 1
         except Exception:

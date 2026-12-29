@@ -8,8 +8,8 @@ controversy_index: 94.0
 cross_discipline_index: 78.8
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 91.6
-generated_from_sha256: "7d9c39882430b8f195905c329bab833cdfd7f37bc078f17d6f16b1c0b09a9ba3"
+weird_pct: 91.5
+generated_from_sha256: "006771e133f7655bc242b17eb027e2c15e6583c3e76b65806e0f5aa555400711"
 computed_at: "2026-12-29T14:13:04.489744+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:13:04.489744+00:00"
 | Corpus Controversy Index | 94.0 / 100 |
 | Interdisciplinary Cohesion | 78.8 / 100 (1627 resolved links) |
 | BPS Framing Divergence | 56.0 / 100 |
-| WEIRD Institutional Share | 91.6% WEIRD / 8.4% Non-WEIRD |
+| WEIRD Institutional Share | 91.5% WEIRD / 8.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -72,13 +72,20 @@ computed_at: "2026-12-29T14:13:04.489744+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | OR 46.61 | `literature_verified` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 8.5 | `literature_verified` |
+| Intellectual Developmental Disorder | `COMORBID_WITH` | 31.0% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 85% | `literature_verified` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Maladaptive Daydreaming | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
-| Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
-| Intellectual Developmental Disorder | `COMORBID_WITH` | OR 7.5 | `literature_verified` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |
+| Pathological Demand Avoidance (Extreme Demand Avoidance) | `SPECTRUM_OF` | 88% | `baseline_nosology` |
+| Sensory Processing Disorder | `SYMPTOM_OVERLAP` | 75.0% | `baseline_nosology` |
+| Avoidant/Restrictive Food Intake Disorder | `COMORBID_WITH` | OR 7.2 | `baseline_nosology` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
+| Insomnia Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Developmental Coordination Disorder | `COMORBID_WITH` | OR 6.0 | `baseline_nosology` |
+| Schizoid Personality Disorder | `DIFFERENTIAL_BOUNDARY` | 72% | `baseline_nosology` |
+| Social Anxiety Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Anorexia Nervosa | `COMORBID_WITH` | OR 4.4 | `baseline_nosology` |
+| Gender Dysphoria / Gender Incongruence | `COMORBID_WITH` | OR 3.9 | `baseline_nosology` |
+| Reactive Attachment Disorder | `DIFFERENTIAL_BOUNDARY` | 64% | `baseline_nosology` |

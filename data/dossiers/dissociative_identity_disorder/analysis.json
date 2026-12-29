@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 239,
       "full_text_pct": 7.4,
-      "total_citations": 12133,
-      "median_citations": 24.0,
+      "total_citations": 11633,
+      "median_citations": 23.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1984,
@@ -295,11 +295,7 @@
       "resolved_reference_edges": 529,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -315,12 +311,12 @@
       "epidemiological_cohort": 3
     },
     "weird_analysis": {
-      "weird_pct": 82.5,
-      "non_weird_pct": 17.5,
-      "unknown_geo_count": 46,
-      "known_geo_count": 223,
+      "weird_pct": 82.4,
+      "non_weird_pct": 17.6,
+      "unknown_geo_count": 48,
+      "known_geo_count": 221,
       "by_region": {
-        "North America": 82,
+        "North America": 80,
         "Western & Northern Europe": 80,
         "Middle East & North Africa": 21,
         "Oceania": 14,
@@ -333,7 +329,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 72
+          "count": 70
         },
         {
           "country": "NL",
@@ -374,8 +370,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 73.2,
       "tier": "Substantial",
@@ -397,22 +393,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:35:24.349161+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "dissociative_identity_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "dissociative_identity_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Grouped with somatization disorder and complex conversion disorders as highly dissociative hysteria-descendant diagnoses.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-520D60CC8E"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412344+00:00"
-    }
-  ]
+  "verified_edges": []
 }

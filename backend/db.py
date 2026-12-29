@@ -637,6 +637,33 @@ class AtlasDB:
             ).fetchall()
             return [self._row_to_run(r) for r in rows]
 
+    def mark_interrupted_runs_failed(self, reason: str = "Interrupted by a server restart") -> int:
+        """Fail any queued/running jobs left behind after a server crash or restart."""
+        now = utc_now_iso()
+        with self.transaction() as conn:
+            cur = conn.execute(
+                """
+                UPDATE research_runs
+                SET status = 'failed',
+                    error_message = CASE WHEN error_message = '' THEN ? ELSE error_message END,
+                    completed_at = COALESCE(completed_at, ?)
+                WHERE status IN ('queued', 'running')
+                """,
+                (reason, now),
+            )
+            return int(cur.rowcount or 0)
+
+    def delete_literature_edges_not_in(self, keep_edge_ids: set[str]) -> int:
+        """Remove obsolete literature_verified comorbidity edges whose supporting matches no longer exist."""
+        with self.transaction() as conn:
+            rows = conn.execute(
+                "SELECT id FROM comorbidities WHERE evidence_source = 'literature_verified'"
+            ).fetchall()
+            to_delete = [r["id"] for r in rows if r["id"] not in keep_edge_ids]
+            for eid in to_delete:
+                conn.execute("DELETE FROM comorbidities WHERE id = ?", (eid,))
+            return len(to_delete)
+
     def save_papers(self, run_id: str, papers: list[PaperRecord]) -> None:
         with self.transaction() as conn:
             conn.execute("DELETE FROM papers WHERE run_id = ?", (run_id,))
@@ -844,22 +871,36 @@ class AtlasDB:
         extracted_count: int | None = None,
         research_depth_score: float | None = None,
         research_depth_tier: str | None = None,
+        clear_missing_scores: bool = False,
     ) -> None:
         now = utc_now_iso()
+        score_clause = (
+            """
+                    validity_index = ?,
+                    controversy_index = ?,
+                    bps_bio = ?,
+                    bps_psycho = ?,
+                    bps_social = ?,
+            """
+            if clear_missing_scores
+            else """
+                    validity_index = COALESCE(?, validity_index),
+                    controversy_index = COALESCE(?, controversy_index),
+                    bps_bio = COALESCE(?, bps_bio),
+                    bps_psycho = COALESCE(?, bps_psycho),
+                    bps_social = COALESCE(?, bps_social),
+            """
+        )
         with self.transaction() as conn:
             conn.execute(
-                """
+                f"""
                 UPDATE diagnoses SET
                     available_docs_json = ?,
                     manifest_sha256 = ?,
                     research_status = COALESCE(?, research_status),
                     latest_run_id = COALESCE(?, latest_run_id),
                     audit_score = COALESCE(?, audit_score),
-                    validity_index = COALESCE(?, validity_index),
-                    controversy_index = COALESCE(?, controversy_index),
-                    bps_bio = COALESCE(?, bps_bio),
-                    bps_psycho = COALESCE(?, bps_psycho),
-                    bps_social = COALESCE(?, bps_social),
+                    {score_clause}
                     interdisciplinary_cohesion = COALESCE(?, interdisciplinary_cohesion),
                     weird_pct = COALESCE(?, weird_pct),
                     paper_count = COALESCE(?, paper_count),
@@ -900,7 +941,12 @@ class AtlasDB:
         for slug in store.list_slugs():
             node = self.get_diagnosis(slug)
             if not node:
-                continue
+                saved_node = store.read_node_metadata(slug)
+                if saved_node:
+                    self.upsert_diagnosis(saved_node)
+                    node = saved_node
+                else:
+                    continue
             manifest = store.read_manifest(slug)
             if not manifest:
                 continue
@@ -1055,6 +1101,7 @@ class AtlasDB:
                 extracted_count=bib_extracted_count,
                 research_depth_score=an_depth_score,
                 research_depth_tier=an_depth_tier,
+                clear_missing_scores=True,
             )
             synced += 1
 

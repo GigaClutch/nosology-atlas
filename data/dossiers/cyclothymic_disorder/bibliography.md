@@ -5,7 +5,7 @@ name: "Cyclothymic Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "a835dbc50e2e099e553b964007ebde95e566053c1abb5c1592f40c00b6dc8848"
+generated_from_sha256: "1eacb1149e9f2c951735ee232d9f61d47d19079f86a10a2b2d0b2b01777c956a"
 ---
 
 # Cyclothymic Disorder — Verified Bibliography & Source Catalog
@@ -56,10 +56,10 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 ## Philosophy of Psychiatry (5) {#philosophy_of_psychiatry}
 
 - **`P-ADD7ECB037`** Kate Allsopp, John Read, Rhiannon Corcoran et al. (2019). *Heterogeneity in psychiatric diagnostic classification*. Psychiatry Research · 409 cites · `10.1016/j.psychres.2019.07.005` ([Source](https://doi.org/10.1016/j.psychres.2019.07.005))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 - **`P-93A1A37C65`** Subho Chakrabarti (2022). *Bipolar disorder in the International Classification of Diseases-Eleventh version: A review of the changes, their basis, and usefulness*. World Journal of Psychiatry · 40 cites · `10.5498/wjp.v12.i12.1335` ([Source](https://doi.org/10.5498/wjp.v12.i12.1335))
 - **`P-C26B82AC14`** R H Howland, M E Thase (1993). *A comprehensive review of cyclothymic disorder*. The Journal of nervous and mental disease · 30 cites · `10.1097/00005053-199308000-00003` ([Source](https://doi.org/10.1097/00005053-199308000-00003))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 
 ## Epidemiology & Public Health (8) {#epidemiology_public_health}
 

@@ -11,8 +11,8 @@
       "full_text_count": 29,
       "abstract_only_count": 238,
       "full_text_pct": 9.7,
-      "total_citations": 234634,
-      "median_citations": 220.0,
+      "total_citations": 234134,
+      "median_citations": 176.0,
       "median_sample_size": 147,
       "empirical_with_sample_n": 15,
       "year_min": 1983,
@@ -379,12 +379,12 @@
       "genetics_gwas": 2
     },
     "weird_analysis": {
-      "weird_pct": 86.1,
-      "non_weird_pct": 13.9,
-      "unknown_geo_count": 12,
-      "known_geo_count": 287,
+      "weird_pct": 86.0,
+      "non_weird_pct": 14.0,
+      "unknown_geo_count": 14,
+      "known_geo_count": 285,
       "by_region": {
-        "North America": 125,
+        "North America": 123,
         "Western & Northern Europe": 94,
         "Southern & Eastern Europe": 17,
         "East & Southeast Asia": 16,
@@ -397,7 +397,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 117
+          "count": 115
         },
         {
           "country": "DE",
@@ -463,7 +463,104 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "antisocial_personality_disorder",
+        "target_name": "Antisocial Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-62A2BE8D3C"
+        ],
+        "description": "Baseline dysthymia significantly predicted 3-year emergence of modified APD in juvenile detainees."
+      },
+      {
+        "target_id": "conduct_disorder",
+        "target_name": "Conduct Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-62A2BE8D3C"
+        ],
+        "description": "Co-evaluated with dysthymia, alcohol use disorder, and GAD as longitudinal predictors in detained youths."
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-9FC610200A"
+        ],
+        "description": "Co-spiked with chronic depression and suicide across Europe following the 2008 economic crisis."
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C021D83359"
+        ],
+        "description": "Dysthymia commonly escapes clinical detection until intensified by a superimposed major depressive episode."
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-D1D7540E24"
+        ],
+        "description": "Local Haitian distress themes overlapped constructs of depression, dysthymia, anxiety, and PTSD."
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-30BD3E5579"
+        ],
+        "description": "Contrasted with dysthymia in 9-year qualitative recovery processes ('as a coach' vs. 'as a parent')."
+      },
+      {
+        "target_id": "anorexia_nervosa",
+        "target_name": "Anorexia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-966FAB6AFD"
+        ],
+        "description": "Grouped with treatment-resistant/chronic depression as transdiagnostic targets of RO DBT overcontrol interventions."
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-966FAB6AFD"
+        ],
+        "description": "Grouped with treatment-resistant/chronic depression as transdiagnostic targets of RO DBT overcontrol interventions."
+      }
+    ],
     "computed_at": "2026-12-29T14:05:16.715289+00:00"
   },
   "verified_edges": [
@@ -481,7 +578,7 @@
       "supporting_paper_ids": [
         "P-62A2BE8D3C"
       ],
-      "updated_at": "2026-12-29T09:08:59.275226+00:00"
+      "updated_at": "2026-12-29T16:56:01.138283+00:00"
     },
     {
       "id": "conduct_disorder__comorbid_with__persistent_depressive_disorder",
@@ -497,7 +594,7 @@
       "supporting_paper_ids": [
         "P-62A2BE8D3C"
       ],
-      "updated_at": "2026-12-29T09:08:59.275294+00:00"
+      "updated_at": "2026-12-29T16:56:01.138322+00:00"
     },
     {
       "id": "generalized_anxiety_disorder__comorbid_with__persistent_depressive_disorder",
@@ -513,7 +610,23 @@
       "supporting_paper_ids": [
         "P-9FC610200A"
       ],
-      "updated_at": "2026-12-29T09:08:59.275314+00:00"
+      "updated_at": "2026-12-29T16:56:01.138340+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Dysthymia commonly escapes clinical detection until intensified by a superimposed major depressive episode.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-C021D83359"
+      ],
+      "updated_at": "2026-12-29T16:56:01.138356+00:00"
     },
     {
       "id": "persistent_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
@@ -529,7 +642,7 @@
       "supporting_paper_ids": [
         "P-D1D7540E24"
       ],
-      "updated_at": "2026-12-29T09:08:59.275342+00:00"
+      "updated_at": "2026-12-29T16:56:01.138370+00:00"
     },
     {
       "id": "panic_disorder__comorbid_with__persistent_depressive_disorder",
@@ -545,7 +658,23 @@
       "supporting_paper_ids": [
         "P-30BD3E5579"
       ],
-      "updated_at": "2026-12-29T09:08:59.275355+00:00"
+      "updated_at": "2026-12-29T16:56:01.138384+00:00"
+    },
+    {
+      "id": "anorexia_nervosa__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "anorexia_nervosa",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Grouped with treatment-resistant/chronic depression as transdiagnostic targets of RO DBT overcontrol interventions.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-966FAB6AFD"
+      ],
+      "updated_at": "2026-12-29T16:56:01.138398+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__persistent_depressive_disorder",
@@ -561,23 +690,7 @@
       "supporting_paper_ids": [
         "P-966FAB6AFD"
       ],
-      "updated_at": "2026-12-29T09:08:59.275368+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__persistent_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "persistent_depressive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": 4.0,
-      "directionality": "bidirectional",
-      "description": "Dysthymia commonly escapes clinical detection until intensified by a superimposed major depressive episode.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-C021D83359"
-      ],
-      "updated_at": "2026-12-29T09:08:59.275328+00:00"
+      "updated_at": "2026-12-29T16:56:01.138412+00:00"
     }
   ]
 }

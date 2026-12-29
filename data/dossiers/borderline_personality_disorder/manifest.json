@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "borderline_personality_disorder",
   "run_id": "wave0_borderline_p",
-  "updated_at": "2026-12-29T16:01:50.804521+00:00",
-  "manifest_sha256": "f8a95f7349d1467e6b496406a059cc3a4d2251fac3761a5e989b9b41bedfe852",
+  "updated_at": "2026-12-29T16:56:01.551221+00:00",
+  "manifest_sha256": "659dc38e4204424f838c0cf2971a3de0f430438138a6baaaae8a859014b868a6",
   "research_level": "core_hub",
   "paper_count": 187,
   "extracted_count": 44,
@@ -34,34 +34,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 187 works); 23 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "3397125b1091924881fcfd7399f9fe4039f49f4595f2399a7eff6d65ca42f206",
+      "sha256": "532a52a725a10276d2da9481b6638cd2c04401dd9ff2930a27da65af72ae48e4",
       "word_count": 12597,
-      "generated_at": "2026-12-29T16:01:50.802002+00:00",
+      "generated_at": "2026-12-29T16:56:01.544068+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "3397125b1091924881fcfd7399f9fe4039f49f4595f2399a7eff6d65ca42f206",
+      "source_bib_sha256": "532a52a725a10276d2da9481b6638cd2c04401dd9ff2930a27da65af72ae48e4",
       "source_bib_paper_count": 187,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "ready",
       "file": "analysis.md",
-      "sha256": "85b595e3f198e56cfc29d47d61303b4ba5803d68db5e259ccf24747467b95186",
-      "word_count": 309,
+      "sha256": "0af5b67c7286a8ef9db98e5a26f38079eac5e11a7a60cd0840767679ca14d17a",
+      "word_count": 341,
       "generated_at": "2026-12-29T14:06:48.907527+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "3397125b1091924881fcfd7399f9fe4039f49f4595f2399a7eff6d65ca42f206",
+      "source_bib_sha256": "532a52a725a10276d2da9481b6638cd2c04401dd9ff2930a27da65af72ae48e4",
       "source_bib_paper_count": 187,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +79,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +94,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +109,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +124,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": "Bibliography expanded (44 → 187 works); 23 off-topic core source(s) flagged by relevance triage"
     }
   }

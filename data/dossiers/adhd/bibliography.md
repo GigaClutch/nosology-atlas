@@ -5,7 +5,7 @@ name: "Attention-Deficit/Hyperactivity Disorder"
 paper_count: 290
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "c5501765c8c31c651001c66e8bcb3759f2aa59cfb5bea570a08d163883f473a9"
+generated_from_sha256: "0e66061db7ab8ae178de36d0444aef569b4a6371d81cbd1c99ce751c6716a066"
 ---
 
 # Attention-Deficit/Hyperactivity Disorder — Verified Bibliography & Source Catalog
@@ -540,7 +540,7 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_review` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
 - *Conceptual foundations:* Concepts of mental disorder are understood differently in folk psychology versus medical psychiatry, with inconsistencies arising at boundaries
 - *Taxonomy of approaches:* Mental disorder analysis varies across naturalist/objectivist, normative/evaluativist, revisionist/conservative, and empirical/conceptual-analytical dimensions
@@ -549,7 +549,7 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 > “folk psychology is inadequate to the scientific taxonomical task of discovering the "hidden causal structure" of mental disorders, since there is no assurance that common sense understandings correspond to scientifically tractable concepts” *(verified verbatim)*
 
 ### `P-143F8E23D0` Attention (Stanford Encyclopedia of Philosophy)
-*Mole, Christopher* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/attention/)
+*Mole, Christopher* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/attention/)
 - **Design:** `philosophical_analysis` · **Epistemic Tier:** `historical` · **BPS:** 0% Bio / 100% Psy / 0% Soc
 - *epistemological role of attention:* Descartes assigned attention an epistemic role: clarity and distinctness of ideas realize their epistemic potential only when attention is paid to them
 - *attention and abstraction:* Berkeley and Kant treated attention and the withholding of attention as central to explaining abstract thought without positing abstract ideas

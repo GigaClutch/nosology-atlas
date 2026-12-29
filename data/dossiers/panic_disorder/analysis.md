@@ -9,7 +9,7 @@ cross_discipline_index: 62.5
 research_depth_score: 99.9
 research_depth_tier: "Comprehensive"
 weird_pct: 87.5
-generated_from_sha256: "0dad3e633b32933df496c72c2723771c9b0adadb3a298834d02f5550711455da"
+generated_from_sha256: "32fbc7ec30169c9481df9011c51b5fc0a233028cc39ec6a256069d1d3042b4ec"
 computed_at: "2026-12-29T14:04:47.461562+00:00"
 ---
 
@@ -74,15 +74,12 @@ computed_at: "2026-12-29T14:04:47.461562+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Peripartum / Postpartum Depression | `COMORBID_WITH` | 56% | `literature_verified` |
-| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.5 | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 20.8% | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 32.2% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 4.8 | `literature_verified` |
-| Agoraphobia | `COMORBID_WITH` | OR 14.5 | `literature_verified` |
+| Agoraphobia | `COMORBID_WITH` | 6.0% | `literature_verified` |
+| Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Social Anxiety Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Peripartum / Postpartum Depression | `COMORBID_WITH` | 56% | `literature_verified` |
+| Specific Phobia | `COMORBID_WITH` | OR 3.4 | `baseline_nosology` |
+| Depersonalization/Derealization Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |
+| Separation Anxiety Disorder | `COMORBID_WITH` | OR 3.9 | `baseline_nosology` |

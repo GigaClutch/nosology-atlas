@@ -11,7 +11,7 @@
       "full_text_count": 31,
       "abstract_only_count": 275,
       "full_text_pct": 10.1,
-      "total_citations": 799370,
+      "total_citations": 798870,
       "median_citations": 1343.0,
       "median_sample_size": 185,
       "empirical_with_sample_n": 14,
@@ -386,12 +386,12 @@
       "qualitative": 3
     },
     "weird_analysis": {
-      "weird_pct": 90.0,
-      "non_weird_pct": 10.0,
-      "unknown_geo_count": 28,
-      "known_geo_count": 280,
+      "weird_pct": 89.9,
+      "non_weird_pct": 10.1,
+      "unknown_geo_count": 30,
+      "known_geo_count": 278,
       "by_region": {
-        "North America": 167,
+        "North America": 165,
         "Western & Northern Europe": 69,
         "East & Southeast Asia": 22,
         "Southern & Eastern Europe": 10,
@@ -403,7 +403,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 160
+          "count": 158
         },
         {
           "country": "GB",
@@ -468,7 +468,37 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "vascular_neurocognitive_disorder",
+        "target_name": "Vascular Neurocognitive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-49A9EE44B5"
+        ],
+        "description": "Identified as a major aging-related dementing condition requiring distinction from AD."
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 80.0,
+        "likelihood_score": 0.83,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-865B4A36DE",
+          "P-CA29C16458",
+          "P-D3C322EDE9",
+          "P-803E6E1DFE",
+          "P-D6D18F9E38",
+          "P-B36240A9D7"
+        ],
+        "description": "Identified among key non-genetic risk factors for late-onset sporadic Alzheimer's disease."
+      }
+    ],
     "computed_at": "2026-12-29T14:15:05.337980+00:00"
   },
   "verified_edges": [
@@ -478,47 +508,36 @@
       "target_id": "vascular_neurocognitive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
-      "odds_ratio": 6.0,
-      "co_occurrence_pct": 45.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Identified as a major aging-related dementing condition requiring distinction from AD.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
         "P-49A9EE44B5"
       ],
-      "updated_at": "2026-12-29T09:05:15.790447+00:00"
+      "updated_at": "2026-12-29T16:56:04.272569+00:00"
     },
     {
       "id": "alzheimers_neurocognitive_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "alzheimers_neurocognitive_disorder",
+      "source_id": "alzheimers_neurocognitive_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 2.1,
-      "co_occurrence_pct": 25.0,
-      "directionality": "bidirectional",
-      "description": "Patent applications include drugs for neurodegenerative diseases such as dementia comorbid with depression; clinical trials examine depression comorbid with AD",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-815E62EECD"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090815+00:00"
-    },
-    {
-      "id": "alzheimers_neurocognitive_disorder__comorbid_with__insomnia_disorder",
-      "source_id": "insomnia_disorder",
-      "target_id": "alzheimers_neurocognitive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
+      "likelihood_score": 0.83,
       "odds_ratio": null,
-      "co_occurrence_pct": null,
+      "co_occurrence_pct": 80.0,
       "directionality": "bidirectional",
-      "description": "Review claims Heartfulness meditation suppresses Alzheimer's risk alongside improving chronic insomnia.",
+      "description": "Identified among key non-genetic risk factors for late-onset sporadic Alzheimer's disease.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-9E84E037B9"
+        "P-865B4A36DE",
+        "P-CA29C16458",
+        "P-D3C322EDE9",
+        "P-803E6E1DFE",
+        "P-D6D18F9E38",
+        "P-B36240A9D7"
       ],
-      "updated_at": "2026-12-28T21:15:33.521518+00:00"
+      "updated_at": "2026-12-29T16:56:04.272614+00:00"
     }
   ]
 }

@@ -11,8 +11,8 @@
       "full_text_count": 19,
       "abstract_only_count": 261,
       "full_text_pct": 6.8,
-      "total_citations": 76534,
-      "median_citations": 205.0,
+      "total_citations": 76034,
+      "median_citations": 200.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1985,
@@ -303,11 +303,7 @@
       "resolved_reference_edges": 880,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -323,12 +319,12 @@
       "philosophical_conceptual": 4
     },
     "weird_analysis": {
-      "weird_pct": 93.4,
-      "non_weird_pct": 6.6,
-      "unknown_geo_count": 24,
-      "known_geo_count": 256,
+      "weird_pct": 93.3,
+      "non_weird_pct": 6.7,
+      "unknown_geo_count": 26,
+      "known_geo_count": 254,
       "by_region": {
-        "North America": 147,
+        "North America": 145,
         "Western & Northern Europe": 76,
         "Oceania": 13,
         "East & Southeast Asia": 12,
@@ -340,7 +336,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 133
+          "count": 131
         },
         {
           "country": "GB",
@@ -381,8 +377,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.2,
       "tier": "Substantial",
@@ -404,86 +400,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:23:35.616468+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "adhd__comorbid_with__conduct_disorder",
-      "source_id": "adhd",
-      "target_id": "conduct_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.1,
-      "co_occurrence_pct": 22.0,
-      "directionality": "bidirectional",
-      "description": "Genetic overlap documented; externalizing-specific genetic factors",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-7B09F0ACBD"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961240+00:00"
-    },
-    {
-      "id": "bipolar_i_disorder__comorbid_with__conduct_disorder",
-      "source_id": "bipolar_i_disorder",
-      "target_id": "conduct_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Co-segregates familially with pediatric bipolar I disorder in first-degree relatives",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-7120823CA7"
-      ],
-      "updated_at": "2026-12-28T21:20:51.580217+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__conduct_disorder",
-      "source_id": "borderline_personality_disorder",
-      "target_id": "conduct_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Externalizing symptoms frequently precede or co-develop with BPD in adolescence",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-D5AE628346"
-      ],
-      "updated_at": "2026-12-29T08:50:16.058401+00:00"
-    },
-    {
-      "id": "conduct_disorder__comorbid_with__persistent_depressive_disorder",
-      "source_id": "persistent_depressive_disorder",
-      "target_id": "conduct_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Co-evaluated with dysthymia, alcohol use disorder, and GAD as longitudinal predictors in detained youths.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-62A2BE8D3C"
-      ],
-      "updated_at": "2026-12-29T09:08:59.275294+00:00"
-    },
-    {
-      "id": "conduct_disorder__comorbid_with__pathological_demand_avoidance",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "conduct_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Existing classification systems capture PDA features via these common ASD comorbidities.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-2EA7215DE8"
-      ],
-      "updated_at": "2026-12-29T09:18:59.294799+00:00"
-    }
-  ]
+  "verified_edges": []
 }

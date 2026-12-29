@@ -5,7 +5,7 @@ name: "Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo)"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "b3a2c2441e46101ab46577f06e071cf3fe4b206ad5e876d530e2cfe24f9cb6a3"
+generated_from_sha256: "dbb4b27ba41e5bd351d0fd08bf465d19e5dfd21428d7eb173474cf97c2f0906f"
 ---
 
 # Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo) — Verified Bibliography & Source Catalog
@@ -61,11 +61,11 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 
 ## Philosophy of Psychiatry (5) {#philosophy_of_psychiatry}
 
-- **`P-143F8E23D0`** Mole, Christopher (2009). *Attention (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/attention/))
-- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 - **`P-B2171EACF4`** Stephen P Becker, Russell A Barkley (2021). *Field of daydreams? Integrating mind wandering in the study of sluggish cognitive tempo and ADHD*. JCPP advances · 33 cites · `10.1111/jcv2.12002` ([Source](https://doi.org/10.1111/jcv2.12002))
 - **`P-A094C5ACEA`** Stephen P Becker, Joseph W Fredrick, Josalyn A Foster et al. (2022). *"My mom calls it Annaland": A Qualitative Study of Phenomenology, Daily Life Impacts, and Treatment Considerations of Sluggish Cognitive Tempo*. Journal of attention disorders · 24 cites · `10.1177/10870547211050946` ([Source](https://doi.org/10.1177/10870547211050946))
 - **`P-E9A8CCABDF`** Erol Çiftçi, Ömer Başay, Caner Özdemir (2023). *Turkish Adaptation, Validity, and Reliability Study of the Children and Adolescent Behavior Inventory Family Questionnaire*. Noro psikiyatri arsivi · 0 cites · `10.29399/npa.28194` ([Source](https://doi.org/10.29399/npa.28194))
+- **`P-143F8E23D0`** Mole, Christopher (2009). *Attention (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/attention/))
+- **`P-D2F3665B4B`** Bird, Alexander (2008). *Natural Kinds (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/natural-kinds/))
 
 ## Epidemiology & Public Health (1) {#epidemiology_public_health}
 

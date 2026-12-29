@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "acute_stress_disorder"
 name: "Acute Stress Disorder"
 run_id: "survey_acute_stress"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 81.7
 research_depth_score: 74.4
 research_depth_tier: "Substantial"
-weird_pct: 83.3
-generated_from_sha256: "3a3f2ec201f6c80954e281174800c79479824d5306ae82292dcaef99d9944c06"
+weird_pct: 83.1
+generated_from_sha256: "0dbdb76cfafb457d78bffc2f1b124c910ebb03e81ac8bf8f6037db3d353b135d"
 computed_at: "2026-12-29T14:32:14.655351+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:32:14.655351+00:00"
 | Open-Access Full Text | 20 (7.4%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.4 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 81.7 / 100 (1115 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
+| WEIRD Institutional Share | 83.1% WEIRD / 16.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

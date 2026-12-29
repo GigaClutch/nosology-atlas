@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "disruptive_mood_dysregulation_disorder"
 name: "Disruptive Mood Dysregulation Disorder"
 run_id: "survey_disruptive_m"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 83.3
 research_depth_score: 65.0
 research_depth_tier: "Moderate"
-weird_pct: 81.3
-generated_from_sha256: "0d347ce7ef7002026f9916d401a6ceadd98b6d91791ecc2cb3de0f60f50066bf"
+weird_pct: 81.1
+generated_from_sha256: "604ebc4fd03bfdab64492b33bbd99bd072aabe13361ffb5a9220a6bec35b5a15"
 computed_at: "2026-12-29T14:34:42.076813+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:34:42.076813+00:00"
 | Open-Access Full Text | 19 (10.4%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 65.0 / 100 (Moderate) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 83.3 / 100 (1169 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 81.3% WEIRD / 18.7% Non-WEIRD |
+| WEIRD Institutional Share | 81.1% WEIRD / 18.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

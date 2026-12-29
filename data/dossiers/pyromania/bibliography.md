@@ -5,7 +5,7 @@ name: "Pyromania"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "0070c158dec2e04adc48c75c8509e516a0eb488d0cfd5fb9029e1c1556d747c1"
+generated_from_sha256: "464e91d2c495910c77f70183d9d8f9652d1d3047eece7c4c5938c5f799e5c97c"
 ---
 
 # Pyromania — Verified Bibliography & Source Catalog
@@ -63,9 +63,9 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **14
 ## Philosophy of Psychiatry (4) {#philosophy_of_psychiatry}
 
 - **`P-D47E48AB69`** Rachel Cooper (2002). *Disease*. Studies in History and Philosophy of Science Part C: Studies in History and Philosophy of Biological and Biomedical Sciences · 349 cites · `10.1016/s0039-3681(02)00018-3` ([Source](https://doi.org/10.1016/s0039-3681(02)00018-3))
-- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-D38E4AB640`** Jon E Grant, Liana R N Schreiber, Brian L Odlaug (2013). *Phenomenology and treatment of behavioural addictions*. Canadian journal of psychiatry. Revue canadienne de psychiatrie · 44 cites · `10.1177/070674371305800502` ([Source](https://doi.org/10.1177/070674371305800502))
+- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (2) {#epidemiology_public_health}
 

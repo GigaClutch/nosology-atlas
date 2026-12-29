@@ -5,7 +5,7 @@ name: "Insomnia Disorder"
 paper_count: 281
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "fc4ea38f6a02ee978c5482cb6da2bd2cf15a4445cd5661dab12781a598187797"
+generated_from_sha256: "f12ee62c70e49af3d31f69833a2c167d816ec3be58de42616ba13265e09cf6d1"
 ---
 
 # Insomnia Disorder — Verified Bibliography & Source Catalog
@@ -431,26 +431,26 @@ Total verified works: **281** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
 
-### `P-81C5A858EF` Dreams and Dreaming (Stanford Encyclopedia of Philosophy)
-*Windt, Jennifer M.* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/dreams-dreaming/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 90% Psy / 5% Soc
-- *interdisciplinary interfaces:* Philosophical epistemology of dreaming examines the qualitative similarity between dreaming and waking experience—framing conceptual questions about first-person epistemic access to sleep-wake state distinctions that echo clinical sleep-state misperception.
-> “Descartes suggests that dreams and waking perception are qualitatively” *(verified verbatim)*
-> “Generally, two dreaming doubts can be distinguished: One undermines” *(verified verbatim)*
-
-### `P-85F0168656` Consciousness (Stanford Encyclopedia of Philosophy)
-*Van Gulick, Robert* (2004). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/consciousness/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 10% Bio / 80% Psy / 10% Soc
-- *interdisciplinary interfaces:* Historical philosophy of mind—from Locke's view of awareness in sleep and Leibniz's degrees of perception versus apperception to the explanatory gap of Leibniz's mill—grounds conceptual debates over conscious awareness across sleep states and reductive neurobiology.
-> “Questions about the nature of conscious awareness have likely been” *(verified verbatim)*
-> “Leibniz was the first to distinguish explicitly” *(verified verbatim)*
-
 ### `P-5D6F22A3FA` Proposing a definition for sleep disorders: An epistemological review
 *Christophe Gauld, Jerome C Wakefield, Jean-Arthur Micoulaud-Franchi* (2025). **Sleep medicine reviews**. Abstract · 17 citations · DOI: `10.1016/j.smrv.2024.102028` — [Source](https://doi.org/10.1016/j.smrv.2024.102028)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 50% Psy / 20% Soc
 - *controversy fault lines:* No consensus currently exists on an overarching definition distinguishing normal from pathological sleep; applying Harmful Dysfunction Analysis and Symptom Network Theory to ICSD-3-TR (emphasizing insomnia disorder) offers a complementary 'epistemic hub' to clarify sleep nosology.
 > “However, no consensus regarding a general definition of a sleep disorder currently exists.” *(verified verbatim)*
 > “The complementarity between the two definitions could then be considered as an "epistemic hub" which could serve to clarify the debate about what sleep disorders are, so that our understanding of them and their clinical management improve.” *(verified verbatim)*
+
+### `P-81C5A858EF` Dreams and Dreaming (Stanford Encyclopedia of Philosophy)
+*Windt, Jennifer M.* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/dreams-dreaming/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 90% Psy / 5% Soc
+- *interdisciplinary interfaces:* Philosophical epistemology of dreaming examines the qualitative similarity between dreaming and waking experience—framing conceptual questions about first-person epistemic access to sleep-wake state distinctions that echo clinical sleep-state misperception.
+> “Descartes suggests that dreams and waking perception are qualitatively” *(verified verbatim)*
+> “Generally, two dreaming doubts can be distinguished: One undermines” *(verified verbatim)*
+
+### `P-85F0168656` Consciousness (Stanford Encyclopedia of Philosophy)
+*Van Gulick, Robert* (2004). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/consciousness/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 10% Bio / 80% Psy / 10% Soc
+- *interdisciplinary interfaces:* Historical philosophy of mind—from Locke's view of awareness in sleep and Leibniz's degrees of perception versus apperception to the explanatory gap of Leibniz's mill—grounds conceptual debates over conscious awareness across sleep states and reductive neurobiology.
+> “Questions about the nature of conscious awareness have likely been” *(verified verbatim)*
+> “Leibniz was the first to distinguish explicitly” *(verified verbatim)*
 
 ### Additional Surveyed Works (9)
 

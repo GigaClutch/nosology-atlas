@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "narcissistic_personality_disorder"
 name: "Narcissistic Personality Disorder"
 run_id: "survey_narcissistic"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 83.6
 research_depth_score: 72.3
 research_depth_tier: "Substantial"
-weird_pct: 91.1
-generated_from_sha256: "072b5309b43b14b6eda1733896c5380cfd3aa8108b1065fe0669c96b11e9ec8d"
+weird_pct: 91.0
+generated_from_sha256: "70179e4050293eca1d5c5160350ec2ee15c865e47a2d970e67aece8fc4b87362"
 computed_at: "2026-12-29T14:31:57.794019+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:31:57.794019+00:00"
 | Open-Access Full Text | 20 (8.0%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 72.3 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 83.6 / 100 (834 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 91.1% WEIRD / 8.9% Non-WEIRD |
+| WEIRD Institutional Share | 91.0% WEIRD / 9.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

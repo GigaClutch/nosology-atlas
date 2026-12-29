@@ -5,7 +5,7 @@ name: "Specific Phobia"
 paper_count: 249
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "9e0b65bbdd75e5f916af6daf28fa20ee3775a16541b1038495f7bbcf9641d297"
+generated_from_sha256: "c4f22a32c1d99ec839ea36a1765b4d95530c2328f920987a72b5258172b9ae66"
 ---
 
 # Specific Phobia — Verified Bibliography & Source Catalog
@@ -454,14 +454,14 @@ Total verified works: **249** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
 
 ### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
-*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/emotion/)
+*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/emotion/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 60% Psy / 20% Soc
 - *interdisciplinary interfaces:* Philosophical emotion theory highlights how 'fear' spans primitive looming-threat reflexes and complex cognitive appraisals, fueling debate over whether folk fear concepts constitute homogeneous natural/theoretical kinds or heterogeneous prototype clusters.
 > “folk emotion categories do not designate natural kinds, either with” *(verified verbatim)*
 > “present across species (e.g., fear) and others are exclusively human” *(verified verbatim)*
 
 ### `P-9D4725960F` Evolutionary Psychology (Stanford Encyclopedia of Philosophy)
-*Downes, Stephen M.* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/evolutionary-psychology/)
+*Downes, Stephen M.* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/evolutionary-psychology/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 45% Bio / 35% Psy / 20% Soc
 - *controversy fault lines:* Philosophy of biology critiques 'Evolutionary Psychology' claims of evolved domain-specific Darwinian modules (relevant to evolutionary prepared-fear theories of phobias), contrasting adaptationist cognitivism with behavioral ecology and anti-adaptationist developmental psychobiology.
 > “Instead they emphasize the role of development in the production of” *(verified verbatim)*

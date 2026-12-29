@@ -2,23 +2,19 @@
   "schema_version": 2,
   "diagnosis_id": "cyclothymic_disorder",
   "run_id": "wave0_cyclothymic_",
-  "updated_at": "2026-12-29T16:01:56.163677+00:00",
-  "manifest_sha256": "cd38f157b59d04223fbc3ced04d6e1b3bae3e26276b2582c9c4e6d625522814d",
+  "updated_at": "2026-12-29T16:56:04.697849+00:00",
+  "manifest_sha256": "d80167cca44bc2ce3a53e2f265f727595cc69d222119efcab0e340e3dc3991b5",
   "research_level": "preliminary",
   "paper_count": 42,
   "extracted_count": 0,
   "full_text_count": 14,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 66.9,
-  "weird_pct": 83.8,
-  "research_depth_score": null,
-  "research_depth_tier": "",
+  "weird_pct": 82.9,
+  "research_depth_score": 58.5,
+  "research_depth_tier": "Moderate",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "a835dbc50e2e099e553b964007ebde95e566053c1abb5c1592f40c00b6dc8848",
+      "sha256": "1eacb1149e9f2c951735ee232d9f61d47d19079f86a10a2b2d0b2b01777c956a",
       "word_count": 1833,
-      "generated_at": "2026-12-29T16:01:56.162294+00:00",
+      "generated_at": "2026-12-29T16:56:04.692656+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "a835dbc50e2e099e553b964007ebde95e566053c1abb5c1592f40c00b6dc8848",
+      "source_bib_sha256": "1eacb1149e9f2c951735ee232d9f61d47d19079f86a10a2b2d0b2b01777c956a",
       "source_bib_paper_count": 42,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "8abb8486a37d4828bb10901164195968dd8cd79f02f5bd819f2be04db5947183",
-      "word_count": 191,
+      "sha256": "41335607215e4dae3f5d2a82180b00ac765a7bd07cc9595bbb1caa6f539c86b6",
+      "word_count": 190,
       "generated_at": "2026-12-28T21:26:23.171574+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "a835dbc50e2e099e553b964007ebde95e566053c1abb5c1592f40c00b6dc8848",
+      "source_bib_sha256": "1eacb1149e9f2c951735ee232d9f61d47d19079f86a10a2b2d0b2b01777c956a",
       "source_bib_paper_count": 42,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

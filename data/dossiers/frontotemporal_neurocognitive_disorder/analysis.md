@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "frontotemporal_neurocognitive_disorder"
 name: "Frontotemporal Neurocognitive Disorder"
 run_id: "wave0_frontotempor"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 39.4
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 92.5
-generated_from_sha256: "5d1e24369ea9ecbfc84e8643bc86aeac624cec17d8326541bbf75ce8e5042de7"
+research_depth_score: 54.5
+research_depth_tier: "Moderate"
+weird_pct: 92.1
+generated_from_sha256: "32b4fd730abc299ccd66135bedd36a84c018b5b5296be21d8c1810489a4881f4"
 computed_at: "2026-12-29T08:51:05.948669+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:51:05.948669+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.0%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 54.5 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 39.4 / 100 (368 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 92.5% WEIRD / 7.5% Non-WEIRD |
+| WEIRD Institutional Share | 92.1% WEIRD / 7.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

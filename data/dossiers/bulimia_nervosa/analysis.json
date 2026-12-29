@@ -11,8 +11,8 @@
       "full_text_count": 31,
       "abstract_only_count": 275,
       "full_text_pct": 10.1,
-      "total_citations": 182998,
-      "median_citations": 181.5,
+      "total_citations": 182498,
+      "median_citations": 179.5,
       "median_sample_size": 346,
       "empirical_with_sample_n": 7,
       "year_min": 1979,
@@ -379,10 +379,10 @@
     "weird_analysis": {
       "weird_pct": 94.4,
       "non_weird_pct": 5.6,
-      "unknown_geo_count": 20,
-      "known_geo_count": 286,
+      "unknown_geo_count": 22,
+      "known_geo_count": 284,
       "by_region": {
-        "North America": 142,
+        "North America": 140,
         "Western & Northern Europe": 86,
         "Southern & Eastern Europe": 22,
         "Oceania": 20,
@@ -395,7 +395,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 131
+          "count": 129
         },
         {
           "country": "GB",
@@ -459,34 +459,103 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "anorexia_nervosa",
+        "target_name": "Anorexia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 10,
+        "supporting_paper_ids": [
+          "P-FE08BD579D",
+          "P-0BEB7C7F4B",
+          "P-543CBF6E15",
+          "P-43D946470A",
+          "P-C61CD2813A",
+          "P-BDDA916CBA",
+          "P-CAA1697C05",
+          "P-77B32F3452"
+        ],
+        "description": "Alongside bulimia nervosa, the only two mental disorders identified as underlying causes of death in GBD 2019"
+      },
+      {
+        "target_id": "binge_eating_disorder",
+        "target_name": "Binge-Eating Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-0BEB7C7F4B",
+          "P-543CBF6E15",
+          "P-09CE6F7084",
+          "P-EAEB676596",
+          "P-4757A925C9",
+          "P-4B0B759071"
+        ],
+        "description": "Shares 17–22 year median onset continuum with bulimia nervosa"
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 5,
+        "supporting_paper_ids": [
+          "P-71917ED4A4",
+          "P-A29B77ED04",
+          "P-CAA1697C05",
+          "P-E15088FF95",
+          "P-77B32F3452"
+        ],
+        "description": "Higher polygenic scores for depression among individuals with binge-type eating disorders"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-71917ED4A4"
+        ],
+        "description": "Higher polygenic scores for schizophrenia among individuals with binge-type eating disorders"
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-71917ED4A4"
+        ],
+        "description": "Higher polygenic scores for ADHD among individuals with binge-type eating disorders"
+      },
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-09CE6F7084"
+        ],
+        "description": "Preclinical alcohol and cocaine exposure induced lasting compulsive appetite"
+      }
+    ],
     "computed_at": "2026-12-29T14:14:45.328733+00:00"
   },
   "verified_edges": [
     {
-      "id": "bulimia_nervosa__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "bulimia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.85,
-      "odds_ratio": 4.4,
-      "co_occurrence_pct": 50.0,
-      "directionality": "bidirectional",
-      "description": "Higher polygenic scores for depression among individuals with binge-type eating disorders",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-71917ED4A4",
-        "P-A29B77ED04",
-        "P-CAA1697C05",
-        "P-E15088FF95",
-        "P-77B32F3452"
-      ],
-      "updated_at": "2026-12-29T08:56:08.969628+00:00"
-    },
-    {
       "id": "anorexia_nervosa__comorbid_with__bulimia_nervosa",
-      "source_id": "anorexia_nervosa",
-      "target_id": "bulimia_nervosa",
+      "source_id": "bulimia_nervosa",
+      "target_id": "anorexia_nervosa",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.85,
       "odds_ratio": null,
@@ -504,12 +573,12 @@
         "P-CAA1697C05",
         "P-77B32F3452"
       ],
-      "updated_at": "2026-12-29T08:56:08.969533+00:00"
+      "updated_at": "2026-12-29T16:56:04.465224+00:00"
     },
     {
       "id": "binge_eating_disorder__comorbid_with__bulimia_nervosa",
-      "source_id": "binge_eating_disorder",
-      "target_id": "bulimia_nervosa",
+      "source_id": "bulimia_nervosa",
+      "target_id": "binge_eating_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.85,
       "odds_ratio": null,
@@ -525,7 +594,27 @@
         "P-4757A925C9",
         "P-4B0B759071"
       ],
-      "updated_at": "2026-12-29T08:56:08.969609+00:00"
+      "updated_at": "2026-12-29T16:56:04.465264+00:00"
+    },
+    {
+      "id": "bulimia_nervosa__comorbid_with__major_depressive_disorder",
+      "source_id": "bulimia_nervosa",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Higher polygenic scores for depression among individuals with binge-type eating disorders",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-71917ED4A4",
+        "P-A29B77ED04",
+        "P-CAA1697C05",
+        "P-E15088FF95",
+        "P-77B32F3452"
+      ],
+      "updated_at": "2026-12-29T16:56:04.465291+00:00"
     },
     {
       "id": "bulimia_nervosa__comorbid_with__schizophrenia",
@@ -541,7 +630,7 @@
       "supporting_paper_ids": [
         "P-71917ED4A4"
       ],
-      "updated_at": "2026-12-29T08:56:08.969645+00:00"
+      "updated_at": "2026-12-29T16:56:04.465309+00:00"
     },
     {
       "id": "adhd__comorbid_with__bulimia_nervosa",
@@ -557,7 +646,7 @@
       "supporting_paper_ids": [
         "P-71917ED4A4"
       ],
-      "updated_at": "2026-12-29T08:56:08.969659+00:00"
+      "updated_at": "2026-12-29T16:56:04.465324+00:00"
     },
     {
       "id": "alcohol_use_disorder__comorbid_with__bulimia_nervosa",
@@ -573,23 +662,7 @@
       "supporting_paper_ids": [
         "P-09CE6F7084"
       ],
-      "updated_at": "2026-12-29T08:56:08.969673+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__bulimia_nervosa",
-      "source_id": "bipolar_ii_disorder",
-      "target_id": "bulimia_nervosa",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Strongest eating-disorder overlap observed with hypomania and BD-II spectrum",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-C2D0D289DB"
-      ],
-      "updated_at": "2026-12-28T21:24:40.930016+00:00"
+      "updated_at": "2026-12-29T16:56:04.465339+00:00"
     }
   ]
 }

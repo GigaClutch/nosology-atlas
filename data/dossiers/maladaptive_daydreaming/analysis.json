@@ -11,12 +11,13 @@
       "full_text_count": 14,
       "abstract_only_count": 28,
       "full_text_pct": 31.8,
-      "total_citations": 3704,
-      "median_citations": 51.0,
+      "total_citations": 3204,
+      "median_citations": 46.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 2008,
-      "year_max": 2026
+      "year_max": 2026,
+      "bps_framing_divergence": 0.0
     },
     "publication_timeline": [
       {
@@ -262,11 +263,7 @@
       "resolved_reference_edges": 508,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -277,15 +274,15 @@
       "philosophical_conceptual": 3
     },
     "weird_analysis": {
-      "weird_pct": 72.5,
-      "non_weird_pct": 27.5,
-      "unknown_geo_count": 4,
-      "known_geo_count": 40,
+      "weird_pct": 71.1,
+      "non_weird_pct": 28.9,
+      "unknown_geo_count": 6,
+      "known_geo_count": 38,
       "by_region": {
         "Middle East & North Africa": 16,
         "Western & Northern Europe": 11,
-        "North America": 4,
         "Southern & Eastern Europe": 4,
+        "North America": 2,
         "East & Southeast Asia": 2,
         "South Asia": 2,
         "Other / Multi-region": 1
@@ -304,10 +301,6 @@
           "count": 4
         },
         {
-          "country": "US",
-          "count": 3
-        },
-        {
           "country": "DE",
           "count": 3
         },
@@ -324,6 +317,10 @@
           "count": 1
         },
         {
+          "country": "US",
+          "count": 1
+        },
+        {
           "country": "HU",
           "count": 1
         },
@@ -334,44 +331,28 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
-    "research_depth": null,
+    "validity_index": null,
+    "controversy_index": null,
+    "research_depth": {
+      "score": 54.5,
+      "tier": "Moderate",
+      "corpus_scale_pts": 20.0,
+      "deep_extraction_pts": 0.0,
+      "full_text_pts": 14.0,
+      "disciplinary_breadth_pts": 11.7,
+      "citation_graph_pts": 8.8,
+      "context_audit_pts": 0.0,
+      "papers_scanned": 44,
+      "papers_deep_extracted": 0,
+      "full_text_count": 14,
+      "disciplines_covered": 6,
+      "disciplines_well_covered": 5,
+      "resolved_reference_edges": 508,
+      "has_global_timeline": false,
+      "is_audited": false
+    },
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T08:51:58.003238+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "maladaptive_daydreaming__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "obsessive_compulsive_disorder",
-      "target_id": "maladaptive_daydreaming",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Positively correlated with OCD across 40 studies (n=24,977)",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-AFAD5C6BB5"
-      ],
-      "updated_at": "2026-12-28T21:16:53.375050+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__maladaptive_daydreaming",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "maladaptive_daydreaming",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Positively associated with ASD alongside depression, anxiety, ADHD, OCD, dissociation, and trauma across 40 studies (N=24,977)",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-AFAD5C6BB5"
-      ],
-      "updated_at": "2026-12-28T21:23:29.674457+00:00"
-    }
-  ]
+  "verified_edges": []
 }

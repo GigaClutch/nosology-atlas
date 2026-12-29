@@ -5,7 +5,7 @@ name: "Schizotypal Personality Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "61ad9d2d634e0d0120bf4b308fdd31385dd8578114f49839b4d82acb9f350152"
+generated_from_sha256: "af6c8dfd37c69fb0092f3571b56ec1f11a51d4e51cf92c1e38e643454b169a8a"
 ---
 
 # Schizotypal Personality Disorder — Verified Bibliography & Source Catalog
@@ -257,8 +257,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (16) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 - **`P-4B7893276B`** Daalman K, Boks MP, Diederen KM et al. (2011). *The same or different? A phenomenological comparison of auditory verbal hallucinations in healthy and psychotic individuals*. The Journal of clinical psychiatry · 202 cites · `10.4088/jcp.09m05797yel` ([Source](https://doi.org/10.4088/jcp.09m05797yel))
 - **`P-DDE3FF39A3`** Stanghellini G, Ballerini M (2007). *Values in persons with schizophrenia*. Schizophrenia bulletin · 46 cites · `10.1093/schbul/sbl036` ([Source](https://doi.org/10.1093/schbul/sbl036))
 - **`P-8AB1A64DF5`** Torgersen S, Edvardsen J, Øien PA et al. (2002). *Schizotypal personality disorder inside and outside the schizophrenic spectrum*. Schizophrenia research · 44 cites · `10.1016/s0920-9964(01)00349-8` ([Source](https://doi.org/10.1016/s0920-9964(01)00349-8))
@@ -273,6 +271,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-5091376336`** Moussa-Tooks AB, Bailey AJ, Bolbecker AR et al. (2021). *Bifactor Structure of the Schizotypal Personality Questionnaire Across the Schizotypy Spectrum*. Journal of personality disorders · 6 cites · `10.1521/pedi_2020_34_466` ([Source](https://doi.org/10.1521/pedi_2020_34_466))
 - **`P-739375DFD1`** Rasmussen AR, Zandersen M, Nordgaard J et al. (2022). *Pseudoneurotic symptoms in the schizophrenia spectrum: An empirical study*. Schizophrenia research · 5 cites · `10.1016/j.schres.2022.11.011` ([Source](https://doi.org/10.1016/j.schres.2022.11.011))
 - **`P-C3793FA312`** Poletti M, Raballo A (2024). *Schizophrenia spectrum disorders in children and adolescents: Clinical, phenomenological, diagnostic, and prognostic features across subtypes*. Schizophrenia research · 4 cites · `10.1016/j.schres.2024.09.019` ([Source](https://doi.org/10.1016/j.schres.2024.09.019))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (20) {#epidemiology_public_health}
 

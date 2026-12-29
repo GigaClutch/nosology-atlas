@@ -5,7 +5,7 @@ name: "Adjustment Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "d6ead97ba71f4d888d51371dc728b1f1c7cea70715a993ab5a8fc7f24bd6eb02"
+generated_from_sha256: "8f5111eeaea35f7d9654c177023acbe09c412db73e58dbb766927166ffc0e5c5"
 ---
 
 # Adjustment Disorder — Verified Bibliography & Source Catalog
@@ -236,8 +236,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-7E327201C3`** Bachem R, Casey P (2018). *Adjustment disorder: A diagnosis whose time has come*. Journal of affective disorders · 92 cites · `10.1016/j.jad.2017.10.034` ([Source](https://doi.org/10.1016/j.jad.2017.10.034))
 - **`P-79E99D9C1F`** van der Klink JJ, van Dijk FJ (2003). *Dutch practice guidelines for managing adjustment disorders in occupational and primary health care*. Scandinavian journal of work, environment & health · 63 cites · `10.5271/sjweh.756` ([Source](https://doi.org/10.5271/sjweh.756))
 - **`P-37E4992825`** Gradus JL, Farkas DK, Svensson E et al. (2015). *Associations between stress disorders and cardiovascular disease events in the Danish population*. BMJ open · 60 cites · `10.1136/bmjopen-2015-009334` ([Source](https://doi.org/10.1136/bmjopen-2015-009334))
@@ -248,6 +246,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-4183B6ED0C`** Ben-Ezra M, Hamama-Raz Y, Goodwin R et al. (2021). *Association between mental health trajectories and somatic symptoms following a second lockdown in Israel: a longitudinal study*. BMJ open · 21 cites · `10.1136/bmjopen-2021-050480` ([Source](https://doi.org/10.1136/bmjopen-2021-050480))
 - **`P-5F9170F64E`** Mahat-Shamir M, Pitcho-Prelorentzos S, Kagan M et al. (2023). *Adjustment Disorder in the Face of COVID-19 Outbreak: The Impact of Death Anxiety, Media Exposure, Fear of Contagion and Hypochondriasis Symptoms*. Omega · 19 cites · `10.1177/00302228211034372` ([Source](https://doi.org/10.1177/00302228211034372))
 - **`P-BFAC08DE48`** Zapata-Ospina JP, Jiménez-Benítez M, Fierro M (2023). *"I was very sad, but not depressed": phenomenological differences between adjustment disorder and a major depressive episode*. Frontiers in psychiatry · 5 cites · `10.3389/fpsyt.2023.1291659` ([Source](https://doi.org/10.3389/fpsyt.2023.1291659))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (46) {#epidemiology_public_health}
 

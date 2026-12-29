@@ -11,8 +11,8 @@
       "full_text_count": 29,
       "abstract_only_count": 249,
       "full_text_pct": 9.9,
-      "total_citations": 84533,
-      "median_citations": 84.5,
+      "total_citations": 84033,
+      "median_citations": 83.0,
       "median_sample_size": 403,
       "empirical_with_sample_n": 18,
       "year_min": 1982,
@@ -375,13 +375,13 @@
       "rct": 15
     },
     "weird_analysis": {
-      "weird_pct": 84.2,
-      "non_weird_pct": 15.8,
-      "unknown_geo_count": 14,
-      "known_geo_count": 278,
+      "weird_pct": 84.1,
+      "non_weird_pct": 15.9,
+      "unknown_geo_count": 16,
+      "known_geo_count": 276,
       "by_region": {
         "Western & Northern Europe": 116,
-        "North America": 98,
+        "North America": 96,
         "East & Southeast Asia": 20,
         "Southern & Eastern Europe": 15,
         "Middle East & North Africa": 7,
@@ -394,7 +394,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 83
+          "count": 81
         },
         {
           "country": "DE",
@@ -460,18 +460,96 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 6,
+        "supporting_paper_ids": [
+          "P-9F97D3DFA6",
+          "P-2198BEBB4E",
+          "P-80431EE330",
+          "P-7FCECC7CD6",
+          "P-D798CD89B7",
+          "P-055C152B39"
+        ],
+        "description": "Chronic stress and burnout predict increased depression (4% to 77% moderate to severe prevalence)."
+      },
+      {
+        "target_id": "illness_anxiety_disorder",
+        "target_name": "Illness Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-91F92FCA8C"
+        ],
+        "description": "Patients with pathological health anxiety are assigned to SSD or IAD depending on somatic symptom intensity."
+      },
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C7A34C7D45"
+        ],
+        "description": "Present in the reported 31-year-old emergency department SSD case."
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 12.0,
+        "likelihood_score": 0.42,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-00C77E2ADC"
+        ],
+        "description": "Most common psychiatric diagnosis (12%) among HIV+ youths in the cohort."
+      },
+      {
+        "target_id": "dissociative_identity_disorder",
+        "target_name": "Dissociative Identity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-520D60CC8E"
+        ],
+        "description": "Grouped with somatization disorder and complex conversion disorders as highly dissociative hysteria-descendant diagnoses."
+      },
+      {
+        "target_id": "functional_neurological_disorder",
+        "target_name": "Functional Neurological Symptom Disorder (Conversion)",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-520D60CC8E"
+        ],
+        "description": "Complex conversion disorders share elevated hypnotizability and dissociative features with somatization disorder."
+      }
+    ],
     "computed_at": "2026-12-29T14:02:38.379700+00:00"
   },
   "verified_edges": [
     {
       "id": "major_depressive_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.85,
-      "odds_ratio": 4.1,
-      "co_occurrence_pct": 40.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Chronic stress and burnout predict increased depression (4% to 77% moderate to severe prevalence).",
       "evidence_source": "literature_verified",
@@ -480,44 +558,10 @@
         "P-2198BEBB4E",
         "P-80431EE330",
         "P-7FCECC7CD6",
-        "P-AABD0D4DC0",
         "P-D798CD89B7",
         "P-055C152B39"
       ],
-      "updated_at": "2026-12-29T09:01:26.412063+00:00"
-    },
-    {
-      "id": "social_anxiety_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "social_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Patients with SSD show elevated general anxiety (SMD = 1.55) and health anxiety (SMD = 1.31).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-7FCECC7CD6",
-        "P-D798CD89B7"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412234+00:00"
-    },
-    {
-      "id": "functional_neurological_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "functional_neurological_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.0,
-      "co_occurrence_pct": 32.0,
-      "directionality": "bidirectional",
-      "description": "Complex conversion disorders share elevated hypnotizability and dissociative features with somatization disorder.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-520D60CC8E"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412394+00:00"
+      "updated_at": "2026-12-29T16:55:59.065217+00:00"
     },
     {
       "id": "illness_anxiety_disorder__comorbid_with__somatic_symptom_disorder",
@@ -533,7 +577,7 @@
       "supporting_paper_ids": [
         "P-91F92FCA8C"
       ],
-      "updated_at": "2026-12-29T09:01:26.412199+00:00"
+      "updated_at": "2026-12-29T16:55:59.065256+00:00"
     },
     {
       "id": "borderline_personality_disorder__comorbid_with__somatic_symptom_disorder",
@@ -549,23 +593,7 @@
       "supporting_paper_ids": [
         "P-C7A34C7D45"
       ],
-      "updated_at": "2026-12-29T09:01:26.412257+00:00"
-    },
-    {
-      "id": "dissociative_identity_disorder__comorbid_with__somatic_symptom_disorder",
-      "source_id": "somatic_symptom_disorder",
-      "target_id": "dissociative_identity_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Grouped with somatization disorder and complex conversion disorders as highly dissociative hysteria-descendant diagnoses.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-520D60CC8E"
-      ],
-      "updated_at": "2026-12-29T09:01:26.412344+00:00"
+      "updated_at": "2026-12-29T16:55:59.065275+00:00"
     },
     {
       "id": "adhd__comorbid_with__somatic_symptom_disorder",
@@ -581,7 +609,39 @@
       "supporting_paper_ids": [
         "P-00C77E2ADC"
       ],
-      "updated_at": "2026-12-29T09:01:26.412317+00:00"
+      "updated_at": "2026-12-29T16:55:59.065297+00:00"
+    },
+    {
+      "id": "dissociative_identity_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "dissociative_identity_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Grouped with somatization disorder and complex conversion disorders as highly dissociative hysteria-descendant diagnoses.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-520D60CC8E"
+      ],
+      "updated_at": "2026-12-29T16:55:59.065313+00:00"
+    },
+    {
+      "id": "functional_neurological_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "functional_neurological_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Complex conversion disorders share elevated hypnotizability and dissociative features with somatization disorder.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-520D60CC8E"
+      ],
+      "updated_at": "2026-12-29T16:55:59.065328+00:00"
     }
   ]
 }

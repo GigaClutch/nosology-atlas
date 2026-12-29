@@ -2,23 +2,19 @@
   "schema_version": 2,
   "diagnosis_id": "vascular_neurocognitive_disorder",
   "run_id": "wave0_vascular_neu",
-  "updated_at": "2026-12-29T16:01:56.779638+00:00",
-  "manifest_sha256": "7e35eedb6a1076a161cafb5cdaa2c1486ac465275023bae79d98bb89ef322b0e",
+  "updated_at": "2026-12-29T16:56:05.177597+00:00",
+  "manifest_sha256": "c1f5b366e898f18df66e9d201d0a84eb1a093e20e3644f6dc9329c93eb9af760",
   "research_level": "preliminary",
   "paper_count": 44,
   "extracted_count": 0,
   "full_text_count": 13,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 53.4,
-  "weird_pct": 86.1,
-  "research_depth_score": null,
-  "research_depth_tier": "",
+  "weird_pct": 85.3,
+  "research_depth_score": 57.6,
+  "research_depth_tier": "Moderate",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "98e6003b896393e3b88dff76de7c894cd5768843a6412726d315abf9a41ebc45",
+      "sha256": "466fcf20aecc782cd582e7b29bb1c68c584302ef90ab20acd3911e08ed47c0b8",
       "word_count": 2173,
-      "generated_at": "2026-12-29T16:01:56.778133+00:00",
+      "generated_at": "2026-12-29T16:56:05.172387+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "98e6003b896393e3b88dff76de7c894cd5768843a6412726d315abf9a41ebc45",
+      "source_bib_sha256": "466fcf20aecc782cd582e7b29bb1c68c584302ef90ab20acd3911e08ed47c0b8",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "1087e588bf27555b1c3980f0809a93422451d41aac0b5e1ecb32ab37d21bc258",
-      "word_count": 203,
+      "sha256": "606432ba80c949616cc5d0363484afa9d870bad3fd16d7be69e2b3843435bf51",
+      "word_count": 191,
       "generated_at": "2026-12-28T21:28:39.192380+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "98e6003b896393e3b88dff76de7c894cd5768843a6412726d315abf9a41ebc45",
+      "source_bib_sha256": "466fcf20aecc782cd582e7b29bb1c68c584302ef90ab20acd3911e08ed47c0b8",
       "source_bib_paper_count": 44,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

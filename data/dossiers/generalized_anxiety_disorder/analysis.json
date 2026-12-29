@@ -11,7 +11,7 @@
       "full_text_count": 30,
       "abstract_only_count": 251,
       "full_text_pct": 10.0,
-      "total_citations": 365278,
+      "total_citations": 364778,
       "median_citations": 464.0,
       "median_sample_size": 995,
       "empirical_with_sample_n": 21,
@@ -379,12 +379,12 @@
       "qualitative": 14
     },
     "weird_analysis": {
-      "weird_pct": 79.2,
-      "non_weird_pct": 20.8,
-      "unknown_geo_count": 11,
-      "known_geo_count": 288,
+      "weird_pct": 79.0,
+      "non_weird_pct": 21.0,
+      "unknown_geo_count": 13,
+      "known_geo_count": 286,
       "by_region": {
-        "North America": 131,
+        "North America": 129,
         "Western & Northern Europe": 73,
         "East & Southeast Asia": 36,
         "Oceania": 15,
@@ -398,7 +398,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 122
+          "count": 120
         },
         {
           "country": "GB",
@@ -463,108 +463,180 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 71.7,
+        "likelihood_score": 0.78,
+        "supporting_paper_count": 13,
+        "supporting_paper_ids": [
+          "P-37D8EBFF5A",
+          "P-03A5355126",
+          "P-FC17883B18",
+          "P-DADEA872C2",
+          "P-5386E6FF5E",
+          "P-F2CFE0F3A3",
+          "P-FC8BFE706C",
+          "P-1201D70CB8"
+        ],
+        "description": "Anxiety symptoms co-occurred broadly with depression, insomnia, and psychological distress among front-line clinicians."
+      },
+      {
+        "target_id": "insomnia_disorder",
+        "target_name": "Insomnia Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-37D8EBFF5A",
+          "P-52EBF903AB"
+        ],
+        "description": "Anxiety symptoms co-occurred broadly with depression, insomnia, and psychological distress among front-line clinicians."
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-DADEA872C2",
+          "P-3E073D6EFA",
+          "P-D6587A7961"
+        ],
+        "description": "Post-illness SARS/MERS meta-analysis found 14.8% anxiety disorders alongside 32.2% PTSD and 14.9% depression."
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-FC8BFE706C",
+          "P-D6587A7961"
+        ],
+        "description": "Early life stress and prolonged HPA-axis activation confer shared vulnerability across GAD, depression, panic, and phobias."
+      },
+      {
+        "target_id": "trichotillomania",
+        "target_name": "Trichotillomania (Hair-Pulling Disorder)",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-0F658BD642"
+        ],
+        "description": "GAD listed among core comorbidities in 858 individuals with trichotillomania."
+      },
+      {
+        "target_id": "excoriation_disorder",
+        "target_name": "Excoriation (Skin-Picking) Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-0F658BD642"
+        ],
+        "description": "GAD listed among core comorbidities in 858 individuals with trichotillomania."
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-D6587A7961"
+        ],
+        "description": "Functional impairment rose significantly (P < 0.001) as the number of co-occurring anxiety disorders increased."
+      }
+    ],
     "computed_at": "2026-12-29T14:04:39.124568+00:00"
   },
   "verified_edges": [
     {
       "id": "generalized_anxiety_disorder__comorbid_with__major_depressive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "generalized_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.83,
-      "odds_ratio": 5.7,
-      "co_occurrence_pct": 58.0,
-      "directionality": "bidirectional",
-      "description": "Highest comorbid psychiatric disorder association with MDD",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-84C0C0F75C",
-        "P-2C0EDE89AE"
-      ],
-      "updated_at": "2026-12-27T23:43:03.090736+00:00"
-    },
-    {
-      "id": "generalized_anxiety_disorder__comorbid_with__social_anxiety_disorder",
       "source_id": "generalized_anxiety_disorder",
-      "target_id": "social_anxiety_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 5.2,
-      "co_occurrence_pct": 36.0,
-      "directionality": "bidirectional",
-      "description": "Commonly co-occur with social phobia as the 'pediatric anxiety triad'.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-E4AF46DE8B",
-        "P-25A00C825E"
-      ],
-      "updated_at": "2026-12-28T21:15:44.086225+00:00"
-    },
-    {
-      "id": "complex_ptsd__comorbid_with__generalized_anxiety_disorder",
-      "source_id": "complex_ptsd",
-      "target_id": "generalized_anxiety_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
+      "likelihood_score": 0.78,
       "odds_ratio": null,
-      "co_occurrence_pct": null,
+      "co_occurrence_pct": 71.7,
       "directionality": "bidirectional",
-      "description": "PTSD structure more strongly related to GAD; DSO dimension of CPTSD more associated with depression",
+      "description": "Anxiety symptoms co-occurred broadly with depression, insomnia, and psychological distress among front-line clinicians.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-CB2F7B9678",
-        "P-716095059E"
+        "P-37D8EBFF5A",
+        "P-03A5355126",
+        "P-FC17883B18",
+        "P-DADEA872C2",
+        "P-5386E6FF5E",
+        "P-F2CFE0F3A3",
+        "P-FC8BFE706C",
+        "P-1201D70CB8"
       ],
-      "updated_at": "2026-12-28T14:57:48.117551+00:00"
-    },
-    {
-      "id": "generalized_anxiety_disorder__comorbid_with__panic_disorder",
-      "source_id": "generalized_anxiety_disorder",
-      "target_id": "panic_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.5,
-      "co_occurrence_pct": 34.0,
-      "directionality": "bidirectional",
-      "description": "Early life stress and prolonged HPA-axis activation confer shared vulnerability across GAD, depression, panic, and phobias.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FC8BFE706C"
-      ],
-      "updated_at": "2026-12-28T21:24:16.600151+00:00"
-    },
-    {
-      "id": "generalized_anxiety_disorder__comorbid_with__specific_phobia",
-      "source_id": "generalized_anxiety_disorder",
-      "target_id": "specific_phobia",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 3.1,
-      "co_occurrence_pct": 28.0,
-      "directionality": "bidirectional",
-      "description": "Share broad internalizing genetic risk with phobia while loading on a distinct anxious-misery genetic subfactor",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-7DC13DCEBE"
-      ],
-      "updated_at": "2026-12-28T21:14:23.178281+00:00"
+      "updated_at": "2026-12-29T16:56:00.137476+00:00"
     },
     {
       "id": "generalized_anxiety_disorder__comorbid_with__insomnia_disorder",
       "source_id": "generalized_anxiety_disorder",
       "target_id": "insomnia_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.0,
-      "co_occurrence_pct": 60.0,
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Clinical validation cohort (n=125) spanned GAD (n=37), major depression (n=35), schizophrenia (n=28), and primary insomnia (n=25); PSQI correlated strongly with GHQ-12 psychiatric morbidity (r=0.54).",
+      "description": "Anxiety symptoms co-occurred broadly with depression, insomnia, and psychological distress among front-line clinicians.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
+        "P-37D8EBFF5A",
         "P-52EBF903AB"
       ],
-      "updated_at": "2026-12-28T21:15:33.521503+00:00"
+      "updated_at": "2026-12-29T16:56:00.137515+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "generalized_anxiety_disorder",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Post-illness SARS/MERS meta-analysis found 14.8% anxiety disorders alongside 32.2% PTSD and 14.9% depression.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-DADEA872C2",
+        "P-3E073D6EFA",
+        "P-D6587A7961"
+      ],
+      "updated_at": "2026-12-29T16:56:00.137533+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__panic_disorder",
+      "source_id": "generalized_anxiety_disorder",
+      "target_id": "panic_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Early life stress and prolonged HPA-axis activation confer shared vulnerability across GAD, depression, panic, and phobias.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-FC8BFE706C",
+        "P-D6587A7961"
+      ],
+      "updated_at": "2026-12-29T16:56:00.137548+00:00"
     },
     {
       "id": "generalized_anxiety_disorder__comorbid_with__trichotillomania",
@@ -580,23 +652,39 @@
       "supporting_paper_ids": [
         "P-0F658BD642"
       ],
-      "updated_at": "2026-12-28T21:24:16.600169+00:00"
+      "updated_at": "2026-12-29T16:56:00.137562+00:00"
     },
     {
-      "id": "generalized_anxiety_disorder__comorbid_with__persistent_depressive_disorder",
-      "source_id": "persistent_depressive_disorder",
-      "target_id": "generalized_anxiety_disorder",
+      "id": "excoriation_disorder__comorbid_with__generalized_anxiety_disorder",
+      "source_id": "generalized_anxiety_disorder",
+      "target_id": "excoriation_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.56,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Co-spiked with chronic depression and suicide across Europe following the 2008 economic crisis.",
+      "description": "GAD listed among core comorbidities in 858 individuals with trichotillomania.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-9FC610200A"
+        "P-0F658BD642"
       ],
-      "updated_at": "2026-12-29T09:08:59.275314+00:00"
+      "updated_at": "2026-12-29T16:56:00.137577+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "generalized_anxiety_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Functional impairment rose significantly (P < 0.001) as the number of co-occurring anxiety disorders increased.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-D6587A7961"
+      ],
+      "updated_at": "2026-12-29T16:56:00.137591+00:00"
     }
   ]
 }

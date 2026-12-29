@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 57.6
 research_depth_score: 98.7
 research_depth_tier: "Comprehensive"
-weird_pct: 84.4
-generated_from_sha256: "61a09534a7a9d2ae9accd52ba5d5d10fb25d11b96bf26fff43e14894643f679b"
+weird_pct: 84.3
+generated_from_sha256: "799a494f0d263a1988c174f40e8d7ba1cfedf78d12d76feae7f19d59ceb79b77"
 computed_at: "2026-12-29T14:03:01.442796+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:03:01.442796+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 57.6 / 100 (1463 resolved links) |
 | BPS Framing Divergence | 59.5 / 100 |
-| WEIRD Institutional Share | 84.4% WEIRD / 15.6% Non-WEIRD |
+| WEIRD Institutional Share | 84.3% WEIRD / 15.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -73,17 +73,16 @@ computed_at: "2026-12-29T14:03:01.442796+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 92.5% | `literature_verified` |
-| Gaming Disorder (Internet Gaming Disorder) | `COMORBID_WITH` | 85% | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 80% | `literature_verified` |
-| Specific Phobia | `COMORBID_WITH` | 72% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 4.5 | `literature_verified` |
-| Bipolar II Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Avoidant Personality Disorder | `COMORBID_WITH` | 41.5% | `literature_verified` |
 | Selective Mutism | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 55.0% | `literature_verified` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Separation Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 6.5% | `literature_verified` |
+| Avoidant Personality Disorder | `COMORBID_WITH` | 41.5% | `literature_verified` |
+| Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Avoidant Personality Disorder | `SPECTRUM_OF` | OR 18.0 | `baseline_nosology` |
+| Selective Mutism | `SPECTRUM_OF` | OR 16.0 | `baseline_nosology` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Body Dysmorphic Disorder | `COMORBID_WITH` | OR 4.4 | `baseline_nosology` |
+| Alcohol Use Disorder | `COMORBID_WITH` | OR 2.8 | `baseline_nosology` |

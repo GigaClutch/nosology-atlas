@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "obsessive_compulsive_personality_disorder"
 name: "Obsessive-Compulsive Personality Disorder"
 run_id: "survey_obsessive_co"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 81.7
 research_depth_score: 73.7
 research_depth_tier: "Substantial"
-weird_pct: 81.4
-generated_from_sha256: "dac6a5f8404e32f658dd29eeba459bc5420e3dd9fd03239d107d91d3a56f02d6"
+weird_pct: 81.2
+generated_from_sha256: "fa70db3350cb412852f5d4c87edd55631268bd89ecfea3267b4e0eb0cb30b2fc"
 computed_at: "2026-12-29T14:24:45.324206+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:24:45.324206+00:00"
 | Open-Access Full Text | 20 (8.2%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 73.7 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 81.7 / 100 (1025 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 81.4% WEIRD / 18.6% Non-WEIRD |
+| WEIRD Institutional Share | 81.2% WEIRD / 18.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -67,5 +67,3 @@ computed_at: "2026-12-29T14:24:45.324206+00:00"
 |---|---|---|---|
 | Anorexia Nervosa | `COMORBID_WITH` | OR 5.5 | `baseline_nosology` |
 | Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 55.5
 research_depth_score: 97.8
 research_depth_tier: "Comprehensive"
-weird_pct: 93.5
-generated_from_sha256: "9c0b80fd4a4dde28dd8016f83cfd76e6fcebe769d76e93395c8b167776965dde"
+weird_pct: 93.4
+generated_from_sha256: "8e21ec9e096e2368f0602c827f069b3f61f56e0c94aa6194c846b4679ff4bf84"
 computed_at: "2026-12-29T14:00:34.353686+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:00:34.353686+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 55.5 / 100 (1370 resolved links) |
 | BPS Framing Divergence | 48.6 / 100 |
-| WEIRD Institutional Share | 93.5% WEIRD / 6.5% Non-WEIRD |
+| WEIRD Institutional Share | 93.4% WEIRD / 6.6% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -74,9 +74,14 @@ computed_at: "2026-12-29T14:00:34.353686+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Separation Anxiety Disorder | `COMORBID_WITH` | 70.0% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 2.1 | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | OR 1.3 | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 3.1 | `literature_verified` |
+| Social Anxiety Disorder | `COMORBID_WITH` | 80% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | OR 2.1 | `literature_verified` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Separation Anxiety Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | 70.0% | `literature_verified` |
+| Agoraphobia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Panic Disorder | `COMORBID_WITH` | OR 3.4 | `baseline_nosology` |
+| Agoraphobia | `SYMPTOM_OVERLAP` | OR 4.2 | `baseline_nosology` |

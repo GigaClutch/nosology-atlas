@@ -5,7 +5,7 @@ name: "Antisocial Personality Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "324efb6e47e2862687d706385b38068f061f7766324c2100ab416e892ec4e60f"
+generated_from_sha256: "527a52c02b9ee461c67f8b9b88df4796faae2befff5e2476ed03dda1a069c7e3"
 ---
 
 # Antisocial Personality Disorder — Verified Bibliography & Source Catalog
@@ -252,8 +252,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (16) {#philosophy_of_psychiatry}
 
-- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
 - **`P-4C9BBF02C0`** Neugebauer R, Hoek HW, Susser E (1999). *Prenatal exposure to wartime famine and development of antisocial personality disorder in early adulthood*. JAMA · 174 cites · `10.1001/jama.282.5.455` ([Source](https://doi.org/10.1001/jama.282.5.455))
 - **`P-E0F2B66827`** Volavka J, Citrome L (2011). *Pathways to aggression in schizophrenia affect results of treatment*. Schizophrenia bulletin · 110 cites · `10.1093/schbul/sbr041` ([Source](https://doi.org/10.1093/schbul/sbr041))
 - **`P-C64937C876`** Ahn WY, Vassileva J (2016). *Machine-learning identifies substance-specific behavioral markers for opiate and stimulant dependence*. Drug and alcohol dependence · 84 cites · `10.1016/j.drugalcdep.2016.02.008` ([Source](https://doi.org/10.1016/j.drugalcdep.2016.02.008))
@@ -268,6 +266,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-4AF801F780`** Carbone EA, de Filippis R, Caroleo M et al. (2021). *Antisocial Personality Disorder in Bipolar Disorder: A Systematic Review*. Medicina (Kaunas, Lithuania) · 7 cites · `10.3390/medicina57020183` ([Source](https://doi.org/10.3390/medicina57020183))
 - **`P-BEEE8F1BF7`** Yaqoob N, Ahsan S (2023). *Impact of mood disorders and personality disorders on suicide intent among self-harm patients*. Pakistan journal of medical sciences · 6 cites · `10.12669/pjms.39.2.6140` ([Source](https://doi.org/10.12669/pjms.39.2.6140))
 - **`P-73C2BE25A1`** Tuck N, Glenn LM (2021). *Cultivating conscience: Moral neurohabilitation of adolescents and young adults with conduct and/or antisocial personality disorders*. Bioethics · 5 cites · `10.1111/bioe.12849` ([Source](https://doi.org/10.1111/bioe.12849))
+- **`P-04E3DFFC6A`** Talbert, Matthew (2019). *Moral Responsibility (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/moral-responsibility/))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
 
 ## Epidemiology & Public Health (27) {#epidemiology_public_health}
 

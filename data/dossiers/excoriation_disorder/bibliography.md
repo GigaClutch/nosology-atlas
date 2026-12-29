@@ -5,7 +5,7 @@ name: "Excoriation (Skin-Picking) Disorder"
 paper_count: 178
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "a1152e4921409256ee5f7644d360d556697b59c9017932b5b10d2fdd461c534e"
+generated_from_sha256: "a6e7a135f8fdb57f5b26e6ef9fc552814d90d2f29a58ab0a935c31c401969714"
 ---
 
 # Excoriation (Skin-Picking) Disorder — Verified Bibliography & Source Catalog
@@ -174,8 +174,6 @@ Total verified works: **178** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
 - **`P-D31DF082C9`** Stein DJ, Grant JE, Franklin ME et al. (2010). *Trichotillomania (hair pulling disorder), skin picking disorder, and stereotypic movement disorder: toward DSM-V*. Depression and anxiety · 109 cites · `10.1002/da.20700` ([Source](https://doi.org/10.1002/da.20700))
 - **`P-2EB2BB0665`** Bradley B (2021). *From biosociality to biosolidarity: the looping effects of finding and forming social networks for body-focused repetitive behaviours*. Anthropology & medicine · 26 cites · `10.1080/13648470.2020.1864807` ([Source](https://doi.org/10.1080/13648470.2020.1864807))
 - **`P-C17C7B614A`** Gallinat C, Stürmlinger LL, Schaber S et al. (2021). *Pathological Skin Picking: Phenomenology and Associations With Emotions, Self-Esteem, Body Image, and Subjective Physical Well-Being*. Frontiers in psychiatry · 15 cites · `10.3389/fpsyt.2021.732717` ([Source](https://doi.org/10.3389/fpsyt.2021.732717))
@@ -183,6 +181,8 @@ Total verified works: **178** · Extracted: **0** · Open-access full texts: **1
 - **`P-2B14FA5286`** Mathew AS, Rech MA, Lee HJ (2021). *Evaluating the role of Approach-Avoidance Training on action-tendencies in individuals with skin-picking disorder: A preliminary randomized experiment*. Journal of behavioral addictions · 4 cites · `10.1556/2006.2021.00031` ([Source](https://doi.org/10.1556/2006.2021.00031))
 - **`P-2C3D7E810E`** Schmidt J, Gallinat C, Martin A (2023). *Appearance-related concerns in individuals with pathological skin picking-a comparison with individuals with dermatological conditions and skin-healthy controls*. Frontiers in medicine · 3 cites · `10.3389/fmed.2023.1075743` ([Source](https://doi.org/10.3389/fmed.2023.1075743))
 - **`P-D3135A4999`** Snorrason I, Kuckertz JM, Swisher VS et al. (2023). *Hair pulling disorder and skin picking disorder have relatively limited associations with negative emotionality: A meta-analytic comparison across obsessive-compulsive and related disorders*. Journal of anxiety disorders · 3 cites · `10.1016/j.janxdis.2023.102743` ([Source](https://doi.org/10.1016/j.janxdis.2023.102743))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/agency/))
 
 ## Epidemiology & Public Health (19) {#epidemiology_public_health}
 

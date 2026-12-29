@@ -2,21 +2,17 @@
   "schema_version": 2,
   "diagnosis_id": "premenstrual_dysphoric_disorder",
   "run_id": "survey_premenstrual",
-  "updated_at": "2026-12-29T16:01:50.374446+00:00",
-  "manifest_sha256": "67241bf623362b8cf02b68814cf7f5ed9f659ef4a8e094fde0c3d848804b9309",
+  "updated_at": "2026-12-29T16:56:01.291750+00:00",
+  "manifest_sha256": "904f88513261ef3c40b3df76ca65995c185512eecff9540ee9fecfe1a92a0a58",
   "research_level": "preliminary",
   "paper_count": 259,
   "extracted_count": 0,
   "full_text_count": 19,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 85.8,
-  "weird_pct": 87.0,
+  "weird_pct": 86.9,
   "research_depth_score": 74.1,
   "research_depth_tier": "Substantial",
   "audit_score": null,
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "2d4f401c12befc2f5a627b0950ca35cf9957dd1d6751f14dc2487e0fd0bf1879",
+      "sha256": "6596713f5e57c2f30fda9eef55c39793b5bc98ab58e3f945b94b2ef906b24218",
       "word_count": 11533,
-      "generated_at": "2026-12-29T16:01:50.371996+00:00",
+      "generated_at": "2026-12-29T16:56:01.285607+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "2d4f401c12befc2f5a627b0950ca35cf9957dd1d6751f14dc2487e0fd0bf1879",
+      "source_bib_sha256": "6596713f5e57c2f30fda9eef55c39793b5bc98ab58e3f945b94b2ef906b24218",
       "source_bib_paper_count": 259,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "8de4e370b1dc2c6a8fd87e20f2cbd59f4c497785ab05ace28233d872962d6aa5",
-      "word_count": 204,
+      "sha256": "472498a52f17301bfcd3ee4a65119a998f82c18307986613edce2f6551aabd5b",
+      "word_count": 192,
       "generated_at": "2026-12-29T14:25:43.689586+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "2d4f401c12befc2f5a627b0950ca35cf9957dd1d6751f14dc2487e0fd0bf1879",
+      "source_bib_sha256": "6596713f5e57c2f30fda9eef55c39793b5bc98ab58e3f945b94b2ef906b24218",
       "source_bib_paper_count": 259,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

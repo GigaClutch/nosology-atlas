@@ -5,7 +5,7 @@ name: "Frontotemporal Neurocognitive Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "36ddeba022dd9eb9d6f73c61a09467f4a60bf09f104b28f05c371e89c30b8c00"
+generated_from_sha256: "81853b56af6b2194484b37ac03da88489291649ab4fc2f53592b0ef078f34213"
 ---
 
 # Frontotemporal Neurocognitive Disorder — Verified Bibliography & Source Catalog
@@ -57,13 +57,13 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **13
 
 ## Philosophy of Psychiatry (7) {#philosophy_of_psychiatry}
 
-- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/memory/))
-- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 - **`P-F1E8B66D1E`** Satoshi Minoshima, Donna Cross, Tanyaluck Thientunyakit et al. (2022). *18F-FDG PET Imaging in Neurodegenerative Dementing Disorders: Insights into Subtype Classification, Emerging Disease Categories, and Mixed Dementia with Copathologies*. Journal of nuclear medicine : official publication, Society of Nuclear Medicine · 144 cites · `10.2967/jnumed.121.263194` ([Source](https://doi.org/10.2967/jnumed.121.263194))
 - **`P-932007B6D5`** F Aichner (1984). *[Phenomenology of the Klüver-Bucy syndrome in man]*. Fortschritte der Neurologie-Psychiatrie · 16 cites · `10.1055/s-2007-1002207` ([Source](https://doi.org/10.1055/s-2007-1002207))
 - **`P-1B2DF16886`** Rebekah M Ahmed, Ramon Landin-Romero, Cheng T Liang et al. (2019). *Neural networks associated with body composition in frontotemporal dementia*. Annals of clinical and translational neurology · 15 cites · `10.1002/acn3.50869` ([Source](https://doi.org/10.1002/acn3.50869))
 - **`P-AE389CB824`** Yasuhiro Watanabe, Emma Beeldman, Joost Raaphorst et al. (2016). *Japanese version of the ALS-FTD-Questionnaire (ALS-FTD-Q-J)*. Journal of the neurological sciences · 10 cites · `10.1016/j.jns.2016.05.036` ([Source](https://doi.org/10.1016/j.jns.2016.05.036))
 - **`P-A18FD511C5`** Eduardo de Pablo-Fernández, Belén González-Herrero, Debora Cerdán Santacruz et al. (2021). *A Clinicopathologic Study of Movement Disorders in Frontotemporal Lobar Degeneration*. Movement disorders : official journal of the Movement Disorder Society · 6 cites · `10.1002/mds.28356` ([Source](https://doi.org/10.1002/mds.28356))
+- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/memory/))
+- **`P-57DB791E94`** Bickle, John (1999). *The Philosophy of Neuroscience (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/neuroscience/))
 
 ## Lived Experience & Critical Psychiatry (1) {#lived_experience_critical}
 

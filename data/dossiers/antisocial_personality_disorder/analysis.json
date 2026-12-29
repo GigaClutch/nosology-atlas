@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 260,
       "full_text_pct": 7.1,
-      "total_citations": 46757,
-      "median_citations": 97.0,
+      "total_citations": 46257,
+      "median_citations": 87.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1985,
@@ -301,11 +301,7 @@
       "resolved_reference_edges": 374,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -321,12 +317,12 @@
       "genetics_gwas": 1
     },
     "weird_analysis": {
-      "weird_pct": 92.8,
-      "non_weird_pct": 7.2,
-      "unknown_geo_count": 31,
-      "known_geo_count": 249,
+      "weird_pct": 92.7,
+      "non_weird_pct": 7.3,
+      "unknown_geo_count": 33,
+      "known_geo_count": 247,
       "by_region": {
-        "North America": 145,
+        "North America": 143,
         "Western & Northern Europe": 71,
         "Southern & Eastern Europe": 8,
         "Oceania": 6,
@@ -339,7 +335,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 124
+          "count": 122
         },
         {
           "country": "GB",
@@ -380,8 +376,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 73.0,
       "tier": "Substantial",
@@ -403,38 +399,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:29:43.352023+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "adhd__comorbid_with__antisocial_personality_disorder",
-      "source_id": "adhd",
-      "target_id": "antisocial_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Genetic overlap reported from family and twin studies",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FE08FA71BF"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961255+00:00"
-    },
-    {
-      "id": "antisocial_personality_disorder__comorbid_with__persistent_depressive_disorder",
-      "source_id": "persistent_depressive_disorder",
-      "target_id": "antisocial_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Baseline dysthymia significantly predicted 3-year emergence of modified APD in juvenile detainees.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-62A2BE8D3C"
-      ],
-      "updated_at": "2026-12-29T09:08:59.275226+00:00"
-    }
-  ]
+  "verified_edges": []
 }

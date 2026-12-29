@@ -9,7 +9,7 @@ cross_discipline_index: 80.9
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 91.1
-generated_from_sha256: "a1af078434d789570635caa88bfb3889d4bf916167468b77176ae0fac07a8835"
+generated_from_sha256: "4a59b4481fa0108bc32ea9be3d17ab405db250e80fc5bb74e57b3fe48e367348"
 computed_at: "2026-12-29T14:15:23.257775+00:00"
 ---
 
@@ -73,8 +73,20 @@ computed_at: "2026-12-29T14:15:23.257775+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | 72.6% | `literature_verified` |
 | Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bipolar II Disorder | `SPECTRUM_OF` | 90% | `baseline_nosology` |
+| Alcohol Use Disorder | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
+| Circadian Rhythm Sleep-Wake Disorders | `COMORBID_WITH` | OR 5.4 | `baseline_nosology` |
+| Cyclothymic Disorder | `SPECTRUM_OF` | 80% | `baseline_nosology` |
+| Schizophrenia | `SPECTRUM_OF` | OR 5.8 | `baseline_nosology` |
+| Disruptive Mood Dysregulation Disorder | `DIFFERENTIAL_BOUNDARY` | 79% | `baseline_nosology` |
+| Stimulant Use Disorder | `COMORBID_WITH` | OR 4.6 | `baseline_nosology` |
+| Catatonia | `COMORBID_WITH` | OR 7.2 | `baseline_nosology` |
+| Peripartum / Postpartum Depression | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |
+| Frontotemporal Neurocognitive Disorder | `DIFFERENTIAL_BOUNDARY` | 62% | `baseline_nosology` |

@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "attenuated_psychosis_syndrome"
 name: "Attenuated Psychosis Syndrome"
 run_id: "wave0_attenuated_p"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 64.9
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 97.6
-generated_from_sha256: "5dc9985a89d1770c757c9c5a6722b9d2e741b5c6cc46ba4aca83e951cadc158f"
+research_depth_score: 53.0
+research_depth_tier: "Moderate"
+weird_pct: 97.5
+generated_from_sha256: "54c3a88a014756266efd169342c806e3737d3b0316706e933657f6b015bf9a43"
 computed_at: "2026-12-29T08:53:34.733264+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:53:34.733264+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 53.0 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 64.9 / 100 (410 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 97.6% WEIRD / 2.4% Non-WEIRD |
+| WEIRD Institutional Share | 97.5% WEIRD / 2.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

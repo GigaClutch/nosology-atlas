@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 63.9
 research_depth_score: 99.2
 research_depth_tier: "Comprehensive"
-weird_pct: 86.1
-generated_from_sha256: "8d7e9e0b3687e75fcd5e13e1898b839dfdbc543623e1e47054f53805d33655c9"
+weird_pct: 86.0
+generated_from_sha256: "65110d509eaab72f019bf74b8d7009674c2dcd91d0de01a8d3ec477bec8f5c6e"
 computed_at: "2026-12-29T14:05:16.715289+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:05:16.715289+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 63.9 / 100 (689 resolved links) |
 | BPS Framing Divergence | 48.7 / 100 |
-| WEIRD Institutional Share | 86.1% WEIRD / 13.9% Non-WEIRD |
+| WEIRD Institutional Share | 86.0% WEIRD / 14.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -75,7 +75,9 @@ computed_at: "2026-12-29T14:05:16.715289+00:00"
 | Antisocial Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Generalized Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Anorexia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | 4.0% | `literature_verified` |
+| Major Depressive Disorder | `SPECTRUM_OF` | OR 9.5 | `baseline_nosology` |

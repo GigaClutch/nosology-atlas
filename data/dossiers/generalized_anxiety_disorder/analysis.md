@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 66.6
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 79.2
-generated_from_sha256: "92aab8653819df42037affbe61a42ff1ae034b7231f5fd415118241fe17958d5"
+weird_pct: 79.0
+generated_from_sha256: "940bb789689daac338bb3450b5f508496a06df472ae1bd45b55c812cc16fedfa"
 computed_at: "2026-12-29T14:04:39.124568+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:04:39.124568+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 66.6 / 100 (1383 resolved links) |
 | BPS Framing Divergence | 45.1 / 100 |
-| WEIRD Institutional Share | 79.2% WEIRD / 20.8% Non-WEIRD |
+| WEIRD Institutional Share | 79.0% WEIRD / 21.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -74,11 +74,16 @@ computed_at: "2026-12-29T14:04:39.124568+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Major Depressive Disorder | `COMORBID_WITH` | OR 5.7 | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |
-| Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Panic Disorder | `COMORBID_WITH` | OR 5.5 | `literature_verified` |
-| Specific Phobia | `COMORBID_WITH` | OR 3.1 | `literature_verified` |
-| Insomnia Disorder | `COMORBID_WITH` | OR 5.0 | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 71.7% | `literature_verified` |
+| Insomnia Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Panic Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Trichotillomania (Hair-Pulling Disorder) | `COMORBID_WITH` | 56% | `literature_verified` |
-| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
+| Excoriation (Skin-Picking) Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
+| Bipolar II Disorder | `COMORBID_WITH` | OR 4.7 | `baseline_nosology` |
+| Illness Anxiety Disorder | `COMORBID_WITH` | OR 4.7 | `baseline_nosology` |
+| Somatic Symptom Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |
+| Sedative, Hypnotic, or Anxiolytic Use Disorder | `COMORBID_WITH` | OR 4.1 | `baseline_nosology` |

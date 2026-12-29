@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "brief_psychotic_disorder"
 name: "Brief Psychotic Disorder"
 run_id: "wave0_brief_psycho"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 65.7
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 87.5
-generated_from_sha256: "4578d9bdc3490a34c0c26779f9d1f24e8615c32b94360143217afffb65a8b673"
+research_depth_score: 54.9
+research_depth_tier: "Moderate"
+weird_pct: 86.8
+generated_from_sha256: "1b3a6b4564b21b0ee89902bb51549b4f2279df6e0795fcdcb7a465d3b4ea7080"
 computed_at: "2026-12-28T21:31:23.781892+00:00"
 ---
 
@@ -19,22 +19,22 @@ computed_at: "2026-12-28T21:31:23.781892+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
+| Total Cataloged Works | 41 |
 | Deeply Extracted Works | 0 |
-| Open-Access Full Text | 14 (33.3%) |
+| Open-Access Full Text | 13 (31.7%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 54.9 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 65.7 / 100 (300 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 87.5% WEIRD / 12.5% Non-WEIRD |
+| WEIRD Institutional Share | 86.8% WEIRD / 13.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

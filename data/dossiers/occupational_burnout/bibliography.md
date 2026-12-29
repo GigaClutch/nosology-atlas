@@ -5,7 +5,7 @@ name: "Occupational Burnout"
 paper_count: 249
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "b37e716359454844c2437991f59958dbaff514ff577ec40403d9fe99d152fd65"
+generated_from_sha256: "78b458b98742281151c4aeb3e2523ed9358f133a90a624647ca88ea3ebdb6884"
 ---
 
 # Occupational Burnout — Verified Bibliography & Source Catalog
@@ -329,14 +329,14 @@ Total verified works: **249** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
 ### `P-5265F1E425` Happiness (Stanford Encyclopedia of Philosophy)
-*Haybron, Dan* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/happiness/)
+*Haybron, Dan* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/happiness/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 65% Psy / 30% Soc
 - *interdisciplinary interfaces:* Philosophical analysis separates descriptive psychological mood states from normative prudential well-being (hedonism, desire-satisfaction, Aristotelian eudaimonia), clarifying value judgments implicit in labeling diminished work fulfillment or ill-being.
 > “Importantly, to ascribe happiness in the well-being sense is to make a” *(verified verbatim)*
 > “Theories of well-being—and hence of “happiness” in” *(verified verbatim)*
 
 ### `P-FD9B0498AB` Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)
-*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
+*Murphy, Dominic* (2008). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/health-disease/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 30% Bio / 25% Psy / 45% Soc
 - *controversy fault lines:* Philosophy of medicine underscores how difficult it is to draw a principled cleavage between biological disease and other clinical complaints, contrasting naturalistic dysfunction models with social/constructivist models—directly mirroring ICD-11's decision to classify burnout as a non-disease occupational phenomenon.
 > “Doctors are called on to deal with many states of affairs. Not all of” *(verified verbatim)*

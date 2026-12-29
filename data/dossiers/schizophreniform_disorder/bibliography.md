@@ -5,7 +5,7 @@ name: "Schizophreniform Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "60194a3eca19fe2fce1c98209c3ed55cdeea8f77d93e796e28ab7d2a74c2447c"
+generated_from_sha256: "8036ce16a235a9c11dc340d53e112880ef5875ac7cfc1323337a374818533dc6"
 ---
 
 # Schizophreniform Disorder — Verified Bibliography & Source Catalog
@@ -58,12 +58,12 @@ Total verified works: **42** · Extracted: **0** · Open-access full texts: **13
 - **`P-050B61C2B8`** Kahyee Hor, Mark Taylor (2010). *Review: Suicide and schizophrenia: a systematic review of rates and risk factors*. Journal of Psychopharmacology · 1228 cites · `10.1177/1359786810385490` ([Source](https://doi.org/10.1177/1359786810385490))
 - **`P-27C220CD82`** Thomas Munk Laursen, Merete Nordentoft, Preben Bo Mortensen (2013). *Excess Early Mortality in Schizophrenia*. Annual Review of Clinical Psychology · 1227 cites · `10.1146/annurev-clinpsy-032813-153657` ([Source](https://doi.org/10.1146/annurev-clinpsy-032813-153657))
 - **`P-495DF8CCE6`** Roman Kotov, Katherine Grace Jonas, William T. Carpenter et al. (2020). *Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): I. Psychosis superspectrum*. World Psychiatry · 350 cites · `10.1002/wps.20730` ([Source](https://doi.org/10.1002/wps.20730))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/delusion/))
 - **`P-0C4680FA65`** Andrea J. Wood, Amber Carroll, Ann K. Shinn et al. (2021). *Diagnostic Stability of Primary Psychotic Disorders in a Research Sample*. Frontiers in Psychiatry · 31 cites · `10.3389/fpsyt.2021.734272` ([Source](https://doi.org/10.3389/fpsyt.2021.734272))
 - **`P-2ABCCF9F1D`** Joaquín Galvañ, Jose Suarez Campayo, Miriam Ayora et al. (2025). *Extrapyramidal symptoms as early clinical predictors in first-episode schizophrenia and schizophreniform disorder: findings from the OPTiMiSE trial*. European Neuropsychopharmacology · 11 cites · `10.1016/j.euroneuro.2025.06.007` ([Source](https://doi.org/10.1016/j.euroneuro.2025.06.007))
 - **`P-44F5CDCF6E`** Augusto C. Castagnini, Germán E. Berríos (2021). *Conceptual Issues in Acute and Transient Psychotic Disorders*. Psychopathology · 10 cites · `10.1159/000520087` ([Source](https://doi.org/10.1159/000520087))
 - **`P-8850D033CA`** Thibault Thierry Magrangeas, Anna Kolliakou, Jyoti Sanyal et al. (2022). *Investigating the relationship between thought interference, somatic passivity and outcomes in patients with psychosis: a natural language processing approach using a clinical records search platform in south London*. BMJ Open · 7 cites · `10.1136/bmjopen-2021-057433` ([Source](https://doi.org/10.1136/bmjopen-2021-057433))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-23B6EC4126`** Bortolotti, Lisa (2009). *Delusion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/delusion/))
 
 ## Epidemiology & Public Health (3) {#epidemiology_public_health}
 

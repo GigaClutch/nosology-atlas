@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "sensory_processing_disorder"
 name: "Sensory Processing Disorder"
 run_id: "wave0_sensory_proc"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 68.1
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 89.7
-generated_from_sha256: "82ead0bf17c62c952f0b19ff018fee95435f512f5bd4024558b31548a489b112"
+research_depth_score: 57.6
+research_depth_tier: "Moderate"
+weird_pct: 89.2
+generated_from_sha256: "6921f890ece0251deda1fa97f1272d3ec2a3ed9ee3c70a65307121f95dddab0d"
 computed_at: "2026-12-29T08:53:24.683034+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:53:24.683034+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 57.6 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 68.1 / 100 (427 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
+| WEIRD Institutional Share | 89.2% WEIRD / 10.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

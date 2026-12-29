@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "trichotillomania"
 name: "Trichotillomania (Hair-Pulling Disorder)"
 run_id: "survey_trichotillom"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 82.1
 research_depth_score: 74.1
 research_depth_tier: "Substantial"
-weird_pct: 80.4
-generated_from_sha256: "6dbb38d637ad60fa4042d62722753299020b6baa06e7cfe130175905f541e35e"
+weird_pct: 80.2
+generated_from_sha256: "96c1ab421ec606f8fad4d547b323f64183f06fd9fa664a099349dd9407f83e0b"
 computed_at: "2026-12-29T14:34:24.885872+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:34:24.885872+00:00"
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 74.1 / 100 (Substantial) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 82.1 / 100 (825 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 80.4% WEIRD / 19.6% Non-WEIRD |
+| WEIRD Institutional Share | 80.2% WEIRD / 19.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -69,4 +69,3 @@ computed_at: "2026-12-29T14:34:24.885872+00:00"
 |---|---|---|---|
 | Excoriation (Skin-Picking) Disorder | `COMORBID_WITH` | OR 9.5 | `baseline_nosology` |
 | Obsessive-Compulsive Disorder | `SPECTRUM_OF` | OR 4.5 | `baseline_nosology` |
-| Generalized Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

@@ -2,21 +2,17 @@
   "schema_version": 2,
   "diagnosis_id": "acute_stress_disorder",
   "run_id": "survey_acute_stress",
-  "updated_at": "2026-12-29T16:01:53.223718+00:00",
-  "manifest_sha256": "ac7514770a4ad3e453fee8f7d77bb5910c8487f605c76b43a03e8418406c0a99",
+  "updated_at": "2026-12-29T16:56:03.030347+00:00",
+  "manifest_sha256": "255f6ab2468205e9f41c2d980aa78da05f764abd7bd715dd778ae1446bc91d76",
   "research_level": "preliminary",
   "paper_count": 272,
   "extracted_count": 0,
   "full_text_count": 20,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 81.7,
-  "weird_pct": 83.3,
+  "weird_pct": 83.1,
   "research_depth_score": 74.4,
   "research_depth_tier": "Substantial",
   "audit_score": null,
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "93bea57d42c0e77cdc44f0229bf37cd5df533ad6888955bffa1de340024a68ad",
+      "sha256": "390d21e9c879f34f24c0cf7a6fced6df8952713d26564807689a3908a0adf422",
       "word_count": 12833,
-      "generated_at": "2026-12-29T16:01:53.221341+00:00",
+      "generated_at": "2026-12-29T16:56:03.024407+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "93bea57d42c0e77cdc44f0229bf37cd5df533ad6888955bffa1de340024a68ad",
+      "source_bib_sha256": "390d21e9c879f34f24c0cf7a6fced6df8952713d26564807689a3908a0adf422",
       "source_bib_paper_count": 272,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "3a3f2ec201f6c80954e281174800c79479824d5306ae82292dcaef99d9944c06",
-      "word_count": 193,
+      "sha256": "0dbdb76cfafb457d78bffc2f1b124c910ebb03e81ac8bf8f6037db3d353b135d",
+      "word_count": 188,
       "generated_at": "2026-12-29T14:32:14.655351+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "93bea57d42c0e77cdc44f0229bf37cd5df533ad6888955bffa1de340024a68ad",
+      "source_bib_sha256": "390d21e9c879f34f24c0cf7a6fced6df8952713d26564807689a3908a0adf422",
       "source_bib_paper_count": 272,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

@@ -11,8 +11,8 @@
       "full_text_count": 19,
       "abstract_only_count": 238,
       "full_text_pct": 7.3,
-      "total_citations": 21140,
-      "median_citations": 57,
+      "total_citations": 20640,
+      "median_citations": 56.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1997,
@@ -288,11 +288,7 @@
       "resolved_reference_edges": 1082,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -308,12 +304,12 @@
       "genetics_gwas": 1
     },
     "weird_analysis": {
-      "weird_pct": 87.0,
-      "non_weird_pct": 13.0,
-      "unknown_geo_count": 13,
-      "known_geo_count": 246,
+      "weird_pct": 86.9,
+      "non_weird_pct": 13.1,
+      "unknown_geo_count": 15,
+      "known_geo_count": 244,
       "by_region": {
-        "North America": 126,
+        "North America": 124,
         "Western & Northern Europe": 70,
         "East & Southeast Asia": 15,
         "Southern & Eastern Europe": 11,
@@ -325,7 +321,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 111
+          "count": 109
         },
         {
           "country": "SE",
@@ -366,8 +362,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.1,
       "tier": "Substantial",
@@ -389,22 +385,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:25:43.689586+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "adhd__comorbid_with__premenstrual_dysphoric_disorder",
-      "source_id": "adhd",
-      "target_id": "premenstrual_dysphoric_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Increased vulnerability in undiagnosed women with ADHD",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-CE51D4A4B3"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961283+00:00"
-    }
-  ]
+  "verified_edges": []
 }

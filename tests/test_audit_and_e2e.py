@@ -494,7 +494,7 @@ def test_mechanical_audit_catches_invalid_citations() -> None:
 def test_fastapi_endpoints() -> None:
     from backend.server import app
 
-    with TestClient(app) as client:
+    with TestClient(app, base_url="http://localhost") as client:
         h = client.get("/api/health")
         assert h.status_code == 200
         assert h.json()["status"] == "ok"

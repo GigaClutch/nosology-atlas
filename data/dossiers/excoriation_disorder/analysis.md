@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "excoriation_disorder"
 name: "Excoriation (Skin-Picking) Disorder"
 run_id: "survey_excoriation_"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 79.6
 research_depth_score: 66.0
 research_depth_tier: "Moderate"
-weird_pct: 83.7
-generated_from_sha256: "a2d8fb68758a01cb42983b8d4eba51bd917ae751d19ea9286ba4048d66724950"
+weird_pct: 83.5
+generated_from_sha256: "81bce46cd9a754e9cb4f509b37ce56384269e7cc9519df7857072a8e6515b499"
 computed_at: "2026-12-29T14:30:10.777810+00:00"
 ---
 
@@ -24,17 +24,17 @@ computed_at: "2026-12-29T14:30:10.777810+00:00"
 | Open-Access Full Text | 19 (10.7%) |
 | Median Empirical Sample N | N/A |
 | Research Depth Score | 66.0 / 100 (Moderate) |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 79.6 / 100 (1120 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 83.7% WEIRD / 16.3% Non-WEIRD |
+| WEIRD Institutional Share | 83.5% WEIRD / 16.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

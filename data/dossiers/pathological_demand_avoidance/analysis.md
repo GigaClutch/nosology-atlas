@@ -6,10 +6,10 @@ run_id: "wave0_pathological"
 validity_index: 56.6
 controversy_index: 91.0
 cross_discipline_index: 66.1
-research_depth_score: 91.2
+research_depth_score: 86.2
 research_depth_tier: "Comprehensive"
 weird_pct: 100.0
-generated_from_sha256: "751fe5ab182f10c37f494fa806147d72933e75ed7a93a00943027a5bc90d2112"
+generated_from_sha256: "6fa35166dbce889dd12e167f6353896bdd6d36b0c38e289d1c28c987518eec55"
 computed_at: "2026-12-29T14:17:41.855395+00:00"
 ---
 
@@ -23,7 +23,7 @@ computed_at: "2026-12-29T14:17:41.855395+00:00"
 | Deeply Extracted Works | 42 |
 | Open-Access Full Text | 18 (24.7%) |
 | Median Empirical Sample N | 139 |
-| Research Depth Score | 91.2 / 100 (Comprehensive) |
+| Research Depth Score | 86.2 / 100 (Comprehensive) |
 | Corpus Validity Index | 56.6 / 100 |
 | Corpus Controversy Index | 91.0 / 100 |
 | Interdisciplinary Cohesion | 66.1 / 100 (1038 resolved links) |
@@ -68,10 +68,10 @@ computed_at: "2026-12-29T14:17:41.855395+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
+| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | OR 46.61 | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 100.0% | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 92.5% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Oppositional Defiant Disorder | `COMORBID_WITH` | 50.0% | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
-| Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Autism Spectrum Disorder | `SPECTRUM_OF` | 88% | `baseline_nosology` |

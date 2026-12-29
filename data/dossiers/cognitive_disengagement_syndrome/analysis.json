@@ -11,12 +11,13 @@
       "full_text_count": 14,
       "abstract_only_count": 28,
       "full_text_pct": 33.3,
-      "total_citations": 9332,
-      "median_citations": 63.5,
+      "total_citations": 8832,
+      "median_citations": 45.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 2002,
-      "year_max": 2026
+      "year_max": 2026,
+      "bps_framing_divergence": 0.0
     },
     "publication_timeline": [
       {
@@ -263,11 +264,7 @@
       "resolved_reference_edges": 532,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -281,12 +278,12 @@
       "neuroimaging": 1
     },
     "weird_analysis": {
-      "weird_pct": 90.2,
-      "non_weird_pct": 9.8,
-      "unknown_geo_count": 1,
-      "known_geo_count": 41,
+      "weird_pct": 89.7,
+      "non_weird_pct": 10.3,
+      "unknown_geo_count": 3,
+      "known_geo_count": 39,
       "by_region": {
-        "North America": 30,
+        "North America": 28,
         "Western & Northern Europe": 6,
         "Middle East & North Africa": 4,
         "Southern & Eastern Europe": 1
@@ -294,7 +291,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 30
+          "count": 28
         },
         {
           "country": "TR",
@@ -327,9 +324,26 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
-    "research_depth": null,
+    "validity_index": null,
+    "controversy_index": null,
+    "research_depth": {
+      "score": 54.2,
+      "tier": "Moderate",
+      "corpus_scale_pts": 19.8,
+      "deep_extraction_pts": 0.0,
+      "full_text_pts": 14.0,
+      "disciplinary_breadth_pts": 11.5,
+      "citation_graph_pts": 8.9,
+      "context_audit_pts": 0.0,
+      "papers_scanned": 42,
+      "papers_deep_extracted": 0,
+      "full_text_count": 14,
+      "disciplines_covered": 7,
+      "disciplines_well_covered": 4,
+      "resolved_reference_edges": 532,
+      "has_global_timeline": false,
+      "is_audited": false
+    },
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T08:52:01.593839+00:00"
   },

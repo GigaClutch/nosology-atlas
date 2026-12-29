@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 260,
       "full_text_pct": 7.1,
-      "total_citations": 58385,
-      "median_citations": 120.0,
+      "total_citations": 57885,
+      "median_citations": 119.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1990,
@@ -290,11 +290,7 @@
       "resolved_reference_edges": 1065,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -310,12 +306,12 @@
       "philosophical_conceptual": 2
     },
     "weird_analysis": {
-      "weird_pct": 90.2,
-      "non_weird_pct": 9.8,
-      "unknown_geo_count": 16,
-      "known_geo_count": 264,
+      "weird_pct": 90.1,
+      "non_weird_pct": 9.9,
+      "unknown_geo_count": 18,
+      "known_geo_count": 262,
       "by_region": {
-        "North America": 170,
+        "North America": 168,
         "Western & Northern Europe": 55,
         "East & Southeast Asia": 15,
         "Middle East & North Africa": 7,
@@ -327,7 +323,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 155
+          "count": 153
         },
         {
           "country": "GB",
@@ -368,8 +364,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.4,
       "tier": "Substantial",
@@ -391,38 +387,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:22:29.577278+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "oppositional_defiant_disorder__comorbid_with__pathological_demand_avoidance",
-      "source_id": "pathological_demand_avoidance",
-      "target_id": "oppositional_defiant_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.65,
-      "odds_ratio": null,
-      "co_occurrence_pct": 50.0,
-      "directionality": "bidirectional",
-      "description": "2 of 4 children with PDA symptoms met ODD criteria.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-F358AA29F4"
-      ],
-      "updated_at": "2026-12-29T09:18:59.294836+00:00"
-    },
-    {
-      "id": "adhd__comorbid_with__oppositional_defiant_disorder",
-      "source_id": "adhd",
-      "target_id": "oppositional_defiant_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 7.8,
-      "co_occurrence_pct": 45.0,
-      "directionality": "bidirectional",
-      "description": "Clinical differentiation from DMDD discussed as exemplar of boundary clarification problem",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-42E9BB058D"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961269+00:00"
-    }
-  ]
+  "verified_edges": []
 }

@@ -2,19 +2,15 @@
   "schema_version": 2,
   "diagnosis_id": "seasonal_affective_disorder",
   "run_id": "survey_seasonal_aff",
-  "updated_at": "2026-12-29T16:01:51.334107+00:00",
-  "manifest_sha256": "a3b0e03296d2f10d49326660a1660001493ebe977f05a32a391008e5b42dcff2",
+  "updated_at": "2026-12-29T16:56:01.916123+00:00",
+  "manifest_sha256": "6ae8cca781e17716432d366722320c48dfb701eea359e8b8f3e31d61a7924b53",
   "research_level": "preliminary",
   "paper_count": 280,
   "extracted_count": 0,
   "full_text_count": 19,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
-  "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
-  },
+  "validity_index": null,
+  "controversy_index": null,
+  "bps_overall": null,
   "interdisciplinary_cohesion": 87.5,
   "weird_pct": 89.8,
   "research_depth_score": 74.3,
@@ -34,34 +30,37 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "ready",
+      "status": "preliminary",
       "file": "bibliography.md",
-      "sha256": "1106ac11e91387f3d888c121456344669e3403d6c5dc0e3f99f70fdb1c34b38a",
+      "sha256": "db89882d699a7719b5f07764dc2d50cf1cad136406e4de1c186f697e903fa684",
       "word_count": 12200,
-      "generated_at": "2026-12-29T16:01:51.331865+00:00",
+      "generated_at": "2026-12-29T16:56:01.909298+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "1106ac11e91387f3d888c121456344669e3403d6c5dc0e3f99f70fdb1c34b38a",
+      "source_bib_sha256": "db89882d699a7719b5f07764dc2d50cf1cad136406e4de1c186f697e903fa684",
       "source_bib_paper_count": 280,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
       "status": "preliminary",
       "file": "analysis.md",
-      "sha256": "4cf9ced9b722b43da72200a7dadeda608897d2b8d353a4a461c819908c564c08",
-      "word_count": 204,
+      "sha256": "055488ac0c8e5e0fad01c494d6c315cc70315794accc0293bd3436be8c799465",
+      "word_count": 193,
       "generated_at": "2026-12-29T14:28:50.639382+00:00",
       "audit_score": null,
       "audit_grade": null,
-      "source_bib_sha256": "1106ac11e91387f3d888c121456344669e3403d6c5dc0e3f99f70fdb1c34b38a",
+      "source_bib_sha256": "db89882d699a7719b5f07764dc2d50cf1cad136406e4de1c186f697e903fa684",
       "source_bib_paper_count": 280,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "novice": {
@@ -76,6 +75,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "intermediate": {
@@ -90,6 +90,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "expert": {
@@ -104,6 +105,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     },
     "audit": {
@@ -118,6 +120,7 @@
       "source_bib_sha256": "",
       "source_bib_paper_count": null,
       "source_main_sha256": "",
+      "source_analysis_sha256": "",
       "stale_reason": ""
     }
   }

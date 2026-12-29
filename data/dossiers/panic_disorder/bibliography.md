@@ -5,7 +5,7 @@ name: "Panic Disorder"
 paper_count: 297
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "60571c9c2747ecb734b14020a376fac0e77fdc3890f7ca02380a6e6456ec1c82"
+generated_from_sha256: "70e0ab3bbcfeac8ae0b50133956b6f5420d49565f6192d9fb22e21459d6296da"
 ---
 
 # Panic Disorder — Verified Bibliography & Source Catalog
@@ -453,7 +453,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 > “The network theory holds that this is a general feature of mental disorders, which can therefore be understood as alternative stable states of strongly connected symptom networks.” *(verified verbatim)*
 
 ### `P-FAC4C0E8DD` Emotion (Stanford Encyclopedia of Philosophy)
-*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/emotion/)
+*Scarantino, Andrea* (2018). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/emotion/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 55% Psy / 25% Soc
 - *interdisciplinary interfaces:* Philosophy of emotion distinguishes occurrent episodes like panic from dispositional traits and highlights active debate over whether folk emotion categories are natural kinds or pragmatic theoretical kinds.
 > “This multi-dimensional heterogeneity has led some to conclude that
@@ -461,7 +461,7 @@ folk emotion categories do not designate natural kinds, either with
 respect to the generic category of emotion” *(verified verbatim)*
 
 ### `P-944D2E6425` Bodily Awareness (Stanford Encyclopedia of Philosophy)
-*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
+*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 60% Psy / 15% Soc
 - *interdisciplinary interfaces:* Philosophical analysis of bodily awareness underscores physiological, phenomenological, and epistemic distinctions among tactile, proprioceptive, vestibular, and interoceptive sensations relevant to somatic panic phenomenology.
 > “Discussions on bodily sensations tend to focus on the common

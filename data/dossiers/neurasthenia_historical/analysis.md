@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "neurasthenia_historical"
 name: "Neurasthenia (Historical / Culture-Linked)"
 run_id: "wave0_neurasthenia"
-validity_index: 35.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 66.9
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 82.5
-generated_from_sha256: "0d6f9a2726dbc770e3dade7c1bff1731f95d320b54ca33fa1564acfdb08f5904"
+research_depth_score: 61.1
+research_depth_tier: "Moderate"
+weird_pct: 81.6
+generated_from_sha256: "5177995ccd79b8bb14d56509226ded21470337f7f7202bb17639fcdb56fa8516"
 computed_at: "2026-12-29T08:54:47.604267+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-29T08:54:47.604267+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 35.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 61.1 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 66.9 / 100 (356 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 82.5% WEIRD / 17.5% Non-WEIRD |
+| WEIRD Institutional Share | 81.6% WEIRD / 18.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 

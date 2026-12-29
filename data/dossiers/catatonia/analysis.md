@@ -3,13 +3,13 @@ doc_type: "analysis"
 diagnosis_id: "catatonia"
 name: "Catatonia"
 run_id: "wave0_catatonia"
-validity_index: 55.0
-controversy_index: 50.0
+validity_index: null
+controversy_index: null
 cross_discipline_index: 65.3
-research_depth_score: null
-research_depth_tier: ""
-weird_pct: 88.4
-generated_from_sha256: "7ee44410a93b9a09afbdbc57c4b5e7de8549acda7c1ec2563225f1d8a1cedae2"
+research_depth_score: 57.6
+research_depth_tier: "Moderate"
+weird_pct: 87.8
+generated_from_sha256: "e7995a7952035902d5470ff1ced6db3f59391cdfdcf048c18e89e28e62cf06ba"
 computed_at: "2026-12-28T21:31:26.325175+00:00"
 ---
 
@@ -23,18 +23,18 @@ computed_at: "2026-12-28T21:31:26.325175+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | N/A |
-| Corpus Validity Index | 55.0 / 100 |
-| Corpus Controversy Index | 50.0 / 100 |
+| Research Depth Score | 57.6 / 100 (Moderate) |
+| Corpus Validity Index | Not yet extracted |
+| Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion | 65.3 / 100 (366 resolved links) |
 | BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 88.4% WEIRD / 11.6% Non-WEIRD |
+| WEIRD Institutional Share | 87.8% WEIRD / 12.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | 34% | 33% | 33% |
+| **Overall Corpus** | — | — | — |
 
 ## Multi-Decade Research Trajectory
 
@@ -65,4 +65,4 @@ computed_at: "2026-12-28T21:31:26.325175+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Schizophrenia | `COMORBID_WITH` | OR 6.0 | `literature_verified` |
+| Bipolar I Disorder | `COMORBID_WITH` | OR 7.2 | `baseline_nosology` |

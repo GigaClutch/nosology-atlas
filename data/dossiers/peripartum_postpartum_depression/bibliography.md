@@ -5,7 +5,7 @@ name: "Peripartum / Postpartum Depression"
 paper_count: 279
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "8b394c2921911facffa9ccd0c1dbe71150c978701014795abf08049c1d153c00"
+generated_from_sha256: "d0c509b9d7c064da4e2a85f91d278eed25ddaa4e25c5cb2288b65020ba6e7838"
 ---
 
 # Peripartum / Postpartum Depression — Verified Bibliography & Source Catalog
@@ -210,9 +210,7 @@ Total verified works: **279** · Extracted: **0** · Open-access full texts: **2
 ## Philosophy of Psychiatry (23) {#philosophy_of_psychiatry}
 
 - **`P-BB9E6C7CF1`** Rahman A, Fisher J, Bower P et al. (2013). *Interventions for common perinatal mental disorders in women in low- and middle-income countries: a systematic review and meta-analysis*. Bulletin of the World Health Organization · 283 cites · `10.2471/blt.12.109819` ([Source](https://doi.org/10.2471/blt.12.109819))
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
 - **`P-9CD02134E7`** Accortt EE, Cheadle AC, Dunkel Schetter C (2015). *Prenatal depression and adverse birth outcomes: an updated systematic review*. Maternal and child health journal · 250 cites · `10.1007/s10995-014-1637-2` ([Source](https://doi.org/10.1007/s10995-014-1637-2))
-- **`P-6EFB8A8001`** Lennon, Kathleen (2010). *Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/feminist-body/))
 - **`P-69926124AE`** Gagnon AJ, Sandall J (2007). *Individual or group antenatal education for childbirth or parenthood, or both*. The Cochrane database of systematic reviews · 206 cites · `10.1002/14651858.cd002869.pub2` ([Source](https://doi.org/10.1002/14651858.cd002869.pub2))
 - **`P-4481CB9145`** Seth S, Lewis AJ, Galbally M (2016). *Perinatal maternal depression and cortisol function in pregnancy and the postpartum period: a systematic literature review*. BMC pregnancy and childbirth · 192 cites · `10.1186/s12884-016-0915-y` ([Source](https://doi.org/10.1186/s12884-016-0915-y))
 - **`P-65D4854311`** Bei B, Milgrom J, Ericksen J et al. (2010). *Subjective perception of sleep, but not its objective quality, is associated with immediate postpartum mood disturbances in healthy women*. Sleep · 172 cites · `10.1093/sleep/33.4.531` ([Source](https://doi.org/10.1093/sleep/33.4.531))
@@ -232,6 +230,8 @@ Total verified works: **279** · Extracted: **0** · Open-access full texts: **2
 - **`P-CABD3578F5`** Hussain-Shamsy N, Shah A, Vigod SN et al. (2020). *Mobile Health for Perinatal Depression and Anxiety: Scoping Review*. Journal of medical Internet research · 83 cites · `10.2196/17011` ([Source](https://doi.org/10.2196/17011))
 - **`P-A11297DB28`** Park Y, Hu J, Singh M et al. (2021). *Comparison of Methods to Reduce Bias From Clinical Prediction Models of Postpartum Depression*. JAMA network open · 82 cites · `10.1001/jamanetworkopen.2021.3909` ([Source](https://doi.org/10.1001/jamanetworkopen.2021.3909))
 - **`P-F772E013BE`** Choi KW, Houts R, Arseneault L et al. (2019). *Maternal depression in the intergenerational transmission of childhood maltreatment and its sequelae: Testing postpartum effects in a longitudinal birth cohort*. Development and psychopathology · 80 cites · `10.1017/s0954579418000032` ([Source](https://doi.org/10.1017/s0954579418000032))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-6EFB8A8001`** Lennon, Kathleen (2010). *Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/feminist-body/))
 
 ## Epidemiology & Public Health (55) {#epidemiology_public_health}
 

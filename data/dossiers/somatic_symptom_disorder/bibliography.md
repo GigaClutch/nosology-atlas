@@ -5,7 +5,7 @@ name: "Somatic Symptom Disorder"
 paper_count: 292
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "11ae8b1e2579342f2eaf6768a76686f271f10d8af852a3a4b27c21eac899980f"
+generated_from_sha256: "99441956b6185f5807b062201f9e247f5be0d39da4ebbfbcf49d1bdaea7f44a7"
 ---
 
 # Somatic Symptom Disorder — Verified Bibliography & Source Catalog
@@ -467,26 +467,26 @@ Total verified works: **292** · Extracted: **44** · Open-access full texts: **
 
 ## Philosophy of Psychiatry (29) {#philosophy_of_psychiatry}
 
-### `P-944D2E6425` Bodily Awareness (Stanford Encyclopedia of Philosophy)
-*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 35% Bio / 55% Psy / 10% Soc
-- *interdisciplinary interfaces:* Philosophical analysis of bodily awareness shows that bodily sensations (touch, proprioception, vestibular balance, pain, hunger) are physiologically, phenomenologically, and epistemically heterogeneous rather than a single unified perceptual mode.
-> “physiological, phenomenological, and epistemic differences among them.” *(verified verbatim)*
-> “Tactile sensations are mediated by cutaneous mechanoreceptors” *(verified verbatim)*
-
-### `P-F5850C4B82` Pain (Stanford Encyclopedia of Philosophy)
-*Aydede, Murat* (2005). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/pain/)
-- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 40% Bio / 50% Psy / 10% Soc
-- *controversy fault lines:* Ordinary pain concepts harbor an 'act-object duality' that treats pain as localized tissue pathology yet resists equating pain with physical damage—exemplified by phantom limb pain and centrally generated chronic pain without peripheral injury.
-> “There are two main threads in the common-sense conception of pain that” *(verified verbatim)*
-> “(as in the case of, for instance, phantom limb pains and centrally” *(verified verbatim)*
-
 ### `P-520D60CC8E` Is high hypnotizability a necessary diathesis for pathological dissociation?
 *Paul F Dell* (2017). **Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)**. Abstract · 26 citations · DOI: `10.1080/15299732.2016.1191579` — [Source](https://doi.org/10.1080/15299732.2016.1191579)
 - **Design:** `review_or_commentary` · **Epistemic Tier:** `heterodox_minority` · **BPS:** 25% Bio / 65% Psy / 10% Soc
 - *mainstream vs fringe:* Challenging contemporary consensus that hypnotizability is a benign normal trait, Dell argues that high hypnotizability constitutes a necessary diathesis linking 19th-century hysteria descendants: dissociative identity disorder, somatization disorder, and complex conversion disorders.
 > “During the 19th century, high hypnotizability was considered to be a form of psychopathology that was inseparable from hysteria.” *(verified verbatim)*
 > “This is especially true of the diagnostic categories that were subsumed by the 19th-century concept of hysteria: dissociative identity disorder, somatization disorder, and complex conversion disorders.” *(verified verbatim)*
+
+### `P-944D2E6425` Bodily Awareness (Stanford Encyclopedia of Philosophy)
+*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 35% Bio / 55% Psy / 10% Soc
+- *interdisciplinary interfaces:* Philosophical analysis of bodily awareness shows that bodily sensations (touch, proprioception, vestibular balance, pain, hunger) are physiologically, phenomenologically, and epistemically heterogeneous rather than a single unified perceptual mode.
+> “physiological, phenomenological, and epistemic differences among them.” *(verified verbatim)*
+> “Tactile sensations are mediated by cutaneous mechanoreceptors” *(verified verbatim)*
+
+### `P-F5850C4B82` Pain (Stanford Encyclopedia of Philosophy)
+*Aydede, Murat* (2005). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/pain/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 40% Bio / 50% Psy / 10% Soc
+- *controversy fault lines:* Ordinary pain concepts harbor an 'act-object duality' that treats pain as localized tissue pathology yet resists equating pain with physical damage—exemplified by phantom limb pain and centrally generated chronic pain without peripheral injury.
+> “There are two main threads in the common-sense conception of pain that” *(verified verbatim)*
+> “(as in the case of, for instance, phantom limb pains and centrally” *(verified verbatim)*
 
 ### Additional Surveyed Works (26)
 

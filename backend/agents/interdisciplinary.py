@@ -142,14 +142,14 @@ def compute_interdisciplinary_atlas(db: AtlasDB, store: DossierStore) -> dict[st
         cohesion: float | None = None
         resolved_edges = 0
         weird_pct: float | None = None
-        bps_bio: float | None = node.bps_bio
-        bps_psycho: float | None = node.bps_psycho
-        bps_social: float | None = node.bps_social
+        bps_bio: float | None = node.bps_bio if extracted_count > 0 else None
+        bps_psycho: float | None = node.bps_psycho if extracted_count > 0 else None
+        bps_social: float | None = node.bps_social if extracted_count > 0 else None
         framing_divergence: float = 0.0
         rd_score: float | None = None
         rd_tier: str = ""
-        validity_idx: float | None = node.validity_index
-        controversy_idx: float | None = node.controversy_index
+        validity_idx: float | None = node.validity_index if extracted_count > 0 else None
+        controversy_idx: float | None = node.controversy_index if extracted_count > 0 else None
 
         if analysis is not None:
             cm = analysis.citation_matrix
@@ -196,25 +196,31 @@ def compute_interdisciplinary_atlas(db: AtlasDB, store: DossierStore) -> dict[st
                 weird_values.append(weird_pct)
                 cluster_weird[node.cluster.value].append(weird_pct)
 
-            bps_bio = analysis.bps_overall.bio
-            bps_psycho = analysis.bps_overall.psycho
-            bps_social = analysis.bps_overall.social
-            validity_idx = analysis.validity_index
-            controversy_idx = analysis.controversy_index
+            if extracted_count > 0:
+                if analysis.bps_overall is not None:
+                    bps_bio = analysis.bps_overall.bio
+                    bps_psycho = analysis.bps_overall.psycho
+                    bps_social = analysis.bps_overall.social
+                validity_idx = analysis.validity_index
+                controversy_idx = analysis.controversy_index
 
-            for d_key, bps_val in analysis.bps_by_discipline.items():
-                if d_key in disc_bps_samples:
-                    disc_bps_samples[d_key].append((bps_val.bio, bps_val.psycho, bps_val.social))
+                for d_key, bps_val in analysis.bps_by_discipline.items():
+                    if d_key in DISC_ORDER:
+                        disc_bps_samples[d_key].append((bps_val.bio, bps_val.psycho, bps_val.social))
 
-            if "bps_framing_divergence" in analysis.corpus_stats:
-                framing_divergence = float(analysis.corpus_stats["bps_framing_divergence"] or 0.0)
-            elif len(analysis.bps_by_discipline) >= 2:
-                b_sd = statistics.pstdev([v.bio for v in analysis.bps_by_discipline.values()])
-                p_sd = statistics.pstdev([v.psycho for v in analysis.bps_by_discipline.values()])
-                s_sd = statistics.pstdev([v.social for v in analysis.bps_by_discipline.values()])
-                framing_divergence = round(min(100.0, ((b_sd + p_sd + s_sd) / 3.0) * 300.0), 1)
-            if framing_divergence > 0:
-                divergence_values.append(framing_divergence)
+                if "bps_framing_divergence" in analysis.corpus_stats:
+                    framing_divergence = float(analysis.corpus_stats["bps_framing_divergence"] or 0.0)
+                elif len(analysis.bps_by_discipline) >= 2:
+                    b_sd = statistics.pstdev([v.bio for v in analysis.bps_by_discipline.values()])
+                    p_sd = statistics.pstdev([v.psycho for v in analysis.bps_by_discipline.values()])
+                    s_sd = statistics.pstdev([v.social for v in analysis.bps_by_discipline.values()])
+                    framing_divergence = round(min(100.0, ((b_sd + p_sd + s_sd) / 3.0) * 300.0), 1)
+                if framing_divergence > 0:
+                    divergence_values.append(framing_divergence)
+            else:
+                validity_idx = controversy_idx = None
+                bps_bio = bps_psycho = bps_social = None
+                framing_divergence = 0.0
 
             rd = analysis.research_depth
             if rd is None:
@@ -339,8 +345,9 @@ def compute_interdisciplinary_atlas(db: AtlasDB, store: DossierStore) -> dict[st
             avg_bio = round(statistics.mean(x[0] for x in bps_list) * 100.0, 1)
             avg_psy = round(statistics.mean(x[1] for x in bps_list) * 100.0, 1)
             avg_soc = round(max(0.0, 100.0 - avg_bio - avg_psy), 1)
+            avg_bps: dict[str, float] | None = {"bio": avg_bio, "psycho": avg_psy, "social": avg_soc}
         else:
-            avg_bio, avg_psy, avg_soc = 33.4, 33.3, 33.3
+            avg_bps = None
 
         # Top outgoing citations (who this discipline reads) and top incoming (who reads it)
         outgoing = [
@@ -381,7 +388,7 @@ def compute_interdisciplinary_atlas(db: AtlasDB, store: DossierStore) -> dict[st
                 "self_citation_pct": global_matrix["self_citation_rates"].get(d_key, 0.0),
                 "outgoing_refs": global_matrix["row_totals"].get(d_key, 0),
                 "incoming_refs": global_matrix["col_totals"].get(d_key, 0),
-                "avg_bps": {"bio": avg_bio, "psycho": avg_psy, "social": avg_soc},
+                "avg_bps": avg_bps,
                 "top_outgoing": outgoing[:4],
                 "top_incoming": incoming[:4],
                 "top_conditions": top_conds,
@@ -434,6 +441,13 @@ def compute_interdisciplinary_atlas(db: AtlasDB, store: DossierStore) -> dict[st
             if divergence_values
             else 0.0,
             "widest_asymmetric_wall": top_wall,
+            "citation_matrix_recalibration": True,
+            "citation_matrix_recalibration_note": (
+                "Under methodology review: earlier cached reference graphs assigned unmatched cited works "
+                "to Psychiatry and used search-track hints asymmetrically on citing works, inflating apparent "
+                "one-way citation flows toward Psychiatry. The classifier is now symmetric and unclassified-aware; "
+                "existing dossiers are being re-resolved before treating directional wall figures as final."
+            ),
         },
         "global_matrix": global_matrix,
         "cluster_matrices": cluster_matrices,

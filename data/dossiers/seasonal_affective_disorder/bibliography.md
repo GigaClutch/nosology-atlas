@@ -5,7 +5,7 @@ name: "Major Depressive Disorder with Seasonal Pattern"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "1106ac11e91387f3d888c121456344669e3403d6c5dc0e3f99f70fdb1c34b38a"
+generated_from_sha256: "db89882d699a7719b5f07764dc2d50cf1cad136406e4de1c186f697e903fa684"
 ---
 
 # Major Depressive Disorder with Seasonal Pattern — Verified Bibliography & Source Catalog
@@ -247,8 +247,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 
 ## Philosophy of Psychiatry (22) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 - **`P-AEA5CB7358`** Meesters Y, Gordijn MC (2016). *Seasonal affective disorder, winter type: current insights and treatment options*. Psychology research and behavior management · 35 cites · `10.2147/prbm.s114906` ([Source](https://doi.org/10.2147/prbm.s114906))
 - **`P-141C796132`** Reeves GM, Rohan KJ, Langenberg P et al. (2012). *Calibration of response and remission cut-points on the Beck Depression Inventory-Second Edition for monitoring seasonal affective disorder treatment outcomes*. Journal of affective disorders · 33 cites · `10.1016/j.jad.2011.12.003` ([Source](https://doi.org/10.1016/j.jad.2011.12.003))
 - **`P-53EDD0FBE8`** Boddum K, Hansen MH, Jennum PJ et al. (2016). *Cerebrospinal Fluid Hypocretin-1 (Orexin-A) Level Fluctuates with Season and Correlates with Day Length*. PloS one · 28 cites · `10.1371/journal.pone.0151288` ([Source](https://doi.org/10.1371/journal.pone.0151288))
@@ -269,6 +267,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-0BF80A73B4`** Rohan KJ, Terman JM, Iyiewuare P et al. (2024). *Prospectively assessed summer mood status in major depression, recurrent with seasonal pattern: Evidence for SAD's construct validity*. Journal of affective disorders · 1 cites · `10.1016/j.jad.2023.12.070` ([Source](https://doi.org/10.1016/j.jad.2023.12.070))
 - **`P-D3B5C439E4`** Sha S, Shen W, Yang Z et al. (2022). *Can Rehabilitative Travel Mobility improve the Quality of Life of Seasonal Affective Disorder Tourists?*. Frontiers in psychology · 1 cites · `10.3389/fpsyg.2022.976590` ([Source](https://doi.org/10.3389/fpsyg.2022.976590))
 - **`P-3BCAB2B336`** Stanak M, Strohmaier C (2020). *Ethics analysis of light and vitamin D therapies for seasonal affective disorder*. International journal of technology assessment in health care · 0 cites · `10.1017/s0266462320000884` ([Source](https://doi.org/10.1017/s0266462320000884))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FAC4C0E8DD`** Scarantino, Andrea (2018). *Emotion (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/emotion/))
 
 ## Epidemiology & Public Health (32) {#epidemiology_public_health}
 

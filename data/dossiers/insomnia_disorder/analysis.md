@@ -8,8 +8,8 @@ controversy_index: 95.0
 cross_discipline_index: 66.5
 research_depth_score: 99.7
 research_depth_tier: "Comprehensive"
-weird_pct: 83.0
-generated_from_sha256: "dc2ac68be2455a4f2b3ccc6459b98de823cbbda943e1b990d282c179a0643a6e"
+weird_pct: 82.9
+generated_from_sha256: "3e4c58114576f053896a6fdede69957bf71152ccd5e5b17d4d1e4ff27ab32841"
 computed_at: "2026-12-29T14:01:44.247276+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:01:44.247276+00:00"
 | Corpus Controversy Index | 95.0 / 100 |
 | Interdisciplinary Cohesion | 66.5 / 100 (2283 resolved links) |
 | BPS Framing Divergence | 50.7 / 100 |
-| WEIRD Institutional Share | 83.0% WEIRD / 17.0% Non-WEIRD |
+| WEIRD Institutional Share | 82.9% WEIRD / 17.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -74,9 +74,14 @@ computed_at: "2026-12-29T14:01:44.247276+00:00"
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Major Depressive Disorder | `COMORBID_WITH` | OR 39.8 | `literature_verified` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 64% | `literature_verified` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Major Neurocognitive Disorder (Alzheimer's Disease) | `COMORBID_WITH` | 56% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.0 | `literature_verified` |
-| Occupational Burnout | `COMORBID_WITH` | 56% | `literature_verified` |
+| Agoraphobia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.5 | `baseline_nosology` |
+| Circadian Rhythm Sleep-Wake Disorders | `DIFFERENTIAL_BOUNDARY` | OR 4.4 | `baseline_nosology` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
+| Alcohol Use Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |
+| Nightmare Disorder | `COMORBID_WITH` | OR 4.6 | `baseline_nosology` |

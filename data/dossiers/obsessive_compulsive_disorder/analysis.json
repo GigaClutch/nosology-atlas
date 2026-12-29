@@ -11,8 +11,8 @@
       "full_text_count": 42,
       "abstract_only_count": 325,
       "full_text_pct": 11.4,
-      "total_citations": 209795,
-      "median_citations": 217.0,
+      "total_citations": 209295,
+      "median_citations": 215.5,
       "median_sample_size": 2843,
       "empirical_with_sample_n": 15,
       "year_min": 1986,
@@ -382,12 +382,12 @@
       "historical": 6
     },
     "weird_analysis": {
-      "weird_pct": 88.8,
-      "non_weird_pct": 11.2,
-      "unknown_geo_count": 32,
-      "known_geo_count": 338,
+      "weird_pct": 88.7,
+      "non_weird_pct": 11.3,
+      "unknown_geo_count": 34,
+      "known_geo_count": 336,
       "by_region": {
-        "North America": 146,
+        "North America": 144,
         "Western & Northern Europe": 117,
         "East & Southeast Asia": 19,
         "Oceania": 18,
@@ -400,7 +400,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 130
+          "count": 128
         },
         {
           "country": "GB",
@@ -464,36 +464,145 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-8C82207524",
+          "P-E90C46A006",
+          "P-7955FE5CF7"
+        ],
+        "description": "Commonest mood disorder comorbidity, predominating in adults"
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-C656DA404E",
+          "P-72E661EF9B",
+          "P-3667F5B17C"
+        ],
+        "description": "Elevated OCD prevalence in youth with ADHD, higher among girls than boys"
+      },
+      {
+        "target_id": "tourette_disorder",
+        "target_name": "Tourette's Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-5A6BFD61B0",
+          "P-7955FE5CF7"
+        ],
+        "description": "Shared genetic risk with OCD in twin and genome-wide studies"
+      },
+      {
+        "target_id": "anorexia_nervosa",
+        "target_name": "Anorexia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-5A6BFD61B0",
+          "P-7955FE5CF7"
+        ],
+        "description": "Shared genetic risk with OCD in twin and genome-wide studies"
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-72E661EF9B"
+        ],
+        "description": "Noted as substantially overlapping and comorbid with OCD"
+      },
+      {
+        "target_id": "maladaptive_daydreaming",
+        "target_name": "Maladaptive Daydreaming",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-AFAD5C6BB5"
+        ],
+        "description": "Positively correlated with OCD across 40 studies (n=24,977)"
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 9.0,
+        "likelihood_score": 0.4,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-F651D720DA"
+        ],
+        "description": "Pooled 9% (95% CI 7-10%) co-occurring OCD prevalence in autism across 96 meta-analyzed studies"
+      }
+    ],
     "computed_at": "2026-12-29T14:13:48.640052+00:00"
   },
   "verified_edges": [
     {
-      "id": "adhd__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "adhd",
-      "target_id": "obsessive_compulsive_disorder",
+      "id": "major_depressive_disorder__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "major_depressive_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.72,
       "odds_ratio": null,
       "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Included in ENIGMA comparative neuroimaging study of psychiatric disorders",
+      "description": "Commonest mood disorder comorbidity, predominating in adults",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-1A6E7DD617",
-        "P-AFAD5C6BB5",
-        "P-E2BAF7167A"
+        "P-8C82207524",
+        "P-E90C46A006",
+        "P-7955FE5CF7"
       ],
-      "updated_at": "2026-12-28T14:48:53.961211+00:00"
+      "updated_at": "2026-12-29T16:56:02.565050+00:00"
+    },
+    {
+      "id": "adhd__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "adhd",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Elevated OCD prevalence in youth with ADHD, higher among girls than boys",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-C656DA404E",
+        "P-72E661EF9B",
+        "P-3667F5B17C"
+      ],
+      "updated_at": "2026-12-29T16:56:02.565088+00:00"
     },
     {
       "id": "obsessive_compulsive_disorder__comorbid_with__tourette_disorder",
-      "source_id": "tourette_disorder",
-      "target_id": "obsessive_compulsive_disorder",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "tourette_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.64,
-      "odds_ratio": 10.5,
-      "co_occurrence_pct": 40.0,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Shared genetic risk with OCD in twin and genome-wide studies",
       "evidence_source": "literature_verified",
@@ -501,23 +610,40 @@
         "P-5A6BFD61B0",
         "P-7955FE5CF7"
       ],
-      "updated_at": "2026-12-28T21:16:53.375005+00:00"
+      "updated_at": "2026-12-29T16:56:02.565105+00:00"
     },
     {
       "id": "anorexia_nervosa__comorbid_with__obsessive_compulsive_disorder",
       "source_id": "obsessive_compulsive_disorder",
       "target_id": "anorexia_nervosa",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 5.8,
-      "co_occurrence_pct": 30.0,
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
       "description": "Shared genetic risk with OCD in twin and genome-wide studies",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-5A6BFD61B0"
+        "P-5A6BFD61B0",
+        "P-7955FE5CF7"
       ],
-      "updated_at": "2026-12-28T21:16:53.375023+00:00"
+      "updated_at": "2026-12-29T16:56:02.565121+00:00"
+    },
+    {
+      "id": "obsessive_compulsive_disorder__comorbid_with__schizophrenia",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "schizophrenia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Noted as substantially overlapping and comorbid with OCD",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-72E661EF9B"
+      ],
+      "updated_at": "2026-12-29T16:56:02.565136+00:00"
     },
     {
       "id": "maladaptive_daydreaming__comorbid_with__obsessive_compulsive_disorder",
@@ -533,63 +659,15 @@
       "supporting_paper_ids": [
         "P-AFAD5C6BB5"
       ],
-      "updated_at": "2026-12-28T21:16:53.375050+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "obsessive_compulsive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.6,
-      "co_occurrence_pct": 42.0,
-      "directionality": "bidirectional",
-      "description": "Commonest mood disorder comorbidity, predominating in adults",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-8C82207524"
-      ],
-      "updated_at": "2026-12-28T21:16:53.374968+00:00"
-    },
-    {
-      "id": "obsessive_compulsive_disorder__comorbid_with__schizophrenia",
-      "source_id": "schizophrenia",
-      "target_id": "obsessive_compulsive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.8,
-      "co_occurrence_pct": 13.0,
-      "directionality": "bidirectional",
-      "description": "Obsessive-compulsive symptoms are frequent in schizophrenia-spectrum disorders and create first-contact differential diagnosis challenges",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-66617A8F43"
-      ],
-      "updated_at": "2026-12-28T21:19:18.703989+00:00"
-    },
-    {
-      "id": "binge_eating_disorder__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "binge_eating_disorder",
-      "target_id": "obsessive_compulsive_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Extensive genetic overlap noted between anorexia nervosa and OCD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-BE6EB78D31"
-      ],
-      "updated_at": "2026-12-29T08:50:16.068254+00:00"
+      "updated_at": "2026-12-29T16:56:02.565152+00:00"
     },
     {
       "id": "autism_spectrum_disorder__comorbid_with__obsessive_compulsive_disorder",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "obsessive_compulsive_disorder",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "autism_spectrum_disorder",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.4,
-      "odds_ratio": 5.2,
+      "odds_ratio": null,
       "co_occurrence_pct": 9.0,
       "directionality": "bidirectional",
       "description": "Pooled 9% (95% CI 7-10%) co-occurring OCD prevalence in autism across 96 meta-analyzed studies",
@@ -597,7 +675,7 @@
       "supporting_paper_ids": [
         "P-F651D720DA"
       ],
-      "updated_at": "2026-12-28T21:16:53.375071+00:00"
+      "updated_at": "2026-12-29T16:56:02.565173+00:00"
     }
   ]
 }

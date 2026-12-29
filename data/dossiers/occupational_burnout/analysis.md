@@ -8,8 +8,8 @@ controversy_index: 94.0
 cross_discipline_index: 81.4
 research_depth_score: 99.0
 research_depth_tier: "Comprehensive"
-weird_pct: 77.1
-generated_from_sha256: "cb5ae9eed84b44ba78bc007a9c856cc08e453a676a93f24520e5c7c35775b8f7"
+weird_pct: 76.9
+generated_from_sha256: "44113ef3591a143974d7bbf9a35e2d5cb796387c3dced7b02f0228fd8164bd12"
 computed_at: "2026-12-29T14:16:51.887470+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:16:51.887470+00:00"
 | Corpus Controversy Index | 94.0 / 100 |
 | Interdisciplinary Cohesion | 81.4 / 100 (1402 resolved links) |
 | BPS Framing Divergence | 42.4 / 100 |
-| WEIRD Institutional Share | 77.1% WEIRD / 22.9% Non-WEIRD |
+| WEIRD Institutional Share | 76.9% WEIRD / 23.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -72,5 +72,8 @@ computed_at: "2026-12-29T14:16:51.887470+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Major Depressive Disorder | `COMORBID_WITH` | 20.0% | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `SYMPTOM_OVERLAP` | 55.0% | `baseline_nosology` |
+| Adjustment Disorder | `SYMPTOM_OVERLAP` | 73% | `baseline_nosology` |

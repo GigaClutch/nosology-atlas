@@ -5,7 +5,7 @@ name: "Narcissistic Personality Disorder"
 paper_count: 249
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "473dd14abbb1689765198a352b23efc110e15f83b8ea5ebe2d899d51b65af894"
+generated_from_sha256: "c341652a0eff1f486d0692fca3a13e2f70ee0d988306956278856cdb346babd5"
 ---
 
 # Narcissistic Personality Disorder — Verified Bibliography & Source Catalog
@@ -240,8 +240,6 @@ Total verified works: **249** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (17) {#philosophy_of_psychiatry}
 
-- **`P-E04E0E1142`** Deweese-Boyd, Ian (2006). *Self-Deception (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/self-deception/))
-- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
 - **`P-F63807CA59`** Kernberg OF, Yeomans FE (2013). *Borderline personality disorder, bipolar disorder, depression, attention deficit/hyperactivity disorder, and narcissistic personality disorder: Practical differential diagnosis*. Bulletin of the Menninger Clinic · 56 cites · `10.1521/bumc.2013.77.1.1` ([Source](https://doi.org/10.1521/bumc.2013.77.1.1))
 - **`P-6449E083A5`** Cooper LD, Balsis S, Oltmanns TF (2012). *Self- and informant-reported perspectives on symptoms of narcissistic personality disorder*. Personality disorders · 20 cites · `10.1037/a0026576` ([Source](https://doi.org/10.1037/a0026576))
 - **`P-F9C7DD17C9`** Braamhorst W, Lobbestael J, Emons WH et al. (2015). *Sex Bias in Classifying Borderline and Narcissistic Personality Disorder*. The Journal of nervous and mental disease · 16 cites · `10.1097/nmd.0000000000000371` ([Source](https://doi.org/10.1097/nmd.0000000000000371))
@@ -257,6 +255,8 @@ Total verified works: **249** · Extracted: **0** · Open-access full texts: **2
 - **`P-4C5EEDF9AA`** Plisiecki H, Sterna A, Maciejewska E et al. (2026). *Computational phenomenology of self and time in borderline and narcissistic personality disorders: cross-group supervised semantic differential*. Scholarly source · 0 cites · `10.31234/osf.io/r8y6b_v1` ([Source](https://doi.org/10.31234/osf.io/r8y6b_v1))
 - **`P-A91EECCD3D`** Aladağ AE, Özgür A, Akbaş NB et al. (2026). *Detecting Narcissistic Personality Disorder Traits on Forums: Proof-of-Concept Study*. Journal of medical Internet research · 0 cites · `10.2196/75799` ([Source](https://doi.org/10.2196/75799))
 - **`P-9FEF4A2D5D`** Ovcharuk O, Mazurets O, Molchanova M et al. (2025). *Detecting Mental Disorders in Social Media Using a Transformer-Based Ensemble of Binary Classifiers*. Scholarly source · 0 cites · `10.64898/2025.12.16.25342390` ([Source](https://doi.org/10.64898/2025.12.16.25342390))
+- **`P-E04E0E1142`** Deweese-Boyd, Ian (2006). *Self-Deception (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/self-deception/))
+- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
 
 ## Epidemiology & Public Health (14) {#epidemiology_public_health}
 

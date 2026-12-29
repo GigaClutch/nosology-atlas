@@ -5,7 +5,7 @@ name: "Acute Stress Disorder"
 paper_count: 272
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "93bea57d42c0e77cdc44f0229bf37cd5df533ad6888955bffa1de340024a68ad"
+generated_from_sha256: "390d21e9c879f34f24c0cf7a6fced6df8952713d26564807689a3908a0adf422"
 ---
 
 # Acute Stress Disorder — Verified Bibliography & Source Catalog
@@ -219,8 +219,6 @@ Total verified works: **272** · Extracted: **0** · Open-access full texts: **2
 
 ## Philosophy of Psychiatry (14) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/memory/))
 - **`P-99243728DE`** Beck JG, Coffey SF (2007). *Assessment and treatment of PTSD after a motor vehicle collision: Empirical findings and clinical observations*. Professional psychology, research and practice · 38 cites · `10.1037/0735-7028.38.6.629` ([Source](https://doi.org/10.1037/0735-7028.38.6.629))
 - **`P-A796A1F2BD`** Goebel S, Strenge H, Mehdorn HM (2012). *Acute stress in patients with brain cancer during primary care*. Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer · 27 cites · `10.1007/s00520-011-1225-6` ([Source](https://doi.org/10.1007/s00520-011-1225-6))
 - **`P-AA5984CC3D`** Armour C, Shevlin M, Elklit A et al. (2012). *A Latent Growth Mixture Modeling Approach to PTSD Symptoms in Rape Victims*. Traumatology · 25 cites · `10.1177/1534765610395627` ([Source](https://doi.org/10.1177/1534765610395627))
@@ -233,6 +231,8 @@ Total verified works: **272** · Extracted: **0** · Open-access full texts: **2
 - **`P-A6C47E0425`** Karam E, Saab D, Al Barathie J et al. (2022). *Predictors and severity of probable acute stress disorder following the Beirut Port Blast*. European journal of psychotraumatology · 11 cites · `10.1080/20008198.2022.2040232` ([Source](https://doi.org/10.1080/20008198.2022.2040232))
 - **`P-78AFC47BCB`** Hendriks GJ, Janssen N, Robertson L et al. (2024). *Cognitive behavioural therapy and third-wave approaches for anxiety and related disorders in older people*. The Cochrane database of systematic reviews · 9 cites · `10.1002/14651858.cd007674.pub3` ([Source](https://doi.org/10.1002/14651858.cd007674.pub3))
 - **`P-9CD4BBFF82`** von Känel R, Schmid JP, Meister-Langraf RE et al. (2021). *Pharmacotherapy in the Management of Anxiety and Pain During Acute Coronary Syndromes and the Risk of Developing Symptoms of Posttraumatic Stress Disorder*. Journal of the American Heart Association · 8 cites · `10.1161/jaha.120.018762` ([Source](https://doi.org/10.1161/jaha.120.018762))
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-AC362D1B39`** Michaelian, Kourken (2017). *Memory (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/memory/))
 
 ## Epidemiology & Public Health (50) {#epidemiology_public_health}
 

@@ -5,7 +5,7 @@ name: "Complex Post-Traumatic Stress Disorder"
 paper_count: 159
 extracted_count: 43
 full_text_count: 30
-generated_from_sha256: "e49fb96a7fb00f4207708e2ce445ba6b9767913fb9666f01a5fbf3ab2381683b"
+generated_from_sha256: "150fe7dc0f300d8634932e537048b48163f5238e70bdae0efa84c7402ad33141"
 ---
 
 # Complex Post-Traumatic Stress Disorder — Verified Bibliography & Source Catalog
@@ -486,7 +486,7 @@ Total verified works: **159** · Extracted: **43** · Open-access full texts: **
 ## Philosophy of Psychiatry (4) {#philosophy_of_psychiatry}
 
 ### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
 - **Design:** `philosophical_review` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 40% Psy / 35% Soc
 - *Conceptual Foundations:* Mental disorder concepts are contested between folk psychology (common-sense understandings) and medical psychiatry (scientific understandings), with inconsistencies at boundaries where mental disorders meet other disorder types
 - *Taxonomy Debate:* Folk psychology may be inadequate for scientific taxonomical discovery of hidden causal structures of mental disorders; common-sense concepts may not correspond to scientifically tractable categories
@@ -496,9 +496,9 @@ Total verified works: **159** · Extracted: **43** · Open-access full texts: **
 
 ### Additional Surveyed Works (3)
 
-- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 - **`P-4D447172D1`** Rácz A, Horváth Z, Vizin G et al. (2023). *Measuring post-traumatic stress disorder and complex post-traumatic stress disorder using the International Trauma Questionnaire: results from a Hungarian clinical and non-clinical sample*. European journal of psychotraumatology · 13 cites · `10.1080/20008066.2022.2152929` ([Source](https://doi.org/10.1080/20008066.2022.2152929))
 - **`P-F72EAB9C1A`** Cyr G, Bélanger C, Godbout N (2022). *French translation and validation of the International Trauma Questionnaire in a Canadian community sample*. Child abuse & neglect · 10 cites · `10.1016/j.chiabu.2022.105627` ([Source](https://doi.org/10.1016/j.chiabu.2022.105627))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
 ## Epidemiology & Public Health (16) {#epidemiology_public_health}
 

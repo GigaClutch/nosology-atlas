@@ -5,7 +5,7 @@ name: "Bulimia Nervosa"
 paper_count: 306
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "c0bf2e1b7313bcb5ad9baa983161e9c96b595ff43a2b2e649184c5e73eed86d5"
+generated_from_sha256: "274d3afb0c6a03156c5b2794f3fc8e195a036f950053a2b90bd05cb8b050f3a9"
 ---
 
 # Bulimia Nervosa — Verified Bibliography & Source Catalog
@@ -383,13 +383,13 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 ## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
 ### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
-*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/agency/)
+*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/agency/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 70% Psy / 20% Soc
 - *interdisciplinary interfaces:* Philosophical accounts debate whether agency reduces to reason-guided intentional action or spans multiple forms of agency, informing conceptual tensions around loss-of-control bingeing and compensatory purging.
 > “To some extent, this focus on the notion of agency has been fuelled by a resistance to the assimilation of agency to intentional action.” *(verified verbatim)*
 
 ### `P-944D2E6425` Bodily Awareness (Stanford Encyclopedia of Philosophy)
-*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
+*de Vignemont, Frédérique* (2011). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/bodily-awareness/)
 - **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 55% Psy / 15% Soc
 - *interdisciplinary interfaces:* Philosophical analysis differentiates internal first-person bodily sensations (including hunger, pain, and proprioception) from external perception of the body, clarifying epistemic foundations of distorted body awareness.
 > “One way to characterize it is to say that many bodies, including our own, can appear to us from the outside but only our own body appears to us from the inside .” *(verified verbatim)*

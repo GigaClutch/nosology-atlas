@@ -11,8 +11,8 @@
       "full_text_count": 19,
       "abstract_only_count": 255,
       "full_text_pct": 6.8,
-      "total_citations": 170374,
-      "median_citations": 237.5,
+      "total_citations": 169874,
+      "median_citations": 226.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1978,
@@ -308,11 +308,7 @@
       "resolved_reference_edges": 1027,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -330,10 +326,10 @@
     "weird_analysis": {
       "weird_pct": 88.3,
       "non_weird_pct": 11.7,
-      "unknown_geo_count": 14,
-      "known_geo_count": 266,
+      "unknown_geo_count": 16,
+      "known_geo_count": 264,
       "by_region": {
-        "North America": 119,
+        "North America": 117,
         "Western & Northern Europe": 81,
         "Southern & Eastern Europe": 21,
         "East & Southeast Asia": 10,
@@ -346,7 +342,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 110
+          "count": 108
         },
         {
           "country": "GB",
@@ -387,8 +383,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 74.4,
       "tier": "Substantial",
@@ -410,22 +406,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T10:04:36.287392+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "adhd__comorbid_with__specific_learning_disorder",
-      "source_id": "adhd",
-      "target_id": "specific_learning_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.2,
-      "co_occurrence_pct": 40.0,
-      "directionality": "bidirectional",
-      "description": "Listed as neurodivergent condition joined with ADHD in neurodiversity movement",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-5D108AACA8"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961311+00:00"
-    }
-  ]
+  "verified_edges": []
 }

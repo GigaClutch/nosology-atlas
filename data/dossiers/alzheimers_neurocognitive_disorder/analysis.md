@@ -8,8 +8,8 @@ controversy_index: 92.5
 cross_discipline_index: 83.1
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
-weird_pct: 90.0
-generated_from_sha256: "d9761e252673cb7d79418622615afe68be29f43a4c4a5ab953f7925d8cf3f3c6"
+weird_pct: 89.9
+generated_from_sha256: "9c37aa1b330a7d4666e47715012b6f5e8b0db6343cde6c0f994dd72515149db2"
 computed_at: "2026-12-29T14:15:05.337980+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-29T14:15:05.337980+00:00"
 | Corpus Controversy Index | 92.5 / 100 |
 | Interdisciplinary Cohesion | 83.1 / 100 (1370 resolved links) |
 | BPS Framing Divergence | 60.9 / 100 |
-| WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
+| WEIRD Institutional Share | 89.9% WEIRD / 10.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -73,6 +73,6 @@ computed_at: "2026-12-29T14:15:05.337980+00:00"
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Vascular Neurocognitive Disorder | `COMORBID_WITH` | OR 6.0 | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 2.1 | `literature_verified` |
-| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Vascular Neurocognitive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 80.0% | `literature_verified` |
+| Delirium | `COMORBID_WITH` | OR 6.5 | `baseline_nosology` |

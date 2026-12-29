@@ -11,8 +11,8 @@
       "full_text_count": 20,
       "abstract_only_count": 208,
       "full_text_pct": 8.7,
-      "total_citations": 91780,
-      "median_citations": 268,
+      "total_citations": 91280,
+      "median_citations": 268.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1999,
@@ -279,11 +279,7 @@
       "resolved_reference_edges": 1220,
       "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
     },
-    "bps_overall": {
-      "bio": 0.34,
-      "psycho": 0.33,
-      "social": 0.33
-    },
+    "bps_overall": null,
     "bps_by_discipline": {},
     "bps_by_era": {},
     "evidence_pyramid": {
@@ -300,10 +296,10 @@
     "weird_analysis": {
       "weird_pct": 96.3,
       "non_weird_pct": 3.7,
-      "unknown_geo_count": 12,
-      "known_geo_count": 217,
+      "unknown_geo_count": 14,
+      "known_geo_count": 215,
       "by_region": {
-        "North America": 105,
+        "North America": 103,
         "Western & Northern Europe": 84,
         "Southern & Eastern Europe": 12,
         "Oceania": 8,
@@ -316,7 +312,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 93
+          "count": 91
         },
         {
           "country": "GB",
@@ -357,8 +353,8 @@
       ]
     },
     "epistemic_distribution": {},
-    "validity_index": 55.0,
-    "controversy_index": 50.0,
+    "validity_index": null,
+    "controversy_index": null,
     "research_depth": {
       "score": 73.6,
       "tier": "Substantial",
@@ -380,44 +376,5 @@
     "comorbidity_updates": [],
     "computed_at": "2026-12-29T14:36:24.799541+00:00"
   },
-  "verified_edges": [
-    {
-      "id": "adhd__comorbid_with__intellectual_developmental_disorder",
-      "source_id": "adhd",
-      "target_id": "intellectual_developmental_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Accompanying intellectual or language impairments are frequent in ASD",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-FEDAA22C14",
-        "P-CB61C5180D"
-      ],
-      "updated_at": "2026-12-28T14:48:53.961178+00:00"
-    },
-    {
-      "id": "autism_spectrum_disorder__comorbid_with__intellectual_developmental_disorder",
-      "source_id": "autism_spectrum_disorder",
-      "target_id": "intellectual_developmental_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.54,
-      "odds_ratio": 7.5,
-      "co_occurrence_pct": 31.0,
-      "directionality": "bidirectional",
-      "description": "Cited alongside ASD as a key comorbidity informed by epilepsy classification",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-07FF51DB61",
-        "P-FEDAA22C14",
-        "P-5F45B8ACAE",
-        "P-96A82ECF44",
-        "P-DD32C36265",
-        "P-5C92857A65"
-      ],
-      "updated_at": "2026-12-28T21:23:29.674353+00:00"
-    }
-  ]
+  "verified_edges": []
 }

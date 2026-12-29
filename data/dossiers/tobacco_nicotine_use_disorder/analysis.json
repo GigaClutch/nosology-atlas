@@ -11,8 +11,8 @@
       "full_text_count": 22,
       "abstract_only_count": 272,
       "full_text_pct": 7.3,
-      "total_citations": 156928,
-      "median_citations": 130.0,
+      "total_citations": 156428,
+      "median_citations": 123.5,
       "median_sample_size": 416,
       "empirical_with_sample_n": 17,
       "year_min": 1978,
@@ -373,12 +373,12 @@
       "rct": 6
     },
     "weird_analysis": {
-      "weird_pct": 89.2,
-      "non_weird_pct": 10.8,
-      "unknown_geo_count": 16,
-      "known_geo_count": 286,
+      "weird_pct": 89.1,
+      "non_weird_pct": 10.9,
+      "unknown_geo_count": 18,
+      "known_geo_count": 284,
       "by_region": {
-        "North America": 187,
+        "North America": 185,
         "Western & Northern Europe": 41,
         "Oceania": 16,
         "East & Southeast Asia": 12,
@@ -391,7 +391,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 179
+          "count": 177
         },
         {
           "country": "GB",
@@ -455,17 +455,70 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": 80.0,
+        "likelihood_score": 0.83,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-EFCBDB0846",
+          "P-085B5F2494"
+        ],
+        "description": "Analyzed in relation to nicotine dependence and self-medication of subjective distress."
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-EFCBDB0846"
+        ],
+        "description": "Discussed as comorbid with substance use disorders driven by painful affect self-medication."
+      },
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 50.0,
+        "likelihood_score": 0.65,
+        "supporting_paper_count": 4,
+        "supporting_paper_ids": [
+          "P-474608E1AD",
+          "P-BA47B98002",
+          "P-A81FDDB1AB",
+          "P-A8890B0590"
+        ],
+        "description": "Compared alongside nicotine dependence regarding ALDH2 vs nAChR susceptibility loci and missing heritability."
+      },
+      {
+        "target_id": "bipolar_i_disorder",
+        "target_name": "Bipolar I Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 72.6,
+        "likelihood_score": 0.79,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A81FDDB1AB"
+        ],
+        "description": "Bidirectional onset risk; 72.6% of comorbid BD-I+ND cases were BD-prior (n=386) vs. ND-prior (n=135)."
+      }
+    ],
     "computed_at": "2026-12-29T14:01:08.011842+00:00"
   },
   "verified_edges": [
     {
       "id": "schizophrenia__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "schizophrenia",
-      "target_id": "tobacco_nicotine_use_disorder",
+      "source_id": "tobacco_nicotine_use_disorder",
+      "target_id": "schizophrenia",
       "relationship_type": "COMORBID_WITH",
       "likelihood_score": 0.83,
-      "odds_ratio": 6.5,
+      "odds_ratio": null,
       "co_occurrence_pct": 80.0,
       "directionality": "bidirectional",
       "description": "Analyzed in relation to nicotine dependence and self-medication of subjective distress.",
@@ -474,42 +527,7 @@
         "P-EFCBDB0846",
         "P-085B5F2494"
       ],
-      "updated_at": "2026-12-28T21:10:40.852395+00:00"
-    },
-    {
-      "id": "bipolar_i_disorder__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "tobacco_nicotine_use_disorder",
-      "target_id": "bipolar_i_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.79,
-      "odds_ratio": null,
-      "co_occurrence_pct": 72.6,
-      "directionality": "bidirectional",
-      "description": "Bidirectional onset risk; 72.6% of comorbid BD-I+ND cases were BD-prior (n=386) vs. ND-prior (n=135).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-A81FDDB1AB"
-      ],
-      "updated_at": "2026-12-28T21:10:40.852475+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "alcohol_use_disorder",
-      "target_id": "tobacco_nicotine_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.65,
-      "odds_ratio": 5.8,
-      "co_occurrence_pct": 50.0,
-      "directionality": "bidirectional",
-      "description": "Compared alongside nicotine dependence regarding ALDH2 vs nAChR susceptibility loci and missing heritability.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-474608E1AD",
-        "P-BA47B98002",
-        "P-A81FDDB1AB",
-        "P-A8890B0590"
-      ],
-      "updated_at": "2026-12-28T21:10:40.852457+00:00"
+      "updated_at": "2026-12-29T16:55:57.930757+00:00"
     },
     {
       "id": "post_traumatic_stress_disorder__comorbid_with__tobacco_nicotine_use_disorder",
@@ -525,23 +543,42 @@
       "supporting_paper_ids": [
         "P-EFCBDB0846"
       ],
-      "updated_at": "2026-12-28T21:10:40.852434+00:00"
+      "updated_at": "2026-12-29T16:55:57.930831+00:00"
     },
     {
-      "id": "bipolar_ii_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "id": "alcohol_use_disorder__comorbid_with__tobacco_nicotine_use_disorder",
       "source_id": "tobacco_nicotine_use_disorder",
-      "target_id": "bipolar_ii_disorder",
+      "target_id": "alcohol_use_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.54,
+      "likelihood_score": 0.65,
       "odds_ratio": null,
-      "co_occurrence_pct": 32.0,
+      "co_occurrence_pct": 50.0,
       "directionality": "bidirectional",
-      "description": "32% of Costa Rican pedigree sample met bipolar disorder criteria and 32% met lifetime nicotine dependence, with significant genetic correlation.",
+      "description": "Compared alongside nicotine dependence regarding ALDH2 vs nAChR susceptibility loci and missing heritability.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
+        "P-474608E1AD",
+        "P-BA47B98002",
+        "P-A81FDDB1AB",
         "P-A8890B0590"
       ],
-      "updated_at": "2026-12-28T21:10:40.852492+00:00"
+      "updated_at": "2026-12-29T16:55:57.930894+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "tobacco_nicotine_use_disorder",
+      "target_id": "bipolar_i_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.79,
+      "odds_ratio": null,
+      "co_occurrence_pct": 72.6,
+      "directionality": "bidirectional",
+      "description": "Bidirectional onset risk; 72.6% of comorbid BD-I+ND cases were BD-prior (n=386) vs. ND-prior (n=135).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A81FDDB1AB"
+      ],
+      "updated_at": "2026-12-29T16:55:57.930934+00:00"
     }
   ]
 }

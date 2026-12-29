@@ -11,7 +11,7 @@
       "full_text_count": 30,
       "abstract_only_count": 232,
       "full_text_pct": 10.2,
-      "total_citations": 460989,
+      "total_citations": 460489,
       "median_citations": 740.0,
       "median_sample_size": 208,
       "empirical_with_sample_n": 11,
@@ -379,10 +379,10 @@
     "weird_analysis": {
       "weird_pct": 90.2,
       "non_weird_pct": 9.8,
-      "unknown_geo_count": 6,
-      "known_geo_count": 287,
+      "unknown_geo_count": 8,
+      "known_geo_count": 285,
       "by_region": {
-        "North America": 157,
+        "North America": 155,
         "Western & Northern Europe": 70,
         "Southern & Eastern Europe": 19,
         "East & Southeast Asia": 15,
@@ -396,7 +396,7 @@
       "top_countries": [
         {
           "country": "US",
-          "count": 147
+          "count": 145
         },
         {
           "country": "GB",
@@ -460,32 +460,87 @@
       "has_global_timeline": true,
       "is_audited": true
     },
-    "comorbidity_updates": [],
+    "comorbidity_updates": [
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-617D9A7253"
+        ],
+        "description": "Highlighted as a primary differential diagnosis requiring differentiation from complex PTSD."
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 5,
+        "supporting_paper_ids": [
+          "P-48EF17D945",
+          "P-C027DD3EF4",
+          "P-D0EAB83F5A",
+          "P-BE2074082E",
+          "P-9FBE6C0A4F"
+        ],
+        "description": "Introduction notes PTSD is commonly comorbid with depression, substance use, and anxiety disorders."
+      },
+      {
+        "target_id": "adjustment_disorder",
+        "target_name": "Adjustment Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-0FB7BDF36E",
+          "P-9FBE6C0A4F"
+        ],
+        "description": "Highlighted as an essential differential diagnosis when evaluating cancer-related distress."
+      }
+    ],
     "computed_at": "2026-12-29T14:03:42.136175+00:00"
   },
   "verified_edges": [
     {
-      "id": "complex_ptsd__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "complex_ptsd",
-      "target_id": "post_traumatic_stress_disorder",
+      "id": "borderline_personality_disorder__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "post_traumatic_stress_disorder",
+      "target_id": "borderline_personality_disorder",
       "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.65,
+      "likelihood_score": 0.56,
       "odds_ratio": null,
-      "co_occurrence_pct": 50.0,
+      "co_occurrence_pct": null,
       "directionality": "bidirectional",
-      "description": "Marked overlap with DID; better-researched with validated treatment options",
+      "description": "Highlighted as a primary differential diagnosis requiring differentiation from complex PTSD.",
       "evidence_source": "literature_verified",
       "supporting_paper_ids": [
-        "P-59A59864FE",
-        "P-617D9A7253",
-        "P-F1728DBEDF",
-        "P-790F8361DD",
-        "P-DED0A08CCB",
-        "P-C29A7F76DE",
-        "P-E1F3BDC83A",
-        "P-E80C17C937"
+        "P-617D9A7253"
       ],
-      "updated_at": "2026-12-28T14:57:48.117391+00:00"
+      "updated_at": "2026-12-29T16:55:59.393695+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "post_traumatic_stress_disorder",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Introduction notes PTSD is commonly comorbid with depression, substance use, and anxiety disorders.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-48EF17D945",
+        "P-C027DD3EF4",
+        "P-D0EAB83F5A",
+        "P-BE2074082E",
+        "P-9FBE6C0A4F"
+      ],
+      "updated_at": "2026-12-29T16:55:59.393733+00:00"
     },
     {
       "id": "adjustment_disorder__comorbid_with__post_traumatic_stress_disorder",
@@ -502,136 +557,7 @@
         "P-0FB7BDF36E",
         "P-9FBE6C0A4F"
       ],
-      "updated_at": "2026-12-28T21:19:51.062055+00:00"
-    },
-    {
-      "id": "major_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "major_depressive_disorder",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.64,
-      "odds_ratio": 6.2,
-      "co_occurrence_pct": 50.0,
-      "directionality": "bidirectional",
-      "description": "CES-D depression correlated strongly with PC-PTSD (r = 0.538, p < 0.001) among Eritrean refugees.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-C027DD3EF4",
-        "P-D0EAB83F5A"
-      ],
-      "updated_at": "2026-12-28T21:19:51.062036+00:00"
-    },
-    {
-      "id": "borderline_personality_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "post_traumatic_stress_disorder",
-      "target_id": "borderline_personality_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 6.4,
-      "co_occurrence_pct": 48.0,
-      "directionality": "bidirectional",
-      "description": "Highlighted as a primary differential diagnosis requiring differentiation from complex PTSD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-617D9A7253"
-      ],
-      "updated_at": "2026-12-28T21:19:51.061995+00:00"
-    },
-    {
-      "id": "alcohol_use_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "post_traumatic_stress_disorder",
-      "target_id": "alcohol_use_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": 4.1,
-      "co_occurrence_pct": 42.0,
-      "directionality": "bidirectional",
-      "description": "PTSD symptoms linked to alcohol dependence via affect lability in veteran cohort",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-9F50819FB4"
-      ],
-      "updated_at": "2026-12-28T21:09:32.905370+00:00"
-    },
-    {
-      "id": "post_traumatic_stress_disorder__comorbid_with__tobacco_nicotine_use_disorder",
-      "source_id": "tobacco_nicotine_use_disorder",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Discussed as comorbid with substance use disorders driven by painful affect self-medication.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-EFCBDB0846"
-      ],
-      "updated_at": "2026-12-28T21:10:40.852434+00:00"
-    },
-    {
-      "id": "post_traumatic_stress_disorder__comorbid_with__specific_phobia",
-      "source_id": "specific_phobia",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Post-traumatic anxiety syndromes including specific phobia co-occur within broader trauma sequelae",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-25A1BDBD4F"
-      ],
-      "updated_at": "2026-12-28T21:14:23.178300+00:00"
-    },
-    {
-      "id": "bipolar_ii_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "bipolar_ii_disorder",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Co-occurred with BD-II in a Fukushima disaster relief worker, initially masked by hypomania",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-0D68B88E2A"
-      ],
-      "updated_at": "2026-12-28T21:24:40.930002+00:00"
-    },
-    {
-      "id": "persistent_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "persistent_depressive_disorder",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.56,
-      "odds_ratio": null,
-      "co_occurrence_pct": null,
-      "directionality": "bidirectional",
-      "description": "Local Haitian distress themes overlapped constructs of depression, dysthymia, anxiety, and PTSD.",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-D1D7540E24"
-      ],
-      "updated_at": "2026-12-29T09:08:59.275342+00:00"
-    },
-    {
-      "id": "panic_disorder__comorbid_with__post_traumatic_stress_disorder",
-      "source_id": "panic_disorder",
-      "target_id": "post_traumatic_stress_disorder",
-      "relationship_type": "COMORBID_WITH",
-      "likelihood_score": 0.54,
-      "odds_ratio": null,
-      "co_occurrence_pct": 32.2,
-      "directionality": "bidirectional",
-      "description": "Post-illness point prevalence following severe coronavirus infection (95% CI 23.7–42.0%).",
-      "evidence_source": "literature_verified",
-      "supporting_paper_ids": [
-        "P-DADEA872C2"
-      ],
-      "updated_at": "2026-12-28T21:22:25.775958+00:00"
+      "updated_at": "2026-12-29T16:55:59.393751+00:00"
     }
   ]
 }

@@ -5,7 +5,7 @@ name: "Neurasthenia (Historical / Culture-Linked)"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "512f7748387de5786c2904e14a56d509c6df36ce1f3c736a2b782f51f71df6c2"
+generated_from_sha256: "f1343ab273a6078266ca0a3d86fec0e242058f4c977c89ca09156fbe78944f48"
 ---
 
 # Neurasthenia (Historical / Culture-Linked) — Verified Bibliography & Source Catalog
@@ -59,9 +59,9 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-6FEE02ADF7`** Michael J. Sateia, Daniel J. Buysse, Andrew D. Krystal et al. (2017). *Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline*. Journal of Clinical Sleep Medicine · 1868 cites · `10.5664/jcsm.6470` ([Source](https://doi.org/10.5664/jcsm.6470))
 - **`P-B7BFCDEE64`** Arthur M. Kleinman, Peter Benson (2006). *Anthropology in the Clinic: The Problem of Cultural Competency and How to Fix It*. PLoS Medicine · 1584 cites · `10.1371/journal.pmed.0030294` ([Source](https://doi.org/10.1371/journal.pmed.0030294))
 - **`P-6EB4B5918E`** Geoffrey M. Reed, Michael B. First, Cary S. Kogan et al. (2019). *Innovations and changes in the ICD‐11 classification of mental, behavioural and neurodevelopmental disorders*. World Psychiatry · 1029 cites · `10.1002/wps.20611` ([Source](https://doi.org/10.1002/wps.20611))
-- **`P-5BCD9B1972`** Mallon, Ron (2008). *Naturalistic Approaches to Social Construction (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/social-construction-naturalistic/))
-- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 - **`P-F7D8EE9EAC`** M Y Zhang (1989). *The diagnosis and phenomenology of neurasthenia. A Shanghai study*. Culture, medicine and psychiatry · 19 cites · `10.1007/bf02220659` ([Source](https://doi.org/10.1007/bf02220659))
+- **`P-5BCD9B1972`** Mallon, Ron (2008). *Naturalistic Approaches to Social Construction (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/social-construction-naturalistic/))
+- **`P-FD9B0498AB`** Murphy, Dominic (2008). *Concepts of Disease and Health (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/health-disease/))
 
 ## Epidemiology & Public Health (5) {#epidemiology_public_health}
 

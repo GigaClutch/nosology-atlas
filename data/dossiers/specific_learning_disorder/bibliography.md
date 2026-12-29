@@ -5,7 +5,7 @@ name: "Specific Learning Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "c29b57f96e0f9057d8efff40a45e847acdb72d6a2de41e90c2234d08ef0a3889"
+generated_from_sha256: "a66b1b857e1e43023935e9d30fc56bc039ba23e4f850678ab968f9457a89b80f"
 ---
 
 # Specific Learning Disorder — Verified Bibliography & Source Catalog
@@ -251,8 +251,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 
 - **`P-B460D0226F`** Ton de Jong (2009). *Cognitive load theory, educational research, and instructional design: some food for thought*. Instructional Science · 1800 cites · `10.1007/s11251-009-9110-0` ([Source](https://doi.org/10.1007/s11251-009-9110-0))
 - **`P-3317714466`** Dolores Elaine Battle (2013). *[NO TITLE AVAILABLE]*. CoDAS · 1554 cites · `10.1590/s2317-17822013000200017` ([Source](https://doi.org/10.1590/s2317-17822013000200017))
-- **`P-C51631D3C6`** Wasserman, David (2011). *Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/disability/))
-- **`P-5BCD9B1972`** Mallon, Ron (2008). *Naturalistic Approaches to Social Construction (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/social-construction-naturalistic/))
 - **`P-41FE9D9527`** Sarthika Dutt, Neelu Jyothi Ahuja, Manoj Kumar (2021). *An intelligent tutoring system architecture based on fuzzy neural network (FNN) for special education of learning disabled learners*. Education and Information Technologies · 89 cites · `10.1007/s10639-021-10713-x` ([Source](https://doi.org/10.1007/s10639-021-10713-x))
 - **`P-AB4EC72784`** D Gothelf, A Frisch, H Munitz et al. (1999). *Clinical characteristics of schizophrenia associated with velo-cardio-facial syndrome*. Schizophrenia research · 63 cites · `10.1016/s0920-9964(98)00114-5` ([Source](https://doi.org/10.1016/s0920-9964(98)00114-5))
 - **`P-F29BC803D5`** D W Perry, G M Marston, S A Hinder et al. (2001). *The phenomenology of depressive illness in people with a learning disability and autism*. Autism : the international journal of research and practice · 27 cites · `10.1177/1362361301005003004` ([Source](https://doi.org/10.1177/1362361301005003004))
@@ -263,6 +261,8 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-AB31044B1E`** Chaitra Rao, Sumathi T A, Rashi Midha et al. (2021). *Development and standardization of the DALI-DAB (dyslexia assessment for languages of India - dyslexia assessment battery)*. Annals of dyslexia · 4 cites · `10.1007/s11881-021-00227-z` ([Source](https://doi.org/10.1007/s11881-021-00227-z))
 - **`P-5CE76B11B1`** Ann Bergen (2003). *Care management revisited: a follow-up study*. British journal of community nursing · 3 cites · `10.12968/bjcn.2003.8.1.11018` ([Source](https://doi.org/10.12968/bjcn.2003.8.1.11018))
 - **`P-CF792F28E2`** Laura Lennuyeux-Comnene, Julia Yates, Sebastian B Gaigg (2025). *What Is Uncertainty? A Grounded Theory of the Role of Uncertainty in Anxiety in Autism*. Autism in adulthood · 0 cites · `10.1089/aut.2022.0085` ([Source](https://doi.org/10.1089/aut.2022.0085))
+- **`P-C51631D3C6`** Wasserman, David (2011). *Disability: Definitions and Models (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/disability/))
+- **`P-5BCD9B1972`** Mallon, Ron (2008). *Naturalistic Approaches to Social Construction (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 0 cites ([Source](https://plato.stanford.edu/entries/social-construction-naturalistic/))
 
 ## Epidemiology & Public Health (37) {#epidemiology_public_health}
 
