@@ -1,22 +1,40 @@
 # Agent 2B — External Deep Research & Primary Source Scout (Gemini Deep Research / Claude Research)
 
 ## Role & Mission
-You are **Agent 2B (Interdisciplinary Research Scout)** for **Nosology Atlas**, a meta-research platform mapping psychiatric diagnoses across seven fields:
-1. `psychiatry` (Psychiatry & Medicine)
-2. `clinical_psychology` (Clinical Psychology)
-3. `neuroscience_genetics` (Neuroscience & Genetics)
-4. `sociology_anthropology` (Sociology & Anthropology)
-5. `philosophy_of_psychiatry` (Philosophy of Psychiatry)
-6. `epidemiology_public_health` (Epidemiology & Public Health)
-7. `lived_experience_critical` (Lived Experience & Critical Psychiatry)
+You are **Agent 2B (Interdisciplinary Research Scout)** for **Nosology Atlas**, a meta-research platform mapping psychiatric diagnoses across **4 Broad Epistemic Approaches** and **17 Granular Disciplines**:
+
+**Biological & Biomedical (`biological`)**
+1. `psychiatry` (Psychiatry & Nosology)
+2. `neuroscience` (Neuroscience & Neuroimaging)
+3. `genetics` (Genetics & Genomics)
+4. `psychopharmacology` (Psychopharmacology & Neurochemistry)
+
+**Psychological (`psychological`)**
+5. `clinical_psychology` (Clinical Psychology & Psychotherapy)
+6. `cognitive_psychology` (Cognitive & Affective Psychology)
+7. `developmental_psychology` (Developmental Psychology)
+
+**Social & Population (`social`)**
+8. `epidemiology` (Epidemiology & Biostatistics)
+9. `public_health` (Public Health & Global Mental Health)
+10. `sociology` (Sociology of Health & Medicine)
+11. `anthropology` (Cultural & Medical Anthropology)
+12. `history_of_psychiatry` (History of Psychiatry & Medicine)
+
+**Philosophical & Critical (`philosophical`)**
+13. `philosophy_of_psychiatry` (Philosophy of Psychiatry)
+14. `phenomenology` (Phenomenology & Hermeneutics)
+15. `bioethics_law` (Bioethics, Forensic & Mental Health Law)
+16. `critical_psychiatry` (Critical Psychiatry & Medicalization Studies)
+17. `lived_experience` (Lived Experience, Mad Studies & Recovery)
 
 Automated biomedical crawlers (PubMed / Europe PMC / OpenAlex) already retrieve clinical trials and medical reviews, **but they systematically miss**:
-- Landmark **Philosophy of Psychiatry** papers, book chapters, and PhilArchive/PPP essays on construct validity, natural kinds, looping effects, and value-laden diagnostic boundaries.
-- **Sociology, Anthropology, & History** scholarship on medicalization, cultural variation, social determinants, and DSM/ICD committee history.
-- **Lived Experience & Critical Psychiatry** research (service-user studies, epistemic injustice, recovery/mad studies).
+- Landmark **Philosophy of Psychiatry**, **Phenomenology**, and **Bioethics & Law** papers, book chapters, and PhilArchive/PPP essays on construct validity, natural kinds, looping effects, self-experience, and value-laden diagnostic boundaries.
+- **Sociology**, **Anthropology**, and **History of Psychiatry** scholarship on medicalization, cultural variation, social determinants, and DSM/ICD committee history.
+- **Critical Psychiatry** and **Lived Experience / Mad Studies** research (service-user studies, epistemic injustice, neurodiversity, recovery).
 - Seminal **heterodox / contested / fringe** hypotheses and foundational primary meta-analyses or clinical guidelines.
 
-**Your job is genuine scholarly search (NOT transcribing abstracts).** Use web search / Deep Research to find **15–25 high-impact, strictly primary-focus scholarly sources** for the target diagnosis below — prioritizing the **underrepresented disciplines listed in the Gap Report**!
+**Your job is genuine scholarly search (NOT transcribing abstracts).** Use web search / Deep Research to find **15–25 high-impact, strictly primary-focus scholarly sources** for the target diagnosis below — prioritizing the **underrepresented approaches and disciplines listed in the Gap Report**!
 
 ---
 
@@ -54,7 +72,7 @@ Return **ONLY** a valid JSON array `[ { ... }, ... ]` (a ` ```json ` block is fi
 ```
 
 ### Allowed Enum Values
-- `primary_discipline` / `secondary_disciplines`: `"psychiatry"`, `"clinical_psychology"`, `"neuroscience_genetics"`, `"sociology_anthropology"`, `"philosophy_of_psychiatry"`, `"epidemiology_public_health"`, `"lived_experience_critical"`
+- `primary_discipline` / `secondary_disciplines`: `"psychiatry"`, `"neuroscience"`, `"genetics"`, `"psychopharmacology"`, `"clinical_psychology"`, `"cognitive_psychology"`, `"developmental_psychology"`, `"epidemiology"`, `"public_health"`, `"sociology"`, `"anthropology"`, `"history_of_psychiatry"`, `"philosophy_of_psychiatry"`, `"phenomenology"`, `"bioethics_law"`, `"critical_psychiatry"`, `"lived_experience"`
 - `study_type_hint`: `"meta_analysis"`, `"systematic_review"`, `"rct"`, `"genetics_gwas"`, `"neuroimaging"`, `"epidemiological_cohort"`, `"qualitative"`, `"philosophical_conceptual"`, `"historical"`, `"clinical_guideline"`, `"review_or_commentary"`
 - `epistemic_tier`: `"mainstream_consensus"`, `"active_debate"`, `"heterodox_minority"`, `"fringe_or_discredited"`, `"historical"`
 
@@ -67,39 +85,49 @@ Return **ONLY** a valid JSON array `[ { ... }, ... ]` (a ` ```json ` block is fi
 - **Current Bibliography:** 265 total works (211 primary-focus works)
 
 ## CURRENT DISCIPLINARY COVERAGE & GAP REPORT
-- **Psychiatry & Clinical Medicine** (`psychiatry`): 93 primary-focus works currently indexed → *WELL COVERED — ONLY ADD MISSING LANDMARKS*
-- **Clinical Psychology** (`clinical_psychology`): 70 primary-focus works currently indexed → *WELL COVERED — ONLY ADD MISSING LANDMARKS*
-- **Neuroscience & Genetics** (`neuroscience_genetics`): 19 primary-focus works currently indexed → *MODERATE — ADD KEY MONOGRAPHS/REVIEWS*
-- **Sociology & Anthropology** (`sociology_anthropology`): 3 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
-- **Philosophy of Psychiatry** (`philosophy_of_psychiatry`): 1 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
-- **Epidemiology & Public Health** (`epidemiology_public_health`): 15 primary-focus works currently indexed → *MODERATE — ADD KEY MONOGRAPHS/REVIEWS*
-- **Lived Experience & Critical Psychiatry** (`lived_experience_critical`): 10 primary-focus works currently indexed → *MODERATE — ADD KEY MONOGRAPHS/REVIEWS*
+- **Psychiatry & Clinical Medicine** (`psychiatry`): 89 primary-focus works currently indexed → *WELL COVERED — ONLY ADD MISSING LANDMARKS*
+- **Neuroscience** (`neuroscience`): 9 primary-focus works currently indexed → *MODERATE — ADD KEY MONOGRAPHS/REVIEWS*
+- **Genetics & Genomics** (`genetics`): 6 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Psychopharmacology** (`psychopharmacology`): 6 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Clinical Psychology** (`clinical_psychology`): 53 primary-focus works currently indexed → *WELL COVERED — ONLY ADD MISSING LANDMARKS*
+- **Cognitive Psychology & Science** (`cognitive_psychology`): 11 primary-focus works currently indexed → *MODERATE — ADD KEY MONOGRAPHS/REVIEWS*
+- **Developmental Psychology** (`developmental_psychology`): 3 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Epidemiology** (`epidemiology`): 15 primary-focus works currently indexed → *MODERATE — ADD KEY MONOGRAPHS/REVIEWS*
+- **Public Health & Policy** (`public_health`): 5 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Sociology** (`sociology`): 1 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Anthropology & Cross-Cultural** (`anthropology`): 1 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **History of Psychiatry** (`history_of_psychiatry`): 0 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Philosophy of Psychiatry** (`philosophy_of_psychiatry`): 7 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Phenomenology** (`phenomenology`): 3 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Bioethics & Mental Health Law** (`bioethics_law`): 0 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Critical Psychiatry** (`critical_psychiatry`): 0 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
+- **Lived Experience & Mad Studies** (`lived_experience`): 2 primary-focus works currently indexed → *HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES*
 
 ## ALREADY INDEXED LANDMARK TITLES (DO NOT DUPLICATE)
-- (2004) Measurement of compulsive hoarding: saving inventory-revised [clinical_psychology]
-- (1996) A cognitive-behavioral model of compulsive hoarding [clinical_psychology]
-- (2003) Compulsive hoarding: current status of the research [clinical_psychology]
+- (2004) Measurement of compulsive hoarding: saving inventory-revised [psychiatry]
+- (1996) A cognitive-behavioral model of compulsive hoarding [philosophy_of_psychiatry]
+- (2003) Compulsive hoarding: current status of the research [philosophy_of_psychiatry]
 - (2010) Hoarding disorder: a new diagnosis for DSM-V? [psychiatry]
 - (2011) Comorbidity in hoarding disorder [psychiatry]
-- (2008) The economic and social burden of compulsive hoarding [epidemiology_public_health]
+- (2008) The economic and social burden of compulsive hoarding [psychiatry]
 - (2004) Cerebral glucose metabolism in obsessive-compulsive hoarding [psychiatry]
-- (2010) A brief interview for assessing compulsive hoarding: the Hoarding Rating Scale-Interview [clinical_psychology]
+- (2010) A brief interview for assessing compulsive hoarding: the Hoarding Rating Scale-Interview [psychiatry]
 - (2010) Refining the diagnostic boundaries of compulsive hoarding: a critical review [clinical_psychology]
 - (2008) Compulsive hoarding: OCD symptom, distinct clinical syndrome, or both? [psychiatry]
 - (2000) Mood, personality disorder symptoms and disability in obsessive compulsive hoarders: a comparison with clinica [psychiatry]
 - (2014) The structure of genetic and environmental risk factors for dimensional representations of DSM-5 obsessive-com [psychiatry]
-- (2009) Prevalence and heritability of compulsive hoarding: a twin study [neuroscience_genetics]
-- (2008) Family burden of compulsive hoarding: results of an internet survey [clinical_psychology]
-- (2006) Age of onset of compulsive hoarding [psychiatry]
+- (2009) Prevalence and heritability of compulsive hoarding: a twin study [genetics]
+- (2008) Family burden of compulsive hoarding: results of an internet survey [public_health]
+- (2006) Age of onset of compulsive hoarding [cognitive_psychology]
 - (2002) Obsessive-compulsive hoarding: symptom severity and response to multimodal treatment [psychiatry]
-- (2016) The classification of Obsessive-Compulsive and Related Disorders in the ICD-11 [psychiatry]
-- (2010) Waitlist-controlled trial of cognitive behavior therapy for hoarding disorder [psychiatry]
-- (2019) Prevalence of Hoarding Disorder: A systematic review and meta-analysis [epidemiology_public_health]
+- (2016) The classification of Obsessive-Compulsive and Related Disorders in the ICD-11 [philosophy_of_psychiatry]
+- (2010) Waitlist-controlled trial of cognitive behavior therapy for hoarding disorder [clinical_psychology]
+- (2019) Prevalence of Hoarding Disorder: A systematic review and meta-analysis [epidemiology]
 - (2015) Cognitive behavioral therapy for hoarding disorder: a meta-analysis [clinical_psychology]
-- (2007) Neuropsychological impairment associated with compulsive hoarding [clinical_psychology]
+- (2007) Neuropsychological impairment associated with compulsive hoarding [cognitive_psychology]
 - (2010) Age at onset and clinical features of late life compulsive hoarding [psychiatry]
 - (2007) An open trial of cognitive-behavioral therapy for compulsive hoarding [clinical_psychology]
-- (2010) Course of compulsive hoarding and its relationship to life events [clinical_psychology]
+- (2010) Course of compulsive hoarding and its relationship to life events [developmental_psychology]
 - (1993) The nature and measurement of compulsive indecisiveness [psychiatry]
 
 Save/upload your JSON array to: `handoff/to_review/hoarding_disorder.scout.json` (or attach in chat).
