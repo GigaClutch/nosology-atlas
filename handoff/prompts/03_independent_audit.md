@@ -25,7 +25,7 @@ Return **ONLY** a valid JSON object matching this exact schema:
     }
   ],
   "disciplinary_balance_score": 88.0,
-  "disciplinary_balance_note": "2-sentence evaluation of how fairly all 7 disciplines and corpus gaps were weighed.",
+  "disciplinary_balance_note": "2-sentence evaluation of how fairly all 4 broad approaches, 17 granular disciplines, and corpus gaps were weighed.",
   "fringe_fairness_score": 86.0,
   "fringe_fairness_note": "2-sentence evaluation of mainstream vs. heterodox vs. fringe distinction and charity.",
   "tier_consistency_score": 90.0,

@@ -298,7 +298,9 @@ def cmd_mech_audit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any
                 f"| findings: {f_txt}" + (f" | quotes: {q_txt}" if q_txt else "")
             )
         elif p.id in cited_in_hub:
-            digest_lines.append(f"- [{p.id}] ({p.year}) {p.title[:110]} | abstract: {p.abstract[:220]}")
+            digest_lines.append(
+                f"- [{p.id}] ({p.year}) {p.title[:110]} | disc={p.primary_discipline} | abstract: {p.abstract[:420]}"
+            )
 
     digest_lines.extend(
         [
