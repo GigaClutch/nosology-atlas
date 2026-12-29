@@ -512,7 +512,7 @@ async def audit_tier_report(
                 "module_id": m.module_id,
                 "summary_takeaway": m.summary_takeaway,
                 "body_excerpt": m.body_md[:900],
-                "key_citations": m.key_citations[:6],
+                "key_citations": list(dict.fromkeys(m.key_citations)),
             }
             for m in tier_report.modules
         ],

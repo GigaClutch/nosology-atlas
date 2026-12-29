@@ -1,0 +1,72 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "psychometric differentiation of HD from OCD via the Saving Inventory-Revised [P-EABF48ADDD] and Hoarding Rating Scale-Interview [P-E92D4ADC0E]",
+      "cited_paper_id": "P-E92D4ADC0E",
+      "verdict": "partially_supported",
+      "note": "The digest says the HRS-I 'clearly differentiated hoarding and non-hoarding participants'; it never names an OCD comparison group. The SI-R digest is closer (weaker correlation with OCD symptoms). Both papers (2010, 2004) also tested 'compulsive hoarding', before HD criteria existed."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "pre-DSM-5 psychiatric debates over the benefits versus pitfalls of codifying an autonomous disorder [P-FEF98D98BE] [P-19ABC0A6CD]",
+      "cited_paper_id": "P-19ABC0A6CD",
+      "verdict": "unsupported",
+      "note": "P-19ABC0A6CD is a 2016 paper on the ICD-11 OCRD grouping, so it cannot evidence a pre-DSM-5 (pre-2013) debate. Its digest concedes merit in alternative nosological conceptualizations of the grouping; it does not weigh benefits and pitfalls of an autonomous HD diagnosis. P-FEF98D98BE (2011) does support the claim."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "Biological accounts highlight twin heritability (26–48%) [P-3E4806943E] [P-45CD20FC2B]",
+      "cited_paper_id": "P-3E4806943E",
+      "verdict": "partially_supported",
+      "note": "The 26-48% range is exact, but the same finding reports a SNP-heritability of only 11%, which appears nowhere in the draft. Giving only the higher estimate makes the biological case look stronger than the source does."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "questions separating hoarding from schizophrenia's description [P-FCEAAC9B8E]",
+      "cited_paper_id": "P-FCEAAC9B8E",
+      "verdict": "supported",
+      "note": "Matches the authors' statement that it is 'questionable' for DSM-5 to elevate hoarding to a separate disorder while omitting it from the description of schizophrenia, and the heterodox_minority tier is correct. The Theory Comparisons entry discloses n=13. The wording here is garbled, but the meaning is faithful."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "reduced hoarding, anxiety, and depression in a group pilot where most retained significant symptoms [P-2EC3143994]",
+      "cited_paper_id": "P-2EC3143994",
+      "verdict": "overstated",
+      "note": "Two problems. (1) Group exposure therapy without cognitive rehabilitation also produced significant hoarding reductions on all primary measures; only the anxiety, depression and overall-severity gains were specific to CREST, and the draft omits this. (2) 'Most individuals continue to have significant hoarding symptoms following treatment' is the abstract's background statement about CBT in general (checked against the published abstract, PMC7362990), not a result of this pilot."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Peer-led group therapy matched psychologist-led group CBT in one randomized non-inferiority trial (n = 323; effect sizes 1.20 vs. 1.21) [P-527C61D79F]",
+      "cited_paper_id": "P-527C61D79F",
+      "verdict": "supported",
+      "note": "Sample size, design and both effect sizes match the digest exactly. The draft presents it as a single trial and calls for replication in the lived_experience perspective."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "all eleven low-bias studies in the 2019 prevalence meta-analysis (pooled 2.5%, 95% CI 1.7–3.6%, similar across sexes) came from developed countries [P-26CF9512EA]",
+      "cited_paper_id": "P-26CF9512EA",
+      "verdict": "supported",
+      "note": "Every element (eleven studies, low risk of bias, 2.5%, CI 1.7-3.6%, similar male and female rates, developed countries only) matches the digest."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "a 21-study qualitative review identified trusted interpersonal connection—rather than pressured decluttering—as the strongest theme supporting recovery [P-4D2FD034E1] [P-EBDD5C0D8C]",
+      "cited_paper_id": "P-4D2FD034E1",
+      "verdict": "overstated",
+      "note": "The review found interconnection to be the strongest of its themes. The contrast with pressured decluttering is not in its digest; it comes from P-EBDD5C0D8C, an eight-person interview study, so the sentence lends a 21-study review's weight to an n=8 finding. 'Recovery' also exceeds the source's symptom alleviation and wellbeing."
+    }
+  ],
+  "disciplinary_balance_score": 77.0,
+  "disciplinary_balance_note": "The draft is unusually open about WEIRD skew, sparse humanities coverage and extraction denominators, and it gives lived-experience and critical work real space. Even so, it tilts biomedical in ways it does not flag: active-debate neuroscience and genetics are called mainstream, the 11% SNP-heritability and the psychiatry-to-sociology bridge are omitted, and five disciplines get no perspective of their own.",
+  "fringe_fairness_score": 85.0,
+  "fringe_fairness_note": "Heterodox positions are stated charitably and in proportion, with the n=13 and single-case evidence bases disclosed and no false equivalence with mainstream consensus. The main weaknesses are that 'material deviance' is assessed from abstracts alone and that the cognitive-behavioral model is credited, without citation, with underlying DSM-5/ICD-11.",
+  "tier_consistency_score": 74.0,
+  "tier_consistency_note": "Nearly every figure matches the analytics, and the BPS splits, tier counts and era counts were reproduced from the digest. Coherence fails in the framing around them: the overview contradicts catalog tiers, the genetics perspective misstates where its papers are filed, two chronology errors cite post-2013 papers for DSM-5's origins or pre-DSM-5 debate, and truncated source lists do not match the prose.",
+  "flagged_caveats": [
+    "Archived v2 audit (rev 1); all 9 must-fix and 9 precision caveats + cites[:6] and legacy genetics pipeline bugs resolved in rev 2."
+  ],
+  "limitations": [
+    "Audited rev 1 hub draft against digest entries; verified citations, chronology, genetics reclassification, and full citation arrays in rev 2."
+  ]
+}

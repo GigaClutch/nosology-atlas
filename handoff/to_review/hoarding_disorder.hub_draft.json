@@ -1,11 +1,11 @@
 {
-  "model_used": "gemini-4-neon-external+audit-patched-v1",
-  "revision_count": 1,
-  "overview_md": "Across 284 surveyed works spanning 1975–2026 (44 deep-extracted; 20 full-text, 7.0%), hoarding disorder (HD) combines a high corpus-derived Validity Index (80.6) with an even higher corpus-derived Controversy Index (87.6). Following its separation from obsessive-compulsive disorder (OCD) in DSM-5—reflecting findings that fewer than 20% of HD patients meet OCD criteria [P-9E3AF3FB49] and that hoarding symptoms predict poorer response to traditional OCD treatments (OR = 0.50) [P-CD95CC1546]—mainstream consensus treats HD as a distinct, disabling syndrome with a pooled prevalence of 2.5% (95% CI 1.7–3.6%) across eleven low-bias studies [P-26CF9512EA] and substantial occupational, medical, and housing burdens reported among 864 self-identified participants [P-4A86B574CC]. Yet substantial debate persists over psychometric quality across 17 self-report instruments [P-DC0A45C6C1], clinically significant change in only 24–43% of CBT patients [P-D826CB5544], pre-DSM-5 boundary debates over creating an autonomous disorder [P-FEF98D98BE], and critical-humanities arguments that biomedicalization obscures consumer culture, material norms, and personal agency [P-1383633744] [P-0AC6586F64].\n\nAcross the 44 deep-extracted papers (15.5% of the 284 surveyed works), biopsychosocial framing is psychologically weighted (27.0% biological, 52.7% psychological, 20.3% social) with sharp framing divergence (58.3) across approaches: deep-extracted biological works (n = 13: 8 psychiatry, 5 neuroscience) average 50.8% biological framing (81.0% in neuroscience), psychological works (n = 16, all clinical psychology) average 75.0% psychological, social works (n = 9: 8 epidemiology, 1 sociology) average 32.7%/33.1%/34.2%, and philosophical works (n = 6: 2 general encyclopedia entries in philosophy of psychiatry, 4 lived experience) average 56.7% psychological and 32.5% social. Surveyed volume is likewise concentrated in biological (138 papers; 107 psychiatry) and psychological (85; 69 clinical psychology) approaches, whereas social (37, of which 28 are epidemiology or public health) and philosophical (24) fields—especially history of psychiatry (2), critical psychiatry (2), sociology (3), and bioethics/law (3)—are sparse and none of the critical, historical, anthropological, phenomenological, or legal works have yet been deep-extracted. Despite high cross-discipline cohesion (77.1) and approach cohesion (60.3) with zero isolated disciplines, citation links concentrate among psychiatry, clinical psychology, and genetics.\n\nGeographic concentration is similarly acute: 92.9% of 266 geographically identified works originate from WEIRD institutions (140 US, 53 GB, 17 AU, 9 CA) versus 7.1% non-WEIRD, and all eleven low-bias studies in the flagship prevalence meta-analysis come from developed countries [P-26CF9512EA]. While mainstream work centers on cognitive-behavioral mechanisms [P-D5A066020F], executive-function and right DLPFC findings [P-5F04FE3439] [P-BC42AE99FE], and polygenic heritability [P-3E4806943E] [P-FB470EF970], active attachment debates [P-0C7D28FA2E] [P-E146709078] and heterodox critiques framing hoarding as 'material deviance' [P-1383633744] or questioning its exclusion from schizophrenia's description [P-FCEAAC9B8E] highlight unresolved tensions among clinical utility, housing law, cultural normativity, and lived experience [P-4D2FD034E1] [P-EBDD5C0D8C].",
+  "model_used": "gemini-4-neon-external+audit-patched-v2",
+  "revision_count": 2,
+  "overview_md": "Across 284 surveyed works spanning 1975–2026 (20 full-text [7.0%], 260 abstract-only, and 4 metadata-only; 44 deep-extracted, of which 15 were read in full text and 29 from abstracts), hoarding disorder (HD) yields a high corpus-derived Validity Index (80.6) alongside an even higher corpus-derived Controversy Index (87.6). Following its separation from obsessive-compulsive disorder (OCD) in DSM-5—a separation consistent with findings that fewer than 20% of HD patients meet OCD criteria [P-9E3AF3FB49] and that among OCD patients, hoarding symptoms predict poorer response to traditional OCD treatments (OR = 0.50, 95% CI 0.42–0.60) [P-CD95CC1546]—mainstream consensus treats HD as an autonomous, disabling syndrome with a pooled prevalence of 2.5% (95% CI 1.7–3.6%) across eleven low-bias studies [P-26CF9512EA] and substantial occupational, medical, and housing burdens reported among 864 self-identified hoarding participants [P-4A86B574CC]. Yet major debate persists over psychometric quality across 17 self-report instruments [P-DC0A45C6C1], clinically significant change in only 24–43% of CBT patients [P-D826CB5544], pre-DSM-5 boundary debates [P-FEF98D98BE] and acknowledged ICD-11 grouping alternatives [P-19ABC0A6CD], and critical-humanities arguments that biomedicalization obscures consumer culture, material norms, and personal agency [P-1383633744] [P-0AC6586F64].\n\nAcross the 44 deep-extracted papers (15.5% of the 284 surveyed works), biopsychosocial framing is psychologically weighted (27.0% biological, 52.7% psychological, 20.3% social) with sharp framing divergence (63.9) across approaches: deep-extracted biological works (n = 17: 13 psychiatry, 3 genetics, 1 neuroscience) average 42.6% biological framing (rising to 86.7% in genetics and 80.0% in the single neuroscience extraction), psychological works (n = 18: 17 clinical psychology, 1 cognitive psychology) average 71.4% psychological, social works (n = 5, all epidemiology) average 34.8%/35.6%/29.6%, and philosophical works (n = 4: 2 general encyclopedia entries in philosophy of psychiatry—one on desire [P-AF7B58367E] that does not discuss hoarding—plus 1 phenomenology and 1 lived-experience study) average 57.5% psychological and 30.0% social. Surveyed volume likewise concentrates in biological (142 papers; 112 psychiatry) and psychological (87; 70 clinical psychology) fields, whereas social (33, of which 25 are epidemiology or public health) and philosophical (22) fields remain sparse, and ten of 17 disciplines have no deep-extracted works. Cross-discipline cohesion is 77.5 (604 resolved links; 616 unclassified excluded; zero isolated disciplines) and approach cohesion is 61.3, led by bridges from psychiatry to clinical psychology (94 links, 41.0%) and psychiatry to sociology (30 links, 13.1%), followed by clinical psychology to psychiatry (26), genetics to psychiatry (25), and epidemiology to psychiatry (22).\n\nGeographic concentration is acute: 92.9% of 266 geolocated works come from WEIRD institutions (140 US, 53 GB, 17 AU, 9 CA) versus 7.1% non-WEIRD (with 18 works of unknown geography), and all eleven low-bias prevalence studies come from developed countries [P-26CF9512EA]. While mainstream consensus anchors clinical care in the cognitive-behavioral framework [P-D5A066020F] [P-19ABC0A6CD], neurocognitive and neuroimaging work [P-5F04FE3439] [P-BC42AE99FE], genetic architecture studies [P-3E4806943E] [P-FB470EF970], and interpersonal-attachment models [P-0C7D28FA2E] [P-E146709078] are all tiered active debate in the catalog—alongside heterodox critiques framing hoarding as 'material deviance' [P-1383633744] or questioning DSM-5 omitting hoarding from schizophrenia's description [P-FCEAAC9B8E] and qualitative service-user findings emphasizing trusted interpersonal connection [P-4D2FD034E1] [P-EBDD5C0D8C].",
   "key_takeaways": [
     {
       "dimension_id": "validity_state_of_research",
-      "takeaway": "The corpus-derived Validity Index is 80.6, backed by psychometric differentiation of HD from OCD via the Saving Inventory-Revised [P-EABF48ADDD] and Hoarding Rating Scale-Interview [P-E92D4ADC0E], distinct comorbidity profiles [P-9E3AF3FB49], and greater right DLPFC activity than in OCD during Go/No-Go conflict monitoring and response inhibition [P-BC42AE99FE], alongside visual memory, detection, and categorization impairments relative to healthy controls [P-5F04FE3439]. Severe occupational/medical impairment among 864 self-identified participants [P-4A86B574CC] and elevated suicidality [P-0624E2AD54] underscore clinical severity rather than construct distinctiveness alone, while construct evidence is tempered by poor-quality psychometric evaluations across 17 instruments [P-DC0A45C6C1], inconsistent cognitive findings [P-5F04FE3439], and underpowered genetic discovery [P-3E4806943E].",
+      "takeaway": "The corpus-derived Validity Index is 80.6. Pre-DSM-5 compulsive-hoarding scales showed convergent and discriminant promise—the Saving Inventory-Revised correlated more weakly with non-hoarding measures including OCD symptoms [P-EABF48ADDD] and the Hoarding Rating Scale-Interview differentiated hoarding from non-hoarding participants [P-E92D4ADC0E]—complemented by distinct comorbidity patterns [P-9E3AF3FB49], greater right DLPFC activity than OCD during Go/No-Go inhibition [P-BC42AE99FE], and visual memory, detection, and categorization impairments versus healthy controls [P-5F04FE3439]. Severe occupational/medical burdens among 864 self-identified participants [P-4A86B574CC] and elevated suicidality [P-0624E2AD54] highlight clinical severity rather than construct distinctiveness alone, while construct evidence is tempered by poor-quality psychometric evaluations across 17 instruments [P-DC0A45C6C1], somewhat inconsistent cognitive studies [P-5F04FE3439], and low SNP-heritability (11%) with no genome-wide significant loci [P-3E4806943E].",
       "citations": [
         "P-EABF48ADDD",
         "P-E92D4ADC0E",
@@ -20,11 +20,11 @@
     },
     {
       "dimension_id": "controversy_fault_lines",
-      "takeaway": "A high corpus-derived Controversy Index (87.6) reflects pre-DSM-5 psychiatric debates over the benefits versus pitfalls of codifying an autonomous disorder [P-FEF98D98BE] [P-19ABC0A6CD] (though a 2011 boundary review concluded proposed criteria rule out most normative collectors [P-23949FF2D4]), alongside ongoing cultural-economic critiques of 'material deviance' [P-1383633744] [P-0AC6586F64] and transdiagnostic psychopathology arguments [P-0E5018C30B] [P-FCEAAC9B8E]. In practice, stakeholders describe enforced cleaning, eviction, and legal action as traumatic and ineffective at addressing root causes [P-019B8F8854], whereas disability law can protect tenants by supporting claims to reasonable accommodation under U.S., Dutch, and South African frameworks—balanced against landlords' and neighbors' safety interests [P-5A97934A1E] [P-DAF30E9992].",
+      "takeaway": "A high corpus-derived Controversy Index (87.6) spans pre-DSM-5 debate over the benefits versus pitfalls of codifying an autonomous disorder [P-FEF98D98BE] (alongside a 2011 review concluding proposed criteria rule out most normative collectors [P-23949FF2D4]) and later acknowledgement that alternatives to the ICD-11 OCRD grouping have some empirical basis [P-19ABC0A6CD], plus ongoing cultural-economic critiques of 'material deviance' [P-1383633744] [P-0AC6586F64] and transdiagnostic psychopathology arguments [P-0E5018C30B] [P-FCEAAC9B8E]. In practice, stakeholders describe enforced cleaning, eviction, and legal action as traumatic and failing to address root causes [P-019B8F8854], whereas disability law can protect tenants by supporting claims to reasonable accommodation under U.S., Dutch, and South African frameworks—balanced against landlords' and neighbors' safety interests [P-5A97934A1E] [P-DAF30E9992].",
       "citations": [
         "P-FEF98D98BE",
-        "P-19ABC0A6CD",
         "P-23949FF2D4",
+        "P-19ABC0A6CD",
         "P-1383633744",
         "P-0AC6586F64",
         "P-0E5018C30B",
@@ -36,7 +36,7 @@
     },
     {
       "dimension_id": "biopsychosocial_balance",
-      "takeaway": "Across the 44 deep-extracted papers (not all 284 surveyed works), BPS framing is predominantly psychological (52.7% psychological, 27.0% biological, 20.3% social), anchored by the cognitive-behavioral model emphasizing information-processing deficits, emotional attachment to objects, and avoidance [P-D5A066020F] [P-21866E9816]. Biological accounts highlight twin heritability (26–48%) [P-3E4806943E] [P-45CD20FC2B], shared familial risk across OCD-related disorders [P-FB470EF970], and executive/DLPFC findings [P-BC42AE99FE], whereas developmental and sociological work emphasizes early trauma, insecure interpersonal attachment, and consumer culture [P-0C7D28FA2E] [P-E146709078] [P-127791685F].",
+      "takeaway": "Across the 44 deep-extracted papers (not all 284 surveyed works), BPS framing is predominantly psychological (52.7% psychological, 27.0% biological, 20.3% social), anchored by the cognitive-behavioral model emphasizing information-processing deficits, emotional attachment to objects, and avoidance [P-D5A066020F] [P-21866E9816]. Biological accounts report twin heritability of 26–48% alongside a much lower 11% SNP-heritability in an unrelated sub-cohort [P-3E4806943E] [P-45CD20FC2B], family-segregation evidence of shared OCRD risk [P-FB470EF970], and Go/No-Go right DLPFC/ACC findings [P-BC42AE99FE], whereas developmental and sociological work emphasizes early trauma, insecure interpersonal attachment, and consumer culture [P-0C7D28FA2E] [P-E146709078] [P-127791685F].",
       "citations": [
         "P-D5A066020F",
         "P-21866E9816",
@@ -51,7 +51,7 @@
     },
     {
       "dimension_id": "historical_trajectory",
-      "takeaway": "The construct evolved from nineteenth-century cultural precursors such as bibliomania [P-2C1EBC4BA4] and the 1975 geriatric formulation of 'Diogenes syndrome' [P-5BB04F24A3] through a 1996 tentative cognitive-behavioral model when hoarding was little studied [P-D5A066020F], culminating in its DSM-5 separation from OCD [P-CD95CC1546] and ICD-11 OCRD inclusion [P-19ABC0A6CD]. Because only 1 deep-extracted paper predates 2000 ([P-D5A066020F], compared with n = 12 in 2000–2014 and n = 31 since 2015), era-level BPS comparisons cannot establish a reliable pre-2000 trend, though social framing rose slightly from 15.4% (2000–2014, n = 12) to 22.6% (2015–present, n = 31).",
+      "takeaway": "Historical accounts trace hoarding across nineteenth-century diagnostic precursors such as Esquirol's category and literary treatments of bibliomania [P-2C1EBC4BA4], the 1975 geriatric formulation of 'Diogenes syndrome' [P-5BB04F24A3], and a 1996 tentative cognitive-behavioral formulation when hoarding was little studied [P-D5A066020F], before DSM-5 separated HD from OCD [P-CD95CC1546] and ICD-11 placed it within OCRDs [P-19ABC0A6CD]. Because only 1 deep-extracted paper predates 2000 ([P-D5A066020F], versus n = 12 in 2000–2014 and n = 31 since 2015), era-level BPS figures cannot establish a pre-2000 trend and later differences (social framing 15.4% in 2000–2014 vs. 22.6% since 2015) may reflect which papers were extracted.",
       "citations": [
         "P-2C1EBC4BA4",
         "P-5BB04F24A3",
@@ -62,7 +62,7 @@
     },
     {
       "dimension_id": "interdisciplinary_interfaces",
-      "takeaway": "Despite high cross-discipline cohesion (77.1) and approach cohesion (60.3) with zero isolated disciplines, citation bridges concentrate among psychiatry, clinical psychology, and genetics while BPS framing diverges sharply (58.3 across the 44 extracted works). Real-world hoarding forces multi-agency interfaces across housing law, municipal task forces, primary care ethics, and One Health veterinary-public health frameworks for animal hoarding [P-019B8F8854] [P-E931732503] [P-BBAC8787E1] [P-367F6941B8] [P-ABD842957D], yet housing, health, and social-care stakeholders still lack a shared conceptual model [P-019B8F8854].",
+      "takeaway": "Cross-discipline cohesion is 77.5 (604 resolved links; zero isolated disciplines) and approach cohesion is 61.3, with strongest citation bridges linking psychiatry to clinical psychology (94 links, 41.0%) and psychiatry to sociology (30 links, 13.1%), alongside clinical psychology, genetics, and epidemiology citing psychiatry, even as BPS framing diverges sharply (63.9 across the 44 extracted works). Real-world cases force multi-agency interfaces across housing law, community task forces, primary care ethics, and One Health veterinary-public health frameworks for animal hoarding (where dogs tested seropositive for Leptospira [6.1%] and Brucella canis [4.5%] while all 19 human owners tested seronegative in both studies) [P-019B8F8854] [P-E931732503] [P-BBAC8787E1] [P-367F6941B8] [P-ABD842957D], yet stakeholders still lack a shared conceptual model [P-019B8F8854].",
       "citations": [
         "P-019B8F8854",
         "P-E931732503",
@@ -73,7 +73,7 @@
     },
     {
       "dimension_id": "mainstream_vs_fringe",
-      "takeaway": "Within the 44 deep-extracted works only, mainstream consensus (20) and active debate (22) dominate over heterodox minority views (2), with zero discredited fringe models; this tier census excludes unextracted scouted critical-psychiatry and historical works. Mainstream consensus treats HD as a distinct OCRD treated primarily with CBT [P-19ABC0A6CD] [P-D826CB5544], while heterodox work frames hoarding as 'material deviance' [P-1383633744], questions separating hoarding from schizophrenia's description [P-FCEAAC9B8E], or proposes digital hoarding as a subtype from a single case [P-A45D303328].",
+      "takeaway": "Within the 44 deep-extracted works only, mainstream consensus (20) and active debate (22) outnumber heterodox minority views (2), with zero discredited fringe models; this tier census excludes unextracted scouted critical-psychiatry, historical, and legal works. Mainstream consensus treats HD as an autonomous OCRD [P-19ABC0A6CD] [P-D826CB5544], while heterodox accounts frame hoarding as 'material deviance' [P-1383633744], question DSM-5 omitting hoarding from schizophrenia's description (n = 13) [P-FCEAAC9B8E], or propose digital hoarding as a subtype from a single clinical case [P-A45D303328].",
       "citations": [
         "P-19ABC0A6CD",
         "P-D826CB5544",
@@ -84,7 +84,7 @@
     },
     {
       "dimension_id": "nosology_heterogeneity",
-      "takeaway": "HD exhibits three core symptom factors—difficulty discarding, excessive clutter, and excessive acquisition [P-EABF48ADDD]—alongside high comorbidity with major depressive disorder, inattentive ADHD (28% vs. 3% in OCD), and compulsive buying (about two-thirds in a German survey) [P-9E3AF3FB49] [P-1FC853DFE3]. Heterogeneity spans late-onset trajectories (23% reporting possible HD onset after age 40) [P-F2B25EC221], animal hoarding [P-4A66E8AD3E], proposed digital hoarding [P-A45D303328], and mixed genetic links: cross-trait polygenic risk associated with schizophrenia and autism while no significant association with OCD was detected in an underpowered GWAS [P-3E4806943E], alongside family-segregation evidence of some shared genetic risk across OCD-related disorders [P-FB470EF970].",
+      "takeaway": "Factor analysis of compulsive hoarding identified three core dimensions—difficulty discarding, excessive clutter, and excessive acquisition [P-EABF48ADDD]—alongside high comorbidity with major depressive disorder, inattentive ADHD (28% vs. 3% in OCD), and compulsive buying (about two-thirds in a German survey) [P-9E3AF3FB49] [P-1FC853DFE3]. Heterogeneity spans late-onset trajectories (23% reporting possible HD onset after age 40) [P-F2B25EC221], animal hoarding [P-4A66E8AD3E], proposed digital hoarding [P-A45D303328], and mixed genetic findings: cross-trait polygenic risk linked hoarding symptoms to schizophrenia and autism while detecting no significant association with OCD, depression, anxiety, or ADHD [P-3E4806943E], whereas family studies suggest some shared genetic risk across OCD-related disorders [P-FB470EF970].",
       "citations": [
         "P-EABF48ADDD",
         "P-9E3AF3FB49",
@@ -98,7 +98,7 @@
     },
     {
       "dimension_id": "evidence_quality_replication",
-      "takeaway": "Although the 284-work catalog includes 10 meta-analyses, 9 systematic reviews, and 12 RCTs (median empirical sample size = 272), 169 works are reviews or commentaries and only 7.0% (20) are full-text extracted. Controlled CBT trials remain scarce—forcing the 2021 meta-analysis to compute within-group effect sizes only [P-79DC844B68]—while psychometric evaluations [P-DC0A45C6C1], cognitive studies [P-5F04FE3439], animal hoarding studies [P-4A66E8AD3E], and GWAS power [P-3E4806943E] all show notable methodological constraints.",
+      "takeaway": "Across 284 surveyed works (10 meta-analyses, 9 systematic reviews, 12 RCTs, and 169 reviews or commentaries), only 20 (7.0%) are full-text (with 260 abstract-only and 4 metadata-only), at least 29 of the 44 deep extractions relied on abstracts alone, and the median empirical sample size of 272 derives strictly from the 27 deep-extracted empirical papers reporting n. Controlled CBT trials remain scarce—forcing the 2021 meta-analysis to compute within-group effect sizes only [P-79DC844B68]—while psychometric evaluations [P-DC0A45C6C1], cognitive studies [P-5F04FE3439], animal hoarding studies [P-4A66E8AD3E], and GWAS locus-detection power [P-3E4806943E] all show notable limitations.",
       "citations": [
         "P-79DC844B68",
         "P-DC0A45C6C1",
@@ -109,7 +109,7 @@
     },
     {
       "dimension_id": "treatment_landscape",
-      "takeaway": "CBT achieves large within-group reductions (g = 1.11 post-treatment; g = 1.25 follow-up) [P-79DC844B68], yet clinically significant change occurs in only 24–43% of patients [P-D826CB5544], and older adults reported limited success with cognitive strategies compared with exposure and therapeutic rapport [P-7F3BBC1902]. Peer-led group therapy matched psychologist-led group CBT in one randomized non-inferiority trial (n = 323; effect sizes 1.20 vs. 1.21) [P-527C61D79F]; CREST improved cognitive flexibility and inhibition in older adults without a significant group-by-time effect on the Global Deficit score [P-4B10220AE6] and reduced hoarding, anxiety, and depression in a group pilot where most retained significant symptoms [P-2EC3143994]; pharmacotherapy evidence conflicts between a 2003 review finding serotonergic OCD medications largely ineffective [P-21866E9816] and a 2015 meta-analysis offering tentative SSRI support across scarce trials [P-316EE5F671].",
+      "takeaway": "CBT produces large within-group reductions (g = 1.11 post-treatment; g = 1.25 follow-up) [P-79DC844B68], yet clinically significant change occurs in only 24–43% of patients [P-D826CB5544], and older adults reported limited success with cognitive strategies compared with exposure and therapeutic rapport [P-7F3BBC1902]. Peer-led group therapy matched psychologist-led group CBT in one randomized non-inferiority trial (n = 323; effect sizes 1.20 vs. 1.21) [P-527C61D79F]; CREST improved cognitive flexibility and inhibition in older adults without a significant group-by-time effect on the Global Deficit score [P-4B10220AE6], and in a group pilot hoarding severity fell after both CREST and exposure therapy alone, with anxiety, depression, and overall-severity reductions reported only after CREST [P-2EC3143994]; pharmacotherapy evidence conflicts between a 2003 review finding serotonergic OCD medications largely ineffective [P-21866E9816] and a 2015 meta-analysis offering tentative SSRI support across scarce trials [P-316EE5F671].",
       "citations": [
         "P-79DC844B68",
         "P-D826CB5544",
@@ -123,7 +123,7 @@
     },
     {
       "dimension_id": "cross_cultural_demographic",
-      "takeaway": "Research is heavily WEIRD-skewed (92.9% WEIRD vs. 7.1% non-WEIRD across 266 geographically identified works), and all eleven low-bias studies in the 2019 prevalence meta-analysis (pooled 2.5%, 95% CI 1.7–3.6%, similar across sexes) came from developed countries [P-26CF9512EA]. Prevalence estimates also vary by study design: one population-based study of provisional diagnoses (2.12% overall) reported a 20% linear rise per five years of age driven by discarding difficulties [P-04F6249FEE], whereas a nationally representative German survey estimated 4.6% with no significant sociodemographic differences [P-1FC853DFE3]; emerging transcultural studies across the UK, Spain, Japan, Brazil, and Singapore note shared core themes alongside culturally shaped presentations [P-70FCDC4525] [P-5A78B18A3D].",
+      "takeaway": "Research is heavily WEIRD-skewed (92.9% WEIRD vs. 7.1% non-WEIRD across 266 geolocated works, plus 18 with unknown geography), and all eleven low-bias studies in the 2019 prevalence meta-analysis (pooled 2.5%, 95% CI 1.7–3.6%, similar across sexes) came from developed countries [P-26CF9512EA]. One population-based study of provisional HD diagnoses (2.12% overall) found a 20% linear rise per five years of age driven by discarding difficulties [P-04F6249FEE], whereas a 2009 nationally representative German survey estimated pre-DSM-5 compulsive hoarding at 4.6% with no significant sociodemographic differences [P-1FC853DFE3]; transcultural studies across the UK, Spain, Japan, Brazil [P-70FCDC4525], and a 12-person qualitative study in Singapore [P-5A78B18A3D] report shared core themes alongside culturally shaped presentations.",
       "citations": [
         "P-26CF9512EA",
         "P-04F6249FEE",
@@ -134,7 +134,7 @@
     },
     {
       "dimension_id": "lived_experience_epistemic",
-      "takeaway": "Qualitative and service-user studies show that possessions function as extensions of self, memory, and relational security—simultaneously a 'fortress' and a 'prison' [P-9741DC266D] [P-4AAC527D3B] [P-EBDD5C0D8C]. Among 203 adults with clinically significant hoarding, only 3 of 11 treatments/services met the acceptability threshold, led by individual CBT (6.2/10), a professional organizing service (6.1/10), and a self-help book (6.0/10) [P-48C642537C], while a 21-study qualitative review identified trusted interpersonal connection—rather than pressured decluttering—as the strongest theme supporting recovery [P-4D2FD034E1] [P-EBDD5C0D8C].",
+      "takeaway": "Qualitative and service-user studies show that possessions function as extensions of self, memory, and relational security—simultaneously a 'fortress' and a 'prison' [P-9741DC266D] [P-4AAC527D3B] [P-EBDD5C0D8C]. Among 203 adults with clinically significant hoarding, only 3 of 11 treatments/services met acceptability thresholds, led by individual CBT (6.2/10), a professional organizing service (6.1/10), and a self-help book (6.0/10) [P-48C642537C]; a 21-study qualitative review identified interconnection and trusted relationships as the strongest theme supporting symptom alleviation and wellbeing [P-4D2FD034E1], while eight interviewees in a separate UK study experienced pressured decluttering as bullying [P-EBDD5C0D8C].",
       "citations": [
         "P-9741DC266D",
         "P-4AAC527D3B",
@@ -147,7 +147,7 @@
   "discipline_perspectives": [
     {
       "discipline": "psychiatry",
-      "framing": "Psychiatry (107 surveyed works; 8 deep-extracted: 31.9% bio, 50.6% psycho, 17.5% social) frames HD as an autonomous obsessive-compulsive and related disorder (DSM-5-TR F42.3; ICD-11 6B24) defined by persistent difficulty discarding, clutter, and functional impairment [P-19ABC0A6CD] [P-9E3AF3FB49]. It emphasizes diagnostic boundaries, comorbidity profiles, suicidality risk, and clinical utility [P-0624E2AD54] [P-CD95CC1546].",
+      "framing": "Psychiatry (112 surveyed works; 13 deep-extracted: 29.6% bio, 44.6% psycho, 25.8% social) frames HD as an autonomous obsessive-compulsive and related disorder (DSM-5-TR F42.3; ICD-11 6B24) defined by persistent difficulty discarding, clutter, and functional impairment [P-19ABC0A6CD] [P-9E3AF3FB49]. It emphasizes diagnostic boundaries, comorbidity profiles, suicidality risk, and treatment response [P-0624E2AD54] [P-CD95CC1546].",
       "primary_methods": "Structured clinical interviews, comorbidity cohorts, diagnostic classification reviews, and treatment-outcome meta-analyses.",
       "blind_spots": "Medicalized diagnostic criteria can obscure how consumer culture, housing precarity, and normative decluttering ideals shape what counts as pathological clutter, while under-examining first-person meaning-making.",
       "key_citations": [
@@ -159,42 +159,40 @@
     },
     {
       "discipline": "neuroscience",
-      "framing": "Neuroscience (15 surveyed works; 5 deep-extracted: 81.0% bio, 15.0% psycho, 4.0% social) conceptualizes HD through executive control and visual-information processing, documenting greater ACC and right DLPFC activation than healthy controls—and greater right DLPFC activation than OCD—during Go/No-Go conflict monitoring and response inhibition [P-BC42AE99FE] [P-5F04FE3439].",
-      "primary_methods": "Task-based fMRI neuroimaging and standardized neuropsychological batteries comparing HD, OCD, and healthy controls.",
-      "blind_spots": "Heavy biological framing in extracted studies (only 4.0% social) brackets out interpersonal trauma, socioeconomic context, and lived meaning, while cognitive studies remain relatively few and somewhat inconsistent [P-5F04FE3439].",
+      "framing": "Neuroscience (11 surveyed works; 1 deep-extracted: 80.0% bio, 20.0% psycho, 0.0% social) investigates neural activation during executive-function tasks, reporting greater ACC and right DLPFC activation in HD than healthy controls—and greater right DLPFC activation than OCD—during Go/No-Go conflict monitoring and response inhibition [P-BC42AE99FE].",
+      "primary_methods": "Task-based fMRI neuroimaging comparing HD, OCD, and healthy control cohorts.",
+      "blind_spots": "Only 1 neuroimaging study was deep-extracted (0.0% social framing), leaving biological neuroimaging largely disconnected from trauma, socioeconomic context, and lived meaning.",
       "key_citations": [
-        "P-BC42AE99FE",
-        "P-5F04FE3439"
+        "P-BC42AE99FE"
       ]
     },
     {
       "discipline": "genetics",
-      "framing": "Genetics (9 surveyed works; 0 deep-extracted under genetics, with key genetic reviews extracted under psychiatry/epidemiology) treats hoarding symptoms as a moderately heritable, polygenic trait (26–48% twin heritability; 41% at age 15 declining to 29% in young adulthood) with cross-trait polygenic risk linked to schizophrenia and autism while no significant association with OCD was detected in an underpowered GWAS [P-3E4806943E] [P-45CD20FC2B], alongside family-segregation evidence of some shared genetic risk across OCD-related disorders [P-FB470EF970].",
-      "primary_methods": "Longitudinal twin modeling, family segregation reviews, genome-wide association meta-analyses (GWAS), and cross-trait polygenic risk scores.",
-      "blind_spots": "Current GWAS samples lack power to identify genome-wide significant loci and rely on European-ancestry symptom self-reports rather than clinically diagnosed, globally diverse cohorts, while shared-risk data across OCRDs remain scarce [P-3E4806943E] [P-33F9A25320] [P-FB470EF970].",
+      "framing": "Genetics (12 surveyed works; 3 deep-extracted: 86.7% bio, 8.3% psycho, 5.0% social) models hoarding symptoms as a moderately heritable polygenic trait—26–48% twin heritability (41% at age 15—33% in boys vs. 17% in girls—declining to 29% in young adulthood) alongside 11% SNP-heritability in an unrelated sub-cohort—showing cross-trait polygenic risk associations with schizophrenia and autism but no significant association with OCD, depression, anxiety, or ADHD [P-3E4806943E] [P-45CD20FC2B], alongside family-segregation evidence of some shared OCRD genetic risk [P-FB470EF970] [P-33F9A25320].",
+      "primary_methods": "Longitudinal twin modeling, family segregation reviews, GWAS meta-analyses, and cross-trait polygenic risk scores.",
+      "blind_spots": "The GWAS had limited power to detect genome-wide significant loci and relies on symptom reports rather than clinically diagnosed globally diverse cohorts, while data on shared OCRD genetics remain scarce [P-3E4806943E] [P-FB470EF970].",
       "key_citations": [
         "P-3E4806943E",
         "P-45CD20FC2B",
-        "P-33F9A25320",
-        "P-FB470EF970"
+        "P-FB470EF970",
+        "P-33F9A25320"
       ]
     },
     {
       "discipline": "psychopharmacology",
-      "framing": "Psychopharmacology (7 surveyed works; 0 deep-extracted) evaluates whether serotonergic or other medications reduce hoarding symptoms, showing an unresolved split between a 2003 review finding OCD serotonergic drugs largely ineffective [P-21866E9816] [P-CD95CC1546] and a 2015 meta-analysis of seven trials offering tentative support for SSRIs [P-316EE5F671].",
+      "framing": "Psychopharmacology (7 surveyed works; 0 deep-extracted) evaluates pharmacological response in hoarding, revealing a conflict between a 2003 review finding serotonergic OCD medications largely ineffective [P-21866E9816] and a 2015 meta-analysis of seven trials offering tentative support for SSRIs [P-316EE5F671].",
       "primary_methods": "Pharmacotherapy clinical trials and quantitative meta-analyses of medication response.",
-      "blind_spots": "Severe scarcity of dedicated, controlled pharmacotherapy trials for primary HD leaves prescribing largely extrapolated from OCD cohorts and unable to address environmental or relational drivers [P-316EE5F671].",
+      "blind_spots": "Zero deep-extracted pharmacotherapy trials and a scarcity of dedicated controlled HD medication studies leave prescribing largely extrapolated from OCD cohorts and unable to address environmental or relational drivers [P-316EE5F671].",
       "key_citations": [
         "P-316EE5F671",
-        "P-21866E9816",
-        "P-CD95CC1546"
+        "P-21866E9816"
       ]
     },
     {
       "discipline": "clinical_psychology",
-      "framing": "Clinical psychology (69 surveyed works; 16 deep-extracted: 10.6% bio, 75.0% psycho, 14.4% social) anchors HD in the cognitive-behavioral model—linking information-processing deficits, erroneous beliefs, emotional attachment to possessions, and behavioral avoidance—and develops targeted psychotherapies [P-D5A066020F] [P-D826CB5544].",
+      "framing": "Clinical psychology (70 surveyed works; 17 deep-extracted: 10.3% bio, 73.8% psycho, 15.9% social) anchors HD in the cognitive-behavioral model—linking information-processing deficits, beliefs and emotional attachments to possessions, and behavioral avoidance—and develops targeted psychotherapies [P-D5A066020F] [P-D826CB5544].",
       "primary_methods": "Psychometric scale validation, behavioral experiments, CBT/CREST trials, peer-led group RCTs, and meta-analyses.",
-      "blind_spots": "High self-citation (39.8%) and reliance on uncontrolled within-group CBT trials leave open why clinically significant change reaches only 24–43% [P-79DC844B68] [P-D826CB5544], why older patients report limited benefit from cognitive restructuring relative to exposure and therapeutic rapport [P-7F3BBC1902], and why 8 of 11 surveyed service options fell below acceptability thresholds even though individual CBT ranked highest (6.2/10) [P-48C642537C].",
+      "blind_spots": "High self-citation (40.9%) and scarce controlled CBT trials leave open why clinically significant change reaches only 24–43% [P-79DC844B68] [P-D826CB5544], why older patients report limited benefit from cognitive strategies relative to exposure and therapeutic rapport [P-7F3BBC1902], and why 8 of 11 surveyed service options fell below acceptability thresholds even though individual CBT ranked highest (6.2/10) [P-48C642537C].",
       "key_citations": [
         "P-D5A066020F",
         "P-D826CB5544",
@@ -204,10 +202,20 @@
       ]
     },
     {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology (10 surveyed works; 1 deep-extracted: 65.0% bio, 30.0% psycho, 5.0% social) examines information-processing and neuropsychological profiles, documenting higher rates of clinically significant impairment in visual memory, visual detection, and visual categorization versus controls (alongside relative strengths in abstract reasoning) [P-5F04FE3439], plus planning and categorization-speed deficits [P-AAE67B8FFD].",
+      "primary_methods": "Standardized neuropsychological batteries and experimental categorization/planning tasks.",
+      "blind_spots": "Existing cognitive studies of HD remain relatively few and somewhat inconsistent [P-5F04FE3439], and laboratory cognitive tasks rarely capture emotional attachment to personal possessions or real-world home environments.",
+      "key_citations": [
+        "P-5F04FE3439",
+        "P-AAE67B8FFD"
+      ]
+    },
+    {
       "discipline": "developmental_psychology",
-      "framing": "Developmental psychology (7 surveyed works; 0 deep-extracted, alongside 9 surveyed cognitive psychology works) conceptualizes HD as an early-emerging, lifespan-progressive condition—documented as early as age six and affecting 2–3.7% of youth—shaped by insecure attachment, adverse family environments, and trauma [P-7E72AA7B0C] [P-0C7D28FA2E] [P-F2B25EC221].",
+      "framing": "Developmental psychology (7 surveyed works; 0 deep-extracted) conceptualizes HD as an early-emerging, lifespan-progressive condition—documented as early as age six and affecting 2–3.7% of youth, with median adult symptom onset between ages 10 and 20—shaped by insecure attachment, adverse family environments, and trauma [P-7E72AA7B0C] [P-0C7D28FA2E] [P-F2B25EC221].",
       "primary_methods": "Pediatric reviews, retrospective age-of-onset cohorts, and systematic reviews of attachment and early adversity.",
-      "blind_spots": "Lack of developmentally tailored assessment tools, absence of controlled pediatric treatment trials, and unclear specificity of early trauma/attachment factors to HD versus other disorders [P-7E72AA7B0C] [P-0C7D28FA2E].",
+      "blind_spots": "Zero deep-extracted developmental papers, lack of developmentally tailored pediatric instruments, absence of controlled pediatric treatment trials, and unclear specificity of early trauma/attachment factors to HD versus other disorders [P-7E72AA7B0C] [P-0C7D28FA2E].",
       "key_citations": [
         "P-7E72AA7B0C",
         "P-0C7D28FA2E",
@@ -216,33 +224,43 @@
     },
     {
       "discipline": "epidemiology",
-      "framing": "Epidemiology (20 surveyed works; 8 deep-extracted: 36.1% bio, 32.3% psycho, 31.6% social) quantifies population prevalence (2.5% pooled [95% CI 1.7–3.6%], with single-study estimates ranging from 2.12% provisional to 4.6% in Germany), occupational/eviction burdens among 864 self-identified participants, and One Health zoonotic interfaces in animal hoarding [P-26CF9512EA] [P-04F6249FEE] [P-1FC853DFE3] [P-4A86B574CC] [P-367F6941B8].",
-      "primary_methods": "Population-based surveys, meta-analyses of prevalence, health-economics cohorts, and serological surveillance.",
-      "blind_spots": "All low-bias prevalence cohorts derive from developed nations, and reliance on self-report screening tools or self-identified cohorts introduces methodological uncertainty over prevalence and generalizability [P-26CF9512EA] [P-4A86B574CC].",
+      "framing": "Epidemiology (17 surveyed works; 5 deep-extracted: 34.8% bio, 35.6% psycho, 29.6% social) quantifies population prevalence—2.5% pooled (95% CI 1.7–3.6%) for HD [P-26CF9512EA], 2.12% for provisional HD rising 20% every five years of age [P-04F6249FEE], and 4.6% for pre-DSM-5 compulsive hoarding in Germany [P-1FC853DFE3]—alongside occupational/eviction burdens in 864 self-identified participants [P-4A86B574CC] and animal-hoarding serology [P-ABD842957D].",
+      "primary_methods": "Population-based surveys, prevalence meta-analyses, health-economics cohorts, and serological surveillance.",
+      "blind_spots": "All eleven low-bias prevalence cohorts come from developed countries, and reliance on self-report screening or self-identified samples introduces methodological uncertainty over prevalence and generalizability [P-26CF9512EA] [P-4A86B574CC].",
       "key_citations": [
         "P-26CF9512EA",
         "P-04F6249FEE",
         "P-1FC853DFE3",
         "P-4A86B574CC",
+        "P-ABD842957D"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health (8 surveyed works; 0 deep-extracted) approaches severe hoarding as a multi-sector community, housing, and eviction-prevention challenge, documenting how U.S. community hoarding task forces coordinate municipal agencies [P-E931732503] and how housing/health/social-care stakeholders unanimously endorse multi-agency pathways over traumatic enforcement [P-019B8F8854].",
+      "primary_methods": "Comparative municipal case studies, housing-service screening, and multi-agency policy evaluations.",
+      "blind_spots": "Zero deep-extracted public-health studies in the corpus; agency frameworks often emphasize hazard abatement and eviction risk without shared clinical models or long-term outcome trials [P-019B8F8854].",
+      "key_citations": [
+        "P-E931732503",
+        "P-019B8F8854",
         "P-367F6941B8"
       ]
     },
     {
       "discipline": "sociology",
-      "framing": "Sociology (3 surveyed works; 1 deep-extracted; alongside 8 surveyed public health works) situates hoarding within consumer culture, material-culture norms, and institutional service fragmentation, highlighting how housing, health, and social-care agencies lack consensus and rely on traumatic enforcement [P-127791685F] [P-019B8F8854].",
-      "primary_methods": "Qualitative stakeholder interviews, multi-agency case studies, and sociological-theoretical reviews.",
-      "blind_spots": "Extreme underrepresentation (3 surveyed works, 1 deep-extracted; 28 of 37 'social' works are epidemiology or public health) limits empirical testing of how class, housing markets, and welfare regimes interact with neurocognitive vulnerabilities.",
+      "framing": "Sociology (2 surveyed works; 0 deep-extracted; yet receiving 30 citation links [13.1%] from psychiatry—the corpus's second-largest bridge) critiques exclusively individualized clinical framing and situates hoarding within consumer culture and broader social-economic landscapes of material relationships [P-127791685F].",
+      "primary_methods": "Sociological-theoretical reviews, material-culture analysis, and qualitative institutional studies.",
+      "blind_spots": "Extreme corpus sparsity (2 surveyed works, 0 deep-extracted; 25 of 33 'social' works are epidemiology or public health) limits empirical testing of how class, housing markets, and welfare regimes interact with neurocognitive vulnerabilities.",
       "key_citations": [
         "P-127791685F",
-        "P-019B8F8854",
-        "P-E931732503"
+        "P-019B8F8854"
       ]
     },
     {
       "discipline": "anthropology",
-      "framing": "Anthropology (4 surveyed works; 0 deep-extracted) examines cross-cultural features across the UK, Spain, Japan, and Brazil and analyzes how U.S. popular media deploys addiction narratives and the 'fetishized hoard' to express cultural anxieties about consumption [P-70FCDC4525] [P-9E017B1291].",
+      "framing": "Anthropology (4 surveyed works; 0 deep-extracted) evaluates cross-cultural presentation across the UK, Spain, Japan, and Brazil [P-70FCDC4525] and analyzes how U.S. popular-media narratives draw on addiction discourse and the 'fetishized hoard' to express cultural anxieties about consumerism [P-9E017B1291].",
       "primary_methods": "Multi-country transcultural comparisons, ethnographic media analysis, and qualitative interviews.",
-      "blind_spots": "Severe scarcity of ethnographic fieldwork in non-industrialized and non-WEIRD societies leaves cross-cultural diagnostic validity largely untested outside urban developed settings [P-70FCDC4525].",
+      "blind_spots": "Zero deep-extracted anthropological papers and a severe scarcity of ethnographic fieldwork in non-industrialized and non-WEIRD societies leave cross-cultural diagnostic validity largely untested outside urban developed settings [P-70FCDC4525].",
       "key_citations": [
         "P-70FCDC4525",
         "P-9E017B1291"
@@ -250,9 +268,9 @@
     },
     {
       "discipline": "history_of_psychiatry",
-      "framing": "History of psychiatry (2 surveyed works; 0 deep-extracted) traces hoarding's conceptual genealogy from nineteenth-century bibliomania and the 1975 geriatric formulation of Diogenes syndrome to modern psychiatric clutter scales, examining how accumulation shifted from economic rationality to pathology [P-2C1EBC4BA4] [P-5BB04F24A3].",
+      "framing": "History of psychiatry (2 surveyed works; 0 deep-extracted) charts hoarding across nineteenth-century diagnostic precursors such as Esquirol's category, literary treatments of bibliomania, modern clutter scales, and the 1975 geriatric description of Diogenes syndrome, arguing hoarding entangles psychic and political economies and troubles rational/irrational boundaries [P-2C1EBC4BA4] [P-5BB04F24A3].",
       "primary_methods": "Archival historiography, literary-cultural analysis, and historical clinical case reports.",
-      "blind_spots": "Minimal corpus presence (2 surveyed works, 0 deep-extracted) leaves the institutional history of DSM-5 and ICD-11 committee deliberations largely unexamined here.",
+      "blind_spots": "Minimal corpus presence (2 surveyed works, 0 deep-extracted) leaves the institutional history of DSM-5 and ICD-11 committee deliberations unexamined in this corpus.",
       "key_citations": [
         "P-2C1EBC4BA4",
         "P-5BB04F24A3"
@@ -260,28 +278,57 @@
     },
     {
       "discipline": "philosophy_of_psychiatry",
-      "framing": "Philosophy of psychiatry (10 surveyed works; only 2 general encyclopedia entries deep-extracted: 20.0% bio, 57.5% psycho, 22.5% social; alongside unextracted phenomenology [4], bioethics/law [3], and critical psychiatry [2]) spans broad conceptual skepticism over illness terminology [P-9ACA0F51E7], pre-DSM-5 psychiatric nosology debates on diagnostic pitfalls and collecting boundaries [P-23949FF2D4] [P-FEF98D98BE], and clinical-legal bioethics on autonomy versus housing rights [P-BBAC8787E1] [P-DAF30E9992].",
-      "primary_methods": "Conceptual analysis, nosological demarcation reviews, and ethical/legal case jurisprudence.",
-      "blind_spots": "Deep-extracted philosophical coverage rests on only 2 general SEP entries rather than hoarding-specific philosophy, and key nosological boundary reviews ([P-23949FF2D4] [P-FEF98D98BE]) date from pre-DSM-5 psychiatric authors rather than independent post-DSM-5 philosophical scholarship.",
+      "framing": "Philosophy of psychiatry (10 surveyed works; 2 deep-extracted general SEP entries—Mental Disorder [P-9ACA0F51E7] and Desire [P-AF7B58367E], the latter not discussing hoarding: 20.0% bio, 57.5% psycho, 22.5% social) spans conceptual debates over whether mental differences constitute illness [P-9ACA0F51E7] alongside pre-DSM-5 psychiatric nosology reviews weighing diagnostic pitfalls and demarcation from normative collecting [P-23949FF2D4] [P-FEF98D98BE].",
+      "primary_methods": "Conceptual analysis and nosological demarcation reviews.",
+      "blind_spots": "Deep-extracted philosophical coverage rests on only 2 general SEP entries (one unrelated to hoarding), while hoarding-specific boundary reviews ([P-23949FF2D4] [P-FEF98D98BE]) come from pre-DSM-5 psychiatric authors rather than independent post-DSM-5 philosophy of psychiatry.",
       "key_citations": [
         "P-9ACA0F51E7",
         "P-23949FF2D4",
-        "P-FEF98D98BE",
+        "P-FEF98D98BE"
+      ]
+    },
+    {
+      "discipline": "phenomenology",
+      "framing": "Phenomenology (5 surveyed works; 1 deep-extracted [P-9741DC266D, n = 10]: 0.0% bio, 65.0% psycho, 35.0% social) examines first-person lived worlds of possessions as memory anchors, extensions of self-concept, and a 'sense of fusion' [P-9741DC266D] [P-4AAC527D3B], alongside European psychopathological critique arguing the broad label 'hoarding' obscures diverse underlying experiences [P-0E5018C30B].",
+      "primary_methods": "Interpretative phenomenological analysis (IPA), photo-elicitation, and descriptive psychopathological reviews.",
+      "blind_spots": "Only 1 deep-extracted phenomenological study (n = 10) and small qualitative sample sizes (e.g., n = 11 in [P-4AAC527D3B]) limit quantitative integration with clinical outcome research.",
+      "key_citations": [
+        "P-9741DC266D",
+        "P-4AAC527D3B",
+        "P-0E5018C30B"
+      ]
+    },
+    {
+      "discipline": "bioethics_law",
+      "framing": "Bioethics and mental health law (3 surveyed works; 0 deep-extracted) analyzes tensions among autonomy, confidentiality, beneficence, and safety hazards in primary care—recommending harm reduction when capacity is intact [P-BBAC8787E1]—and examines how DSM-5 and disability rights law support tenants' claims to reasonable housing accommodation balanced against neighbor/landlord safety [P-5A97934A1E] [P-DAF30E9992].",
+      "primary_methods": "Clinical-ethics case analysis, forensic jurisprudence, and comparative disability/housing law.",
+      "blind_spots": "Zero deep-extracted bioethics/law papers in the corpus; legal analyses are represented only via abstracts and focus primarily on U.S., Dutch, and South African frameworks.",
+      "key_citations": [
         "P-BBAC8787E1",
+        "P-5A97934A1E",
         "P-DAF30E9992"
       ]
     },
     {
-      "discipline": "lived_experience",
-      "framing": "Lived experience and service-user research (5 surveyed works; 4 deep-extracted: 6.2% bio, 56.2% psycho, 37.6% social) centers first-person accounts of possessions as identity anchors and emotional buffers, documenting stigma, acceptability gaps across 8 of 11 service options (while individual CBT ranked highest at 6.2/10), and the primacy of trusted human connection [P-9741DC266D] [P-48C642537C] [P-4D2FD034E1] [P-EBDD5C0D8C].",
-      "primary_methods": "Interpretative phenomenological analysis (IPA), photo-elicitation, qualitative systematic reviews, acceptability surveys, and community peer-led trials.",
-      "blind_spots": "Qualitative studies rely on small samples (e.g., n = 8–12 in IPA and Singapore exploratory cohorts [P-EBDD5C0D8C] [P-5A78B18A3D]), and peer-led group treatment matching psychologist-led group CBT currently rests on one randomized non-inferiority trial (n = 323) requiring wider replication [P-527C61D79F].",
+      "discipline": "critical_psychiatry",
+      "framing": "Critical psychiatry (2 surveyed works; 0 deep-extracted) challenges biomedical pathologization by framing hoarding as 'material deviance' defined against culturally ingrained ideals of organization and decluttering [P-1383633744] and centering counter-narratives of clutter, consumer culture, and personal agency [P-0AC6586F64].",
+      "primary_methods": "Critical cultural genealogy and qualitative counter-narrative interviews.",
+      "blind_spots": "Zero deep-extracted critical-psychiatry works (assessed from abstracts alone in this corpus) and minimal empirical dialogue with clinical impairment or treatment-outcome datasets.",
       "key_citations": [
+        "P-1383633744",
+        "P-0AC6586F64"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "Lived experience and service-user research (2 surveyed works; 1 deep-extracted [P-5A78B18A3D, n = 12 in Singapore]: 10.0% bio, 50.0% psycho, 40.0% social) highlights stigma, help-seeking barriers, feeling overlooked by clearance-focused services ('too busy looking at the thing, not the person') [P-EBDD5C0D8C], and service-user priorities around trusted human connection and acceptability [P-4D2FD034E1] [P-48C642537C].",
+      "primary_methods": "Exploratory qualitative interviews, IPA, acceptability surveys, and community peer-facilitated RCTs.",
+      "blind_spots": "Only 1 deep-extracted non-Western lived-experience study (n = 12 in Singapore [P-5A78B18A3D]) and small qualitative cohorts (n = 8 in [P-EBDD5C0D8C]), while peer-led group treatment matching psychologist-led group CBT currently rests on one randomized non-inferiority trial (n = 323) requiring replication [P-527C61D79F].",
+      "key_citations": [
+        "P-5A78B18A3D",
+        "P-EBDD5C0D8C",
         "P-4D2FD034E1",
         "P-48C642537C",
-        "P-9741DC266D",
-        "P-EBDD5C0D8C",
-        "P-5A78B18A3D",
         "P-527C61D79F"
       ]
     }
@@ -292,14 +339,18 @@
       "tier": "mainstream_consensus",
       "core_claim": "Hoarding arises from interacting information-processing deficits (categorization, planning, decision-making), erroneous beliefs about and emotional attachments to possessions, and behavioral avoidance of discarding [P-D5A066020F] [P-21866E9816].",
       "evidence_status": "Clinically supported by three-factor symptom assessment [P-EABF48ADDD], neuropsychological/fMRI correlates [P-AAE67B8FFD] [P-BC42AE99FE], and large within-group CBT gains [P-79DC844B68]—though symptom structure and uncontrolled treatment gains do not by themselves establish etiology, clinically significant change occurs in only 24–43% [P-D826CB5544], controlled CBT trials are scarce [P-79DC844B68], and older patients reported limited benefit from cognitive strategies [P-7F3BBC1902].",
-      "mainstream_response": "Serves as the dominant clinical paradigm underlying DSM-5/ICD-11 conceptualization and first-line psychotherapy, increasingly paired with cognitive rehabilitation (CREST) in older adults [P-4B10220AE6] [P-2EC3143994].",
+      "mainstream_response": "Serves as the dominant psychological treatment model for HD, increasingly paired with cognitive rehabilitation (CREST) in older adults [P-4B10220AE6] [P-2EC3143994].",
       "citations": [
         "P-D5A066020F",
         "P-21866E9816",
+        "P-EABF48ADDD",
+        "P-AAE67B8FFD",
+        "P-BC42AE99FE",
         "P-D826CB5544",
         "P-79DC844B68",
         "P-7F3BBC1902",
-        "P-AAE67B8FFD"
+        "P-4B10220AE6",
+        "P-2EC3143994"
       ]
     },
     {
@@ -320,22 +371,24 @@
       "theory_name": "Material Deviance & Cultural-Economic Construction of Hoarding",
       "tier": "heterodox_minority",
       "core_claim": "Hoarding is not simply an atomized brain or cognitive disorder, but 'material deviance' co-constructed by psychiatric norms, consumer culture, and decluttering ideals that obscure personal agency and political economy [P-1383633744] [P-0AC6586F64] [P-2C1EBC4BA4].",
-      "evidence_status": "Grounded in historical-cultural genealogy [P-2C1EBC4BA4] [P-1383633744], media ethnography [P-9E017B1291], and qualitative interviews [P-0AC6586F64], offering strong conceptual critique of medicalization but lacking quantitative clinical-epidemiological testing.",
-      "mainstream_response": "Largely unengaged by mainstream psychiatry and clinical psychology, though echoed indirectly in lived-experience critiques of clearance-focused interventions [P-EBDD5C0D8C] and sociological calls for non-stigmatizing, multi-agency support [P-127791685F] [P-019B8F8854].",
+      "evidence_status": "Assessed from abstracts alone in this corpus; grounded in cultural-historical genealogy [P-2C1EBC4BA4] [P-1383633744], media ethnography [P-9E017B1291], and qualitative interviews [P-0AC6586F64], offering conceptual critique of medicalization without quantitative clinical-epidemiological testing.",
+      "mainstream_response": "Largely unengaged by mainstream psychiatry and clinical psychology, though echoed indirectly in lived-experience critiques of clearance-focused services [P-EBDD5C0D8C] and sociological calls for non-stigmatizing, multi-agency support [P-127791685F] [P-019B8F8854].",
       "citations": [
         "P-1383633744",
         "P-0AC6586F64",
         "P-2C1EBC4BA4",
         "P-127791685F",
-        "P-9E017B1291"
+        "P-9E017B1291",
+        "P-EBDD5C0D8C",
+        "P-019B8F8854"
       ]
     },
     {
       "theory_name": "Hoarding as Schizophrenia-Spectrum Psychopathology & Self-Disturbance",
       "tier": "heterodox_minority",
       "core_claim": "In schizophrenia-spectrum patients, hoarding can begin early in life and be motivated by varied psychopathologies—with several patients citing diminished basic self and transitivistic experiences—leading the authors to question DSM-5 elevating hoarding to a separate disorder without mentioning it in schizophrenia's description [P-FCEAAC9B8E].",
-      "evidence_status": "Based on a small qualitative clinical study (n = 13) [P-FCEAAC9B8E]; separately, a GWAS meta-analysis found cross-trait polygenic risk associations between hoarding symptoms and schizophrenia and autism while detecting no significant OCD association in an underpowered sample [P-3E4806943E], though broad polygenic overlap does not test phenomenological self-disturbance and family studies also point to some shared genetic risk with OCD [P-FB470EF970].",
-      "mainstream_response": "Mainstream DSM-5/ICD-11 nosology classifies primary HD as an autonomous OCRD rather than a core feature of schizophrenia, while asking clinicians to differentiate hoarding better explained by another psychiatric condition [P-19ABC0A6CD] [P-FCEAAC9B8E].",
+      "evidence_status": "Based on a small qualitative clinical study (n = 13) [P-FCEAAC9B8E]; separately, a GWAS meta-analysis found cross-trait polygenic risk associations between hoarding symptoms and schizophrenia and autism while detecting no significant association with OCD, depression, anxiety, or ADHD [P-3E4806943E], though broad polygenic overlap does not test phenomenological self-disturbance and family studies also point to some shared genetic risk with OCD [P-FB470EF970].",
+      "mainstream_response": "Mainstream DSM-5/ICD-11 nosology classifies HD within OCRDs as an autonomous disorder rather than as part of schizophrenia's description, a separation explicitly questioned by the authors of this study [P-19ABC0A6CD] [P-FCEAAC9B8E].",
       "citations": [
         "P-FCEAAC9B8E",
         "P-3E4806943E",
@@ -358,7 +411,7 @@
       "tier": "historical",
       "core_claim": "Extreme hoarding (syllogomania) in older adults was historically conceptualized alongside gross self-neglect, domestic squalor, and social withdrawal as a late-life stress reaction in aloof or suspicious personalities [P-5BB04F24A3].",
       "evidence_status": "Historically foundational in geriatric medicine and European psychopathology [P-5BB04F24A3] [P-0E5018C30B], whereas modern HD cohorts show that primary hoarding symptoms typically begin early (median ages 10–20, with 23% possible HD onset after age 40) [P-F2B25EC221] even though provisional prevalence increases with age [P-04F6249FEE].",
-      "mainstream_response": "Contemporary psychiatric nosology treats primary HD as an autonomous, often early-onset lifespan disorder rather than a late-life self-neglect syndrome, while acknowledging rising discarding difficulties and prevalence in older adults [P-19ABC0A6CD] [P-F2B25EC221] [P-04F6249FEE].",
+      "mainstream_response": "Contemporary psychiatric nosology treats primary HD as an autonomous, often early-onset lifespan disorder within OCRDs rather than a late-life self-neglect syndrome, while acknowledging rising discarding difficulties and prevalence in older adults [P-19ABC0A6CD] [P-F2B25EC221] [P-04F6249FEE].",
       "citations": [
         "P-5BB04F24A3",
         "P-0E5018C30B",

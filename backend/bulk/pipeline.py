@@ -131,7 +131,17 @@ async def cmd_analyze(
                 quotes_verified += 1
             verified_excerpts.append(VerbatimExcerpt(quote=q_txt[:500], context=ctx[:240], verified=ok))
 
-        paper.primary_discipline = payload.primary_discipline
+        from backend.models import LEGACY_DISCIPLINE_MAP
+        from backend.sources.openalex import reclassify_paper_record
+
+        raw_disc_in = str(item.get("primary_discipline") or "").strip().lower()
+        if raw_disc_in in LEGACY_DISCIPLINE_MAP:
+            re_disc, _ = reclassify_paper_record(paper, include_abstract=True, allow_unclassified=False)
+            final_disc = re_disc
+        else:
+            final_disc = payload.primary_discipline
+
+        paper.primary_discipline = final_disc
         paper.secondary_disciplines = payload.secondary_disciplines
 
         item_model = str(item.get("model_used") or default_model_used or "antigravity-bulk-agent").strip()
@@ -139,7 +149,7 @@ async def cmd_analyze(
             paper_id=pid,
             diagnosis_id=slug,
             run_id=run_id,
-            primary_discipline=payload.primary_discipline,
+            primary_discipline=final_disc,
             secondary_disciplines=payload.secondary_disciplines,
             epistemic_tier=payload.epistemic_tier,
             study_design=payload.study_design,
@@ -219,12 +229,12 @@ def _parse_hub_draft(slug: str, run_id: str, analysis: Any, draft_data: dict[str
     for item in raw_takeaways:
         did = str(item.get("dimension_id") or item.get("module_id") or "").strip()
         if did in MODULE_TITLE_MAP:
-            cites = [str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()]
+            cites = list(dict.fromkeys(str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()))
             by_dim[did] = KeyTakeaway(
                 dimension_id=did,
                 title=MODULE_TITLE_MAP[did],
                 takeaway=str(item.get("takeaway") or "").strip(),
-                citations=cites[:6],
+                citations=cites,
             )
     ordered_takeaways = [by_dim[mid] for mid, _ in REPORT_MODULES if mid in by_dim]
     perspectives = [DisciplinePerspective.model_validate(p) for p in (draft_data.get("discipline_perspectives") or [])]
@@ -300,7 +310,11 @@ def cmd_mech_audit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any
         ext = ext_by_id.get(p.id)
         if ext:
             f_txt = "; ".join(f.claim[:260] for f in ext.key_findings[:4])
-            q_txt = " | ".join(f'"{q.quote[:180]}"' for q in ext.verbatim_excerpts if q.verified)
+            q_txt = " | ".join(
+                (f'"{q.quote[:180]}" ({q.context[:90]})' if q.context else f'"{q.quote[:180]}"')
+                for q in ext.verbatim_excerpts
+                if q.verified
+            )
             n_str = f"n={ext.sample_size}" if ext.sample_size else "n=N/A"
             bps_str = f"bps=({ext.bps_bio:.2f}/{ext.bps_psycho:.2f}/{ext.bps_social:.2f})"
             digest_lines.append(

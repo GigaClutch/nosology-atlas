@@ -802,12 +802,18 @@ async def compute_bibliometric_analysis(
     samples = [e.sample_size for e in extractions if e.sample_size and e.sample_size > 0]
     full_text_count = sum(1 for p in papers if p.text_depth == "full_text")
     abstract_only_count = sum(1 for p in papers if p.text_depth == "abstract_only")
+    metadata_only_count = sum(1 for p in papers if p.text_depth not in ("full_text", "abstract_only"))
+    extracted_full_text_count = sum(
+        1 for e in extractions if paper_by_id.get(e.paper_id) and paper_by_id[e.paper_id].text_depth == "full_text"
+    )
 
     corpus_stats: dict[str, Any] = {
         "total_papers": len(papers),
         "extracted_papers": len(extractions),
+        "extracted_full_text_count": extracted_full_text_count,
         "full_text_count": full_text_count,
         "abstract_only_count": abstract_only_count,
+        "metadata_only_count": metadata_only_count,
         "full_text_pct": round((full_text_count / len(papers)) * 100, 1) if papers else 0.0,
         "total_citations": sum(citations),
         "median_citations": round(statistics.median(citations), 1) if citations else 0.0,

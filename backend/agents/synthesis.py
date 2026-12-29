@@ -169,8 +169,10 @@ def build_evidence_packet(
                 for t in ext.fringe_or_heterodox_theories[:2]
             )
             quotes_txt = " | ".join(
-                f'"{q.quote[:160]}"' for q in ext.verbatim_excerpts if q.verified
-            )[:280]
+                (f'"{q.quote[:160]}" ({q.context[:90]})' if q.context else f'"{q.quote[:160]}"')
+                for q in ext.verbatim_excerpts
+                if q.verified
+            )[:380]
             lines.append(
                 f"  tier={ext.epistemic_tier.value} | design={ext.study_design} | n={ext.sample_size} "
                 f"| bps=({ext.bps_bio:.2f}/{ext.bps_psycho:.2f}/{ext.bps_social:.2f}) | val={ext.validity_stance}"
@@ -324,12 +326,12 @@ async def synthesize_core_hub(
     for item in raw.key_takeaways:
         did = str(item.get("dimension_id") or item.get("module_id") or "").strip()
         if did in MODULE_TITLE_MAP:
-            cites = [str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()]
+            cites = list(dict.fromkeys(str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()))
             by_dim[did] = KeyTakeaway(
                 dimension_id=did,
                 title=MODULE_TITLE_MAP[did],
                 takeaway=str(item.get("takeaway") or item.get("summary_takeaway") or "").strip(),
-                citations=cites[:6],
+                citations=cites,
             )
     ordered_takeaways = [by_dim[mid] for mid, _ in REPORT_MODULES if mid in by_dim]
 
@@ -402,12 +404,12 @@ async def repair_core_hub(
     for item in raw.key_takeaways:
         did = str(item.get("dimension_id") or item.get("module_id") or "").strip()
         if did in MODULE_TITLE_MAP:
-            cites = [str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()]
+            cites = list(dict.fromkeys(str(c).strip().strip("[]") for c in (item.get("citations") or []) if str(c).strip()))
             by_dim[did] = KeyTakeaway(
                 dimension_id=did,
                 title=MODULE_TITLE_MAP[did],
                 takeaway=str(item.get("takeaway") or item.get("summary_takeaway") or "").strip(),
-                citations=cites[:6],
+                citations=cites,
             )
     ordered = [by_dim[mid] for mid, _ in REPORT_MODULES if mid in by_dim] or hub.key_takeaways
     return hub.model_copy(
