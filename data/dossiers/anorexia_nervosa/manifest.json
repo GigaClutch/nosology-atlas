@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "anorexia_nervosa",
   "run_id": "wave0_anorexia_ner",
-  "updated_at": "2026-12-29T14:43:07.156241+00:00",
-  "manifest_sha256": "b3eeb3de7885a3c2f4d2b2f9bff6c4e40cb218d33de9a4d8d6e7e78c4b3d4164",
+  "updated_at": "2026-12-29T16:01:56.681848+00:00",
+  "manifest_sha256": "1113e965de26afd4a92666b3956aad2d853387a56b5698454f1c8353de365747",
   "research_level": "core_hub",
   "paper_count": 304,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "e38ce09640766aec1839c170a4dc4da277d28447093e32f6b9f25f176d6c76bd",
       "word_count": 2168,
       "generated_at": "2026-12-29T09:05:58.290824+00:00",
       "audit_score": 89.9,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 304 works); 27 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "662ec35eb925b227551700232f47d109b6634b45bd3e4813683d04e4c3308447",
+      "sha256": "36f0d8715737d40e3b70702f963cfce0a5eafc8fd62a0efda6fa8e6b54a5e5ad",
       "word_count": 17927,
-      "generated_at": "2026-12-29T14:43:07.151797+00:00",
+      "generated_at": "2026-12-29T16:01:56.678768+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "36f0d8715737d40e3b70702f963cfce0a5eafc8fd62a0efda6fa8e6b54a5e5ad",
+      "source_bib_paper_count": 304,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 263,
       "generated_at": "2026-12-29T14:16:03.712669+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "36f0d8715737d40e3b70702f963cfce0a5eafc8fd62a0efda6fa8e6b54a5e5ad",
+      "source_bib_paper_count": 304,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "b9e0b4f0d660ac9732f7596135141196881b0958088866e461549c56f9ec9a3b",
       "word_count": 0,
       "generated_at": "2026-12-29T09:05:58.293019+00:00",
       "audit_score": 89.9,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 304 works); 27 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

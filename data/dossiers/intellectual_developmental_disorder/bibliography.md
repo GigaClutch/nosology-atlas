@@ -5,7 +5,7 @@ name: "Intellectual Developmental Disorder"
 paper_count: 229
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "0141845eeb11eba34826ed02a2249fc4308c0dd0d83981e7f72d49b9af88b8de"
+generated_from_sha256: "03e508b0b116bf4f9e8f9987eb38c33d619643ffcb90c1032e3165eea213bfa7"
 ---
 
 # Intellectual Developmental Disorder — Verified Bibliography & Source Catalog

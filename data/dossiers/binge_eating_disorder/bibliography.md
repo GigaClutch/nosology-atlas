@@ -5,7 +5,7 @@ name: "Binge-Eating Disorder"
 paper_count: 350
 extracted_count: 44
 full_text_count: 44
-generated_from_sha256: "ce88cb6ba5e04e780c932ee0ef4b5161c6e249725e5c295da87d89428369e33e"
+generated_from_sha256: "5d5e88c5240cccedf46469af6ed8008045cee66c5299ba86376258e06bf1776a"
 ---
 
 # Binge-Eating Disorder — Verified Bibliography & Source Catalog

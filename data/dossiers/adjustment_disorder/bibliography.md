@@ -5,7 +5,7 @@ name: "Adjustment Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "84c5e05984fa66fca8539a6379eb97d74d7aa1aae751c510c9f7a8e9ba74ba3d"
+generated_from_sha256: "d6ead97ba71f4d888d51371dc728b1f1c7cea70715a993ab5a8fc7f24bd6eb02"
 ---
 
 # Adjustment Disorder — Verified Bibliography & Source Catalog

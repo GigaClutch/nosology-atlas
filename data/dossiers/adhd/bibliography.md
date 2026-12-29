@@ -5,7 +5,7 @@ name: "Attention-Deficit/Hyperactivity Disorder"
 paper_count: 290
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "61559cccdba9f70b07b3faf74beadfdb64d9dd0467047a6e2b165074625f8445"
+generated_from_sha256: "c5501765c8c31c651001c66e8bcb3759f2aa59cfb5bea570a08d163883f473a9"
 ---
 
 # Attention-Deficit/Hyperactivity Disorder — Verified Bibliography & Source Catalog

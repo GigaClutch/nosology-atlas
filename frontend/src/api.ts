@@ -305,6 +305,20 @@ export async function startTierGeneration(
   return data.run;
 }
 
+export async function refreshDiagnosisPages(
+  diagnosisId: string,
+  target: 'all_stale' | 'analysis' | 'main' | 'novice' | 'intermediate' | 'expert' | 'audit'
+): Promise<{ run?: ResearchRun; refreshed?: string[] }> {
+  return fetchJson<{ run?: ResearchRun; refreshed?: string[] }>(
+    `${apiBase()}/api/diagnoses/${encodeURIComponent(diagnosisId)}/refresh`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ target }),
+    }
+  );
+}
+
 export async function addDiagnosisViaAgent(
   name: string,
   notes: string

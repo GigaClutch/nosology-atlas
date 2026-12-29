@@ -5,7 +5,7 @@ name: "Schizotypal Personality Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "70a241f783c4a8570358e060012f1f11b03b4d494fb018b6c21c1e4436232531"
+generated_from_sha256: "61ad9d2d634e0d0120bf4b308fdd31385dd8578114f49839b4d82acb9f350152"
 ---
 
 # Schizotypal Personality Disorder — Verified Bibliography & Source Catalog

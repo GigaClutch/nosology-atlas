@@ -3,29 +3,93 @@ doc_type: "bibliography"
 diagnosis_id: "hoarding_disorder"
 name: "Hoarding Disorder"
 paper_count: 265
-extracted_count: 0
+extracted_count: 44
 full_text_count: 20
-generated_from_sha256: "0b61a139dcc7fcafbf5299daf98f8fa03347d444c06a397b8e30231c1b711850"
+generated_from_sha256: "51500924c815f089479444246835bf03172d12908b7f8aa4698bf2879bc01524"
 ---
 
 # Hoarding Disorder — Verified Bibliography & Source Catalog
 
-Total verified works: **265** · Extracted: **0** · Open-access full texts: **20**
+Total verified works: **265** · Extracted: **44** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (119) {#psychiatry}
+## Psychiatry & Clinical Medicine (121) {#psychiatry}
 
-- **`P-EABF48ADDD`** Frost RO, Steketee G, Grisham J (2004). *Measurement of compulsive hoarding: saving inventory-revised*. Behaviour research and therapy · 383 cites · `10.1016/j.brat.2003.07.006` ([Source](https://doi.org/10.1016/j.brat.2003.07.006))
+### `P-9E3AF3FB49` Comorbidity in hoarding disorder
+*Frost RO, Steketee G, Tolin DF* (2011). **Depression and anxiety**. OA Full Text · 209 citations · DOI: `10.1002/da.20861` — [Source](https://doi.org/10.1002/da.20861)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 35% Bio / 50% Psy / 15% Soc
+- *nosology heterogeneity:* Fewer than 20% of participants with hoarding disorder met criteria for OCD.
+- *nosology heterogeneity:* Major depressive disorder and acquisition-related impulse control disorders were more frequent in HD than in OCD participants.
+- *nosology heterogeneity:* Inattentive ADHD was diagnosed in 28% of HD participants versus 3% of OCD participants.
+> “Fewer than 20% of HD participants met criteria for OCD, and the rate of OCD in HD was higher for men than women.” *(verified verbatim)*
+> “Inattentive ADHD was diagnosed in 28% of HD participants and was significantly more frequent than among OCD participants (3%).” *(verified verbatim)*
+
+### `P-19ABC0A6CD` The classification of Obsessive-Compulsive and Related Disorders in the ICD-11
+*Stein DJ, Kogan CS, Atmaca M, Fineberg NA et al.* (2016). **Journal of affective disorders**. Abstract · 114 citations · DOI: `10.1016/j.jad.2015.10.061` — [Source](https://doi.org/10.1016/j.jad.2015.10.061)
+- **Design:** `review_or_commentary` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 55% Bio / 35% Psy / 10% Soc
+- *nosology heterogeneity:* The proposed ICD-11 OCRD grouping includes hoarding disorder alongside OCD, body dysmorphic disorder, hypochondriasis and olfactory reference disorder.
+- *validity state of research:* The grouping rests on common clinical features and is supported by emerging imaging, neurochemical and genetic evidence.
+- *controversy fault lines:* The authors acknowledge that alternative nosological conceptualizations have some merit and empirical basis.
+> “Alternative nosological conceptualizations have been described in the literature and have some merit and empirical basis.” *(verified verbatim)*
+
+### `P-505F0E870E` Compulsive buying
+*Müller A, Mitchell JE, de Zwaan M* (2015). **The American journal on addictions**. Abstract · 76 citations · DOI: `10.1111/ajad.12111` — [Source](https://doi.org/10.1111/ajad.12111)
+- **Design:** `review_or_commentary` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 55% Psy / 25% Soc
+- *nosology heterogeneity:* Treatment-seeking patients with compulsive buying have substantial psychiatric comorbidity, including compulsive hoarding.
+- *treatment landscape:* There is no evidence for the efficacy of psychopharmacological treatment of compulsive buying, while group CBT has been shown to be effective.
+- *cross cultural demographic:* Representative surveys estimate compulsive buying prevalence between 6% and 7%, with younger people more prone to develop it.
+> “Treatment-seeking patients with CB suffer from substantial psychiatric comorbidity (eg, anxiety and depressive mood disorders, compulsive hoarding, binge eating disorder).” *(verified verbatim)*
+
+### `P-CD95CC1546` Meta-analysis: hoarding symptoms associated with poor treatment outcome in obsessive-compulsive disorder
+*Bloch MH, Bartley CA, Zipperer L, Jakubovski E et al.* (2014). **Molecular psychiatry**. Abstract · 71 citations · DOI: `10.1038/mp.2014.50` — [Source](https://doi.org/10.1038/mp.2014.50)
+- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 50% Bio / 45% Psy / 5% Soc
+- *treatment landscape:* OCD patients with hoarding symptoms were significantly less likely to respond to traditional OCD treatments than those without (OR=0.50, 95% CI 0.42-0.60).
+- *evidence quality replication:* The poorer response associated with hoarding symptoms was consistent across treatment modalities.
+- *nosology heterogeneity:* DSM-5 recognizes hoarding disorder as distinct from OCD, whereas it was previously classified as an OCD symptom.
+> “DSM-5 recognizes hoarding disorder as distinct from obsessive-compulsive disorder (OCD), codifying a new consensus.” *(verified verbatim)*
+> “Patients with OCD and hoarding symptoms were significantly less likely to respond to traditional OCD treatments than OCD patients without hoarding symptoms” *(verified verbatim)*
+
+### `P-0624E2AD54` Suicidality in patients with obsessive-compulsive and related disorders (OCRDs): A meta-analysis
+*Pellegrini L, Maietti E, Rucci P, Burato S et al.* (2021). **Comprehensive psychiatry**. Abstract · 29 citations · DOI: `10.1016/j.comppsych.2021.152246` — [Source](https://doi.org/10.1016/j.comppsych.2021.152246)
+- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 35% Bio / 50% Psy / 15% Soc
+- *validity state of research:* In HD, pooled prevalence was 24.1% for lifetime suicide attempts, 18.4% for current suicidal ideation and 38.3% for lifetime suicidal ideation.
+- *nosology heterogeneity:* OCRDs as a group are associated with relatively high rates of suicidal behaviour, with BDD inferred to carry the greatest risk through indirect comparisons.
+> “For HD, the pooled prevalence of lifetime suicide attempts, current and lifetime suicidal ideation was 24.1% (CI:12.8-37.6), 18.4% (CI:10.2-28.3) and 38.3% (CI:35.0-41.6), respectively.” *(verified verbatim)*
+> “The OCRDs as a group are associated with relatively high rates of suicidal behaviour.” *(verified verbatim)*
+
+### `P-A45D303328` A case of digital hoarding
+*van Bennekom MJ, Blom RM, Vulink N, Denys D* (2015). **BMJ case reports**. Abstract · 18 citations · DOI: `10.1136/bcr-2015-210814` — [Source](https://doi.org/10.1136/bcr-2015-210814)
+- **Design:** `qualitative` · **Epistemic Tier:** `heterodox_minority` · **BPS:** 30% Bio / 60% Psy / 10% Soc
+- *nosology heterogeneity:* The authors propose digital hoarding as a new subtype of hoarding disorder based on a single case.
+- *validity state of research:* Hoarding of digital pictures severely interfered with the daily functioning of a 47-year-old man previously diagnosed with autism and hoarding of tactile objects.
+> “we would like to introduce 'digital hoarding' as a new subtype of hoarding disorder” *(verified verbatim)*
+
+### `P-4A66E8AD3E` Animal hoarding: a systematic review
+*Stumpf BP, Calácio B, Branco BC, Wilnes B et al.* (2023). **Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999)**. Abstract · 7 citations · DOI: `10.47626/1516-4446-2022-3003` — [Source](https://doi.org/10.47626/1516-4446-2022-3003)
+- **Design:** `systematic_review` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 35% Psy / 50% Soc
+- *cross cultural demographic:* Individuals with animal hoarding were predominantly middle-aged, unmarried women living alone in urban areas.
+- *evidence quality replication:* Most included studies had poor quality and significant risk of bias.
+- *treatment landscape:* Recidivism rates varied from 13-41%, and more research is needed to develop effective strategies.
+> “Most studies were classified as having poor quality and significant risk of bias.” *(verified verbatim)*
+> “These individuals were predominantly middle-aged, unmarried women who lived alone in urban areas.” *(verified verbatim)*
+
+### `P-FCEAAC9B8E` The Hoarding Phenomenon in Schizophrenia Spectrum Disorders
+*Schou ML, Urfer-Parnas A, Parnas J* (2020). **Psychopathology**. Abstract · 5 citations · DOI: `10.1159/000508453` — [Source](https://doi.org/10.1159/000508453)
+- **Design:** `qualitative` · **Epistemic Tier:** `heterodox_minority` · **BPS:** 15% Bio / 75% Psy / 10% Soc
+- *nosology heterogeneity:* In schizophrenia spectrum patients, hoarding began very early in life and could be motivated by various psychopathologies.
+- *lived experience epistemic:* Several patients cited diminished sense of basic self and transitivistic experiences as motivations for collecting objects.
+- *controversy fault lines:* The authors find it questionable that DSM-5 made hoarding a separate disorder while not mentioning it in the description of schizophrenia.
+> “We think it is questionable that in the DSM-5 hoarding is not mentioned in the description of schizophrenia but has been elevated to a separate disorder.” *(verified verbatim)*
+> “Diminished sense of basic self and transitivistic experiences were mentioned by several patients as motivations for collecting objects.” *(verified verbatim)*
+
+### Additional Surveyed Works (113)
+
 - **`P-40D2F2BCF7`** Mataix-Cols D, Frost RO, Pertusa A et al. (2010). *Hoarding disorder: a new diagnosis for DSM-V?*. Depression and anxiety · 233 cites · `10.1002/da.20693` ([Source](https://doi.org/10.1002/da.20693))
-- **`P-9E3AF3FB49`** Frost RO, Steketee G, Tolin DF (2011). *Comorbidity in hoarding disorder*. Depression and anxiety · 209 cites · `10.1002/da.20861` ([Source](https://doi.org/10.1002/da.20861))
-- **`P-4A86B574CC`** Tolin DF, Frost RO, Steketee G et al. (2008). *The economic and social burden of compulsive hoarding*. Psychiatry research · 206 cites · `10.1016/j.psychres.2007.08.008` ([Source](https://doi.org/10.1016/j.psychres.2007.08.008))
 - **`P-9DFBA9E092`** Saxena S, Brody AL, Maidment KM et al. (2004). *Cerebral glucose metabolism in obsessive-compulsive hoarding*. The American journal of psychiatry · 206 cites · `10.1176/appi.ajp.161.6.1038` ([Source](https://doi.org/10.1176/appi.ajp.161.6.1038))
-- **`P-E92D4ADC0E`** Tolin DF, Frost RO, Steketee G (2010). *A brief interview for assessing compulsive hoarding: the Hoarding Rating Scale-Interview*. Psychiatry research · 189 cites · `10.1016/j.psychres.2009.05.001` ([Source](https://doi.org/10.1016/j.psychres.2009.05.001))
 - **`P-55CB4DD39C`** Pertusa A, Fullana MA, Singh S et al. (2008). *Compulsive hoarding: OCD symptom, distinct clinical syndrome, or both?*. The American journal of psychiatry · 152 cites · `10.1176/appi.ajp.2008.07111730` ([Source](https://doi.org/10.1176/appi.ajp.2008.07111730))
 - **`P-EB7FFC5FD9`** Frost RO, Steketee G, Williams LF et al. (2000). *Mood, personality disorder symptoms and disability in obsessive compulsive hoarders: a comparison with clinical and nonclinical controls*. Behaviour research and therapy · 142 cites · `10.1016/s0005-7967(99)00137-0` ([Source](https://doi.org/10.1016/s0005-7967(99)00137-0))
 - **`P-F58BD2A019`** Monzani B, Rijsdijk F, Harris J et al. (2014). *The structure of genetic and environmental risk factors for dimensional representations of DSM-5 obsessive-compulsive spectrum disorders*. JAMA psychiatry · 128 cites · `10.1001/jamapsychiatry.2013.3524` ([Source](https://doi.org/10.1001/jamapsychiatry.2013.3524))
 - **`P-20566C54A0`** Grisham JR, Frost RO, Steketee G et al. (2006). *Age of onset of compulsive hoarding*. Journal of anxiety disorders · 122 cites · `10.1016/j.janxdis.2005.07.004` ([Source](https://doi.org/10.1016/j.janxdis.2005.07.004))
 - **`P-811B84ED74`** Saxena S, Maidment KM, Vapnik T et al. (2002). *Obsessive-compulsive hoarding: symptom severity and response to multimodal treatment*. The Journal of clinical psychiatry · 121 cites · `10.4088/jcp.v63n0105` ([Source](https://doi.org/10.4088/jcp.v63n0105))
-- **`P-19ABC0A6CD`** Stein DJ, Kogan CS, Atmaca M et al. (2016). *The classification of Obsessive-Compulsive and Related Disorders in the ICD-11*. Journal of affective disorders · 114 cites · `10.1016/j.jad.2015.10.061` ([Source](https://doi.org/10.1016/j.jad.2015.10.061))
 - **`P-DF6E39BDBC`** Steketee G, Frost RO, Tolin DF et al. (2010). *Waitlist-controlled trial of cognitive behavior therapy for hoarding disorder*. Depression and anxiety · 113 cites · `10.1002/da.20673` ([Source](https://doi.org/10.1002/da.20673))
 - **`P-07F2A7DDBE`** Ayers CR, Saxena S, Golshan S et al. (2010). *Age at onset and clinical features of late life compulsive hoarding*. International journal of geriatric psychiatry · 111 cites · `10.1002/gps.2310` ([Source](https://doi.org/10.1002/gps.2310))
 - **`P-FDEFFC6D67`** Frost RO, Shows DL (1993). *The nature and measurement of compulsive indecisiveness*. Behaviour research and therapy · 100 cites · `10.1016/0005-7967(93)90121-a` ([Source](https://doi.org/10.1016/0005-7967(93)90121-a))
@@ -64,7 +128,6 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-AC1ACBAAAF`** Saxena S, Sumner J (2014). *Venlafaxine extended-release treatment of hoarding disorder*. International clinical psychopharmacology · 32 cites · `10.1097/yic.0000000000000036` ([Source](https://doi.org/10.1097/yic.0000000000000036))
 - **`P-7FCD69BE0D`** Blom RM, Samuels JF, Grados MA et al. (2011). *Cognitive functioning in compulsive hoarding*. Journal of anxiety disorders · 32 cites · `10.1016/j.janxdis.2011.08.005` ([Source](https://doi.org/10.1016/j.janxdis.2011.08.005))
 - **`P-172F7814A1`** Yap K, Grisham JR (2019). *Unpacking the construct of emotional attachment to objects and its association with hoarding symptoms*. Journal of behavioral addictions · 30 cites · `10.1556/2006.8.2019.15` ([Source](https://doi.org/10.1556/2006.8.2019.15))
-- **`P-0624E2AD54`** Pellegrini L, Maietti E, Rucci P et al. (2021). *Suicidality in patients with obsessive-compulsive and related disorders (OCRDs): A meta-analysis*. Comprehensive psychiatry · 29 cites · `10.1016/j.comppsych.2021.152246` ([Source](https://doi.org/10.1016/j.comppsych.2021.152246))
 - **`P-036C2B6414`** Zaboski BA 2nd, Merritt OA, Schrack AP et al. (2019). *Hoarding: A meta-analysis of age of onset*. Depression and anxiety · 29 cites · `10.1002/da.22896` ([Source](https://doi.org/10.1002/da.22896))
 - **`P-D89E226CD7`** Ayers CR, Dozier ME (2015). *Predictors of hoarding severity in older adults with hoarding disorder*. International psychogeriatrics · 28 cites · `10.1017/s1041610214001677` ([Source](https://doi.org/10.1017/s1041610214001677))
 - **`P-7A437D0B04`** Nordsletten AE, Fernández de la Cruz L, Billotti D et al. (2013). *Finders keepers: the features differentiating hoarding disorder from normative collecting*. Comprehensive psychiatry · 28 cites · `10.1016/j.comppsych.2012.07.063` ([Source](https://doi.org/10.1016/j.comppsych.2012.07.063))
@@ -134,14 +197,140 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-1AD0F9EBE6`** Wang Z, Wang Y, Zhao Q et al. (2016). *Is the DSM-5 hoarding disorder diagnosis valid in China?*. Shanghai archives of psychiatry · 2 cites · `10.11919/j.issn.1002-0829.215054` ([Source](https://doi.org/10.11919/j.issn.1002-0829.215054))
 - **`P-9F42ED0BB1`** Finkelstein A, Bismark M, Bentley R et al. (2025). *Hoarding disorder, therapeutic jurisprudence and residential tenancy law: A complex relationship and opportunities for reform*. International journal of law and psychiatry · 1 cites · `10.1016/j.ijlp.2025.102125` ([Source](https://doi.org/10.1016/j.ijlp.2025.102125))
 
-## Clinical Psychology (72) {#clinical_psychology}
+## Clinical Psychology (82) {#clinical_psychology}
 
-- **`P-D5A066020F`** Frost RO, Hartl TL (1996). *A cognitive-behavioral model of compulsive hoarding*. Behaviour research and therapy · 372 cites · `10.1016/0005-7967(95)00071-2` ([Source](https://doi.org/10.1016/0005-7967(95)00071-2))
-- **`P-21866E9816`** Steketee G, Frost R (2003). *Compulsive hoarding: current status of the research*. Clinical psychology review · 246 cites · `10.1016/j.cpr.2003.08.002` ([Source](https://doi.org/10.1016/j.cpr.2003.08.002))
+### `P-EABF48ADDD` Measurement of compulsive hoarding: saving inventory-revised
+*Frost RO, Steketee G, Grisham J* (2004). **Behaviour research and therapy**. Abstract · 383 citations · DOI: `10.1016/j.brat.2003.07.006` — [Source](https://doi.org/10.1016/j.brat.2003.07.006)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 85% Psy / 10% Soc
+- *nosology heterogeneity:* Factor analysis in 139 hoarding participants identified three factors: difficulty discarding, excessive clutter and excessive acquisition.
+- *validity state of research:* The SI-R distinguished hoarding participants from all non-hoarding comparison groups and correlated more weakly with non-hoarding measures, including OCD symptoms.
+> “Factor analysis using 139 hoarding participants identified 3 factors: difficulty discarding, excessive clutter, and excessive acquisition.” *(verified verbatim)*
+> “The SI-R distinguished hoarding participants from all other non-hoarding comparison groups.” *(verified verbatim)*
+
+### `P-D5A066020F` A cognitive-behavioral model of compulsive hoarding
+*Frost RO, Hartl TL* (1996). **Behaviour research and therapy**. Abstract · 372 citations · DOI: `10.1016/0005-7967(95)00071-2` — [Source](https://doi.org/10.1016/0005-7967(95)00071-2)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 10% Bio / 85% Psy / 5% Soc
+- *biopsychosocial balance:* The model conceptualizes hoarding as stemming from information processing deficits, problems in forming emotional attachments, behavioral avoidance and erroneous beliefs about possessions.
+- *historical trajectory:* In 1996 the authors described compulsive hoarding as little studied, with diverse and poorly integrated information.
+> “In the present article we propose a tentative cognitive-behavioral model of compulsive hoarding.” *(verified verbatim)*
+> “Compulsive hoarding is a little studied phenomenon within the research literature.” *(verified verbatim)*
+
+### `P-21866E9816` Compulsive hoarding: current status of the research
+*Steketee G, Frost R* (2003). **Clinical psychology review**. Abstract · 246 citations · DOI: `10.1016/j.cpr.2003.08.002` — [Source](https://doi.org/10.1016/j.cpr.2003.08.002)
+- **Design:** `review_or_commentary` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 75% Psy / 5% Soc
+- *biopsychosocial balance:* The reviewed model attributes hoarding to information processing deficits, beliefs about and attachments to possessions, and distress and avoidance.
+- *treatment landscape:* Limited research indicates serotonergic OCD medications are largely ineffective for hoarding, while cognitive and behavioral treatments have some utility.
+> “current serotonergic medications for OCD are largely ineffective for treating hoarding” *(verified verbatim)*
+
+### `P-E92D4ADC0E` A brief interview for assessing compulsive hoarding: the Hoarding Rating Scale-Interview
+*Tolin DF, Frost RO, Steketee G* (2010). **Psychiatry research**. Abstract · 189 citations · DOI: `10.1016/j.psychres.2009.05.001` — [Source](https://doi.org/10.1016/j.psychres.2009.05.001)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 10% Bio / 80% Psy / 10% Soc
+- *validity state of research:* The HRS-I clearly differentiated hoarding from non-hoarding participants and was strongly associated with other hoarding measures.
+- *evidence quality replication:* The HRS-I showed high internal consistency and reliability across time and across clinic and home contexts.
+> “The HRS-I showed high internal consistency and reliability across time and context.” *(verified verbatim)*
+> “The HRS-I clearly differentiated hoarding and non-hoarding participants, and was strongly associated with other measures of hoarding.” *(verified verbatim)*
+
+### `P-D826CB5544` Cognitive behavioral therapy for hoarding disorder: a meta-analysis
+*Tolin DF, Frost RO, Steketee G, Muroff J* (2015). **Depression and anxiety**. Abstract · 112 citations · DOI: `10.1002/da.22327` — [Source](https://doi.org/10.1002/da.22327)
+- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 85% Psy / 10% Soc
+- *treatment landscape:* Hoarding symptom severity decreased significantly with CBT with a large effect size, strongest for difficulty discarding.
+- *treatment landscape:* Clinically significant change ranged from only 24 to 43 percent, and most patients' post-treatment scores remained closer to the HD range than the normal range.
+- *cross cultural demographic:* Female gender, younger age, more CBT sessions and more home visits were associated with better outcomes.
+> “HD symptom severity decreased significantly across studies with a large effect size.” *(verified verbatim)*
+> “study patients' post-treatment scores remained closer to the HD range than to the normal range.” *(verified verbatim)*
+
+### `P-AAE67B8FFD` Categorization and cognitive deficits in compulsive hoarding
+*Grisham JR, Norberg MM, Williams AD, Certoma SP et al.* (2010). **Behaviour research and therapy**. Abstract · 97 citations · DOI: `10.1016/j.brat.2010.05.011` — [Source](https://doi.org/10.1016/j.brat.2010.05.011)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 25% Bio / 70% Psy / 5% Soc
+- *validity state of research:* Hoarding participants performed worse than both clinical and non-clinical control groups on a neuropsychological test of planning ability.
+- *biopsychosocial balance:* Hoarding participants reported more cognitive failures and more attention and decision-making problems than non-clinical controls, and were slower and more anxious during a categorization task.
+> “specific deficits in executive functioning may be associated with the difficulties hoarding patients have organizing their possessions” *(verified verbatim)*
+
+### `P-858495B352` Activities of Daily Living Scale in Hoarding Disorder
+*Frost RO, Hristova V, Steketee G, Tolin DF* (2013). **Journal of obsessive-compulsive and related disorders**. OA Full Text · 49 citations · DOI: `10.1016/j.jocrd.2012.12.004` — [Source](https://doi.org/10.1016/j.jocrd.2012.12.004)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 10% Bio / 55% Psy / 35% Soc
+- *evidence quality replication:* The ADL-H scale showed test-retest, interrater and internal reliabilities ranging from 0.79 to 0.96 across samples of 363 and 202 individuals.
+- *validity state of research:* The authors state that two decades of research show hoarding disorder appears to be a distinct disorder that burdens individuals, families and communities.
+> “hoarding disorder appears to be a distinct disorder that burdens the individual, the community and the families of people who hoard” *(verified verbatim)*
+> “The ADL-H scale appears to have strong psychometric properties and to be useful in clinical and research settings.” *(verified verbatim)*
+
+### `P-79DC844B68` Cognitive behavioral therapy for hoarding disorder: An updated meta-analysis
+*Rodgers N, McDonald S, Wootton BM* (2021). **Journal of affective disorders**. Abstract · 29 citations · DOI: `10.1016/j.jad.2021.04.067` — [Source](https://doi.org/10.1016/j.jad.2021.04.067)
+- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 5% Bio / 85% Psy / 10% Soc
+- *treatment landscape:* CBT showed large within-group effects on HD symptoms at post-treatment (g = 1.11) and follow-up (g = 1.25).
+- *evidence quality replication:* Only within-group effect sizes could be calculated because of a lack of controlled trials.
+- *treatment landscape:* Effects on depressive symptoms were small (g = 0.45), and a larger proportion of female patients was associated with larger HD treatment effects.
+> “Due to a lack of controlled trials only within-group effect sizes were calculated.” *(verified verbatim)*
+> “This study demonstrates that CBT for HD is an effective treatment, however, controlled trials are needed” *(verified verbatim)*
+
+### `P-527C61D79F` Randomised clinical trial of community-based peer-led and psychologist-led group treatment for hoarding disorder
+*Mathews CA, Mackin RS, Chou CY, Uhm SY et al.* (2018). **BJPsych open**. OA Full Text · 22 citations · DOI: `10.1192/bjo.2018.30` — [Source](https://doi.org/10.1192/bjo.2018.30)
+- **Design:** `rct` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 65% Psy / 30% Soc
+- *treatment landscape:* Peer-facilitated group therapy (effect size 1.20) was as effective as psychologist-led group CBT (effect size 1.21) in a randomized non-inferiority trial.
+- *treatment landscape:* More homework completion and ongoing help from family and friends were associated with lower severity at longitudinal follow-up.
+> “Peer-led groups were as effective as psychologist-led groups, providing a novel treatment avenue for individuals without access to mental health professionals.” *(verified verbatim)*
+> “More homework completion and ongoing help from family and friends resulted in lower severity scores at longitudinal follow-up” *(verified verbatim)*
+
+### `P-FF4C138EE2` My possessions need me: Anthropomorphism and hoarding
+*Burgess AM, Graves LM, Frost RO* (2018). **Scandinavian journal of psychology**. Abstract · 21 citations · DOI: `10.1111/sjop.12441` — [Source](https://doi.org/10.1111/sjop.12441)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 0% Bio / 80% Psy / 20% Soc
+- *biopsychosocial balance:* All dimensions of anthropomorphism were related to hoarding behaviors, with adulthood and personally owned-object anthropomorphism the best predictors.
+- *evidence quality replication:* Evidence was mixed for hoarding beliefs and loneliness moderating the association between anthropomorphism and hoarding.
+> “Results suggested that all dimensions of anthropomorphism were related to hoarding behaviors.” *(verified verbatim)*
+> “Mixed evidence was found for hoarding beliefs and loneliness moderating these associations.” *(verified verbatim)*
+
+### `P-7F3BBC1902` Therapist and patient perspectives on cognitive-behavioral therapy for older adults with hoarding disorder: a collective case study
+*Ayers CR, Bratiotis C, Saxena S, Wetherell JL* (2012). **Aging & mental health**. OA Full Text · 19 citations · DOI: `10.1080/13607863.2012.678480` — [Source](https://doi.org/10.1080/13607863.2012.678480)
+- **Design:** `qualitative` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 75% Psy / 10% Soc
+- *lived experience epistemic:* Older patients found exposure exercises and the therapeutic relationship most helpful, while cognitive strategies had limited success.
+- *treatment landscape:* Treatment for older adults may be improved by focusing on exposure, remediating executive deficits, simplifying homework and de-emphasizing cognitive restructuring.
+> “Patients reported that exposure exercises and the therapeutic relationship were the most helpful aspects of their treatment, while cognitive strategies had limited success.” *(verified verbatim)*
+
+### `P-0C7D28FA2E` Interpersonal attachment, early family environment, and trauma in hoarding: A systematic review
+*Chia K, Pasalich DS, Fassnacht DB, Ali K et al.* (2021). **Clinical psychology review**. Abstract · 16 citations · DOI: `10.1016/j.cpr.2021.102096` — [Source](https://doi.org/10.1016/j.cpr.2021.102096)
+- **Design:** `systematic_review` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 60% Psy / 35% Soc
+- *biopsychosocial balance:* Across 39 studies, insecure attachment, cold and controlling family experiences and adverse life events were related to increased hoarding severity.
+- *evidence quality replication:* Specificity of these vulnerability factors to HD over other clinical groups remains unclear, and the studies are few and heterogeneous.
+> “the specificity of these factors to HD over other clinical groups remains unclear” *(verified verbatim)*
+> “relationships between insecure attachment, cold and controlling family experiences, and exposure to adverse life events with increased hoarding severity” *(verified verbatim)*
+
+### `P-DC0A45C6C1` A systematic review and psychometric evaluation of self-report measures for hoarding disorder
+*Ong CW, Krafft J, Levin ME, Twohig MP* (2021). **Journal of affective disorders**. Abstract · 10 citations · DOI: `10.1016/j.jad.2021.04.082` — [Source](https://doi.org/10.1016/j.jad.2021.04.082)
+- **Design:** `systematic_review` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 85% Psy / 10% Soc
+- *evidence quality replication:* Psychometric investigations of 17 hoarding measures were generally of poor quality and indicated unsatisfactory performance.
+- *validity state of research:* The Saving Inventory-Revised, the most widely used measure of HD severity, showed the strongest psychometric properties.
+> “psychometric investigations were generally of poor quality across all measures and results indicated unsatisfactory performance of measures” *(verified verbatim)*
+
+### `P-2EC3143994` Group Cognitive Rehabilitation and Exposure/Sorting Therapy: A Pilot Program
+*Ayers CR, Dozier ME, Taylor CT, Mayes TL et al.* (2017). **Cognitive therapy and research**. OA Full Text · 9 citations · DOI: `10.1007/s10608-017-9878-1` — [Source](https://doi.org/10.1007/s10608-017-9878-1)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 20% Bio / 75% Psy / 5% Soc
+- *treatment landscape:* Group CREST and group exposure therapy were both followed by significant decreases in hoarding severity on all primary outcome measures.
+- *treatment landscape:* Group CREST participants, but not group exposure therapy participants, reported significant reductions in anxiety, depression and overall severity.
+> “Results provide preliminary evidence for both group CREST and group ET as effective treatments for hoarding disorder.” *(verified verbatim)*
+> “most individuals continue to have significant hoarding symptoms following treatment” *(verified verbatim)*
+
+### `P-E146709078` Excessive Object Attachment in Hoarding Disorder: Examining the Role of Interpersonal Functioning
+*David J, Aluh DO, Blonner M, Norberg MM* (2021). **Behavior therapy**. Abstract · 7 citations · DOI: `10.1016/j.beth.2021.02.003` — [Source](https://doi.org/10.1016/j.beth.2021.02.003)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 0% Bio / 75% Psy / 25% Soc
+- *biopsychosocial balance:* Interpersonal anxious attachment moderated changes in attachment to a novel object over one week.
+- *validity state of research:* Individuals with hoarding problems are likely not impaired in their ability to empathize, but have difficulty displaying empathy in tense social situations.
+- *treatment landscape:* Treatment may need to target interpersonal functioning to reduce hoarding symptoms.
+> “We found that changes in object attachment over time were moderated by interpersonal anxious attachment.” *(verified verbatim)*
+> “individuals use objects to compensate for unmet interpersonal needs” *(verified verbatim)*
+
+### `P-4B10220AE6` Cognitive Rehabilitation and Exposure/Sorting Therapy for Late-Life Hoarding: Effects on Neuropsychological Performance
+*Ayers CR, Davidson EJ, Dozier ME, Twamley EW* (2020). **The journals of gerontology. Series B, Psychological sciences and social sciences**. Abstract · 6 citations · DOI: `10.1093/geronb/gbz062` — [Source](https://doi.org/10.1093/geronb/gbz062)
+- **Design:** `rct` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 65% Psy / 5% Soc
+- *treatment landscape:* Older adults receiving CREST improved significantly in cognitive flexibility and inhibition compared with care management.
+- *evidence quality replication:* There was no significant group by time interaction for the Global Deficit score.
+> “There was no significant group by time interaction for the Global Deficit score” *(verified verbatim)*
+> “CREST may be able to improve task switching, an important component of executive functioning, in older adults with HD.” *(verified verbatim)*
+
+### Additional Surveyed Works (66)
+
 - **`P-0AC0C57567`** Pertusa A, Frost RO, Fullana MA et al. (2010). *Refining the diagnostic boundaries of compulsive hoarding: a critical review*. Clinical psychology review · 158 cites · `10.1016/j.cpr.2010.01.007` ([Source](https://doi.org/10.1016/j.cpr.2010.01.007))
 - **`P-E15A9D30B2`** Hartl TL, Duffany SR, Allen GJ et al. (2005). *Relationships among compulsive hoarding, trauma, and attention-deficit/hyperactivity disorder*. Behaviour research and therapy · 124 cites · `10.1016/j.brat.2004.02.002` ([Source](https://doi.org/10.1016/j.brat.2004.02.002))
 - **`P-661310BD7A`** Tolin DF, Frost RO, Steketee G et al. (2008). *Family burden of compulsive hoarding: results of an internet survey*. Behaviour research and therapy · 123 cites · `10.1016/j.brat.2007.12.008` ([Source](https://doi.org/10.1016/j.brat.2007.12.008))
-- **`P-D826CB5544`** Tolin DF, Frost RO, Steketee G et al. (2015). *Cognitive behavioral therapy for hoarding disorder: a meta-analysis*. Depression and anxiety · 112 cites · `10.1002/da.22327` ([Source](https://doi.org/10.1002/da.22327))
 - **`P-BD3CBCEE10`** Grisham JR, Brown TA, Savage CR et al. (2007). *Neuropsychological impairment associated with compulsive hoarding*. Behaviour research and therapy · 112 cites · `10.1016/j.brat.2006.12.008` ([Source](https://doi.org/10.1016/j.brat.2006.12.008))
 - **`P-C6DE60136E`** Tolin DF, Frost RO, Steketee G (2007). *An open trial of cognitive-behavioral therapy for compulsive hoarding*. Behaviour research and therapy · 110 cites · `10.1016/j.brat.2007.01.001` ([Source](https://doi.org/10.1016/j.brat.2007.01.001))
 - **`P-572B4A068D`** Tolin DF, Meunier SA, Frost RO et al. (2010). *Course of compulsive hoarding and its relationship to life events*. Depression and anxiety · 100 cites · `10.1002/da.20684` ([Source](https://doi.org/10.1002/da.20684))
@@ -166,7 +355,6 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-BFFC1B5AF8`** Frost RO, Steketee G, Tolin DF (2012). *Diagnosis and assessment of hoarding disorder*. Annual review of clinical psychology · 34 cites · `10.1146/annurev-clinpsy-032511-143116` ([Source](https://doi.org/10.1146/annurev-clinpsy-032511-143116))
 - **`P-F54FCB93CD`** Mathews CA, Perez VB, Roach BJ et al. (2016). *Error-related brain activity dissociates hoarding disorder from obsessive-compulsive disorder*. Psychological medicine · 31 cites · `10.1017/s0033291715001889` ([Source](https://doi.org/10.1017/s0033291715001889))
 - **`P-2CFEA6655A`** Mataix-Cols D, Pertusa A, Snowdon J (2011). *Neuropsychological and neural correlates of hoarding: a practice-friendly review*. Journal of clinical psychology · 31 cites · `10.1002/jclp.20791` ([Source](https://doi.org/10.1002/jclp.20791))
-- **`P-79DC844B68`** Rodgers N, McDonald S, Wootton BM (2021). *Cognitive behavioral therapy for hoarding disorder: An updated meta-analysis*. Journal of affective disorders · 29 cites · `10.1016/j.jad.2021.04.067` ([Source](https://doi.org/10.1016/j.jad.2021.04.067))
 - **`P-8CD2B94B0D`** Mathes BM, Timpano KR, Raines AM et al. (2020). *Attachment theory and hoarding disorder: A review and theoretical integration*. Behaviour research and therapy · 27 cites · `10.1016/j.brat.2019.103549` ([Source](https://doi.org/10.1016/j.brat.2019.103549))
 - **`P-8B1EE84E6F`** Tolin DF, Gilliam CM, Davis E et al. (2018). *Psychometric Properties of the Hoarding Rating Scale-Interview*. Journal of obsessive-compulsive and related disorders · 27 cites · `10.1016/j.jocrd.2018.01.003` ([Source](https://doi.org/10.1016/j.jocrd.2018.01.003))
 - **`P-5ED521117D`** Bulli F, Melli G, Carraresi C et al. (2014). *Hoarding behaviour in an Italian non-clinical sample*. Behavioural and cognitive psychotherapy · 27 cites · `10.1017/s1352465812001105` ([Source](https://doi.org/10.1017/s1352465812001105))
@@ -185,14 +373,12 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-71081FB455`** Chou CY, Tsoh JY, Shumway M et al. (2020). *Treating hoarding disorder with compassion-focused therapy: A pilot study examining treatment feasibility, acceptability, and exploring treatment effects*. The British journal of clinical psychology · 17 cites · `10.1111/bjc.12228` ([Source](https://doi.org/10.1111/bjc.12228))
 - **`P-DD05BCE51D`** Vogel B, Trotzke P, Steins-Loeber S et al. (2019). *An experimental examination of cognitive processes and response inhibition in patients seeking treatment for buying-shopping disorder*. PloS one · 17 cites · `10.1371/journal.pone.0212415` ([Source](https://doi.org/10.1371/journal.pone.0212415))
 - **`P-E8C16329B7`** Mathews CA, Uhm S, Chan J et al. (2016). *Treating Hoarding Disorder in a real-world setting: Results from the Mental Health Association of San Francisco*. Psychiatry research · 17 cites · `10.1016/j.psychres.2016.01.019` ([Source](https://doi.org/10.1016/j.psychres.2016.01.019))
-- **`P-0C7D28FA2E`** Chia K, Pasalich DS, Fassnacht DB et al. (2021). *Interpersonal attachment, early family environment, and trauma in hoarding: A systematic review*. Clinical psychology review · 16 cites · `10.1016/j.cpr.2021.102096` ([Source](https://doi.org/10.1016/j.cpr.2021.102096))
 - **`P-D90E332EFB`** Ivanov VZ, Enander J, Mataix-Cols D et al. (2018). *Enhancing group cognitive-behavioral therapy for hoarding disorder with between-session Internet-based clinician support: A feasibility study*. Journal of clinical psychology · 16 cites · `10.1002/jclp.22589` ([Source](https://doi.org/10.1002/jclp.22589))
 - **`P-4892BDC154`** Taylor JK, Theiler S, Nedeljkovic M et al. (2019). *A qualitative analysis of emotion and emotion regulation in hoarding disorder*. Journal of clinical psychology · 15 cites · `10.1002/jclp.22715` ([Source](https://doi.org/10.1002/jclp.22715))
 - **`P-57AA3BC56F`** d'Angelo D, Ciani F, Zaccherini A et al. (2020). *Human-Animal Relationship Dysfunction: A Case Study of Animal Hoarding in Italy*. Animals : an open access journal from MDPI · 14 cites · `10.3390/ani10091501` ([Source](https://doi.org/10.3390/ani10091501))
 - **`P-1D75378793`** Liu TW, Lam SC, Chung MH et al. (2020). *Adaptation and psychometric testing of the hoarding rating scale (HRS): a self-administered screening scale for epidemiological study in Chinese population*. BMC psychiatry · 12 cites · `10.1186/s12888-020-02539-7` ([Source](https://doi.org/10.1186/s12888-020-02539-7))
 - **`P-F7F996A950`** J Zakrzewski J, A Gillett D, R Vigil O et al. (2020). *Visually mediated functioning improves following treatment of hoarding disorder*. Journal of affective disorders · 12 cites · `10.1016/j.jad.2019.12.030` ([Source](https://doi.org/10.1016/j.jad.2019.12.030))
 - **`P-286EB3E9FC`** Pittman JOE, Davidson EJ, Dozier ME et al. (2021). *Implementation and evaluation of a community-based treatment for late-life hoarding*. International psychogeriatrics · 10 cites · `10.1017/s1041610220000241` ([Source](https://doi.org/10.1017/s1041610220000241))
-- **`P-DC0A45C6C1`** Ong CW, Krafft J, Levin ME et al. (2021). *A systematic review and psychometric evaluation of self-report measures for hoarding disorder*. Journal of affective disorders · 10 cites · `10.1016/j.jad.2021.04.082` ([Source](https://doi.org/10.1016/j.jad.2021.04.082))
 - **`P-B599BA19B0`** Ryninks K, Wallace V, Gregory JD (2019). *Older adult hoarders' experiences of being helped by volunteers and volunteers' experiences of helping*. Behavioural and cognitive psychotherapy · 10 cites · `10.1017/s135246581900016x` ([Source](https://doi.org/10.1017/s135246581900016x))
 - **`P-26363E553D`** Edwards V, Salkovskis PM, Bream V (2023). *Do they really care? Specificity of social support issues in hoarding disorder and obsessive-compulsive disorder*. The British journal of clinical psychology · 7 cites · `10.1111/bjc.12426` ([Source](https://doi.org/10.1111/bjc.12426))
 - **`P-6C95A52FCD`** Norberg MM, Meares S, Stevenson RJ et al. (2023). *Attention, response inhibition, and hoarding: A neuropsychological examination*. Journal of behavioral addictions · 7 cites · `10.1556/2006.2023.00053` ([Source](https://doi.org/10.1556/2006.2023.00053))
@@ -209,14 +395,53 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-35BFC55AC6`** Chen W, Fuller P, Grisham JR et al. (2025). *Hoarding and aggression: Using the voodoo doll task to tease apart associations with direct and displaced aggression*. The British journal of clinical psychology · 1 cites · `10.1111/bjc.12552` ([Source](https://doi.org/10.1111/bjc.12552))
 - **`P-28695478A4`** Abdalla M, Elgamal SE, Mukhtar R et al. (2026). *Obsessive-Compulsive and Related Disorders in the Middle East and North Africa Region: A Scoping Review*. Clinical psychology & psychotherapy · 0 cites · `10.1002/cpp.70352` ([Source](https://doi.org/10.1002/cpp.70352))
 
-## Neuroscience & Genetics (26) {#neuroscience_genetics}
+## Neuroscience & Genetics (25) {#neuroscience_genetics}
+
+### `P-33F9A25320` Genetics of obsessive-compulsive disorder and related disorders
+*Browne HA, Gair SL, Scharf JM, Grice DE* (2014). **The Psychiatric clinics of North America**. Abstract · 54 citations · DOI: `10.1016/j.psc.2014.06.002` — [Source](https://doi.org/10.1016/j.psc.2014.06.002)
+- **Design:** `review_or_commentary` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 90% Bio / 5% Psy / 5% Soc
+- *biopsychosocial balance:* Twin and family studies support a significant genetic contribution to OCD and related disorders, including hoarding disorder.
+- *evidence quality replication:* A substantial portion of the genetic risk architecture of OCD remains unknown despite genome-wide and candidate gene studies.
+> “Twin and family studies support a significant genetic contribution to obsessive-compulsive disorder (OCD) and related disorders” *(verified verbatim)*
+> “a substantial portion of the genetic risk architecture remains unknown” *(verified verbatim)*
+
+### `P-BC42AE99FE` Comparison of brain activation patterns during executive function tasks in hoarding disorder and non-hoarding OCD
+*Hough CM, Luks TL, Lai K, Vigil O et al.* (2016). **Psychiatry research. Neuroimaging**. Abstract · 40 citations · DOI: `10.1016/j.pscychresns.2016.07.007` — [Source](https://doi.org/10.1016/j.pscychresns.2016.07.007)
+- **Design:** `neuroimaging` · **Epistemic Tier:** `active_debate` · **BPS:** 80% Bio / 20% Psy / 0% Soc
+- *validity state of research:* During Go/No-Go conflict monitoring and response inhibition, HD participants had greater ACC and right DLPFC activity than healthy controls.
+- *nosology heterogeneity:* HD participants exhibited significantly greater right DLPFC activity than participants with OCD.
+> “HD also exhibited significantly greater right DLPFC activity than OCD.” *(verified verbatim)*
+> “individuals with HD have difficulty deciding on the value or task relevance of stimuli” *(verified verbatim)*
+
+### `P-5F04FE3439` PATTERNS OF CLINICALLY SIGNIFICANT COGNITIVE IMPAIRMENT IN HOARDING DISORDER
+*Mackin RS, Vigil O, Insel P, Kivowitz A et al.* (2016). **Depression and anxiety**. OA Full Text · 35 citations · DOI: `10.1002/da.22439` — [Source](https://doi.org/10.1002/da.22439)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 65% Bio / 30% Psy / 5% Soc
+- *validity state of research:* Participants with HD had a greater incidence of clinically significant impairment in visual memory, visual detection and visual categorization than controls.
+- *nosology heterogeneity:* HD participants showed relative strengths in verbal and visual abstract reasoning compared with controls.
+- *evidence quality replication:* Existing cognitive studies of HD are relatively few and somewhat inconsistent.
+> “HD participants showed greater incidence of CI on measures of visual memory, visual detection, and visual categorization relative to controls.” *(verified verbatim)*
+
+### `P-3E4806943E` Meta-analysis of genome-wide association studies of hoarding symptoms in 27,537 individuals
+*Strom NI, Smit DJA, Silzer T, Iyegbe C et al.* (2022). **Translational psychiatry**. Abstract · 13 citations · DOI: `10.1038/s41398-022-02248-7` — [Source](https://doi.org/10.1038/s41398-022-02248-7)
+- **Design:** `genetics_gwas` · **Epistemic Tier:** `active_debate` · **BPS:** 85% Bio / 10% Psy / 5% Soc
+- *validity state of research:* Hoarding symptoms were heritable, with twin-cohort estimates of 26-48% and a SNP-heritability of 11% in an unrelated sub-cohort.
+- *evidence quality replication:* No genome-wide significant SNPs were found, and the authors report limited power to detect them.
+- *nosology heterogeneity:* Genetic risk for schizophrenia and autism spectrum disorder was associated with hoarding symptoms, but no significant association was found with OCD, depression, anxiety or ADHD.
+> “Cross-trait PRS analyses showed that the genetic risk for schizophrenia and autism spectrum disorder were significantly associated with hoarding symptoms.” *(verified verbatim)*
+> “we had limited power to detect any genome-wide significant loci” *(verified verbatim)*
+
+### `P-FB470EF970` Genetics of OCD and Related Disorders; Searching for Shared Factors
+*Grünblatt E* (2021). **Current topics in behavioral neurosciences**. Abstract · 9 citations · DOI: `10.1007/7854_2020_194` — [Source](https://doi.org/10.1007/7854_2020_194)
+- **Design:** `systematic_review` · **Epistemic Tier:** `active_debate` · **BPS:** 85% Bio / 10% Psy / 5% Soc
+- *nosology heterogeneity:* Evidence suggests OCD and related disorders, including hoarding disorder, share some genetic risk factors as well as some common phenotypes.
+- *evidence quality replication:* Current data on shared genetic factors across these disorders are still scarce.
+> “The simple fact that these disorders segregate within families points to this notion.” *(verified verbatim)*
+
+### Additional Surveyed Works (20)
 
 - **`P-ACEC623FDA`** Iervolino AC, Perroud N, Fullana MA et al. (2009). *Prevalence and heritability of compulsive hoarding: a twin study*. The American journal of psychiatry · 124 cites · `10.1176/appi.ajp.2009.08121789` ([Source](https://doi.org/10.1176/appi.ajp.2009.08121789))
 - **`P-B105C9B5EE`** An SK, Mataix-Cols D, Lawrence NS et al. (2009). *To discard or not to discard: the neural basis of hoarding symptoms in obsessive-compulsive disorder*. Molecular psychiatry · 96 cites · `10.1038/sj.mp.4002129` ([Source](https://doi.org/10.1038/sj.mp.4002129))
 - **`P-9632A750DB`** Samuels J, Shugart YY, Grados MA et al. (2007). *Significant linkage to compulsive hoarding on chromosome 14 in families with obsessive-compulsive disorder: results from the OCD Collaborative Genetics Study*. The American journal of psychiatry · 88 cites · `10.1176/ajp.2007.164.3.493` ([Source](https://doi.org/10.1176/ajp.2007.164.3.493))
-- **`P-CD95CC1546`** Bloch MH, Bartley CA, Zipperer L et al. (2014). *Meta-analysis: hoarding symptoms associated with poor treatment outcome in obsessive-compulsive disorder*. Molecular psychiatry · 71 cites · `10.1038/mp.2014.50` ([Source](https://doi.org/10.1038/mp.2014.50))
-- **`P-33F9A25320`** Browne HA, Gair SL, Scharf JM et al. (2014). *Genetics of obsessive-compulsive disorder and related disorders*. The Psychiatric clinics of North America · 54 cites · `10.1016/j.psc.2014.06.002` ([Source](https://doi.org/10.1016/j.psc.2014.06.002))
-- **`P-BC42AE99FE`** Hough CM, Luks TL, Lai K et al. (2016). *Comparison of brain activation patterns during executive function tasks in hoarding disorder and non-hoarding OCD*. Psychiatry research. Neuroimaging · 40 cites · `10.1016/j.pscychresns.2016.07.007` ([Source](https://doi.org/10.1016/j.pscychresns.2016.07.007))
 - **`P-7973521DB2`** Ivanov VZ, Mataix-Cols D, Serlachius E et al. (2013). *Prevalence, comorbidity and heritability of hoarding symptoms in adolescence: a population based twin study in 15-year olds*. PloS one · 37 cites · `10.1371/journal.pone.0069140` ([Source](https://doi.org/10.1371/journal.pone.0069140))
 - **`P-698453AF01`** Saxena S (2008). *Neurobiology and treatment of compulsive hoarding*. CNS spectrums · 37 cites · `10.1017/s1092852900026912` ([Source](https://doi.org/10.1017/s1092852900026912))
 - **`P-272574A438`** Frost RO, Patronek G, Rosenfield E (2011). *Comparison of object and animal hoarding*. Depression and anxiety · 32 cites · `10.1002/da.20826` ([Source](https://doi.org/10.1002/da.20826))
@@ -224,55 +449,127 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-DC1EC4BD36`** Liang KY, Wang Y, Shugart YY et al. (2008). *Evidence for potential relationship between SLC1A1 and a putative genetic linkage region on chromosome 14q to obsessive-compulsive disorder with compulsive hoarding*. American journal of medical genetics. Part B, Neuropsychiatric genetics : the official publication of the International Society of Psychiatric Genetics · 21 cites · `10.1002/ajmg.b.30713` ([Source](https://doi.org/10.1002/ajmg.b.30713))
 - **`P-308F626C9E`** Tolin DF, Levy HC, Wootton BM et al. (2018). *Hoarding Disorder and Difficulties in Emotion Regulation*. Journal of obsessive-compulsive and related disorders · 20 cites · `10.1016/j.jocrd.2018.01.006` ([Source](https://doi.org/10.1016/j.jocrd.2018.01.006))
 - **`P-B0EE67BF3B`** Stevens MC, Levy HC, Hallion LS et al. (2020). *Functional Neuroimaging Test of an Emerging Neurobiological Model of Hoarding Disorder*. Biological psychiatry. Cognitive neuroscience and neuroimaging · 16 cites · `10.1016/j.bpsc.2019.08.010` ([Source](https://doi.org/10.1016/j.bpsc.2019.08.010))
-- **`P-3E4806943E`** Strom NI, Smit DJA, Silzer T et al. (2022). *Meta-analysis of genome-wide association studies of hoarding symptoms in 27,537 individuals*. Translational psychiatry · 13 cites · `10.1038/s41398-022-02248-7` ([Source](https://doi.org/10.1038/s41398-022-02248-7))
 - **`P-E0A4C186EC`** Nakao T, Kanba S (2019). *Pathophysiology and treatment of hoarding disorder*. Psychiatry and clinical neurosciences · 13 cites · `10.1111/pcn.12853` ([Source](https://doi.org/10.1111/pcn.12853))
 - **`P-612F31252D`** Hallion LS, Diefenbach GJ, Tolin DF (2015). *Poor Memory Confidence Mediates the Association between Inattention Symptoms and Hoarding Severity and Impairment*. Journal of obsessive-compulsive and related disorders · 13 cites · `10.1016/j.jocrd.2015.10.003` ([Source](https://doi.org/10.1016/j.jocrd.2015.10.003))
 - **`P-F786B76CD8`** Piacentino D, Pasquini M, Cappelletti S et al. (2019). *Pharmacotherapy for Hoarding Disorder: How did the Picture Change since its Excision from OCD?*. Current neuropharmacology · 12 cites · `10.2174/1570159x17666190124153048` ([Source](https://doi.org/10.2174/1570159x17666190124153048))
 - **`P-BDD4325AD1`** Levy HC, Stevens MC, Tolin DF (2019). *Validation of a Behavioral Measure of Acquiring and Discarding in Hoarding Disorder*. Journal of psychopathology and behavioral assessment · 11 cites · `10.1007/s10862-018-9701-7` ([Source](https://doi.org/10.1007/s10862-018-9701-7))
 - **`P-F5DA847588`** Levy HC, Poppe A, Hiser J et al. (2021). *An Examination of the Association Between Subjective Distress and Functional Connectivity During Discarding Decisions in Hoarding Disorder*. Biological psychiatry. Cognitive neuroscience and neuroimaging · 9 cites · `10.1016/j.bpsc.2020.12.014` ([Source](https://doi.org/10.1016/j.bpsc.2020.12.014))
-- **`P-FB470EF970`** Grünblatt E (2021). *Genetics of OCD and Related Disorders; Searching for Shared Factors*. Current topics in behavioral neurosciences · 9 cites · `10.1007/7854_2020_194` ([Source](https://doi.org/10.1007/7854_2020_194))
 - **`P-F287AE2717`** Worden B, Levy HC, Das A et al. (2019). *Perceived emotion regulation and emotional distress tolerance in patients with hoarding disorder*. Journal of obsessive-compulsive and related disorders · 9 cites · `10.1016/j.jocrd.2019.100441` ([Source](https://doi.org/10.1016/j.jocrd.2019.100441))
-- **`P-4A66E8AD3E`** Stumpf BP, Calácio B, Branco BC et al. (2023). *Animal hoarding: a systematic review*. Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999) · 7 cites · `10.47626/1516-4446-2022-3003` ([Source](https://doi.org/10.47626/1516-4446-2022-3003))
 - **`P-B608F76603`** Kuwano M, Nakao T, Yonemoto K et al. (2020). *Clinical characteristics of hoarding disorder in Japanese patients*. Heliyon · 7 cites · `10.1016/j.heliyon.2020.e03527` ([Source](https://doi.org/10.1016/j.heliyon.2020.e03527))
 - **`P-2655539289`** van Roessel PJ, Marzke C, Varias AD et al. (2022). *Anosognosia in hoarding disorder is predicted by alterations in cognitive and inhibitory control*. Scientific reports · 6 cites · `10.1038/s41598-022-25532-4` ([Source](https://doi.org/10.1038/s41598-022-25532-4))
 - **`P-1F5C0B4B0E`** Liu N, Zakrzewski JJ, Mathews CA et al. (2021). *Electrophysiological dynamics of visuocortical processing in hoarding disorder*. Psychophysiology · 6 cites · `10.1111/psyp.13711` ([Source](https://doi.org/10.1111/psyp.13711))
 - **`P-36027BE257`** Timpano KR, Bainter SA, Goodman ZT et al. (2020). *A Network Analysis of Hoarding Symptoms, Saving and Acquiring Motives, and Comorbidity*. Journal of obsessive-compulsive and related disorders · 5 cites · `10.1016/j.jocrd.2020.100520` ([Source](https://doi.org/10.1016/j.jocrd.2020.100520))
 
-## Sociology & Anthropology (8) {#sociology_anthropology}
+## Sociology & Anthropology (3) {#sociology_anthropology}
+
+### `P-019B8F8854` "In an ideal world that would be a multiagency service because you need everybody's expertise." Managing hoarding disorder: A qualitative investigation of existing procedures and practices
+*Haighton C, Caiazza R, Neave N* (2023). **PloS one**. OA Full Text · 3 citations · DOI: `10.1371/journal.pone.0282365` — [Source](https://doi.org/10.1371/journal.pone.0282365)
+- **Design:** `qualitative` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 40% Psy / 55% Soc
+- *treatment landscape:* Stakeholders reported no established services or treatment pathways specific to hoarding disorder and unanimously supported a multi-agency approach.
+- *controversy fault lines:* Enforced cleaning, eviction and legal action were described as extremely traumatic and as failing to address the root cause of the disorder.
+- *nosology heterogeneity:* Housing, health and social care stakeholders lacked consensus on how hoarding disorder was understood.
+> “these approaches were extremely traumatic for the person with hoarding disorder and failed to address the root cause of the disorder” *(verified verbatim)*
+> “stakeholders were unanimous in their support for a multi-agency approach” *(verified verbatim)*
+
+### Additional Surveyed Works (2)
 
 - **`P-0BE2329500`** Muroff J, Steketee G, Rasmussen J et al. (2009). *Group cognitive and behavioral treatment for compulsive hoarding: a preliminary trial*. Depression and anxiety · 50 cites · `10.1002/da.20591` ([Source](https://doi.org/10.1002/da.20591))
-- **`P-858495B352`** Frost RO, Hristova V, Steketee G et al. (2013). *Activities of Daily Living Scale in Hoarding Disorder*. Journal of obsessive-compulsive and related disorders · 49 cites · `10.1016/j.jocrd.2012.12.004` ([Source](https://doi.org/10.1016/j.jocrd.2012.12.004))
-- **`P-5F04FE3439`** Mackin RS, Vigil O, Insel P et al. (2016). *PATTERNS OF CLINICALLY SIGNIFICANT COGNITIVE IMPAIRMENT IN HOARDING DISORDER*. Depression and anxiety · 35 cites · `10.1002/da.22439` ([Source](https://doi.org/10.1002/da.22439))
 - **`P-E7DD438F9B`** Timpano KR, Rasmussen J, Exner C et al. (2013). *Hoarding and the multi-faceted construct of impulsivity: a cross-cultural investigation*. Journal of psychiatric research · 33 cites · `10.1016/j.jpsychires.2012.10.017` ([Source](https://doi.org/10.1016/j.jpsychires.2012.10.017))
-- **`P-527C61D79F`** Mathews CA, Mackin RS, Chou CY et al. (2018). *Randomised clinical trial of community-based peer-led and psychologist-led group treatment for hoarding disorder*. BJPsych open · 22 cites · `10.1192/bjo.2018.30` ([Source](https://doi.org/10.1192/bjo.2018.30))
-- **`P-ABD842957D`** Cunha GRD, Pellizzaro M, Martins CM et al. (2022). *Serological survey of anti-Leptospira spp. antibodies in individuals with animal hoarding disorder and their dogs in a major city of Southern Brazil*. Veterinary medicine and science · 9 cites · `10.1002/vms3.704` ([Source](https://doi.org/10.1002/vms3.704))
-- **`P-367F6941B8`** Schiavo L, Ribeiro ML, de Almeida MB et al. (2024). *One Health approach for Brucella canis: Serological and molecular detection in animal-hoarding individuals and their dogs*. PLoS neglected tropical diseases · 8 cites · `10.1371/journal.pntd.0011974` ([Source](https://doi.org/10.1371/journal.pntd.0011974))
-- **`P-E146709078`** David J, Aluh DO, Blonner M et al. (2021). *Excessive Object Attachment in Hoarding Disorder: Examining the Role of Interpersonal Functioning*. Behavior therapy · 7 cites · `10.1016/j.beth.2021.02.003` ([Source](https://doi.org/10.1016/j.beth.2021.02.003))
 
-## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 
-- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
-- **`P-AF7B58367E`** Schroeder, Tim (2009). *Desire (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/desire/))
-- **`P-AAE67B8FFD`** Grisham JR, Norberg MM, Williams AD et al. (2010). *Categorization and cognitive deficits in compulsive hoarding*. Behaviour research and therapy · 97 cites · `10.1016/j.brat.2010.05.011` ([Source](https://doi.org/10.1016/j.brat.2010.05.011))
+### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
+*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 30% Bio / 35% Psy / 35% Soc
+- *controversy fault lines:* Terminology for mental disorder is highly contentious, and some question whether these mental differences are illnesses or disorders at all.
+- *historical trajectory:* DSM and ICD revisions have regularly introduced new classificatory titles, often solely to reduce negative and stigmatizing associations.
+> “The language here is highly contentious. There are exceptions, but in” *(verified verbatim)*
+> “would question whether these mental differences are forms of illness” *(verified verbatim)*
+
+### `P-AF7B58367E` Desire (Stanford Encyclopedia of Philosophy)
+*Schroeder, Tim* (2009). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/desire/)
+- **Design:** `philosophical_conceptual` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 80% Psy / 10% Soc
+- *interdisciplinary interfaces:* The action-based theory, on which desires are essentially dispositions to act, is described as the most widely held theory of desire; the excerpt does not discuss hoarding.
+- *controversy fault lines:* Action-based theories are criticized as insufficiently restrictive because they appear to attribute desires on the basis of mere behavioral tics.
+> “this theory, dispositions to act are the only essential feature of” *(verified verbatim)*
+
+### Additional Surveyed Works (1)
+
 - **`P-C3BBDDDAE8`** Oglesby ME, Medley AN, Norr AM et al. (2013). *Intolerance of uncertainty as a vulnerability factor for hoarding behaviors*. Journal of affective disorders · 24 cites · `10.1016/j.jad.2012.08.003` ([Source](https://doi.org/10.1016/j.jad.2012.08.003))
-- **`P-FF4C138EE2`** Burgess AM, Graves LM, Frost RO (2018). *My possessions need me: Anthropomorphism and hoarding*. Scandinavian journal of psychology · 21 cites · `10.1111/sjop.12441` ([Source](https://doi.org/10.1111/sjop.12441))
-- **`P-A45D303328`** van Bennekom MJ, Blom RM, Vulink N et al. (2015). *A case of digital hoarding*. BMJ case reports · 18 cites · `10.1136/bcr-2015-210814` ([Source](https://doi.org/10.1136/bcr-2015-210814))
-- **`P-9741DC266D`** Kings CA, Knight T, Moulding R (2020). *Using photo-elicitation and interpretative phenomenological analysis to explore possessions as links to self-concept and the identities of others in hoarding disorder*. Psychology and psychotherapy · 7 cites · `10.1111/papt.12211` ([Source](https://doi.org/10.1111/papt.12211))
-- **`P-4B10220AE6`** Ayers CR, Davidson EJ, Dozier ME et al. (2020). *Cognitive Rehabilitation and Exposure/Sorting Therapy for Late-Life Hoarding: Effects on Neuropsychological Performance*. The journals of gerontology. Series B, Psychological sciences and social sciences · 6 cites · `10.1093/geronb/gbz062` ([Source](https://doi.org/10.1093/geronb/gbz062))
-- **`P-FCEAAC9B8E`** Schou ML, Urfer-Parnas A, Parnas J (2020). *The Hoarding Phenomenon in Schizophrenia Spectrum Disorders*. Psychopathology · 5 cites · `10.1159/000508453` ([Source](https://doi.org/10.1159/000508453))
 
-## Epidemiology & Public Health (18) {#epidemiology_public_health}
+## Epidemiology & Public Health (20) {#epidemiology_public_health}
 
-- **`P-26CF9512EA`** Postlethwaite A, Kellett S, Mataix-Cols D (2019). *Prevalence of Hoarding Disorder: A systematic review and meta-analysis*. Journal of affective disorders · 112 cites · `10.1016/j.jad.2019.06.004` ([Source](https://doi.org/10.1016/j.jad.2019.06.004))
+### `P-4A86B574CC` The economic and social burden of compulsive hoarding
+*Tolin DF, Frost RO, Steketee G, Gray KD et al.* (2008). **Psychiatry research**. OA Full Text · 206 citations · DOI: `10.1016/j.psychres.2007.08.008` — [Source](https://doi.org/10.1016/j.psychres.2007.08.008)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 25% Bio / 30% Psy / 45% Soc
+- *validity state of research:* Among 864 self-identified hoarding participants, hoarding was associated with an average 7.0 work impairment days in the past month, equivalent to individuals with psychotic disorders.
+- *interdisciplinary interfaces:* Eight to 12 percent had been evicted or threatened with eviction because of hoarding.
+- *interdisciplinary interfaces:* Hoarding participants reported more chronic and severe medical concerns and a fivefold higher rate of mental health service utilization than female NCS participants.
+> “These results suggest that compulsive hoarding represents a profound public health burden in terms of occupational impairment, poor physical health, and social service involvement.” *(verified verbatim)*
+> “Severity of hoarding predicted the degree of work impairment after controlling for age, sex, and nonpsychiatric medical conditions.” *(verified verbatim)*
+
+### `P-26CF9512EA` Prevalence of Hoarding Disorder: A systematic review and meta-analysis
+*Postlethwaite A, Kellett S, Mataix-Cols D* (2019). **Journal of affective disorders**. Abstract · 112 citations · DOI: `10.1016/j.jad.2019.06.004` — [Source](https://doi.org/10.1016/j.jad.2019.06.004)
+- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 34% Bio / 33% Psy / 33% Soc
+- *evidence quality replication:* Across eleven studies with low risk of bias, the pooled prevalence of hoarding disorder was 2.5% (CI 1.7-3.6%).
+- *cross cultural demographic:* Prevalence rates were similar for males and females; all included studies were based in developed countries.
+> “The pooled estimated prevalence for HD was 2.5% (CI 1.7-3.6%) and subgroup analyses revealed that prevalence rates were similar for both males and females.” *(verified verbatim)*
+> “Currently there is uncertainty concerning the prevalence of Hoarding Disorder (HD) due to methodological issues in the evidence base.” *(verified verbatim)*
+
+### `P-1FC853DFE3` The prevalence of compulsive hoarding and its association with compulsive buying in a German population-based sample
+*Mueller A, Mitchell JE, Crosby RD, Glaesmer H et al.* (2009). **Behaviour research and therapy**. Abstract · 86 citations · DOI: `10.1016/j.brat.2009.04.005` — [Source](https://doi.org/10.1016/j.brat.2009.04.005)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 20% Bio / 50% Psy / 30% Soc
+- *cross cultural demographic:* The point prevalence of compulsive hoarding in a nationally representative German sample was estimated at 4.6%, with no significant sociodemographic differences.
+- *nosology heterogeneity:* About two thirds of participants classified with compulsive hoarding were also defined as suffering from compulsive buying.
+> “The point prevalence of compulsive hoarding was estimated to be 4.6%.” *(verified verbatim)*
+> “About two thirds of participants classified as having compulsive hoarding were also defined as suffering from compulsive buying.” *(verified verbatim)*
+
+### `P-04F6249FEE` Age-Specific Prevalence of Hoarding and Obsessive Compulsive Disorder: A Population-Based Study
+*Cath DC, Nizar K, Boomsma D, Mathews CA* (2017). **The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry**. Abstract · 79 citations · DOI: `10.1016/j.jagp.2016.11.006` — [Source](https://doi.org/10.1016/j.jagp.2016.11.006)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 40% Bio / 40% Psy / 20% Soc
+- *cross cultural demographic:* Provisional hoarding disorder prevalence was 2.12% and increased linearly by 20% with every 5 years of age.
+- *nosology heterogeneity:* The age-related increase in prevalence and severity appears primarily driven by difficulties with discarding.
+> “Prevalence of provisional HD diagnoses (2.12%) increased linearly by 20% with every 5 years of age” *(verified verbatim)*
+> “Increased prevalence and severity of HD with age appears to be primarily driven by difficulties with discarding.” *(verified verbatim)*
+
+### `P-F2B25EC221` Age of onset and progression of hoarding symptoms in older adults with hoarding disorder
+*Dozier ME, Porter B, Ayers CR* (2016). **Aging & mental health**. Abstract · 50 citations · DOI: `10.1080/13607863.2015.1033684` — [Source](https://doi.org/10.1080/13607863.2015.1033684)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 40% Bio / 40% Psy / 20% Soc
+- *validity state of research:* Median symptom onset was between 10 and 20 years, and median onset of possible HD diagnosis was between 20 and 30 years.
+- *nosology heterogeneity:* Twenty-three percent of participants reported onset of possible HD diagnosis after age 40.
+- *biopsychosocial balance:* Having at least one parent with hoarding tendencies was associated with higher initial hoarding symptoms.
+> “Generally, symptoms of HD begin relatively early and worsen across the lifespan.” *(verified verbatim)*
+> “Twenty-three percent of participants reported onset of possible HD diagnosis after the age of 40.” *(verified verbatim)*
+
+### `P-66BAE62D7C` Obsessive-compulsive and related disorder symptoms in the perinatal period: prevalence and associations with postpartum functioning
+*Miller ML, Roche AI, Lemon E, O'Hara MW* (2022). **Archives of women's mental health**. Abstract · 18 citations · DOI: `10.1007/s00737-022-01239-3` — [Source](https://doi.org/10.1007/s00737-022-01239-3)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 35% Bio / 45% Psy / 20% Soc
+- *cross cultural demographic:* BDD and OCD symptoms were the most prevalent OCRD symptoms perinatally; the source text gives no separate rate for hoarding disorder.
+- *validity state of research:* Elevated OCRD symptoms in pregnancy and postpartum were associated with poorer postpartum functioning.
+> “OCRD symptoms occur during pregnancy and the postpartum period at rates similar or higher than other life periods.” *(verified verbatim)*
+> “Elevated OCRD symptoms are associated with poorer postpartum functioning across domains.” *(verified verbatim)*
+
+### `P-ABD842957D` Serological survey of anti-Leptospira spp. antibodies in individuals with animal hoarding disorder and their dogs in a major city of Southern Brazil
+*Cunha GRD, Pellizzaro M, Martins CM, Rocha SM et al.* (2022). **Veterinary medicine and science**. OA Full Text · 9 citations · DOI: `10.1002/vms3.704` — [Source](https://doi.org/10.1002/vms3.704)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 45% Bio / 10% Psy / 45% Soc
+- *interdisciplinary interfaces:* All 19 individuals with animal hoarding disorder were seronegative for anti-Leptospira antibodies, while 16 of 264 dogs (6.1%) were seropositive.
+- *interdisciplinary interfaces:* Dog seropositivity was significantly associated with cat hoarding (p = 0.004) and reported household flooding (p = 0.031).
+> “Surprisingly, seropositivity of hoarded dogs found herein was among the lowest reportedly observed in other dog populations of Brazil.” *(verified verbatim)*
+
+### `P-367F6941B8` One Health approach for Brucella canis: Serological and molecular detection in animal-hoarding individuals and their dogs
+*Schiavo L, Ribeiro ML, de Almeida MB, da Cunha GR et al.* (2024). **PLoS neglected tropical diseases**. OA Full Text · 8 citations · DOI: `10.1371/journal.pntd.0011974` — [Source](https://doi.org/10.1371/journal.pntd.0011974)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 50% Bio / 10% Psy / 40% Soc
+- *interdisciplinary interfaces:* All human samples from 19 individuals with animal hoarding disorder were negative for anti-Brucella canis antibodies, while 12 of 264 dogs (4.5%) were positive.
+- *interdisciplinary interfaces:* The authors argue animal hoarding should be approached through One Health because it affects owners, animals, families, household environments and the surrounding community.
+> “B. canis circulation and outbreaks should be considered in such human populations” *(verified verbatim)*
+> “human and dog exposure in such cases has yet to be fully established” *(verified verbatim)*
+
+### Additional Surveyed Works (12)
+
 - **`P-A7CF407579`** Timpano KR, Exner C, Glaesmer H et al. (2011). *The epidemiology of the proposed DSM-5 hoarding disorder: exploration of the acquisition specifier, associated features, and distress*. The Journal of clinical psychiatry · 90 cites · `10.4088/jcp.10m06380` ([Source](https://doi.org/10.4088/jcp.10m06380))
-- **`P-1FC853DFE3`** Mueller A, Mitchell JE, Crosby RD et al. (2009). *The prevalence of compulsive hoarding and its association with compulsive buying in a German population-based sample*. Behaviour research and therapy · 86 cites · `10.1016/j.brat.2009.04.005` ([Source](https://doi.org/10.1016/j.brat.2009.04.005))
 - **`P-0D6FEDC4A1`** Nordsletten AE, Reichenberg A, Hatch SL et al. (2013). *Epidemiology of hoarding disorder*. The British journal of psychiatry : the journal of mental science · 83 cites · `10.1192/bjp.bp.113.130195` ([Source](https://doi.org/10.1192/bjp.bp.113.130195))
-- **`P-04F6249FEE`** Cath DC, Nizar K, Boomsma D et al. (2017). *Age-Specific Prevalence of Hoarding and Obsessive Compulsive Disorder: A Population-Based Study*. The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry · 79 cites · `10.1016/j.jagp.2016.11.006` ([Source](https://doi.org/10.1016/j.jagp.2016.11.006))
-- **`P-505F0E870E`** Müller A, Mitchell JE, de Zwaan M (2015). *Compulsive buying*. The American journal on addictions · 76 cites · `10.1111/ajad.12111` ([Source](https://doi.org/10.1111/ajad.12111))
-- **`P-F2B25EC221`** Dozier ME, Porter B, Ayers CR (2016). *Age of onset and progression of hoarding symptoms in older adults with hoarding disorder*. Aging & mental health · 50 cites · `10.1080/13607863.2015.1033684` ([Source](https://doi.org/10.1080/13607863.2015.1033684))
 - **`P-89F409250A`** Mackin RS, Areán PA, Delucchi KL et al. (2011). *Cognitive functioning in individuals with severe compulsive hoarding behaviors and late life depression*. International journal of geriatric psychiatry · 36 cites · `10.1002/gps.2531` ([Source](https://doi.org/10.1002/gps.2531))
 - **`P-242BF9C80F`** Rodriguez CI, Herman D, Alcon J et al. (2012). *Prevalence of hoarding disorder in individuals at potential risk of eviction in New York City: a pilot study*. The Journal of nervous and mental disease · 29 cites · `10.1097/nmd.0b013e31823f678b` ([Source](https://doi.org/10.1097/nmd.0b013e31823f678b))
-- **`P-66BAE62D7C`** Miller ML, Roche AI, Lemon E et al. (2022). *Obsessive-compulsive and related disorder symptoms in the perinatal period: prevalence and associations with postpartum functioning*. Archives of women's mental health · 18 cites · `10.1007/s00737-022-01239-3` ([Source](https://doi.org/10.1007/s00737-022-01239-3))
 - **`P-9F510C1069`** St-Pierre-Delorme ME, O'Connor K (2016). *Using Virtual Reality in the Inference-Based Treatment of Compulsive Hoarding*. Frontiers in public health · 12 cites · `10.3389/fpubh.2016.00149` ([Source](https://doi.org/10.3389/fpubh.2016.00149))
 - **`P-8240E1BCAA`** Grassi G, Moradei C, Cecchelli C et al. (2023). *Who really hoards? Hoarding symptoms in adults with attention-deficit hyperactivity disorder (ADHD), obsessive-compulsive disorder (OCD) and healthy controls*. Journal of psychiatric research · 10 cites · `10.1016/j.jpsychires.2023.09.006` ([Source](https://doi.org/10.1016/j.jpsychires.2023.09.006))
 - **`P-731C1CF118`** Akıncı MA, Turan B, Esin İS et al. (2022). *Prevalence and correlates of hoarding behavior and hoarding disorder in children and adolescents*. European child & adolescent psychiatry · 6 cites · `10.1007/s00787-021-01847-x` ([Source](https://doi.org/10.1007/s00787-021-01847-x))
@@ -282,15 +579,42 @@ Total verified works: **265** · Extracted: **0** · Open-access full texts: **2
 - **`P-0BEF8F7BE9`** Wilkinson J, Schoultz M, King HM et al. (2022). *Animal hoarding cases in England: Implications for public health services*. Frontiers in public health · 4 cites · `10.3389/fpubh.2022.899378` ([Source](https://doi.org/10.3389/fpubh.2022.899378))
 - **`P-54D4B95956`** Kapadia A, Thornton LM, Bulik CM et al. (2025). *Hoarding Symptoms in Eating Disorders: An Observational Cross-Sectional Study*. The International journal of eating disorders · 1 cites · `10.1002/eat.24547` ([Source](https://doi.org/10.1002/eat.24547))
 
-## Lived Experience & Critical Psychiatry (13) {#lived_experience_critical}
+## Lived Experience & Critical Psychiatry (11) {#lived_experience_critical}
 
-- **`P-7F3BBC1902`** Ayers CR, Bratiotis C, Saxena S et al. (2012). *Therapist and patient perspectives on cognitive-behavioral therapy for older adults with hoarding disorder: a collective case study*. Aging & mental health · 19 cites · `10.1080/13607863.2012.678480` ([Source](https://doi.org/10.1080/13607863.2012.678480))
-- **`P-48C642537C`** Rodriguez CI, Levinson A, Patel SR et al. (2016). *Acceptability of Treatments and Services for Individuals with Hoarding Behaviors*. Journal of obsessive-compulsive and related disorders · 16 cites · `10.1016/j.jocrd.2016.07.001` ([Source](https://doi.org/10.1016/j.jocrd.2016.07.001))
-- **`P-2EC3143994`** Ayers CR, Dozier ME, Taylor CT et al. (2017). *Group Cognitive Rehabilitation and Exposure/Sorting Therapy: A Pilot Program*. Cognitive therapy and research · 9 cites · `10.1007/s10608-017-9878-1` ([Source](https://doi.org/10.1007/s10608-017-9878-1))
+### `P-48C642537C` Acceptability of Treatments and Services for Individuals with Hoarding Behaviors
+*Rodriguez CI, Levinson A, Patel SR, Rottier K et al.* (2016). **Journal of obsessive-compulsive and related disorders**. OA Full Text · 16 citations · DOI: `10.1016/j.jocrd.2016.07.001` — [Source](https://doi.org/10.1016/j.jocrd.2016.07.001)
+- **Design:** `epidemiological_cohort` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 55% Psy / 35% Soc
+- *treatment landscape:* Among 203 respondents with clinically significant hoarding, only 3 of 11 treatments and services met the a priori acceptability threshold.
+- *lived experience epistemic:* The most acceptable options were individual CBT (6.2), a professional organizing service (6.1) and a self-help book (6.0) on a 0-10 scale.
+> “only 3 out of 11 treatments and services for hoarding were deemed acceptable using an a priori score” *(verified verbatim)*
+
+### `P-9741DC266D` Using photo-elicitation and interpretative phenomenological analysis to explore possessions as links to self-concept and the identities of others in hoarding disorder
+*Kings CA, Knight T, Moulding R* (2020). **Psychology and psychotherapy**. Abstract · 7 citations · DOI: `10.1111/papt.12211` — [Source](https://doi.org/10.1111/papt.12211)
+- **Design:** `qualitative` · **Epistemic Tier:** `active_debate` · **BPS:** 0% Bio / 65% Psy / 35% Soc
+- *lived experience epistemic:* Participants experienced possessions as extensions of self and as links to significant others and to the past.
+- *biopsychosocial balance:* Problematic attachments to items may form as a compensatory response to challenging early life experiences.
+> “Possessions were often touchstones of self-confidence and reminders of both positive and negative relationships.” *(verified verbatim)*
+> “Problematic attachments to items may be formed as a compensatory response to challenging early life experiences.” *(verified verbatim)*
+
+### `P-5A78B18A3D` An exploratory study on the lived experiences of hoarding in Singapore
+*Subramaniam M, Jeyagurunathan A, Devi F, Chang SHS et al.* (2020). **Health & social care in the community**. OA Full Text · 6 citations · DOI: `10.1111/hsc.12878` — [Source](https://doi.org/10.1111/hsc.12878)
+- **Design:** `qualitative` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 10% Bio / 50% Psy / 40% Soc
+- *cross cultural demographic:* Themes from hoarding participants in multi-ethnic urban Singapore were consistent with the literature from other populations.
+- *lived experience epistemic:* Nine interconnecting themes emerged, including reasons for hoarding, experiences with decluttering, help-seeking, insight, and impact on family, community and self.
+> “Key themes identified in the study are consistent with the literature on studies on hoarding which have been done in other populations.” *(verified verbatim)*
+> “There is a pressing need to increase public awareness and recognition of hoarding behaviours” *(verified verbatim)*
+
+### `P-4D2FD034E1` Patient Perspectives on What Alleviates Hoarding Disorder Symptoms and Improves Wellbeing: A Systematic Review of Qualitative Data
+*Jones M, Weir B, Yap K* (2025). **Clinical psychology & psychotherapy**. OA Full Text · 4 citations · DOI: `10.1002/cpp.70146` — [Source](https://doi.org/10.1002/cpp.70146)
+- **Design:** `systematic_review` · **Epistemic Tier:** `active_debate` · **BPS:** 5% Bio / 55% Psy / 40% Soc
+- *lived experience epistemic:* Across 21 studies, interconnection was the strongest theme, emphasizing the pivotal role of trusted relationships in helping people with hoarding disorder.
+- *treatment landscape:* Patients may benefit from personalized care focused on interpersonal relationships, emotion regulation, self-care and in-home help.
+> “Interconnection was the strongest theme, emphasizing the pivotal role trusted relationships play in helping individuals with hoarding disorder.” *(verified verbatim)*
+> “Poor treatment response to current interventions indicates that new perspectives are needed.” *(verified verbatim)*
+
+### Additional Surveyed Works (7)
+
 - **`P-1965F6EFAA`** Ayers CR, Dozier ME, Mayes TL et al. (2015). *Treatment Recruitment and Retention of Geriatric Participants With Hoarding Disorder*. Clinical gerontologist · 7 cites · `10.1080/07317115.2015.1032467` ([Source](https://doi.org/10.1080/07317115.2015.1032467))
-- **`P-5A78B18A3D`** Subramaniam M, Jeyagurunathan A, Devi F et al. (2020). *An exploratory study on the lived experiences of hoarding in Singapore*. Health & social care in the community · 6 cites · `10.1111/hsc.12878` ([Source](https://doi.org/10.1111/hsc.12878))
-- **`P-4D2FD034E1`** Jones M, Weir B, Yap K (2025). *Patient Perspectives on What Alleviates Hoarding Disorder Symptoms and Improves Wellbeing: A Systematic Review of Qualitative Data*. Clinical psychology & psychotherapy · 4 cites · `10.1002/cpp.70146` ([Source](https://doi.org/10.1002/cpp.70146))
-- **`P-019B8F8854`** Haighton C, Caiazza R, Neave N (2023). *"In an ideal world that would be a multiagency service because you need everybody's expertise." Managing hoarding disorder: A qualitative investigation of existing procedures and practices*. PloS one · 3 cites · `10.1371/journal.pone.0282365` ([Source](https://doi.org/10.1371/journal.pone.0282365))
 - **`P-445A803BA9`** Pardini S, Olivetto S, Fusina F et al. (2023). *The experience of leaving a valuable object: An investigation of emotional processes related to Hoarding disorder features*. PloS one · 3 cites · `10.1371/journal.pone.0280933` ([Source](https://doi.org/10.1371/journal.pone.0280933))
 - **`P-05115C7E87`** de Moura RR, de Castro WAC, Farinhas JH et al. (2022). *Association of hoarding case identification and animal protection programs to socioeconomic indicators in a major metropolitan area of Brazil*. Frontiers in veterinary science · 3 cites · `10.3389/fvets.2022.872777` ([Source](https://doi.org/10.3389/fvets.2022.872777))
 - **`P-5A0A99A46B`** Bravo-Adasme N, Cataldo A, Grandón EE et al. (2026). *From the Cluttered Room to the Full Hard Drive: The Relationship Between Hoarding Disorder and Digital Hoarding*. Behavioral sciences (Basel, Switzerland) · 2 cites · `10.3390/bs16030429` ([Source](https://doi.org/10.3390/bs16030429))

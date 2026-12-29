@@ -105,14 +105,14 @@ class DossierStore:
 
     def _save_manifest(self, manifest: DossierManifest) -> DossierManifest:
         manifest.updated_at = utc_now_iso()
-        # Derive research_level cleanly from document statuses
+        # Derive research_level cleanly from document statuses (stale hubs/tiers remain browsable!)
         docs = manifest.documents
         has_tiers = any(
-            docs.get(t) and docs[t].status == "ready"
+            docs.get(t) and docs[t].status in ("ready", "stale")
             for t in ("novice", "intermediate", "expert")
         )
-        main_ready = bool(docs.get("main") and docs["main"].status == "ready")
-        bib_present = bool(docs.get("bibliography") and docs["bibliography"].status in ("ready", "preliminary"))
+        main_ready = bool(docs.get("main") and docs["main"].status in ("ready", "stale"))
+        bib_present = bool(docs.get("bibliography") and docs["bibliography"].status in ("ready", "preliminary", "stale"))
         if main_ready and has_tiers:
             manifest.research_level = "complete_with_tiers"
         elif main_ready:
@@ -142,6 +142,7 @@ class DossierStore:
         papers: list[PaperRecord],
         extractions: list[PaperExtraction],
         preliminary: bool = False,
+        mark_downstream_stale: bool = True,
     ) -> DossierManifest:
         # Strip machine-local cached_text_path before persisting to git-tracked JSON
         clean_papers = [p.model_copy(update={"cached_text_path": ""}) for p in papers]
@@ -157,6 +158,10 @@ class DossierStore:
         atomic_write_text(ddir / "bibliography.md", md_text)
 
         manifest = self._get_or_create_manifest(node.id)
+        prev_bib_entry = manifest.documents.get("bibliography")
+        prev_bib_sha = prev_bib_entry.sha256 if prev_bib_entry else ""
+        prev_count = manifest.paper_count
+
         if run_id:
             manifest.run_id = run_id
         manifest.paper_count = len(clean_papers)
@@ -169,7 +174,23 @@ class DossierStore:
             sha256=json_sha,
             word_count=word_count(md_text),
             generated_at=utc_now_iso(),
+            source_bib_sha256=json_sha,
+            source_bib_paper_count=len(clean_papers),
         )
+
+        # Cascade stale signal to all downstream generated documents when bibliography content changes
+        if mark_downstream_stale and prev_bib_sha and prev_bib_sha != json_sha:
+            reason = (
+                f"Bibliography updated ({prev_count} → {len(clean_papers)} works)"
+                if prev_count != len(clean_papers)
+                else "Bibliography sources or relevance scores updated"
+            )
+            for dt in ("analysis", "main", "novice", "intermediate", "expert", "audit"):
+                entry = manifest.documents.get(dt)
+                if entry and entry.status == "ready" and entry.source_bib_sha256 != json_sha:
+                    entry.status = "stale"
+                    if not entry.stale_reason:
+                        entry.stale_reason = reason
         return self._save_manifest(manifest)
 
     def write_analysis(
@@ -195,6 +216,8 @@ class DossierStore:
         atomic_write_text(ddir / "analysis.md", md_text)
 
         manifest = self._get_or_create_manifest(node.id)
+        bib_entry = manifest.documents.get("bibliography")
+        bib_sha = bib_entry.sha256 if bib_entry else ""
         if analysis.run_id:
             manifest.run_id = analysis.run_id
         manifest.validity_index = analysis.validity_index
@@ -213,6 +236,9 @@ class DossierStore:
             sha256=json_sha,
             word_count=word_count(md_text),
             generated_at=analysis.computed_at,
+            source_bib_sha256=bib_sha,
+            source_bib_paper_count=manifest.paper_count or None,
+            stale_reason="",
         )
         return self._save_manifest(manifest)
 
@@ -235,6 +261,8 @@ class DossierStore:
         atomic_write_json(ddir / "core_tables.json", tables_payload)
 
         manifest = self._get_or_create_manifest(node.id)
+        bib_entry = manifest.documents.get("bibliography")
+        bib_sha = bib_entry.sha256 if bib_entry else ""
         manifest.run_id = hub.run_id
         manifest.validity_index = hub.validity_index
         manifest.controversy_index = hub.controversy_index
@@ -248,12 +276,16 @@ class DossierStore:
             sha256=md_sha,
             word_count=word_count(md_text),
             generated_at=hub.generated_at,
+            source_bib_sha256=bib_sha,
+            source_bib_paper_count=manifest.paper_count or None,
+            stale_reason="",
         )
         if mark_existing_tiers_stale and prev_main_sha and prev_main_sha != md_sha:
             for t in ("novice", "intermediate", "expert"):
                 entry = manifest.documents.get(t)
                 if entry and entry.status == "ready":
                     entry.status = "stale"
+                    entry.stale_reason = "Main Executive Hub was updated"
         return self._save_manifest(manifest), md_sha
 
     def write_tier(
@@ -268,6 +300,8 @@ class DossierStore:
         md_sha = atomic_write_text(ddir / f"{tier_key}.md", md_text)
 
         manifest = self._get_or_create_manifest(node.id)
+        bib_entry = manifest.documents.get("bibliography")
+        main_entry = manifest.documents.get("main")
         manifest.documents[tier_key] = DocumentEntry(
             doc_type=tier_key,  # type: ignore[arg-type]
             status="ready",
@@ -275,6 +309,10 @@ class DossierStore:
             sha256=md_sha,
             word_count=word_count(md_text),
             generated_at=tier_report.generated_at,
+            source_bib_sha256=bib_entry.sha256 if bib_entry else "",
+            source_bib_paper_count=manifest.paper_count or None,
+            source_main_sha256=tier_report.based_on_main_sha256 or (main_entry.sha256 if main_entry else ""),
+            stale_reason="",
         )
         return self._save_manifest(manifest), md_sha
 
@@ -294,6 +332,8 @@ class DossierStore:
         sha = atomic_write_json(ddir / "audit.json", existing.model_dump())
 
         manifest = self._get_or_create_manifest(diagnosis_id)
+        bib_entry = manifest.documents.get("bibliography")
+        main_entry = manifest.documents.get("main")
         if scope == "base":
             manifest.audit_score = scorecard.overall_score
             manifest.audit_grade = scorecard.grade
@@ -340,6 +380,10 @@ class DossierStore:
             generated_at=scorecard.audited_at,
             audit_score=existing.base.overall_score if existing.base else scorecard.overall_score,
             audit_grade=existing.base.grade if existing.base else scorecard.grade,
+            source_bib_sha256=bib_entry.sha256 if bib_entry else "",
+            source_bib_paper_count=manifest.paper_count or None,
+            source_main_sha256=main_entry.sha256 if main_entry else "",
+            stale_reason="",
         )
         return self._save_manifest(manifest)
 

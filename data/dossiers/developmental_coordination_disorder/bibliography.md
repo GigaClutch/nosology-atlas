@@ -5,7 +5,7 @@ name: "Developmental Coordination Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "6b25eb6f4ad1cc32afa2575a9aa5087a774663b6277aa457a91ba93d8c28ae1b"
+generated_from_sha256: "b8073975407fa353b36f842c5fc49baf00ba4fac611caa15acf9b994687557f1"
 ---
 
 # Developmental Coordination Disorder — Verified Bibliography & Source Catalog

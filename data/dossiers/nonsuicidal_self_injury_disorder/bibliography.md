@@ -5,7 +5,7 @@ name: "Non-Suicidal Self-Injury Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "d996206a3622208954cb622489dc9b8bb28d6d6ff1fdf2cc7f8353242893bf98"
+generated_from_sha256: "d305194775364e900567de062d8ea137da1cc0041968dc528287d3d2e5683288"
 ---
 
 # Non-Suicidal Self-Injury Disorder — Verified Bibliography & Source Catalog

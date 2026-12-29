@@ -5,7 +5,7 @@ name: "Intermittent Explosive Disorder"
 paper_count: 234
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "1cba40f6be53f8b175f7fa75f4f5e6ecb6178de9e3996ca9e521010af73ff52d"
+generated_from_sha256: "7ec5919e2066094489bbb4f91bda9ff7bf2ee97d9f0acd5e71f3c32267c1a89f"
 ---
 
 # Intermittent Explosive Disorder — Verified Bibliography & Source Catalog

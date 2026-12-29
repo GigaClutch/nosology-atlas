@@ -5,7 +5,7 @@ name: "Narcissistic Personality Disorder"
 paper_count: 249
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "bf9c5481bad93a6439cf0289532a068862bfb0dd446fdea9e378fbdf2ebe45b7"
+generated_from_sha256: "473dd14abbb1689765198a352b23efc110e15f83b8ea5ebe2d899d51b65af894"
 ---
 
 # Narcissistic Personality Disorder — Verified Bibliography & Source Catalog

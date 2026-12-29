@@ -334,6 +334,7 @@ export default function App() {
           onOpenDiagnosis={(id) => openDossier(id, 'main')}
           onRequestResearch={(node, hasExisting) => setResearchTarget({ node, hasExisting })}
           onGenerateTier={handleGenerateTier}
+          onRunStarted={(run) => setActiveRun(run)}
           onRunFinished={() => {
             loadData();
             setActiveRun(null);

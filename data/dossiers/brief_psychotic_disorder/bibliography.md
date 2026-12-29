@@ -5,7 +5,7 @@ name: "Brief Psychotic Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "55cc436a7a96047623de6a30e8c22ef271cd3c1b4937b6c263ce9aacd48eb5dd"
+generated_from_sha256: "4dc9539032683db1fe8d6b950cdce56a67ce29bff67b3dd445457b25897da453"
 ---
 
 # Brief Psychotic Disorder — Verified Bibliography & Source Catalog

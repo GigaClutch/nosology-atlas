@@ -5,7 +5,7 @@ name: "Specific Learning Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "42d72335cac2e0a854a00d89afcf2563cbec242a0f78eb7cff6d7262edf5f096"
+generated_from_sha256: "c29b57f96e0f9057d8efff40a45e847acdb72d6a2de41e90c2234d08ef0a3889"
 ---
 
 # Specific Learning Disorder — Verified Bibliography & Source Catalog

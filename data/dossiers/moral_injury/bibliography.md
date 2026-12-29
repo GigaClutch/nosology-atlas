@@ -5,7 +5,7 @@ name: "Moral Injury"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "0aecf344eb9e6b1185f20a43bc69f92f6c0e21e261fabd033f85897a088d4709"
+generated_from_sha256: "35a7d3a23834dd53657d24d3f455973654c989f83fb8535779332899a86fbcf8"
 ---
 
 # Moral Injury — Verified Bibliography & Source Catalog

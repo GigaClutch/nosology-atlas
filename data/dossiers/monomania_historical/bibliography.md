@@ -5,7 +5,7 @@ name: "Monomania (Historical Construct)"
 paper_count: 42
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "a6d84adbb5cbdef58917e7fe442f085a11c3b68e679e980bc8ba5ba7470eb3d5"
+generated_from_sha256: "cb78fbc0313f0f7ed5e464eb7307b48c85cd5d097630205c2dd6d39d64eba34d"
 ---
 
 # Monomania (Historical Construct) — Verified Bibliography & Source Catalog

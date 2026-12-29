@@ -123,6 +123,14 @@ export interface PaperRecord {
   author_countries: string[];
   abstract: string;
   text_depth: 'full_text' | 'abstract_only' | 'metadata_only';
+  relevance_score?: number;
+  relevance_tier?:
+    | 'core_primary'
+    | 'comorbidity_interface'
+    | 'manifestation_subtopic'
+    | 'background_conceptual'
+    | 'peripheral_off_topic';
+  relevance_reason?: string;
 }
 
 export interface ExtractedFinding {
@@ -397,6 +405,10 @@ export interface DocumentEntry {
   generated_at: string;
   audit_score: number | null;
   audit_grade: 'A' | 'B' | 'C' | 'D' | null;
+  source_bib_sha256?: string;
+  source_bib_paper_count?: number | null;
+  source_main_sha256?: string;
+  stale_reason?: string;
 }
 
 export interface DossierManifest {

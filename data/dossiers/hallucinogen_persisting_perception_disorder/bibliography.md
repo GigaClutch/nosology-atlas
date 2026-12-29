@@ -5,7 +5,7 @@ name: "Hallucinogen Persisting Perception Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "64bf2705e4c2154fac37fca12683c67b6aa54c3c4222f03351bcd743287ce196"
+generated_from_sha256: "428b8ef15b94c82dff451643ac03a93ae97751abbd5351e7b6c1fe5034926664"
 ---
 
 # Hallucinogen Persisting Perception Disorder — Verified Bibliography & Source Catalog

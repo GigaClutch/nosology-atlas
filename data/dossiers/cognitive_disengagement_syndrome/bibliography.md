@@ -5,7 +5,7 @@ name: "Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo)"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "7dce9e3fa0b5928d029b9f706df9eb2c2f4c00c18264f6cbe8f26b929e5d5407"
+generated_from_sha256: "b3a2c2441e46101ab46577f06e071cf3fe4b206ad5e876d530e2cfe24f9cb6a3"
 ---
 
 # Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo) — Verified Bibliography & Source Catalog

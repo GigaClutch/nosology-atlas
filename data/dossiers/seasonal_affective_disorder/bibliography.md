@@ -5,7 +5,7 @@ name: "Major Depressive Disorder with Seasonal Pattern"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "809b35bc2b2e0145472497eb7a50bbab9987aa6f6b7c6779caaf4d099ccbd759"
+generated_from_sha256: "1106ac11e91387f3d888c121456344669e3403d6c5dc0e3f99f70fdb1c34b38a"
 ---
 
 # Major Depressive Disorder with Seasonal Pattern — Verified Bibliography & Source Catalog

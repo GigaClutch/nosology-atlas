@@ -198,6 +198,15 @@ class PaperRecord(BaseModel):
     abstract: str = ""
     text_depth: Literal["full_text", "abstract_only", "metadata_only"] = "abstract_only"
     cached_text_path: str = ""
+    relevance_score: float = 0.0
+    relevance_tier: Literal[
+        "core_primary",
+        "comorbidity_interface",
+        "manifestation_subtopic",
+        "background_conceptual",
+        "peripheral_off_topic",
+    ] = "core_primary"
+    relevance_reason: str = ""
 
 
 class ExtractedFinding(BaseModel):
@@ -499,6 +508,10 @@ class DocumentEntry(BaseModel):
     generated_at: str = ""
     audit_score: float | None = None
     audit_grade: Literal["A", "B", "C", "D"] | None = None
+    source_bib_sha256: str = ""
+    source_bib_paper_count: int | None = None
+    source_main_sha256: str = ""
+    stale_reason: str = ""
 
 
 class DossierManifest(BaseModel):
@@ -557,6 +570,11 @@ class StartResearchRequest(BaseModel):
 class GenerateTierRequest(BaseModel):
     max_cost_usd: float | None = None
     force: bool = False
+
+
+class RefreshRequest(BaseModel):
+    target: Literal["all_stale", "analysis", "main", "novice", "intermediate", "expert", "audit"] = "all_stale"
+    max_cost_usd: float | None = None
 
 
 class AddDiagnosisRequest(BaseModel):

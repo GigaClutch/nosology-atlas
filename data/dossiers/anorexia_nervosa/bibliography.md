@@ -5,7 +5,7 @@ name: "Anorexia Nervosa"
 paper_count: 304
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "662ec35eb925b227551700232f47d109b6634b45bd3e4813683d04e4c3308447"
+generated_from_sha256: "36f0d8715737d40e3b70702f963cfce0a5eafc8fd62a0efda6fa8e6b54a5e5ad"
 ---
 
 # Anorexia Nervosa — Verified Bibliography & Source Catalog

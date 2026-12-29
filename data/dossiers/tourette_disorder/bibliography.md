@@ -5,7 +5,7 @@ name: "Tourette's Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "8642b69f17cc3f3e8d5a5d9ff79ba45439080040f375198e4a177a352d3c4afb"
+generated_from_sha256: "90e2a61a3a4391e286ff175fc9303cf556e46b2678d40efdc11b34da6187f748"
 ---
 
 # Tourette's Disorder — Verified Bibliography & Source Catalog

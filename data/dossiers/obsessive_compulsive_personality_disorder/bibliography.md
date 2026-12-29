@@ -5,7 +5,7 @@ name: "Obsessive-Compulsive Personality Disorder"
 paper_count: 243
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "0b074c140b5a9c992013a83b7062417baee28dd035269c225f3a696d17271387"
+generated_from_sha256: "de904ec8d760f3b64c60a3d8350cf68b20584bc2fda941358ca51b447ff5e7a6"
 ---
 
 # Obsessive-Compulsive Personality Disorder — Verified Bibliography & Source Catalog

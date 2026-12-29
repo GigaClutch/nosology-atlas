@@ -5,7 +5,7 @@ name: "Delirium"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "dded107ed670951fca8e5bf717e144684055fee1a8574d48b73dccd537bbbd1b"
+generated_from_sha256: "f0a69fa97dfac1461e9ec5ea446630836fc9b948c7f4df23ecd86d507a992752"
 ---
 
 # Delirium — Verified Bibliography & Source Catalog

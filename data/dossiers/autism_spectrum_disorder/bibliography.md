@@ -5,7 +5,7 @@ name: "Autism Spectrum Disorder"
 paper_count: 304
 extracted_count: 44
 full_text_count: 44
-generated_from_sha256: "184d47be9fea3d9b8213b0d87e49383418c37f65920ef2c75e586f5013f833e1"
+generated_from_sha256: "7e4d6bd9960102bef81cca96116322f12421ec7b76fc8b916da5433d99e0dbd9"
 ---
 
 # Autism Spectrum Disorder — Verified Bibliography & Source Catalog

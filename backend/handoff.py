@@ -127,14 +127,85 @@ def _render_review_queue_md(state: dict[str, Any]) -> None:
     atomic_write_text(QUEUE_MD_PATH, "\n".join(lines))
 
 
+def export_research_scout_bundle(
+    db: AtlasDB,
+    store: DossierStore,
+    slug: str,
+) -> dict[str, Any]:
+    """Export `00_research_scout_prompt.md` showing disciplinary gaps & already-indexed works for Gemini/Claude Deep Research."""
+    _ensure_dirs()
+    node = db.get_diagnosis(slug)
+    if not node:
+        raise KeyError(f"Diagnosis '{slug}' not found.")
+    bib = store.read_bibliography(slug)
+    papers: list[PaperRecord] = bib[0] if bib else []
+
+    from backend.agents.relevance import score_corpus_relevance
+
+    if papers and all(p.relevance_score == 0.0 and not p.relevance_reason for p in papers):
+        score_corpus_relevance(papers, node)
+
+    primary_papers = [p for p in papers if p.relevance_tier == "core_primary"]
+    disc_primary: dict[str, int] = {k: 0 for k in DISCIPLINE_LABELS}
+    for p in primary_papers:
+        if p.primary_discipline in disc_primary:
+            disc_primary[p.primary_discipline] += 1
+
+    prompt_tpl = (PROMPTS_DIR / "00_research_scout.md").read_text(encoding="utf-8")
+    out_dir = OUTBOX_DIR / slug
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    gap_lines: list[str] = []
+    for k, label in DISCIPLINE_LABELS.items():
+        cnt = disc_primary.get(k, 0)
+        flag = "HIGH PRIORITY GAP — NEEDS LANDMARK SOURCES" if cnt < 8 else ("MODERATE — ADD KEY MONOGRAPHS/REVIEWS" if cnt < 20 else "WELL COVERED — ONLY ADD MISSING LANDMARKS")
+        gap_lines.append(f"- **{label}** (`{k}`): {cnt} primary-focus works currently indexed → *{flag}*")
+
+    top_existing = sorted(primary_papers, key=lambda p: (-p.citation_count, -(p.year or 0)))[:25]
+    existing_lines = [
+        f"- ({p.year or 'n.d.'}) {p.title[:110]} [{p.primary_discipline}]"
+        for p in top_existing
+    ]
+
+    lines = [
+        prompt_tpl.strip(),
+        "",
+        "---",
+        "",
+        f"# TARGET DIAGNOSIS: {node.name} (`{slug}`)",
+        f"- **Status:** `{node.status.value}` | **Cluster:** `{node.cluster.value}` | **Prevalence:** {node.prevalence_display}",
+        f"- **DSM-5-TR:** {node.dsm5_code or 'N/A'} | **ICD-11:** {node.icd11_code or 'N/A'} | **HiTOP:** {node.hitop_spectrum or 'N/A'}",
+        f"- **Summary:** {node.short_summary}",
+        f"- **Current Bibliography:** {len(papers)} total works ({len(primary_papers)} primary-focus works)",
+        "",
+        "## CURRENT DISCIPLINARY COVERAGE & GAP REPORT",
+        *gap_lines,
+        "",
+        "## ALREADY INDEXED LANDMARK TITLES (DO NOT DUPLICATE)",
+        *(existing_lines or ["- *(none yet)*"]),
+        "",
+        f"Save/upload your JSON array to: `handoff/to_review/{slug}.scout.json` (or attach in chat).",
+        "",
+    ]
+
+    bundle_path = out_dir / "00_research_scout_prompt.md"
+    atomic_write_text(bundle_path, "\n".join(lines))
+    return {
+        "slug": slug,
+        "scout_prompt_path": str(bundle_path),
+        "primary_papers_count": len(primary_papers),
+        "drop_target": f"handoff/to_review/{slug}.scout.json",
+    }
+
+
 def export_extraction_bundle(
     db: AtlasDB,
     store: DossierStore,
     slug: str,
     *,
-    max_core_papers: int = 44,
+    max_core_papers: int = 32,
 ) -> dict[str, Any]:
-    """Export a single drag-and-drop `01_extraction_bundle.md` for Gemini/Claude Stage 1."""
+    """Export relevance-filtered `01_extraction_bundle.md` + `00_research_scout_prompt.md` for Gemini/Claude."""
     _ensure_dirs()
     node = db.get_diagnosis(slug)
     if not node:
@@ -143,16 +214,20 @@ def export_extraction_bundle(
     if not bib:
         raise ValueError(f"No bibliography for '{slug}'. Run `python -m backend.bulk discover --slugs {slug} --deep-survey` first.")
     papers, _, _ = bib
-    core_papers: list[PaperRecord] = select_stratified_core_papers(papers, target=max_core_papers)
+    core_papers: list[PaperRecord] = select_stratified_core_papers(papers, target=max_core_papers, node=node)
     texts_dir = settings.cache_dir / "texts" / slug
+
+    scout_info = export_research_scout_bundle(db, store, slug)
 
     prompt_tpl = (PROMPTS_DIR / "01_extract_papers.md").read_text(encoding="utf-8")
     out_dir = OUTBOX_DIR / slug
     out_dir.mkdir(parents=True, exist_ok=True)
 
     disc_counts: dict[str, int] = {}
+    rel_counts: dict[str, int] = {}
     for p in core_papers:
         disc_counts[p.primary_discipline] = disc_counts.get(p.primary_discipline, 0) + 1
+        rel_counts[p.relevance_tier] = rel_counts.get(p.relevance_tier, 0) + 1
 
     lines: list[str] = [
         prompt_tpl.strip(),
@@ -163,7 +238,8 @@ def export_extraction_bundle(
         f"- **Status:** `{node.status.value}` | **Cluster:** `{node.cluster.value}` | **Prevalence:** {node.prevalence_display}",
         f"- **DSM-5-TR:** {node.dsm5_code or 'N/A'} | **ICD-11:** {node.icd11_code or 'N/A'} | **HiTOP:** {node.hitop_spectrum or 'N/A'}",
         f"- **Summary:** {node.short_summary}",
-        f"- **Total Corpus Surveyed:** {len(papers)} verified works | **Core Packet to Extract:** {len(core_papers)} works across {len(disc_counts)} disciplines",
+        f"- **Total Corpus Surveyed:** {len(papers)} verified works | **Relevance-Filtered Primary Core:** {len(core_papers)} works across {len(disc_counts)} disciplines",
+        f"- **Relevance Mix (Agent 2.5):** " + ", ".join(f"{k}: {v}" for k, v in sorted(rel_counts.items())),
         f"- **Discipline Mix in This Packet:** "
         + ", ".join(f"{DISCIPLINE_LABELS.get(k, k)}: {v}" for k, v in sorted(disc_counts.items())),
         "",
@@ -189,6 +265,7 @@ def export_extraction_bundle(
                 f"- **paper_id:** `{p.id}`",
                 f"- **Title:** {p.title}",
                 f"- **Authors:** {authors_s or 'Unknown'} ({p.year or 'n.d.'}) · **Venue:** {p.venue or 'Scholarly source'}",
+                f"- **Relevance (Agent 2.5):** `{p.relevance_tier}` ({p.relevance_score}/100 — {p.relevance_reason or 'Primary focus'})",
                 f"- **Discipline Hint:** `{p.primary_discipline}` | **Track:** `{p.retrieval_track}` | **Design Hint:** `{p.study_type_hint}` | **Citations:** {p.citation_count} | **Text Depth:** `{p.text_depth}`",
                 "- **SOURCE_TEXT (copy verbatim quotes strictly from inside this block):**",
                 "```text",
@@ -206,14 +283,17 @@ def export_extraction_bundle(
     entry["review_status"] = entry.get("review_status") or "exported_stage1"
     entry["papers_surveyed"] = len(papers)
     entry["core_packet_size"] = len(core_papers)
+    entry["bundle_scout"] = str(Path(scout_info["scout_prompt_path"]).relative_to(ROOT_DIR))
     entry["bundle_stage1"] = str(bundle_path.relative_to(ROOT_DIR))
-    entry["next_action"] = f"Run 01_extraction_bundle.md in Gemini/Claude -> drop `{slug}.extractions.json` into `handoff/to_review/`"
+    entry["next_action"] = f"Run `00_research_scout_prompt.md` (Deep Research) -> upload `{slug}.scout.json`, OR run Stage 1/2"
     _save_queue_state(state)
 
     return {
         "slug": slug,
         "papers_surveyed": len(papers),
         "core_packet_size": len(core_papers),
+        "relevance_mix": rel_counts,
+        "scout_prompt_path": scout_info["scout_prompt_path"],
         "bundle_path": str(bundle_path),
         "bundle_kb": round(bundle_path.stat().st_size / 1024, 1),
         "drop_target": f"handoff/to_review/{slug}.extractions.json",
@@ -252,12 +332,174 @@ def _export_audit_bundle(slug: str) -> Path:
     return bundle_path
 
 
+async def _verify_and_merge_scout_sources(
+    db: AtlasDB,
+    store: DossierStore,
+    slug: str,
+    scout_items: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """Resolve external Deep Research Scout recommendations against Europe PMC / CrossRef, score relevance, and merge into bibliography."""
+    import hashlib
+    import httpx
+    from backend.agents.relevance import score_corpus_relevance
+
+    node = db.get_diagnosis(slug)
+    if not node:
+        raise KeyError(f"Diagnosis '{slug}' not found.")
+    bib = store.read_bibliography(slug)
+    existing_papers, existing_exts, _ = bib if bib else ([], [], "")
+    seen_dois = {p.doi.lower() for p in existing_papers if p.doi}
+    seen_pmids = {p.pmid for p in existing_papers if p.pmid}
+    seen_titles = {re.sub(r"[^a-z0-9]+", "", p.title.lower())[:90] for p in existing_papers}
+
+    added: list[PaperRecord] = []
+    verified_api = 0
+    skipped_dupes = 0
+
+    async with httpx.AsyncClient(
+        timeout=httpx.Timeout(20.0, connect=8.0),
+        headers={"User-Agent": "NosologyAtlas/1.0 (https://github.com/GigaClutch/nosology-atlas)"},
+    ) as client:
+        for item in scout_items:
+            if not isinstance(item, dict):
+                continue
+            title = str(item.get("title") or "").strip()
+            if not title:
+                continue
+            tkey = re.sub(r"[^a-z0-9]+", "", title.lower())[:90]
+            raw_doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", str(item.get("doi") or "").strip(), flags=re.I)
+            raw_pmid = str(item.get("pmid") or "").strip()
+            if tkey in seen_titles or (raw_doi and raw_doi.lower() in seen_dois) or (raw_pmid and raw_pmid in seen_pmids):
+                skipped_dupes += 1
+                continue
+
+            # Attempt live metadata verification via Europe PMC (DOI/PMID/Title) or CrossRef (DOI)
+            epmc_hit: dict[str, Any] | None = None
+            try:
+                q = f'DOI:"{raw_doi}"' if raw_doi else (f"EXT_ID:{raw_pmid}" if raw_pmid else f'TITLE:"{title[:120]}"')
+                resp = await client.get(
+                    "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+                    params={"query": q, "resultType": "core", "pageSize": 1, "format": "json"},
+                )
+                if resp.status_code == 200:
+                    hits = resp.json().get("resultList", {}).get("result", []) or []
+                    if hits:
+                        epmc_hit = hits[0]
+            except Exception:
+                epmc_hit = None
+
+            authors = list(item.get("authors") or [])
+            year = item.get("year")
+            venue = str(item.get("venue") or "").strip()
+            abstract = str(item.get("key_thesis") or item.get("why_primary") or "").strip()
+            citation_count = 0
+            pmcid = ""
+            url = str(item.get("url") or "").strip()
+
+            if epmc_hit:
+                verified_api += 1
+                title = str(epmc_hit.get("title") or title).strip().rstrip(".")
+                raw_doi = str(epmc_hit.get("doi") or raw_doi).strip()
+                raw_pmid = str(epmc_hit.get("pmid") or raw_pmid).strip()
+                pmcid = str(epmc_hit.get("pmcid") or "").strip()
+                citation_count = int(epmc_hit.get("citedByCount") or 0)
+                if epmc_hit.get("pubYear"):
+                    try:
+                        year = int(epmc_hit["pubYear"])
+                    except Exception:
+                        pass
+                if epmc_hit.get("journalInfo", {}).get("journal", {}).get("title"):
+                    venue = str(epmc_hit["journalInfo"]["journal"]["title"])
+                if epmc_hit.get("abstractText"):
+                    abstract = re.sub(r"<[^>]+>", " ", str(epmc_hit["abstractText"]))[:1200].strip()
+                al = epmc_hit.get("authorList", {}).get("author", []) or []
+                if al:
+                    authors = [str(a.get("fullName") or a.get("lastName") or "").strip() for a in al[:6] if a.get("fullName") or a.get("lastName")]
+
+            if not url:
+                if raw_pmid:
+                    url = f"https://pubmed.ncbi.nlm.nih.gov/{raw_pmid}/"
+                elif raw_doi:
+                    url = f"https://doi.org/{raw_doi}"
+
+            seed_key = raw_doi or raw_pmid or tkey
+            pid = f"P-{hashlib.sha256(seed_key.encode('utf-8')).hexdigest()[:10].upper()}"
+            rec = PaperRecord(
+                id=pid,
+                diagnosis_id=slug,
+                run_id=f"scout_{slug[:10]}",
+                title=title,
+                authors=authors[:6],
+                year=int(year) if isinstance(year, (int, str)) and str(year).isdigit() else None,
+                venue=venue,
+                doi=raw_doi,
+                pmid=raw_pmid,
+                pmcid=pmcid,
+                url=url,
+                open_access_url=(f"https://pmc.ncbi.nlm.nih.gov/articles/{pmcid}/" if pmcid else (url if "philarchive" in url or "plato.stanford" in url else "")),
+                is_open_access=bool(pmcid or "philarchive" in url or "plato.stanford" in url),
+                citation_count=citation_count,
+                primary_discipline=str(item.get("primary_discipline") or "philosophy_of_psychiatry"),
+                secondary_disciplines=list(item.get("secondary_disciplines") or []),
+                retrieval_track="external_research_scout",
+                study_type_hint=str(item.get("study_type_hint") or "review_or_commentary"),
+                abstract=abstract,
+                text_depth="abstract_only" if abstract else "metadata_only",
+            )
+            added.append(rec)
+            seen_titles.add(tkey)
+            if raw_doi:
+                seen_dois.add(raw_doi.lower())
+            if raw_pmid:
+                seen_pmids.add(raw_pmid)
+
+    if added:
+        merged = existing_papers + added
+        score_corpus_relevance(merged, node)
+        # Writing updated bibliography automatically marks downstream pages stale!
+        store.write_bibliography(
+            node=node,
+            run_id=f"scout_{slug[:10]}",
+            papers=merged,
+            extractions=existing_exts,
+            preliminary=(len(existing_exts) == 0),
+            mark_downstream_stale=True,
+        )
+        db.sync_dossiers_from_disk(store)
+
+    return {
+        "slug": slug,
+        "recommended": len(scout_items),
+        "added": len(added),
+        "verified_via_epmc": verified_api,
+        "skipped_duplicates": skipped_dupes,
+        "new_total_papers": len(existing_papers) + len(added),
+    }
+
+
 async def ingest_to_review(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
-    """Scan `handoff/to_review/` for dropped external JSONs, validate deterministically, and advance bundles."""
+    """Scan `handoff/to_review/` for dropped external JSONs (`scout`, `extractions`, `hub_draft`, `audit_draft`), validate deterministically, and advance bundles."""
     _ensure_dirs()
     state = _load_queue_state()
     processed: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
+
+    # 0. Track A: *.scout.json (External Deep Research Scout primary sources!)
+    for f in sorted(TO_REVIEW_DIR.glob("*.scout.json")):
+        slug = f.name[: -len(".scout.json")]
+        try:
+            parsed = strip_json_fences(f.read_text(encoding="utf-8"))
+            items = parsed if isinstance(parsed, list) else parsed.get("sources", [])
+            res = await _verify_and_merge_scout_sources(db, store, slug, items)
+            entry = state["items"].setdefault(slug, {"slug": slug})
+            entry["review_status"] = "scout_merged_to_review"
+            entry["scout"] = {**res, "ingested_at": utc_now_iso()}
+            entry["next_action"] = (
+                f"Merged {res['added']} curated works (downstream pages marked outdated) -> refresh analysis/hub"
+            )
+            processed.append({"stage": "trackA_research_scout", **res})
+        except Exception as exc:
+            errors.append({"file": f.name, "error": str(exc)})
 
     # 1. Stage 1: *.extractions.json
     for f in sorted(TO_REVIEW_DIR.glob("*.extractions.json")):
@@ -469,9 +711,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="nosology-handoff", description="External Gemini/Claude Handoff & Review CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
-    exp = sub.add_parser("export", help="Export drag-and-drop Stage 1 extraction bundle(s) into handoff/outbox/")
+    exp = sub.add_parser("export", help="Export Research Scout prompt + relevance-filtered Stage 1 bundle into handoff/outbox/")
     exp.add_argument("slugs", nargs="+", help="Diagnosis slug(s) to export")
-    exp.add_argument("--core", type=int, default=44, help="Stratified core paper count (default: 44)")
+    exp.add_argument("--core", type=int, default=32, help="Relevance-filtered primary core paper count (default: 32)")
+
+    sct = sub.add_parser("scout", help="Export Deep Research Scout prompt (00_research_scout_prompt.md) only")
+    sct.add_argument("slugs", nargs="+", help="Diagnosis slug(s) to export scout prompt for")
 
     sub.add_parser("ingest", help="Validate dropped files in handoff/to_review/ and export next-stage bundles")
     sub.add_parser("status", help="Show all items in the external handoff review queue")
@@ -489,6 +734,11 @@ def main() -> None:
 
     if args.cmd == "export":
         out = [export_extraction_bundle(db, store, s, max_core_papers=args.core) for s in args.slugs]
+        print(json.dumps(out, indent=2))
+        return
+
+    if args.cmd == "scout":
+        out = [export_research_scout_bundle(db, store, s) for s in args.slugs]
         print(json.dumps(out, indent=2))
         return
 

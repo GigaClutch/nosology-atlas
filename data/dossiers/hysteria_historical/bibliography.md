@@ -5,7 +5,7 @@ name: "Hysteria (Historical Construct)"
 paper_count: 314
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "06e18e595f0fc78bda746ebfe28b95bc1a486d0d6626f2acdb7ae4d0a6ffcd9a"
+generated_from_sha256: "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5"
 ---
 
 # Hysteria (Historical Construct) — Verified Bibliography & Source Catalog

@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "alzheimers_neurocognitive_disorder",
   "run_id": "wave0_alzheimers_n",
-  "updated_at": "2026-12-29T14:43:06.864202+00:00",
-  "manifest_sha256": "99ad9dfe6c2a059d0b37b059602c2a78333fbbcf307245807d898c3f27dc022d",
+  "updated_at": "2026-12-29T16:01:55.654139+00:00",
+  "manifest_sha256": "97aa5b88167ecba7a41957bee1557c91e2f651ad94b74e53d07e42b8f60a6d8d",
   "research_level": "core_hub",
   "paper_count": 308,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "c50a1dec39326a994261f2b6291d702826b2763818e34aeaf7410a93e3723245",
       "word_count": 2413,
       "generated_at": "2026-12-29T09:19:47.353331+00:00",
       "audit_score": 92.1,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 308 works); 21 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "3332010bce415fbbd957142bbf12d685441cdf043119c5cd1626978221227a97",
+      "sha256": "d83969088898ac5e1d298d567a2def4d40753bf25422a4f7320ea628b8a4e5b5",
       "word_count": 18022,
-      "generated_at": "2026-12-29T14:43:06.859653+00:00",
+      "generated_at": "2026-12-29T16:01:55.651166+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "d83969088898ac5e1d298d567a2def4d40753bf25422a4f7320ea628b8a4e5b5",
+      "source_bib_paper_count": 308,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 263,
       "generated_at": "2026-12-29T14:15:05.337980+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "d83969088898ac5e1d298d567a2def4d40753bf25422a4f7320ea628b8a4e5b5",
+      "source_bib_paper_count": 308,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "60db7c80a9c0627cc5043bfc584103b57965a3145777b36c8c86cde2ba6276f5",
       "word_count": 0,
       "generated_at": "2026-12-29T09:19:47.356615+00:00",
       "audit_score": 92.1,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 308 works); 21 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

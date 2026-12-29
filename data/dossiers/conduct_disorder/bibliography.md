@@ -5,7 +5,7 @@ name: "Conduct Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "dcdb4e5bd05888164ab78c8fce3eced7f4e67191cb771c0cac14811cfc1c6ccc"
+generated_from_sha256: "f022ba9acbf259a992d93b116f52a41606d34d66e1be7011be782dc2ab05164b"
 ---
 
 # Conduct Disorder — Verified Bibliography & Source Catalog

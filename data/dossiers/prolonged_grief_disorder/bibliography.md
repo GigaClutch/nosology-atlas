@@ -5,7 +5,7 @@ name: "Prolonged Grief Disorder"
 paper_count: 268
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "28a077b165aa71822acb98f5e421873a8ab40045e27d59861dfd749e8aa354a8"
+generated_from_sha256: "fd3567986db29c547cdc6dc9cb2dd961ef9db31c19e9cf47a964c27450b7b7ec"
 ---
 
 # Prolonged Grief Disorder — Verified Bibliography & Source Catalog

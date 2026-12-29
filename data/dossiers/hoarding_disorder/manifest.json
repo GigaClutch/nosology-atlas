@@ -2,23 +2,23 @@
   "schema_version": 2,
   "diagnosis_id": "hoarding_disorder",
   "run_id": "survey_hoarding_dis",
-  "updated_at": "2026-12-29T14:25:27.840692+00:00",
-  "manifest_sha256": "c23f1dc423daa5d1e5c95702885eeda83efb616c1d2da727f9792b2d2589670d",
+  "updated_at": "2026-12-29T16:01:49.591031+00:00",
+  "manifest_sha256": "db3acaee352dfd300443ade5a13872858cd764aa932b165f306f1c00a76b4c0f",
   "research_level": "preliminary",
   "paper_count": 265,
-  "extracted_count": 0,
+  "extracted_count": 44,
   "full_text_count": 20,
-  "validity_index": 55.0,
-  "controversy_index": 50.0,
+  "validity_index": 80.6,
+  "controversy_index": 87.6,
   "bps_overall": {
-    "bio": 0.34,
-    "psycho": 0.33,
-    "social": 0.33
+    "bio": 0.27,
+    "psycho": 0.527,
+    "social": 0.203
   },
-  "interdisciplinary_cohesion": 83.3,
+  "interdisciplinary_cohesion": 74.1,
   "weird_pct": 92.9,
-  "research_depth_score": 74.2,
-  "research_depth_tier": "Substantial",
+  "research_depth_score": 91.3,
+  "research_depth_tier": "Comprehensive",
   "audit_score": null,
   "audit_grade": null,
   "documents": {
@@ -30,27 +30,39 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "preliminary",
+      "status": "ready",
       "file": "bibliography.md",
-      "sha256": "0b61a139dcc7fcafbf5299daf98f8fa03347d444c06a397b8e30231c1b711850",
-      "word_count": 11601,
-      "generated_at": "2026-12-29T14:25:27.833589+00:00",
+      "sha256": "51500924c815f089479444246835bf03172d12908b7f8aa4698bf2879bc01524",
+      "word_count": 15873,
+      "generated_at": "2026-12-29T16:01:49.588462+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "51500924c815f089479444246835bf03172d12908b7f8aa4698bf2879bc01524",
+      "source_bib_paper_count": 265,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
-      "status": "preliminary",
+      "status": "ready",
       "file": "analysis.md",
-      "sha256": "73d00e146186d5efbc24ee35bcb5346172beb9e5bec2e081dad2839c9a60944c",
-      "word_count": 195,
-      "generated_at": "2026-12-29T14:25:27.780399+00:00",
+      "sha256": "d8389c867d7dd58483fab3c14c771bb943ed907af9ae6af0f89f1c532352307a",
+      "word_count": 266,
+      "generated_at": "2026-12-29T15:54:42.773284+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "51500924c815f089479444246835bf03172d12908b7f8aa4698bf2879bc01524",
+      "source_bib_paper_count": 265,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

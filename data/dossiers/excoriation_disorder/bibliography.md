@@ -5,7 +5,7 @@ name: "Excoriation (Skin-Picking) Disorder"
 paper_count: 178
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "8be91e65c2ab64db0e8519e1b28559ae6ac688d754c78ddd1767282da9fa40e4"
+generated_from_sha256: "a1152e4921409256ee5f7644d360d556697b59c9017932b5b10d2fdd461c534e"
 ---
 
 # Excoriation (Skin-Picking) Disorder — Verified Bibliography & Source Catalog

@@ -5,7 +5,7 @@ name: "Orthorexia Nervosa"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "365a5a1c7bb97dca2c5a60fc6dc87c0dd2392582a0bfc38815e61af64dc7947d"
+generated_from_sha256: "6c85250c7de6fbab5e183f75498e7e480867d75b198c6eebf4b67b837b669de0"
 ---
 
 # Orthorexia Nervosa — Verified Bibliography & Source Catalog

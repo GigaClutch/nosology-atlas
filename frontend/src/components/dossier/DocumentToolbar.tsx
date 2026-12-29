@@ -1,8 +1,10 @@
 import { useState } from 'react';
 import {
+  AlertTriangle,
   BarChart3,
   BookMarked,
   Check,
+  CheckCircle2,
   Code2,
   Copy,
   Download,
@@ -12,10 +14,13 @@ import {
   Layers,
   Microscope,
   Printer,
+  RefreshCw,
   ShieldCheck,
 } from 'lucide-react';
 import type { DocStatus, DocType, DossierManifest, PaperRecord } from '../../types';
 import { buildBibTeX, downloadTextFile } from '../../utils/format';
+
+export type RefreshTarget = 'all_stale' | 'analysis' | 'main' | 'novice' | 'intermediate' | 'expert' | 'audit';
 
 interface DocumentToolbarProps {
   diagnosisId: string;
@@ -27,6 +32,8 @@ interface DocumentToolbarProps {
   onToggleRawMd: () => void;
   citeMode?: 'superscript' | 'id';
   onToggleCiteMode?: () => void;
+  refreshing?: boolean;
+  onRefreshPage?: (target: RefreshTarget) => void;
   onNavigatePage: (page: DocType) => void;
 }
 
@@ -54,6 +61,15 @@ export function statusDotClass(status: DocStatus | undefined): string {
   return 'doc-dot empty';
 }
 
+function statusTooltip(status: DocStatus | undefined, staleReason?: string): string {
+  if (status === 'ready') return 'Up to date with current bibliography';
+  if (status === 'stale') return `Outdated — ${staleReason || 'bibliography updated since generation'}`;
+  if (status === 'preliminary') return 'Preliminary corpus data indexed';
+  if (status === 'generating') return 'Currently generating…';
+  if (status === 'failed') return 'Last generation failed';
+  return 'Not generated yet';
+}
+
 export function DocumentToolbar({
   diagnosisId,
   activePage,
@@ -64,6 +80,8 @@ export function DocumentToolbar({
   onToggleRawMd,
   citeMode = 'superscript',
   onToggleCiteMode,
+  refreshing = false,
+  onRefreshPage,
   onNavigatePage,
 }: DocumentToolbarProps) {
   const [copied, setCopied] = useState(false);
@@ -86,6 +104,15 @@ export function DocumentToolbar({
 
   const canShowMarkdown = Boolean(rawMd && rawMd.trim().length > 0);
   const isProsePage = activePage === 'main' || activePage === 'novice' || activePage === 'intermediate' || activePage === 'expert';
+
+  const activeEntry = manifest.documents?.[activePage];
+  const bibEntry = manifest.documents?.bibliography;
+  const stalePages = (['analysis', 'main', 'novice', 'intermediate', 'expert', 'audit'] as DocType[]).filter(
+    (dt) => manifest.documents?.[dt]?.status === 'stale'
+  );
+  const isPageStale = activeEntry?.status === 'stale';
+  const isPageReady = activeEntry?.status === 'ready' || activeEntry?.status === 'preliminary';
+  const canRefreshCurrent = activePage !== 'bibliography' && (isPageStale || isPageReady);
 
   return (
     <div className="doc-toolbar-wrap no-print">
@@ -110,7 +137,7 @@ export function DocumentToolbar({
                   }
                 }}
               >
-                <span className={statusDotClass(st)} title={`Status: ${st || 'not_generated'}`} />
+                <span className={statusDotClass(st)} title={statusTooltip(st, entry?.stale_reason)} />
                 <Icon size={14} />
                 <span>{tab.label}</span>
                 {tab.key === 'bibliography' && manifest.paper_count > 0 && (
@@ -121,6 +148,96 @@ export function DocumentToolbar({
           );
         })}
       </nav>
+
+      {/* Per-Page Bibliography Freshness Signal + Refresh Controls */}
+      {manifest.paper_count > 0 && (
+        <div
+          id="page-freshness-bar"
+          className={`freshness-bar ${
+            isPageStale || (activePage === 'bibliography' && stalePages.length > 0) ? 'stale' : 'fresh'
+          }`}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+            {activePage === 'bibliography' ? (
+              stalePages.length > 0 ? (
+                <>
+                  <span className="freshness-badge stale">
+                    <AlertTriangle size={12} /> {stalePages.length} Page{stalePages.length > 1 ? 's' : ''} Outdated
+                  </span>
+                  <span className="freshness-text">
+                    Bibliography now has <strong>{manifest.paper_count}</strong> works —{' '}
+                    {stalePages.join(', ')} need refreshing to reflect the updated sources.
+                  </span>
+                </>
+              ) : (
+                <>
+                  <span className="freshness-badge fresh">
+                    <CheckCircle2 size={12} /> Canonical Source Up to Date
+                  </span>
+                  <span className="freshness-text">
+                    All generated pages are synced with this {manifest.paper_count}-work bibliography.
+                  </span>
+                </>
+              )
+            ) : isPageStale ? (
+              <>
+                <span className="freshness-badge stale">
+                  <AlertTriangle size={12} /> Outdated
+                </span>
+                <span className="freshness-text">
+                  {activeEntry?.stale_reason ||
+                    `Bibliography updated since this page was generated (built on ${activeEntry?.source_bib_paper_count ?? '?'} works; bibliography now has ${manifest.paper_count}).`}
+                </span>
+              </>
+            ) : isPageReady ? (
+              <>
+                <span className="freshness-badge fresh">
+                  <CheckCircle2 size={12} /> Up to date
+                </span>
+                <span className="freshness-text">
+                  Synced with current bibliography ({manifest.paper_count} works
+                  {bibEntry?.generated_at ? ` · updated ${bibEntry.generated_at.slice(0, 10)}` : ''}).
+                </span>
+              </>
+            ) : (
+              <span className="freshness-text">
+                Not generated yet · Bibliography ready with {manifest.paper_count} works.
+              </span>
+            )}
+          </div>
+
+          {onRefreshPage && (
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+              {canRefreshCurrent && (
+                <button
+                  type="button"
+                  id="btn-refresh-page"
+                  className={`btn btn-sm ${isPageStale ? 'btn-primary' : ''}`}
+                  disabled={refreshing}
+                  onClick={() => onRefreshPage(activePage as RefreshTarget)}
+                  title={`Refresh ${activePage} page from the current bibliography`}
+                >
+                  <RefreshCw size={12} className={refreshing ? 'spin-icon' : ''} />
+                  {isPageStale ? 'Refresh Page' : 'Refresh'}
+                </button>
+              )}
+              {stalePages.length > 0 && (activePage === 'bibliography' || stalePages.length > 1) && (
+                <button
+                  type="button"
+                  id="btn-refresh-all-stale"
+                  className="btn btn-sm btn-primary"
+                  disabled={refreshing}
+                  onClick={() => onRefreshPage('all_stale')}
+                  title={`Refresh all ${stalePages.length} outdated pages from the current bibliography`}
+                >
+                  <RefreshCw size={12} className={refreshing ? 'spin-icon' : ''} />
+                  Refresh All Outdated ({stalePages.length})
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+      )}
 
       <div className="doc-utility-bar">
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>

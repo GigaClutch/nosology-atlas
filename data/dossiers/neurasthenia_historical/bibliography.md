@@ -5,7 +5,7 @@ name: "Neurasthenia (Historical / Culture-Linked)"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "adfa1d08ff90c891fb50b047cef06f34a8a3fc01e122bb27970ed458eefc0629"
+generated_from_sha256: "512f7748387de5786c2904e14a56d509c6df36ce1f3c736a2b782f51f71df6c2"
 ---
 
 # Neurasthenia (Historical / Culture-Linked) — Verified Bibliography & Source Catalog

@@ -5,7 +5,7 @@ name: "Maladaptive Daydreaming"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "9928920d7f354fb93b34e78d06b1e01f03b0835edb8472220254f949fbb2fa82"
+generated_from_sha256: "3a2796678c89e6cce9c9a0c6bb8ef4f5bc42b1d3369216bf937fe7350bd400cf"
 ---
 
 # Maladaptive Daydreaming — Verified Bibliography & Source Catalog

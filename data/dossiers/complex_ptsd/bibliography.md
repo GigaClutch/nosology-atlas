@@ -5,7 +5,7 @@ name: "Complex Post-Traumatic Stress Disorder"
 paper_count: 159
 extracted_count: 43
 full_text_count: 30
-generated_from_sha256: "c382275c835c35f7b8a12430eb4e87c017211b9fc4cba2365f34f51dc1718929"
+generated_from_sha256: "e49fb96a7fb00f4207708e2ce445ba6b9767913fb9666f01a5fbf3ab2381683b"
 ---
 
 # Complex Post-Traumatic Stress Disorder — Verified Bibliography & Source Catalog

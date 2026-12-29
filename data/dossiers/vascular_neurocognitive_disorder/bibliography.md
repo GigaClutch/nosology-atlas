@@ -5,7 +5,7 @@ name: "Vascular Neurocognitive Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "300829ae308382cd9fc75e51999f3ce2a72f6d2e73df3f131f141367d57edf48"
+generated_from_sha256: "98e6003b896393e3b88dff76de7c894cd5768843a6412726d315abf9a41ebc45"
 ---
 
 # Vascular Neurocognitive Disorder — Verified Bibliography & Source Catalog

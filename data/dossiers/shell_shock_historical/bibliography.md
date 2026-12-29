@@ -5,7 +5,7 @@ name: "Shell Shock / War Neurosis (Historical)"
 paper_count: 42
 extracted_count: 0
 full_text_count: 12
-generated_from_sha256: "4b9f26f3310a1277545228656d10fd9a6694368acec3b0e4f56232c215e4959f"
+generated_from_sha256: "12f96c259649a618bb9656938f8d2ff7f157b94cd1c3655a11ba8d581db14903"
 ---
 
 # Shell Shock / War Neurosis (Historical) — Verified Bibliography & Source Catalog

@@ -5,7 +5,7 @@ name: "Somatic Symptom Disorder"
 paper_count: 292
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "40f3fb135f35e82163d14936aa093839bd8542fe8fd451fbaff2604722546726"
+generated_from_sha256: "11ae8b1e2579342f2eaf6768a76686f271f10d8af852a3a4b27c21eac899980f"
 ---
 
 # Somatic Symptom Disorder — Verified Bibliography & Source Catalog

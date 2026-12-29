@@ -5,7 +5,7 @@ name: "Homosexuality (DSM-I / DSM-II Declassification)"
 paper_count: 96
 extracted_count: 42
 full_text_count: 15
-generated_from_sha256: "f791d1a58eb8ef46e06ca902edca055f88c7c4c7f0c46a3d01b347d220e77ff0"
+generated_from_sha256: "dd7b45e71810c47d72e8a071f28a67af78df63042f2a713e5227180c366291e7"
 ---
 
 # Homosexuality (DSM-I / DSM-II Declassification) — Verified Bibliography & Source Catalog

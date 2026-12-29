@@ -1125,6 +1125,124 @@ async def cmd_repair_citations(db: AtlasDB, store: DossierStore) -> dict[str, An
     }
 
 
+def cmd_audit_relevance(db: AtlasDB, store: DossierStore, *, sync_freshness: bool = True) -> dict[str, Any]:
+    """Run Agent 2.5 primary relevance triage across all dossiers ($0) and synchronize truthful freshness provenance."""
+    from backend.agents.relevance import score_corpus_relevance
+
+    nodes = {d.id: d for d in db.list_diagnoses()}
+    totals: dict[str, int] = {
+        "core_primary": 0,
+        "comorbidity_interface": 0,
+        "manifestation_subtopic": 0,
+        "background_conceptual": 0,
+        "peripheral_off_topic": 0,
+    }
+    dossiers_scored = 0
+    stale_hubs_flagged = 0
+
+    for slug, node in nodes.items():
+        ddir = store.diag_dir(slug)
+        bib_jf = ddir / "bibliography.json"
+        if not bib_jf.exists():
+            continue
+        raw = json.loads(bib_jf.read_text(encoding="utf-8"))
+        papers = [PaperRecord.model_validate(p) for p in raw.get("papers", [])]
+        exts = [PaperExtraction.model_validate(e) for e in raw.get("extractions", [])]
+        run_id = str(raw.get("run_id") or f"rel_{slug[:12]}")
+        prelim = bool(raw.get("preliminary", False))
+
+        counts = score_corpus_relevance(papers, node)
+        for k, v in counts.items():
+            totals[k] = totals.get(k, 0) + v
+
+        # Snapshot pre-write main/tier metadata so we preserve truthful staleness accurately
+        prev_manifest = store.read_manifest(slug)
+        prev_docs = prev_manifest.documents if prev_manifest else {}
+
+        # Write scored bibliography without blindly overwriting historical provenance
+        manifest = store.write_bibliography(
+            node=node,
+            run_id=run_id,
+            papers=papers,
+            extractions=exts,
+            preliminary=prelim,
+            mark_downstream_stale=False,
+        )
+        bib_sha = manifest.documents["bibliography"].sha256
+
+        if sync_freshness:
+            # Analysis reflects current bibliography corpus_stats when total_papers matches
+            an_res = store.read_analysis(slug)
+            an_entry = manifest.documents.get("analysis")
+            if an_res and an_entry:
+                an_total = int(an_res[0].corpus_stats.get("total_papers") or 0)
+                if an_total == len(papers):
+                    an_entry.source_bib_sha256 = bib_sha
+                    an_entry.source_bib_paper_count = len(papers)
+                    an_entry.stale_reason = ""
+                elif an_entry.status == "ready":
+                    an_entry.status = "stale"
+                    an_entry.source_bib_paper_count = an_total
+                    an_entry.stale_reason = f"Bibliography updated ({an_total} → {len(papers)} works)"
+
+            # Check main hub, tiers, and audit: if bibliography expanded past the synthesis corpus (e.g. 44 -> 300),
+            # or contains off-topic citations flagged by Agent 2.5, mark stale truthfully!
+            main_entry = manifest.documents.get("main")
+            if main_entry and main_entry.status in ("ready", "stale"):
+                prev_main = prev_docs.get("main")
+                orig_count = (
+                    (prev_main.source_bib_paper_count if prev_main else None)
+                    or (len(exts) if len(exts) > 0 and len(papers) > len(exts) + 25 else len(papers))
+                )
+                bib_expanded = len(papers) > orig_count + 25
+                # Check if any deeply extracted paper was flagged peripheral_off_topic
+                ext_ids = {e.paper_id for e in exts}
+                off_topic_in_core = sum(
+                    1 for p in papers if p.id in ext_ids and p.relevance_tier == "peripheral_off_topic"
+                )
+                if bib_expanded or off_topic_in_core > 0:
+                    reasons: list[str] = []
+                    if bib_expanded:
+                        reasons.append(f"Bibliography expanded ({orig_count} → {len(papers)} works)")
+                    if off_topic_in_core > 0:
+                        reasons.append(f"{off_topic_in_core} off-topic core source(s) flagged by relevance triage")
+                    reason_str = "; ".join(reasons)
+                    main_entry.status = "stale"
+                    main_entry.source_bib_paper_count = orig_count
+                    main_entry.stale_reason = reason_str
+                    stale_hubs_flagged += 1
+                    for dt in ("novice", "intermediate", "expert", "audit"):
+                        de = manifest.documents.get(dt)
+                        if de and de.status in ("ready", "stale"):
+                            de.status = "stale"
+                            de.source_bib_paper_count = orig_count
+                            de.stale_reason = reason_str
+                else:
+                    main_entry.source_bib_sha256 = bib_sha
+                    main_entry.source_bib_paper_count = len(papers)
+                    main_entry.stale_reason = ""
+                    for dt in ("novice", "intermediate", "expert", "audit"):
+                        de = manifest.documents.get(dt)
+                        if de and de.status == "ready":
+                            de.source_bib_sha256 = bib_sha
+                            de.source_bib_paper_count = len(papers)
+                            de.stale_reason = ""
+            store._save_manifest(manifest)
+
+        dossiers_scored += 1
+
+    synced = db.sync_dossiers_from_disk(store)
+    total_papers = sum(totals.values())
+    return {
+        "dossiers_scored": dossiers_scored,
+        "total_papers": total_papers,
+        "relevance_tiers": totals,
+        "core_primary_pct": round(100.0 * totals["core_primary"] / total_papers, 1) if total_papers else 0.0,
+        "stale_hubs_flagged": stale_hubs_flagged,
+        "synced_to_db": synced,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="nosology-bulk", description="Zero-API-credit bulk dossier CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -1133,6 +1251,10 @@ def main() -> None:
     sub.add_parser(
         "repair-citations",
         help="Backfill zero citation counts via Europe PMC and normalize broken http/DOI links across all dossiers",
+    )
+    sub.add_parser(
+        "audit-relevance",
+        help="Run Agent 2.5 primary relevance triage across all 100 dossiers ($0) and sync truthful page freshness provenance",
     )
 
     disc = sub.add_parser("discover", help="Run $0 discovery + preliminary analysis + extraction chunks")
@@ -1167,6 +1289,10 @@ def main() -> None:
 
     if args.cmd == "repair-citations":
         print(json.dumps(asyncio.run(cmd_repair_citations(db, store)), indent=2))
+        return
+
+    if args.cmd == "audit-relevance":
+        print(json.dumps(cmd_audit_relevance(db, store), indent=2))
         return
 
     if args.cmd == "discover":

@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, ExternalLink, Sparkles, X } from 'lucide-react';
-import { fetchDiagnosisPage, isStaticMode } from '../api';
+import { ArrowLeft, Check, Copy, ExternalLink, RefreshCw, Sparkles, X } from 'lucide-react';
+import { fetchDiagnosisPage, isStaticMode, refreshDiagnosisPages } from '../api';
 import { ScopedAuditPanel } from '../components/AuditPanel';
 import { AnalysisCharts } from '../components/Charts/AnalysisCharts';
-import { DocumentToolbar } from '../components/dossier/DocumentToolbar';
+import { DocumentToolbar, type RefreshTarget } from '../components/dossier/DocumentToolbar';
 import { MainHubPage } from '../components/dossier/MainHubPage';
 import { TierExplanationPage } from '../components/dossier/TierExplanationPage';
 import { LiveRunMonitor } from '../components/LiveRunMonitor';
@@ -38,6 +38,7 @@ interface DossierViewProps {
   onOpenDiagnosis: (id: string) => void;
   onRequestResearch: (node: DiagnosisNode, hasExistingRun: boolean) => void;
   onGenerateTier: (diagnosisId: string, tier: ReaderLevel) => Promise<void>;
+  onRunStarted?: (run: ResearchRun) => void;
   onRunFinished: () => void;
   onOpenBackendModal: () => void;
 }
@@ -54,6 +55,7 @@ export function DossierView({
   onOpenDiagnosis,
   onRequestResearch,
   onGenerateTier,
+  onRunStarted,
   onRunFinished,
   onOpenBackendModal,
 }: DossierViewProps) {
@@ -62,6 +64,10 @@ export function DossierView({
   const [error, setError] = useState('');
   const [showRawMd, setShowRawMd] = useState(false);
   const [inspectedCite, setInspectedCite] = useState<CitationIndexEntry | null>(null);
+  const [refreshing, setRefreshing] = useState(false);
+  const [refreshModalTarget, setRefreshModalTarget] = useState<RefreshTarget | null>(null);
+  const [refreshPromptCopied, setRefreshPromptCopied] = useState(false);
+  const [refreshNotice, setRefreshNotice] = useState('');
   const [citeMode, setCiteMode] = useState<'superscript' | 'id'>(() => {
     try {
       const saved = window.localStorage.getItem('nosology_cite_mode');
@@ -101,6 +107,7 @@ export function DossierView({
   useEffect(() => {
     setShowRawMd(false);
     setInspectedCite(null);
+    setRefreshNotice('');
     reloadPage();
   }, [reloadPage]);
 
@@ -125,6 +132,33 @@ export function DossierView({
       await onGenerateTier(diagnosisId, tier);
     },
     [diagnosisId, onGenerateTier]
+  );
+
+  const handleRefreshPage = useCallback(
+    async (target: RefreshTarget) => {
+      setRefreshNotice('');
+      if (isStaticMode()) {
+        setRefreshPromptCopied(false);
+        setRefreshModalTarget(target);
+        return;
+      }
+      setRefreshing(true);
+      try {
+        const res = await refreshDiagnosisPages(diagnosisId, target);
+        if (res.run) {
+          onRunStarted?.(res.run);
+        } else {
+          await reloadPage();
+          onRunFinished();
+          setRefreshNotice(`Refreshed ${(res.refreshed || [target]).join(', ')} from the current bibliography.`);
+        }
+      } catch (err) {
+        setRefreshNotice(err instanceof Error ? err.message : 'Refresh failed.');
+      } finally {
+        setRefreshing(false);
+      }
+    },
+    [diagnosisId, onRunStarted, onRunFinished, reloadPage]
   );
 
   const citationDisplayValue = useMemo(() => {
@@ -296,7 +330,7 @@ export function DossierView({
         </div>
       </header>
 
-      {/* 7-Tab Document Navigation + Utility Bar */}
+      {/* 7-Tab Document Navigation + Freshness Signal + Utility Bar */}
       <DocumentToolbar
         diagnosisId={diagnosis.id}
         activePage={page}
@@ -307,8 +341,16 @@ export function DossierView({
         onToggleRawMd={() => setShowRawMd((v) => !v)}
         citeMode={citeMode}
         onToggleCiteMode={handleToggleCiteMode}
+        refreshing={refreshing}
+        onRefreshPage={handleRefreshPage}
         onNavigatePage={(next) => onNavigatePage(next)}
       />
+
+      {refreshNotice && (
+        <div className="alert-banner" style={{ marginBottom: 16 }}>
+          {refreshNotice}
+        </div>
+      )}
 
       {/* Live SSE Pipeline Monitor (Core Hub or On-Demand Tier job) */}
       {showMonitor && activeRun && (
@@ -513,6 +555,127 @@ export function DossierView({
                 Open in Full Bibliography →
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Zero-CLI Refresh Options Modal (shown on read-only GitHub Pages edition) */}
+      {refreshModalTarget && (
+        <div
+          className="modal-backdrop no-print"
+          role="dialog"
+          aria-modal="true"
+          onClick={() => setRefreshModalTarget(null)}
+        >
+          <div className="modal-card" onClick={(e) => e.stopPropagation()}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10 }}>
+              <div className="meta-row">
+                <span className="tag tag-contested">
+                  <RefreshCw size={11} /> Page Refresh
+                </span>
+                <span className="tag tag-mono">{diagnosis.id}</span>
+              </div>
+              <button
+                type="button"
+                className="btn btn-icon"
+                onClick={() => setRefreshModalTarget(null)}
+                aria-label="Close"
+              >
+                <X size={16} />
+              </button>
+            </div>
+
+            <h3 className="modal-title" style={{ marginTop: 10, fontSize: 20 }}>
+              Refresh {refreshModalTarget === 'all_stale' ? 'All Outdated Pages' : `${refreshModalTarget} Page`} for{' '}
+              {diagnosis.short_name}
+            </h3>
+            <p style={{ fontSize: 13, color: 'var(--ink-secondary)', lineHeight: 1.55, margin: '0 0 12px' }}>
+              You are browsing the read-only GitHub Pages edition (no local terminal needed). Choose the easiest way to
+              regenerate{' '}
+              <strong>
+                {refreshModalTarget === 'all_stale' ? 'all outdated pages' : `the ${refreshModalTarget} page`}
+              </strong>{' '}
+              from the latest <strong>{manifest.paper_count}-work</strong> bibliography:
+            </p>
+
+            {(() => {
+              const staleList = (['analysis', 'main', 'novice', 'intermediate', 'expert', 'audit'] as DocType[]).filter(
+                (dt) => manifest.documents?.[dt]?.status === 'stale'
+              );
+              const chatMsg =
+                refreshModalTarget === 'all_stale'
+                  ? `Refresh all outdated pages (${staleList.join(', ') || 'main, analysis, audit'}) for ${diagnosis.name} (${diagnosis.id}) using the updated relevance-triaged bibliography and push to GitHub Pages.`
+                  : `Refresh the ${refreshModalTarget} page for ${diagnosis.name} (${diagnosis.id}) using the updated relevance-triaged bibliography and push to GitHub Pages.`;
+
+              return (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                  <div className="alert-banner" style={{ margin: 0 }}>
+                    <strong>Option 1 (Fastest — Zero Local Setup): Ask Antigravity in Chat</strong>
+                    <p style={{ margin: '6px 0 10px', fontSize: 12.5, color: 'var(--ink-secondary)' }}>
+                      Copy this exact request and paste it into your Antigravity chat:
+                    </p>
+                    <div
+                      style={{
+                        fontFamily: 'var(--mono)',
+                        fontSize: 11.5,
+                        background: 'var(--surface)',
+                        border: '1px solid var(--border)',
+                        borderRadius: 'var(--radius-sm)',
+                        padding: '8px 10px',
+                        marginBottom: 8,
+                        color: 'var(--ink)',
+                      }}
+                    >
+                      {chatMsg}
+                    </div>
+                    <button
+                      type="button"
+                      id="btn-copy-refresh-prompt"
+                      className="btn btn-sm btn-primary"
+                      onClick={() => {
+                        navigator.clipboard?.writeText(chatMsg).catch(() => {});
+                        setRefreshPromptCopied(true);
+                      }}
+                    >
+                      {refreshPromptCopied ? <Check size={12} /> : <Copy size={12} />}
+                      {refreshPromptCopied ? 'Copied to Clipboard!' : 'Copy Refresh Request'}
+                    </button>
+                  </div>
+
+                  <div className="alert-banner" style={{ margin: 0 }}>
+                    <strong>Option 2: Run External Gemini / Claude Handoff via GitHub</strong>
+                    <p style={{ margin: '6px 0 8px', fontSize: 12.5, color: 'var(--ink-secondary)' }}>
+                      Open the diagnosis handoff folder on GitHub to run Deep Research Scout, Hub Synthesis, or Audit
+                      with your Gemini/Claude subscription and upload the JSON to <code>handoff/to_review/</code>.
+                    </p>
+                    <a
+                      href={`https://github.com/GigaClutch/nosology-atlas/tree/main/handoff`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="btn btn-sm"
+                    >
+                      Open Handoff Folder on GitHub <ExternalLink size={12} />
+                    </a>
+                  </div>
+
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 4 }}>
+                    <button
+                      type="button"
+                      className="btn btn-sm"
+                      onClick={() => {
+                        setRefreshModalTarget(null);
+                        onOpenBackendModal();
+                      }}
+                    >
+                      Or Connect Live Backend…
+                    </button>
+                    <button type="button" className="btn btn-sm" onClick={() => setRefreshModalTarget(null)}>
+                      Close
+                    </button>
+                  </div>
+                </div>
+              );
+            })()}
           </div>
         </div>
       )}

@@ -5,7 +5,7 @@ name: "Gaming Disorder (Internet Gaming Disorder)"
 paper_count: 258
 extracted_count: 44
 full_text_count: 32
-generated_from_sha256: "78d388f6acd8a7f08a0d9a6f1c2cfadaaf947da6036ed3dd2be021485dfa468e"
+generated_from_sha256: "29d46e3e518a8b4c95de5f34ac5db8d629375fb4da5736125540cb90973956b8"
 ---
 
 # Gaming Disorder (Internet Gaming Disorder) — Verified Bibliography & Source Catalog

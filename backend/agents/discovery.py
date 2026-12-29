@@ -246,64 +246,107 @@ def select_stratified_core_papers(
     *,
     target: int = 44,
     priority_ids: set[str] | None = None,
+    node: DiagnosisNode | None = None,
 ) -> list[PaperRecord]:
-    """Select the highest-signal 40–48 papers stratified across all 7 disciplines for deep verbatim extraction.
+    """Select the highest-signal 40–48 primary papers stratified across all 7 disciplines for deep extraction.
 
-    Guarantees representation from Philosophy, Sociology/Anthropology, Lived Experience/Critical,
-    Epidemiology, Clinical Psychology, Neuroscience/Genetics, and Psychiatry alongside SEP entries,
-    open-access full texts, and top-cited landmark / recent meta-analyses.
+    Enforces Agent 2.5 primary relevance triage:
+    - Excludes `peripheral_off_topic` works (generic methods, unrelated SEP entries, veterinary serology).
+    - Caps `comorbidity_interface` (max 4), `manifestation_subtopic` (max 2), and `background_conceptual` (max 1)
+      so primary foundational literature on the target diagnosis always anchors the core corpus.
     """
-    if len(papers) <= target:
-        return list(papers)
+    from backend.agents.relevance import score_corpus_relevance
+
+    if node is not None and any(p.relevance_score == 0.0 and not p.relevance_reason for p in papers):
+        score_corpus_relevance(papers, node)
 
     priority_ids = priority_ids or set()
+    # Filter out off-topic noise unless explicitly pinned by an existing audited citation
+    eligible = [
+        p
+        for p in papers
+        if (p.id in priority_ids) or (p.relevance_tier != "peripheral_off_topic")
+    ]
+    if not eligible:
+        eligible = list(papers)
+    if len(eligible) <= target:
+        return list(eligible)
+
+    tier_bonus_map = {
+        "core_primary": 140.0,
+        "comorbidity_interface": 42.0,
+        "background_conceptual": 38.0,
+        "manifestation_subtopic": 28.0,
+        "peripheral_off_topic": -100.0,
+    }
+    tier_caps: dict[str, int] = {
+        "comorbidity_interface": 4,
+        "manifestation_subtopic": 2,
+        "background_conceptual": 1,
+        "peripheral_off_topic": 0,
+    }
 
     def core_score(p: PaperRecord) -> float:
         score = 0.0
         if p.id in priority_ids:
-            score += 200.0
-        if "plato.stanford.edu" in (p.url or ""):
-            score += 120.0
+            score += 220.0
+        score += tier_bonus_map.get(p.relevance_tier, 0.0)
+        score += (p.relevance_score or 75.0) * 0.9
         if p.text_depth == "full_text":
-            score += 36.0
+            score += 24.0
         elif len(p.abstract) >= 200:
-            score += 22.0
+            score += 18.0
         elif len(p.abstract) >= 80:
-            score += 10.0
-        score += min(35.0, (max(0, p.citation_count) ** 0.42) * 1.8)
-        if (p.year or 0) >= 2020:
-            score += 11.0
-        elif (p.year or 0) >= 2014:
-            score += 6.0
-        if p.study_type_hint in ("meta_analysis", "systematic_review", "philosophical_conceptual", "qualitative"):
             score += 8.0
-        if p.referenced_work_ids:
+        score += min(32.0, (max(0, p.citation_count) ** 0.42) * 1.7)
+        if (p.year or 0) >= 2020:
+            score += 10.0
+        elif (p.year or 0) >= 2014:
             score += 5.0
+        if p.study_type_hint in ("meta_analysis", "systematic_review", "philosophical_conceptual", "qualitative"):
+            score += 10.0
+        if p.referenced_work_ids:
+            score += 4.0
         return score
 
     selected: list[PaperRecord] = []
     selected_ids: set[str] = set()
+    tier_counts: dict[str, int] = {}
 
-    def add(p: PaperRecord) -> None:
-        if p.id not in selected_ids:
-            selected_ids.add(p.id)
-            selected.append(p)
+    def can_add(p: PaperRecord, relax_caps: bool = False) -> bool:
+        if p.id in selected_ids:
+            return False
+        if p.id in priority_ids:
+            return True
+        if p.relevance_tier == "peripheral_off_topic":
+            return False
+        if not relax_caps and p.relevance_tier in tier_caps:
+            if tier_counts.get(p.relevance_tier, 0) >= tier_caps[p.relevance_tier]:
+                return False
+        return True
 
-    # 1. Keep any priority / SEP philosophy entries first
-    for p in sorted(papers, key=core_score, reverse=True):
+    def add(p: PaperRecord, relax_caps: bool = False) -> bool:
+        if not can_add(p, relax_caps=relax_caps):
+            return False
+        selected_ids.add(p.id)
+        selected.append(p)
+        tier_counts[p.relevance_tier] = tier_counts.get(p.relevance_tier, 0) + 1
+        return True
+
+    # 1. Keep any priority_ids from already-audited hubs first
+    for p in sorted(eligible, key=core_score, reverse=True):
         if len(selected) >= target:
             break
-        if p.id in priority_ids or "plato.stanford.edu" in (p.url or ""):
+        if p.id in priority_ids:
             add(p)
 
-    # 2. Stratified quota: up to 6 top papers per represented discipline (7 x 6 = 42 max)
+    # 2. Stratified quota: up to 6 top papers per represented discipline, prioritizing core_primary
     by_disc: dict[str, list[PaperRecord]] = {}
-    for p in papers:
+    for p in eligible:
         by_disc.setdefault(p.primary_discipline, []).append(p)
     for d_list in by_disc.values():
         d_list.sort(key=core_score, reverse=True)
 
-    # Favor underrepresented humanities/social/critical disciplines slightly in early round-robin
     disc_priority = [
         "philosophy_of_psychiatry",
         "sociology_anthropology",
@@ -313,27 +356,23 @@ def select_stratified_core_papers(
         "neuroscience_genetics",
         "psychiatry",
     ]
-    for round_idx in range(6):
+    for _round_idx in range(6):
         for disc in disc_priority:
             if len(selected) >= target:
                 break
             d_list = by_disc.get(disc) or []
-            picked = 0
             for cand in d_list:
-                if cand.id in selected_ids:
-                    continue
-                add(cand)
-                picked += 1
-                break
-            if picked == 0 and round_idx == 0:
-                continue
+                if add(cand):
+                    break
 
-    # 3. Fill remaining slots up to target by overall score
-    if len(selected) < target:
-        for p in sorted(papers, key=core_score, reverse=True):
+    # 3. Fill remaining slots with highest-scoring core_primary papers first, then relaxed caps if corpus is small
+    for relax in (False, True):
+        if len(selected) >= target:
+            break
+        for p in sorted(eligible, key=core_score, reverse=True):
             if len(selected) >= target:
                 break
-            add(p)
+            add(p, relax_caps=relax)
 
     return selected[:target]
 
@@ -867,6 +906,11 @@ async def discover_literature(
         *(enrich_fulltext(p, idx < ft_candidates_cap) for idx, p in enumerate(oa_priority))
     )
 
+    # Agent 2.5: Primary Relevance Triage across all cataloged works
+    from backend.agents.relevance import score_corpus_relevance
+
+    rel_counts = score_corpus_relevance(catalog, node, texts_dir=texts_dir)
+
     year_hist = await hist_task
     if not year_hist and hasattr(pm, "fetch_pubmed_decade_counts"):
         year_hist = await pm.fetch_pubmed_decade_counts(term)
@@ -877,9 +921,11 @@ async def discover_literature(
             {
                 "total_papers": len(catalog),
                 "full_text_count": sum(1 for p in catalog if p.text_depth == "full_text"),
+                "core_primary_count": rel_counts.get("core_primary", 0),
                 "message": (
-                    f"Discovery complete: {len(catalog)} verified papers "
-                    f"({sum(1 for p in catalog if p.text_depth == 'full_text')} full-text OA)."
+                    f"Discovery & relevance triage complete: {len(catalog)} verified papers "
+                    f"({rel_counts.get('core_primary', 0)} primary focus, "
+                    f"{sum(1 for p in catalog if p.text_depth == 'full_text')} full-text OA)."
                 ),
             },
         )

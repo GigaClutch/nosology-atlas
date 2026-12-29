@@ -5,7 +5,7 @@ name: "Melancholia (Historical Construct)"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "b0e76bc811b52847f056f3ca11e5ff047832b2ef1ff22da34257030722e6811a"
+generated_from_sha256: "6684c079857faa4a9432afb8040f8a9f3151c65ea4da38ce3d93e86e52985391"
 ---
 
 # Melancholia (Historical Construct) — Verified Bibliography & Source Catalog

@@ -5,7 +5,7 @@ name: "Oppositional Defiant Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "76ca7edef10a901ecd718e0f5bb1041093df63e405098bda4fb3e65c3c4a595e"
+generated_from_sha256: "7a73af0b6dc4c5d9a115a5efc733ef5966bf6072c2e4083e6ca37a279f4d0a17"
 ---
 
 # Oppositional Defiant Disorder — Verified Bibliography & Source Catalog

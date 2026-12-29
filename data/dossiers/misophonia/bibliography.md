@@ -5,7 +5,7 @@ name: "Misophonia"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "8da8a127f89bffd80bfbaed1c6086f56b7e62edcd71d115766419b7c8735f5f0"
+generated_from_sha256: "84db207c443acc23a92ef990cd2c499d1fcfcce874f7665cecd8003ac19cc0fe"
 ---
 
 # Misophonia — Verified Bibliography & Source Catalog

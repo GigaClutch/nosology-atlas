@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "frontotemporal_neurocognitive_disorder",
   "run_id": "wave0_frontotempor",
-  "updated_at": "2026-12-29T14:43:07.366146+00:00",
-  "manifest_sha256": "650b7cb6eb01ac2dd7afb660780d2cb8c22b915306d668990f9f3b55050d5caf",
+  "updated_at": "2026-12-29T16:01:57.145622+00:00",
+  "manifest_sha256": "75c2942a39478beff526cf18c31fe9ca118ac78d4fad962c4c3bce5001a2a2f5",
   "research_level": "preliminary",
   "paper_count": 42,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "97db0cc6b3ec1a7915bbdf9cdbf21624b70303de343f70d13acd1d47e50de7f2",
+      "sha256": "36ddeba022dd9eb9d6f73c61a09467f4a60bf09f104b28f05c371e89c30b8c00",
       "word_count": 1799,
-      "generated_at": "2026-12-29T14:43:07.360527+00:00",
+      "generated_at": "2026-12-29T16:01:57.144270+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "36ddeba022dd9eb9d6f73c61a09467f4a60bf09f104b28f05c371e89c30b8c00",
+      "source_bib_paper_count": 42,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 194,
       "generated_at": "2026-12-29T08:51:05.948669+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "36ddeba022dd9eb9d6f73c61a09467f4a60bf09f104b28f05c371e89c30b8c00",
+      "source_bib_paper_count": 42,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

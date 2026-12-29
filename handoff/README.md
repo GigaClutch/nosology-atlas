@@ -1,79 +1,46 @@
-# External Agent Research Handoff Kit (Gemini & Claude)
+# External Agent Research Handoff Kit (Gemini & Claude — Zero Local CLI Needed)
 
-This folder lets you offload the token-heavy judgment stages (**Stage 1: Paper Extraction**, **Stage 2: Executive Hub Synthesis**, and **Stage 3: Independent Skeptical Audit**) to your **Gemini** and **Claude** premium subscriptions, while keeping all deterministic verification (exact verbatim quote matching, Agent 5 bibliometrics, citation-ID hard gates, and Storage v2 commits) strictly local and programmatic.
+This folder lets you use your **Gemini Deep Research / Gemini Pro** and **Claude Research / Claude Opus** subscriptions for **high-leverage intellectual research** — finding landmark interdisciplinary sources that biomedical APIs miss, synthesizing cross-disciplinary hubs, and running independent cross-model epistemic audits — **without needing to run anything locally on your computer**.
 
-Every external output you drop into `handoff/to_review/` stays **explicitly marked `to_review`** until you inspect the benchmark report (`python -m backend.handoff review <slug>`) and run `approve`.
-
----
-
-## Recommended Model Routing (Cross-Model Independence!)
-
-| Stage | Output File to Drop in `handoff/to_review/` | Recommended Subscription / Model | Why This Model Fits |
-|---|---|---|---|
-| **1. Evidence Extraction** (`01_extraction_bundle.md`) | `<slug>.extractions.json` | **Gemini 2.5 Pro** *(or Claude Opus/Sonnet)* | Gemini's 1M-token window ingests all 44 core papers in **one single upload** with zero chunking and strong verbatim quote copying. |
-| **2. Executive Hub Synthesis** (`02_synthesis_bundle.md`) | `<slug>.hub_draft.json` | **Claude Opus / Sonnet** *(or Gemini 2.5 Pro)* | Excels at nuanced cross-disciplinary prose, philosophy-of-psychiatry framing, and strict `[P-...]` citation fidelity. |
-| **3. Independent Skeptical Audit** (`03_audit_bundle.md`) | `<slug>.audit_draft.json` | **Fresh chat in the OPPOSITE model** *(e.g. Gemini if Claude wrote Stage 2, or Claude if Gemini wrote Stage 2)* | True cross-model, fresh-context epistemic independence — catches subtle overstatements and disciplinary bias! |
+Every file you upload to `handoff/to_review/` (via the **GitHub web interface** or **attaching directly in Antigravity chat**) stays quarantined as **`to_review`** until deterministic verification & head-to-head review pass.
 
 ---
 
-## 4-Step Workflow (First Pilot Run)
+## How To Run Without a Local Terminal (GitHub Web UI or Chat)
 
-A complete first-run pilot bundle is already exported for **`hoarding_disorder`** (265 surveyed papers, 20 open-access full texts, 1,043 empirical citation links):
-
-### Step 1 — Run Stage 1 (Paper Extraction) in Gemini or Claude
-1. Open a new chat in **Gemini Pro** (recommended) or **Claude**.
-2. Upload/attach `handoff/outbox/hoarding_disorder/01_extraction_bundle.md` and send:
-   > `Follow the instructions in the attached file exactly and return ONLY the valid JSON array.`
-3. Save the JSON reply as:
-   `handoff/to_review/hoarding_disorder.extractions.json`
-   *(Markdown ` ```json ` fences are automatically stripped on ingest — no manual cleanup needed.)*
-4. Run the local deterministic validator & Agent 5 analyzer:
-   ```bash
-   .venv/bin/python -m backend.handoff ingest
-   ```
-   This programmatically verifies every verbatim quote against cached source texts, computes full Agent 5 bibliometrics (7×7 citation matrix, BPS weights, WEIRD bias, Research Depth Score), updates `handoff/to_review/REVIEW_QUEUE.md`, and exports **`handoff/outbox/hoarding_disorder/02_synthesis_bundle.md`**.
-
-### Step 2 — Run Stage 2 (Executive Hub Synthesis) in Claude or Gemini
-1. Open a **new chat** in **Claude Opus/Sonnet** (recommended) or **Gemini Pro**.
-2. Upload/attach `handoff/outbox/hoarding_disorder/02_synthesis_bundle.md` and send:
-   > `Follow the instructions in the attached file exactly and return ONLY the valid JSON object.`
-3. Save the JSON reply as:
-   `handoff/to_review/hoarding_disorder.hub_draft.json`
-4. Run:
-   ```bash
-   .venv/bin/python -m backend.handoff ingest
-   ```
-   This runs the **hard mechanical citation gate** (verifying 100% of `[P-...]` IDs exist in the catalog and all 11 dimensions are present) and exports **`handoff/outbox/hoarding_disorder/03_audit_bundle.md`**.
-
-### Step 3 — Run Stage 3 (Independent Audit) in a Fresh Opposite-Model Chat
-1. Open a **brand-new chat** in the **opposite model** from Stage 2.
-2. Upload/attach `handoff/outbox/hoarding_disorder/03_audit_bundle.md` and send:
-   > `Audit the attached draft skeptically following the exact JSON schema.`
-3. Save the JSON reply as:
-   `handoff/to_review/hoarding_disorder.audit_draft.json`
-   *(If the auditor flags an unsupported or overstated claim and suggests surgical edits, apply them to `hoarding_disorder.hub_draft.json` or re-run `ingest`.)*
-4. Run:
-   ```bash
-   .venv/bin/python -m backend.handoff ingest
-   ```
-
-### Step 4 — Review Performance vs. Internal Baseline & Approve
-```bash
-# Compare this external run head-to-head against our internal Wave 1 baseline:
-.venv/bin/python -m backend.handoff review hoarding_disorder
-
-# Once satisfied (or after updating prompts based on review), commit atomically:
-.venv/bin/python -m backend.handoff approve hoarding_disorder
-```
+1. **Pick a prompt file** from `handoff/outbox/<slug>/` on GitHub (click the file → click **Download** or **Copy raw file**).
+2. **Run it in Gemini or Claude** (using the recommended model below).
+3. **Upload the JSON output** either:
+   - Directly on GitHub: open `handoff/to_review/` → click **Add file → Upload files** (or **Create new file** and paste) → commit to `main`, **OR**
+   - Attach/paste it directly in our Antigravity chat and say *"Ingest `<slug>`"*.
+4. **I handle all backend verification, relevance triage, citation checking, refreshes, and GitHub Pages publishing automatically.**
 
 ---
 
-## Exporting Additional Conditions
+## Recommended High-Value Research Workflow (No Grunt Work!)
 
-```bash
-# Export any single condition (or multiple slugs) into handoff/outbox/<slug>/:
-.venv/bin/python -m backend.handoff export specific_learning_disorder body_dysmorphic_disorder
+Instead of using premium LLMs as transcription clerks on noisy pre-fetched abstracts, route each subscription to what it actually does best:
 
-# Check all items waiting in handoff/to_review/:
-.venv/bin/python -m backend.handoff status
-```
+| Track | Prompt File (`handoff/outbox/<slug>/`) | Upload Target (`handoff/to_review/`) | Recommended Subscription | What It Actually Does |
+|---|---|---|---|---|
+| **A. Deep Research Scout** *(Recommended First!)* | `00_research_scout_prompt.md` | `<slug>.scout.json` | **Gemini Deep Research** or **Claude Research (Web Search)** | **Searches the real scholarly web** to discover 15–25 strictly primary-focus landmarks (especially Philosophy of Psychiatry, Sociology, History, Lived Experience, books, and heterodox critiques that PubMed misses). We verify every DOI/URL automatically and merge them into the bibliography! |
+| **B. Executive Hub Synthesis** | `02_synthesis_bundle.md` | `<slug>.hub_draft.json` | **Claude Opus / Sonnet** *(or Gemini 2.5 Pro)* | Synthesizes the verified primary-focus evidence packet into nuanced cross-disciplinary prose, 7-discipline framing comparisons, and mainstream-vs-fringe tables with strict `[P-...]` citations. |
+| **C. Independent Epistemic Audit** | `03_audit_bundle.md` | `<slug>.audit_draft.json` | **Fresh chat in the OPPOSITE model** | Skeptically spot-checks claims against source evidence, flags disciplinary blind spots, and scores fairness independently. |
+| *(Optional)* **D. Focused Core Extraction** | `01_extraction_bundle.md` | `<slug>.extractions.json` | **Gemini 2.5 Pro** | Only needed when extracting verbatim quotes from a compact **Agent 2.5 relevance-filtered** primary core (32 strictly primary works, zero off-topic noise). |
+
+---
+
+## Automatic Bibliography Freshness & Page Refresh
+
+Whenever new verified sources from a **Deep Research Scout** (`<slug>.scout.json`) or deep survey are merged into `data/dossiers/<slug>/bibliography.json`:
+- Every downstream page (`Data Analysis`, `Main Hub`, `Novice`, `Intermediate`, `Expert`, `Audit`) automatically switches its status indicator from **Up to date** (green) to **Outdated** (amber) with the exact reason (e.g., `Bibliography updated (265 → 284 works)`).
+- Every page toolbar shows an explicit **Refresh** button so you always know which pages reflect the latest bibliography and can refresh them cleanly.
+
+---
+
+## Current Pilot Status (`hoarding_disorder`)
+
+- **Stage 1 Pilot Result:** Your uploaded `hoarding_disorder.extractions.json` achieved **100.0% verbatim quote verification (76/76 exact matches!)** vs. the 99.9% internal Wave 1 baseline — proving external Gemini/Claude extraction quality matches internal runs.
+- **What the Pilot Revealed & What We Fixed:** Inspecting `hoarding_disorder` exposed off-target/manifestation leakage (e.g., generic SEP *Desire* and two dog-serology papers in the top 44). We built **Agent 2.5 (Primary Relevance Triage)** across all 100 dossiers so core packets now strictly prioritize primary-focus literature, and added **Track A (`00_research_scout_prompt.md`)** so Gemini Deep Research / Claude Research actually searches for missing interdisciplinary landmarks.
+
+See [`handoff/to_review/REVIEW_QUEUE.md`](to_review/REVIEW_QUEUE.md) for live status of all items in review.

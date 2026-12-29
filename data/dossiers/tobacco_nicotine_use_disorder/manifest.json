@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "tobacco_nicotine_use_disorder",
   "run_id": "wave0_tobacco_nico",
-  "updated_at": "2026-12-29T14:43:05.575179+00:00",
-  "manifest_sha256": "d8bc4dedcd1f1d2a3bc426821d80fbdc8ad037b6f17932f1697ad6dafc67eac9",
+  "updated_at": "2026-12-29T16:01:45.727692+00:00",
+  "manifest_sha256": "b2ff0456e84ede34a26f8a7634852f218d538f496deeb0bc8ce9fba0b21f2bbe",
   "research_level": "core_hub",
   "paper_count": 302,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "c3a97c32bbcb79343a68ca46c0ecc13202655346be444d32ba601ac923e5c5f6",
       "word_count": 2471,
       "generated_at": "2026-12-28T21:23:39.996393+00:00",
       "audit_score": 87.4,
-      "audit_grade": "B"
+      "audit_grade": "B",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 302 works); 18 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "8aeed7c303dcefb74da0aa372d5480411cf8b1512140c275043760e85d5bf7ea",
+      "sha256": "b35d85f80686bde4faecf95cfe1c0e9d188e8fcf5a14b3f9a0282cc53703849b",
       "word_count": 19147,
-      "generated_at": "2026-12-29T14:43:05.569781+00:00",
+      "generated_at": "2026-12-29T16:01:45.724921+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "b35d85f80686bde4faecf95cfe1c0e9d188e8fcf5a14b3f9a0282cc53703849b",
+      "source_bib_paper_count": 302,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 265,
       "generated_at": "2026-12-29T14:01:08.011842+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "b35d85f80686bde4faecf95cfe1c0e9d188e8fcf5a14b3f9a0282cc53703849b",
+      "source_bib_paper_count": 302,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "e2418f96c3cceeac37253b48435a70ffda5b3f0f1d827078b7172b14c14a1ddf",
       "word_count": 0,
       "generated_at": "2026-12-28T21:23:39.996957+00:00",
       "audit_score": 87.4,
-      "audit_grade": "B"
+      "audit_grade": "B",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 302 works); 18 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

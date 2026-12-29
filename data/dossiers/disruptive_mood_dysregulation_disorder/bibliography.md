@@ -5,7 +5,7 @@ name: "Disruptive Mood Dysregulation Disorder"
 paper_count: 182
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "4bbabef729141c2a6283d2707434bc3ecca59ece4241362f27c499496843ec53"
+generated_from_sha256: "8f08fa47158d85c5641ef8bf33d93fac3add552a0a335b64f6cd07a6f922f3d8"
 ---
 
 # Disruptive Mood Dysregulation Disorder — Verified Bibliography & Source Catalog

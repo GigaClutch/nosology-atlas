@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "bulimia_nervosa",
   "run_id": "wave0_bulimia_nerv",
-  "updated_at": "2026-12-29T14:43:06.927657+00:00",
-  "manifest_sha256": "7ad60694d687d5ddc1d8d297c2e0cd2b8aa049e59cb1591619f45e15715e2317",
+  "updated_at": "2026-12-29T16:01:55.871130+00:00",
+  "manifest_sha256": "468b56aa0cc9949ad1c76dc7b289954145f7c66665bd2ad525b91e2e7ca0782d",
   "research_level": "core_hub",
   "paper_count": 306,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "63dff48d7a54acf2337c07477962e31d6923e0f5dfcd6f746a7bf049a3dce44f",
       "word_count": 2372,
       "generated_at": "2026-12-29T09:11:56.627750+00:00",
       "audit_score": 90.8,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 306 works); 34 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "8ae40c3f8a38134c83b1090752a25095dd81535a36368c1c4bacac8fd4d10083",
+      "sha256": "c0bf2e1b7313bcb5ad9baa983161e9c96b595ff43a2b2e649184c5e73eed86d5",
       "word_count": 19079,
-      "generated_at": "2026-12-29T14:43:06.923082+00:00",
+      "generated_at": "2026-12-29T16:01:55.866137+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "c0bf2e1b7313bcb5ad9baa983161e9c96b595ff43a2b2e649184c5e73eed86d5",
+      "source_bib_paper_count": 306,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 274,
       "generated_at": "2026-12-29T14:14:45.328733+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "c0bf2e1b7313bcb5ad9baa983161e9c96b595ff43a2b2e649184c5e73eed86d5",
+      "source_bib_paper_count": 306,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "99cdab313f73a2fa1859e7c11e871a010c78b02eb30868ea022f86f8ea7c4f97",
       "word_count": 0,
       "generated_at": "2026-12-29T09:11:56.628412+00:00",
       "audit_score": 90.8,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 306 works); 34 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

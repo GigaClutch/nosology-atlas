@@ -5,7 +5,7 @@ name: "Avoidant Personality Disorder"
 paper_count: 241
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "9a39236101414106a8b0d2ab1aa556bf10cc02e8a8ab120165609ca598dcee92"
+generated_from_sha256: "dcce5740c2c936c4c34abaf65578b5efefd45243d03cde43144c73684f08a4a5"
 ---
 
 # Avoidant Personality Disorder — Verified Bibliography & Source Catalog

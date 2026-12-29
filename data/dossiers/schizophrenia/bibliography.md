@@ -5,7 +5,7 @@ name: "Schizophrenia"
 paper_count: 305
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "9e3430aab74fef6008cf5529d5e0828eb3a788274729740571d3e81935376f4f"
+generated_from_sha256: "b0f280ebfccdc87aa0f55ce1f30b6cd12a3cafd2a23c0f3730dae7103aee9500"
 ---
 
 # Schizophrenia — Verified Bibliography & Source Catalog

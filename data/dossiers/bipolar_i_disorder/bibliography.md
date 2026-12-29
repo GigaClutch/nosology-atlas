@@ -5,7 +5,7 @@ name: "Bipolar I Disorder"
 paper_count: 309
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "6a037172c1443e9bd30c175e9f6623bfed0fa23bd34c32be770450e5af62ae56"
+generated_from_sha256: "864539ac306cb91e314d170d4b500380d85362da9d03ece9b6be50417f5a1517"
 ---
 
 # Bipolar I Disorder — Verified Bibliography & Source Catalog

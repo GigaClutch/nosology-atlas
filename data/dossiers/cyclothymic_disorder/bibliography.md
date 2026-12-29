@@ -5,7 +5,7 @@ name: "Cyclothymic Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "1eb7066cf246bfa40e806e97dd294205f65171f497fa8351c3ba3fd6a229e023"
+generated_from_sha256: "a835dbc50e2e099e553b964007ebde95e566053c1abb5c1592f40c00b6dc8848"
 ---
 
 # Cyclothymic Disorder — Verified Bibliography & Source Catalog

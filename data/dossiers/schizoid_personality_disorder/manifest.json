@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "schizoid_personality_disorder",
   "run_id": "survey_schizoid_per",
-  "updated_at": "2026-12-29T14:43:06.726228+00:00",
-  "manifest_sha256": "ddf55513a69f64f43c6da37508745333b4d3a320f537392aa48958326a0b6027",
+  "updated_at": "2026-12-29T16:01:54.645890+00:00",
+  "manifest_sha256": "ea6996ca7d46171b8eaab870374544a3fdf7fc4525ae0e7e7f2a5e4922038734",
   "research_level": "preliminary",
   "paper_count": 103,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "152d0d25c170c7512f586aabb08fb76234bab73a416b489c0e6be3888e14c5a6",
+      "sha256": "d6bfc62d291b290b8f3249f51217721f1cd18b2f9760053ca24093580c3ed693",
       "word_count": 4237,
-      "generated_at": "2026-12-29T14:43:06.721761+00:00",
+      "generated_at": "2026-12-29T16:01:54.644363+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "d6bfc62d291b290b8f3249f51217721f1cd18b2f9760053ca24093580c3ed693",
+      "source_bib_paper_count": 103,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 198,
       "generated_at": "2026-12-29T14:36:44.260280+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "d6bfc62d291b290b8f3249f51217721f1cd18b2f9760053ca24093580c3ed693",
+      "source_bib_paper_count": 103,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

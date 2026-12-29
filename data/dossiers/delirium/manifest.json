@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "delirium",
   "run_id": "wave0_delirium",
-  "updated_at": "2026-12-29T14:43:07.019137+00:00",
-  "manifest_sha256": "63077c10561533861b86913cd7dd12d98ae2522639e84dc0f5d54938308c428f",
+  "updated_at": "2026-12-29T16:01:56.222683+00:00",
+  "manifest_sha256": "d67b3928dfb3b1323fdb3ac258142319453ba64f7a8c456f7d939bdc85d34508",
   "research_level": "preliminary",
   "paper_count": 44,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "dded107ed670951fca8e5bf717e144684055fee1a8574d48b73dccd537bbbd1b",
+      "sha256": "f0a69fa97dfac1461e9ec5ea446630836fc9b948c7f4df23ecd86d507a992752",
       "word_count": 2031,
-      "generated_at": "2026-12-29T14:43:07.013146+00:00",
+      "generated_at": "2026-12-29T16:01:56.221205+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "f0a69fa97dfac1461e9ec5ea446630836fc9b948c7f4df23ecd86d507a992752",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 207,
       "generated_at": "2026-12-28T21:27:28.420330+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "f0a69fa97dfac1461e9ec5ea446630836fc9b948c7f4df23ecd86d507a992752",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

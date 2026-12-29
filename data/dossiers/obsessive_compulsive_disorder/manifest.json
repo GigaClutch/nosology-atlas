@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "obsessive_compulsive_disorder",
   "run_id": "wave0_obsessive_co",
-  "updated_at": "2026-12-29T14:43:06.509655+00:00",
-  "manifest_sha256": "82e55c986069129c30fb17a39cd9a7f07c96fbe630b5dd0aa0d4e7a48bfd8e59",
+  "updated_at": "2026-12-29T16:01:52.678238+00:00",
+  "manifest_sha256": "10ad1a82ffa02898f94fda01c847ba950ac70c36cb095a6ea0396037ad0bf55b",
   "research_level": "core_hub",
   "paper_count": 370,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "090a5e12b5ce4913ccc7d92d2088b08c69ec5c2be9b0282b0f8bc233bd064e89",
       "word_count": 2471,
       "generated_at": "2026-12-29T08:56:53.541673+00:00",
       "audit_score": 92.9,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 370 works); 21 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "a48af0f7257c7eae8ff4222aa130b18604b2f6190f955032e1da41921aac9718",
+      "sha256": "6c2210454aa043c0bb92c591bfe1337cc3ec91a18e5947f2932e47a669451376",
       "word_count": 20983,
-      "generated_at": "2026-12-29T14:43:06.504792+00:00",
+      "generated_at": "2026-12-29T16:01:52.674819+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "6c2210454aa043c0bb92c591bfe1337cc3ec91a18e5947f2932e47a669451376",
+      "source_bib_paper_count": 370,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 289,
       "generated_at": "2026-12-29T14:13:48.640052+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "6c2210454aa043c0bb92c591bfe1337cc3ec91a18e5947f2932e47a669451376",
+      "source_bib_paper_count": 370,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "33e958bdfab4471a5ef24257ee9e4e03721bf1b0738448044b93b7c04c99d86f",
       "word_count": 0,
       "generated_at": "2026-12-29T08:56:53.542279+00:00",
       "audit_score": 92.9,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 370 works); 21 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

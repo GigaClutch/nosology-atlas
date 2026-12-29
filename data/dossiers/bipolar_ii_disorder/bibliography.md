@@ -5,7 +5,7 @@ name: "Bipolar II Disorder"
 paper_count: 301
 extracted_count: 43
 full_text_count: 28
-generated_from_sha256: "79162616919fc11e30ffef4e15351f4ed43dcc8ff8c3d4cdc17ec5739f5826f9"
+generated_from_sha256: "33e311867ff60054f5419a58a3df85db27b8ed1d1c519cd629f414d0e73f209e"
 ---
 
 # Bipolar II Disorder — Verified Bibliography & Source Catalog

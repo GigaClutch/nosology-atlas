@@ -5,7 +5,7 @@ name: "Pyromania"
 paper_count: 42
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "c351c46ba1a1896584b732acf87665bc5b7a8870c11376f012389c538bf99a45"
+generated_from_sha256: "0070c158dec2e04adc48c75c8509e516a0eb488d0cfd5fb9029e1c1556d747c1"
 ---
 
 # Pyromania — Verified Bibliography & Source Catalog

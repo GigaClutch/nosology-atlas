@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "hysteria_historical",
   "run_id": "wave0_hysteria_his",
-  "updated_at": "2026-12-29T14:43:07.748701+00:00",
-  "manifest_sha256": "2ca178aabb24512fa8ee18f728ec900d23017f54002077cbf0363e65c95dc3b6",
+  "updated_at": "2026-12-29T16:01:58.472790+00:00",
+  "manifest_sha256": "6b996c3f360f5d9f117703e689ded95193a53bc44592cc9c1773261aaa6d4328",
   "research_level": "core_hub",
   "paper_count": 314,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "e2ad5b0e25eae253d0b836d03ea456b31a7986cd61bed2b3e5a35cfde25b382c",
       "word_count": 2101,
       "generated_at": "2026-12-29T09:33:11.448350+00:00",
       "audit_score": 92.7,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 314 works); 38 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "06e18e595f0fc78bda746ebfe28b95bc1a486d0d6626f2acdb7ae4d0a6ffcd9a",
+      "sha256": "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5",
       "word_count": 16186,
-      "generated_at": "2026-12-29T14:43:07.743199+00:00",
+      "generated_at": "2026-12-29T16:01:58.468632+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5",
+      "source_bib_paper_count": 314,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 256,
       "generated_at": "2026-12-29T14:19:19.912375+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "5d1abef70b0f0e89a73e8d617dd1cd15e3c3603caaea4903e135b8dc0d8855c5",
+      "source_bib_paper_count": 314,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "b64f62b6372d16670e065672ac51c12ff2c675dd58a720154295195f4f835e69",
       "word_count": 0,
       "generated_at": "2026-12-29T09:33:11.449036+00:00",
       "audit_score": 92.7,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 314 works); 38 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

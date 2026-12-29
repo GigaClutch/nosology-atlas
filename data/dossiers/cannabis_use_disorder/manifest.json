@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "cannabis_use_disorder",
   "run_id": "survey_cannabis_use",
-  "updated_at": "2026-12-29T14:23:19.459106+00:00",
-  "manifest_sha256": "8142d033ac3054ac1fdc7fe0f539f8e46056a9c844cdf35550c8b89f646ef97a",
+  "updated_at": "2026-12-29T16:01:49.031811+00:00",
+  "manifest_sha256": "458a1d8b8737d1b7c305b973b56c34084af4d60ed4018d55f89b947f1d3270c8",
   "research_level": "preliminary",
   "paper_count": 262,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "preliminary",
+      "status": "ready",
       "file": "bibliography.md",
-      "sha256": "e255c10f2537213cfb9e3fe1d0c71b06b2bf701f75496477be7fd1219df2424d",
+      "sha256": "e4d80fd097d61b1a4ae5ad0716a0499820ac914b2a9fb30d88bdc4d1efb5100f",
       "word_count": 12340,
-      "generated_at": "2026-12-29T14:23:19.451793+00:00",
+      "generated_at": "2026-12-29T16:01:49.029824+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "e4d80fd097d61b1a4ae5ad0716a0499820ac914b2a9fb30d88bdc4d1efb5100f",
+      "source_bib_paper_count": 262,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 220,
       "generated_at": "2026-12-29T14:23:19.376469+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "e4d80fd097d61b1a4ae5ad0716a0499820ac914b2a9fb30d88bdc4d1efb5100f",
+      "source_bib_paper_count": 262,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

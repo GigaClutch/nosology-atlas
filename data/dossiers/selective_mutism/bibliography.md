@@ -5,7 +5,7 @@ name: "Selective Mutism"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "895067e1ac599cf29d5b484d1e3a6a175abc5223b0a52212b410c1b96ad8a69c"
+generated_from_sha256: "e960d12d0b3c9e702321e6ade835292dd87c8e15f4cd7aa7d9541c2047b9a790"
 ---
 
 # Selective Mutism — Verified Bibliography & Source Catalog

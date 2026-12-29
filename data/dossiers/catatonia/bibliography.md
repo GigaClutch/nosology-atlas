@@ -5,7 +5,7 @@ name: "Catatonia"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "4145942ee329f9d37ea85d6fd3ef06fc8dfac9db274e1d9cffa43506a8b9afbe"
+generated_from_sha256: "d358dbf273f9788cdde43ceb0071451e7e741445ab9c17c997c463398712303d"
 ---
 
 # Catatonia — Verified Bibliography & Source Catalog

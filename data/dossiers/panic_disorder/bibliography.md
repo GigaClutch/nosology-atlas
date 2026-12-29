@@ -5,7 +5,7 @@ name: "Panic Disorder"
 paper_count: 297
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "c831766b39e077627fd08591cb94b21a05a52d007d7c0c7e10afbfe1cf031fcf"
+generated_from_sha256: "60571c9c2747ecb734b14020a376fac0e77fdc3890f7ca02380a6e6456ec1c82"
 ---
 
 # Panic Disorder — Verified Bibliography & Source Catalog

@@ -5,7 +5,7 @@ name: "Dementia Praecox (Historical Construct)"
 paper_count: 42
 extracted_count: 0
 full_text_count: 12
-generated_from_sha256: "8eab3d229912410354a1b622cc6eabeb1a3e8ef17aa80302c5a3afcabdab61fe"
+generated_from_sha256: "9bea5025c8a1fa092670458866864629b363157de893f8802837a00a19630e06"
 ---
 
 # Dementia Praecox (Historical Construct) — Verified Bibliography & Source Catalog

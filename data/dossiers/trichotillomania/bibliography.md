@@ -5,7 +5,7 @@ name: "Trichotillomania (Hair-Pulling Disorder)"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "a1d50d0a4a0c1ac0a3b6ed67583fe93190a31eb3bd8972f0308bb4bd4dcd6566"
+generated_from_sha256: "8a4afc1cb36ea21605f04e487fb751444fd6af0669b15ab945c631cb9b6e9ff3"
 ---
 
 # Trichotillomania (Hair-Pulling Disorder) — Verified Bibliography & Source Catalog

@@ -5,7 +5,7 @@ name: "Antisocial Personality Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "f581adb401710a174c4ac377df41174e345bfe0e846ba89a1a269416228c8643"
+generated_from_sha256: "324efb6e47e2862687d706385b38068f061f7766324c2100ab416e892ec4e60f"
 ---
 
 # Antisocial Personality Disorder — Verified Bibliography & Source Catalog

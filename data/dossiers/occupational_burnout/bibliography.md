@@ -5,7 +5,7 @@ name: "Occupational Burnout"
 paper_count: 249
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "bbca56e7f09a21409039008f5ba3fbdd23e94159af1c2596f785d67409a1805d"
+generated_from_sha256: "b37e716359454844c2437991f59958dbaff514ff577ec40403d9fe99d152fd65"
 ---
 
 # Occupational Burnout — Verified Bibliography & Source Catalog

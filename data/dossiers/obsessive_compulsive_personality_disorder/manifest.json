@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "obsessive_compulsive_personality_disorder",
   "run_id": "survey_obsessive_co",
-  "updated_at": "2026-12-29T14:24:45.386017+00:00",
-  "manifest_sha256": "f5c60e62c2f0a5236c7d726f3eb4b47ee2bc5cd6cfb4dc6fe91408d99809f853",
+  "updated_at": "2026-12-29T16:01:49.335734+00:00",
+  "manifest_sha256": "d950049419553d1e090fbd49e9da09eb8f80bbfe44acf0a4ec2c16990471135d",
   "research_level": "preliminary",
   "paper_count": 243,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "preliminary",
+      "status": "ready",
       "file": "bibliography.md",
-      "sha256": "0b074c140b5a9c992013a83b7062417baee28dd035269c225f3a696d17271387",
+      "sha256": "de904ec8d760f3b64c60a3d8350cf68b20584bc2fda941358ca51b447ff5e7a6",
       "word_count": 10869,
-      "generated_at": "2026-12-29T14:24:45.380945+00:00",
+      "generated_at": "2026-12-29T16:01:49.333675+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "de904ec8d760f3b64c60a3d8350cf68b20584bc2fda941358ca51b447ff5e7a6",
+      "source_bib_paper_count": 243,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 220,
       "generated_at": "2026-12-29T14:24:45.324206+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "de904ec8d760f3b64c60a3d8350cf68b20584bc2fda941358ca51b447ff5e7a6",
+      "source_bib_paper_count": 243,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

@@ -5,7 +5,7 @@ name: "Nightmare Disorder"
 paper_count: 122
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "8e561a6e85ac96ab7fbe9d2729416cdea0a7fe8553ba67030cb572682de0165f"
+generated_from_sha256: "016ff991a142933fd84aea55b41871df084953efb727738548fa26084ce0110a"
 ---
 
 # Nightmare Disorder — Verified Bibliography & Source Catalog

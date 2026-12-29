@@ -5,7 +5,7 @@ name: "Major Neurocognitive Disorder (Alzheimer's Disease)"
 paper_count: 308
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "3332010bce415fbbd957142bbf12d685441cdf043119c5cd1626978221227a97"
+generated_from_sha256: "d83969088898ac5e1d298d567a2def4d40753bf25422a4f7320ea628b8a4e5b5"
 ---
 
 # Major Neurocognitive Disorder (Alzheimer's Disease) — Verified Bibliography & Source Catalog

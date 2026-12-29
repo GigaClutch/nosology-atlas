@@ -5,7 +5,7 @@ name: "Narcolepsy"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "a9aa8cf1dcf195496e0815c4447d42de03a18a3a4814944c44e425db4a60d49a"
+generated_from_sha256: "05facafa0a064e6b6e15351b02845f511bcb435aac97252f4ff89e3384c3941a"
 ---
 
 # Narcolepsy — Verified Bibliography & Source Catalog

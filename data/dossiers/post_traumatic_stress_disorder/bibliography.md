@@ -5,7 +5,7 @@ name: "Post-Traumatic Stress Disorder"
 paper_count: 293
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "3aeb0fa756d752c2dd8369193e7c3ad6f098dba607f266a14d72e922ed57540e"
+generated_from_sha256: "236453c2a770682d9e825b5c90a32bfe232b06a051270ce89b8052c90d543308"
 ---
 
 # Post-Traumatic Stress Disorder — Verified Bibliography & Source Catalog

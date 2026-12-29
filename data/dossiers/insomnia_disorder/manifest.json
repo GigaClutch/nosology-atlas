@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "insomnia_disorder",
   "run_id": "wave0_insomnia_dis",
-  "updated_at": "2026-12-29T14:43:05.624625+00:00",
-  "manifest_sha256": "9e22d1a03460b7a1082bcd5706b29ba8559ee113283b5d05a2d387991179d48e",
+  "updated_at": "2026-12-29T16:01:45.971738+00:00",
+  "manifest_sha256": "0056d3da82dd0590336010afb11336cee89f56bc30e825c2690a3d1848ba93b2",
   "research_level": "core_hub",
   "paper_count": 281,
   "extracted_count": 44,
@@ -24,23 +24,31 @@
   "documents": {
     "main": {
       "doc_type": "main",
-      "status": "ready",
+      "status": "stale",
       "file": "main.md",
       "sha256": "76cf5ab76c94e5592cc0a067b83b8c88c563b08878a035c8415aca2dac376daa",
       "word_count": 2627,
       "generated_at": "2026-12-28T21:23:44.931562+00:00",
       "audit_score": 91.9,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 281 works); 18 off-topic core source(s) flagged by relevance triage"
     },
     "bibliography": {
       "doc_type": "bibliography",
       "status": "ready",
       "file": "bibliography.md",
-      "sha256": "f2b2a62e23c91b91d39d299d131af7f59aec410d3eb478a8ea902e4186e72aea",
+      "sha256": "fc4ea38f6a02ee978c5482cb6da2bd2cf15a4445cd5661dab12781a598187797",
       "word_count": 18175,
-      "generated_at": "2026-12-29T14:43:05.619898+00:00",
+      "generated_at": "2026-12-29T16:01:45.968564+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "fc4ea38f6a02ee978c5482cb6da2bd2cf15a4445cd5661dab12781a598187797",
+      "source_bib_paper_count": 281,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 274,
       "generated_at": "2026-12-29T14:01:44.247276+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "fc4ea38f6a02ee978c5482cb6da2bd2cf15a4445cd5661dab12781a598187797",
+      "source_bib_paper_count": 281,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,17 +100,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
-      "status": "ready",
+      "status": "stale",
       "file": "audit.json",
       "sha256": "05028441a328686a35c925ded66b320a9b4ba689df3c04fa69718ce537d0956e",
       "word_count": 0,
       "generated_at": "2026-12-28T21:23:44.932301+00:00",
       "audit_score": 91.9,
-      "audit_grade": "A"
+      "audit_grade": "A",
+      "source_bib_sha256": "",
+      "source_bib_paper_count": 44,
+      "source_main_sha256": "",
+      "stale_reason": "Bibliography expanded (44 → 281 works); 18 off-topic core source(s) flagged by relevance triage"
     }
   }
 }

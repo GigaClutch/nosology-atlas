@@ -5,7 +5,7 @@ name: "Pathological Demand Avoidance (Extreme Demand Avoidance)"
 paper_count: 73
 extracted_count: 42
 full_text_count: 18
-generated_from_sha256: "48cc241afe1dab6647bffa3510716f1eceafb3bc3d952e0d94c060a2ebe167d5"
+generated_from_sha256: "7b0a4770487d8627a61fe059d112258b06c6683aaf78b71fbaa9212d9c7055ab"
 ---
 
 # Pathological Demand Avoidance (Extreme Demand Avoidance) — Verified Bibliography & Source Catalog

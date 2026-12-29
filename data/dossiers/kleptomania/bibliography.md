@@ -5,7 +5,7 @@ name: "Kleptomania"
 paper_count: 44
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "e421d1e5b18ff32502500703b9f6319dc7471d6e5bc0a346524eb025b42ff0f7"
+generated_from_sha256: "39e314ec4ddc7a99e8402995f31c156b9395ecb73ee8ca4df8a4bd5bd56ed5dd"
 ---
 
 # Kleptomania — Verified Bibliography & Source Catalog

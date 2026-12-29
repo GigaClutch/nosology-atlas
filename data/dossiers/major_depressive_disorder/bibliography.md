@@ -5,7 +5,7 @@ name: "Major Depressive Disorder"
 paper_count: 300
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "c48b86c904d6c7585e0bbfd674e31111a865449c22b9040f6fa8ddd35f2e1c5f"
+generated_from_sha256: "d52e52c8521ab09e15791f493dea6653aee803a12ccbe4347c701714df5732ae"
 ---
 
 # Major Depressive Disorder — Verified Bibliography & Source Catalog

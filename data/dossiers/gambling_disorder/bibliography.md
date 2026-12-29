@@ -5,7 +5,7 @@ name: "Gambling Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "3f36eca4edefdd848cd8aae50d9973962fbeb6eb91905c5d3999f4b7b564dfef"
+generated_from_sha256: "21ff7a31a8a6a0c7143c5e930bab9bafe0c0a6e740813c986e3f09975568a701"
 ---
 
 # Gambling Disorder — Verified Bibliography & Source Catalog

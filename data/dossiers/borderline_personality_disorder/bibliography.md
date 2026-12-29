@@ -5,7 +5,7 @@ name: "Borderline Personality Disorder"
 paper_count: 187
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "7e4113dee5f8c250b1bdc5e78027cbe09aa09f6118bdf8d93352d2c41f4e30f8"
+generated_from_sha256: "3397125b1091924881fcfd7399f9fe4039f49f4595f2399a7eff6d65ca42f206"
 ---
 
 # Borderline Personality Disorder — Verified Bibliography & Source Catalog

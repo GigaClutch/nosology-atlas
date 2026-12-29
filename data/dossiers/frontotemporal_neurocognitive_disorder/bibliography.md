@@ -5,7 +5,7 @@ name: "Frontotemporal Neurocognitive Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "97db0cc6b3ec1a7915bbdf9cdbf21624b70303de343f70d13acd1d47e50de7f2"
+generated_from_sha256: "36ddeba022dd9eb9d6f73c61a09467f4a60bf09f104b28f05c371e89c30b8c00"
 ---
 
 # Frontotemporal Neurocognitive Disorder — Verified Bibliography & Source Catalog

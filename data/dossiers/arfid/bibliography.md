@@ -5,7 +5,7 @@ name: "Avoidant/Restrictive Food Intake Disorder"
 paper_count: 192
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "e9913c4d8106dfb6243ad023625773be9eadb0122a306b0bbaa70744e7b4acb7"
+generated_from_sha256: "74744b34fe5e91487a90f86365b50e99df67ad61a4e858eba5fbfdfae806218e"
 ---
 
 # Avoidant/Restrictive Food Intake Disorder — Verified Bibliography & Source Catalog

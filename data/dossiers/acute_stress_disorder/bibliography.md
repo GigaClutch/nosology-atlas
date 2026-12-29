@@ -5,7 +5,7 @@ name: "Acute Stress Disorder"
 paper_count: 272
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "93fcccc1da6094b2152c0ef52b4fcc7190d6bc4f0108ecc26c82fe3d68734d40"
+generated_from_sha256: "93bea57d42c0e77cdc44f0229bf37cd5df533ad6888955bffa1de340024a68ad"
 ---
 
 # Acute Stress Disorder — Verified Bibliography & Source Catalog

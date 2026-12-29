@@ -26,12 +26,24 @@ interface PaperCatalogProps {
 
 type SortKey =
   | 'extracted_first'
+  | 'relevance_desc'
   | 'citations_desc'
   | 'year_desc'
   | 'year_asc'
   | 'discipline'
   | 'epistemic_tier'
   | 'title_asc';
+
+const RELEVANCE_TIER_META: Record<
+  string,
+  { label: string; short: string; cls: string; order: number }
+> = {
+  core_primary: { label: 'Primary Focus', short: 'Primary', cls: 'rel-core', order: 1 },
+  comorbidity_interface: { label: 'Comorbidity / Interface', short: 'Comorbidity', cls: 'rel-comorb', order: 2 },
+  manifestation_subtopic: { label: 'Manifestation / Subtopic', short: 'Subtopic', cls: 'rel-subtopic', order: 3 },
+  background_conceptual: { label: 'Background Conceptual', short: 'Conceptual', cls: 'rel-bg', order: 4 },
+  peripheral_off_topic: { label: 'Peripheral / Off-Topic', short: 'Off-Topic', cls: 'rel-offtopic', order: 5 },
+};
 
 const WEIRD_ISO = new Set([
   'US', 'CA', 'GB', 'IE', 'AU', 'NZ', 'DE', 'FR', 'NL', 'BE', 'LU',
@@ -88,6 +100,8 @@ function downloadBlob(filename: string, content: string, mime: string) {
 export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperCatalogProps) {
   const [query, setQuery] = useState('');
   const [discFilter, setDiscFilter] = useState('all');
+  const [relFilter, setRelFilter] = useState('all');
+  const [hideOffTopic, setHideOffTopic] = useState(true);
   const [tierFilter, setTierFilter] = useState('all');
   const [designFilter, setDesignFilter] = useState('all');
   const [eraFilter, setEraFilter] = useState('all');
@@ -102,7 +116,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
 
   const extMap = useMemo(() => new Map(extractions.map((e) => [e.paper_id, e])), [extractions]);
 
-  // Live facet counts for discipline and design selectors
+  // Live facet counts for discipline, relevance, and design selectors
   const discCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const p of papers) {
@@ -110,6 +124,18 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     }
     return counts;
   }, [papers]);
+
+  const relCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const p of papers) {
+      const rt = p.relevance_tier || 'core_primary';
+      counts[rt] = (counts[rt] || 0) + 1;
+    }
+    return counts;
+  }, [papers]);
+
+  const offTopicTotal = relCounts.peripheral_off_topic || 0;
+  const primaryTotal = relCounts.core_primary || 0;
 
   const designCounts = useMemo(() => {
     const counts: Record<string, number> = {};
@@ -130,6 +156,14 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     const q = query.trim().toLowerCase();
     const list = papers.filter((p) => {
       const ext = extMap.get(p.id);
+      const rt = p.relevance_tier || 'core_primary';
+      if (p.id !== highlightedPaperId) {
+        if (relFilter !== 'all') {
+          if (rt !== relFilter) return false;
+        } else if (hideOffTopic && rt === 'peripheral_off_topic' && primaryTotal > 0) {
+          return false;
+        }
+      }
       if (metaOnly && !isMetaOrSystematic(p, ext)) return false;
       if (discFilter !== 'all' && p.primary_discipline !== discFilter) return false;
       if (tierFilter === 'scanned_only') {
@@ -177,12 +211,20 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
       if (b.id === highlightedPaperId) return 1;
       const extA = extMap.get(a.id);
       const extB = extMap.get(b.id);
+      const relA = a.relevance_score ?? 75;
+      const relB = b.relevance_score ?? 75;
       switch (sortBy) {
         case 'extracted_first': {
           const exDiff = (extB ? 1 : 0) - (extA ? 1 : 0);
           if (exDiff !== 0) return exDiff;
+          const relTierDiff =
+            (RELEVANCE_TIER_META[a.relevance_tier || 'core_primary']?.order ?? 3) -
+            (RELEVANCE_TIER_META[b.relevance_tier || 'core_primary']?.order ?? 3);
+          if (relTierDiff !== 0) return relTierDiff;
           return b.citation_count - a.citation_count;
         }
+        case 'relevance_desc':
+          return relB - relA || b.citation_count - a.citation_count;
         case 'citations_desc':
           return b.citation_count - a.citation_count;
         case 'year_desc':
@@ -192,6 +234,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
         case 'discipline':
           return (
             a.primary_discipline.localeCompare(b.primary_discipline) ||
+            relB - relA ||
             b.citation_count - a.citation_count
           );
         case 'epistemic_tier': {
@@ -211,6 +254,9 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     papers,
     extMap,
     query,
+    relFilter,
+    hideOffTopic,
+    primaryTotal,
     metaOnly,
     discFilter,
     tierFilter,
@@ -225,7 +271,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
   // Reset pagination whenever filters/sort change
   useEffect(() => {
     setPageIdx(1);
-  }, [query, metaOnly, discFilter, tierFilter, designFilter, eraFilter, geoFilter, depthFilter, sortBy, pageSize]);
+  }, [query, relFilter, hideOffTopic, metaOnly, discFilter, tierFilter, designFilter, eraFilter, geoFilter, depthFilter, sortBy, pageSize]);
 
   const effectiveSize = pageSize === 0 ? Math.max(1, filtered.length) : pageSize;
   const totalPages = Math.max(1, Math.ceil(filtered.length / effectiveSize));
@@ -235,6 +281,8 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
   const hasActiveFilters =
     Boolean(query.trim()) ||
     metaOnly ||
+    relFilter !== 'all' ||
+    !hideOffTopic ||
     discFilter !== 'all' ||
     tierFilter !== 'all' ||
     designFilter !== 'all' ||
@@ -245,6 +293,8 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
   const resetFilters = () => {
     setQuery('');
     setMetaOnly(false);
+    setRelFilter('all');
+    setHideOffTopic(true);
     setDiscFilter('all');
     setTierFilter('all');
     setDesignFilter('all');
@@ -350,6 +400,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                 onChange={(e) => setSortBy(e.target.value as SortKey)}
               >
                 <option value="extracted_first">Deep Extracted First</option>
+                <option value="relevance_desc">Primary Relevance Score</option>
                 <option value="citations_desc">Most Cited</option>
                 <option value="year_desc">Newest First</option>
                 <option value="year_asc">Oldest First</option>
@@ -401,6 +452,23 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
 
         {/* Multi-Facet Dropdown Row */}
         <div className="bib-facet-row">
+          {offTopicTotal > 0 && primaryTotal > 0 && (
+            <button
+              type="button"
+              id="btn-bib-hide-offtopic"
+              className={`meta-only-pill ${hideOffTopic && relFilter === 'all' ? 'active' : ''}`}
+              onClick={() => {
+                setRelFilter('all');
+                setHideOffTopic((v) => !v);
+              }}
+              title="Hide peripheral/off-topic works flagged by Agent 2.5 primary relevance triage"
+            >
+              {hideOffTopic && relFilter === 'all'
+                ? `Off-Topic Hidden (${offTopicTotal})`
+                : `Show All (+${offTopicTotal} Off-Topic)`}
+            </button>
+          )}
+
           <button
             type="button"
             id="btn-bib-meta-only"
@@ -410,6 +478,21 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
           >
             Meta-Analyses Only ({metaTotal})
           </button>
+
+          <select
+            id="bib-relevance-select"
+            className="select-field"
+            aria-label="Filter by primary relevance"
+            value={relFilter}
+            onChange={(e) => setRelFilter(e.target.value)}
+          >
+            <option value="all">All Relevance Tiers</option>
+            {Object.entries(RELEVANCE_TIER_META).map(([k, v]) => (
+              <option key={k} value={k}>
+                {v.label} ({relCounts[k] || 0})
+              </option>
+            ))}
+          </select>
 
           <select
             className="select-field"
@@ -505,6 +588,8 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             Showing <strong style={{ color: 'var(--ink)' }}>{filtered.length}</strong> of{' '}
             <strong style={{ color: 'var(--ink)' }}>{papers.length}</strong> surveyed works
             {' · '}
+            <span>{primaryTotal} primary focus</span>
+            {' · '}
             <span>{extractedTotal} deeply extracted</span>
             {' · '}
             <span>{fullTextTotal} OA full-text</span>
@@ -574,6 +659,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                 <th>ID</th>
                 <th>Work &amp; Authors</th>
                 <th>Year</th>
+                <th>Relevance</th>
                 <th>Discipline</th>
                 <th>Design</th>
                 <th>Depth / Tier</th>
@@ -589,6 +675,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                 const design = canonicalDesign(ext ? ext.study_design : paper.study_type_hint);
                 const isHighlighted = paper.id === highlightedPaperId;
                 const links = resolvePaperLinks(paper);
+                const relMeta = RELEVANCE_TIER_META[paper.relevance_tier || 'core_primary'] || RELEVANCE_TIER_META.core_primary;
                 return (
                   <tr
                     key={paper.id}
@@ -601,7 +688,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                     <td style={{ fontFamily: 'var(--mono)', fontSize: 11, whiteSpace: 'nowrap' }}>
                       {paper.id}
                     </td>
-                    <td style={{ minWidth: 260, maxWidth: 440 }}>
+                    <td style={{ minWidth: 260, maxWidth: 420 }}>
                       <div style={{ fontWeight: 600, fontSize: 13, lineHeight: 1.35, color: 'var(--ink)' }}>
                         {paper.title}
                       </div>
@@ -613,6 +700,15 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                     </td>
                     <td style={{ fontFamily: 'var(--mono)', fontSize: 12, whiteSpace: 'nowrap' }}>
                       {paper.year || '—'}
+                    </td>
+                    <td style={{ whiteSpace: 'nowrap' }}>
+                      <span
+                        className={`rel-pill ${relMeta.cls}`}
+                        title={paper.relevance_reason || relMeta.label}
+                      >
+                        {relMeta.short}
+                        {paper.relevance_score ? ` · ${Math.round(paper.relevance_score)}` : ''}
+                      </span>
                     </td>
                     <td style={{ whiteSpace: 'nowrap', fontSize: 12 }}>
                       <span className="legend-dot" style={{ background: disc?.color || '#666', marginRight: 5 }} />
@@ -671,6 +767,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             const isHighlighted = paper.id === highlightedPaperId;
             const absExpanded = Boolean(expandedAbstracts[paper.id]);
             const links = resolvePaperLinks(paper);
+            const relMeta = RELEVANCE_TIER_META[paper.relevance_tier || 'core_primary'] || RELEVANCE_TIER_META.core_primary;
 
             return (
               <article
@@ -687,6 +784,13 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, flexWrap: 'wrap' }}>
                   <div className="meta-row">
                     <span className="tag tag-mono">{paper.id}</span>
+                    <span
+                      className={`rel-pill ${relMeta.cls}`}
+                      title={paper.relevance_reason || relMeta.label}
+                    >
+                      {relMeta.label}
+                      {paper.relevance_score ? ` · ${Math.round(paper.relevance_score)}` : ''}
+                    </span>
                     {ext ? (
                       <span className="tag tag-researched">Deep Extracted</span>
                     ) : (

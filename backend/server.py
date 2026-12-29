@@ -487,6 +487,80 @@ async def trigger_research(diagnosis_id: str, req: StartResearchRequest) -> dict
     return {"run": run.model_dump()}
 
 
+@app.post("/api/diagnoses/{diagnosis_id}/refresh")
+async def refresh_diagnosis_pages(diagnosis_id: str, req: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Refresh stale downstream pages (`analysis`, `main`, `novice`/`intermediate`/`expert`, `audit`, or `all_stale`) from the current bibliography."""
+    from backend.agents.analysis import compute_bibliometric_analysis
+    from backend.models import RefreshRequest
+
+    parsed = RefreshRequest.model_validate(req or {})
+    node = db.get_diagnosis(diagnosis_id)
+    if not node:
+        raise HTTPException(status_code=404, detail=f"Diagnosis '{diagnosis_id}' not found.")
+
+    bib = store.read_bibliography(diagnosis_id)
+    if not bib:
+        raise HTTPException(status_code=400, detail="No bibliography exists yet to refresh from.")
+    papers, exts, _ = bib
+
+    # Deterministic $0 Data Analysis refresh (no LLM API key needed!)
+    if parsed.target == "analysis":
+        an_res = store.read_analysis(diagnosis_id)
+        run_id = an_res[0].run_id if an_res else (node.latest_run_id or f"refresh_{diagnosis_id[:12]}")
+        prelim = an_res[3] if an_res else (len(exts) == 0)
+        analysis = await compute_bibliometric_analysis(
+            node=node,
+            run_id=run_id,
+            papers=papers,
+            extractions=exts,
+            global_year_histogram={},
+            db=db,
+        )
+        edges = db.list_edges_for_diagnosis(diagnosis_id)
+        diag_names = {d.id: d.name for d in db.list_diagnoses()}
+        manifest = store.write_analysis(
+            node=node,
+            analysis=analysis,
+            edges=edges,
+            diag_names=diag_names,
+            preliminary=prelim,
+        )
+        db.sync_dossiers_from_disk(store)
+        return {"refreshed": ["analysis"], "manifest": manifest.model_dump()}
+
+    # LLM-backed refreshes (tiers, main hub, audit, or all_stale)
+    if not settings.has_active_api_key():
+        raise HTTPException(
+            status_code=400,
+            detail=(
+                f"No API key configured for provider '{settings.llm_provider}'. "
+                "Add your key to .env for live refresh, or use the external Gemini/Claude handoff bundle."
+            ),
+        )
+
+    if parsed.target in ("novice", "intermediate", "expert"):
+        run = orchestrator.start_tier_run(
+            diagnosis_id=diagnosis_id,
+            tier=ReaderLevel(parsed.target),
+            max_cost_usd=parsed.max_cost_usd,
+        )
+        return {"run": run.model_dump(), "refreshed_target": parsed.target}
+
+    manifest = _effective_manifest(diagnosis_id)
+    has_existing_tiers = any(
+        manifest.documents.get(t) and manifest.documents[t].status in ("ready", "stale")
+        for t in ("novice", "intermediate", "expert")
+    )
+    run = orchestrator.start_run(
+        diagnosis_id=diagnosis_id,
+        depth=ResearchDepth.SURVEY if len(papers) >= 120 else ResearchDepth.STANDARD,
+        max_cost_usd=parsed.max_cost_usd,
+        start_from_stage="extraction" if len(exts) < min(20, len(papers)) else "synthesis",
+        include_tiers=(parsed.target == "all_stale" and has_existing_tiers),
+    )
+    return {"run": run.model_dump(), "refreshed_target": parsed.target}
+
+
 @app.get("/api/runs/{run_id}")
 def get_run_status(run_id: str) -> dict[str, Any]:
     run = db.get_run(run_id)

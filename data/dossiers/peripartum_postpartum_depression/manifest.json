@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "peripartum_postpartum_depression",
   "run_id": "survey_peripartum_p",
-  "updated_at": "2026-12-29T14:32:10.819508+00:00",
-  "manifest_sha256": "361b698a68985e6aa8b5a65d80ff7f82d33f9a6b2cb8579de3a9e07e298eda29",
+  "updated_at": "2026-12-29T16:01:52.315821+00:00",
+  "manifest_sha256": "2e2be9abfcd8dfebe667708e5e78322395b2bcc3b6dffe4c6b3a7f0cb4313870",
   "research_level": "preliminary",
   "paper_count": 279,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "preliminary",
+      "status": "ready",
       "file": "bibliography.md",
-      "sha256": "ff94514a398fb1fce358067b712b68c9b5ca85bf9b4b7461995e2e899595c631",
+      "sha256": "8b394c2921911facffa9ccd0c1dbe71150c978701014795abf08049c1d153c00",
       "word_count": 12400,
-      "generated_at": "2026-12-29T14:32:10.815272+00:00",
+      "generated_at": "2026-12-29T16:01:52.313545+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "8b394c2921911facffa9ccd0c1dbe71150c978701014795abf08049c1d153c00",
+      "source_bib_paper_count": 279,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 230,
       "generated_at": "2026-12-29T14:32:10.748861+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "8b394c2921911facffa9ccd0c1dbe71150c978701014795abf08049c1d153c00",
+      "source_bib_paper_count": 279,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

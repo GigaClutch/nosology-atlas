@@ -5,7 +5,7 @@ name: "Bulimia Nervosa"
 paper_count: 306
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "8ae40c3f8a38134c83b1090752a25095dd81535a36368c1c4bacac8fd4d10083"
+generated_from_sha256: "c0bf2e1b7313bcb5ad9baa983161e9c96b595ff43a2b2e649184c5e73eed86d5"
 ---
 
 # Bulimia Nervosa — Verified Bibliography & Source Catalog

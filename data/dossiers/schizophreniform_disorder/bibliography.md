@@ -5,7 +5,7 @@ name: "Schizophreniform Disorder"
 paper_count: 42
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "a45dd64a28acf2b91656695704abeaff796e1b0d48334e6cfd54a8222692f4b9"
+generated_from_sha256: "60194a3eca19fe2fce1c98209c3ed55cdeea8f77d93e796e28ab7d2a74c2447c"
 ---
 
 # Schizophreniform Disorder — Verified Bibliography & Source Catalog

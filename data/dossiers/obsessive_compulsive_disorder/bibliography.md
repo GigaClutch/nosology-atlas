@@ -5,7 +5,7 @@ name: "Obsessive-Compulsive Disorder"
 paper_count: 370
 extracted_count: 44
 full_text_count: 42
-generated_from_sha256: "a48af0f7257c7eae8ff4222aa130b18604b2f6190f955032e1da41921aac9718"
+generated_from_sha256: "6c2210454aa043c0bb92c591bfe1337cc3ec91a18e5947f2932e47a669451376"
 ---
 
 # Obsessive-Compulsive Disorder — Verified Bibliography & Source Catalog

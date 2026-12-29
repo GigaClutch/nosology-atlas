@@ -2,8 +2,8 @@
   "schema_version": 2,
   "diagnosis_id": "separation_anxiety_disorder",
   "run_id": "survey_separation_a",
-  "updated_at": "2026-12-29T14:30:42.673904+00:00",
-  "manifest_sha256": "f81f1e9dd9a3510d1457d3e07c6b585a09478a6d6dacc750e15f4015963401e6",
+  "updated_at": "2026-12-29T16:01:51.635068+00:00",
+  "manifest_sha256": "fb54771f2b1d8ae58810209d3b49d8e2843607fa8e2b9995a5a3fe72d383f8f0",
   "research_level": "preliminary",
   "paper_count": 280,
   "extracted_count": 0,
@@ -30,17 +30,25 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "bibliography": {
       "doc_type": "bibliography",
-      "status": "preliminary",
+      "status": "ready",
       "file": "bibliography.md",
-      "sha256": "8905fa1dfd9d5454374e8b998bd740439f379b61857c421d67b9d31fde2a25d3",
+      "sha256": "333149a4452ff9b081138728be5c6d11ea42a32c6f4e14f7a9cc865c3a635d8f",
       "word_count": 13293,
-      "generated_at": "2026-12-29T14:30:42.669760+00:00",
+      "generated_at": "2026-12-29T16:01:51.631613+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "333149a4452ff9b081138728be5c6d11ea42a32c6f4e14f7a9cc865c3a635d8f",
+      "source_bib_paper_count": 280,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "analysis": {
       "doc_type": "analysis",
@@ -50,7 +58,11 @@
       "word_count": 207,
       "generated_at": "2026-12-29T14:30:42.608388+00:00",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "333149a4452ff9b081138728be5c6d11ea42a32c6f4e14f7a9cc865c3a635d8f",
+      "source_bib_paper_count": 280,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "novice": {
       "doc_type": "novice",
@@ -60,7 +72,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "intermediate": {
       "doc_type": "intermediate",
@@ -70,7 +86,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "expert": {
       "doc_type": "expert",
@@ -80,7 +100,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     },
     "audit": {
       "doc_type": "audit",
@@ -90,7 +114,11 @@
       "word_count": 0,
       "generated_at": "",
       "audit_score": null,
-      "audit_grade": null
+      "audit_grade": null,
+      "source_bib_sha256": "",
+      "source_bib_paper_count": null,
+      "source_main_sha256": "",
+      "stale_reason": ""
     }
   }
 }

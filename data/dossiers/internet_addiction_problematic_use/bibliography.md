@@ -5,7 +5,7 @@ name: "Problematic Internet / Social Media Use"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "205cc3f46059dbc7078219d309fdfff17d1e206ccaba3366feb23a1349dbc166"
+generated_from_sha256: "04c2e250ab3732d9c9d5e5cc6d635ecd16d9dfc25da510de0b8ddc691f5b4b8b"
 ---
 
 # Problematic Internet / Social Media Use — Verified Bibliography & Source Catalog

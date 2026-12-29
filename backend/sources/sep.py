@@ -382,6 +382,15 @@ async def fetch_sep_philosophy_sources(
             if len(clean_text) < 400:
                 continue
 
+            # Skip generic non-nosology SEP articles (e.g. 'desire', 'emotion') if they never mention the diagnosis
+            from backend.agents.relevance import _FOUNDATIONAL_SEP_SLUGS, build_target_matchers
+
+            if slug not in _FOUNDATIONAL_SEP_SLUGS:
+                phrases, stems = build_target_matchers(node)
+                low_txt = clean_text.lower()
+                if not any(ph in low_txt for ph in phrases) and not any(st in low_txt for st in stems):
+                    continue
+
             pid = f"P-{hashlib.sha256(f'sep:{slug}'.encode()).hexdigest()[:10].upper()}"
             text_file = texts_dir / f"{pid}.txt"
             text_file.write_text(clean_text, encoding="utf-8")
@@ -398,7 +407,7 @@ async def fetch_sep_philosophy_sources(
                     url=f"{SEP_BASE}/{slug}/",
                     open_access_url=f"{SEP_BASE}/{slug}/",
                     is_open_access=True,
-                    citation_count=250,
+                    citation_count=0,
                     primary_discipline=Discipline.PHILOSOPHY_OF_PSYCHIATRY.value,
                     secondary_disciplines=[Discipline.PSYCHIATRY.value],
                     retrieval_track="philosophy_epistemology",

@@ -3,12 +3,23 @@
     "hoarding_disorder": {
       "slug": "hoarding_disorder",
       "name": "Hoarding Disorder",
-      "review_status": "exported_stage1",
+      "review_status": "to_review_stage1",
       "papers_surveyed": 265,
       "core_packet_size": 44,
       "bundle_stage1": "handoff/outbox/hoarding_disorder/01_extraction_bundle.md",
-      "next_action": "Run 01_extraction_bundle.md in Gemini/Claude -> drop `hoarding_disorder.extractions.json` into `handoff/to_review/`"
+      "next_action": "Review quote pass rate (100.0%), then run `02_synthesis_bundle.md` -> drop `hoarding_disorder.hub_draft.json`",
+      "stage1": {
+        "extractions": 44,
+        "quotes_verified": 76,
+        "quotes_total": 76,
+        "quote_pass_rate": 1.0,
+        "validity_index": 80.6,
+        "controversy_index": 87.6,
+        "cohesion": 74.1,
+        "ingested_at": "2026-12-29T15:54:42.857983+00:00"
+      },
+      "bundle_stage2": "handoff/outbox/hoarding_disorder/02_synthesis_bundle.md"
     }
   },
-  "updated_at": "2026-12-29T14:44:22.229646+00:00"
+  "updated_at": "2026-12-29T15:54:42.858629+00:00"
 }
