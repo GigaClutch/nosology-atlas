@@ -38,6 +38,73 @@ from backend.models import (
 MODULE_TITLE_MAP = dict(REPORT_MODULES)
 
 
+def _era_bucket(year: int | None) -> str:
+    if not year:
+        return "Unknown"
+    if year < 2000:
+        return "Pre-2000"
+    if year < 2015:
+        return "2000–2014"
+    return "2015–Present"
+
+
+def build_analytics_summary_dict(
+    papers: list[PaperRecord],
+    extractions: list[PaperExtraction],
+    analysis: AnalysisArtifact,
+) -> dict[str, Any]:
+    """Single-source-of-truth Agent 5 analytics summary shared by Synthesis (Agent 4) and Audit (Agent 6).
+
+    Explicitly reports deep-extracted sample sizes (`bps_denominator_n`, `bps_n_by_approach`,
+    `bps_n_by_discipline`, `bps_n_by_era`) so synthesis and audit never conflate surveyed totals
+    with deep-extracted BPS denominators or extrapolate trends from n < 3 eras.
+    """
+    paper_by_id = {p.id: p for p in papers}
+    n_by_disc: dict[str, int] = {}
+    n_by_app: dict[str, int] = {}
+    n_by_era: dict[str, int] = {}
+    for e in extractions:
+        n_by_disc[e.primary_discipline] = n_by_disc.get(e.primary_discipline, 0) + 1
+        app = get_discipline_approach(e.primary_discipline)
+        n_by_app[app] = n_by_app.get(app, 0) + 1
+        p = paper_by_id.get(e.paper_id)
+        eb = _era_bucket(p.year if p else None)
+        n_by_era[eb] = n_by_era.get(eb, 0) + 1
+
+    return {
+        "corpus_stats": analysis.corpus_stats,
+        "approach_counts_surveyed": analysis.approach_counts,
+        "discipline_counts_surveyed": analysis.discipline_counts,
+        "cross_discipline_cohesion_score": analysis.citation_matrix.cross_discipline_index,
+        "cross_discipline_resolved_links": analysis.citation_matrix.resolved_reference_edges,
+        "approach_cohesion_score": (
+            analysis.approach_matrix.cross_discipline_index if analysis.approach_matrix else None
+        ),
+        "isolated_disciplines": analysis.citation_matrix.isolated_disciplines,
+        "self_citation_rates": analysis.citation_matrix.self_citation_rates,
+        "strongest_citation_bridges": [b.model_dump() for b in analysis.citation_matrix.strongest_bridges[:5]],
+        "bps_denominator_note": (
+            f"All BPS percentages (overall, by approach, by discipline, by era) and epistemic_distribution are "
+            f"computed STRICTLY over the {len(extractions)} deep-extracted papers (NOT the {len(papers)} total surveyed works). "
+            f"Always report exact extracted n alongside BPS splits, and NEVER infer a trend from any era with n < 3."
+        ),
+        "bps_denominator_n": len(extractions),
+        "bps_n_by_approach": n_by_app,
+        "bps_n_by_discipline": n_by_disc,
+        "bps_n_by_era": n_by_era,
+        "bps_overall": analysis.bps_overall.model_dump() if analysis.bps_overall else None,
+        "bps_by_approach": {k: v.model_dump() for k, v in analysis.bps_by_approach.items()},
+        "bps_by_discipline": {k: v.model_dump() for k, v in analysis.bps_by_discipline.items()},
+        "bps_by_era": {k: v.model_dump() for k, v in analysis.bps_by_era.items()},
+        "evidence_pyramid": analysis.evidence_pyramid,
+        "weird_analysis": analysis.weird_analysis,
+        "epistemic_distribution": analysis.epistemic_distribution,
+        "validity_index": analysis.validity_index,
+        "controversy_index": analysis.controversy_index,
+        "literature_comorbidity_updates": analysis.comorbidity_updates[:6],
+    }
+
+
 def build_evidence_packet(
     node: DiagnosisNode,
     papers: list[PaperRecord],
@@ -67,31 +134,7 @@ def build_evidence_packet(
         f"Summary: {node.short_summary}",
         "",
         "=== AGENT 5 COMPUTED ANALYTICS (EXACT — DO NOT CONTRADICT) ===",
-        json.dumps(
-            {
-                "corpus_stats": analysis.corpus_stats,
-                "approach_counts": analysis.approach_counts,
-                "discipline_counts": analysis.discipline_counts,
-                "cross_discipline_cohesion_score": analysis.citation_matrix.cross_discipline_index,
-                "approach_cohesion_score": (
-                    analysis.approach_matrix.cross_discipline_index if analysis.approach_matrix else None
-                ),
-                "isolated_disciplines": analysis.citation_matrix.isolated_disciplines,
-                "self_citation_rates": analysis.citation_matrix.self_citation_rates,
-                "strongest_citation_bridges": [b.model_dump() for b in analysis.citation_matrix.strongest_bridges[:5]],
-                "bps_overall": analysis.bps_overall.model_dump() if analysis.bps_overall else None,
-                "bps_by_approach": {k: v.model_dump() for k, v in analysis.bps_by_approach.items()},
-                "bps_by_discipline": {k: v.model_dump() for k, v in analysis.bps_by_discipline.items()},
-                "bps_by_era": {k: v.model_dump() for k, v in analysis.bps_by_era.items()},
-                "evidence_pyramid": analysis.evidence_pyramid,
-                "weird_analysis": analysis.weird_analysis,
-                "epistemic_distribution": analysis.epistemic_distribution,
-                "validity_index": analysis.validity_index,
-                "controversy_index": analysis.controversy_index,
-                "literature_comorbidity_updates": analysis.comorbidity_updates[:6],
-            },
-            ensure_ascii=False,
-        ),
+        json.dumps(build_analytics_summary_dict(papers, extractions, analysis), ensure_ascii=False),
         "",
         "=== VERIFIED PAPER CATALOG & AGENT 3 EXTRACTIONS (CITE ONLY THESE EXACT [P-...] IDs) ===",
     ]

@@ -1,0 +1,83 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "Validity is supported by \"specific neurocognitive and salience-network/DLPFC findings\" [P-5F04FE3439] [P-BC42AE99FE].",
+      "cited_paper_id": "P-BC42AE99FE",
+      "verdict": "partially_supported",
+      "note": "Greater right DLPFC activity in HD than in OCD is supported. The ACC difference is reported only against healthy controls, the digest never mentions a salience network, and P-5F04FE3439 compares HD with controls only and calls the cognitive literature \"somewhat inconsistent\". Only the DLPFC result bears on specificity."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "\"Major friction surrounds enforced cleanouts, evictions, and disability-accommodation law, which stakeholders describe as traumatic and ineffective at addressing root causes\" [P-019B8F8854] [P-5A97934A1E] [P-DAF30E9992].",
+      "cited_paper_id": "P-5A97934A1E",
+      "verdict": "unsupported",
+      "note": "Only P-019B8F8854 reports stakeholders calling enforced cleaning, eviction and legal action traumatic. P-5A97934A1E says nearly the opposite about accommodation law: DSM-5 codification strengthened tenants' ability to seek reasonable accommodation. P-DAF30E9992 likewise argues for accommodation as a protection."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "\"Overall BPS framing across the 284-paper corpus is predominantly psychological (52.7% psychological, 27.0% biological, 20.3% social), anchored by the cognitive-behavioral model\" [P-D5A066020F] [P-21866E9816].",
+      "cited_paper_id": "P-D5A066020F",
+      "verdict": "overstated",
+      "note": "The model description is supported, but the denominator appears wrong. Weighting the draft's discipline means by the 44 deep-extracted papers reproduces 27.0/52.7/20.3, and gives 50.8% for the biological approach (8 psychiatry + 5 neuroscience). Weighting by the 138 surveyed biological papers cannot exceed about 45%, so these figures describe 44 papers (15.5%), not 284."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "\"Across eras in the corpus, psychological framing moderated from 85.0% pre-2000 to 49.5% post-2015 as biological (10.0% to 27.9%) and social (5.0% to 22.6%) perspectives expanded.\"",
+      "cited_paper_id": "P-D5A066020F",
+      "verdict": "overstated",
+      "note": "P-D5A066020F (1996) is the only pre-2000 deep-extracted paper in the digest. If BPS scores come from deep extraction, as the arithmetic indicates, the pre-2000 baseline is one paper proposing a cognitive-behavioral model. That cannot support a trend, and the draft does not disclose the era sample sizes."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "The schizophrenia-spectrum account is \"intriguingly aligned with GWAS cross-trait polygenic risk findings linking hoarding symptoms to schizophrenia rather than OCD\" (Theory Comparisons).",
+      "cited_paper_id": "P-3E4806943E",
+      "verdict": "overstated",
+      "note": "The schizophrenia and autism associations are supported. For OCD the paper reports no significant association and the authors state limited power, so \"rather than OCD\" treats a null as evidence of absence. A polygenic association with hoarding symptoms also does not corroborate a phenomenological claim about self-disturbance in 13 patients."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "\"CBT produces large within-group symptom reductions (g = 1.11 post-treatment; g = 1.25 follow-up).\"",
+      "cited_paper_id": "P-79DC844B68",
+      "verdict": "supported",
+      "note": "Both effect sizes match exactly. The draft keeps the within-group qualifier and elsewhere discloses that the lack of controlled trials forced this design."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "\"All eleven low-bias studies in the 2019 prevalence meta-analysis (pooled 2.5%, similar across sexes) came from developed countries.\"",
+      "cited_paper_id": "P-26CF9512EA",
+      "verdict": "supported",
+      "note": "Study count, pooled estimate, sex similarity and developed-country restriction all match the digest. The 95% interval (1.7-3.6%) is omitted and should be added."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "Uncontrolled CBT trials obscure \"why many find standard interventions unacceptable\" [P-79DC844B68] [P-D826CB5544] [P-48C642537C] (Clinical psychology perspective, blind spots).",
+      "cited_paper_id": "P-48C642537C",
+      "verdict": "overstated",
+      "note": "Only 3 of 11 options met the threshold, but individual CBT, the standard intervention, was the top-rated option (6.2/10) and one of those three. The lived-experience takeaway reports the 3-of-11 figure without naming them, so the reader never learns this."
+    }
+  ],
+  "disciplinary_balance_score": 70.0,
+  "disciplinary_balance_note": "The draft openly discloses WEIRD skew and sparse humanities coverage and gives critical and lived-experience work real space, but it presents framing percentages from 44 papers as properties of 284. That hides how thin the non-clinical base is: the \"balanced\" social profile rests on 8 epidemiology papers and 1 sociology paper, the philosophy profile rests on 2 general encyclopedia entries, and 28 of the 37 \"social\" works are epidemiology or public health.",
+  "fringe_fairness_score": 77.0,
+  "fringe_fairness_note": "Heterodox views are described charitably, their evidential limits are mostly stated, and digital hoarding is correctly identified as resting on a single case. Fairness is weakened by overstated GWAS support for the schizophrenia-spectrum account, and by a tier census that covers only deep-extracted works and so excludes both critical-psychiatry papers.",
+  "tier_consistency_score": 69.0,
+  "tier_consistency_note": "The headline indices (80.6, 87.6, 77.1, 92.9%) and most paper-level numbers match across sections, and every cited ID exists in the digest. However, 24-43% is \"clinically significant change\" in one section and \"remission\" in two others, opposing pharmacotherapy findings are merged, and a shared-genetics paper that cuts against the \"rather than OCD\" line is never cited.",
+  "flagged_caveats": [
+    "FIX 1 (unsupported; controversy_fault_lines): Separate enforcement from accommodation law.",
+    "FIX 2 (overstated; BPS denominator): Replace 284-paper BPS attribution with 44 deep-extracted papers and exact per-discipline n.",
+    "FIX 3 (overstated; historical_trajectory): Do not treat n=1 pre-2000 paper as a historical BPS trend.",
+    "FIX 4 (overstated; genetics / schizophrenia-spectrum): Do not treat underpowered OCD null as evidence of absence; cite P-FB470EF970.",
+    "FIX 5 (overstated; acceptability): Name the 3 acceptable options including individual CBT (6.2/10).",
+    "FIX 6 (terminology): Use clinically significant change (24-43%), not remission.",
+    "FIX 7 (misattribution): Remove P-5A78B18A3D from peer-led RCT claim; cite P-527C61D79F accurately.",
+    "FIX 8 (Diogenes card): Restrict P-F2B25EC221 and P-04F6249FEE strictly to onset and age-related prevalence.",
+    "FIX 9 (neuroscience/validity): Remove salience-network and value-based decisions; cite right DLPFC > OCD in Go/No-Go.",
+    "FIX 10 (treatment): Separate 2003 vs 2015 pharmacotherapy conflict; note null Global Deficit interaction on CREST.",
+    "FIX 11 (non sequiturs): Remove 0.0% self-citation causal claims.",
+    "FIX 12 (schizophrenia-spectrum card): State P-FCEAAC9B8E accurately without claiming blanket DSM-5 exclusion."
+  ],
+  "limitations": [
+    "Audited v1 hub draft (revision_count=0) against digest entries; all 12 fixes subsequently applied in revision_count=1 for v2 re-audit."
+  ]
+}

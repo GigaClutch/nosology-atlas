@@ -276,30 +276,40 @@ def cmd_mech_audit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any
         if analysis.research_depth
         else "N/A"
     )
+    from backend.agents.synthesis import build_analytics_summary_dict
+
+    analytics_json = json.dumps(
+        build_analytics_summary_dict(papers, extractions, analysis),
+        ensure_ascii=False,
+    )
     digest_lines = [
         f"# Independent Audit Bundle: {node.name} (`{slug}`)",
         f"- Status: `{node.status.value}` | Papers Surveyed: {len(papers)} | Deep Extracted: {len(extractions)} | Research Depth: {rd_str}",
         f"- Mechanical Gate: citations {mech.citations_valid}/{mech.citations_total} "
         f"({round(mech.citation_pass_rate * 100, 1)}%), verbatim quotes {mech.quotes_verified}/{mech.quotes_total} "
         f"({round(mech.quote_pass_rate * 100, 1)}%), missing_modules={mech.missing_modules}",
-        f"- Analytics: Validity={analysis.validity_index}, Controversy={analysis.controversy_index}, "
-        f"Cohesion={analysis.citation_matrix.cross_discipline_index} ({analysis.citation_matrix.resolved_reference_edges} links), "
-        f"WEIRD={analysis.weird_analysis.get('weird_pct')}%",
+        "",
+        "## Agent 5 Computed Analytics (Exact Ground Truth — Check All Draft Figures Against This)",
+        "```json",
+        analytics_json,
+        "```",
         "",
         "## Source Paper Digest (Deep-Extracted + Cited Surveyed Works)",
     ]
     for p in papers:
         ext = ext_by_id.get(p.id)
         if ext:
-            f_txt = "; ".join(f.claim[:150] for f in ext.key_findings[:3])
-            q_txt = " | ".join(f'"{q.quote[:140]}"' for q in ext.verbatim_excerpts if q.verified)
+            f_txt = "; ".join(f.claim[:260] for f in ext.key_findings[:4])
+            q_txt = " | ".join(f'"{q.quote[:180]}"' for q in ext.verbatim_excerpts if q.verified)
+            n_str = f"n={ext.sample_size}" if ext.sample_size else "n=N/A"
+            bps_str = f"bps=({ext.bps_bio:.2f}/{ext.bps_psycho:.2f}/{ext.bps_social:.2f})"
             digest_lines.append(
-                f"- [{p.id}] ({p.year}) {p.title[:110]} | disc={p.primary_discipline} | tier={ext.epistemic_tier.value} "
-                f"| findings: {f_txt}" + (f" | quotes: {q_txt}" if q_txt else "")
+                f"- [{p.id}] ({p.year}) {p.title[:120]} | disc={p.primary_discipline} | tier={ext.epistemic_tier.value} "
+                f"| {n_str} | {bps_str} | findings: {f_txt}" + (f" | quotes: {q_txt}" if q_txt else "")
             )
         elif p.id in cited_in_hub:
             digest_lines.append(
-                f"- [{p.id}] ({p.year}) {p.title[:110]} | disc={p.primary_discipline} | abstract: {p.abstract[:420]}"
+                f"- [{p.id}] ({p.year}) {p.title[:120]} | disc={p.primary_discipline} | abstract: {p.abstract[:560]}"
             )
 
     digest_lines.extend(
