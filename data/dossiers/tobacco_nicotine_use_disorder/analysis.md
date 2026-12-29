@@ -5,11 +5,12 @@ name: "Tobacco / Nicotine Use Disorder"
 run_id: "wave0_tobacco_nico"
 validity_index: 76.8
 controversy_index: 95.0
-cross_discipline_index: 52.6
-research_depth_score: 98.8
+cross_discipline_index: 68.9
+approach_cohesion_index: 45.8
+research_depth_score: 98.6
 research_depth_tier: "Comprehensive"
 weird_pct: 89.1
-generated_from_sha256: "ae5a4c470d27a6daab09935b98536faf3d006822dafc720f6a4c388f3b2f4979"
+generated_from_sha256: "ffa817b2ed07c1ea09dd89c7abb2afd0d1a1ad6b133cf8bbdf309687945d57d0"
 computed_at: "2026-12-29T14:01:08.011842+00:00"
 ---
 
@@ -23,25 +24,36 @@ computed_at: "2026-12-29T14:01:08.011842+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 22 (7.3%) |
 | Median Empirical Sample N | 416 |
-| Research Depth Score | 98.8 / 100 (Comprehensive) |
+| Research Depth Score | 98.6 / 100 (Comprehensive) |
 | Corpus Validity Index | 76.8 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 52.6 / 100 (1300 resolved links) |
-| BPS Framing Divergence | 72.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.9 / 100 (1170 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.8 / 100 |
+| BPS Framing Divergence | 59.9 / 100 |
 | WEIRD Institutional Share | 89.1% WEIRD / 10.9% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 58% | 28% | 14% |
+| Psychological | 50% | 38% | 12% |
+| Social & Population | 32% | 31% | 36% |
+| Philosophical & Critical | 5% | 67% | 28% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 49% | 32% | 19% |
-| Epidemiology & Public Health | 49% | 24% | 28% |
-| Neuroscience & Genetics | 83% | 11% | 6% |
-| Psychiatry & Clinical Medicine | 51% | 29% | 19% |
-| Clinical Psychology | 14% | 68% | 18% |
-| Sociology & Anthropology | 8% | 25% | 68% |
-| Philosophy of Psychiatry | 5% | 88% | 8% |
-| Lived Experience & Critical Psychiatry | 15% | 42% | 43% |
+| Epidemiology | 35% | 29% | 36% |
+| Psychiatry & Clinical Medicine | 36% | 42% | 21% |
+| Neuroscience | 82% | 16% | 2% |
+| Psychopharmacology | 82% | 12% | 7% |
+| Genetics & Genomics | 79% | 10% | 11% |
+| Clinical Psychology | 50% | 38% | 12% |
+| Philosophy of Psychiatry | 5% | 67% | 28% |
+| Public Health & Policy | 15% | 45% | 40% |
 
 ## Multi-Decade Research Trajectory
 

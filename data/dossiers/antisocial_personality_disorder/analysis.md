@@ -5,11 +5,12 @@ name: "Antisocial Personality Disorder"
 run_id: "survey_antisocial_p"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 88.5
-research_depth_score: 73.0
-research_depth_tier: "Substantial"
+cross_discipline_index: 46.2
+approach_cohesion_index: 38.5
+research_depth_score: 69.8
+research_depth_tier: "Moderate"
 weird_pct: 92.7
-generated_from_sha256: "1c2261a2bbdf7f14bd6f93dbba32bbf21948caf00b7bba42f31aa51ce0d5f020"
+generated_from_sha256: "e45add33722b5b0a88f0e184982f6190d14517974952521cd9eaa5e002e219f2"
 computed_at: "2026-12-29T14:29:43.352023+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:29:43.352023+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 73.0 / 100 (Substantial) |
+| Research Depth Score | 69.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 88.5 / 100 (374 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 46.2 / 100 (39 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.5 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.7% WEIRD / 7.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
@@ -67,7 +69,6 @@ computed_at: "2026-12-29T14:29:43.352023+00:00"
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Conduct Disorder | `SPECTRUM_OF` | OR 16.0 | `baseline_nosology` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 6.2 | `baseline_nosology` |
 | Opioid Use Disorder | `COMORBID_WITH` | OR 5.5 | `baseline_nosology` |
 | Stimulant Use Disorder | `COMORBID_WITH` | OR 5.2 | `baseline_nosology` |
 | Narcissistic Personality Disorder | `COMORBID_WITH` | OR 5.6 | `baseline_nosology` |

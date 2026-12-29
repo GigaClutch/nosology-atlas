@@ -28,6 +28,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "DE",
         "AT"
@@ -95,6 +96,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -160,10 +162,11 @@
       "citation_count": 240,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -221,10 +224,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10403847/",
       "is_open_access": true,
       "citation_count": 67,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -291,9 +297,13 @@
       "is_open_access": true,
       "citation_count": 63,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "GB"
       ],
@@ -327,12 +337,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061245/",
       "is_open_access": true,
       "citation_count": 120,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "TW"
       ],
@@ -398,10 +409,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9073575/",
       "is_open_access": true,
       "citation_count": 50,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "philosophy_of_psychiatry",
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -436,9 +451,13 @@
       "is_open_access": true,
       "citation_count": 108,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:18929686",
@@ -502,14 +521,49 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8134471/",
       "is_open_access": true,
       "citation_count": 48,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:30842284",
+        "PMID:32336400",
+        "PMID:28182017",
+        "PMID:23747961",
+        "PMID:19939326",
+        "PMID:28373122",
+        "PMID:25544024",
+        "PMID:22650379",
+        "PMID:24368143",
+        "PMID:27137745",
+        "PMID:32489141",
+        "PMID:23732841",
+        "PMID:32860907",
+        "PMID:22574736",
+        "PMID:22264360",
+        "PMID:20971474",
+        "PMID:30336704",
+        "PMID:19570932",
+        "PMID:27902832",
+        "PMID:16060799",
+        "PMID:31751666",
+        "PMID:31932230",
+        "PMID:31774490",
+        "PMID:31690936",
+        "PMID:31719641",
+        "PMID:32019892",
+        "PMID:25915035",
+        "PMID:25178749",
+        "PMID:27343883",
+        "PMID:28135689"
+      ],
       "abstract": "Irritability cuts across many pediatric disorders and is a common presenting complaint in child psychiatry; however, its neural mechanisms remain unclear. One core pathophysiological deficit of irritability is aberrant responses to frustrative nonreward. Here, we conducted a preliminary fMRI study to examine the ability of functional connectivity during frustrative nonreward to predict irritability in a transdiagnostic sample. This study included 69 youths (mean age = 14.55 years) with varying levels of irritability across diagnostic groups: disruptive mood dysregulation disorder (n = 20), attention-deficit/hyperactivity disorder (n = 14), anxiety disorder (n = 12), and controls (n = 23). During fMRI, participants completed a frustrating cognitive flexibility task. Frustration was evoked by manipulating task difficulty such that, on trials requiring cognitive flexibility, \"frustration\" blocks had a 50% error rate and some rigged feedback, while \"nonfrustration\" blocks had a 10% error rate. Frustration and nonfrustration blocks were randomly interspersed. Child and parent reports of the affective reactivity index were used as dimensional measures of irritability. Connectome-based…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -544,6 +598,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -582,6 +637,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -620,6 +676,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "CA"
@@ -655,10 +712,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060970/",
       "is_open_access": true,
       "citation_count": 43,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -692,10 +750,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769590/",
       "is_open_access": true,
       "citation_count": 42,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "epidemiology",
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -730,10 +792,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6408218/",
       "is_open_access": true,
       "citation_count": 98,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -768,10 +833,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7889729/",
       "is_open_access": true,
       "citation_count": 38,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -806,14 +875,47 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5860673/",
       "is_open_access": true,
       "citation_count": 90,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:26786551",
+        "PMID:25440309",
+        "PMID:18434926",
+        "PMID:24342388",
+        "PMID:22928674",
+        "PMID:26095766",
+        "PMID:17056393",
+        "PMID:16492262",
+        "PMID:20161376",
+        "PMID:23377638",
+        "PMID:26259142",
+        "PMID:11433077",
+        "PMID:26771832",
+        "PMID:18154912",
+        "PMID:19570932",
+        "PMID:9204677",
+        "PMID:18434925",
+        "PMID:17199773",
+        "PMID:21123313",
+        "PMID:29145753",
+        "PMID:26218424",
+        "PMID:15381685",
+        "PMID:19874427",
+        "PMID:26210331",
+        "PMID:26210332",
+        "PMID:22574736",
+        "PMID:22540388",
+        "PMID:24443797",
+        "PMID:26783943"
+      ],
       "abstract": "Objective Advances in developmentally sensitive measurement have enabled differentiation of normative versus clinically salient irritability in early childhood. However, clinical application of these measures is still nascent. The authors developed an optimized model of clinically salient irritable behaviors at preschool age. Based on this model, the authors derived an empirically based cutoff in relation to concurrent DSM-5 irritability-related disorders (i.e., oppositional defiant disorder, disruptive mood dysregulation disorder, other depressive disorders) and used longitudinal models to test the predictive validity of the cutoff for impairment and irritability trajectories and later DSM disorders. Method Preschool children oversampled for irritability were followed over 3 time points into early school age (N = 425; mean age at baseline 4.7 years, mean follow-up 2.9 years). Mothers reported on children's irritability using the developmentally validated Multidimensional Assessment of Profile of Disruptive Behavior (MAP-DB) Temper Loss scale, impairment using the Family Life Impairment Scale, and DSM categories using the Preschool Age Psychiatric Assessment and the Schedule for…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -844,10 +946,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4779288/",
       "is_open_access": true,
       "citation_count": 88,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US",
         "GB"
@@ -886,6 +991,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -942,10 +1048,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8863995/",
       "is_open_access": true,
       "citation_count": 33,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -980,10 +1089,12 @@
       "citation_count": 32,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "philosophy_of_psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US",
         "BR"
@@ -1020,9 +1131,12 @@
       "is_open_access": true,
       "citation_count": 30,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "MX"
@@ -1062,6 +1176,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:19878688",
@@ -1120,10 +1235,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409953/",
       "is_open_access": true,
       "citation_count": 75,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "GB",
         "US"
@@ -1190,10 +1306,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463172/",
       "is_open_access": true,
       "citation_count": 27,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -1254,10 +1373,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5832681/",
       "is_open_access": true,
       "citation_count": 72,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1293,9 +1413,12 @@
       "is_open_access": true,
       "citation_count": 24,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -1331,9 +1454,12 @@
       "is_open_access": true,
       "citation_count": 23,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1368,10 +1494,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10170868/",
       "is_open_access": true,
       "citation_count": 22,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "GB"
@@ -1402,10 +1529,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219916/",
       "is_open_access": true,
       "citation_count": 22,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Autism spectrum disorder (ASD) is a neurodevelopmental disorder with social communication deficits, restricted interests, and repetitive behaviours. In this lifelong condition the core features that cause impairment may also be expanded by behavioural and emotional problems. Individuals with ASD are likely to experience a higher prevalence of common mental disorders compared to the typically developed individuals. This high epidemiological burden of various psychiatric disorders among ASD population encourages further research and improvement in diagnostic practise in ASD and comorbid disorders. In this brief research report of a cross-sectional study, I aimed to estimate the psychiatric comorbidity prevalence and describe their general characteristics in children with ASD in the Autism Centre in Montenegro. The study population consisted of 152 patients who were diagnosed with ASD, 117 male and 35 female, and the mean age (SD) was 8.02 (4.26). In this brief research report prevalence of children with ASD with at least one psychiatric comorbidity was 36.84%. Only one psychiatric comorbidity disorder was reported in 17.16%, two in 9.87%, three in 8.55%, and in 0.66% patients four…",
@@ -1438,12 +1568,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4764804/",
       "is_open_access": true,
       "citation_count": 61,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Nonepisodic irritability is a common and impairing problem, leading to the development of the diagnoses severe mood dysregulation (SMD) and disruptive mood dysregulation disorder (DMDD). No psychosocial therapies have been formally evaluated for either, with medication being the most common treatment. This study examined the feasibility and efficacy of a joint parent-child intervention for SMD. Method A total of 68 participants aged 7 to 12 years with attention-deficit/hyperactivity disorder (ADHD) and SMD were randomly assigned to the 11-week therapy or community-based psychosocial treatment. All participants were first stabilized on psychostimulant medication by study physicians. Of the participants, 56 still manifested impairing SMD symptoms and entered the therapy phase. Masked evaluators assessed participants at baseline, midpoint, and endpoint, with therapy participants reassessed 6 weeks later. Results All but 2 therapy participants attended the majority of sessions (n = 29), with families reporting high levels of satisfaction. The primary outcome of change in mood symptoms using the Mood Severity Index (MSI) did not reach significance except in the subset…",
@@ -1476,10 +1607,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9630440/",
       "is_open_access": true,
       "citation_count": 20,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -1512,12 +1647,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800381/",
       "is_open_access": true,
       "citation_count": 57,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1581,12 +1717,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800387/",
       "is_open_access": true,
       "citation_count": 54,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology",
+        "developmental_psychology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -1639,9 +1777,13 @@
       "is_open_access": true,
       "citation_count": 51,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Purpose of review Chronic, severe irritability is a common presenting problem in children and adolescents. Disruptive mood dysregulation disorder (DMDD) was added to the DSM-5 in recognition of this public health need. Currently there are no well-established, evidence-based pharmacological or psychosocial treatments specifically for DMDD. Here, we focus on psychosocial interventions. In addition to reviewing published research, we present preliminary, open trial data on a novel exposure-based cognitive-behavioral therapy (CBT) targeting severe irritability, as is present in DMDD. Recent findings In the published literature, parent management training (PMT) comprises parent-based interventions designed to treat youth disruptive behavior. Child-based interventions for disruptive behavior include CBT focused on social cognition and problem-solving. Based on identified treatment gaps for severe irritability in children and adolescents, novel psychosocial interventions are being developed. We have developed a CBT for severe irritability that integrates exposure techniques, drawn from anxiety treatment, with selected PMT techniques. Data from an open pilot trial ( N =10) suggest…",
@@ -1674,10 +1816,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3581334/",
       "is_open_access": true,
       "citation_count": 110,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "phenomenology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -1734,12 +1880,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800380/",
       "is_open_access": true,
       "citation_count": 49,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology",
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1805,14 +1953,49 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800388/",
       "is_open_access": true,
       "citation_count": 46,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:24886005",
+        "PMID:19000625",
+        "PMID:20377358",
+        "PMID:22024005",
+        "PMID:25327938",
+        "PMID:6187540",
+        "PMID:22015709",
+        "PMID:22548898",
+        "PMID:24285346",
+        "PMID:18827722",
+        "PMID:24996119",
+        "PMID:25433097",
+        "PMID:24290463",
+        "PMID:21561628",
+        "PMID:24886003",
+        "PMID:23377638",
+        "PMID:25504765",
+        "PMID:26259142",
+        "PMID:21624476",
+        "PMID:24342851",
+        "PMID:25676913",
+        "PMID:16472412",
+        "PMID:24239048",
+        "PMID:19710631",
+        "PMID:19318881",
+        "PMID:23798350",
+        "PMID:11430841",
+        "PMID:22423352",
+        "PMID:23795886",
+        "PMID:18513364"
+      ],
       "abstract": "Objective Reward-processing abnormalities are thought to be a key feature of various psychiatric disorders and may also play a role in disruptive mood dysregulation disorder (DMDD), a new diagnosis in DSM-5. In the current study, we used event-related potentials (ERP) sensitive to monetary gains (i.e., the reward positivity [RewP]) and losses (i.e., the N200) to examine associations between symptoms of DMDD during early childhood and later reward processing during preadolescence. Methods To assess early emerging DMDD symptoms in a large longitudinal community sample (n=373) of 3-year old children, we administered a diagnostic interview, Preschool Age Psychiatric Assessment (PAPA) with parents. At a later assessment, ∼6 years later, children completed a monetary reward task while an electroencephalogram (EEG) was recorded. Children's lifetime history of psychopathology was also assessed at that time using Kiddie-Schedule of Affective Disorders and Schizophrenia (K-SADS) with the child and parent. Results Multiple regression analyses revealed that age 3 DMDD symptoms predicted an enhanced RewP to monetary rewards in preadolescence. This association is independent of demographics and…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1843,10 +2026,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9719109/",
       "is_open_access": true,
       "citation_count": 20,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1912,10 +2098,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9686453/",
       "is_open_access": true,
       "citation_count": 19,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1950,10 +2140,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7949376/",
       "is_open_access": true,
       "citation_count": 18,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2019,10 +2210,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9646924/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2086,9 +2280,12 @@
       "is_open_access": true,
       "citation_count": 12,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2123,13 +2320,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692198/",
       "is_open_access": true,
       "citation_count": 42,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "epidemiology_public_health",
-        "psychiatry"
+        "psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -2196,9 +2394,13 @@
       "is_open_access": true,
       "citation_count": 42,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2233,13 +2435,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4480202/",
       "is_open_access": true,
       "citation_count": 98,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "clinical_psychology",
+        "developmental_psychology",
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US",
         "GB"
@@ -2298,10 +2501,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6016730/",
       "is_open_access": true,
       "citation_count": 39,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2336,9 +2542,12 @@
       "is_open_access": true,
       "citation_count": 8,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2373,12 +2582,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800385/",
       "is_open_access": true,
       "citation_count": 36,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology",
+        "epidemiology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -2441,10 +2652,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5305694/",
       "is_open_access": true,
       "citation_count": 35,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2510,10 +2722,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5278560/",
       "is_open_access": true,
       "citation_count": 35,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -2570,10 +2786,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143431/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2609,9 +2828,13 @@
       "is_open_access": true,
       "citation_count": 6,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2648,6 +2871,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2686,6 +2910,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -2719,10 +2944,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242926/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "NO"
       ],
@@ -2761,6 +2987,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -2795,16 +3022,50 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10602729/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "KR",
         "DK"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:30213776",
+        "PMID:17576282",
+        "PMID:28274677",
+        "PMID:26892942",
+        "PMID:17714371",
+        "PMID:21183456",
+        "PMID:28192770",
+        "PMID:24893734",
+        "PMID:23026912",
+        "PMID:34147585",
+        "PMID:9204677",
+        "PMID:23377638",
+        "PMID:26745832",
+        "PMID:17210136",
+        "PMID:18337401",
+        "PMID:33432073",
+        "PMID:10827445",
+        "PMID:11287379",
+        "PMID:24188148",
+        "PMID:22574736",
+        "PMID:23765157",
+        "PMID:23906351",
+        "PMID:27685191",
+        "PMID:31541675",
+        "PMID:25907358",
+        "PMID:16262989",
+        "PMID:24443797",
+        "PMID:18423093",
+        "PMID:17408704",
+        "PMID:15641418"
+      ],
       "abstract": "Introduction Irritability, characterized by a tendency to exhibit increased anger, is a common clinical problem in youth. Irritability is a significant clinical issue in youth with various psychiatric diagnoses, especially disruptive behavior, and mood disorders (Attention-Deficit/Hyperactivity Disorder, Oppositional Defiant Disorder, Conduct Disorder, and Disruptive Mood Dysregulation Disorder). Although there have been previous studies focusing on functional alteration in the amygdala related to irritability, there is no comprehensive model between emotional, neuronal, and behavioral characteristics. Methods Using an functional magnetic resonance imaging (fMRI) procedure, we investigated the relationships between behavioral irritability, selective impairments in processing facial emotions and the amygdala neural response in youth with increased irritability. Fifty-nine youth with disruptive mood and behavior disorder completed a facial expression processing task with an event-related fMRI paradigm. The severity of irritability was evaluated using the Affective Reactivity Index. Results In the result of behavioral data, irritability, and reaction time (RT) differences between…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -2835,10 +3096,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6859218/",
       "is_open_access": true,
       "citation_count": 23,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA"
@@ -2906,9 +3168,12 @@
       "is_open_access": true,
       "citation_count": 23,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2943,10 +3208,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4990411/",
       "is_open_access": true,
       "citation_count": 23,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -3006,10 +3272,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9719110/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB",
@@ -3046,12 +3313,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6720991/",
       "is_open_access": true,
       "citation_count": 14,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "GB",
         "DE"
@@ -3086,10 +3352,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5658126/",
       "is_open_access": true,
       "citation_count": 11,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -3121,9 +3388,12 @@
       "is_open_access": true,
       "citation_count": 30,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -3153,10 +3423,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4254488/",
       "is_open_access": true,
       "citation_count": 16,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "history_of_psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3191,10 +3465,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 11,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -3233,6 +3508,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NO",
         "SE"
@@ -3267,10 +3543,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 4,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "BE"
@@ -3303,10 +3580,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 3,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3341,10 +3622,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 7,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES"
       ],
@@ -3376,10 +3658,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "KR"
       ],
@@ -3411,10 +3694,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8142276/",
       "is_open_access": true,
       "citation_count": 18,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "TW",
         "US"
@@ -3450,10 +3736,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9729410/",
       "is_open_access": true,
       "citation_count": 16,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3489,6 +3776,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CH",
         "DE"
@@ -3522,10 +3810,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311645/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TW"
       ],
@@ -3560,10 +3849,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7085277/",
       "is_open_access": true,
       "citation_count": 44,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -3629,9 +3919,12 @@
       "is_open_access": true,
       "citation_count": 11,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NO"
       ],
@@ -3670,6 +3963,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3730,9 +4024,12 @@
       "is_open_access": true,
       "citation_count": 72,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Disruptive mood dysregulation disorder (DMDD), a newcomer to psychiatric nosology, addresses the need for improved classification and treatment of children exhibiting chronic nonepisodic irritability and severe temper outbursts. In recent years, many of these children have been diagnosed with bipolar disorder, despite the lack of distinct mood episodes. This diagnostic practice has raised concerns, in part because of the escalating prescription of atypical antipsychotics. This article provides an overview of the limited literature on DMDD, including its history and relevant studies of assessment and treatment. A case study is included to illustrate key points, including diagnostic issues that clinicians may encounter when considering a diagnosis of DMDD.",
@@ -3761,10 +4058,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4999081/",
       "is_open_access": true,
       "citation_count": 21,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3828,10 +4126,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4470558/",
       "is_open_access": true,
       "citation_count": 42,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BR"
       ],
@@ -3895,10 +4194,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 145,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "cognitive_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -3961,12 +4264,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 116,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "clinical_psychology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "MX"
@@ -4028,9 +4333,13 @@
       "is_open_access": false,
       "citation_count": 27,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -4065,10 +4374,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 72,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -4101,10 +4414,12 @@
       "citation_count": 61,
       "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology",
+        "phenomenology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4140,9 +4455,12 @@
       "is_open_access": false,
       "citation_count": 24,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "FR",
         "CA"
@@ -4175,9 +4493,12 @@
       "is_open_access": false,
       "citation_count": 14,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -4212,12 +4533,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9073144/",
       "is_open_access": true,
       "citation_count": 20,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "BR",
         "US"
@@ -4250,10 +4573,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9179962/",
       "is_open_access": true,
       "citation_count": 10,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TW"
       ],
@@ -4288,10 +4612,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10530700/",
       "is_open_access": true,
       "citation_count": 38,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -4351,10 +4676,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800382/",
       "is_open_access": true,
       "citation_count": 35,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4389,10 +4717,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5408904/",
       "is_open_access": true,
       "citation_count": 29,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "BR"
       ],
@@ -4450,9 +4779,13 @@
       "is_open_access": true,
       "citation_count": 37,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "genetics",
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Disruptive mood dysregulation disorder (DMDD) is a new diagnosis in the DSM-5. Youth with a family history of bipolar disorder (BD) are at increased risk for BD and non-bipolar psychopathology. No studies to date have examined rates of DMDD among offspring of parents with BD. This study examines the risk for DMDD in offspring of parents with BD compared to community controls and considers rates of chronic irritability (independent of a DMDD diagnosis) across diagnoses in youth with parents with BD. Method Modified DMDD criteria were applied post hoc to 375 offspring of parents with BD and 241 offspring, aged 6 to 17 years, of community control parents. We calculated odds ratios using generalized linear mixed models. In addition, we explored associations with a severe chronic irritability phenotype and various diagnoses in the high-risk cohort. Results Offspring of parents with BD were more likely to meet criteria for DMDD than were the offspring of community control parents (Odds ratio [OR] = 8.3, 6.7% vs. 0.8%), even when controlling for demographic variables and comorbid parental diagnoses (OR = 5.4). They also had higher rates of chronic irritability compared to…",
@@ -4484,6 +4817,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4518,10 +4852,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 20,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "CA"
@@ -4581,10 +4916,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4622,6 +4958,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4657,6 +4994,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. The Metaphysics of Natural Kinds\n\nThe principal metaphysical questions concerning natural kinds are\nfourfold. First, are the kinds that we think of as\n‘natural’ kinds genuinely natural ? Or are our\nclassification processes more anthropocentric than that? Secondly, are\nour natural kind classifications really classifications into\n kinds ? Thirdly, what are natural kinds? Are natural kinds any\nsort of entity at all? Are they basic ontological entities or are they\nderived from or reducible to other entities (e.g., universals)?\nFourthly, do natural kinds have essences?\n\nAs regards the first question, the general problem is to determine\nwhich of the kinds to which science makes appeal, if any, correspond\nto real natural kinds—those existing in nature, so to\nspeak—and which of these kinds are merely\nconventional—those whose boundaries are fixed by us rather than\nnature. The second question builds on the first by noting that in\naddition to classifying things in a natural way, classification by\nnatural kinds, is also classification of things into kinds. What then\nis it to classify by kind? The third question leads one to ask: if\nnatural kinds are genuinely natural and genuinely kinds, wh",
@@ -4690,6 +5028,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Terminology\n\nThe language here is highly contentious. There are exceptions, but in\na long history mental disorders or illnesses have been characterized\nas “evil”, “sinful”, and “willful\nerror” or, at the very least, regarded as unwelcome\n misfortune. [ 1 ] \n With some regularity, conditions listed in the “ Diagnostic\nand Statistical Manual of Mental Disorders ” (DSM) of the\nAmerican Psychiatric Association (APA 2013) and the\n“ International Classification of Disease ” (ICD)\nof the World Health Organization (WHO 2020) have provided new\nclassificatory titles and terminology, such revisions often solely\naimed at reducing negative and stigmatizing associations. Authors\ncited in what follows use “mental disorder”,\n“psychiatric disability”, “psychiatric\ndisorder”, “mental illness”, “madness”,\n“psychopathology”, and “neuro-atypicality”.\nControversy attaches to these terms, as it does to particular\ndiagnostic labels (such as “schizophrenia”). Because some\nwould question whether these mental differences are forms of illness\nor disorder at all, the more neutral but rarely used, “mental\ndifference” perhaps better accommodates each side of this\ncontroversy, so the choice of “disorder” here ",
@@ -4722,10 +5061,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8952815/",
       "is_open_access": true,
       "citation_count": 14,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA"
@@ -4783,12 +5123,40 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8667706/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:27665279",
+        "PMID:22001355",
+        "PMID:24810411",
+        "PMID:25583914",
+        "PMID:26493100",
+        "PMID:21056345",
+        "PMID:26777270",
+        "PMID:31342443",
+        "PMID:24019412",
+        "PMID:24163185",
+        "PMID:21410480",
+        "PMID:10518076",
+        "PMID:20080394",
+        "PMID:27414813",
+        "PMID:20395649",
+        "PMID:29411031",
+        "PMID:27187986",
+        "PMID:26928125",
+        "PMID:15738468",
+        "PMID:27346929",
+        "PMID:25207264",
+        "PMID:24866985",
+        "PMID:23580043",
+        "PMID:27430360",
+        "PMID:20373222",
+        "PMID:12801070"
+      ],
       "abstract": "Fetal alcohol spectrum disorder (FASD) is an umbrella term used to describe the set of conditions that result from prenatal alcohol exposure (PAE) that lead to cognitive impairment, neurodevelopmental delays, socioemotional and behavioral problems, medical complications, and/or secondary disabilities. In addition, various internalizing and externalizing disorders share similar symptoms with FASD, resulting in misdiagnoses and/or missed diagnosis of FASD. This is amplified for Black youths due to the later onset of referral for assessment and lower frequency of referral to specialty clinics. This clinical case report depicts a misdiagnosis and a missed diagnosis of FASD in a 10-year-old African American patient, who was referred for neuropsychological evaluation. Diagnoses at the time of referral included attention-deficit/hyperactivity disorder (ADHD), oppositional defiant disorder (ODD), and disruptive mood dysregulation disorder (DMDD). Upon completion of a comprehensive evaluation, the patient's diagnoses changed to neurodevelopmental disorder associated with prenatal alcohol exposure, intellectual disability (ID), ADHD, and unspecified depressive disorder, leading to referral…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -4819,12 +5187,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7879084/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BR",
         "US"
@@ -4861,9 +5230,12 @@
       "is_open_access": true,
       "citation_count": 3,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -4902,6 +5274,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -4934,10 +5307,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5510040/",
       "is_open_access": true,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4969,10 +5346,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3496809/",
       "is_open_access": true,
       "citation_count": 47,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5037,10 +5415,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13420595/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5107,9 +5488,13 @@
       "is_open_access": true,
       "citation_count": 0,
       "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "GB"
       ],
@@ -5174,9 +5559,12 @@
       "is_open_access": true,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA",
         "US"
@@ -5213,9 +5601,12 @@
       "is_open_access": true,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB",
         "DE"
@@ -5247,9 +5638,12 @@
       "is_open_access": true,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "critical_psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES"
       ],
@@ -5285,9 +5679,12 @@
       "is_open_access": true,
       "citation_count": 5,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -5318,10 +5715,11 @@
       "open_access_url": "",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -5352,10 +5750,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 3,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5406,9 +5807,12 @@
       "is_open_access": false,
       "citation_count": 2,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5439,9 +5843,12 @@
       "is_open_access": false,
       "citation_count": 1,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5479,6 +5886,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -5513,9 +5921,13 @@
       "is_open_access": false,
       "citation_count": 5,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -5552,6 +5964,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5587,6 +6000,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In 2013, a version of the Diagnostic and Statistical Manual of Mental Disorders (DSM), having number 5, was published. The DSM is a textbook which aims to present diagnostic criteria for each psychiatric disorder recognized by the U.S. healthcare system. The DSM-5 comprises the most updated diagnostic criteria of psychiatric disorders as well as their description, and provides a common language for clinicians to communicate about the patients. Diagnostic criteria of the DSM-5 have been popular all over the world, including countries where the ICD-10 classification is obligatory, and are widely used for clinical and neurobiological research in psychiatry. In this article, two chapters of the DSM-5 pertained to mood (affective) disorders are presented, such as \"Bipolar and related disorders\" and \"Depressive disorders\" replacing the chapter titled \"Mood disorders\" in the previous version of DSM-IV. The aim of this article is to discuss a structure of new classification, to point out differences compared with previous version (DSM-IV). New diagnostic categories, such as e.g. disruptive mood dysregulation disorder or premenstrual dysphoric disorder were depicted as well as some…",
@@ -5623,6 +6037,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5652,12 +6067,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11862378/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",
@@ -5690,6 +6106,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "AU"
@@ -5725,12 +6142,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11795450/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "FR",
         "CA"
@@ -5766,10 +6184,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800383/",
       "is_open_access": true,
       "citation_count": 18,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB",
         "US"
@@ -5803,10 +6225,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462715/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5871,12 +6296,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13355105/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -5912,6 +6338,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "CN"
       ],
@@ -5943,10 +6370,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3235717/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "lived_experience_critical",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -6011,9 +6441,13 @@
       "is_open_access": false,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "DE",
@@ -6045,10 +6479,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "public_health",
+        "critical_psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The current article discusses the diagnosis of bipolar disorder in children throughout the years as it has evolved, focusing on very early-onset and early-onset bipolar disorder. Proper care of children with bipolar disorder requires a thorough understanding of the subtleties in symptoms at different developmental ages, as well as a shift in diagnostic thinking, which grew to include disruptive mood dysregulation disorder (DMDD). DMDD was added to address potential overdiagnosis of an already unusual diagnosis in young children. Critical discussion of risk factors, protective factors, and lack of data to support protective factors in the literature follows. Implications for advanced practice RNs are included, as these children transition from pediatric practice to adult practice. [Journal of Psychosocial Nursing and Mental Health Services, 57(9), 32-37.].",
@@ -6078,9 +6516,13 @@
       "is_open_access": false,
       "citation_count": 4,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "critical_psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "This article explores a new diagnosis in the Diagnostic and Statistical Manual of Mental Disorders (5th ed.)-disruptive mood dysregulation disorder (DMDD). Frequent comorbidities of DMDD include oppositional defiant disorder and attention-deficit/hyperactivity disorder. The evolution of DMDD and how this diagnostic category may remedy an overdiagnosis of pediatric bipolar disorder are discussed.",
@@ -6110,9 +6552,12 @@
       "is_open_access": false,
       "citation_count": 4,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "critical_psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -6145,10 +6590,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 32,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6183,12 +6632,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 33,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "AU"
       ],
@@ -6254,12 +6702,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 24,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -6322,10 +6769,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7153642/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -6364,6 +6814,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA",
         "FR"
@@ -6400,9 +6851,12 @@
       "is_open_access": true,
       "citation_count": 7,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6435,10 +6889,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10836566/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Introduction Depression rates in children/adolescents in the United States have increased in the last 10 years. Fluoxetine and escitalopram are the only 2 antidepressants approved for the treatment of major depression disorder (MDD) in children/adolescents. In adults, some antipsychotics are approved for augmented treatment of MDD. However, there is limited research on antipsychotic augmentation in child/adolescent MDD. Methods This retrospective chart review evaluated antipsychotic prescribing for MDD in hospitalized patients aged 4 to 17 years to determine the frequency of prescribing antipsychotics for MDD and what factors influence the addition of an antipsychotic. For inclusion, patients were diagnosed with MDD and not on an antidepressant or antipsychotic before admission. Binomial logistic regression was used to analyze variables with prescribed antipsychotics as the dependent variable. Results There were 6.8% of patients prescribed an antipsychotic. Binomial logistic regression analysis found that increased age (odds ratio [OR] 1.28; 95% CI = 1.045, 1.568; P = .017) and multiple admissions within 1 year (OR 3.277; 95% CI = 2.283, 4.705; P Discussion Careful consideration…",
@@ -6473,6 +6930,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -6507,10 +6965,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10324336/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IT"
       ],
@@ -6545,10 +7007,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12573436/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "clinical_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "IT"
       ],
@@ -6586,6 +7052,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6624,6 +7091,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA",
         "FR"
@@ -6660,9 +7128,13 @@
       "is_open_access": true,
       "citation_count": 20,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychopharmacology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA",
         "FR"
@@ -6702,6 +7174,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective The aim of this study was to evaluate the reliability and validity of the Schedule for Affective Disorders and Schizophrenia for School-Age ChildrenPresent and Lifetime Version, DSM-5 November 2016 -Turkish Adaptation (K-SADS-PL-DSM-5-T). METHOD: A total of 150 children and adolescents between 6 and 17 years of age were assessed with K-SADS-PL-DSM-5-T. The degree of agreement between the DSM-5 criteria diagnoses and the K-SADS-PL-DSM-5-T diagnoses were considered as the measure of consensus validity. In addition, concurrent validity was examined by analyzing the correlation between the diagnoses on K-SADS-PL-DSM-5-T and relevant scales. Interrater reliabilities were assessed on randomly selected 20 participants. Likewise, randomly selected 20 other participants were interviewed with K-SADS-PL-DSM-5-T three weeks after the first interview to evaluate test-retest reliability. RESULTS: The consistency of diagnoses was almost perfect for eating disorders, selective mutism and autism spectrum disorder (κ=0.92-1.0), substantial for elimination disorders, obsessive-compulsive disorder, oppositional defiant disorder, generalized anxiety disorder, social anxiety disorder…",
@@ -6734,6 +7207,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -6763,12 +7237,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 48,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -6833,6 +7308,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6867,14 +7343,48 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 40,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:23111466",
+        "PMID:19852843",
+        "PMID:25178749",
+        "PMID:16958570",
+        "PMID:12661881",
+        "PMID:10834768",
+        "PMID:9089123",
+        "PMID:6732424",
+        "PMID:16195947",
+        "PMID:8277950",
+        "PMID:23919416",
+        "PMID:12784827",
+        "PMID:19544748",
+        "PMID:23377638",
+        "PMID:15487598",
+        "PMID:21298306",
+        "PMID:10218265",
+        "PMID:17924183",
+        "PMID:11085758",
+        "PMID:24084812",
+        "PMID:18205967",
+        "PMID:25524791",
+        "PMID:18473643",
+        "PMID:20837980",
+        "PMID:21672494",
+        "PMID:25655147",
+        "PMID:23140653",
+        "PMID:8936917",
+        "PMID:14658739",
+        "PMID:22689649"
+      ],
       "abstract": "DSM-5 Disruptive Mood Dysregulation Disorder (DMDD) is a controversial new diagnosis. The DSM-5 conceptualizes DMDD as persistent and chronic, but the stability of the two DMDD symptoms (irritable-angry mood and temper outbursts) over time is not known. Mothers rated DMDD symptoms in a population-based sample of 376 children (54 % male) evaluated at 6-12 years (M 9) and again an average of 8 years later (M 16). Mean scores on irritable-angry mood plus temper outbursts at baseline and follow-up were below sometimes a problem, but were higher at baseline than follow-up. Irritable-angry mood and temper outbursts were both often or very often a problem for 9 % of children at baseline, 6 % at follow-up, and 3 % at baseline and follow-up. Only 29 % of children whose baseline symptoms were often or very often continued to have follow-up symptoms at this level (remission rate 71 %). Less than half (45 %) of the children whose symptoms were often or very often at follow-up had these symptoms 8 years earlier (55 % new cases). Our finding of 71 % remission and 55 % new cases indicates instability of DMDD symptoms over an 8-year period. However, the finding that 29 % still had symptoms often…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -6905,10 +7415,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6944,9 +7457,12 @@
       "is_open_access": false,
       "citation_count": 8,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective This study aimed to evaluate prescribing patterns of antipsychotic medication and factors that predict duration of use among low-income, preschool-age children. Methods State Medicaid claims from 2012 to 2017 were used to identify antipsychotic medication use for children ICD-9 and ICD-10 codes were used to describe child diagnoses. Descriptive and multivariable analyses were used to determine patterns of antipsychotic medication use and factors that predicted duration of use. Results In 2012, 316 children 4 years of exposure. Almost one-third (N=97, 31%) received polypharmacy of four or more medication classes, and 42% (N=131) received metabolic screening. Being male, being in foster care, and having a diagnosis of ASD or disruptive mood dysregulation disorder were significantly associated with duration of use of antipsychotic medications; race-ethnicity was not significantly associated with duration of use. Emergency department visits (N=277, 88%) and inpatient hospitalizations (N=107, 34%) were observed during the study period. Conclusions Many preschoolers received antipsychotic medications for substantial periods. Further research is needed to identify…",
@@ -6974,12 +7490,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7013,9 +7530,12 @@
       "is_open_access": false,
       "citation_count": 7,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7053,6 +7573,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "CA"
@@ -7088,9 +7609,13 @@
       "is_open_access": false,
       "citation_count": 7,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "clinical_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7122,10 +7647,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 32,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TW"
       ],
@@ -7157,10 +7685,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CN"
       ],
@@ -7191,10 +7722,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TW"
       ],
@@ -7228,10 +7762,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NO"
       ],
@@ -7265,9 +7802,12 @@
       "is_open_access": false,
       "citation_count": 6,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7306,6 +7846,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7338,10 +7879,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 5,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -7375,14 +7917,43 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 5,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:34322943",
+        "PMID:18985136",
+        "PMID:9363580",
+        "PMID:11280420",
+        "PMID:25454356",
+        "PMID:29483341",
+        "PMID:36680626",
+        "PMID:34195911",
+        "PMID:33440203",
+        "PMID:21183456",
+        "PMID:19254075",
+        "PMID:35247998",
+        "PMID:24867488",
+        "PMID:18954158",
+        "PMID:16755332",
+        "PMID:32396664",
+        "PMID:31600586",
+        "PMID:34356575",
+        "PMID:34827398",
+        "PMID:35045799",
+        "PMID:23796269",
+        "PMID:28398816",
+        "PMID:36584298",
+        "PMID:34789360",
+        "PMID:34147585",
+        "PMID:23644002",
+        "PMID:33294965"
+      ],
       "abstract": "Objective This study aimed to investigate social cognition and empathy properties in children among Disruptive Mood Dysregulation Disorder (DMDD) + Attention and Hyperactivity Disorder(ADHD); ADHD and healthy controls from Türkiye. Methods Twenty-two children with DMDD were compared to matched 30 children with ADHD and 60 healthy controls. We administered Affective Reactivity Index (ARI), KaSi Empathy Scale, Kiddie-SADS, and Reading Mind in the Eyes Test (RMET) to evaluate Theory of Mind skills to all study participants. Results DMDD + ADHD group had lower performance in ToM skills and empathy than in two groups. The ARI scores were found to be statistically significantly higher in the DMDD group than in two groups. It was also found that ARI, empathy, and ToM scores were significantly related in children with DMDD + ADHD. Conclusion These results might be important to understand the difficulties in social functioning and interpersonal relationship in children with DMDD and ADHD. Children with DMDD may attend specific therapeutic programs which include specific techniques in social cognition, emotion regulation, and irritability.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -7411,9 +7982,13 @@
       "is_open_access": false,
       "citation_count": 5,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7449,9 +8024,12 @@
       "is_open_access": false,
       "citation_count": 28,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "MX"
       ],
@@ -7489,6 +8067,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -7521,10 +8100,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 4,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "FR"
       ],
@@ -7559,10 +8142,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 4,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "AU"
       ],
@@ -7594,12 +8178,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 4,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -7638,6 +8221,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7672,10 +8256,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 21,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -7710,12 +8298,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 19,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology",
+        "epidemiology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -7746,10 +8336,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TW"
       ],
@@ -7783,10 +8376,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "ES",
         "US"
@@ -7823,6 +8419,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7861,6 +8458,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "CA"
@@ -7894,9 +8492,12 @@
       "is_open_access": false,
       "citation_count": 4,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -7930,6 +8531,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",

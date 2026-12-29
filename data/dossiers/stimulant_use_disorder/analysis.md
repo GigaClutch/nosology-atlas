@@ -5,11 +5,12 @@ name: "Stimulant Use Disorder"
 run_id: "wave0_stimulant_us"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 44.8
-research_depth_score: 56.5
+cross_discipline_index: 46.7
+approach_cohesion_index: 25.4
+research_depth_score: 57.2
 research_depth_tier: "Moderate"
 weird_pct: 94.9
-generated_from_sha256: "8f30ca911d0534a05d4e780aca9d82a2d5115a0376511136d6c84a04be95464b"
+generated_from_sha256: "aa020dcceba32ebd042620da4f9772c9c84f20508021920610091c5985dd7d08"
 computed_at: "2026-12-28T21:26:00.959858+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:26:00.959858+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.0%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 56.5 / 100 (Moderate) |
+| Research Depth Score | 57.2 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 44.8 / 100 (373 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 46.7 / 100 (661 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 25.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.9% WEIRD / 5.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

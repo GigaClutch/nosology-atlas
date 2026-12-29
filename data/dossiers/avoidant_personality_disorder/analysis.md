@@ -5,11 +5,12 @@ name: "Avoidant Personality Disorder"
 run_id: "survey_avoidant_per"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 81.0
-research_depth_score: 72.1
+cross_discipline_index: 50.8
+approach_cohesion_index: 25.4
+research_depth_score: 70.6
 research_depth_tier: "Substantial"
 weird_pct: 89.4
-generated_from_sha256: "79e79fc567e615a10a22d11ff693e92fa4cc62bcd5ce15abd5104efa1d88f40a"
+generated_from_sha256: "8ff146189cf15e45918ced7b589d9f419f894d8b4d85d8f75f267d529cf73902"
 computed_at: "2026-12-29T14:25:30.196146+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:25:30.196146+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (7.9%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 72.1 / 100 (Substantial) |
+| Research Depth Score | 70.6 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 81.0 / 100 (765 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 50.8 / 100 (118 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 25.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.4% WEIRD / 10.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

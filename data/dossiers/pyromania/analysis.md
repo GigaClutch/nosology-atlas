@@ -5,11 +5,12 @@ name: "Pyromania"
 run_id: "wave0_pyromania"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 63.7
-research_depth_score: 56.1
+cross_discipline_index: 55.3
+approach_cohesion_index: 39.6
+research_depth_score: 56.2
 research_depth_tier: "Moderate"
 weird_pct: 83.3
-generated_from_sha256: "f70eb2c38dbdb9c18f5947f66557dd2fb5f95bddc6bff0c853961d1151178d86"
+generated_from_sha256: "89e984cbcfd372cffb14496fdb19c47c39dfb09b3bfed71e9d74a4847db44067"
 computed_at: "2026-12-28T21:31:29.698185+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:31:29.698185+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 56.1 / 100 (Moderate) |
+| Research Depth Score | 56.2 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 63.7 / 100 (300 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 55.3 / 100 (671 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 39.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

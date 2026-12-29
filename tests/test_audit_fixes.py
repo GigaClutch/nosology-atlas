@@ -267,8 +267,8 @@ def test_interdisciplinary_real_bps_splits_and_blank_unextracted_scores(tmp_path
         citation_matrix=_empty_cm(),
         bps_overall=BPSBreakdown(bio=0.5, psycho=0.25, social=0.25),
         bps_by_discipline={
-            Discipline.NEUROSCIENCE_GENETICS.value: BPSBreakdown(bio=0.80, psycho=0.15, social=0.05),
-            Discipline.SOCIOLOGY_ANTHROPOLOGY.value: BPSBreakdown(bio=0.10, psycho=0.30, social=0.60),
+            Discipline.NEUROSCIENCE.value: BPSBreakdown(bio=0.80, psycho=0.15, social=0.05),
+            Discipline.SOCIOLOGY.value: BPSBreakdown(bio=0.10, psycho=0.30, social=0.60),
         },
         validity_index=82.0,
         controversy_index=54.0,
@@ -291,8 +291,8 @@ def test_interdisciplinary_real_bps_splits_and_blank_unextracted_scores(tmp_path
     profiles = {p["discipline"]: p for p in obs["discipline_profiles"]}
 
     # Finding #4: Neuro and Soc get distinct real averages; empty discipline gets None (not 33/33/33)
-    assert profiles[Discipline.NEUROSCIENCE_GENETICS.value]["avg_bps"] == {"bio": 80.0, "psycho": 15.0, "social": 5.0}
-    assert profiles[Discipline.SOCIOLOGY_ANTHROPOLOGY.value]["avg_bps"] == {"bio": 10.0, "psycho": 30.0, "social": 60.0}
+    assert profiles[Discipline.NEUROSCIENCE.value]["avg_bps"] == {"bio": 80.0, "psycho": 15.0, "social": 5.0}
+    assert profiles[Discipline.SOCIOLOGY.value]["avg_bps"] == {"bio": 10.0, "psycho": 30.0, "social": 60.0}
     assert profiles[Discipline.PHILOSOPHY_OF_PSYCHIATRY.value]["avg_bps"] is None
 
     # Finding #7: Unextracted conditions have None for validity/controversy/BPS
@@ -321,7 +321,7 @@ async def test_analysis_returns_none_scores_when_unextracted_and_excludes_unclas
         openalex_id="W1",
         title="Unmatched generic title alpha",
         venue="General Journal",
-        primary_discipline=Discipline.LIVED_EXPERIENCE_CRITICAL.value,
+        primary_discipline=Discipline.LIVED_EXPERIENCE.value,
         retrieval_track="critical_lived_heterodox",
         referenced_work_ids=["W2"],
     )

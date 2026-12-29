@@ -5,11 +5,12 @@ name: "Body Dysmorphic Disorder"
 run_id: "survey_body_dysmorp"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 86.3
-research_depth_score: 74.4
+cross_discipline_index: 68.3
+approach_cohesion_index: 38.1
+research_depth_score: 72.8
 research_depth_tier: "Substantial"
 weird_pct: 91.1
-generated_from_sha256: "af7344473a1717e87284160088cc12e88e434c3658ea3e7d162dc5f6974c633b"
+generated_from_sha256: "b03627bf04486d0bae136f8e83b67548a3f2ebfc5097ae64418536fb68c02380"
 computed_at: "2026-12-29T14:29:17.687383+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:29:17.687383+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.4 / 100 (Substantial) |
+| Research Depth Score | 72.8 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 86.3 / 100 (1038 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.3 / 100 (341 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.1% WEIRD / 8.9% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

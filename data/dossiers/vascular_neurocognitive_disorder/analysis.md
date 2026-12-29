@@ -5,11 +5,12 @@ name: "Vascular Neurocognitive Disorder"
 run_id: "wave0_vascular_neu"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 53.4
-research_depth_score: 57.6
+cross_discipline_index: 47.5
+approach_cohesion_index: 28.2
+research_depth_score: 56.7
 research_depth_tier: "Moderate"
 weird_pct: 85.3
-generated_from_sha256: "606432ba80c949616cc5d0363484afa9d870bad3fd16d7be69e2b3843435bf51"
+generated_from_sha256: "e47f371e6576f3c5184cb539967e1a5548f3444ca64369f2b369a65fca4f5d22"
 computed_at: "2026-12-28T21:28:39.192380+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:28:39.192380+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.6 / 100 (Moderate) |
+| Research Depth Score | 56.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 53.4 / 100 (309 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 47.5 / 100 (408 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 28.2 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 85.3% WEIRD / 14.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

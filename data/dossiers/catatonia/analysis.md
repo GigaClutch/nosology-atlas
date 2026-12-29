@@ -5,11 +5,12 @@ name: "Catatonia"
 run_id: "wave0_catatonia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.3
-research_depth_score: 57.6
+cross_discipline_index: 51.4
+approach_cohesion_index: 22.4
+research_depth_score: 59.1
 research_depth_tier: "Moderate"
 weird_pct: 87.8
-generated_from_sha256: "e7995a7952035902d5470ff1ced6db3f59391cdfdcf048c18e89e28e62cf06ba"
+generated_from_sha256: "b924269373bc2b26793d2542c6e85db5d64d52d78cbfcd7c89187719ef0de980"
 computed_at: "2026-12-28T21:31:26.325175+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:31:26.325175+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.6 / 100 (Moderate) |
+| Research Depth Score | 59.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 65.3 / 100 (366 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.4 / 100 (586 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 22.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 87.8% WEIRD / 12.2% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

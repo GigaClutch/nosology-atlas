@@ -5,11 +5,12 @@ name: "Homosexuality (DSM-I / DSM-II Declassification)"
 run_id: "wave0_homosexualit"
 validity_index: 20.6
 controversy_index: 88.5
-cross_discipline_index: 74.2
-research_depth_score: 90.7
+cross_discipline_index: 76.5
+approach_cohesion_index: 64.9
+research_depth_score: 91.1
 research_depth_tier: "Comprehensive"
 weird_pct: 87.9
-generated_from_sha256: "38ff8b7415d2d8b18f5dce36e28d51b8c2103fdb94604d9b38bcbc93614a3845"
+generated_from_sha256: "434e6be4f8f8dae476ce8315778abd23ccc9304b60a164146c904c8a22738e73"
 computed_at: "2026-12-29T14:18:04.836233+00:00"
 ---
 
@@ -23,25 +24,37 @@ computed_at: "2026-12-29T14:18:04.836233+00:00"
 | Deeply Extracted Works | 42 |
 | Open-Access Full Text | 15 (15.6%) |
 | Median Empirical Sample N | 2864 |
-| Research Depth Score | 90.7 / 100 (Comprehensive) |
+| Research Depth Score | 91.1 / 100 (Comprehensive) |
 | Corpus Validity Index | 20.6 / 100 |
 | Corpus Controversy Index | 88.5 / 100 |
-| Interdisciplinary Cohesion | 74.2 / 100 (651 resolved links) |
-| BPS Framing Divergence | 50.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 76.5 / 100 (345 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 64.9 / 100 |
+| BPS Framing Divergence | 27.5 / 100 |
 | WEIRD Institutional Share | 87.9% WEIRD / 12.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 21% | 32% | 48% |
+| Psychological | 21% | 33% | 46% |
+| Social & Population | 10% | 35% | 54% |
+| Philosophical & Critical | 18% | 29% | 54% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 17% | 32% | 51% |
-| Epidemiology & Public Health | 12% | 38% | 51% |
-| Clinical Psychology | 11% | 42% | 46% |
-| Psychiatry & Clinical Medicine | 18% | 37% | 45% |
-| Neuroscience & Genetics | 75% | 18% | 8% |
-| Philosophy of Psychiatry | 21% | 29% | 51% |
-| Sociology & Anthropology | 7% | 20% | 73% |
-| Lived Experience & Critical Psychiatry | 2% | 38% | 60% |
+| Epidemiology | 18% | 48% | 33% |
+| Clinical Psychology | 21% | 33% | 46% |
+| Critical Psychiatry | 15% | 35% | 50% |
+| Public Health & Policy | 6% | 39% | 55% |
+| Psychiatry & Clinical Medicine | 21% | 32% | 48% |
+| History of Psychiatry | 8% | 28% | 65% |
+| Sociology | 15% | 12% | 72% |
+| Philosophy of Psychiatry | 21% | 27% | 52% |
+| Phenomenology | 5% | 25% | 70% |
 
 ## Multi-Decade Research Trajectory
 

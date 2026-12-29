@@ -16,7 +16,6 @@ from backend.models import (
     AuditScorecard,
     ComorbidityEdge,
     DiagnosisNode,
-    DiagnosisReport,
     NodeMetrics,
     PaperExtraction,
     PaperRecord,
@@ -713,24 +712,6 @@ class AtlasDB:
                 "SELECT payload_json FROM analysis_artifacts WHERE run_id = ?", (run_id,)
             ).fetchone()
             return AnalysisArtifact.model_validate_json(row["payload_json"]) if row else None
-
-    def save_report(self, report: DiagnosisReport) -> None:
-        with self.transaction() as conn:
-            conn.execute(
-                """
-                INSERT INTO reports (run_id, diagnosis_id, payload_json)
-                VALUES (?, ?, ?)
-                ON CONFLICT(run_id) DO UPDATE SET payload_json = excluded.payload_json
-                """,
-                (report.run_id, report.diagnosis_id, report.model_dump_json()),
-            )
-
-    def get_report(self, run_id: str) -> DiagnosisReport | None:
-        with self.transaction() as conn:
-            row = conn.execute(
-                "SELECT payload_json FROM reports WHERE run_id = ?", (run_id,)
-            ).fetchone()
-            return DiagnosisReport.model_validate_json(row["payload_json"]) if row else None
 
     def save_audit(self, audit: AuditScorecard) -> None:
         with self.transaction() as conn:

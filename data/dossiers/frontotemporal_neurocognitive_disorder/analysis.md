@@ -5,11 +5,12 @@ name: "Frontotemporal Neurocognitive Disorder"
 run_id: "wave0_frontotempor"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 39.4
-research_depth_score: 54.5
+cross_discipline_index: 45.5
+approach_cohesion_index: 13.3
+research_depth_score: 54.8
 research_depth_tier: "Moderate"
 weird_pct: 92.1
-generated_from_sha256: "32b4fd730abc299ccd66135bedd36a84c018b5b5296be21d8c1810489a4881f4"
+generated_from_sha256: "ab13828a50d5704e509a657d6ebcbcd0727ee508c2010528de1ed16b24e1d0d3"
 computed_at: "2026-12-29T08:51:05.948669+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:51:05.948669+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.0%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 54.5 / 100 (Moderate) |
+| Research Depth Score | 54.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 39.4 / 100 (368 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 45.5 / 100 (255 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 13.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.1% WEIRD / 7.9% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

@@ -28,6 +28,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:17943797",
@@ -91,10 +92,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11143463/",
       "is_open_access": true,
       "citation_count": 851,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -156,9 +158,12 @@
       "is_open_access": true,
       "citation_count": 834,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -221,10 +226,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6390846/",
       "is_open_access": true,
       "citation_count": 2920,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:11131263",
@@ -292,6 +298,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "ES",
         "GB",
@@ -354,12 +361,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6251968/",
       "is_open_access": true,
       "citation_count": 1167,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "psychopharmacology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:20338629",
@@ -423,10 +432,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6387681/",
       "is_open_access": true,
       "citation_count": 953,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -492,10 +502,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527523/",
       "is_open_access": true,
       "citation_count": 757,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -534,6 +545,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB",
         "AU",
@@ -573,6 +585,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -606,10 +619,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089335/",
       "is_open_access": true,
       "citation_count": 580,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:24990489",
@@ -649,10 +663,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5806119/",
       "is_open_access": true,
       "citation_count": 566,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -684,10 +699,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091480/",
       "is_open_access": true,
       "citation_count": 376,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -743,10 +761,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8484054/",
       "is_open_access": true,
       "citation_count": 362,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "NL",
         "US"
@@ -809,10 +830,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4605275/",
       "is_open_access": true,
       "citation_count": 509,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The Centers for Disease Control have recently described opioid use and resultant deaths as an epidemic. At this point in time, treating this disease well with medication requires skill and time that are not generally available to primary care doctors in most practice models. Suboptimal treatment has likely contributed to expansion of the epidemic and concerns for unethical practices. At the same time, access to competent treatment is profoundly restricted because few physicians are willing and able to provide it. This \"Practice Guideline\" was developed to assist in the evaluation and treatment of opioid use disorder, and in the hope that, using this tool, more physicians will be able to provide effective treatment. Although there are existing guidelines for the treatment of opioid use disorder, none have included all of the medications used at present for its treatment. Moreover, few of the existing guidelines address the needs of special populations such as pregnant women, individuals with co-occurring psychiatric disorders, individuals with pain, adolescents, or individuals involved in the criminal justice system. This Practice Guideline was developed using the RAND Corporation…",
@@ -847,6 +869,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -884,6 +907,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -918,10 +942,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769574/",
       "is_open_access": true,
       "citation_count": 438,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -987,14 +1012,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10217792/",
       "is_open_access": true,
       "citation_count": 282,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:25609570",
+        "PMID:36150907",
+        "PMID:29749059",
+        "PMID:32152247",
+        "PMID:26605881",
+        "PMID:30992449",
+        "PMID:34446935",
+        "PMID:30643251",
+        "PMID:30940813",
+        "PMID:34750568",
+        "PMID:34120149",
+        "PMID:30104760",
+        "PMID:34585396",
+        "PMID:29051027",
+        "PMID:25885710",
+        "PMID:31812878",
+        "PMID:27548312",
+        "PMID:33985350",
+        "PMID:29739930",
+        "PMID:33144568",
+        "PMID:34791750",
+        "PMID:31733789",
+        "PMID:21565292",
+        "PMID:27571263",
+        "PMID:30482948",
+        "PMID:20811451",
+        "PMID:25642630",
+        "PMID:34051921",
+        "PMID:26414676",
+        "PMID:22560090"
+      ],
       "abstract": "Genetic liability to substance use disorders can be parsed into loci that confer general or substance-specific addiction risk. We report a multivariate genome-wide association meta-analysis that disaggregates general and substance-specific loci for published summary statistics of problematic alcohol use, problematic tobacco use, cannabis use disorder, and opioid use disorder in a sample of 1,025,550 individuals of European descent and 92,630 individuals of African descent. Nineteen independent SNPs were genome-wide significant ( P addiction-rf ), which showed high polygenicity. Across ancestries, PDE4B was significant (among other genes), suggesting dopamine regulation as a cross-substance vulnerability. An addiction-rf polygenic risk score was associated with substance use disorders, psychopathologies, somatic conditions, and environments associated with the onset of addictions. Substance-specific loci (9 for alcohol, 32 for tobacco, 5 for cannabis, 1 for opioids) included metabolic and receptor genes. These findings provide insight into genetic risk loci for substance use disorders that could be leveraged as treatment targets.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1025,10 +1082,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10976290/",
       "is_open_access": true,
       "citation_count": 264,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1067,6 +1125,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In 2022, 81,806 opioid-involved overdose deaths were reported in the United States, more than in any previous year. Medications for opioid use disorder (OUD), particularly buprenorphine and methadone, substantially reduce overdose-related and overall mortality. However, only a small proportion of persons with OUD receive these medications. Data from the 2022 National Survey on Drug Use and Health were applied to a cascade of care framework to estimate and characterize U.S. adult populations who need OUD treatment, receive any OUD treatment, and receive medications for OUD. In 2022, 3.7% of U.S. adults aged ≥18 years needed OUD treatment. Among these, only 25.1% received medications for OUD. Most adults who needed OUD treatment either did not perceive that they needed it (42.7%) or received OUD treatment without medications for OUD (30.0%). Compared with non-Hispanic Black or African American and Hispanic or Latino adults, higher percentages of non-Hispanic White adults received any OUD treatment. Higher percentages of men and adults aged 35-49 years received medications for OUD than did women and younger or older adults. Expanded communication about the effectiveness of…",
@@ -1101,6 +1160,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -1135,10 +1195,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9248998/",
       "is_open_access": true,
       "citation_count": 200,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -1170,10 +1231,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6556783/",
       "is_open_access": true,
       "citation_count": 315,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA"
@@ -1211,6 +1273,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1248,6 +1311,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1286,6 +1350,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -1320,10 +1385,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2788078/",
       "is_open_access": true,
       "citation_count": 439,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1357,10 +1423,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5750108/",
       "is_open_access": true,
       "citation_count": 292,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1395,12 +1462,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7270886/",
       "is_open_access": true,
       "citation_count": 180,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "GB"
@@ -1435,10 +1503,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6404749/",
       "is_open_access": true,
       "citation_count": 287,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1473,10 +1542,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6060005/",
       "is_open_access": true,
       "citation_count": 280,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -1511,10 +1583,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7190018/",
       "is_open_access": true,
       "citation_count": 171,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CA"
       ],
@@ -1546,10 +1621,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5223737/",
       "is_open_access": true,
       "citation_count": 278,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1588,6 +1664,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -1622,10 +1699,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2912691/",
       "is_open_access": true,
       "citation_count": 322,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1660,6 +1738,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1691,10 +1770,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6585403/",
       "is_open_access": true,
       "citation_count": 168,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1725,12 +1805,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7398847/",
       "is_open_access": true,
       "citation_count": 440,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychopharmacology",
+        "public_health"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -1795,10 +1877,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8800858/",
       "is_open_access": true,
       "citation_count": 165,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -1833,12 +1916,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9718667/",
       "is_open_access": true,
       "citation_count": 163,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -1873,12 +1957,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8463497/",
       "is_open_access": true,
       "citation_count": 149,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1913,10 +1998,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9682545/",
       "is_open_access": true,
       "citation_count": 128,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -1951,12 +2040,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7392789/",
       "is_open_access": true,
       "citation_count": 127,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -1991,10 +2081,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010550/",
       "is_open_access": true,
       "citation_count": 123,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2029,10 +2120,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372072/",
       "is_open_access": true,
       "citation_count": 121,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "genetics",
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -2063,10 +2158,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851054/",
       "is_open_access": true,
       "citation_count": 307,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2120,10 +2216,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593981/",
       "is_open_access": true,
       "citation_count": 98,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2159,9 +2256,12 @@
       "is_open_access": true,
       "citation_count": 268,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -2226,10 +2326,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4443956/",
       "is_open_access": true,
       "citation_count": 162,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2263,12 +2364,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7214212/",
       "is_open_access": true,
       "citation_count": 82,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -2303,10 +2405,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5457836/",
       "is_open_access": true,
       "citation_count": 151,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2339,10 +2442,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9628214/",
       "is_open_access": true,
       "citation_count": 74,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2376,9 +2480,12 @@
       "is_open_access": true,
       "citation_count": 73,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "CA"
       ],
@@ -2413,10 +2520,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6687198/",
       "is_open_access": true,
       "citation_count": 145,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background The CDC Guideline for Prescribing Opioids for Chronic Pain recommends considering prescribing naloxone when factors that increase risk for overdose are present (e.g., history of overdose or substance use disorder, opioid dosages ≥50 morphine milligram equivalents per day [high-dose], and concurrent use of benzodiazepines). In light of the high numbers of drug overdose deaths involving opioids, 36% of which in 2017 involved prescription opioids, improving access to naloxone is a public health priority. CDC examined trends and characteristics of naloxone dispensing from retail pharmacies at the national and county levels in the United States. Methods CDC analyzed 2012-2018 retail pharmacy data from IQVIA, a health care, data science, and technology company, to assess U.S. naloxone dispensing by U.S. Census region, urban/rural status, prescriber specialty, and recipient characteristics, including age group, sex, out-of-pocket costs, and method of payment. Factors associated with naloxone dispensing at the county level also were examined. Results The number of naloxone prescriptions dispensed from retail pharmacies increased substantially from 2012 to 2018, including a 106%…",
@@ -2449,10 +2557,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5599365/",
       "is_open_access": true,
       "citation_count": 143,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -2487,10 +2596,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10831093/",
       "is_open_access": true,
       "citation_count": 71,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2525,10 +2637,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8693800/",
       "is_open_access": true,
       "citation_count": 67,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA",
@@ -2567,10 +2682,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994987/",
       "is_open_access": true,
       "citation_count": 67,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "BE"
@@ -2607,9 +2723,12 @@
       "is_open_access": true,
       "citation_count": 65,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "sociology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -2644,10 +2763,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4440417/",
       "is_open_access": true,
       "citation_count": 227,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2678,10 +2798,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731701/",
       "is_open_access": true,
       "citation_count": 227,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2713,10 +2834,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4648237/",
       "is_open_access": true,
       "citation_count": 120,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2751,12 +2873,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3992201/",
       "is_open_access": true,
       "citation_count": 210,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -2791,12 +2915,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4740268/",
       "is_open_access": true,
       "citation_count": 117,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -2827,10 +2952,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4955026/",
       "is_open_access": true,
       "citation_count": 110,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2865,10 +2991,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981621/",
       "is_open_access": true,
       "citation_count": 107,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2903,12 +3030,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6728888/",
       "is_open_access": true,
       "citation_count": 106,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE",
         "FI",
@@ -2946,14 +3074,30 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3166770/",
       "is_open_access": true,
       "citation_count": 192,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:17392299",
+        "PMID:17880925",
+        "PMID:17499959",
+        "PMID:15194200",
+        "PMID:15734726",
+        "PMID:15934870",
+        "PMID:16055763",
+        "PMID:16420107",
+        "PMID:17080187",
+        "PMID:17114950",
+        "PMID:11840902",
+        "PMID:12209151",
+        "PMID:12957340",
+        "PMID:14578549"
+      ],
       "abstract": "Over the past decade, advances in addiction neurobiology have led to the approval of new medications to treat alcohol and opioid dependence. This study examined data from the IMS National Prescription Audit (NPA) Plus database of retail pharmacy transactions to evaluate trends in U.S. retail sales and prescriptions of FDA-approved medications to treat substance use disorders. Data reveal that prescriptions for alcoholism medications grew from 393,000 in 2003 ($30 million in sales) to an estimated 720,000 ($78 million in sales) in 2007. The growth was largely driven by the introduction of acamprosate in 2005, which soon became the market leader ($35 million in sales). Prescriptions for the two buprenorphine formulations increased from 48,000 prescriptions ($5 million in sales) in the year of their introduction (2003) to 1.9 million prescriptions ($327 million in sales) in 2007. While acamprosate and buprenorphine grew rapidly after market entry, overall substance abuse retail medication sales remain small relative to the size of the population that could benefit from treatment and relative to sales for other medications, such as antidepressants. The extent to which substance…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -2981,10 +3125,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6591072/",
       "is_open_access": true,
       "citation_count": 102,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3016,10 +3161,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6368898/",
       "is_open_access": true,
       "citation_count": 102,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -3054,10 +3200,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2763992/",
       "is_open_access": true,
       "citation_count": 184,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3091,10 +3238,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2780436/",
       "is_open_access": true,
       "citation_count": 181,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3128,10 +3276,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 587,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "genetics",
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3165,10 +3317,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345532/",
       "is_open_access": true,
       "citation_count": 73,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3200,10 +3353,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252738/",
       "is_open_access": true,
       "citation_count": 144,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3242,6 +3396,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:18574361",
@@ -3299,6 +3454,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3368,6 +3524,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Importance Medication treatment for opioid use disorder (MOUD) is efficacious, but comorbid stimulant use and other behavioral health problems often undermine efficacy. Objective To examine the association of contingency management, a behavioral intervention wherein patients receive material incentives contingent on objectively verified behavior change, with end-of-treatment outcomes for these comorbid behavioral problems. Data sources A systematic search of PubMed, Cochrane CENTRAL, Web of Science, and reference sections of articles from inception through May 5, 2020. The following search terms were used: vouchers OR contingency management OR financial incentives. Study selection Prospective experimental studies of monetary-based contingency management among participants receiving MOUD. Data extraction and synthesis Following Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) reporting guideline, 3 independent investigators extracted data from included studies for a random-effects meta-analysis. Main outcomes and measures Primary outcome was the association of contingency management at end-of-treatment assessments with 6 clinical problems: stimulant use…",
@@ -3400,6 +3557,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3434,10 +3592,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426244/",
       "is_open_access": true,
       "citation_count": 158,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3472,10 +3631,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5504692/",
       "is_open_access": true,
       "citation_count": 251,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -3540,10 +3700,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7881356/",
       "is_open_access": true,
       "citation_count": 144,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Importance In response to the increase in opioid overdose deaths in the United States, many states recently have implemented supply-controlling and harm-reduction policy measures. To date, an updated policy evaluation that considers the full policy landscape has not been conducted. Objective To evaluate 6 US state-level drug policies to ascertain whether they are associated with a reduction in indicators of prescription opioid abuse, the prevalence of opioid use disorder and overdose, the prescription of medication-assisted treatment (MAT), and drug overdose deaths. Design, setting, and participants This cross-sectional study used drug overdose mortality data from 50 states obtained from the National Vital Statistics System and claims data from 23 million commercially insured patients in the US between 2007 and 2018. Difference-in-differences analysis using panel matching was conducted to evaluate the prevalence of indicators of prescription opioid abuse, opioid use disorder and overdose diagnosis, the prescription of MAT, and drug overdose deaths before and after implementation of 6 state-level policies targeting the opioid epidemic. A random-effects meta-analysis model was used…",
@@ -3576,10 +3737,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7609980/",
       "is_open_access": true,
       "citation_count": 137,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -3618,6 +3780,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3654,6 +3817,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3719,10 +3883,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6484643/",
       "is_open_access": true,
       "citation_count": 206,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Importance Risk of opioid use disorder, overdose, and death from prescription opioids increases as dosage, duration, and use of extended-release and long-acting formulations increase. States are well suited to respond to the opioid crisis through legislation, regulations, enforcement, surveillance, and other interventions. Objective To estimate temporal trends and geographic variations in 6 key opioid prescribing measures in 50 US states and the District of Columbia. Design, setting, and participants Population-based cross-sectional analysis of opioid prescriptions filled nationwide at US retail pharmacies between January 1, 2006, and December 31, 2017. Data were obtained from the IQVIA Xponent database. All US residents who had an opioid prescription filled at a US retail pharmacy were included. Main outcomes and measures Primary outcomes were annual amount of opioids prescribed in morphine milligram equivalents (MME) per person; mean duration per prescription in days; and 4 separate prescribing rates-for prescriptions 3 or fewer days, those 30 days or longer, those with a high daily dosage (≥90 MME), and those with extended-release and long-acting formulations. Results Between…",
@@ -3752,10 +3917,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324297/",
       "is_open_access": true,
       "citation_count": 206,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3790,10 +3956,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5442013/",
       "is_open_access": true,
       "citation_count": 206,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3825,10 +3992,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6330240/",
       "is_open_access": true,
       "citation_count": 198,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3859,10 +4027,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5832605/",
       "is_open_access": true,
       "citation_count": 196,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "MX"
       ],
@@ -3894,12 +4063,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4782928/",
       "is_open_access": true,
       "citation_count": 191,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Prescription opioid abuse and dependence have escalated rapidly in the United States over the past 20 years, leading to high rates of overdose deaths and a dramatic increase in the number of people seeking treatment for opioid dependence. The authors review the scope of the abuse and overdose epidemic, prescription practices, and the assessment, treatment, and prevention of prescription opioid misuse and dependence. Method The authors provide an overview of the literature from 2006 to the present, with the twin goals of highlighting advances in prevention and treatment and identifying remaining gaps in the science. Results A number of policy and educational initiatives at the state and federal government level have been undertaken in the past 5 years to help providers and consumers, respectively, prescribe and use opioids more responsibly. Initial reports suggest that diversion and abuse levels have begun to plateau, likely as a result of these initiatives. While there is a large body of research suggesting that opioid substitution coupled with psychosocial interventions is the best treatment option for heroin dependence, there is limited research focusing specifically…",
@@ -3936,6 +4104,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3970,10 +4139,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5424616/",
       "is_open_access": true,
       "citation_count": 178,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4008,10 +4178,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129590/",
       "is_open_access": true,
       "citation_count": 175,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -4046,10 +4217,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959756/",
       "is_open_access": true,
       "citation_count": 173,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH"
       ],
@@ -4084,14 +4256,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6463640/",
       "is_open_access": true,
       "citation_count": 156,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:26788773",
+        "PMID:30073599",
+        "PMID:22778118",
+        "PMID:17182448",
+        "PMID:19122540",
+        "PMID:26105708",
+        "PMID:18923131",
+        "PMID:18855822",
+        "PMID:26771622",
+        "PMID:26050155",
+        "PMID:26208793",
+        "PMID:29162122",
+        "PMID:10852358",
+        "PMID:11487418",
+        "PMID:26847447",
+        "PMID:25299603",
+        "PMID:26720857",
+        "PMID:25592182",
+        "PMID:20712683",
+        "PMID:28160345",
+        "PMID:26009831",
+        "PMID:25588793",
+        "PMID:18557164",
+        "PMID:19150898",
+        "PMID:19229694",
+        "PMID:28761945",
+        "PMID:22475069",
+        "PMID:21286825",
+        "PMID:27020324",
+        "PMID:29544869"
+      ],
       "abstract": "Post-release opioid-related overdose mortality is the leading cause of death among people released from jails or prisons (PRJP). Informed by the proximate determinants framework, this paper presents the Post-Release Opioid-Related Overdose Risk Model. It explores the underlying, intermediate, proximate and biological determinants which contribute to risk of post-release opioid-related overdose mortality. PRJP share the underlying exposure of incarceration and the increased prevalence of several moderators (chronic pain, HIV infection, trauma, race, and suicidality) of the risk of opioid-related overdose. Intermediate determinants following release from the criminal justice system include disruption of social networks, interruptions in medical care, poverty, and stigma which exacerbate underlying, and highly prevalent, substance use and mental health disorders. Subsequent proximate determinants include interruptions in substance use treatment, including access to medications for opioid use disorder, polypharmacy, polydrug use, insufficient naloxone access, and a return to solitary opioid use. This leads to the final biological determinant of reduced respiratory tolerance and…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -4126,6 +4330,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -4159,10 +4364,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6613830/",
       "is_open_access": true,
       "citation_count": 146,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -4197,10 +4403,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6938347/",
       "is_open_access": true,
       "citation_count": 135,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA",
         "BR",
@@ -4237,10 +4444,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6747116/",
       "is_open_access": true,
       "citation_count": 131,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "PL"
       ],
@@ -4275,10 +4483,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3513363/",
       "is_open_access": true,
       "citation_count": 223,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -4339,10 +4550,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6425114/",
       "is_open_access": true,
       "citation_count": 125,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "history_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Substance use disorders (SUDs), defined as a collection of symptoms including tolerance and withdrawal, are chronic illnesses characterized by relapse and remission. In the United States, billions of dollars have been lost due to SUDs. In the past 30 years, effective medications and behavioral interventions have played a major role in preventing relapse and facilitating longer periods of abstinence. From the late 1990s to the present, the opioid epidemic or opioid crisis in the United States has raised public awareness of SUDs. Methadone, buprenorphine, and naloxone have proven their effectiveness in treating addicted individuals, and each of them has different effects on different opioid receptors. Methadone and buprenorphine target mu opioid receptors (MORs) in the brain to treat opioid dependence by reducing withdrawal and craving, whereas naloxone is an opioid antagonist used to treat opioid overdose. Mu, kappa, and delta are opioid receptor subtypes with common analgesic effects, and each also has unique effects and distribution in the brain. MORs in distinct brain regions, such as the nucleus accumbens and basolateral amygdala, trigger the euphoria and incentive properties…",
@@ -4377,6 +4589,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IT"
       ],
@@ -4410,10 +4623,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1959336/",
       "is_open_access": true,
       "citation_count": 173,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4448,10 +4662,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 151,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "AU"
       ],
@@ -4485,12 +4700,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 208,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "clinical_psychology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -4542,10 +4758,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 199,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -4580,10 +4797,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 192,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -4622,6 +4842,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "GB"
       ],
@@ -4658,6 +4879,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4690,14 +4912,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8916813/",
       "is_open_access": true,
       "citation_count": 163,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:29054493",
+        "PMID:27235991",
+        "PMID:28719885",
+        "PMID:26654934",
+        "PMID:26848803",
+        "PMID:15167324",
+        "PMID:28245872",
+        "PMID:21776440",
+        "PMID:29778009",
+        "PMID:26806310",
+        "PMID:26771870",
+        "PMID:25583888",
+        "PMID:27920318",
+        "PMID:30803850",
+        "PMID:28296674",
+        "PMID:30508592",
+        "PMID:28194688",
+        "PMID:30097301",
+        "PMID:28249596",
+        "PMID:25592182",
+        "PMID:30693436",
+        "PMID:31465320",
+        "PMID:30095565",
+        "PMID:29796965",
+        "PMID:30870202",
+        "PMID:30815193",
+        "PMID:31062259",
+        "PMID:26017618",
+        "PMID:30964519",
+        "PMID:30080460"
+      ],
       "abstract": "Even though evidence-based treatment for opioid use disorders (OUD) is effective, almost four in five Americans with OUD do not receive any form of treatment. The gap in access to evidence-based care, including treatment with medications for OUD, stems in part from barriers to change within the health care system. This paper includes nine key barriers that prevent access to evidence-based care, including stigma; inadequate clinical training; a dearth of addiction specialists; lack of integration of MOUD provision in practice; regulatory, statutory, and data sharing restrictions; and financial barriers. Action from a number of actors is urgently needed to address this crisis.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -4726,10 +4980,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7002204/",
       "is_open_access": true,
       "citation_count": 156,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -4764,10 +5021,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10243223/",
       "is_open_access": true,
       "citation_count": 150,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4802,10 +5060,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5454800/",
       "is_open_access": true,
       "citation_count": 237,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -4860,10 +5119,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6604101/",
       "is_open_access": true,
       "citation_count": 208,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4898,10 +5158,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5901235/",
       "is_open_access": true,
       "citation_count": 277,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4936,10 +5197,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6522678/",
       "is_open_access": true,
       "citation_count": 166,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4974,10 +5236,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5127701/",
       "is_open_access": true,
       "citation_count": 253,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "CA"
       ],
@@ -5028,10 +5291,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 741,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5070,10 +5334,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 536,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:26760086",
@@ -5136,10 +5401,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3164783/",
       "is_open_access": true,
       "citation_count": 221,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -5174,10 +5440,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3263431/",
       "is_open_access": true,
       "citation_count": 218,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5209,9 +5476,12 @@
       "is_open_access": false,
       "citation_count": 255,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -5242,10 +5512,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 289,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5309,10 +5580,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 276,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -5373,10 +5645,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7138407/",
       "is_open_access": true,
       "citation_count": 281,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5412,6 +5685,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Introduction \n\nIn a very broad sense, agency is virtually everywhere. Whenever\nentities enter into causal relationships, they can be said to act on\neach other and interact with each other, bringing about changes in\neach other. In this very broad sense, it is possible to identify\nagents and agency, and patients and patiency, virtually \neverywhere. [ 1 ] \nUsually, though, the term ‘agency’ is used in a much narrower sense to denote the performance of intentional actions. This\nway of thinking about agency has a long history in philosophy and it\ncan be traced back to Hume and Aristotle, among other historical\nfigures. In contemporary analytic philosophy, it is most commonly\nassociated with the influential work of Anscombe (1957) and Davidson\n(1963). Anscombe’s and Davidson’s views differ\nsignificantly in many respects, but they share the central doctrine\nthat action is to be explained in terms of the intentionality of intentional action. In the debates that followed, the philosophy of\naction revolved largely around the notion of intentional action. For\nsome time, the term ‘agency’ was rarely used, and if it was, it was usually taken to refer to the exercise of the capacity to perfor",
@@ -5445,6 +5719,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. The common-sense conception of pain \n\nThere are two main threads in the common-sense conception of pain that\npull in opposite directions. We might call this tension the\n act-object duality (or ambiguity ) embedded in our\nordinary concept of pain.\n\n 1.1 First thread: pain as something in a body part \n\nThe first thread treats pains as particulars spatially located in body\nregions, or more generally, as particular conditions of body parts\nthat have spatiotemporal characteristics as well as features such as\nintensity (among others). This thread manifests itself in common ways\nof attributing pains to bodily locations, such as the following:\n\n \n (1) I have a sharp pain in the back of my right hand. \n (2) There is a throbbing pain in my left thigh. \n (3) My right shoulder hurts. \n (4) My wisdom tooth aches. \n \n\nAccording to this thread, pains are like physical objects or specific\nconditions of physical objects. We also commonly use the verbs\n‘feel’ or ‘experience’ to describe our\nepistemic relation to pains attributed to body parts:\n\n \n (5) I feel a sharp pain in the back of my right hand. \n (6) I am experiencing pain in my upper left thigh, etc. \n \n\n(5) suggests that we stand in some ",
@@ -5477,10 +5752,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7177200/",
       "is_open_access": true,
       "citation_count": 241,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5545,10 +5821,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251447/",
       "is_open_access": true,
       "citation_count": 150,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -5615,10 +5892,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7366850/",
       "is_open_access": true,
       "citation_count": 149,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:30138070",
@@ -5666,10 +5944,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8202398/",
       "is_open_access": true,
       "citation_count": 146,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -5704,10 +5983,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5649381/",
       "is_open_access": true,
       "citation_count": 244,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5741,10 +6023,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372195/",
       "is_open_access": true,
       "citation_count": 142,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5779,10 +6062,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873239/",
       "is_open_access": true,
       "citation_count": 127,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -5817,10 +6101,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10267849/",
       "is_open_access": true,
       "citation_count": 122,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5852,10 +6137,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344997/",
       "is_open_access": true,
       "citation_count": 117,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Approximately 47,000 persons in the United States died from an opioid-involved overdose in 2018 (1), and 2.0 million persons met the diagnostic criteria for an opioid use disorder in 2017 (2). The economic cost of the U.S. opioid epidemic in 2017 was estimated at $1,021 billion, including cost of opioid use disorder estimated at $471 billion and cost of fatal opioid overdose estimated at $550 billion (3). CDC used national-level cost estimates to estimate the state-level economic cost of opioid use disorder and fatal opioid overdose during 2017. Cases and costs of state-level opioid use disorder and fatal opioid overdose and per capita costs were calculated for each of the 38 states and the District of Columbia (DC) that met drug specificity requirements for mortality data (4). Combined costs of opioid use disorder and fatal opioid overdose (combined costs) varied substantially, ranging from $985 million in Wyoming to $72,583 million in Ohio. Per capita combined costs also varied considerably, ranging from $1,204 in Hawaii to $7,247 in West Virginia. States with high per capita combined costs were mainly in two regions: the Ohio Valley and New England. Federal and state public…",
@@ -5888,10 +6174,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278273/",
       "is_open_access": true,
       "citation_count": 115,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -5926,10 +6213,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6218311/",
       "is_open_access": true,
       "citation_count": 186,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5995,10 +6283,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522212/",
       "is_open_access": true,
       "citation_count": 168,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -6061,10 +6350,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829955/",
       "is_open_access": true,
       "citation_count": 158,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:28687823",
@@ -6122,10 +6412,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5930020/",
       "is_open_access": true,
       "citation_count": 149,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6171,10 +6462,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5720243/",
       "is_open_access": true,
       "citation_count": 136,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Opioid dependence and overdose have increased to epidemic levels in the United States. The 2014 National Survey on Drug Use and Health estimated that 4.3 million persons were nonmedical users of prescription pain relievers (1). These users are 40 times more likely than the general population to use heroin or other injection drugs (2). Furthermore, CDC estimated a near quadrupling of heroin-related overdose deaths during 2002-2014 (3). Although overdose contributes most to drug-associated mortality, infectious complications of intravenous drug use constitute a major cause of morbidity leading to hospitalization (4). In addition to infections from hepatitis C virus (HCV) and human immunodeficiency virus (HIV), injecting drug users are at increased risk for acquiring invasive bacterial infections, including endocarditis (5,6). Evidence that hospitalizations for endocarditis are increasing in association with the current opioid epidemic exists (7-9). To examine trends in hospitalizations for endocarditis among persons in North Carolina with drug dependence during 2010-2015, data from the North Carolina Hospital Discharge database were analyzed. The incidence of hospital discharge…",
@@ -6207,10 +6499,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6503484/",
       "is_open_access": true,
       "citation_count": 116,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IE",
         "CA",
@@ -6246,10 +6539,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2746734/",
       "is_open_access": true,
       "citation_count": 164,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -6284,10 +6580,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4074437/",
       "is_open_access": true,
       "citation_count": 131,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -6324,6 +6621,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB"
       ],
@@ -6353,10 +6651,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 145,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6391,10 +6690,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7215257/",
       "is_open_access": true,
       "citation_count": 160,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6460,10 +6760,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7849630/",
       "is_open_access": true,
       "citation_count": 123,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6496,10 +6797,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4682362/",
       "is_open_access": true,
       "citation_count": 202,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6546,10 +6848,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7456454/",
       "is_open_access": true,
       "citation_count": 110,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -6584,10 +6887,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393771/",
       "is_open_access": true,
       "citation_count": 101,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6623,6 +6927,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The fourth wave of the United States overdose crisis-driven by the polysubstance use of fentanyl with stimulants and other synthetic substances-has driven sharply escalating racial/ethnic inequalities in drug overdose death rates. Here the authors present a detailed portrait of the latest overdose trends and synthesize the literature to describe where, how, and why these inequalities are worsening. By 2022 overdose deaths among Native and Black Americans rose to 1.8 and 1.4 times the rate seen among White Americans, respectively. This reflects that Black and Native Americans have been disproportionately affected by fentanyl and the combination of fentanyl and stimulants at the national level and in virtually every state. The highest overdose deaths rates are currently seen among Black Americans 55-64 years of age as well as younger cohorts of Native Americans 25-44 years of age. In 2022-the latest year of data available-deaths among White Americans decreased relative to 2021, whereas rates among all other groups assessed continued to rise. Moving forward, Fundamental Cause Theory shows us a relevant universal truth of implementation science: in socially unequal societies, new…",
@@ -6655,10 +6960,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278507/",
       "is_open_access": true,
       "citation_count": 96,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -6691,10 +6997,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9949855/",
       "is_open_access": true,
       "citation_count": 91,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6729,10 +7036,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6964917/",
       "is_open_access": true,
       "citation_count": 91,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA"
       ],
@@ -6766,10 +7074,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6914257/",
       "is_open_access": true,
       "citation_count": 146,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -6833,10 +7142,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4767561/",
       "is_open_access": true,
       "citation_count": 146,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -6903,9 +7213,12 @@
       "is_open_access": true,
       "citation_count": 140,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6940,10 +7253,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4767611/",
       "is_open_access": true,
       "citation_count": 129,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -7000,10 +7314,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5645096/",
       "is_open_access": true,
       "citation_count": 121,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -7035,10 +7350,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6884137/",
       "is_open_access": true,
       "citation_count": 118,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7071,10 +7387,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4250325/",
       "is_open_access": true,
       "citation_count": 99,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -7108,10 +7425,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7164610/",
       "is_open_access": true,
       "citation_count": 94,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7143,10 +7461,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6501460/",
       "is_open_access": true,
       "citation_count": 91,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7179,10 +7498,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3164361/",
       "is_open_access": true,
       "citation_count": 113,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7217,10 +7537,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2628993/",
       "is_open_access": true,
       "citation_count": 102,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -7255,10 +7576,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2814176/",
       "is_open_access": true,
       "citation_count": 102,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7293,10 +7615,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3543467/",
       "is_open_access": true,
       "citation_count": 99,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -7328,10 +7651,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 293,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7364,14 +7688,35 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 144,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:27692193",
+        "PMID:19444722",
+        "PMID:32840587",
+        "PMID:23442133",
+        "PMID:23688832",
+        "PMID:33138929",
+        "PMID:19482236",
+        "PMID:23956702",
+        "PMID:10881454",
+        "PMID:25456091",
+        "PMID:24021859",
+        "PMID:21480679",
+        "PMID:17442473",
+        "PMID:22386182",
+        "PMID:22232295",
+        "PMID:29161171",
+        "PMID:29396985",
+        "PMID:16135338",
+        "PMID:29432086"
+      ],
       "abstract": "Medications for opioid use disorder (MOUD) are evidence-based treatments, yet can be controversial among some populations. This study provides a systematic review of prejudice and discrimination toward MOUD, a form of \"intervention stigma,\" or stigma associated with a particular medical treatment.A systematic search strategy was used in PsychInfo and PubMed to identify studies published between 1998 and 2018. Studies that empirically examined stigma toward MOUD were included if the manuscript was of moderate or high quality. Studies were analyzed using thematic synthesis.The search yielded 972 studies, of which 28 were included. Most studies utilized qualitative methods to examine intervention stigma toward methadone or buprenorphine, with one including naltrexone. Studies demonstrated that intervention stigma among healthcare providers was influenced by lack of training and abstinent treatment preferences. Providers equated MOUD with illicit substance use and at times refused to care for MOUD patients. Stigma among peer patients seeking treatment was also influenced by abstinent treatment preferences, and among the general public stigma was influenced by lack of MOUD knowledge.…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -7400,10 +7745,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 122,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AU"
       ],
@@ -7438,10 +7784,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 116,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objectives Little is known about attitudes of pharmacists and consumers to pharmacy naloxone. We examined perceptions and experiences of pharmacy naloxone from people with opioid use disorder, patients taking chronic opioids for pain, caregivers of opioid users, and pharmacists from 2 early pharmacy naloxone adopter states: Massachusetts and Rhode Island. Design Eight focus groups (4 per state) were held in October to December 2015. Setting and participants Participants were recruited from pharmacies, health clinics, and community organizations; pharmacists were recruited from professional organizations and pharmacy colleges. Outcome measures Focus groups were led by trained qualitative researchers using a topic guide, and recorded and transcribed for analysis. Five analysts developed and applied a coding scheme to transcripts. Thematic analysis involved synthesis of coded data and connections between key themes, with comparisons across the groups. Results Sixty-one participants included patients with chronic pain (n = 15), people with opioid use disorders (n = 19), caregivers (n = 16), and pharmacists (n = 11). A majority of pharmacists had dispensed naloxone to patients; a…",
@@ -7472,10 +7819,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 107,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7510,10 +7858,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 130,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "IT"
       ],
@@ -7566,10 +7915,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 100,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7602,10 +7952,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1591,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:26720857",
@@ -7649,10 +8000,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 511,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "US"
@@ -7688,10 +8040,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 675,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7758,6 +8111,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7792,10 +8146,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 579,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -7844,6 +8201,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7876,10 +8234,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 254,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Chronic pain (1) and chronic pain that frequently limits life or work activities, referred to in this report as high-impact chronic pain (2), are among the most common reasons adults seek medical care (3) and are associated with decreased quality of life, opioid dependence, and poor mental health (1,4,5). This report examines chronic pain and high-impact chronic pain in the past 3 months among U.S. adults aged 18 and over by selected demographic characteristics and urbanization level.",
@@ -7908,10 +8267,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 366,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7943,10 +8305,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 236,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7977,12 +8340,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 360,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8012,10 +8374,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 358,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Opioid analgesics are recognized as a legitimate medical therapy for selected patients with severe chronic pain that does not respond to other therapies. However, opioids are associated with risks for patients and society that include misuse, abuse, diversion, addiction, and overdose deaths. Therapeutic success depends on proper candidate selection, assessment before administering opioid therapy, and close monitoring throughout the course of treatment. Risk assessment and prevention include knowledge of patient factors that may contribute to misuse, abuse, addiction, suicide, and respiratory depression. Risk factors for opioid misuse or addiction include past or current substance abuse, untreated psychiatric disorders, younger age, and social or family environments that encourage misuse. Opioid mortality prevalence is higher in people who are middle aged and have substance abuse and psychiatric comorbidities. Suicides are probably undercounted or frequently misclassified in reports of opioid-related poisoning deaths. Greater understanding and better assessment are needed of the risk associated with suicide risk in patients with pain. Clinical tools and an evolving evidence base…",
@@ -8049,6 +8412,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -8083,10 +8447,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 429,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -8121,12 +8486,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 284,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CN",
         "GB"
@@ -8159,10 +8523,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 414,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH"
       ],
@@ -8201,6 +8566,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -8233,10 +8599,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 255,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8271,10 +8638,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 360,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IT"
       ],
@@ -8309,10 +8677,11 @@
       "open_access_url": "",
       "is_open_access": true,
       "citation_count": 339,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -8342,12 +8711,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 334,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "psychopharmacology"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -8411,12 +8782,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 318,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "NL"
       ],
@@ -8450,10 +8820,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407686/",
       "is_open_access": true,
       "citation_count": 208,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8488,6 +8859,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8522,10 +8894,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7676998/",
       "is_open_access": true,
       "citation_count": 142,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8556,14 +8929,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5524453/",
       "is_open_access": true,
       "citation_count": 227,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:26098042",
+        "PMID:25980700",
+        "PMID:16135338",
+        "PMID:26350930",
+        "PMID:17088229",
+        "PMID:12954743",
+        "PMID:25651434",
+        "PMID:24871348",
+        "PMID:26483356",
+        "PMID:26380328",
+        "PMID:16087826",
+        "PMID:18428077",
+        "PMID:2915665",
+        "PMID:20458550",
+        "PMID:25583888",
+        "PMID:25980703",
+        "PMID:12738351",
+        "PMID:17619934",
+        "PMID:24209382",
+        "PMID:215096",
+        "PMID:26329761",
+        "PMID:18592319",
+        "PMID:26760086",
+        "PMID:22048730",
+        "PMID:24758595",
+        "PMID:26262289",
+        "PMID:20025451",
+        "PMID:28132694",
+        "PMID:26242574",
+        "PMID:26066931"
+      ],
       "abstract": "Background & objective Buprenorphine is an underutilized pharmacotherapy that can play a key role in combating the opioid epidemic. Individuals with opioid use disorder (OUD) often struggle to find physicians that prescribe buprenorphine. Many physicians do not have the waiver to prescribe buprenorphine, and a large proportion of physicians that are waivered do not prescribe to capacity. This study aimed to quantitatively understand why physicians do not utilize buprenorphine for the treatment of OUD more frequently. Methods Physicians (n=558) with and without the waiver to prescribe buprenorphine were surveyed about perceived drawbacks associated with prescribing buprenorphine. Furthermore, resources were identified that would encourage those without the waiver to obtain it, and those with the waiver to accept more new patients. The survey was distributed online to physicians in the spring/summer of 2016 via the American Society for Addiction Medicine and American Medical Association listservs. Results and conclusions A logistic regression analysis was used to identify reasons that respondents indicated no willingness to increase prescribing (χ 2 (4)=73.18, p<0.001); main reasons…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -8598,6 +9003,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8634,6 +9040,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8667,10 +9074,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124721/",
       "is_open_access": true,
       "citation_count": 123,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8705,10 +9113,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145749/",
       "is_open_access": true,
       "citation_count": 215,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -8742,10 +9151,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8026666/",
       "is_open_access": true,
       "citation_count": 121,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "sociology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8784,6 +9196,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8822,6 +9235,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8856,10 +9270,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7236851/",
       "is_open_access": true,
       "citation_count": 115,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": ": During the COVID-19 pandemic, many addiction treatment and harm reduction organizations have had to reduce their hours and services for people with substance use disorders, placing these individuals at increased risk of death. In order to address restricted treatment access during COVID-19, guidance from the Substance Abuse Mental Health Services Administration, the US Drug Enforcement Administration, and the US Department of Health and Human Services has allowed for use of audio-only telehealth encounters for buprenorphine induction without requiring an in-person evaluation or video interface. This has enabled innovations in order to try to meet the needs of the most vulnerable among us during the current pandemic. In this new regulatory environment, we established the Rhode Island Buprenorphine Hotline, a phone hotline which functions as a \"tele-bridge\" clinic where people with moderate to severe opioid use disorder can be linked with a DATA 2000 waivered provider who can provide an initial assessment and, if appropriate, prescribe buprenorphine for unobserved induction and linkage to outpatient treatment. In this correspondence we briefly share our experience developing this…",
@@ -8892,10 +9307,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434479/",
       "is_open_access": true,
       "citation_count": 114,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -8930,10 +9348,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8742197/",
       "is_open_access": true,
       "citation_count": 114,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -8968,10 +9387,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7254182/",
       "is_open_access": true,
       "citation_count": 114,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9010,6 +9430,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -9044,10 +9465,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578145/",
       "is_open_access": true,
       "citation_count": 109,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -9086,6 +9508,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA"
@@ -9118,10 +9541,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7385662/",
       "is_open_access": true,
       "citation_count": 105,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9158,6 +9582,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In 2017, prescription opioids were involved in 36% of opioid-involved overdose deaths in the United States (1). Prescription opioids can be obtained by prescription or through diversion (the channeling of regulated drugs from legal to illegal sources) (2). Among new heroin users, 66%-83% reported that their opioid use began with the misuse of a prescription opioid (3). \"Misuse\" is generally defined as drugs taken for a purpose other than that directed by the prescribing physician, in greater amounts, more often, or for a longer duration than prescribed (2). Exposure to prescription opioids can be lessened by ensuring recommended prescribing, thereby potentially reducing the risk for misuse, opioid use disorder, and overdose (4). Sex and age groups with high exposure to prescription opioids are not well defined. Using a retail pharmaceutical database from IQVIA,* nationwide trends in opioid prescription fill rates for adult outpatients by age and sex were examined during 2008-2018. Opioid prescription fill rates were disproportionately higher among men and women aged ≥65 years and women of all ages. For reasons not well understood, these disparities persisted over 11 years even as…",
@@ -9194,6 +9619,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -9228,10 +9654,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1857294/",
       "is_open_access": true,
       "citation_count": 260,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9263,10 +9690,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 793,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9298,10 +9726,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 605,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9365,10 +9794,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 257,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The opioid crisis has grown to affect pregnant women and infants across the United States, as evidenced by rising rates of opioid use disorder among pregnant women and neonatal opioid withdrawal syndrome among infants. Across the country, pregnant women lack access to evidence-based therapies, including medications for opioid use disorder, and infants with opioid exposure frequently receive variable care. In addition, public systems, such as child welfare and early intervention, are increasingly stretched by increasing numbers of children affected by the crisis. Systematic, enduring, coordinated, and holistic approaches are needed to improve care for the mother-infant dyad. In this statement, we provide an overview of the effect of the opioid crisis on the mother-infant dyad and provide recommendations for management of the infant with opioid exposure, including clinical presentation, assessment, treatment, and discharge.",
@@ -9404,6 +9834,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -9442,6 +9873,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -9477,6 +9909,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9515,6 +9948,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Opioid dependence is associated with low rates of treatment-seeking, poor adherence to treatment, frequent relapse, and major societal consequences. We aimed to assess the efficacy, safety, and patient-reported outcomes of an injectable, once monthly extended-release formulation of the opioid antagonist naltrexone (XR-NTX) for treatment of patients with opioid dependence after detoxification. Methods We did a double-blind, placebo-controlled, randomised, 24-week trial of patients with opioid dependence disorder. Patients aged 18 years or over who had 30 days or less of inpatient detoxification and 7 days or more off all opioids were enrolled at 13 clinical sites in Russia. We randomly assigned patients (1:1) to either 380 mg XR-NTX or placebo by an interactive voice response system, stratified by site and gender in a centralised, permuted-block method. Participants also received 12 biweekly counselling sessions. Participants, investigators, staff , and the sponsor were masked to treatment allocation. The primary endpoint was the response profile for confirmed abstinence during weeks 5–24, assessed by urine drug tests and self report of non-use. Secondary endpoints were…",
@@ -9551,6 +9985,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -9582,10 +10017,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 369,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9652,6 +10090,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB",
         "AU"
@@ -9691,6 +10130,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9725,13 +10165,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 209,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health",
-        "psychiatry"
+        "public_health",
+        "sociology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9766,6 +10207,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9804,6 +10246,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9838,10 +10281,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 108,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Opioid overdose is the leading cause of death for Americans 25 to 64 years of age, and opioid use disorder affects >2 million Americans. The epidemiology of opioid-associated out-of-hospital cardiac arrest in the United States is changing rapidly, with exponential increases in death resulting from synthetic opioids and linear increases in heroin deaths more than offsetting modest reductions in deaths from prescription opioids. The pathophysiology of polysubstance toxidromes involving opioids, asphyxial death, and prolonged hypoxemia leading to global ischemia (cardiac arrest) differs from that of sudden cardiac arrest. People who use opioids may also develop bacteremia, central nervous system vasculitis and leukoencephalopathy, torsades de pointes, pulmonary vasculopathy, and pulmonary edema. Emergency management of opioid poisoning requires recognition by the lay public or emergency dispatchers, prompt emergency response, and effective ventilation coupled to compressions in the setting of opioid-associated out-of-hospital cardiac arrest. Effective ventilation is challenging to teach, whereas naloxone, an opioid antagonist, can be administered by emergency medical personnel…",
@@ -9875,6 +10319,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective To assess the efficacy of buprenorphine for short-term maintenance/detoxification. Design A randomized, double-blind, parallel group study comparing buprenorphine, 8 mg/d, methadone, 60 mg/d, and methadone, 20 mg/d, in a 17-week maintenance phase followed by an 8-week detoxification phase. Setting Outpatient facilities at the Addiction Research Center, Baltimore, Md. Patients One hundred sixty-two volunteers seeking treatment for opioid dependence. Intervention In addition to the medication, counseling using a relapse prevention model was offered but not required. Primary outcome measures Retention time in treatment, urine samples negative for opioids, and failure to maintain abstinence. Results Throughout the maintenance phase, retention rates were significantly greater for buprenorphine (42%) than for methadone, 20 mg/d (20%, P less than .04); the percentage of urine samples negative for opioids was significantly greater for buprenorphine (53%, P less than .001) and methadone, 60 mg/d (44%, P less than .04), than for methadone, 20 mg/d (29%). Failure to maintain abstinence during the maintenance phase was significantly greater for methadone, 20 mg/d, than for…",
@@ -9908,6 +10353,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Methadone maintenance treatment (MMT) involves the daily administration of the oral opioid agonist methadone as a treatment for opioid dependence-a persistent disorder with a substantial risk of premature death. MMT improves health and reduces illicit heroin use, infectious-disease transmission, and overdose death. However, its effectiveness is compromised if low maintenance doses of methadone (<60 mg) are used and patients are pressured to become prematurely abstinent from methadone. Pregnancy and psychiatric comorbidity are not contraindications for MMT. As an alternative to MMT, other oral opioid agents (eg, naltrexone, buprenorphine) may increase patient choice and avoid some of the more unpleasant aspects of MMT. The public-health challenge for the future is to develop and continue to deliver safe and effective forms of opioid maintenance treatment to as many opioid-dependent individuals as can benefit from them.",
@@ -9944,6 +10390,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -9976,10 +10423,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 267,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10014,10 +10462,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 261,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10056,6 +10505,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10090,6 +10540,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Opioid use in pregnancy is not uncommon, and the use of illicit opioids during pregnancy is associated with an increased risk of adverse outcomes. The current standard of care for pregnant women with opioid dependence is referral for opioid-assisted therapy with methadone, but emerging evidence suggests that buprenorphine also should be considered. Medically supervised tapered doses of opioids during pregnancy often result in relapse to former use. Abrupt discontinuation of opioids in an opioid-dependent pregnant woman can result in preterm labor, fetal distress, or fetal demise. During the intrapartum and postpartum period, special considerations are needed for women who are opioid dependent to ensure appropriate pain management, to prevent postpartum relapse and a risk of overdose, and to ensure adequate contraception to prevent unintended pregnancies. Patient stabilization with opioid-assisted therapy is compatible with breastfeeding. Neonatal abstinence syndrome is an expected and treatable condition that follows prenatal exposure to opioid agonists.",
@@ -10118,10 +10569,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 230,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA"
       ],
@@ -10158,6 +10610,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10189,6 +10642,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",
@@ -10217,10 +10671,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 217,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10255,12 +10710,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6300537/",
       "is_open_access": true,
       "citation_count": 69,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -10295,10 +10751,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10106099/",
       "is_open_access": true,
       "citation_count": 67,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10335,10 +10792,11 @@
       "citation_count": 131,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -10372,12 +10830,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3163084/",
       "is_open_access": true,
       "citation_count": 127,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "genetics"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10416,6 +10875,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10450,10 +10910,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3868907/",
       "is_open_access": true,
       "citation_count": 104,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10487,12 +10948,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 224,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -10527,10 +10989,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 139,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -10565,10 +11028,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 124,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "AU"
       ],
@@ -10603,12 +11069,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 103,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],

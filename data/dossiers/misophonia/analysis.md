@@ -5,11 +5,12 @@ name: "Misophonia"
 run_id: "wave0_misophonia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 63.2
-research_depth_score: 58.6
+cross_discipline_index: 81.5
+approach_cohesion_index: 55.7
+research_depth_score: 59.1
 research_depth_tier: "Moderate"
 weird_pct: 77.5
-generated_from_sha256: "52689e7ea5e6c116719d1df3b09777decb033f758081445d91e6cad5340633f3"
+generated_from_sha256: "3b48bf59f6febb0027fd161e98705a0d07ba55d9b8a67c0d07af73f38a236095"
 computed_at: "2026-12-29T08:50:41.497628+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:50:41.497628+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 58.6 / 100 (Moderate) |
+| Research Depth Score | 59.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 63.2 / 100 (631 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 81.5 / 100 (531 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 55.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

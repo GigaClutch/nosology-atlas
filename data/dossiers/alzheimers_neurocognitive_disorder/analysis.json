@@ -17,7 +17,7 @@
       "empirical_with_sample_n": 14,
       "year_min": 1984,
       "year_max": 2026,
-      "bps_framing_divergence": 60.9,
+      "bps_framing_divergence": 48.4,
       "extracted_evidence_pyramid": {
         "epidemiological_cohort": 11,
         "review_or_commentary": 17,
@@ -28,7 +28,8 @@
         "meta_analysis": 2,
         "philosophical_conceptual": 3,
         "qualitative": 2
-      }
+      },
+      "unclassified_reference_edges": 333
     },
     "publication_timeline": [
       {
@@ -45,275 +46,934 @@
         "decade": "1980s",
         "total": 3317,
         "by_discipline": {
-          "psychiatry": 5,
-          "clinical_psychology": 2
+          "neuroscience": 4,
+          "psychiatry": 3
         }
       },
       {
         "decade": "1990s",
         "total": 14517,
         "by_discipline": {
-          "psychiatry": 9,
-          "neuroscience_genetics": 5,
-          "clinical_psychology": 3,
-          "philosophy_of_psychiatry": 1,
-          "lived_experience_critical": 3
+          "neuroscience": 14,
+          "genetics": 3,
+          "cognitive_psychology": 1,
+          "epidemiology": 1,
+          "psychiatry": 2
         }
       },
       {
         "decade": "2000s",
         "total": 30104,
         "by_discipline": {
-          "neuroscience_genetics": 21,
-          "philosophy_of_psychiatry": 4,
-          "epidemiology_public_health": 1,
-          "clinical_psychology": 3,
-          "sociology_anthropology": 1,
-          "lived_experience_critical": 6,
-          "psychiatry": 14
+          "psychiatry": 15,
+          "neuroscience": 23,
+          "philosophy_of_psychiatry": 2,
+          "epidemiology": 4,
+          "genetics": 2,
+          "clinical_psychology": 2,
+          "cognitive_psychology": 2
         }
       },
       {
         "decade": "2010s",
         "total": 66819,
         "by_discipline": {
-          "epidemiology_public_health": 14,
-          "neuroscience_genetics": 37,
-          "psychiatry": 18,
-          "philosophy_of_psychiatry": 8,
-          "lived_experience_critical": 17,
-          "clinical_psychology": 8,
-          "sociology_anthropology": 5
+          "epidemiology": 18,
+          "clinical_psychology": 2,
+          "psychopharmacology": 1,
+          "neuroscience": 41,
+          "philosophy_of_psychiatry": 4,
+          "phenomenology": 1,
+          "psychiatry": 22,
+          "cognitive_psychology": 3,
+          "genetics": 13,
+          "sociology": 1,
+          "public_health": 1
         }
       },
       {
         "decade": "2020s",
         "total": 95235,
         "by_discipline": {
-          "epidemiology_public_health": 11,
-          "psychiatry": 46,
-          "neuroscience_genetics": 30,
-          "clinical_psychology": 10,
-          "sociology_anthropology": 6,
-          "philosophy_of_psychiatry": 3,
-          "lived_experience_critical": 17
+          "epidemiology": 22,
+          "psychiatry": 33,
+          "genetics": 12,
+          "cognitive_psychology": 4,
+          "neuroscience": 36,
+          "public_health": 4,
+          "clinical_psychology": 4,
+          "psychopharmacology": 6,
+          "anthropology": 1,
+          "phenomenology": 1
         }
       }
     ],
     "discipline_counts": {
-      "psychiatry": 92,
-      "clinical_psychology": 26,
-      "neuroscience_genetics": 93,
-      "sociology_anthropology": 12,
-      "philosophy_of_psychiatry": 16,
-      "epidemiology_public_health": 26,
-      "lived_experience_critical": 43
+      "psychiatry": 75,
+      "neuroscience": 118,
+      "genetics": 30,
+      "psychopharmacology": 7,
+      "clinical_psychology": 8,
+      "cognitive_psychology": 10,
+      "developmental_psychology": 0,
+      "epidemiology": 45,
+      "public_health": 5,
+      "sociology": 1,
+      "anthropology": 1,
+      "history_of_psychiatry": 0,
+      "philosophy_of_psychiatry": 6,
+      "phenomenology": 2,
+      "bioethics_law": 0,
+      "critical_psychiatry": 0,
+      "lived_experience": 0
+    },
+    "approach_counts": {
+      "biological": 230,
+      "psychological": 18,
+      "social": 52,
+      "philosophical": 8
     },
     "citation_matrix": {
       "disciplines": [
         "psychiatry",
+        "neuroscience",
+        "genetics",
+        "psychopharmacology",
         "clinical_psychology",
-        "neuroscience_genetics",
-        "sociology_anthropology",
+        "cognitive_psychology",
+        "developmental_psychology",
+        "epidemiology",
+        "public_health",
+        "sociology",
+        "anthropology",
+        "history_of_psychiatry",
         "philosophy_of_psychiatry",
-        "epidemiology_public_health",
-        "lived_experience_critical"
+        "phenomenology",
+        "bioethics_law",
+        "critical_psychiatry",
+        "lived_experience"
       ],
       "matrix": [
         [
-          0.854,
-          0.035,
-          0.058,
-          0.006,
+          0.553,
+          0.237,
+          0.026,
+          0.026,
+          0.026,
+          0.079,
           0.0,
-          0.047,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.026,
+          0.026,
+          0.0,
+          0.0,
           0.0
         ],
         [
-          0.777,
-          0.08,
-          0.069,
-          0.005,
-          0.005,
+          0.18,
+          0.607,
+          0.016,
+          0.0,
+          0.049,
+          0.082,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.066,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.062,
+          0.688,
+          0.25,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.053,
+          0.0,
+          0.0,
+          0.0,
+          0.026,
+          0.158,
+          0.421,
+          0.158,
+          0.132,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.053,
+          0.0
+        ],
+        [
+          0.235,
           0.059,
-          0.005
-        ],
-        [
-          0.853,
-          0.05,
-          0.089,
           0.0,
-          0.004,
-          0.004,
+          0.0,
+          0.294,
+          0.118,
+          0.0,
+          0.059,
+          0.059,
+          0.0,
+          0.0,
+          0.0,
+          0.118,
+          0.0,
+          0.059,
+          0.0,
           0.0
         ],
         [
-          0.857,
-          0.013,
-          0.063,
-          0.008,
-          0.004,
-          0.055,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         [
-          0.967,
-          0.0,
-          0.02,
           0.0,
           0.0,
-          0.013,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         [
-          0.667,
-          0.007,
           0.0,
           0.0,
           0.0,
-          0.326,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         [
-          0.92,
-          0.018,
-          0.058,
           0.0,
           0.0,
-          0.004,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ]
       ],
       "raw_counts": [
         [
-          146,
-          6,
-          10,
+          21,
+          9,
+          1,
+          1,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
           1,
           0,
-          8,
+          0,
           0
         ],
         [
-          146,
-          15,
-          13,
+          11,
+          37,
           1,
+          0,
+          3,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
           1,
           11,
-          1
-        ],
-        [
-          220,
-          13,
-          23,
-          0,
-          1,
-          1,
-          0
-        ],
-        [
-          204,
-          3,
-          15,
-          2,
-          1,
-          13,
-          0
-        ],
-        [
-          146,
-          0,
-          3,
-          0,
-          0,
-          2,
-          0
-        ],
-        [
-          92,
-          1,
-          0,
-          0,
-          0,
-          45,
-          0
-        ],
-        [
-          208,
           4,
-          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
           0,
           0,
           1,
+          6,
+          16,
+          6,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          0,
+          0,
+          5,
+          2,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0
         ]
       ],
       "self_citation_rates": {
-        "psychiatry": 0.854,
-        "clinical_psychology": 0.08,
-        "neuroscience_genetics": 0.089,
-        "sociology_anthropology": 0.008,
-        "philosophy_of_psychiatry": 0.0,
-        "epidemiology_public_health": 0.326,
-        "lived_experience_critical": 0.0
+        "psychiatry": 0.553,
+        "neuroscience": 0.607,
+        "genetics": 0.25,
+        "cognitive_psychology": 0.0,
+        "epidemiology": 0.421,
+        "public_health": 0.059
       },
-      "cross_discipline_index": 83.1,
+      "cross_discipline_index": 53.8,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "genetics",
+          "target_discipline": "neuroscience",
+          "citation_share": 0.688,
+          "count": 11
+        },
+        {
+          "source_discipline": "neuroscience",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.18,
+          "count": 11
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "neuroscience",
+          "citation_share": 0.237,
+          "count": 9
+        },
+        {
+          "source_discipline": "epidemiology",
+          "target_discipline": "developmental_psychology",
+          "citation_share": 0.158,
+          "count": 6
+        },
+        {
+          "source_discipline": "epidemiology",
+          "target_discipline": "public_health",
+          "citation_share": 0.158,
+          "count": 6
+        },
+        {
+          "source_discipline": "public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.294,
+          "count": 5
+        },
+        {
+          "source_discipline": "epidemiology",
+          "target_discipline": "sociology",
+          "citation_share": 0.132,
+          "count": 5
+        },
+        {
+          "source_discipline": "neuroscience",
+          "target_discipline": "cognitive_psychology",
+          "citation_share": 0.082,
+          "count": 5
+        }
+      ],
+      "resolved_reference_edges": 171,
+      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 333 unclassified reference edges excluded."
+    },
+    "approach_matrix": {
+      "disciplines": [
+        "biological",
+        "psychological",
+        "social",
+        "philosophical"
+      ],
+      "matrix": [
+        [
+          0.843,
+          0.104,
+          0.0,
+          0.052
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.127,
+          0.255,
+          0.527,
+          0.091
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          97,
+          12,
+          0,
+          6
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          14,
+          29,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "biological": 0.843,
+        "psychological": 0.0,
+        "social": 0.527
+      },
+      "cross_discipline_index": 26.3,
       "isolated_disciplines": [
-        "psychiatry"
+        "biological"
       ],
       "strongest_bridges": [
         {
-          "source_discipline": "neuroscience_genetics",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.853,
-          "count": 220
+          "source_discipline": "social",
+          "target_discipline": "psychological",
+          "citation_share": 0.255,
+          "count": 14
         },
         {
-          "source_discipline": "lived_experience_critical",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.92,
-          "count": 208
+          "source_discipline": "biological",
+          "target_discipline": "psychological",
+          "citation_share": 0.104,
+          "count": 12
         },
         {
-          "source_discipline": "sociology_anthropology",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.857,
-          "count": 204
+          "source_discipline": "social",
+          "target_discipline": "biological",
+          "citation_share": 0.127,
+          "count": 7
         },
         {
-          "source_discipline": "philosophy_of_psychiatry",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.967,
-          "count": 146
+          "source_discipline": "biological",
+          "target_discipline": "philosophical",
+          "citation_share": 0.052,
+          "count": 6
         },
         {
-          "source_discipline": "clinical_psychology",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.777,
-          "count": 146
+          "source_discipline": "social",
+          "target_discipline": "philosophical",
+          "citation_share": 0.091,
+          "count": 5
         },
         {
-          "source_discipline": "epidemiology_public_health",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.667,
-          "count": 92
-        },
-        {
-          "source_discipline": "sociology_anthropology",
-          "target_discipline": "neuroscience_genetics",
-          "citation_share": 0.063,
-          "count": 15
-        },
-        {
-          "source_discipline": "clinical_psychology",
-          "target_discipline": "neuroscience_genetics",
-          "citation_share": 0.069,
-          "count": 13
+          "source_discipline": "psychological",
+          "target_discipline": "biological",
+          "citation_share": 1.0,
+          "count": 1
         }
       ],
-      "resolved_reference_edges": 1370,
-      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+      "resolved_reference_edges": 171,
+      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 333 unclassified reference edges excluded."
     },
     "bps_overall": {
       "bio": 0.525,
@@ -321,40 +981,82 @@
       "social": 0.207
     },
     "bps_by_discipline": {
-      "epidemiology_public_health": {
-        "bio": 0.506,
-        "psycho": 0.081,
-        "social": 0.413
-      },
-      "neuroscience_genetics": {
-        "bio": 0.819,
-        "psycho": 0.153,
-        "social": 0.028
+      "epidemiology": {
+        "bio": 0.517,
+        "psycho": 0.111,
+        "social": 0.372
       },
       "psychiatry": {
-        "bio": 0.436,
-        "psycho": 0.386,
-        "social": 0.178
+        "bio": 0.564,
+        "psycho": 0.307,
+        "social": 0.129
       },
       "clinical_psychology": {
-        "bio": 0.3,
-        "psycho": 0.493,
-        "social": 0.207
+        "bio": 0.4,
+        "psycho": 0.35,
+        "social": 0.25
       },
-      "sociology_anthropology": {
-        "bio": 0.1,
-        "psycho": 0.25,
-        "social": 0.65
+      "genetics": {
+        "bio": 0.8,
+        "psycho": 0.05,
+        "social": 0.15
       },
-      "philosophy_of_psychiatry": {
-        "bio": 0.225,
-        "psycho": 0.575,
+      "neuroscience": {
+        "bio": 0.765,
+        "psycho": 0.195,
+        "social": 0.04
+      },
+      "cognitive_psychology": {
+        "bio": 0.5,
+        "psycho": 0.367,
+        "social": 0.133
+      },
+      "public_health": {
+        "bio": 0.233,
+        "psycho": 0.333,
+        "social": 0.434
+      },
+      "psychopharmacology": {
+        "bio": 0.45,
+        "psycho": 0.35,
         "social": 0.2
       },
-      "lived_experience_critical": {
-        "bio": 0.075,
-        "psycho": 0.45,
-        "social": 0.475
+      "philosophy_of_psychiatry": {
+        "bio": 0.167,
+        "psycho": 0.533,
+        "social": 0.3
+      },
+      "anthropology": {
+        "bio": 0.1,
+        "psycho": 0.5,
+        "social": 0.4
+      },
+      "phenomenology": {
+        "bio": 0.575,
+        "psycho": 0.35,
+        "social": 0.075
+      }
+    },
+    "bps_by_approach": {
+      "biological": {
+        "bio": 0.665,
+        "psycho": 0.242,
+        "social": 0.093
+      },
+      "psychological": {
+        "bio": 0.45,
+        "psycho": 0.358,
+        "social": 0.192
+      },
+      "social": {
+        "bio": 0.419,
+        "psycho": 0.192,
+        "social": 0.389
+      },
+      "philosophical": {
+        "bio": 0.33,
+        "psycho": 0.46,
+        "social": 0.21
       }
     },
     "bps_by_era": {
@@ -451,20 +1153,20 @@
     "validity_index": 69.1,
     "controversy_index": 92.5,
     "research_depth": {
-      "score": 100.0,
+      "score": 97.3,
       "tier": "Comprehensive",
       "corpus_scale_pts": 30.0,
       "deep_extraction_pts": 20.0,
       "full_text_pts": 15.0,
       "disciplinary_breadth_pts": 15.0,
-      "citation_graph_pts": 10.0,
+      "citation_graph_pts": 7.3,
       "context_audit_pts": 10.0,
       "papers_scanned": 308,
       "papers_deep_extracted": 44,
       "full_text_count": 31,
-      "disciplines_covered": 7,
-      "disciplines_well_covered": 7,
-      "resolved_reference_edges": 1370,
+      "disciplines_covered": 12,
+      "disciplines_well_covered": 9,
+      "resolved_reference_edges": 171,
       "has_global_timeline": true,
       "is_audited": true
     },

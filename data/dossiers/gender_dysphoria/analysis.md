@@ -5,11 +5,12 @@ name: "Gender Dysphoria / Gender Incongruence"
 run_id: "wave0_gender_dysph"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.1
-research_depth_score: 57.6
+cross_discipline_index: 67.6
+approach_cohesion_index: 53.3
+research_depth_score: 59.6
 research_depth_tier: "Moderate"
 weird_pct: 90.5
-generated_from_sha256: "49ae362be9457d013b1bb782d6bc0143089f14ed0ce8d17cbdc6a7b7dfe259ab"
+generated_from_sha256: "e00baf6bd97e8dac9b9ed85c562c64595f8b77e9183059e4111d3cda0f734abd"
 computed_at: "2026-12-28T21:28:46.525962+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:28:46.525962+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.6 / 100 (Moderate) |
+| Research Depth Score | 59.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 65.1 / 100 (355 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.6 / 100 (272 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.5% WEIRD / 9.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

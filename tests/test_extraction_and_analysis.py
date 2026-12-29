@@ -78,7 +78,7 @@ async def test_agent5_bibliometrics_citation_matrix_and_comorbidity_upgrade(tmp_
             year=2023,
             openalex_id="W1",
             citation_count=240,
-            primary_discipline=Discipline.NEUROSCIENCE_GENETICS.value,
+            primary_discipline=Discipline.GENETICS.value,
             author_countries=["US", "GB"],
             referenced_work_ids=["W1", "W2"],
             text_depth="full_text",
@@ -100,11 +100,11 @@ async def test_agent5_bibliometrics_citation_matrix_and_comorbidity_upgrade(tmp_
             id="P-CCC3333333",
             diagnosis_id=node.id,
             run_id="run_1",
-            title="Cross-Cultural Idioms of Depressive Distress",
+            title="Cross-Cultural Ethnography of Depressive Idioms of Distress",
             year=2012,
             openalex_id="W3",
             citation_count=95,
-            primary_discipline=Discipline.SOCIOLOGY_ANTHROPOLOGY.value,
+            primary_discipline=Discipline.ANTHROPOLOGY.value,
             author_countries=["CN", "IN"],
             referenced_work_ids=["W2"],
             text_depth="full_text",
@@ -116,7 +116,7 @@ async def test_agent5_bibliometrics_citation_matrix_and_comorbidity_upgrade(tmp_
             paper_id="P-AAA1111111",
             diagnosis_id=node.id,
             run_id="run_1",
-            primary_discipline=Discipline.NEUROSCIENCE_GENETICS.value,
+            primary_discipline=Discipline.GENETICS.value,
             epistemic_tier=EpistemicTier.MAINSTREAM_CONSENSUS,
             study_design="genetics_gwas",
             sample_size=120000,
@@ -153,7 +153,7 @@ async def test_agent5_bibliometrics_citation_matrix_and_comorbidity_upgrade(tmp_
             paper_id="P-CCC3333333",
             diagnosis_id=node.id,
             run_id="run_1",
-            primary_discipline=Discipline.SOCIOLOGY_ANTHROPOLOGY.value,
+            primary_discipline=Discipline.ANTHROPOLOGY.value,
             epistemic_tier=EpistemicTier.HETERODOX_MINORITY,
             study_design="qualitative",
             sample_size=240,
@@ -189,6 +189,12 @@ async def test_agent5_bibliometrics_citation_matrix_and_comorbidity_upgrade(tmp_
     assert artifact.weird_analysis["weird_pct"] == 66.7
     assert artifact.citation_matrix.resolved_reference_edges == 4
     assert artifact.citation_matrix.cross_discipline_index > 0.0
+    assert artifact.approach_matrix is not None
+    assert artifact.approach_matrix.resolved_reference_edges == 4
+    assert artifact.approach_counts["biological"] == 2
+    assert artifact.approach_counts["social"] == 1
+    assert "biological" in artifact.bps_by_approach and "social" in artifact.bps_by_approach
+    assert papers[0].canonical_design == "genetics_gwas"
     assert len(artifact.comorbidity_updates) == 1
 
     # Verify the GAD edge in SQLite was upgraded to literature_verified

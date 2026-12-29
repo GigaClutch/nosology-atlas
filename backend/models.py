@@ -46,25 +46,116 @@ class RelationshipType(str, Enum):
     HISTORICAL_PREDECESSOR = "HISTORICAL_PREDECESSOR"
 
 
+class EpistemicApproach(str, Enum):
+    """Four broad epistemic approaches grouping granular research disciplines."""
+
+    BIOLOGICAL = "biological"
+    PSYCHOLOGICAL = "psychological"
+    SOCIAL = "social"
+    PHILOSOPHICAL = "philosophical"
+
+
+APPROACH_LABELS: dict[str, str] = {
+    EpistemicApproach.BIOLOGICAL.value: "Biological & Biomedical",
+    EpistemicApproach.PSYCHOLOGICAL.value: "Psychological",
+    EpistemicApproach.SOCIAL.value: "Social & Population",
+    EpistemicApproach.PHILOSOPHICAL.value: "Philosophical & Critical",
+}
+
+
 class Discipline(str, Enum):
+    """17 distinct granular research disciplines organized under 4 broad epistemic approaches."""
+
+    # Biological & Biomedical
     PSYCHIATRY = "psychiatry"
+    NEUROSCIENCE = "neuroscience"
+    GENETICS = "genetics"
+    PSYCHOPHARMACOLOGY = "psychopharmacology"
+
+    # Psychological
     CLINICAL_PSYCHOLOGY = "clinical_psychology"
-    NEUROSCIENCE_GENETICS = "neuroscience_genetics"
-    SOCIOLOGY_ANTHROPOLOGY = "sociology_anthropology"
+    COGNITIVE_PSYCHOLOGY = "cognitive_psychology"
+    DEVELOPMENTAL_PSYCHOLOGY = "developmental_psychology"
+
+    # Social & Population
+    EPIDEMIOLOGY = "epidemiology"
+    PUBLIC_HEALTH = "public_health"
+    SOCIOLOGY = "sociology"
+    ANTHROPOLOGY = "anthropology"
+    HISTORY_OF_PSYCHIATRY = "history_of_psychiatry"
+
+    # Philosophical & Critical
     PHILOSOPHY_OF_PSYCHIATRY = "philosophy_of_psychiatry"
-    EPIDEMIOLOGY_PUBLIC_HEALTH = "epidemiology_public_health"
-    LIVED_EXPERIENCE_CRITICAL = "lived_experience_critical"
+    PHENOMENOLOGY = "phenomenology"
+    BIOETHICS_LAW = "bioethics_law"
+    CRITICAL_PSYCHIATRY = "critical_psychiatry"
+    LIVED_EXPERIENCE = "lived_experience"
 
 
 DISCIPLINE_LABELS: dict[str, str] = {
     Discipline.PSYCHIATRY.value: "Psychiatry & Clinical Medicine",
+    Discipline.NEUROSCIENCE.value: "Neuroscience",
+    Discipline.GENETICS.value: "Genetics & Genomics",
+    Discipline.PSYCHOPHARMACOLOGY.value: "Psychopharmacology",
     Discipline.CLINICAL_PSYCHOLOGY.value: "Clinical Psychology",
-    Discipline.NEUROSCIENCE_GENETICS.value: "Neuroscience & Genetics",
-    Discipline.SOCIOLOGY_ANTHROPOLOGY.value: "Sociology & Anthropology",
+    Discipline.COGNITIVE_PSYCHOLOGY.value: "Cognitive Psychology & Science",
+    Discipline.DEVELOPMENTAL_PSYCHOLOGY.value: "Developmental Psychology",
+    Discipline.EPIDEMIOLOGY.value: "Epidemiology",
+    Discipline.PUBLIC_HEALTH.value: "Public Health & Policy",
+    Discipline.SOCIOLOGY.value: "Sociology",
+    Discipline.ANTHROPOLOGY.value: "Anthropology & Cross-Cultural",
+    Discipline.HISTORY_OF_PSYCHIATRY.value: "History of Psychiatry",
     Discipline.PHILOSOPHY_OF_PSYCHIATRY.value: "Philosophy of Psychiatry",
-    Discipline.EPIDEMIOLOGY_PUBLIC_HEALTH.value: "Epidemiology & Public Health",
-    Discipline.LIVED_EXPERIENCE_CRITICAL.value: "Lived Experience & Critical Psychiatry",
+    Discipline.PHENOMENOLOGY.value: "Phenomenology",
+    Discipline.BIOETHICS_LAW.value: "Bioethics & Mental Health Law",
+    Discipline.CRITICAL_PSYCHIATRY.value: "Critical Psychiatry",
+    Discipline.LIVED_EXPERIENCE.value: "Lived Experience & Mad Studies",
 }
+
+DISCIPLINE_TO_APPROACH: dict[str, str] = {
+    Discipline.PSYCHIATRY.value: EpistemicApproach.BIOLOGICAL.value,
+    Discipline.NEUROSCIENCE.value: EpistemicApproach.BIOLOGICAL.value,
+    Discipline.GENETICS.value: EpistemicApproach.BIOLOGICAL.value,
+    Discipline.PSYCHOPHARMACOLOGY.value: EpistemicApproach.BIOLOGICAL.value,
+    Discipline.CLINICAL_PSYCHOLOGY.value: EpistemicApproach.PSYCHOLOGICAL.value,
+    Discipline.COGNITIVE_PSYCHOLOGY.value: EpistemicApproach.PSYCHOLOGICAL.value,
+    Discipline.DEVELOPMENTAL_PSYCHOLOGY.value: EpistemicApproach.PSYCHOLOGICAL.value,
+    Discipline.EPIDEMIOLOGY.value: EpistemicApproach.SOCIAL.value,
+    Discipline.PUBLIC_HEALTH.value: EpistemicApproach.SOCIAL.value,
+    Discipline.SOCIOLOGY.value: EpistemicApproach.SOCIAL.value,
+    Discipline.ANTHROPOLOGY.value: EpistemicApproach.SOCIAL.value,
+    Discipline.HISTORY_OF_PSYCHIATRY.value: EpistemicApproach.SOCIAL.value,
+    Discipline.PHILOSOPHY_OF_PSYCHIATRY.value: EpistemicApproach.PHILOSOPHICAL.value,
+    Discipline.PHENOMENOLOGY.value: EpistemicApproach.PHILOSOPHICAL.value,
+    Discipline.BIOETHICS_LAW.value: EpistemicApproach.PHILOSOPHICAL.value,
+    Discipline.CRITICAL_PSYCHIATRY.value: EpistemicApproach.PHILOSOPHICAL.value,
+    Discipline.LIVED_EXPERIENCE.value: EpistemicApproach.PHILOSOPHICAL.value,
+}
+
+APPROACH_DISCIPLINES: dict[str, list[str]] = {
+    app.value: [d.value for d in Discipline if DISCIPLINE_TO_APPROACH[d.value] == app.value]
+    for app in EpistemicApproach
+}
+
+# Legacy merged keys (pre-v2 taxonomy) kept strictly for fallback display/migration
+LEGACY_DISCIPLINE_MAP: dict[str, str] = {
+    "neuroscience_genetics": Discipline.NEUROSCIENCE.value,
+    "sociology_anthropology": Discipline.SOCIOLOGY.value,
+    "epidemiology_public_health": Discipline.EPIDEMIOLOGY.value,
+    "lived_experience_critical": Discipline.LIVED_EXPERIENCE.value,
+}
+
+LEGACY_DISCIPLINE_TO_APPROACH: dict[str, str] = {
+    "neuroscience_genetics": EpistemicApproach.BIOLOGICAL.value,
+    "sociology_anthropology": EpistemicApproach.SOCIAL.value,
+    "epidemiology_public_health": EpistemicApproach.SOCIAL.value,
+    "lived_experience_critical": EpistemicApproach.PHILOSOPHICAL.value,
+}
+
+
+def get_discipline_approach(discipline_key: str) -> str | None:
+    """Return the broad EpistemicApproach value for any granular (or legacy) discipline key."""
+    return DISCIPLINE_TO_APPROACH.get(discipline_key) or LEGACY_DISCIPLINE_TO_APPROACH.get(discipline_key)
 
 
 class EpistemicTier(str, Enum):
@@ -193,6 +284,7 @@ class PaperRecord(BaseModel):
     secondary_disciplines: list[str] = Field(default_factory=list)
     retrieval_track: str = "mainstream_clinical"
     study_type_hint: str = ""
+    canonical_design: str = ""
     author_countries: list[str] = Field(default_factory=list)
     referenced_work_ids: list[str] = Field(default_factory=list)
     abstract: str = ""
@@ -302,7 +394,7 @@ class ResearchDepthBreakdown(BaseModel):
     corpus_scale_pts: float = 0.0  # /30 (log-scaled saturation reaching 30 at ~300+ papers)
     deep_extraction_pts: float = 0.0  # /20 (up to 40+ deeply extracted papers)
     full_text_pts: float = 0.0  # /15 (up to 15+ OA full-text works)
-    disciplinary_breadth_pts: float = 0.0  # /15 (7 disciplines: 1.0 for >=5 works, 0.45 for 1-4)
+    disciplinary_breadth_pts: float = 0.0  # /15 (7.5 pts across 4 approaches + 7.5 pts granular diversity across 17 disciplines)
     citation_graph_pts: float = 0.0  # /10 (log-scaled resolved cross-discipline reference edges)
     context_audit_pts: float = 0.0  # /10 (5 pts global timeline + 5 pts independent audit)
     papers_scanned: int = 0
@@ -321,9 +413,12 @@ class AnalysisArtifact(BaseModel):
     corpus_stats: dict[str, Any] = Field(default_factory=dict)
     publication_timeline: list[DecadePoint] = Field(default_factory=list)
     discipline_counts: dict[str, int] = Field(default_factory=dict)
+    approach_counts: dict[str, int] = Field(default_factory=dict)
     citation_matrix: CitationMatrixData
+    approach_matrix: CitationMatrixData | None = None
     bps_overall: BPSBreakdown | None = None
     bps_by_discipline: dict[str, BPSBreakdown] = Field(default_factory=dict)
+    bps_by_approach: dict[str, BPSBreakdown] = Field(default_factory=dict)
     bps_by_era: dict[str, BPSBreakdown] = Field(default_factory=dict)
     evidence_pyramid: dict[str, int] = Field(default_factory=dict)
     weird_analysis: dict[str, Any] = Field(default_factory=dict)
@@ -355,39 +450,6 @@ class TheoryComparisonRow(BaseModel):
     evidence_status: str
     mainstream_response: str
     citations: list[str] = Field(default_factory=list)
-
-
-class ReportModuleContent(BaseModel):
-    module_id: str
-    title: str
-    summary_takeaway: str
-    novice_md: str
-    intermediate_md: str
-    expert_md: str
-    key_citations: list[str] = Field(default_factory=list)
-    discipline_perspectives: list[DisciplinePerspective] = Field(default_factory=list)
-    theory_comparisons: list[TheoryComparisonRow] = Field(default_factory=list)
-
-
-class TieredSummary(BaseModel):
-    novice: str
-    intermediate: str
-    expert: str
-
-
-class DiagnosisReport(BaseModel):
-    diagnosis_id: str
-    run_id: str
-    executive_summary: TieredSummary
-    validity_index: float
-    controversy_index: float
-    bps_overall: BPSBreakdown
-    interdisciplinary_cohesion: float
-    modules: list[ReportModuleContent]
-    generated_at: str = Field(default_factory=utc_now_iso)
-    model_used: str = ""
-    prompt_version: str = "syn-v1"
-    revision_count: int = 0
 
 
 # ---------------------------------------------------------------------------

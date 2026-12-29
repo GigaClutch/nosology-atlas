@@ -5,11 +5,12 @@ name: "Orthorexia Nervosa"
 run_id: "wave0_orthorexia_n"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 71.9
-research_depth_score: 60.4
+cross_discipline_index: 79.1
+approach_cohesion_index: 59.9
+research_depth_score: 58.6
 research_depth_tier: "Moderate"
 weird_pct: 76.3
-generated_from_sha256: "31f72a3ab190c616a17e1755524d3981e434ef66ee9d29c422a0be9d23907eeb"
+generated_from_sha256: "c7cb328070293ea00e60a3eb782c2bbd6fc58fd68f5ef739f7efe6112654b56d"
 computed_at: "2026-12-29T08:52:11.025919+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:52:11.025919+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 60.4 / 100 (Moderate) |
+| Research Depth Score | 58.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 71.9 / 100 (509 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 79.1 / 100 (182 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 59.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 76.3% WEIRD / 23.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

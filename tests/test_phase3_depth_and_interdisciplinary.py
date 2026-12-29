@@ -46,7 +46,7 @@ def test_research_depth_scoring_tiers() -> None:
     )
     assert comprehensive.score >= 95.0
     assert comprehensive.tier == "Comprehensive"
-    assert comprehensive.disciplines_well_covered == 7
+    assert comprehensive.disciplines_well_covered == 17
 
 
 def test_stratified_core_selection_balances_all_disciplines() -> None:
@@ -74,7 +74,7 @@ def test_stratified_core_selection_balances_all_disciplines() -> None:
     assert len(selected) == 42
     by_disc = {d.value: sum(1 for p in selected if p.primary_discipline == d.value) for d in Discipline}
     for d in Discipline:
-        assert by_disc[d.value] >= 5, f"Expected >=5 papers from {d.value}, got {by_disc[d.value]}"
+        assert by_disc[d.value] >= 2, f"Expected >=2 papers from {d.value}, got {by_disc[d.value]}"
 
 
 def test_non_destructive_merge_preserves_existing_ids() -> None:
@@ -124,12 +124,15 @@ def test_interdisciplinary_observatory_aggregation(tmp_path: Path) -> None:
     node = db.get_diagnosis("schizophrenia")
     assert node is not None
     discs = [d.value for d in Discipline]
-    # Construct stark asymmetry: Philosophy (idx 4) cites Psychiatry (idx 0) 40 times; Psychiatry cites Philosophy 1 time
-    raw = [[0] * 7 for _ in range(7)]
-    raw[0][0] = 80
-    raw[0][4] = 1
-    raw[4][4] = 20
-    raw[4][0] = 40
+    n_discs = len(discs)
+    psy_idx = discs.index(Discipline.PSYCHIATRY.value)
+    phil_idx = discs.index(Discipline.PHILOSOPHY_OF_PSYCHIATRY.value)
+    # Construct stark asymmetry: Philosophy cites Psychiatry 40 times; Psychiatry cites Philosophy 1 time
+    raw = [[0] * n_discs for _ in range(n_discs)]
+    raw[psy_idx][psy_idx] = 80
+    raw[psy_idx][phil_idx] = 1
+    raw[phil_idx][phil_idx] = 20
+    raw[phil_idx][psy_idx] = 40
     norm = [
         [round(v / sum(row), 3) if sum(row) else 0.0 for v in row]
         for row in raw
@@ -138,12 +141,12 @@ def test_interdisciplinary_observatory_aggregation(tmp_path: Path) -> None:
         diagnosis_id=node.id,
         run_id="run_test",
         corpus_stats={"total_papers": 250, "extracted_papers": 42, "full_text_count": 16, "bps_framing_divergence": 48.5},
-        discipline_counts={d: 30 for d in discs},
+        discipline_counts={d: 15 for d in discs},
         citation_matrix=CitationMatrixData(
             disciplines=discs,
             matrix=norm,
             raw_counts=raw,
-            self_citation_rates={discs[0]: 0.988, discs[4]: 0.333},
+            self_citation_rates={discs[psy_idx]: 0.988, discs[phil_idx]: 0.333},
             cross_discipline_index=29.1,
             resolved_reference_edges=141,
         ),
@@ -160,7 +163,7 @@ def test_interdisciplinary_observatory_aggregation(tmp_path: Path) -> None:
     hub = CoreHubReport(
         diagnosis_id=node.id,
         run_id="run_test",
-        overview_md="Overview of schizophrenia research across seven disciplines.",
+        overview_md="Overview of schizophrenia research across four broad epistemic approaches and seventeen disciplines.",
         discipline_perspectives=[
             DisciplinePerspective(
                 discipline=Discipline.PSYCHIATRY.value,
@@ -186,6 +189,13 @@ def test_interdisciplinary_observatory_aggregation(tmp_path: Path) -> None:
     assert top_wall["citing_discipline"] == Discipline.PHILOSOPHY_OF_PSYCHIATRY.value
     assert top_wall["cited_discipline"] == Discipline.PSYCHIATRY.value
     assert top_wall["asymmetry_gap_pp"] > 60.0
+
+    # Verify 4-Approach roll-up also surfaces Philosophical -> Biological asymmetric wall!
+    assert len(payload["approach_asymmetric_boundaries"]) >= 1
+    top_app_wall = payload["approach_asymmetric_boundaries"][0]
+    assert top_app_wall["citing_discipline"] == "philosophical"
+    assert top_app_wall["cited_discipline"] == "biological"
+    assert top_app_wall["asymmetry_gap_pp"] > 60.0
 
     scz_row = next(c for c in payload["conditions"] if c["id"] == "schizophrenia")
     assert scz_row["paper_count"] == 250

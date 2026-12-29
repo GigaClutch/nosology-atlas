@@ -15,6 +15,7 @@ import re
 from typing import Any
 
 from backend.models import (
+    APPROACH_LABELS,
     AnalysisArtifact,
     ComorbidityEdge,
     CoreHubReport,
@@ -27,7 +28,20 @@ from backend.models import (
     REPORT_MODULES,
     TierModuleContent,
     TierReport,
+    get_discipline_approach,
 )
+
+LEGACY_DISCIPLINE_LABELS: dict[str, str] = {
+    "neuroscience_genetics": "Neuroscience & Genetics",
+    "sociology_anthropology": "Sociology & Anthropology",
+    "epidemiology_public_health": "Epidemiology & Public Health",
+    "lived_experience_critical": "Lived Experience & Critical Psychiatry",
+}
+
+
+def _discipline_label(key: str) -> str:
+    return DISCIPLINE_LABELS.get(key) or LEGACY_DISCIPLINE_LABELS.get(key) or key.replace("_", " ").title()
+
 
 MODULE_TITLE_MAP = dict(REPORT_MODULES)
 
@@ -144,7 +158,7 @@ def render_main_markdown(node: DiagnosisNode, hub: CoreHubReport) -> str:
         lines.append("| Discipline | Primary Framing | Methods | Key Blind Spots |")
         lines.append("|---|---|---|---|")
         for dp in hub.discipline_perspectives:
-            label = DISCIPLINE_LABELS.get(dp.discipline, dp.discipline)
+            label = _discipline_label(dp.discipline)
             lines.append(
                 f"| **{label}** | {dp.framing.replace('|', '/')} | "
                 f"{dp.primary_methods.replace('|', '/')} | {dp.blind_spots.replace('|', '/')} |"
@@ -421,10 +435,12 @@ def build_citations_index(
             "url": p.url,
             "open_access_url": p.open_access_url,
             "primary_discipline": p.primary_discipline,
+            "approach": get_discipline_approach(p.primary_discipline),
             "text_depth": p.text_depth,
             "citation_count": p.citation_count,
             "epistemic_tier": ext.epistemic_tier.value if ext else None,
             "study_design": ext.study_design if ext else p.study_type_hint,
+            "canonical_design": p.canonical_design or "",
             "quotes": verified_quotes,
             "abstract_snippet": (p.abstract[:280] + "…") if len(p.abstract) > 280 else p.abstract,
         }
@@ -456,6 +472,7 @@ def render_analysis_markdown(
             "validity_index": analysis.validity_index,
             "controversy_index": analysis.controversy_index,
             "cross_discipline_index": cm.cross_discipline_index,
+            "approach_cohesion_index": analysis.approach_matrix.cross_discipline_index if analysis.approach_matrix else None,
             "research_depth_score": rd.score if rd else None,
             "research_depth_tier": rd.tier if rd else "",
             "weird_pct": wa.get("weird_pct", 0.0),
@@ -486,23 +503,48 @@ def render_analysis_markdown(
         f"| Research Depth Score | {f'{rd.score:.1f} / 100 ({rd.tier})' if rd else 'N/A'} |",
         f"| Corpus Validity Index | {val_str} |",
         f"| Corpus Controversy Index | {cont_str} |",
-        f"| Interdisciplinary Cohesion | {cm.cross_discipline_index:.1f} / 100 ({cm.resolved_reference_edges} resolved links) |",
+        f"| Interdisciplinary Cohesion (17 Disciplines) | {cm.cross_discipline_index:.1f} / 100 ({cm.resolved_reference_edges} resolved links) |",
+        (
+            f"| Cross-Approach Cohesion (4 Epistemic Approaches) | {analysis.approach_matrix.cross_discipline_index:.1f} / 100 |"
+            if analysis.approach_matrix is not None
+            else "| Cross-Approach Cohesion (4 Epistemic Approaches) | N/A |"
+        ),
         f"| BPS Framing Divergence | {cs.get('bps_framing_divergence', 0.0)} / 100 |",
         f"| WEIRD Institutional Share | {wa.get('weird_pct', 0.0)}% WEIRD / {wa.get('non_weird_pct', 0.0)}% Non-WEIRD |",
         "",
-        "## Biopsychosocial Framing by Discipline",
-        "",
-        "| Discipline | Biological | Psychological | Social / Structural |",
-        "|---|---:|---:|---:|",
-        (
-            f"| **Overall Corpus** | {round(analysis.bps_overall.bio * 100)}% | {round(analysis.bps_overall.psycho * 100)}% | {round(analysis.bps_overall.social * 100)}% |"
-            if analysis.bps_overall is not None
-            else "| **Overall Corpus** | — | — | — |"
-        ),
     ]
+
+    if analysis.bps_by_approach:
+        lines.extend(
+            [
+                "## Biopsychosocial Framing by Broad Epistemic Approach",
+                "",
+                "| Broad Approach | Biological | Psychological | Social / Structural |",
+                "|---|---:|---:|---:|",
+            ]
+        )
+        for app_key, bps in analysis.bps_by_approach.items():
+            lines.append(
+                f"| {APPROACH_LABELS.get(app_key, app_key)} | {round(bps.bio * 100)}% | {round(bps.psycho * 100)}% | {round(bps.social * 100)}% |"
+            )
+        lines.append("")
+
+    lines.extend(
+        [
+            "## Biopsychosocial Framing by Granular Discipline",
+            "",
+            "| Discipline | Biological | Psychological | Social / Structural |",
+            "|---|---:|---:|---:|",
+            (
+                f"| **Overall Corpus** | {round(analysis.bps_overall.bio * 100)}% | {round(analysis.bps_overall.psycho * 100)}% | {round(analysis.bps_overall.social * 100)}% |"
+                if analysis.bps_overall is not None
+                else "| **Overall Corpus** | — | — | — |"
+            ),
+        ]
+    )
     for disc, bps in analysis.bps_by_discipline.items():
         lines.append(
-            f"| {DISCIPLINE_LABELS.get(disc, disc)} | {round(bps.bio * 100)}% | {round(bps.psycho * 100)}% | {round(bps.social * 100)}% |"
+            f"| {_discipline_label(disc)} | {round(bps.bio * 100)}% | {round(bps.psycho * 100)}% | {round(bps.social * 100)}% |"
         )
 
     if analysis.publication_timeline:

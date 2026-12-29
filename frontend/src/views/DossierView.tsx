@@ -18,13 +18,15 @@ import type {
   ResearchRun,
 } from '../types';
 import {
+  APPROACH_META,
   CLUSTER_META,
-  CitationDisplayContext,
-  DISCIPLINE_META,
   EPISTEMIC_TIER_META,
   STATUS_LABELS,
+  getApproachForDiscipline,
+  getDisciplineMeta,
   resolvePaperLinks,
 } from '../utils/format';
+import { CitationDisplayContext } from '../utils/citationDisplayContext';
 
 interface DossierViewProps {
   diagnosisId: string;
@@ -60,7 +62,8 @@ export function DossierView({
   onOpenBackendModal,
 }: DossierViewProps) {
   const [payload, setPayload] = useState<AnyPagePayload | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [loadedKey, setLoadedKey] = useState('');
+  const [refetching, setRefetching] = useState(false);
   const [error, setError] = useState('');
   const [showRawMd, setShowRawMd] = useState(false);
   const [inspectedCite, setInspectedCite] = useState<CitationIndexEntry | null>(null);
@@ -77,6 +80,9 @@ export function DossierView({
     }
   });
 
+  const currentKey = `${diagnosisId}:${page}`;
+  const loading = refetching || loadedKey !== currentKey;
+
   const handleToggleCiteMode = useCallback(() => {
     setCiteMode((prev) => {
       const next = prev === 'superscript' ? 'id' : 'superscript';
@@ -92,24 +98,40 @@ export function DossierView({
   const diagnosisLookup = useMemo(() => new Map(allDiagnoses.map((d) => [d.id, d])), [allDiagnoses]);
 
   const reloadPage = useCallback(async () => {
-    setLoading(true);
+    setRefetching(true);
     setError('');
     try {
       const data = await fetchDiagnosisPage(diagnosisId, page);
       setPayload(data);
+      setLoadedKey(`${diagnosisId}:${page}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to load diagnosis document.');
     } finally {
-      setLoading(false);
+      setRefetching(false);
     }
   }, [diagnosisId, page]);
 
   useEffect(() => {
-    setShowRawMd(false);
-    setInspectedCite(null);
-    setRefreshNotice('');
-    reloadPage();
-  }, [reloadPage]);
+    let active = true;
+    fetchDiagnosisPage(diagnosisId, page)
+      .then((data) => {
+        if (!active) return;
+        setPayload(data);
+        setLoadedKey(`${diagnosisId}:${page}`);
+        setError('');
+        setShowRawMd(false);
+        setInspectedCite(null);
+        setRefreshNotice('');
+      })
+      .catch((err) => {
+        if (!active) return;
+        setError(err instanceof Error ? err.message : 'Failed to load diagnosis document.');
+        setLoadedKey(`${diagnosisId}:${page}`);
+      });
+    return () => {
+      active = false;
+    };
+  }, [diagnosisId, page]);
 
   const handleCiteClick = useCallback(
     (paperId: string) => {
@@ -495,8 +517,18 @@ export function DossierView({
                   </span>
                 )}
                 <span className="tag tag-mono">{inspectedCite.id}</span>
-                {DISCIPLINE_META[inspectedCite.primary_discipline] && (
-                  <span className="tag">{DISCIPLINE_META[inspectedCite.primary_discipline].label}</span>
+                {inspectedCite.primary_discipline && (
+                  <>
+                    <span className="tag">{getDisciplineMeta(inspectedCite.primary_discipline).label}</span>
+                    <span
+                      className="tag"
+                      style={{
+                        color: APPROACH_META[getApproachForDiscipline(inspectedCite.primary_discipline)].color,
+                      }}
+                    >
+                      {APPROACH_META[getApproachForDiscipline(inspectedCite.primary_discipline)].short}
+                    </span>
+                  </>
                 )}
                 {inspectedCite.epistemic_tier && EPISTEMIC_TIER_META[inspectedCite.epistemic_tier] && (
                   <span className="tag" style={{ color: EPISTEMIC_TIER_META[inspectedCite.epistemic_tier].color }}>

@@ -5,11 +5,12 @@ name: "Sensory Processing Disorder"
 run_id: "wave0_sensory_proc"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 68.1
-research_depth_score: 57.6
+cross_discipline_index: 65.1
+approach_cohesion_index: 44.9
+research_depth_score: 58.8
 research_depth_tier: "Moderate"
 weird_pct: 89.2
-generated_from_sha256: "6921f890ece0251deda1fa97f1272d3ec2a3ed9ee3c70a65307121f95dddab0d"
+generated_from_sha256: "81126a33eaadff8c57818ff27bb8acd3374252a54a33245d9b5fdca1f36e1156"
 computed_at: "2026-12-29T08:53:24.683034+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:53:24.683034+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.6 / 100 (Moderate) |
+| Research Depth Score | 58.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 68.1 / 100 (427 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 65.1 / 100 (459 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 44.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.2% WEIRD / 10.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

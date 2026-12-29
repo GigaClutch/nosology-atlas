@@ -5,11 +5,12 @@ name: "Depersonalization/Derealization Disorder"
 run_id: "survey_depersonaliz"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 76.7
-research_depth_score: 69.8
+cross_discipline_index: 48.8
+approach_cohesion_index: 38.4
+research_depth_score: 68.1
 research_depth_tier: "Moderate"
 weird_pct: 80.0
-generated_from_sha256: "018d12a663cf0024bc5fb52cc5f1aafc56269379cb8be2dbca979fd81b04f3db"
+generated_from_sha256: "2e4db29b1d9e6e98d5d858dea08ad4fe61775db9b6fabc799ba3ab1c3eaa70c4"
 computed_at: "2026-12-29T14:35:25.215728+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:35:25.215728+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (11.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 69.8 / 100 (Moderate) |
+| Research Depth Score | 68.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 76.7 / 100 (515 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 48.8 / 100 (125 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 80.0% WEIRD / 20.0% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

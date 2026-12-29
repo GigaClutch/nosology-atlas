@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import { isStaticMode } from '../../api';
 import type { DocStatus, DossierManifest, HealthPayload, ReaderLevel, ResearchRun } from '../../types';
-import { docPageHref } from './DocumentToolbar';
+import { docPageHref } from '../../utils/format';
 
 interface TierCardsStripProps {
   diagnosisId: string;

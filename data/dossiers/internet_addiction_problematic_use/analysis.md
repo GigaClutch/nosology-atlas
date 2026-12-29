@@ -5,11 +5,12 @@ name: "Problematic Internet / Social Media Use"
 run_id: "wave0_internet_add"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 52.4
-research_depth_score: 60.0
+cross_discipline_index: 73.9
+approach_cohesion_index: 47.5
+research_depth_score: 58.1
 research_depth_tier: "Moderate"
 weird_pct: 70.0
-generated_from_sha256: "754bc10f18028b260967a4fbad07171c0a9e7e8e776963b2e0a99bac09bf7f6f"
+generated_from_sha256: "844d824cb7517d18b5d7f5847c46e7791846bd378051a9b86667390519e149b9"
 computed_at: "2026-12-29T08:50:42.457918+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:50:42.457918+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 60.0 / 100 (Moderate) |
+| Research Depth Score | 58.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 52.4 / 100 (374 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 73.9 / 100 (276 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.5 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 70.0% WEIRD / 30.0% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

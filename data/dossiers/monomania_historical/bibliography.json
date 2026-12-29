@@ -22,10 +22,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6973254/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -49,7 +50,8 @@
         "PMID:24075596",
         "PMID:19345561",
         "PMID:22025356",
-        "PMID:15651087"
+        "PMID:15651087",
+        "PMID:31094048"
       ],
       "abstract": "PURPOSE: To explore the utility of physician prescribing preference as an instrumental variable. METHODS: Expert (non-systematic) review of relevant literature on the appropriate selection of instrumental variables and theoretical exploration of individual physician and physician group prescriber preference. RESULTS: An instrumental variable must satisfy three criteria: (1) It must predict the treatment received (strength of the instrument); (2) it cannot influence the outcome other that through the treatment received (exclusion restriction); and (3) it cannot be influenced by any factor that also influences the outcome (independence assumption). Arguments in favor of prescriber preference as an instrumental variable and suggestions for how to approach specific scenarios that may be encountered are offered. CONCLUSIONS: Prescriber preference, be it of individual physicians or groups of physicians, may, under the right conditions, be powerful instrumental variables. Empiric experimental data are required to determine the appropriateness of combining propensity matching and instrumental variable analysis.",
       "text_depth": "full_text",
@@ -77,10 +79,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -111,12 +116,10 @@
       "is_open_access": true,
       "citation_count": 318,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "philosophy_of_psychiatry",
-        "sociology_anthropology"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -176,13 +179,13 @@
       "open_access_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FBBDADEA596D69D26F49318ECAD410C4/S0007125000249052a.pdf/div-class-title-prevalence-and-correlates-of-adult-attention-deficit-hyperactivity-disorder-meta-analysis-div.pdf",
       "is_open_access": true,
       "citation_count": 2075,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health",
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "HU",
         "US"
@@ -227,7 +230,30 @@
         "W2108483316",
         "W2110914776",
         "W2111135575",
-        "W2112619937"
+        "W2112619937",
+        "PMID:16371661",
+        "PMID:9895177",
+        "PMID:15062632",
+        "PMID:10190336",
+        "PMID:17470954",
+        "PMID:9715357",
+        "PMID:10986810",
+        "PMID:1984764",
+        "PMID:17709815",
+        "PMID:16300691",
+        "PMID:11068898",
+        "PMID:9545994",
+        "PMID:15292088",
+        "PMID:15951716",
+        "PMID:17541055",
+        "PMID:12411223",
+        "PMID:12003449",
+        "PMID:3802833",
+        "PMID:17494826",
+        "PMID:12365958",
+        "PMID:16585449",
+        "PMID:4037987",
+        "PMID:11351800"
       ],
       "abstract": "BACKGROUND: In spite of the growing literature about adult attention-deficit hyperactivity disorder (ADHD), relatively little is known about the prevalence and correlates of this disorder. AIMS: To estimate the prevalence of adult ADHD and to identify its demographic correlates using meta-regression analysis. METHOD: We used the MEDLINE, PsycLit and EMBASE databases as well as hand-searching to find relevant publications. RESULTS: The pooled prevalence of adult ADHD was 2.5% (95% CI 2.1-3.1). Gender and mean age, interacting with each other, were significantly related to prevalence of ADHD. Meta-regression analysis indicated that the proportion of participants with ADHD decreased with age when men and women were equally represented in the sample. CONCLUSIONS: Prevalence of ADHD in adults declines with age in the general population. We think, however, that the unclear validity of DSM-IV diagnostic criteria for this condition can lead to reduced prevalence rates by underestimation of the prevalence of adult ADHD.",
       "text_depth": "abstract_only",
@@ -259,13 +285,11 @@
       "open_access_url": "https://doi.org/10.3390/biomedicines12091994",
       "is_open_access": true,
       "citation_count": 60,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "epidemiology_public_health",
-        "psychiatry"
-      ],
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BR",
         "US",
@@ -341,13 +365,11 @@
       "open_access_url": "https://bpded.biomedcentral.com/track/pdf/10.1186/s40479-018-0084-x",
       "is_open_access": true,
       "citation_count": 61,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "sociology_anthropology",
-        "clinical_psychology"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -423,12 +445,13 @@
       "open_access_url": "https://academic.oup.com/ijnp/article-pdf/20/2/98/10806029/pyw091.pdf",
       "is_open_access": true,
       "citation_count": 49,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AT",
         "CA",
@@ -506,13 +529,11 @@
       "open_access_url": "https://doi.org/10.31887/dcns.2010.12.2/dblack",
       "is_open_access": true,
       "citation_count": 65,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "sociology_anthropology",
-        "clinical_psychology"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -556,7 +577,37 @@
         "W2028208447",
         "W2035428841",
         "W2035863055",
-        "W2036959087"
+        "W2036959087",
+        "PMID:18408650",
+        "PMID:12033650",
+        "PMID:18436362",
+        "PMID:3213846",
+        "PMID:17277712",
+        "PMID:9659864",
+        "PMID:2793286",
+        "PMID:12586967",
+        "PMID:8071278",
+        "PMID:16263865",
+        "PMID:18286872",
+        "PMID:11705209",
+        "PMID:8063088",
+        "PMID:6947814",
+        "PMID:16088027",
+        "PMID:17639253",
+        "PMID:9494746",
+        "PMID:3975311",
+        "PMID:18061263",
+        "PMID:12927011",
+        "PMID:14990372",
+        "PMID:19102474",
+        "PMID:16476128",
+        "PMID:16460670",
+        "PMID:10831025",
+        "PMID:17165137",
+        "PMID:8826686",
+        "PMID:17667890",
+        "PMID:24233916",
+        "PMID:3591997"
       ],
       "abstract": "Both compulsive buying (CB) and pathological gambling (PG) have been proposed as members of a spectrum of disorders related to obsessive-compulsive disorder (OCD). The spectrum hypothesis originated in the early 1990s and has gained considerable support, despite the lack of empirical evidence. Interest in this hypothesis has become critical because some investigators have recommended the creation of a new category that includes these disorders in DSM-5, now under development. In this article, the authors describe the origin of the obsessive-compulsive (OC) spectrum and its theoretical underpinnings, review both CB and PG, and discuss the data both in support of and against an OC spectrum. Both disorders are described in terms of their history, definition, classification, phenomenology family history, pathophysiology, and clinical management. The authors conclude that: (i) CB and PG are probably not related to OCD, and there is insufficient evidence to place them within an OC spectrum in DSM-V; (ii) PG should stay with the impulse-control disorders (ICDs); and (iii) a new diagnosis of CB should be created and be classified as an ICD.",
       "text_depth": "full_text",
@@ -583,13 +634,11 @@
       "open_access_url": "https://doi.org/10.4103/0019-5545.117131",
       "is_open_access": true,
       "citation_count": 789,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "sociology_anthropology",
-        "clinical_psychology"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -627,13 +676,14 @@
       "open_access_url": "https://doi.org/10.31887/dcns.2015.17.1/eshorter",
       "is_open_access": true,
       "citation_count": 164,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry",
-        "clinical_psychology"
+        "history_of_psychiatry",
+        "neuroscience"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "CA"
       ],
@@ -687,10 +737,11 @@
       "open_access_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0183551&type=printable",
       "is_open_access": true,
       "citation_count": 151,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES",
         "NL",
@@ -736,7 +787,22 @@
         "W2553881261",
         "W2588841625",
         "W2601484670",
-        "W2951488006"
+        "W2951488006",
+        "PMID:18725354",
+        "PMID:19275991",
+        "PMID:26644165",
+        "PMID:25454777",
+        "PMID:24925047",
+        "PMID:23259608",
+        "PMID:24907363",
+        "PMID:27222446",
+        "PMID:27889219",
+        "PMID:27195434",
+        "PMID:26449718",
+        "PMID:23724101",
+        "PMID:25780916",
+        "PMID:22173204",
+        "PMID:25523012"
       ],
       "abstract": "Enthusiasm for using Twitter as a source of data in the social sciences extends to measuring the impact of research with Twitter data being a key component in the new altmetrics approach. In this paper, we examine tweets containing links to research articles in the field of dentistry to assess the extent to which tweeting about scientific papers signifies engagement with, attention to, or consumption of scientific literature. The main goal is to better comprehend the role Twitter plays in scholarly communication and the potential value of tweet counts as traces of broader engagement with scientific literature. In particular, the pattern of tweeting to the top ten most tweeted scientific dental articles and of tweeting by accounts is examined. The ideal that tweeting about scholarly articles represents curating and informing about state-of-the-art appears not to be realized in practice. We see much presumably human tweeting almost entirely mechanical and devoid of original thought, no evidence of conversation, tweets generated by monomania, duplicate tweeting from many accounts under centralized professional management and tweets generated by bots. Some accounts exemplify the ideal, but they represent less than 10% of tweets. Therefore, any conclusions drawn from twitter data is swamped by the mechanical nature of the bulk of tweeting behavior. In light of these results, we discuss the compatibility of Twitter with the research enterprise as well as some of the financial incentives behind these patterns.",
       "text_depth": "full_text",
@@ -768,13 +834,13 @@
       "open_access_url": "https://bmcpsychiatry.biomedcentral.com/track/pdf/10.1186/s12888-018-1943-0",
       "is_open_access": true,
       "citation_count": 146,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology",
-        "sociology_anthropology"
+        "epidemiology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES"
       ],
@@ -850,12 +916,11 @@
       "open_access_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6B302A270F2D7C8D17DDFF610D919B2E/S0007125000253518a.pdf/div-class-title-quality-of-life-of-people-with-schizophrenia-bipolar-disorder-and-other-psychotic-disorders-div.pdf",
       "is_open_access": true,
       "citation_count": 297,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "FI"
       ],
@@ -926,13 +991,13 @@
       "open_access_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1DE306A9C4BE5D7B3732DFBBD18418E6/S0368315X00194058a.pdf/div-class-title-melancholia-a-historical-review-div.pdf",
       "is_open_access": true,
       "citation_count": 246,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "history_of_psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology",
-        "sociology_anthropology"
+        "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB"
       ],
@@ -1004,12 +1069,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7688954/pdf/41386_2020_Article_789.pdf",
       "is_open_access": true,
       "citation_count": 342,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry"
+        "genetics",
+        "neuroscience"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -1053,7 +1120,37 @@
         "W2008739372",
         "W2011104380",
         "W2012651366",
-        "W2016660677"
+        "W2016660677",
+        "PMID:8415233",
+        "PMID:8296889",
+        "PMID:30068943",
+        "PMID:20648246",
+        "PMID:25451402",
+        "PMID:29778546",
+        "PMID:25044977",
+        "PMID:8929413",
+        "PMID:30931480",
+        "PMID:32090785",
+        "PMID:28250422",
+        "PMID:21677641",
+        "PMID:16402130",
+        "PMID:28825715",
+        "PMID:18781658",
+        "PMID:20380781",
+        "PMID:12644354",
+        "PMID:32171465",
+        "PMID:24525762",
+        "PMID:22390446",
+        "PMID:30575457",
+        "PMID:17580755",
+        "PMID:18971402",
+        "PMID:27793332",
+        "PMID:16469931",
+        "PMID:28728026",
+        "PMID:30086746",
+        "PMID:11871918",
+        "PMID:31909816",
+        "PMID:9715586"
       ],
       "abstract": "",
       "text_depth": "metadata_only",
@@ -1085,12 +1182,11 @@
       "open_access_url": "https://pure.amsterdamumc.nl/en/publications/c5bfccdf-11a9-45ad-ae64-c4f5d69854be",
       "is_open_access": true,
       "citation_count": 1302,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU",
         "IN",
@@ -1171,13 +1267,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5546420/",
       "is_open_access": true,
       "citation_count": 3,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "history_of_psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology",
-        "psychiatry"
+        "psychiatry",
+        "clinical_psychology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB"
       ],
@@ -1226,12 +1323,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "history_of_psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "psychiatry",
+        "epidemiology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB",
         "NL",
@@ -1288,10 +1387,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -1325,6 +1427,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "On the third of October 1845, in a small mountain community in Kentucky, Abner Baker, Jr., MD, was executed for the murder of his brother-in-law Daniel Bates. At the trial Baker's attorney argued unsuccessfully that at the time of the crime the accused suffered from monomania, a form of mental disease, and therefore should not be held responsible for the act. The trial bears historical significance by the fact that it took place only a year after the formation of the Association of Medical Superintendents of American Institutions for the Insane, the first professional organization of psychiatrists in the United States, and two years after the McNaughtan ruling in British jurisprudence which molded the insanity plea around the concept of \"knowing right from wrong.\" Because it took place at this particular juncture in the history of both law and medicine, it provides a revealing portrait of how medical and legal concepts on insanity interacted with the indigenous social and political circumstances of antebellum America.",
@@ -1358,8 +1461,15 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:625515",
+        "PMID:7046850",
+        "PMID:1155632",
+        "PMID:988756",
+        "PMID:7093871"
+      ],
       "abstract": "When \"pyromania\" from 1840-1890 is reviewed, it stands out as a concept that at first found favor in an era of moral insanity and moral treatment. During this period pyromania was variously labeled as a form of monomania, moral insanity, impulsive mania, or instinctive mania. As early as 1850, and clearly after the Civil War, however, controversial arguments regarding the locus of personal responsibilty emerged. Arguments were put forward that there could be diseased brains but not diseased minds. Without the proof of an organic lesion in the brain, fire-setting became an act whose locus rested in the individual's moral fabric, and in this historical context became a nonmedical concern punishable by law. Pyromania, at the hands of those physicians who limited insanity to disorders of the brain, might have received the same fate as other diseases of the mind or will: it could have simply been dismissed. But it lingered. The period 1880-1917 witnessed professional attention directed toward prophylaxis, mental hygiene, and a reorientation of American psychiatry toward an endorsement of psychotherapy (Sicherman, 1980). Attention to pyromania was more quiescent than it had been. The development of psychoanalytic theory which followed allowed for the re-emergence of pyromania as a disease entity. The diagnosis then flourished from 1924 until 1957, with descriptions of it including: an irresistible impulse, a urethra-erotic character trait, an obsession, or a psychosexually based impulse neurosis. The period of 1924-1985 can be viewed as a repetition of the period between 1840-1890 in terms of the evolution of the place of pyromania in the lexicon of psychiatry, of its existence as a disease entity, and of its implications for personal responsibility for destructive acts. Supported at the outset of this later period as a disease, this time grounded in psychoanalytic rather than moral theories of responsibility, it loses favor as the psychobiologic position ascends. And like the preceding period, the conception of pyromania as a specific disorder wanes but never dies, as advocacy for the psychodynamic (replacing moral) approach diminishes but does not disappear. The cyclical nature of pyromania has parallels in cycles of reform in standards of civil commitment (Livermore, Malmquist & Meehl, 1958; Dershowitz, 1974), in the use of physical therapies and medications (Tourney, 1967; Mora, 1974), in treatment of the chronically mentally ill (Deutsch, 1949; Morrissey & Goldman, 1984), and in institutional practices (Treffert, 1967; Morrissey, Goldman & Klerman (1980).(ABSTRACT TRUNCATED AT 400 WORDS)",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1385,10 +1495,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In 1836, the case-history of a young mother, the victim of a phobia of the impulsion to murder her infant. Esquirol considers her case as one of homocidial monomania, and classifies her among psychotic patients who have actually killed.",
@@ -1419,9 +1530,12 @@
       "is_open_access": false,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "bioethics_law"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IL"
       ],
@@ -1457,6 +1571,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. The Philosophical Significance of Delusion \n\nIn the last thirty years, delusions have attracted the attention of\nphilosophers in at least three distinct areas. Here is a summary of\nthe general issues that have been addressed and some examples of\nspecific debates for each of these areas.\n\n 1.1 Delusions in the philosophy of mind and the philosophy of psychology \n\nIn the philosophy of mind and the philosophy of psychology, the study\nof delusions raises conceptual questions about intentionality,\nrationality, agency, and self-knowledge. Moreover, it invites us to\nreconsider how perception, cognition, affect, and intentional behavior\ninteract. There have been various attempts to understand the cognitive\nprocesses responsible for the formation of delusions, based on the\nassumption, widely shared in cognitive neuropsychology, that\nunderstanding such processes can lead to the formulation of more\nempirically sound theories of neurotypical cognition (see Marshall and\nHalligan 1996, pp. 5–6; Langdon and Coltheart 2000, pp.\n185–6). Understanding how delusions emerge, whether they are\nresponses to unusual experiences, and whether a reasoning deficit or\nsome other dysfunction is responsible f",
@@ -1485,11 +1600,32 @@
       "is_open_access": false,
       "citation_count": 1,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "history_of_psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:11613214",
+        "PMID:32931122",
+        "PMID:18175638",
+        "PMID:28785109",
+        "PMID:30422155",
+        "PMID:29017623",
+        "PMID:31677384",
+        "PMID:30967680",
+        "PMID:32520320",
+        "PMID:31995137",
+        "PMID:32034292",
+        "PMID:32364088",
+        "PMID:27523503",
+        "PMID:32275219",
+        "PMID:4928002",
+        "PMID:6351641",
+        "PMID:16020028"
+      ],
       "abstract": "Edward Spitzka, a prominent New York-based alienist, who spent 3 years in Germany studying psychiatry, published a textbook in 1883-the same year as the first edition of Kraepelin's textbook-that contained detailed descriptions of all the seven psychiatric syndromes that formed the basis of Kraepelin's nosologic synthesis: mania, melancholia, katatonia, secondary deteriorations, hebephrenia, circular insanity, and monomania. A study of this text provides us with a \"before\" picture-a view of the canvas of psychiatric diagnostic categories-from which Kraepelin worked. Studying what Spitzka's diagnostic categories contain and what they are missing highlights the key steps Kraepelin took in the development of his nosologic synthesis. For example, Spitzka does not describe a commonality in symptoms or outcome in katatonia, hebephrenia, and the move severely ill delusional monomaniacs, nor did he link together mania, melancholia, and circular insanity, but instead comments on wide differences in outcome among these three syndromes.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1522,6 +1658,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The Psychiatric Hospital of Corfu was founded in 1838 by the (British) Ionian State and was joined in Greek territory in 1864. It was the unique psychiatric hospital in Greece, until the establishment of Dromokaition Hospital of Athens, in 1887. In its long history many of the patients' admissions had a local character, mainly from Corfu, the Ionian Islands, and later from Western Greece. Until the 1950s, we can follow efforts to improve buildings and patient care, but we note also long hospitalizations of men and women and high death rates. It had been an isolated institution until it joined the National Health System in 1983. It closed its doors in 2006, after a long reform process started in 1986. In its place today there is a network of community psychiatric care and rehabilitation units. Based on the medical and social hospital's books data, this paper focuses on the time of appearance and eventually withdrawal of the main diagnoses. 15844 admissions were recorded from 1838 to 2000. We note the time of first description of a diagnosis in European and Greek literature. In the 19th century, the wide diagnosis of dementia also included cases of chronic schizophrenia of our days. The diagnoses of lipomania (from 1855 to 1888), monomania (from 1845 to 1885), and degeneration insanity (from 1902 to 1952) depended on the scientific audience of these theories. Schizophrenia, as expected, was the leading one diagnosis, from 1915. Dementia praecox (πρωτογόνος άνοια in Greek) and precocious dementia were present from 1862 to 1945. Throughout the history of this institution, a large number of cases of mania and melancholia were also observed. Since 1859, the intermittent or cyclic nature of these two symptoms has been recorded, as well as since 1916, Kraepelin's manic-depressive insanity. From 1950, with the use of antibiotics, general paralysis (syphilis of the CNS) will disappear. The presence of many other diagnoses is discussed. From the end of the 19th century, the concept of widely used psychosis has gradually replaced insanity and phrenitis. From the 1940's, we also observe the use of \"syndrome\" in order also to describe clinical pictures of psychosis and affective disorders. This use of syndrome is probably related to the will of the medical directors of a freer use of diagnoses, compared to those included in the known nosography criteria. The homogenization of diagnoses in Greece was essentially accomplished by introducing ICD-10 in 1990s.",
@@ -1551,15 +1688,24 @@
       "citation_count": 0,
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "psychiatry"
+        "psychiatry",
+        "history_of_psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "FR"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:14010867",
+        "PMID:36257468",
+        "PMID:25931539",
+        "PMID:15994704",
+        "PMID:26777917",
+        "PMID:17074942",
+        "PMID:18606047"
+      ],
       "abstract": "This article revisits a little-known lecture by René-Théophile-Hyacinthe Laennec (1781-1826), best known as the inventor of the stethoscope, focusing instead on his reflections on mental illness-what he termed vesanias. Delivered at the Collège de France in 1823, the lecture predates modern psychiatry and offers a rare, nuanced view of mental disorders at the crossroads of clinical medicine, philosophy, and Enlightenment moral thought. Laennec distinguishes between five types of mental illness-hallucinations, monomania, mania, dementia, and idiocy-while rejecting the reductionist views of his contemporaries who sought anatomical lesions as the sole cause. His classification emphasizes gradation, subjective experience, and the blending of pathology with normal human faculties such as imagination, emotion, and belief. He critiques the dominant anatomical paradigm, notably the views of Broussais, and advocates for a moral and observational approach to mental care. His views prefigure modern biopsychosocial models and anticipate concepts such as shared psychosis and dimensional spectra in psychiatry. By refusing to isolate madness from social, cultural, or historical contexts, Laennec offers a deeply human and still-relevant vision of mental illness-one that challenges us to rethink psychiatry beyond biological determinism and diagnostic rigidity.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1585,12 +1731,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "history_of_psychiatry",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "This was the first paper by the Italian alienist Eugenio Tanzi (1856-1934). It surveyed existing works and provided an analysis of clinical categories such as monomania, sensory madness, moral insanity, Wahnsinn, Verrücktheit and systematized delusions, which had been used in France, Germany, Britain and Italy since the early nineteenth century to deal with paranoia. As pointed out by Tanzi, discrepancies and discontinuities in diagnostic concepts affected both psychiatric nosology and practice. Paranoia (from the Greek παρά and νοια) made for greater clarity in psychiatric terminology, and denoted a broad category, including both acute and chronic delusional states which were considered to be distinct from mania and melancholia, and usually not to lead to mental deterioration.",
@@ -1619,11 +1766,10 @@
       "is_open_access": true,
       "citation_count": 116,
       "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "sociology_anthropology"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1655,13 +1801,11 @@
       "open_access_url": "https://academic.oup.com/schizophreniabulletin/article-pdf/12/1/52/5450214/12-1-52.pdf",
       "is_open_access": true,
       "citation_count": 103,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health",
-        "psychiatry"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CH"
       ],
@@ -1732,10 +1876,11 @@
       "open_access_url": "https://www.scielo.br/j/osoc/a/6sGQ6yScXKHzZRVsZYYjRTb/?lang=en&format=pdf",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "BR"
       ],
@@ -1806,13 +1951,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "clinical_psychology",
-        "psychiatry"
-      ],
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "W152979492",
@@ -1851,13 +1994,11 @@
       "open_access_url": "https://journals.flvc.org/UFJUR/article/download/133130/138814",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "clinical_psychology",
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1896,13 +2037,11 @@
       "open_access_url": "https://scholarworks.iu.edu/journals/index.php/18cy/article/download/39459/41734",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "clinical_psychology",
-        "psychiatry"
-      ],
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -1941,13 +2080,11 @@
       "open_access_url": "https://doi.org/10.5007/1807-1384.2014v11n2p96",
       "is_open_access": true,
       "citation_count": 102,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "psychiatry",
-        "sociology_anthropology"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "BR"
       ],
@@ -1982,13 +2119,11 @@
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/bsl.70006",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "philosophy_of_psychiatry",
-        "sociology_anthropology"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "IT"
       ],
@@ -2060,12 +2195,11 @@
       "open_access_url": "https://www.redalyc.org/pdf/839/83946520005.pdf",
       "is_open_access": true,
       "citation_count": 82,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "philosophy_of_psychiatry"
-      ],
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "W35307366",
@@ -2133,13 +2267,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "philosophy_of_psychiatry",
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -2158,7 +2293,15 @@
         "W3082149858",
         "W3093327968",
         "W3124062129",
-        "W3128882487"
+        "W3128882487",
+        "PMID:11624207",
+        "PMID:3319942",
+        "PMID:33054383",
+        "PMID:31995137",
+        "PMID:33529487",
+        "PMID:32856794",
+        "PMID:33484094",
+        "PMID:20481127"
       ],
       "abstract": "Prosper Lucas (1808-1885) is a unique figure in the history of psychiatric genetics. A physician-alienist, he authored one of the most important books on human genetics in the mid-19th century cited frequently by Darwin: the 1,500 page treatise-Philosophical and Physiological Treatise on Natural Heredity (1847-1850). This book contained a novel theory of the nature of inheritance and a detailed review of the heredity of a range of human traits and disorders, including various forms of insanity. Lucas postulated four forms of heredity (direct, crossed, indirect, and atavistic), supported the importance of hereditary factors in insanity, accepted the inheritance of acquired characteristics, considered it important to examine both ancestors and collateral relatives, and recognized that heredity could influence both primary insanity and insanity secondary to other medical conditions. He reviewed the then available literature on most major forms of insanity including separate sections on hallucinations and suicidal monomania. The literature consisted of case reports of unusual families with high concentrations of illness. Lucas advocated for the homogeneity of transmission of forms of illness in families but recognized that-just as the form of illness could evolve within individuals over time-it could change forms when transmitted between relatives.",
       "text_depth": "abstract_only",
@@ -2187,11 +2330,11 @@
       "citation_count": 75,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "philosophy_of_psychiatry"
+        "genetics"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -2262,13 +2405,14 @@
       "open_access_url": "https://lifescienceglobal.com/pms/index.php/ijcs/article/download/8603/4612",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "philosophy_of_psychiatry"
+        "sociology",
+        "bioethics_law"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -2339,10 +2483,11 @@
       "open_access_url": "https://publikacio.uni-eszterhazy.hu/7798/1/35_B%C3%A1nh%C3%A1zi.pdf",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "history_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "W580889674",

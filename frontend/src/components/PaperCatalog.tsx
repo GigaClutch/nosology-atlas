@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import {
   CheckCircle2,
   ChevronLeft,
@@ -12,9 +12,13 @@ import {
 } from 'lucide-react';
 import type { PaperExtraction, PaperRecord } from '../types';
 import {
+  APPROACH_META,
+  APPROACH_ORDER,
   DISCIPLINE_META,
   EPISTEMIC_TIER_META,
   formatStudyDesign,
+  getApproachForDiscipline,
+  getDisciplineMeta,
   resolvePaperLinks,
 } from '../utils/format';
 
@@ -55,7 +59,9 @@ function geoBucket(paper: PaperRecord): 'weird' | 'non_weird' | 'unknown' {
   return WEIRD_ISO.has(paper.author_countries[0].toUpperCase()) ? 'weird' : 'non_weird';
 }
 
-function canonicalDesign(raw: string): string {
+function getPaperCanonicalDesign(paper: PaperRecord, ext?: PaperExtraction): string {
+  if (paper.canonical_design) return paper.canonical_design;
+  const raw = ext ? ext.study_design : paper.study_type_hint;
   const s = (raw || '').trim().toLowerCase().replace(/[-\s]+/g, '_');
   if (s.includes('meta_anal') || s.includes('umbrella')) return 'meta_analysis';
   if (s.includes('systematic') || s.includes('scoping') || s.includes('cochrane')) return 'systematic_review';
@@ -71,7 +77,7 @@ function canonicalDesign(raw: string): string {
 }
 
 function isMetaOrSystematic(paper: PaperRecord, ext?: PaperExtraction): boolean {
-  const d = canonicalDesign(ext ? ext.study_design : paper.study_type_hint);
+  const d = getPaperCanonicalDesign(paper, ext);
   if (d === 'meta_analysis' || d === 'systematic_review') return true;
   const t = (paper.title || '').toLowerCase();
   return t.includes('meta-analysis') || t.includes('meta analysis') || t.includes('systematic review') || t.includes('umbrella review');
@@ -99,6 +105,7 @@ function downloadBlob(filename: string, content: string, mime: string) {
 
 export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperCatalogProps) {
   const [query, setQuery] = useState('');
+  const [approachFilter, setApproachFilter] = useState('all');
   const [discFilter, setDiscFilter] = useState('all');
   const [relFilter, setRelFilter] = useState('all');
   const [hideOffTopic, setHideOffTopic] = useState(true);
@@ -116,13 +123,16 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
 
   const extMap = useMemo(() => new Map(extractions.map((e) => [e.paper_id, e])), [extractions]);
 
-  // Live facet counts for discipline, relevance, and design selectors
-  const discCounts = useMemo(() => {
-    const counts: Record<string, number> = {};
+  // Live facet counts for approach, discipline, relevance, and design selectors
+  const { approachCounts, discCounts } = useMemo(() => {
+    const aCounts: Record<string, number> = {};
+    const dCounts: Record<string, number> = {};
     for (const p of papers) {
-      counts[p.primary_discipline] = (counts[p.primary_discipline] || 0) + 1;
+      dCounts[p.primary_discipline] = (dCounts[p.primary_discipline] || 0) + 1;
+      const ap = getApproachForDiscipline(p.primary_discipline);
+      aCounts[ap] = (aCounts[ap] || 0) + 1;
     }
-    return counts;
+    return { approachCounts: aCounts, discCounts: dCounts };
   }, [papers]);
 
   const relCounts = useMemo(() => {
@@ -140,8 +150,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
   const designCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const p of papers) {
-      const ext = extMap.get(p.id);
-      const d = canonicalDesign(ext ? ext.study_design : p.study_type_hint);
+      const d = getPaperCanonicalDesign(p, extMap.get(p.id));
       counts[d] = (counts[d] || 0) + 1;
     }
     return Object.entries(counts).sort((a, b) => b[1] - a[1]);
@@ -165,6 +174,9 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
         }
       }
       if (metaOnly && !isMetaOrSystematic(p, ext)) return false;
+      if (approachFilter !== 'all' && getApproachForDiscipline(p.primary_discipline) !== approachFilter) {
+        return false;
+      }
       if (discFilter !== 'all' && p.primary_discipline !== discFilter) return false;
       if (tierFilter === 'scanned_only') {
         if (ext) return false;
@@ -172,7 +184,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
         return false;
       }
       if (designFilter !== 'all') {
-        const d = canonicalDesign(ext ? ext.study_design : p.study_type_hint);
+        const d = getPaperCanonicalDesign(p, ext);
         if (d !== designFilter) return false;
       }
       if (eraFilter !== 'all') {
@@ -258,6 +270,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     hideOffTopic,
     primaryTotal,
     metaOnly,
+    approachFilter,
     discFilter,
     tierFilter,
     designFilter,
@@ -267,11 +280,6 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     sortBy,
     highlightedPaperId,
   ]);
-
-  // Reset pagination whenever filters/sort change
-  useEffect(() => {
-    setPageIdx(1);
-  }, [query, relFilter, hideOffTopic, metaOnly, discFilter, tierFilter, designFilter, eraFilter, geoFilter, depthFilter, sortBy, pageSize]);
 
   const effectiveSize = pageSize === 0 ? Math.max(1, filtered.length) : pageSize;
   const totalPages = Math.max(1, Math.ceil(filtered.length / effectiveSize));
@@ -283,6 +291,7 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     metaOnly ||
     relFilter !== 'all' ||
     !hideOffTopic ||
+    approachFilter !== 'all' ||
     discFilter !== 'all' ||
     tierFilter !== 'all' ||
     designFilter !== 'all' ||
@@ -295,12 +304,14 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
     setMetaOnly(false);
     setRelFilter('all');
     setHideOffTopic(true);
+    setApproachFilter('all');
     setDiscFilter('all');
     setTierFilter('all');
     setDesignFilter('all');
     setEraFilter('all');
     setGeoFilter('all');
     setDepthFilter('all');
+    setPageIdx(1);
   };
 
   const handleExportCsv = () => {
@@ -495,24 +506,57 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
           </select>
 
           <select
+            id="bib-approach-select"
             className="select-field"
-            aria-label="Filter by discipline"
-            value={discFilter}
-            onChange={(e) => setDiscFilter(e.target.value)}
+            aria-label="Filter by broad epistemic approach"
+            value={approachFilter}
+            onChange={(e) => {
+              const nextApp = e.target.value;
+              setApproachFilter(nextApp);
+              if (nextApp !== 'all' && discFilter !== 'all' && getApproachForDiscipline(discFilter) !== nextApp) {
+                setDiscFilter('all');
+              }
+              setPageIdx(1);
+            }}
           >
-            <option value="all">All Disciplines ({papers.length})</option>
-            {Object.entries(DISCIPLINE_META).map(([k, v]) => (
-              <option key={k} value={k}>
-                {v.short} ({discCounts[k] || 0})
+            <option value="all">All 4 Approaches ({papers.length})</option>
+            {APPROACH_ORDER.map((ap) => (
+              <option key={ap} value={ap}>
+                {APPROACH_META[ap].short} ({approachCounts[ap] || 0})
               </option>
             ))}
+          </select>
+
+          <select
+            id="bib-discipline-select"
+            className="select-field"
+            aria-label="Filter by granular discipline"
+            value={discFilter}
+            onChange={(e) => {
+              setDiscFilter(e.target.value);
+              setPageIdx(1);
+            }}
+          >
+            <option value="all">
+              {approachFilter === 'all' ? `All 17 Disciplines (${papers.length})` : `All in ${APPROACH_META[approachFilter as keyof typeof APPROACH_META]?.short || approachFilter}`}
+            </option>
+            {Object.entries(DISCIPLINE_META)
+              .filter(([, v]) => approachFilter === 'all' || v.approach === approachFilter)
+              .map(([k, v]) => (
+                <option key={k} value={k}>
+                  {v.short} ({discCounts[k] || 0})
+                </option>
+              ))}
           </select>
 
           <select
             className="select-field"
             aria-label="Filter by epistemic tier"
             value={tierFilter}
-            onChange={(e) => setTierFilter(e.target.value)}
+            onChange={(e) => {
+              setTierFilter(e.target.value);
+              setPageIdx(1);
+            }}
           >
             <option value="all">All Epistemic Tiers</option>
             {Object.entries(EPISTEMIC_TIER_META).map(([k, v]) => (
@@ -527,7 +571,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             className="select-field"
             aria-label="Filter by study design"
             value={designFilter}
-            onChange={(e) => setDesignFilter(e.target.value)}
+            onChange={(e) => {
+              setDesignFilter(e.target.value);
+              setPageIdx(1);
+            }}
           >
             <option value="all">All Study Designs</option>
             {designCounts.map(([d, cnt]) => (
@@ -541,7 +588,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             className="select-field"
             aria-label="Filter by publication era"
             value={eraFilter}
-            onChange={(e) => setEraFilter(e.target.value)}
+            onChange={(e) => {
+              setEraFilter(e.target.value);
+              setPageIdx(1);
+            }}
           >
             <option value="all">All Eras</option>
             <option value="2020_plus">2020–Present</option>
@@ -554,7 +604,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             className="select-field"
             aria-label="Filter by institutional geography"
             value={geoFilter}
-            onChange={(e) => setGeoFilter(e.target.value)}
+            onChange={(e) => {
+              setGeoFilter(e.target.value);
+              setPageIdx(1);
+            }}
           >
             <option value="all">All Regions (WEIRD &amp; Global)</option>
             <option value="weird">WEIRD Institutions</option>
@@ -566,7 +619,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             className="select-field"
             aria-label="Filter by text and extraction depth"
             value={depthFilter}
-            onChange={(e) => setDepthFilter(e.target.value)}
+            onChange={(e) => {
+              setDepthFilter(e.target.value);
+              setPageIdx(1);
+            }}
           >
             <option value="all">All Depths</option>
             <option value="deep_extracted">Deep Extracted Core ({extractedTotal})</option>
@@ -603,7 +659,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                 className="select-field"
                 style={{ padding: '3px 7px', fontSize: 12 }}
                 value={pageSize}
-                onChange={(e) => setPageSize(Number(e.target.value))}
+                onChange={(e) => {
+                  setPageSize(Number(e.target.value));
+                  setPageIdx(1);
+                }}
               >
                 <option value={25}>25</option>
                 <option value={50}>50</option>
@@ -670,9 +729,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
             <tbody>
               {pageSlice.map((paper) => {
                 const ext = extMap.get(paper.id);
-                const disc = DISCIPLINE_META[paper.primary_discipline];
+                const disc = getDisciplineMeta(paper.primary_discipline);
+                const appMeta = APPROACH_META[getApproachForDiscipline(paper.primary_discipline)];
                 const tier = ext ? EPISTEMIC_TIER_META[ext.epistemic_tier] : null;
-                const design = canonicalDesign(ext ? ext.study_design : paper.study_type_hint);
+                const design = getPaperCanonicalDesign(paper, ext);
                 const isHighlighted = paper.id === highlightedPaperId;
                 const links = resolvePaperLinks(paper);
                 const relMeta = RELEVANCE_TIER_META[paper.relevance_tier || 'core_primary'] || RELEVANCE_TIER_META.core_primary;
@@ -711,8 +771,11 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                       </span>
                     </td>
                     <td style={{ whiteSpace: 'nowrap', fontSize: 12 }}>
-                      <span className="legend-dot" style={{ background: disc?.color || '#666', marginRight: 5 }} />
-                      {disc?.short || paper.primary_discipline}
+                      <span className="legend-dot" style={{ background: disc.color, marginRight: 5 }} />
+                      {disc.short}
+                      <span style={{ fontSize: 10.5, color: appMeta.color, marginLeft: 5 }}>
+                        ({appMeta.short})
+                      </span>
                     </td>
                     <td style={{ fontSize: 11.5, color: 'var(--ink-secondary)', whiteSpace: 'nowrap' }}>
                       {formatStudyDesign(design)}
@@ -761,9 +824,10 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {pageSlice.map((paper) => {
             const ext = extMap.get(paper.id);
-            const disc = DISCIPLINE_META[paper.primary_discipline];
+            const disc = getDisciplineMeta(paper.primary_discipline);
+            const appMeta = APPROACH_META[getApproachForDiscipline(paper.primary_discipline)];
             const tier = ext ? EPISTEMIC_TIER_META[ext.epistemic_tier] : null;
-            const design = canonicalDesign(ext ? ext.study_design : paper.study_type_hint);
+            const design = getPaperCanonicalDesign(paper, ext);
             const isHighlighted = paper.id === highlightedPaperId;
             const absExpanded = Boolean(expandedAbstracts[paper.id]);
             const links = resolvePaperLinks(paper);
@@ -796,12 +860,13 @@ export function PaperCatalog({ papers, extractions, highlightedPaperId }: PaperC
                     ) : (
                       <span className="tag">Corpus Surveyed</span>
                     )}
-                    {disc && (
-                      <span className="tag">
-                        <span className="legend-dot" style={{ background: disc.color }} />
-                        {disc.label}
-                      </span>
-                    )}
+                    <span className="tag" style={{ color: appMeta.color, fontWeight: 600 }}>
+                      {appMeta.short}
+                    </span>
+                    <span className="tag">
+                      <span className="legend-dot" style={{ background: disc.color }} />
+                      {disc.label}
+                    </span>
                     {tier && (
                       <span className="tag" style={{ color: tier.color }}>
                         {tier.label}

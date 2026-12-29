@@ -9,13 +9,14 @@ import type {
   ResearchRun,
 } from '../../types';
 import {
-  CiteChip,
-  DISCIPLINE_META,
+  APPROACH_META,
   EPISTEMIC_TIER_META,
   RELATIONSHIP_LABELS,
-  RichMarkdown,
+  docPageHref,
+  getApproachForDiscipline,
+  getDisciplineMeta,
 } from '../../utils/format';
-import { docPageHref } from './DocumentToolbar';
+import { CiteChip, RichMarkdown } from '../../utils/CitationContext';
 import { TierCardsStrip } from './TierCardsStrip';
 import { MetricInfo } from '../MetricInfo';
 
@@ -318,23 +319,30 @@ export function MainHubPage({
             <section className="chart-panel">
               <div className="kv-label">Interdisciplinary Interfaces</div>
               <h2 className="chart-title" style={{ fontSize: 22 }}>
-                How 7 Disciplines Frame {diagnosis.short_name}
+                How Research Disciplines Frame {diagnosis.short_name}
               </h2>
               <p className="chart-subtitle">
-                Comparing primary models, preferred methods, and structural blind spots across research traditions.
+                Comparing primary models, preferred methods, and structural blind spots across broad approaches and granular traditions.
               </p>
               <div className="perspective-grid" style={{ marginTop: 10 }}>
                 {hub.discipline_perspectives.map((dp, idx) => {
-                  const dm = DISCIPLINE_META[dp.discipline];
+                  const dm = getDisciplineMeta(dp.discipline);
+                  const appKey = getApproachForDiscipline(dp.discipline);
+                  const appMeta = APPROACH_META[appKey];
                   return (
                     <div key={`${dp.discipline}-${idx}`} className="perspective-card">
-                      <h4>
-                        <span
-                          className="legend-dot"
-                          style={{ background: dm?.color || '#666', marginRight: 7 }}
-                        />
-                        {dm?.label || dp.discipline}
-                      </h4>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, marginBottom: 4 }}>
+                        <h4 style={{ margin: 0 }}>
+                          <span
+                            className="legend-dot"
+                            style={{ background: dm.color, marginRight: 7 }}
+                          />
+                          {dm.label}
+                        </h4>
+                        <span className="tag" style={{ fontSize: 10, color: appMeta.color, flexShrink: 0 }}>
+                          {appMeta.short}
+                        </span>
+                      </div>
                       <div>
                         <strong style={{ fontSize: 12 }}>Framing:</strong>{' '}
                         <RichMarkdown text={dp.framing} onCiteClick={onCiteClick} />

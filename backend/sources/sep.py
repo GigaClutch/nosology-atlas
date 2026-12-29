@@ -398,6 +398,21 @@ async def fetch_sep_philosophy_sources(
             text_file = texts_dir / f"{pid}.txt"
             text_file.write_text(clean_text, encoding="utf-8")
 
+            is_bioethics = any(
+                kw in slug or kw in (title or fallback_title).lower()
+                for kw in ("moral-responsibility", "bioethics", "ethics", "informed-consent", "autonomy", "paternalism")
+            )
+            sep_disc = (
+                Discipline.BIOETHICS_LAW.value
+                if is_bioethics
+                else Discipline.PHILOSOPHY_OF_PSYCHIATRY.value
+            )
+            sep_secondary = (
+                [Discipline.PHILOSOPHY_OF_PSYCHIATRY.value, Discipline.PSYCHIATRY.value]
+                if is_bioethics
+                else [Discipline.PSYCHIATRY.value]
+            )
+
             records.append(
                 PaperRecord(
                     id=pid,
@@ -411,10 +426,11 @@ async def fetch_sep_philosophy_sources(
                     open_access_url=f"{SEP_BASE}/{slug}/",
                     is_open_access=True,
                     citation_count=0,
-                    primary_discipline=Discipline.PHILOSOPHY_OF_PSYCHIATRY.value,
-                    secondary_disciplines=[Discipline.PSYCHIATRY.value],
+                    primary_discipline=sep_disc,
+                    secondary_disciplines=sep_secondary,
                     retrieval_track="philosophy_epistemology",
                     study_type_hint="philosophical_conceptual",
+                    canonical_design="philosophical_conceptual",
                     author_countries=[],
                     abstract=clean_text[:1200],
                     text_depth="full_text",

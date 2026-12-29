@@ -5,11 +5,12 @@ name: "Prolonged Grief Disorder"
 run_id: "survey_prolonged_gr"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 83.2
-research_depth_score: 74.4
+cross_discipline_index: 67.8
+approach_cohesion_index: 50.4
+research_depth_score: 72.8
 research_depth_tier: "Substantial"
 weird_pct: 93.4
-generated_from_sha256: "95136a20ae8d3306fe4ecdde09c238a794d23bc940d721961aca439c31f4db15"
+generated_from_sha256: "cb53a5c3cd3f9b6757cf61c1e03128a2986c56c4b982c9397a0c8fd9571df92c"
 computed_at: "2026-12-29T14:36:25.983272+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:36:25.983272+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.4 / 100 (Substantial) |
+| Research Depth Score | 72.8 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 83.2 / 100 (1161 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.8 / 100 (385 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 50.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 93.4% WEIRD / 6.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

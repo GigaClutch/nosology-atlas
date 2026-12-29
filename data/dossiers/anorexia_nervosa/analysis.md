@@ -5,11 +5,12 @@ name: "Anorexia Nervosa"
 run_id: "wave0_anorexia_ner"
 validity_index: 63.3
 controversy_index: 89.1
-cross_discipline_index: 79.0
-research_depth_score: 100.0
+cross_discipline_index: 59.3
+approach_cohesion_index: 41.7
+research_depth_score: 98.5
 research_depth_tier: "Comprehensive"
 weird_pct: 94.3
-generated_from_sha256: "31883ff4a88042189dab9ab895590bd91c5b68e2ee0f1d4c900eaf20fb4d0a61"
+generated_from_sha256: "4c67d246b917dddf8e0445312197914b553a448855fe6da0d11af3654f9736d1"
 computed_at: "2026-12-29T14:16:03.712669+00:00"
 ---
 
@@ -23,25 +24,40 @@ computed_at: "2026-12-29T14:16:03.712669+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 31 (10.2%) |
 | Median Empirical Sample N | 86 |
-| Research Depth Score | 100.0 / 100 (Comprehensive) |
+| Research Depth Score | 98.5 / 100 (Comprehensive) |
 | Corpus Validity Index | 63.3 / 100 |
 | Corpus Controversy Index | 89.1 / 100 |
-| Interdisciplinary Cohesion | 79.0 / 100 (1269 resolved links) |
-| BPS Framing Divergence | 49.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 59.3 / 100 (410 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.7 / 100 |
+| BPS Framing Divergence | 54.5 / 100 |
 | WEIRD Institutional Share | 94.3% WEIRD / 5.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 55% | 26% | 19% |
+| Psychological | 32% | 31% | 37% |
+| Social & Population | 39% | 23% | 38% |
+| Philosophical & Critical | 14% | 46% | 40% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 39% | 30% | 31% |
-| Epidemiology & Public Health | 44% | 20% | 35% |
-| Neuroscience & Genetics | 82% | 11% | 6% |
-| Clinical Psychology | 12% | 50% | 38% |
-| Sociology & Anthropology | 23% | 27% | 50% |
-| Psychiatry & Clinical Medicine | 39% | 38% | 22% |
-| Lived Experience & Critical Psychiatry | 12% | 48% | 40% |
-| Philosophy of Psychiatry | 19% | 42% | 39% |
+| Psychiatry & Clinical Medicine | 42% | 34% | 25% |
+| Epidemiology | 44% | 20% | 35% |
+| Genetics & Genomics | 86% | 10% | 4% |
+| Clinical Psychology | 16% | 40% | 44% |
+| Developmental Psychology | 80% | 5% | 15% |
+| Neuroscience | 57% | 22% | 20% |
+| Anthropology & Cross-Cultural | 20% | 45% | 35% |
+| Philosophy of Psychiatry | 17% | 45% | 38% |
+| Sociology | 10% | 20% | 70% |
+| Bioethics & Mental Health Law | 25% | 35% | 40% |
+| Lived Experience & Mad Studies | 12% | 48% | 40% |
+| Public Health & Policy | 30% | 35% | 35% |
 
 ## Multi-Decade Research Trajectory
 

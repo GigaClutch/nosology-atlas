@@ -5,11 +5,12 @@ name: "Schizophreniform Disorder"
 run_id: "wave0_schizophreni"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 69.5
-research_depth_score: 57.1
+cross_discipline_index: 62.6
+approach_cohesion_index: 41.9
+research_depth_score: 56.1
 research_depth_tier: "Moderate"
 weird_pct: 90.0
-generated_from_sha256: "fe2b7bd0bf5c30bdef9f7d3cca2627017fc25e647842f9f84e063d871c27a930"
+generated_from_sha256: "6625d3f31be8069843b81c5c3ecc41b4aa10321c84df11118552ee461b5219b8"
 computed_at: "2026-12-28T21:30:29.161031+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:30:29.161031+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.0%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.1 / 100 (Moderate) |
+| Research Depth Score | 56.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 69.5 / 100 (249 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.6 / 100 (470 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

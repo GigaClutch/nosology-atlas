@@ -10,7 +10,7 @@ import pytest
 from fastapi.testclient import TestClient
 from pydantic import BaseModel
 
-from backend.agents.audit import run_mechanical_audit
+from backend.agents.audit import run_mechanical_audit_core_hub
 from backend.agents.nosology import seed_atlas_if_empty
 from backend.db import AtlasDB
 from backend.export_static import export_static_site
@@ -19,15 +19,13 @@ from backend.models import (
     AnalysisArtifact,
     BPSBreakdown,
     CitationMatrixData,
-    DiagnosisReport,
+    CoreHubReport,
     Discipline,
-    EpistemicTier,
+    KeyTakeaway,
     PaperExtraction,
     PaperRecord,
     REPORT_MODULES,
-    ReportModuleContent,
     ResearchDepth,
-    TieredSummary,
     VerbatimExcerpt,
 )
 from backend.orchestrator import PipelineOrchestrator
@@ -139,7 +137,7 @@ class StubLLMGateway:
             )
             return schema.model_validate({
                 "primary_discipline": "philosophy_of_psychiatry" if is_phil else "psychiatry",
-                "secondary_disciplines": ["lived_experience_critical"] if is_phil else ["neuroscience_genetics"],
+                "secondary_disciplines": ["critical_psychiatry"] if is_phil else ["genetics"],
                 "epistemic_tier": "heterodox_minority" if is_phil else "mainstream_consensus",
                 "study_design": "philosophical_conceptual" if is_phil else "meta_analysis",
                 "sample_size": None if is_phil else 45000,
@@ -463,30 +461,27 @@ def test_mechanical_audit_catches_invalid_citations() -> None:
         citation_matrix=CitationMatrixData(disciplines=["psychiatry"], matrix=[[1.0]], raw_counts=[[1]]),
         bps_overall=BPSBreakdown(bio=0.5, psycho=0.3, social=0.2),
     )
-    report = DiagnosisReport(
+    hub = CoreHubReport(
         diagnosis_id="adhd",
         run_id="r1",
-        executive_summary=TieredSummary(novice="Ok [P-REAL123456]", intermediate="Ok", expert="Ok [P-GHOST00001]"),
+        overview_md="A" * 180 + " [P-REAL123456] and ghost [P-GHOST00001].",
+        key_takeaways=[
+            KeyTakeaway(
+                dimension_id="validity_state_of_research",
+                title="Validity",
+                takeaway="B" * 60 + " [P-FAKE123456].",
+                citations=["P-REAL123456"],
+            )
+        ],
         validity_index=60.0,
         controversy_index=70.0,
         bps_overall=BPSBreakdown(bio=0.5, psycho=0.3, social=0.2),
         interdisciplinary_cohesion=40.0,
-        modules=[
-            ReportModuleContent(
-                module_id="validity_state_of_research",
-                title="Validity",
-                summary_takeaway="Summary",
-                novice_md="A" * 100 + " [P-FAKE123456]",
-                intermediate_md="B" * 120,
-                expert_md="C" * 140,
-                key_citations=["P-REAL123456"],
-            )
-        ],
     )
-    checks, repair = run_mechanical_audit(report=report, papers=[paper], extractions=[ext], analysis=analysis)
+    checks, repair = run_mechanical_audit_core_hub(hub=hub, papers=[paper], extractions=[ext], analysis=analysis)
     assert "P-FAKE123456" in checks.invalid_citation_ids
     assert "P-GHOST00001" in checks.invalid_citation_ids
-    assert "executive_summary" in repair  # Bug #6 fix verified!
+    assert "overview" in repair
     assert "validity_state_of_research" in repair
     assert not checks.all_modules_present
 

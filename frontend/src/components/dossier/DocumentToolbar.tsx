@@ -18,7 +18,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import type { DocStatus, DocType, DossierManifest, PaperRecord } from '../../types';
-import { buildBibTeX, downloadTextFile } from '../../utils/format';
+import { buildBibTeX, docPageHref, downloadTextFile, statusDotClass } from '../../utils/format';
 
 export type RefreshTarget = 'all_stale' | 'analysis' | 'main' | 'novice' | 'intermediate' | 'expert' | 'audit';
 
@@ -46,20 +46,6 @@ const DOC_TABS: { key: DocType; label: string; shortLabel: string; icon: typeof 
   { key: 'expert', label: 'Expert', shortLabel: 'Expert', icon: Microscope, group: 'tier' },
   { key: 'audit', label: 'Audit', shortLabel: 'Audit', icon: ShieldCheck, group: 'qa' },
 ];
-
-export function docPageHref(diagnosisId: string, page: DocType): string {
-  const slug = encodeURIComponent(diagnosisId);
-  return page === 'main' ? `#/diagnosis/${slug}` : `#/diagnosis/${slug}/${page}`;
-}
-
-export function statusDotClass(status: DocStatus | undefined): string {
-  if (status === 'ready') return 'doc-dot ready';
-  if (status === 'preliminary') return 'doc-dot preliminary';
-  if (status === 'generating') return 'doc-dot generating';
-  if (status === 'stale') return 'doc-dot stale';
-  if (status === 'failed') return 'doc-dot failed';
-  return 'doc-dot empty';
-}
 
 function statusTooltip(status: DocStatus | undefined, staleReason?: string): string {
   if (status === 'ready') return 'Up to date with current bibliography';

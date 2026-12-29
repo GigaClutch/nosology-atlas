@@ -25,12 +25,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7083923/",
       "is_open_access": true,
       "citation_count": 585,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "genetics"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -92,10 +94,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1872,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Dissociation is a lack of the normal integration of thoughts, feelings, and experiences into the stream of consciousness and memory. Dissociation occurs to some degree in normal individuals and is thought to be more prevalent in persons with major mental illnesses. The Dissociative Experiences Scale (DES) has been developed to offer a means of reliably measuring dissociation in normal and clinical populations. Scale items were developed using clinical data and interviews, scales involving memory loss, and consultations with experts in dissociation. Pilot testing was performed to refine the wording and format of the scale. The scale is a 28-item self-report questionnaire. Subjects were asked to make slashes on 100-mm lines to indicate where they fall on a continuum for each question. In addition, demographic information (age, sex, occupation, and level of education) was collected so that the connection between these variables and scale scores could be examined. The mean of all item scores ranges from 0 to 100 and is called the DES score. The scale was administered to between 10 and 39 subjects in each of the following populations: normal adults, late adolescent college students…",
@@ -128,10 +131,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9630268/",
       "is_open_access": true,
       "citation_count": 32,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -165,10 +169,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233754/",
       "is_open_access": true,
       "citation_count": 145,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -235,6 +242,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -268,9 +276,12 @@
       "is_open_access": true,
       "citation_count": 70,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "NL",
         "DE"
@@ -306,12 +317,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975991/",
       "is_open_access": true,
       "citation_count": 22,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "clinical_psychology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL",
@@ -348,10 +360,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4400262/",
       "is_open_access": true,
       "citation_count": 60,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -386,16 +401,50 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9059616/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "GB",
         "CH"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:16260156",
+        "PMID:17728604",
+        "PMID:19455173",
+        "PMID:21667387",
+        "PMID:29282709",
+        "PMID:14683715",
+        "PMID:15865912",
+        "PMID:23884924",
+        "PMID:30523772",
+        "PMID:22815769",
+        "PMID:22514357",
+        "PMID:24393090",
+        "PMID:25365762",
+        "PMID:16387993",
+        "PMID:18091191",
+        "PMID:16087154",
+        "PMID:22409505",
+        "PMID:17182496",
+        "PMID:12507368",
+        "PMID:27225185",
+        "PMID:14523382",
+        "PMID:24579831",
+        "PMID:33271160",
+        "PMID:8955682",
+        "PMID:17018171",
+        "PMID:11027792",
+        "PMID:24922512",
+        "PMID:23516294",
+        "PMID:33023686",
+        "PMID:3783140"
+      ],
       "abstract": "Background Memory function is at the core of the psychopathology of dissociative identity disorder (DID), but little is known about its psychobiological correlates. Aims This study aims to investigate whether memory function in DID differs between dissociative identity states. Method Behavioural data and neural activation patterns were assessed in 92 sessions during an n-back working memory task. Participants were people with genuine diagnosed DID (n = 14), DID-simulating controls (n = 16) and a paired control group (post-traumatic stress disorder (n = 16), healthy controls (n = 16)). Both DID groups participated as authentic or simulated neutral and trauma-related identity states. Reaction times and errors of omission were analysed with repeated measures ANOVA. Working memory neural activation (main working memory and linear load) was investigated for effects of identity state, participant group and their interaction. Results Identity state-dependent behavioural performance and neural activation was found. DID simulators made fewer errors of omission than those with genuine DID. Regarding the prefrontal parietal network, main working memory in the left frontal pole and…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -430,6 +479,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -464,16 +514,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7006753/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL",
         "CH"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:3783140",
+        "PMID:28077328",
+        "PMID:11434230",
+        "PMID:22959888",
+        "PMID:27665210",
+        "PMID:30523772",
+        "PMID:11727942",
+        "PMID:15841675",
+        "PMID:23761983",
+        "PMID:27741361",
+        "PMID:11086154",
+        "PMID:19581031",
+        "PMID:2748771",
+        "PMID:12667159",
+        "PMID:22409505",
+        "PMID:24773506",
+        "PMID:22989245",
+        "PMID:27384396",
+        "PMID:14731194",
+        "PMID:8078970",
+        "PMID:24600412",
+        "PMID:27225185",
+        "PMID:8627274",
+        "PMID:17018171",
+        "PMID:11058475",
+        "PMID:24922512",
+        "PMID:26168441",
+        "PMID:13539317",
+        "PMID:12615092",
+        "PMID:22768068"
+      ],
       "abstract": "Background : Two aetiology models for dissociative identity disorder (DID) have been proposed, namely a childhood Trauma Model and an iatrogenic or Fantasy model. A recent study indicated that sleep disturbances underlie dissociative symptomatology. Objective : Our current study aims to test whether this finding can be replicated in an independent sample and to investigate if this finding still holds after correcting for childhood and adult traumatization. An experimental working memory task is included to investigate how sleep disturbance, traumatization, dissociation, and fantasy proneness impact cognitive functioning. Methods : Three groups of participants were included - individuals with DID, individuals with post-traumatic stress disorder (PTSD), and matched healthy controls. Sleep disturbances were measured and compared between the groups along with measures of childhood and adult traumatization, psychoform and somatoform [psychological and somatic] dissociative symptoms, and fantasy proneness. Cognitive capacity was assessed using a working memory task. Results : When controlled for traumatic experiences, sleep disturbances did not predict dissociative symptoms. When…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -502,10 +584,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9502311/",
       "is_open_access": true,
       "citation_count": 11,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IT"
       ],
@@ -541,9 +624,12 @@
       "is_open_access": true,
       "citation_count": 11,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "DE"
       ],
@@ -581,6 +667,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TW",
         "CN",
@@ -617,16 +704,45 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7880432/",
       "is_open_access": true,
       "citation_count": 10,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "NZ",
         "NL",
         "AU"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:8317572",
+        "PMID:24291657",
+        "PMID:15629753",
+        "PMID:12507368",
+        "PMID:12784833",
+        "PMID:11027792",
+        "PMID:8530765",
+        "PMID:22973253",
+        "PMID:15950888",
+        "PMID:18729620",
+        "PMID:24976633",
+        "PMID:22815769",
+        "PMID:16928360",
+        "PMID:30346203",
+        "PMID:9521830",
+        "PMID:3166814",
+        "PMID:29048317",
+        "PMID:16438741",
+        "PMID:22589015",
+        "PMID:16585437",
+        "PMID:24788904",
+        "PMID:23025923",
+        "PMID:27907818",
+        "PMID:12784839",
+        "PMID:8434668"
+      ],
       "abstract": "Amnesia is a core diagnostic criterion for Dissociative Identity Disorder (DID), however previous research has indicated memory transfer. As DID has been conceptualised as being a disorder of distinct identities, in this experiment, behavioral tasks were used to assess the nature of amnesia for episodic 1) self-referential and 2) autobiographical memories across identities. Nineteen DID participants, 16 DID simulators, 21 partial information, and 20 full information comparison participants from the general population were recruited. In the first study, participants were presented with two vignettes (DID and simulator participants received one in each of two identities) and asked to imagine themselves in the situations outlined. The second study used a similar methodology but with tasks assessing autobiographical experience. Subjectively, all DID participants reported amnesia for events that occurred in the other identity. On free recall and recognition tasks they presented a memory profile of amnesia similar to simulators instructed to feign amnesia and partial information comparisons. Yet, on tests of recognition, DID participants recognized significantly more of the event that…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -655,10 +771,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095287/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "DE",
@@ -695,6 +812,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -733,6 +851,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE",
         "CH"
@@ -767,9 +886,12 @@
       "is_open_access": true,
       "citation_count": 8,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "PL"
       ],
@@ -800,10 +922,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4217192/",
       "is_open_access": true,
       "citation_count": 68,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -833,12 +956,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4293161/",
       "is_open_access": true,
       "citation_count": 67,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "psychiatry",
+        "neuroscience"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -874,6 +999,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "NL"
       ],
@@ -911,6 +1037,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -945,10 +1072,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3791283/",
       "is_open_access": true,
       "citation_count": 50,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "CH"
       ],
@@ -1013,10 +1141,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 322,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "history_of_psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -1066,6 +1198,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:3711025",
@@ -1107,6 +1240,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1146,10 +1280,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 38,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IR",
         "NL"
@@ -1185,6 +1322,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL"
@@ -1221,6 +1359,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:7242540",
@@ -1266,9 +1405,12 @@
       "is_open_access": false,
       "citation_count": 121,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -1318,12 +1460,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 119,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -1373,10 +1516,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 119,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1427,6 +1571,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -1461,16 +1606,40 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 117,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:2589555",
+        "PMID:9579937",
+        "PMID:14716015",
+        "PMID:16885221",
+        "PMID:3783140",
+        "PMID:15377731",
+        "PMID:7712061",
+        "PMID:8351308",
+        "PMID:16530593",
+        "PMID:8360720",
+        "PMID:8540592",
+        "PMID:19752643",
+        "PMID:22211439",
+        "PMID:10080546",
+        "PMID:9479681",
+        "PMID:16571539",
+        "PMID:15367081",
+        "PMID:17182491",
+        "PMID:17878494",
+        "PMID:21916627",
+        "PMID:15863791",
+        "PMID:17097264"
+      ],
       "abstract": "The rationale, research literature, and proposed changes to the dissociative disorders and conversion disorder in the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5) are presented. Dissociative identity disorder will include reference to possession as well as identity fragmentation, to make the disorder more applicable to culturally diverse situations. Dissociative amnesia will include dissociative fugue as a subtype, since fugue is a rare disorder that always involves amnesia but does not always include confused wandering or loss of personality identity. Depersonalization disorder will include derealization as well, since the two often co-occur. A dissociative subtype of posttraumatic stress disorder (PTSD), defined by the presence of depersonalization or derealization in addition to other PTSD symptoms, is being recommended, based upon new epidemiological and neuroimaging evidence linking it to an early life history of adversity and a combination of frontal activation and limbic inhibition. Conversion disorder (functional neurological symptom disorder) will likely remain with the somatic symptom disorders, despite considerable dissociative…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1501,10 +1670,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -1540,10 +1712,11 @@
       "citation_count": 100,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -1581,6 +1754,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Discontinuities in memory are the hallmark symptoms of most dissociative disorders but are also reported by patients diagnosed with related disorders, including PTSD. Memory discontinuity is most evident in dissociative identity disorder (DID), where patients may report amnesia in 1 identity for information available in other identities (i.e., interidentity amnesia). Studies indicate that even though patients subjectively report interidentity amnesia for material learned in, or pertaining to, another identity, objective findings show evidence of transfer of that material between identities. Subjective reports of dissociative amnesia may be explained by specific dissociation-related metamemory beliefs, which hinder voluntary retrieval, personal acknowledgment, and processing of memories. This study aimed to develop a questionnaire indexing metamemory beliefs related to trait dissociation. Method Two studies in nonclinical populations provided information about the factor structure (Studies 1 and 2) of the newly developed Dissociation-related Beliefs about Memory Questionnaire (DBMQ). Information was also provided about the construct validity (Studies 2 and 3), and…",
@@ -1613,14 +1787,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4959824/",
       "is_open_access": true,
       "citation_count": 48,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "GB"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:21391104",
+        "PMID:22578820",
+        "PMID:7649967",
+        "PMID:23274288",
+        "PMID:11413868",
+        "PMID:16239012",
+        "PMID:2589555",
+        "PMID:11616278",
+        "PMID:17157389",
+        "PMID:25793598",
+        "PMID:21667381",
+        "PMID:8040473",
+        "PMID:7004385",
+        "PMID:16168022",
+        "PMID:8912944",
+        "PMID:9396949",
+        "PMID:16585436",
+        "PMID:18195639",
+        "PMID:23796170",
+        "PMID:10327909",
+        "PMID:8711025",
+        "PMID:22409505",
+        "PMID:23059051",
+        "PMID:10084343",
+        "PMID:24773506",
+        "PMID:22989245",
+        "PMID:7015885",
+        "PMID:22134959",
+        "PMID:1946025",
+        "PMID:9653419"
+      ],
       "abstract": "Dissociative identity disorder (DID) is a complex, posttraumatic, developmental disorder for which we now, after four decades of research, have an authoritative research base, but a number of misconceptualizations and myths about the disorder remain, compromising both patient care and research. This article examines the empirical literature pertaining to recurrently expressed beliefs regarding DID: (1) belief that DID is a fad, (2) belief that DID is primarily diagnosed in North America by DID experts who overdiagnose the disorder, (3) belief that DID is rare, (4) belief that DID is an iatrogenic, rather than trauma-based, disorder, (5) belief that DID is the same entity as borderline personality disorder, and (6) belief that DID treatment is harmful to patients. The absence of research to substantiate these beliefs, as well as the existence of a body of research that refutes them, confirms their mythical status. Clinicians who accept these myths as facts are unlikely to carefully assess for dissociation. Accurate diagnoses are critical for appropriate treatment planning. If DID is not targeted in treatment, it does not appear to resolve. The myths we have highlighted may also…",
       "text_depth": "full_text",
       "cached_text_path": "",
@@ -1651,10 +1859,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950423/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -1686,10 +1895,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5422461/",
       "is_open_access": true,
       "citation_count": 32,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR",
         "NZ",
@@ -1726,10 +1936,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8935907/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL",
@@ -1765,10 +1978,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099412/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "CN"
       ],
@@ -1802,10 +2018,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8425774/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Out-of-body experiences (OBEs) are hallucinatory visual experiences that involve seeing the physical body placed in an external visual space. Many psychiatric disorders, brain dysfunctions, pharmacological agents, and altered psychological states are reportedly associated with these phenomena. OBEs have been linked to various brain lesions, particularly in the parietal and temporal regions, psychiatric disorders, severe emotional states like a near-death experience, substance use, migraine, and epilepsy, but very few have been reported in dissociative identity disorder. In this report, we present the case of a 15-year-old male patient who described a strange experience where he found himself to be floating outside his own body while he visualized his own body from a third-person perspective. On further evaluation, a diagnosis of dissociative identity disorder and dissociative fugue was formulated. The patient showed improvement after undergoing abreaction, hypnosis, and relaxation training along with supportive psychotherapy. Dissociative disorders occur due to an internal conflict between ego and self, when a person is unable to successfully repress a traumatic experience, or…",
@@ -1838,10 +2057,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13321357/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1874,10 +2094,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881634/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "PL"
       ],
@@ -1912,10 +2135,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10570477/",
       "is_open_access": true,
       "citation_count": 3,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB",
         "NL",
@@ -1949,10 +2173,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730093/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Dissociative identity disorder (DID), commonly known as multiple personality disorder (MPD), is a contentious mental health condition that typically arises as a result of traumatic events to help people avoid unpleasant memories. To completely comprehend the complexity and nuance of DID, this study investigates its symptomatology, diagnostic criteria, therapeutic modalities, and historical controversies. Patients with DID frequently have two or more distinct personality identities, each with its memories, characteristics, and attributes. Ten personality disorders are listed in the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), but DID, formerly known as MPD, is not one of those personality disorders. Nevertheless, myths and misunderstandings cloud our knowledge of the disease, and some critics attribute the condition's emergence to therapy rather than trauma. This study emphasizes the possibilities for recovery and fulfilling life for persons affected by DID by attempting to provide a comprehensive understanding of DID, debunk myths and misconceptions, and throw light on effective therapy methods. It accomplishes this by carefully…",
@@ -1984,10 +2209,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9777992/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BR"
       ],
@@ -2025,6 +2251,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BE"
       ],
@@ -2058,6 +2285,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -2092,10 +2320,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835690/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB",
         "NL",
@@ -2129,9 +2358,12 @@
       "is_open_access": true,
       "citation_count": 1,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -2162,10 +2394,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12176501/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "AU"
       ],
@@ -2200,10 +2435,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4055615/",
       "is_open_access": true,
       "citation_count": 48,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "CH",
         "GB",
@@ -2239,12 +2475,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 312,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2303,10 +2540,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13872524/",
       "is_open_access": true,
       "citation_count": 8,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -2341,10 +2579,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397096/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2375,10 +2614,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4579511/",
       "is_open_access": true,
       "citation_count": 31,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -2414,10 +2654,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567922/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -2449,12 +2690,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3615506/",
       "is_open_access": true,
       "citation_count": 19,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
+        "neuroscience",
         "clinical_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2488,6 +2731,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2519,14 +2763,28 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4204471/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
+        "neuroscience",
         "clinical_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:18088198",
+        "PMID:19752643",
+        "PMID:22211439",
+        "PMID:3783140",
+        "PMID:14572626",
+        "PMID:16530584",
+        "PMID:9774801",
+        "PMID:8401385",
+        "PMID:15231553",
+        "PMID:21910187",
+        "PMID:15089102"
+      ],
       "abstract": "Depersonalization/derealization disorder is characterized by depersonalization often co-occurring with derealization in the absence of significant psychosis, memory, or identity disturbance. Depersonalization/derealization is categorized as one of the dissociative disorders, which also includes dissociative amnesia, dissociative fugue, dissociative identity disorder, and forms of dissociative disorder not otherwise specified. Although these disorders may be under-diagnosed or misdiagnosed, many persons with psychiatric illness who have experienced trauma report symptoms consistent with dissociative disorders. There are limited scientific data on prevalence of depersonalization/derealization disorder specifically. This paper reviews clinical, phenomenological and epidemiological information regarding diagnosis and treatment of dissociative disorders in general, and illustrates common presenting histories of persons with derealization/depersonalization disorder utilizing composite cases. The clinical vignettes focus on recommended psychotherapy and pharmacotherapy interventions as part of a comprehensive multidisciplinary treatment plan for these individuals.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -2557,12 +2815,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 38,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "cognitive_psychology",
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "CH",
@@ -2626,10 +2886,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 38,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "GB"
@@ -2665,10 +2928,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 84,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "NL"
       ],
@@ -2705,10 +2969,11 @@
       "citation_count": 78,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "history_of_psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "NZ"
       ],
@@ -2744,9 +3009,12 @@
       "is_open_access": false,
       "citation_count": 28,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL",
@@ -2784,10 +3052,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 3,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB",
         "BE",
@@ -2829,6 +3100,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL",
@@ -2863,12 +3135,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 50,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "clinical_psychology"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -2898,10 +3169,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 28,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2933,10 +3207,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 27,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -2971,10 +3246,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "CH"
       ],
@@ -3004,10 +3282,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 9,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB"
       ],
@@ -3041,10 +3322,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 7,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -3079,6 +3361,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -3112,12 +3395,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 209,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The clinical syndrome of multiple personality disorder (MPD) is an unusual dissociative condition that has been poorly characterized. In an attempt to better delineate the clinical phenomenology of MPD, 100 recent cases were collected on a 386-item questionnaire completed by clinicians involved in the treatment of MPD patients. This study documents the existence of a clinical syndrome characterized by a core of depressive and dissociative symptoms and a childhood history of significant trauma, primarily child abuse.",
@@ -3146,9 +3430,12 @@
       "is_open_access": false,
       "citation_count": 32,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3181,10 +3468,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 56,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -3251,6 +3539,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3286,9 +3575,12 @@
       "is_open_access": false,
       "citation_count": 10,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NZ",
         "AU",
@@ -3322,9 +3614,12 @@
       "is_open_access": false,
       "citation_count": 8,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -3363,6 +3658,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "NL",
@@ -3399,10 +3695,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 81,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -3435,12 +3734,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 76,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3476,11 +3776,10 @@
       "is_open_access": false,
       "citation_count": 74,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -3510,10 +3809,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 71,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "CA"
       ],
@@ -3547,10 +3849,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 71,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -3584,6 +3887,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3617,10 +3921,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 65,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB"
       ],
@@ -3656,6 +3961,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -3690,10 +3996,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 63,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -3723,12 +4032,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 58,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -3767,6 +4075,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "US"
@@ -3807,6 +4116,7 @@
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -3841,6 +4151,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -3875,12 +4186,10 @@
       "is_open_access": false,
       "citation_count": 53,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "clinical_psychology",
-        "epidemiology_public_health"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -3910,12 +4219,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 52,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Case vignettes illustrate examples of childhood multiple personality disorder, and treatment modalities are described. Guidelines for possible prevention through early diagnosis are offered, as well as two predictor lists for diagnosis--one written by the author and one developed by Dr. Putnam.",
@@ -3950,6 +4258,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -3983,6 +4292,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -4015,12 +4325,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 49,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "DE"
       ],
@@ -4076,6 +4387,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "This review offers guidelines for the diagnosis of multiple personality disorder and other dissociative disorders and presents diagnostic criteria for psychotic disorders, factitious disorders, affective disorders, anxiety disorders, psychosexual disorders, and others that may or may not coexist with multiple personalities.",
@@ -4104,9 +4416,12 @@
       "is_open_access": false,
       "citation_count": 48,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4142,6 +4457,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -4176,6 +4492,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4214,6 +4531,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CN"
       ],
@@ -4247,6 +4565,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In this paper, trauma, sexual abuse, and some of the potential resulting long-term effects, are explored in terms of the problem of embodiment and the formation of personal identity and psychological integrity. That is, what effect does severe sexual abuse have on an individual's, particularly a child's, sense of living in his or her body and, by extension, living in the world? First, trauma and dissociation are analyzed and linked to the development and maintenance of a \"posttraumatic\" sense of personal identity. Then, several disorders associated with sexual abuse--dissociation, multiple personality disorder, eating disorders, somatization disorder, self-mutilation, suicide, and suicide attempts--are examined in terms of their phenomenological coherence and relation to the problem of embodiment. This conceptual framework may be of use to clinicians and researchers assessing and treating the survivors of sexual abuse.",
@@ -4277,12 +4596,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 41,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "This study assesses the frequency of childhood abuse and adult traumatization and the presence of symptomatology of post-traumatic stress and dissociation across different DSM-III diagnostic categories including affective disorder, schizophrenia, eating disorders, PTSD, borderline personality disorder, and multiple personality disorder. Findings revealed high levels of child abuse among patients with dissociative disorder and borderline personality disorder. The patients with dissociative disorders were found to have an increased incidence of rape and wife battery in adulthood. Patients with dissociative and post-traumatic stress disorders were found to experience similar symptomatology. The findings from this study highlight the need to assess all psychiatric patients for a history of physical and sexual trauma. Major treatment issues in patients who suffer from either type of trauma include the development of trust and the abreaction and working through of traumatic memories. Conjoint sessions with concerned others may be beneficial.",
@@ -4312,10 +4630,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 9,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "BR"
       ],
@@ -4352,6 +4671,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Few studies have assessed malingering in individuals with complex trauma and dissociation. This is concerning because these individuals' severe and ranging symptoms are associated with elevations on some, but not all, validity scales that detect symptom exaggeration. Dissociative individuals may experience dissociative amnesia, yet no study to date has examined how to distinguish clinical from malingered amnesia with dissociative samples. The current study examined whether the Test of Memory Malingering (TOMM) can accurately distinguish patients with clinically diagnosed dissociative identity disorder (DID) and simulators coached to imitate DID. Method Utility statistics classify individuals' TOMM scores as suggestive of clinical or simulated DID. TOMM scores from 31 patients diagnosed with DID via structured interviews were compared to those of 74 coached DID simulators. Results Discriminant analyses found scores from TOMM Trials 1 and 2 and total TOMM scores accurately classified clinical or simulated DID group status. In addition, TOMM Trial 1 demonstrated high specificity (87%) and positive predictive power (94%), as well as moderate sensitivity (78%), negative…",
@@ -4381,13 +4701,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9045405/",
       "is_open_access": true,
       "citation_count": 16,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "clinical_psychology",
-        "neuroscience_genetics"
+        "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4423,6 +4743,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -4456,6 +4777,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4490,10 +4812,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9537239/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH",
         "CA"
@@ -4529,10 +4852,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7902028/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NZ",
         "AU",
@@ -4568,9 +4892,12 @@
       "is_open_access": true,
       "citation_count": 5,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -4609,6 +4936,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4643,10 +4971,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11708999/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -4676,10 +5007,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313499/",
       "is_open_access": true,
       "citation_count": 26,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -4742,10 +5076,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3399886/",
       "is_open_access": true,
       "citation_count": 31,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -4780,10 +5115,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2929575/",
       "is_open_access": true,
       "citation_count": 29,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -4847,10 +5183,11 @@
       "citation_count": 97,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology"
+        "phenomenology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "NL"
       ],
@@ -4881,10 +5218,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -4915,10 +5253,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 7,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "AU"
       ],
@@ -4957,6 +5296,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU",
         "NZ"
@@ -4991,10 +5331,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 32,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5047,9 +5388,12 @@
       "is_open_access": false,
       "citation_count": 5,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5084,14 +5428,36 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 76,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "NZ"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:8434668",
+        "PMID:7577769",
+        "PMID:11838024",
+        "PMID:10646178",
+        "PMID:16082293",
+        "PMID:7653709",
+        "PMID:9788642",
+        "PMID:18608156",
+        "PMID:11931680",
+        "PMID:16223422",
+        "PMID:16612823",
+        "PMID:3826426",
+        "PMID:9396949",
+        "PMID:10084343",
+        "PMID:11060938",
+        "PMID:18378120",
+        "PMID:7653707",
+        "PMID:3711025",
+        "PMID:11822210",
+        "PMID:16223421"
+      ],
       "abstract": "Little is known about similarities and differences in voice hearing in schizophrenia and dissociative identity disorder (DID) and the role of child maltreatment and dissociation. This study examined various aspects of voice hearing, along with childhood maltreatment and pathological dissociation in 3 samples: schizophrenia without child maltreatment (n = 18), schizophrenia with child maltreatment (n = 16), and DID (n = 29). Compared with the schizophrenia groups, the DID sample was more likely to have voices starting before 18, hear more than 2 voices, have both child and adult voices and experience tactile and visual hallucinations. The 3 groups were similar in that voice content was incongruent with mood and the location was more likely internal than external. Pathological dissociation predicted several aspects of voice hearing and appears an important variable in voice hearing, at least where maltreatment is present.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -5119,12 +5485,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 4,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "lived_experience"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "IL",
         "US"
@@ -5157,12 +5524,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 71,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5211,12 +5579,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 56,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "phenomenology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -5259,10 +5628,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 53,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -5296,6 +5666,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5328,10 +5699,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 41,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5362,10 +5736,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 40,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The diagnostic features and treatment histories of 11 adolescents with multiple personality disorder (MPD) are presented. Clinical evaluation revealed that the majority of these adolescents manifested extremely variable school performance, disruptive behavior, trances, amnesias, mood swings, sharp changes in personality, apparent lying, voices heard in the head, and depression. All had a history of childhood trauma: Sexual abuse (73%), physical abuse (73%), and emotional abuse (82%). Seventy-three percent had a parent with a diagnosable dissociative disorder; 36% of the mothers had MPD. These adolescents had a mean number of 24.1 alter personalities and appear to have become multiple at a mean age of 3 years, 1 month. All patients had angry protector alters, depressed alters, scared alters, and child alters. Fifty-four percent of these cases have integrated during treatment or are progressing toward integration. The remaining cases dropped out of therapy.",
@@ -5395,10 +5772,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 38,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "BR"
       ],
@@ -5442,10 +5820,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 37,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -5477,12 +5856,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 34,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "anthropology",
       "secondary_disciplines": [
-        "sociology_anthropology"
+        "psychiatry"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -5512,10 +5892,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 30,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "CA"
       ],
@@ -5549,6 +5930,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Attempts to follow the treatment progress of patients with multiple personality have been limited to a few single case studies and, in the only large series, to those most successfully treated. This study followed the treatment progress of 20 patients for a mean of 39 months after intake. The study included a detailed history, neurological examination, and psychological testing on each patient. At follow-up each patient was interviewed and a questionnaire was completed by his or her therapist to assess treatment response. Although nine patients achieved partial or full integration, complete integration was maintained by only five. During therapy the unintegrated patients experienced emotional trauma at approximately twice the rate as did the patients who eventually became integrated. Psychodynamic psychotherapy and hypnosis were the most widely prescribed therapies. The improvement in multiple personality appeared to proceed in a stepwise fashion from acceptance of the diagnosis to integration. The progress of therapy was hindered most commonly by the overuse of the mental mechanisms of repression and denial, the continued utilization of secrecy, which began during child abuse…",
@@ -5578,12 +5960,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 26,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -5624,10 +6005,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 26,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "To study the clinical phenomenology of multiple personality, 50 consecutive patients with DSM-III multiple personality disorder were assessed using clinical history, psychiatric interview, neurological examination, electroencephalogram, MMPI, intelligence testing, and a variety of psychiatric rating scales. Results revealed that patients with multiple personality are usually women who present with depression, suicide attempts, repeated amnesic episodes, and a history of childhood trauma, particularly sexual abuse. Also common were headaches, hysterical conversion, and sexual dysfunction. Intellectual level varied from borderline to superior. The MMPI reflected underlying character pathology in addition to depression and dissociation. Significant neurological or electroencephalographical abnormalities were infrequent. These data suggest that the etiology of multiple personality is strongly related to childhood trauma rather than to an underlying electrophysiological dysfunction.",
@@ -5657,10 +6041,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 26,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -5696,6 +6081,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. History of the issue \n\nQuestions about the nature of conscious awareness have likely been\nasked for as long as there have been humans. Neolithic burial practices\nappear to express spiritual beliefs and provide early evidence for at\nleast minimally reflective thought about the nature of human\nconsciousness (Pearson 1999, Clark and Riel-Salvatore 2001).\nPreliterate cultures have similarly been found invariably to embrace\nsome form of spiritual or at least animist view that indicates a degree\nof reflection about the nature of conscious awareness.\n\nNonetheless, some have argued that consciousness as we know it today\nis a relatively recent historical development that arose sometime after\nthe Homeric era (Jaynes 1974). According to this view, earlier humans\nincluding those who fought the Trojan War did not experience themselves\nas unified internal subjects of their thoughts and actions, at least\nnot in the ways we do today. Others have claimed that even during the\nclassical period, there was no word of ancient Greek that corresponds\nto “consciousness” (Wilkes 1984, 1988, 1995). Though the\nancients had much to say about mental matters, it is less clear whether\nthey had any specific con",
@@ -5729,6 +6115,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. The Problems of Personal Identity\n\nThere is no single problem of personal identity, but rather a wide\nrange of questions that are at best loosely connected and not always\ndistinguished. Here are the most familiar:\n\n Characterization. Outside of philosophy, the term\n‘personal identity’ commonly refers to properties to which\nwe feel a special sense of attachment or ownership. My personal\nidentity in this sense consists of those properties I take to\n“define me as a person” or to “make me the person I\nam”. (The precise meaning of these phrases is hard to pin down.)\nTo have an “identity crisis” is to become unsure about my\nmost characteristic properties—about what sort of person I am in\nsome deep sense. To ask about it is to ask, in the expectation of a\ndeep and revealing psychological answer, Who am I? My individual\npersonal identity contrasts with my gender, ethnic, and national\nidentity, which consist roughly of the sex, ethnic group, or nation I\ntake myself to belong to and the importance I attach to it.\n\nThis sort of personal identity is contingent and temporary: the way I\ndefine myself as a person might have been different, and can vary from\none time to another. It is a subset,",
@@ -5765,6 +6152,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5796,10 +6184,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9396032/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NO"
       ],
@@ -5843,13 +6232,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12825031/",
       "is_open_access": true,
       "citation_count": 3,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "lived_experience",
       "secondary_disciplines": [
-        "sociology_anthropology",
         "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -5892,12 +6281,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12515979/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience",
+        "anthropology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -5927,10 +6318,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9943594/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "IN"
       ],
@@ -5965,6 +6360,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Dialectical Behavior Therapy (DBT), created by Marsha Linehan, has been shown to be an effective therapy for the treatment of borderline personality disorder (BPD) and for suicidal and self-harming behavior. Dissociative identity disorder (DID) is a complex post-traumatic disorder which is highly comorbid with BPD, shares a number of clinical features with BPD, and which like BPD features a high degree of suicidality. The DID treatment literature emphasizes the importance of a staged approach, beginning with the creation of a safe therapeutic frame prior to addressing traumatic material; DBT is also a staged treatment, in which behavioral and safety issues are addressed in Stage 1, and trauma work reserved for Stage 2. The authors describe adapting DBT, and especially its techniques for Stage 1 safety work, for work with DID patients. Basic theoretical principles are described and illustrated with a case example.",
@@ -5995,10 +6391,11 @@
       "citation_count": 79,
       "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "psychiatry"
+        "phenomenology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6029,12 +6426,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 75,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6088,11 +6487,12 @@
       "citation_count": 1,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "clinical_psychology"
+        "anthropology",
+        "lived_experience"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN",
         "US",
@@ -6126,12 +6526,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective The dissociative subtype of posttraumatic stress disorder (PTSD) was incorporated into the diagnostic criteria for PTSD in Diagnostic and Statisical Manual of Mental Disorders , Fifth Edition (DSM-5). The subtype requires the presence of persistent or recurrent depersonalization or derealization; however, several authors have suggested that a broader array of dissociative symptoms could be included in the criteria. The objective of the present study was to gather data on a wide range of dissociative symptoms in a sample of highly traumatized individuals. Method The authors administered a set of measures to 62 inpatients in a private psychiatric inpatient program specializing in PTSD and dissociative disorders. Results Almost every participant met International Classification of Diseases , 11th Edition criteria for complex PTSD, DSM-5 criteria for the dissociative subtype of PTSD, and DSM-5 criteria for dissociative identity disorder or other specified dissociative disorder; these four diagnoses seem to identify largely the same patients and may not be separate disorders. Conclusions A broad range of dissociative symptoms was endorsed on the Dissociative Experiences Scale…",
@@ -6165,6 +6566,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Individuals with dissociative identity disorder (DID) experience severe and broad-ranging symptoms which can be associated with elevations on measures designed to detect feigning and/or malingering. Research is needed to determine how to distinguish genuine DID from simulated DID on assessment measures and validity scales. Objective This study examined whether the Miller Forensic Assessment of Symptoms Test (M-FAST), a screening measure of malingering, could differentiate between individuals with DID and DID simulators. Method Thirty-five individuals with clinical, validated DID were compared to 88 individuals attempting to simulate DID on the M-FAST. A MANCOVA compared the two groups on total M-FAST score and subscales. Univariate ANCOVA's examined differences between the groups. A series of logistic regressions were conducted to determine whether group status predicted the classification of malingering. Utility statistics evaluated how well the M-FAST discerned clinical and simulated DID. Results The M-FAST correctly classified 82.9% of individuals with DID as not malingering when using the suggested cut-off score of six. However, utilizing a cut-off score of seven…",
@@ -6197,6 +6599,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Due to high elevations on validity and clinical scales on personality and forensic measures, it is challenging to determine if individuals presenting with symptoms of dissociative identity disorder (DID) are genuine or not. Little research has focused on malingering DID, or on the broader issue of the profiles these patients obtain on the Minnesota Multiphasic Personality Inventory (MMPI-2), despite increasing awareness of dissociation. This study sought to characterize the MMPI-2 profiles of DID patients and to determine the utility of the MMPI-2 in distinguishing DID patients from uncoached and coached DID simulators. The analyses revealed that Infrequency, Back Infrequency, and Infrequency-Psychopathology (Fp) distinguished simulators from genuine DID patients. Fp was best able to discriminate simulated DID. Utility statistics and classification functions are provided for classifying individual profiles as indicative of genuine or simulated DID. Despite exposure to information about DID, the simulators were not able to accurately feign DID, which is inconsistent with the iatrogenic/sociocultural model of DID. Given that dissociation was strongly associated with elevations in…",
@@ -6230,6 +6633,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "DE"
       ],
@@ -6260,9 +6664,12 @@
       "is_open_access": false,
       "citation_count": 36,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -6300,6 +6707,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Multiple personality disorder (MPD) patients may experience themselves as several discrete alter personalities who do not share consciousness or memories with one another. In this study, we asked whether MPD patients are different from controls in their ability to learn and remember, and their ability to compartmentalize information. MPD patients were not found to differ from controls in overall memory level. Learning of information by MPD patients in disparate personality states did not result in greater compartmentalization than that of which control subjects were capable. However, there were qualitative differences between the cognitive performance of patients and that of controls attempting to role-play alter personalities. Our results suggest that simple confabulation is not an adequate model for the MPD syndrome, and we consider a possible role for state-dependent learning in the phenomenology of MPD.",
@@ -6330,10 +6738,12 @@
       "citation_count": 29,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
+        "developmental_psychology",
         "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6363,10 +6773,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 29,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "phenomenology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6412,12 +6825,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 24,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Some claim that treatment for dissociative identity disorder (DID) is harmful. Others maintain that the available data support the view that psychotherapy is helpful. Method We review the empirical support for both arguments. Results Current evidence supports the conclusion that phasic treatment consistent with expert consensus guidelines is associated with improvements in a wide range of DID patients' symptoms and functioning, decreased rates of hospitalization, and reduced costs of treatment. Research indicates that poor outcome is associated with treatment that does not specifically involve direct engagement with DID self-states to repair identity fragmentation and to decrease dissociative amnesia. Conclusions The evidence demonstrates that carefully staged trauma-focused psychotherapy for DID results in improvement, whereas dissociative symptoms persist when not specifically targeted in treatment. The claims that DID treatment is harmful are based on anecdotal cases, opinion pieces, reports of damage that are not substantiated in the scientific literature, misrepresentations of the data, and misunderstandings about DID treatment and the phenomenology of DID. Given…",
@@ -6446,9 +6858,13 @@
       "is_open_access": false,
       "citation_count": 23,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "anthropology",
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6483,9 +6899,12 @@
       "is_open_access": false,
       "citation_count": 16,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The authors describe the application of experiential sampling, a new time-sampling method, to the assessment of rapid state changes in a woman with multiple personality disorder. She was signaled at random intervals during study periods and asked to provide information on alternate personality switches, amnesia, and mood state. The alternates displayed some characteristics that were as different as those occurring between separate individuals studied previously with this method. There were notable discrepancies between the self-report study data and information reported during therapy hours. The authors conclude that the phenomenology of multiple personality disorder is frequently more complex than is suspected early in the course of treatment.",
@@ -6513,10 +6932,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AT"
       ],
@@ -6555,6 +6975,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6584,10 +7005,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -6623,6 +7047,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6653,9 +7078,12 @@
       "is_open_access": true,
       "citation_count": 2,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6689,10 +7117,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12406319/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -6724,10 +7153,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906433/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DK",
         "SE"
@@ -6760,10 +7190,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11669670/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "PL"
       ],
@@ -6794,10 +7227,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4538265/",
       "is_open_access": true,
       "citation_count": 16,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -6861,10 +7295,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13779917/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -6903,6 +7338,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "PL",
         "DE"
@@ -6938,9 +7374,12 @@
       "is_open_access": true,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -6975,10 +7414,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12574927/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7011,9 +7451,12 @@
       "is_open_access": true,
       "citation_count": 0,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "PL"
       ],
@@ -7051,6 +7494,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE"
       ],
@@ -7088,6 +7532,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Introduction Psychiatry is not immune to the effects of trends and fads, which are ideas that elicit short-lived enthusiasm, are quickly adopted, and abandoned when they fail to live up to expectations. Trends meet a deeply felt need to explain, or at least name, what would alternatively be unexplainable human suffering. Objectives The authors aim to explore the trends and fads that have occurred in psychiatric diagnostic and treatment throughout history and assess if any modern trends can be identified as well as assessing the effects or consequences of these. Methods The authors conducted a non-systematized literature review with focus on those articles most pertinent to the topic in question. Results The literature demonstrates that fads and trends not only plague fashion and diet, but also psychiatry. Trends in psychotherapeutic options can be observed by the swing from psychoanalysis to psychopharmacological focus. Overdiagnosis is one of the consequences of these trends, and can be seen from hysteria, schizophrenia, multiple personality disorder, attention-deficit and hyperactivity disorder to gender identity disorder. These trends impact the way diagnosis are made and the…",
@@ -7122,6 +7567,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Introduction Patients with dissociative identity disorder (DID) present two or more identities, where one of them is the main one. Although it is a widely questioned diagnosis, it is currently found in the main DSM-5 and ICD-10 diagnostic manuals. Objectives Present a case of dissociative identity disorder. Methods 46-year-old woman who attended the CSM referred for her MAP due to anxiety-depressive symptoms. Throughout the interviews the patient brings up to 4 identities with alterations in memory, consciousness, multiple dissociative symptoms, sound thinking, constant fluctuations in mood. She is separated, has two children, takes care of them, although she is not able to maintain work functionality. The patient is seen once a week for 45 minutes. Psychotherapeutic treatment is carried out, the objective of which is to establish a safe therapist-patient bond to favor the integration of their parts, and pharmacological treatment, which was carried out with haloperidol, lorazepam and desvenlafaxine. Results Throughout sessions, the anxious symptoms diminished, being able to carry out psychotherapeutic work. Dissociative symptoms were slightly reduced, partially integrating some of…",
@@ -7151,10 +7597,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 4,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ZA"
       ],
@@ -7196,9 +7643,12 @@
       "is_open_access": false,
       "citation_count": 2,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "lived_experience"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -7229,12 +7679,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "clinical_psychology",
+        "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -7272,6 +7724,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE"
       ],
@@ -7302,10 +7755,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 5,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB"
       ],
@@ -7335,12 +7789,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Women with dissociative identity disorder (DID) are significantly more likely than other women to experience intimate partner violence (IPV). The purpose of this qualitative investigation was to explicate the experiences of women with DID who experience IPV and describe how they cope. Grounded theory was used to conduct this investigation. Purposive sampling was used to recruit participants (N = 5) for face-to-face, semi-structured interviews. Verbatim transcripts were coded and categorized, and reflective memos were developed to explicate substantive categories. Women with DID used coping strategies that were consistent with their diagnoses, such as switching and dissociating. These coping mechanisms reflect past self-preservation strategies that were developed in association with severe childhood maltreatment. Women with DID who experienced IPV sought to mitigate and safeguard themselves from danger using strategies they developed as maltreated children. Nurses can use these findings to better recognize and understand the motivations and behaviors of women with DID who experience IPV. [Journal of Psychosocial Nursing and Mental Health Services, 56(5), 26-32.].",
@@ -7368,12 +7821,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "anthropology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "sociology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "IN"
       ],
@@ -7408,6 +7863,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -7441,11 +7897,11 @@
       "citation_count": 13,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health",
-        "clinical_psychology"
+        "epidemiology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -7475,10 +7931,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 10,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -7508,10 +7967,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objectives To access medical specialists by health specialists working in the regional health field, the possibility of utilizing the voice approach for dissociative identity disorder (DID) patients as a health assessment for medical access (HAMA) was investigated. The first step is to investigate whether the plural personae in a single DID patient can be discriminated by voice analysis. Methods Voices of DID patients including these with different personae were extracted from YouTube and were analysed using the software PRAAT with basic frequency, oral factors, chin factors and tongue factors. In addition, RAKUGO story teller voices made artificially and dramatically were analysed in the same manner. Quantitive and qualitative analysis method were carried out and nested logistic regression and a nested generalized linear model was developed. Results The voice from different personae in one DID patient could be visually and easily distinquished using basic frequency curve, cluster analysis and factor analysis. In the canonical analysis, only Roy's maximum root was Conclusions In DID patients, the short transition time among plural personae could guide to the risky situation such…",
@@ -7539,10 +7999,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "lived_experience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Rationale: Research into patient's lived experiences of diagnosis is an important and emerging area of research. There are no studies on the diagnosis of Dissociative Identity Disorder in this regard which represents a significant gap in the research. This research examines how individuals diagnosed with Dissociative Identity Disorder (DID) construe their experiences of being given what remains to be, a controversial diagnosis. Method: A qualitative approach was adopted for this study. Semi-structured interviews were conducted with five women and two men diagnosed with DID. A Framework Analysis of the data was conducted. Findings: Analysis identified two overarching themes: ~Diagnosis cross-examined~ and ~Navigating care systems~. These were comprised of further themes which reflected the positive and negative aspects of living with the diagnosis, as well as the challenges encountered before, during and after diagnosis whilst seeking help for their distress. Discussion: The findings indicated that individuals diagnosed with DID had similar experiences of being stigmatised and issues accessing care, to the experiences reported by research into other contentious diagnoses.…",
@@ -7576,6 +8037,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",
@@ -7603,10 +8065,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1292809/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:3711025",
@@ -7645,12 +8108,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "lived_experience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",
@@ -7682,10 +8146,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5072376/",
       "is_open_access": true,
       "citation_count": 36,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE",
         "AT"
@@ -7722,9 +8187,12 @@
       "is_open_access": true,
       "citation_count": 4,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -7763,6 +8231,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7792,12 +8261,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 103,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CA"
       ],
@@ -7845,10 +8315,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7885,6 +8356,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "BR"
@@ -7919,11 +8391,10 @@
       "is_open_access": false,
       "citation_count": 44,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective A 2-year study was undertaken to determine the frequency of multiple personality disorder among general adult psychiatric inpatients. Method All individuals admitted to two 23-bed acute care wards in a teaching hospital in Winnipeg, Man., were screened with the Dissociative Experiences Scale. Individuals with prior diagnoses of multiple personality disorder were excluded. All subjects scoring 20 or higher on the Dissociative Experiences Scale were interviewed with the Dissociative Disorders Interview Schedule. Then subjects with a diagnosis of multiple personality disorder and comparison subjects were interviewed by a clinician who was blind to all research data. Results A total of 299 subjects completed the Dissociative Experiences Scale and 80 received a structured diagnostic interview. Ten subjects (3.3%) had clinically confirmed multiple personality disorder. Conclusions If these results are replicated and accepted, multiple personality disorder will become a serious consideration in the differential diagnosis of many psychiatric patients.",
@@ -7957,11 +8428,10 @@
       "is_open_access": false,
       "citation_count": 41,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "TR"
       ],
@@ -7995,6 +8465,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8032,6 +8503,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -8069,6 +8541,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "DE"
       ],
@@ -8102,13 +8575,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 26,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology",
-        "psychiatry"
+        "epidemiology",
+        "developmental_psychology"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -8138,10 +8612,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 25,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8175,10 +8650,11 @@
       "citation_count": 25,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -8208,10 +8684,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 21,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8243,10 +8720,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 20,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Unlabelled The prevalence of major dissociative disorders (dissociative identity disorder, DID and similar forms of dissociative disorder not otherwise specified, DDNOS) in clinical samples is about 5 %. Despite their frequency, major dissociative disorders are often overseen for a long time. Screening-scales have proved to be effective to support clinical diagnosis. The aim of this study was to test, whether the Fragebogen für dissoziative Symptome (FDS), the German version of the Dissociative Experiences Scale (DES), differentiates between patients with dissociative disorders, non-dissociative disorders and non-clinical controls. Additionally, an optimal FDS-cutoff for a more detailed differential-diagnostic evaluation of the dissociative symptomatology should be identified. 150 participants with DID (group DID: n = 44), DDNOS (DDNOS: n = 22), posttraumatic disorders (TRAUMA: n = 20), other non-dissociative disorders (non-TRAUMA: n = 34) and non-clinical controls (KG: n = 30) completed the FDS. In the five diagnostic groups, mean values were calculated and compared for the FDS, DES and FDS-20. Via receiver-operating-curves the cutoff-scores, which differentiated best between…",
@@ -8275,10 +8753,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 21,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",
@@ -8311,10 +8790,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8635606/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CH",
@@ -8357,6 +8837,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -8393,6 +8874,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH"
       ],
@@ -8424,10 +8906,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916351/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -8465,6 +8948,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "BR"
       ],
@@ -8495,14 +8979,25 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4556166/",
       "is_open_access": true,
       "citation_count": 19,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:19380783",
+        "PMID:23335803",
+        "PMID:24691998",
+        "PMID:23393315",
+        "PMID:9858525",
+        "PMID:23730884",
+        "PMID:8642343",
+        "PMID:25945405",
+        "PMID:21454475"
+      ],
       "abstract": "IgM in the blood of normal individuals consists mainly of 'natural' polyreactive antibodies. Natural IgM is thought to provide an initial defense against infection and to promote the healing of wounded cells. Yet, as Panzer and colleagues show, these benefits can be eclipsed when the IgM binds to damaged cells of the glomerulus, activating complement. IgM in glomeruli thus signifies cellular damage and may warn that the pace of that damage exceeds the capacity for repair.",
       "text_depth": "full_text",
       "cached_text_path": "",
@@ -8535,6 +9030,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -8573,6 +9069,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "NL",
@@ -8610,6 +9107,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:7420066",
@@ -8651,6 +9149,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "This article describes treatment results in 33 patients with multiple personality disorder with respect to the major identifying characteristic of the condition: the presence of separate personalities within a single individual. The author discusses responsiveness to treatment, apparent and stable fusion, follow-up, and reassessment.",
@@ -8683,12 +9182,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 37,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "BE",
@@ -8727,9 +9225,12 @@
       "is_open_access": false,
       "citation_count": 86,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -8763,6 +9264,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8796,6 +9298,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Thirty patients with multiple personality disorder had one or more of Schneider's 11 first-rank symptoms at initial assessment (mean = 3.6; range = 1-8). The author describes these symptom categories, eight of which were noted in the patients he interviewed, and illustrates them from the patients' case material. He suggests that inquiry about first-rank symptom phenomena may be a valuable diagnostic clue to the presence of multiple personality disorder.",
@@ -8827,6 +9330,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -8856,10 +9360,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8893,6 +9398,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -8931,6 +9437,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NZ",
         "AU",
@@ -8965,10 +9472,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 76,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry",
+        "cognitive_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH"
       ],
@@ -9004,6 +9515,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9037,6 +9549,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Various authors have argued that dissociative amnesia is a synonym for repressed memories, recovered memories are almost always false memories, and dissociative amnesia and dissociative identity disorder are not valid disorders. These authors commit numerous errors of logic and scholarship; they misunderstand Freud's thinking about childhood sexual abuse, dissociation and repression and blame both Freudian repression theory and Freudian therapists for an epidemic of false memories. In fact, however, Freudian repression theory is based on the assumption that the childhood sexual abuse never happened. Extreme skeptics about dissociative amnesia do not understand they are actually in agreement with Freudian repression theory. These errors and other failures of logic and scholarship are analyzed and critiqued in the present paper.",
@@ -9072,6 +9585,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "AU",
@@ -9112,6 +9626,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -9145,10 +9660,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 68,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Since symptoms of chronic dissociative disorders such as multiple personality disorder (MPD) may be shared by patients with seizure disorders, we investigated the possible relationship between dissociative states and epilepsy. We monitored 6 MPD patients with intensive video-EEG recordings to determine whether epileptic phenomena have any correlation to the dissociative symptoms experienced by these patients. Previously, physicians had diagnosed epilepsy in all 6 patients; however, none proved to have epilepsy. In addition, we studied dissociative symptoms in 71 epileptic patients with the aid of a standardized questionnaire, the Dissociative Experiences Scale, and compared them with age-matched controls. While the group median score of cases with complex partial seizures was higher than that of normal controls, it was significantly lower than that of the psychiatric patients with MPD. Partial seizure patients with dominant hemisphere foci had higher depersonalization subscale scores than those with nondominant foci. Our data suggest that epilepsy is not a primary pathophysiologic mechanism for developing dissociative symptoms.",
@@ -9178,12 +9694,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 3,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IL",
         "GB"
@@ -9218,6 +9735,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The abusive and/or neglectful relational mis-attunement disrupts ongoing developmental growth and binds attachments to abusive caregivers. This shame-based relational frame then becomes a template for subsequent relationships and self-definitions. Shame and dissociation combine to provide a paradoxical and powerful self-protective form of self-regulation via a dis-enlivened existence that enables people with DID to live with otherwise potentially dysregulating affects and relationships. Shame-activated defenses and extreme inhibition of feeling couple with dissociative compartmentalization to limit affective awareness and enable the wounded individual to hide from the life around them and within them.",
@@ -9252,6 +9770,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB",
         "NZ"
@@ -9288,6 +9807,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AU"
       ],
@@ -9324,6 +9844,7 @@
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Dissociative identity disorder (DID) belongs to the complicated issues of psychiatry and psychology areas. The specificity of the disorder and its clinical picture imply numerous difficulties in the diagnosis and treatment process. The diagnosis of DID can also have significant legal consequences, especially in the context of criminal liability or the general ability to be a witness. Thus, DID is an interdisciplinary problem. In practice, DID is rarely diagnosed, although it is estimated that it occurs in about 1% of the general population. In many cases, the period from the first contact with the healthcare system to a correct diagnosis exceeds several years (on average, 6.7 to 8 years). The average misdiagnosis rate is 2.8 per patient. The lack of a quick and proper diagnosis makes it impossible to undertake adequate treatment, which extends the entire therapeutic process, affects its effectiveness and significantly increases costs. There is no doubt that in educating psychiatrists and clinical psychologists, greater emphasis should be placed on correctly detecting dissociative symptoms and the use of adequate diagnostic tools. The aim of this article is to present and identify…",
@@ -9360,6 +9881,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IL"
       ],
@@ -9392,12 +9914,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 3,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "clinical_psychology"
-      ],
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -9431,9 +9952,12 @@
       "is_open_access": false,
       "citation_count": 3,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -9467,6 +9991,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -9504,6 +10029,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9534,12 +10060,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 65,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9578,6 +10105,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE",
         "NO"
@@ -9613,6 +10141,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The authors detail their investigation into the positive relationship between borderline personality and multiple personality and present their finding that although borderline personality disorder is very prevalent in patients with multiple personality disorder, it is not universal and is a separate and distinct disorder.",
@@ -9640,10 +10169,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 46,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The diagnostic validity of multiple personality disorder (MPD) and its association to trauma have been questioned because corroboration of child abuse in studies of patients with MPD is scant. The purpose of this study was to determine on a retrospective basis whether external corroboration of child abuse could be found in a group of patients with MPD and dissociative disorder not otherwise specified. A group of child and adolescent psychiatric inpatients and outpatients was chosen because of the extensive number of collateral records collected on them in a tertiary care setting. This group was also chosen because of the intense interest paid by child protective services and courts to child abuse during the past 15 years. This retrospective chart review confirmed child abuse in eight of nine patients with MPD and in all 12 cases of dissociative disorder not otherwise specified. This study provides further evidence of the association of severe dissociative disorders with trauma, particularly child abuse. Future studies should be prospective and blinded to avoid the possibility of investigator bias, and should include a control group for comparison of base rate of child abuse.",
@@ -9680,6 +10212,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The authors interviewed 102 individuals with clinical diagnoses of multiple personality disorder at four centres using the Dissociative Disorders Interview Schedule. The patients reported high rates of childhood trauma: 90.2% had been sexually abused, 82.4% physically abused, and 95.1% subjected to one or both forms of child abuse. Over 50% of subjects reported initial physical and sexual abuse before age five. The average duration of both types of abuse was ten years, and numerous different perpetrators were identified. Subjects were equally likely to be physically abused by their mothers or fathers. Sexual abusers were more often male than female, but a substantial amount of sexual abuse was perpetrated by mothers, female relatives, and other females. Multiple personality disorder appears to be a response to chronic trauma originating during a vulnerable period in childhood.",
@@ -9707,12 +10240,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 41,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "An examination of the physiologic differences among the alternate personalities of individuals with multiple personality disorder, this review traces observations from the studies of such early investigators as Morton Prince in 1907 through the most recent findings.",
@@ -9747,6 +10279,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -9785,6 +10318,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CH"
       ],
@@ -9816,9 +10350,12 @@
       "is_open_access": false,
       "citation_count": 39,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "anthropology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -9853,6 +10390,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9888,6 +10426,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9926,6 +10465,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -9960,6 +10500,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9994,6 +10535,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -10023,12 +10565,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 25,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IL"
       ],
@@ -10065,6 +10606,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "NL",
         "BE"
@@ -10097,10 +10639,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 22,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "NL"
       ],
@@ -10134,6 +10677,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:8109648",
@@ -10179,6 +10723,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "US"
@@ -10214,6 +10759,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],

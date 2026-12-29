@@ -5,11 +5,12 @@ name: "Delirium"
 run_id: "wave0_delirium"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 62.5
-research_depth_score: 60.1
+cross_discipline_index: 67.5
+approach_cohesion_index: 41.1
+research_depth_score: 57.7
 research_depth_tier: "Moderate"
 weird_pct: 89.7
-generated_from_sha256: "f1a083eb0828a7f7a8511e707004a112c0bd9ff6b0840bdb08bb67a9e018a02d"
+generated_from_sha256: "f9fdf62998ea466865b2ea45fc602b990a8bb9c2232763273411f892e7ba1346"
 computed_at: "2026-12-28T21:27:28.420330+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:27:28.420330+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 60.1 / 100 (Moderate) |
+| Research Depth Score | 57.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 62.5 / 100 (400 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.5 / 100 (151 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

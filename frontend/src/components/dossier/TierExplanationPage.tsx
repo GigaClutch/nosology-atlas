@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, Loader2, Sparkles, Terminal } from 'lucide-react';
 import { isStaticMode } from '../../api';
 import type { DocType, HealthPayload, ReaderLevel, ResearchRun, TierPagePayload } from '../../types';
-import { CiteChip, RichMarkdown } from '../../utils/format';
+import { CiteChip, RichMarkdown } from '../../utils/CitationContext';
 
 interface TierExplanationPageProps {
   payload: TierPagePayload;
@@ -59,9 +59,12 @@ export function TierExplanationPage({
         (activeRun.status === 'queued' || activeRun.status === 'running')
     );
 
+  const effectiveActiveModId = report?.modules?.some((m) => m.module_id === activeModId)
+    ? activeModId
+    : (report?.modules?.[0]?.module_id ?? '');
+
   useEffect(() => {
     if (!report?.modules?.length) return;
-    setActiveModId(report.modules[0].module_id);
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries
@@ -202,7 +205,7 @@ export function TierExplanationPage({
             <button
               key={mod.module_id}
               type="button"
-              className={`toc-link ${activeModId === mod.module_id ? 'active' : ''}`}
+              className={`toc-link ${effectiveActiveModId === mod.module_id ? 'active' : ''}`}
               onClick={() => {
                 setActiveModId(mod.module_id);
                 document.getElementById(`tier-mod-${mod.module_id}`)?.scrollIntoView({ behavior: 'smooth' });

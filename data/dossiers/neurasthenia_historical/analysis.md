@@ -5,11 +5,12 @@ name: "Neurasthenia (Historical / Culture-Linked)"
 run_id: "wave0_neurasthenia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 66.9
-research_depth_score: 61.1
+cross_discipline_index: 65.7
+approach_cohesion_index: 51.8
+research_depth_score: 56.6
 research_depth_tier: "Moderate"
 weird_pct: 81.6
-generated_from_sha256: "5177995ccd79b8bb14d56509226ded21470337f7f7202bb17639fcdb56fa8516"
+generated_from_sha256: "7a2adfb22d9ceac9b4a5afb0587550caa86637fd9ae05896be988be732b3f969"
 computed_at: "2026-12-29T08:54:47.604267+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:54:47.604267+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 61.1 / 100 (Moderate) |
+| Research Depth Score | 56.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 66.9 / 100 (356 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 65.7 / 100 (309 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 81.6% WEIRD / 18.4% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

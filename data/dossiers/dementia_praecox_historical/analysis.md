@@ -5,11 +5,12 @@ name: "Dementia Praecox (Historical Construct)"
 run_id: "wave0_dementia_pra"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 62.7
-research_depth_score: 53.3
+cross_discipline_index: 64.7
+approach_cohesion_index: 43.1
+research_depth_score: 53.1
 research_depth_tier: "Moderate"
 weird_pct: 97.2
-generated_from_sha256: "8cfda8bb09d2984a481a4060f1484e454c09b2bfb5915c2b3e09998ee0c22b69"
+generated_from_sha256: "0b5911f1b84b0d8b3e9f070f1db5f312dce266600ce195f22fe8ae5837f996d7"
 computed_at: "2026-12-29T08:53:51.864528+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:53:51.864528+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 11 (26.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 53.3 / 100 (Moderate) |
+| Research Depth Score | 53.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 62.7 / 100 (383 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 64.7 / 100 (218 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 97.2% WEIRD / 2.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
@@ -54,7 +56,7 @@ computed_at: "2026-12-29T08:53:51.864528+00:00"
 |---|---:|
 | Review Or Commentary | 16 |
 | Historical | 9 |
-| Philosophical Conceptual | 7 |
+| Philosophical Conceptual | 6 |
 | Qualitative | 4 |
 | Neuroimaging | 2 |
 | Genetics Gwas | 2 |

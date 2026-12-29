@@ -5,11 +5,12 @@ name: "Reactive Attachment Disorder"
 run_id: "wave0_reactive_att"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 63.2
-research_depth_score: 57.6
+cross_discipline_index: 58.8
+approach_cohesion_index: 47.8
+research_depth_score: 57.1
 research_depth_tier: "Moderate"
 weird_pct: 94.9
-generated_from_sha256: "829c8ade56f11a7434fb3199baa3c02fe45e903582963340834fd66c6c5cf1a3"
+generated_from_sha256: "eaec4f47ee143c38dcf149ea0c4f426abf7e9439f9fff3f573882b45360f13cf"
 computed_at: "2026-12-28T21:30:28.000700+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:30:28.000700+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (32.6%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.6 / 100 (Moderate) |
+| Research Depth Score | 57.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 63.2 / 100 (397 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 58.8 / 100 (765 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.9% WEIRD / 5.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

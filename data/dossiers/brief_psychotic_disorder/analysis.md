@@ -5,11 +5,12 @@ name: "Brief Psychotic Disorder"
 run_id: "wave0_brief_psycho"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.7
-research_depth_score: 54.9
+cross_discipline_index: 51.4
+approach_cohesion_index: 31.6
+research_depth_score: 56.0
 research_depth_tier: "Moderate"
 weird_pct: 86.8
-generated_from_sha256: "1b3a6b4564b21b0ee89902bb51549b4f2279df6e0795fcdcb7a465d3b4ea7080"
+generated_from_sha256: "a938435574cefcdb981e0893173ad2d2ccbd8377294f21a0c4518cc22b2eb555"
 computed_at: "2026-12-28T21:31:23.781892+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:31:23.781892+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.7%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 54.9 / 100 (Moderate) |
+| Research Depth Score | 56.0 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 65.7 / 100 (300 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.4 / 100 (673 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 31.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 86.8% WEIRD / 13.2% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
@@ -52,8 +54,8 @@ computed_at: "2026-12-28T21:31:23.781892+00:00"
 | Study Design | Papers |
 |---|---:|
 | Review Or Commentary | 20 |
-| Philosophical Conceptual | 6 |
 | Meta Analysis | 5 |
+| Philosophical Conceptual | 5 |
 | Systematic Review | 4 |
 | Historical | 3 |
 | Epidemiological Cohort | 2 |

@@ -5,11 +5,12 @@ name: "Cyclothymic Disorder"
 run_id: "wave0_cyclothymic_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 66.9
-research_depth_score: 58.5
+cross_discipline_index: 58.2
+approach_cohesion_index: 41.1
+research_depth_score: 59.3
 research_depth_tier: "Moderate"
 weird_pct: 82.9
-generated_from_sha256: "41335607215e4dae3f5d2a82180b00ac765a7bd07cc9595bbb1caa6f539c86b6"
+generated_from_sha256: "7006f5c561e82dce88163cba57ce9a7e818f9af6c5b0c5803ac1107f81abe5bb"
 computed_at: "2026-12-28T21:26:23.171574+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:26:23.171574+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 58.5 / 100 (Moderate) |
+| Research Depth Score | 59.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 66.9 / 100 (296 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 58.2 / 100 (474 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 82.9% WEIRD / 17.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

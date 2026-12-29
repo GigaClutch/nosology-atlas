@@ -58,7 +58,7 @@ def test_relevance_triage_separates_primary_comorbidity_and_offtopic() -> None:
         "hoarding_disorder",
         "Serological survey of anti-Leptospira spp. antibodies in individuals with animal hoarding disorder",
         abstract="Dog seropositivity in Curitiba households with animal hoarding.",
-        disc="epidemiology_public_health",
+        disc="epidemiology",
     )
     p_sep_unrelated = _make_paper(
         "P-00000003",

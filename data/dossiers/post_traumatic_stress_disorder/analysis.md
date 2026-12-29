@@ -5,11 +5,12 @@ name: "Post-Traumatic Stress Disorder"
 run_id: "wave0_post_traumat"
 validity_index: 68.5
 controversy_index: 95.0
-cross_discipline_index: 61.8
+cross_discipline_index: 68.8
+approach_cohesion_index: 48.7
 research_depth_score: 99.9
 research_depth_tier: "Comprehensive"
 weird_pct: 90.2
-generated_from_sha256: "7fd68ef3b1cbd1f7ad7e311754a137efd277a9a612db1e02f583fa6ca41051b5"
+generated_from_sha256: "6ef7a13f4886aaa7e36e0487ee2be744c3b45057b8091084e17a4447c72f24b3"
 computed_at: "2026-12-29T14:03:42.136175+00:00"
 ---
 
@@ -26,22 +27,34 @@ computed_at: "2026-12-29T14:03:42.136175+00:00"
 | Research Depth Score | 99.9 / 100 (Comprehensive) |
 | Corpus Validity Index | 68.5 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 61.8 / 100 (1348 resolved links) |
-| BPS Framing Divergence | 54.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.8 / 100 (1950 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.7 / 100 |
+| BPS Framing Divergence | 64.0 / 100 |
 | WEIRD Institutional Share | 90.2% WEIRD / 9.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 40% | 35% | 25% |
+| Psychological | 20% | 52% | 28% |
+| Social & Population | 20% | 35% | 44% |
+| Philosophical & Critical | 25% | 42% | 32% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 30% | 39% | 30% |
-| Psychiatry & Clinical Medicine | 26% | 46% | 27% |
-| Epidemiology & Public Health | 29% | 33% | 38% |
-| Neuroscience & Genetics | 77% | 16% | 7% |
-| Clinical Psychology | 9% | 65% | 26% |
-| Sociology & Anthropology | 6% | 32% | 61% |
+| Psychiatry & Clinical Medicine | 22% | 44% | 34% |
+| Epidemiology | 21% | 38% | 41% |
+| Genetics & Genomics | 90% | 5% | 5% |
+| Neuroscience | 75% | 18% | 7% |
+| Clinical Psychology | 22% | 53% | 24% |
+| Public Health & Policy | 80% | 15% | 5% |
+| Developmental Psychology | 12% | 45% | 42% |
+| Anthropology & Cross-Cultural | 5% | 36% | 59% |
 | Philosophy of Psychiatry | 25% | 42% | 32% |
-| Lived Experience & Critical Psychiatry | 5% | 38% | 57% |
 
 ## Multi-Decade Research Trajectory
 
@@ -79,7 +92,6 @@ computed_at: "2026-12-29T14:03:42.136175+00:00"
 | Complex Post-Traumatic Stress Disorder | `SPECTRUM_OF` | 60.0% | `baseline_nosology` |
 | Shell Shock / War Neurosis (Historical) | `HISTORICAL_PREDECESSOR` | 92% | `baseline_nosology` |
 | Nightmare Disorder | `COMORBID_WITH` | OR 9.0 | `baseline_nosology` |
-| Insomnia Disorder | `COMORBID_WITH` | OR 6.5 | `baseline_nosology` |
 | Acute Stress Disorder | `SPECTRUM_OF` | OR 8.0 | `baseline_nosology` |
 | Dissociative Identity Disorder | `COMORBID_WITH` | OR 9.2 | `baseline_nosology` |
 | Moral Injury | `SYMPTOM_OVERLAP` | 45.0% | `baseline_nosology` |

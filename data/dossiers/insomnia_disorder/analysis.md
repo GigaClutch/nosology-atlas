@@ -5,11 +5,12 @@ name: "Insomnia Disorder"
 run_id: "wave0_insomnia_dis"
 validity_index: 75.0
 controversy_index: 95.0
-cross_discipline_index: 66.5
-research_depth_score: 99.7
+cross_discipline_index: 79.8
+approach_cohesion_index: 60.8
+research_depth_score: 98.7
 research_depth_tier: "Comprehensive"
 weird_pct: 82.9
-generated_from_sha256: "3e4c58114576f053896a6fdede69957bf71152ccd5e5b17d4d1e4ff27ab32841"
+generated_from_sha256: "f5e35d7e5c5173a41100c02dd1405d8029cc753e15a10efccb32b6abfde2d0da"
 computed_at: "2026-12-29T14:01:44.247276+00:00"
 ---
 
@@ -23,25 +24,39 @@ computed_at: "2026-12-29T14:01:44.247276+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 30 (10.7%) |
 | Median Empirical Sample N | 602 |
-| Research Depth Score | 99.7 / 100 (Comprehensive) |
+| Research Depth Score | 98.7 / 100 (Comprehensive) |
 | Corpus Validity Index | 75.0 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 66.5 / 100 (2283 resolved links) |
-| BPS Framing Divergence | 50.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 79.8 / 100 (1177 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 60.8 / 100 |
+| BPS Framing Divergence | 54.6 / 100 |
 | WEIRD Institutional Share | 82.9% WEIRD / 17.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 42% | 39% | 18% |
+| Psychological | 36% | 43% | 21% |
+| Social & Population | 36% | 41% | 22% |
+| Philosophical & Critical | 12% | 68% | 20% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 36% | 44% | 20% |
-| Epidemiology & Public Health | 32% | 35% | 33% |
-| Psychiatry & Clinical Medicine | 44% | 42% | 14% |
-| Clinical Psychology | 21% | 63% | 16% |
-| Neuroscience & Genetics | 80% | 11% | 9% |
-| Sociology & Anthropology | 43% | 30% | 27% |
+| Clinical Psychology | 30% | 49% | 21% |
+| Epidemiology | 28% | 45% | 27% |
+| Psychiatry & Clinical Medicine | 28% | 51% | 21% |
+| Developmental Psychology | 85% | 5% | 10% |
+| Neuroscience | 60% | 26% | 14% |
+| History of Psychiatry | 80% | 20% | 0% |
+| Psychopharmacology | 45% | 35% | 20% |
+| Cognitive Psychology & Science | 75% | 5% | 20% |
 | Philosophy of Psychiatry | 15% | 73% | 12% |
-| Lived Experience & Critical Psychiatry | 14% | 50% | 36% |
+| Phenomenology | 8% | 60% | 32% |
+| Public Health & Policy | 35% | 45% | 20% |
 
 ## Multi-Decade Research Trajectory
 
@@ -80,7 +95,6 @@ computed_at: "2026-12-29T14:01:44.247276+00:00"
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Agoraphobia | `COMORBID_WITH` | 56% | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.5 | `baseline_nosology` |
 | Circadian Rhythm Sleep-Wake Disorders | `DIFFERENTIAL_BOUNDARY` | OR 4.4 | `baseline_nosology` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
 | Alcohol Use Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |

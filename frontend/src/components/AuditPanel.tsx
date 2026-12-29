@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { AuditScorecard, ScopedAuditRecord } from '../types';
-import { DISCIPLINE_META } from '../utils/format';
+import { getDisciplineMeta } from '../utils/format';
 import { MetricInfo } from './MetricInfo';
 
 export function ScopedAuditPanel({
@@ -144,13 +144,28 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
               </div>
             </div>
             <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
-                <span>Disciplinary Coverage (≥2 works)</span>
-                <strong style={{ fontFamily: 'var(--mono)' }}>{m.disciplinary_coverage_count} / 7 fields</strong>
-              </div>
-              <div className="meter-track" style={{ marginTop: 5 }}>
-                <div className="meter-fill" style={{ width: `${(m.disciplinary_coverage_count / 7) * 100}%` }} />
-              </div>
+              {(() => {
+                const totalDiscs = Math.max(
+                  1,
+                  m.disciplinary_coverage_count + m.missing_disciplines.length
+                );
+                return (
+                  <>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
+                      <span>Disciplinary Coverage (≥2 works)</span>
+                      <strong style={{ fontFamily: 'var(--mono)' }}>
+                        {m.disciplinary_coverage_count} / {totalDiscs} fields
+                      </strong>
+                    </div>
+                    <div className="meter-track" style={{ marginTop: 5 }}>
+                      <div
+                        className="meter-fill"
+                        style={{ width: `${Math.min(100, (m.disciplinary_coverage_count / totalDiscs) * 100)}%` }}
+                      />
+                    </div>
+                  </>
+                );
+              })()}
             </div>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
@@ -268,7 +283,7 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
           </ul>
           {m.missing_disciplines.length > 0 && (
             <div style={{ marginTop: 10, fontSize: 12, color: 'var(--muted)' }}>
-              Sparse coverage: {m.missing_disciplines.map((d) => DISCIPLINE_META[d]?.label || d).join(', ')}
+              Sparse coverage: {m.missing_disciplines.map((d) => getDisciplineMeta(d).label).join(', ')}
             </div>
           )}
         </section>

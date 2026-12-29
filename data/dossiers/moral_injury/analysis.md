@@ -5,11 +5,12 @@ name: "Moral Injury"
 run_id: "wave0_moral_injury"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 74.0
-research_depth_score: 59.0
+cross_discipline_index: 67.9
+approach_cohesion_index: 53.6
+research_depth_score: 58.7
 research_depth_tier: "Moderate"
 weird_pct: 87.5
-generated_from_sha256: "d826b1d017b721a607ee1c41d7af7f45934b1e87f6e6bbc7fc4f729e14c8a11f"
+generated_from_sha256: "321142e495ba77e97deb102a7bcc233b39beba1770f5b5799b8da1e3a6ad0b19"
 computed_at: "2026-12-29T08:53:18.829442+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:53:18.829442+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 59.0 / 100 (Moderate) |
+| Research Depth Score | 58.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 74.0 / 100 (419 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.9 / 100 (265 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 87.5% WEIRD / 12.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

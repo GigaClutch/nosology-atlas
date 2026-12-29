@@ -5,11 +5,12 @@ name: "Hallucinogen Persisting Perception Disorder"
 run_id: "wave0_hallucinogen"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 66.1
-research_depth_score: 57.9
+cross_discipline_index: 50.3
+approach_cohesion_index: 18.6
+research_depth_score: 55.1
 research_depth_tier: "Moderate"
 weird_pct: 97.4
-generated_from_sha256: "61fca87a6af77954a504c7f97be6c091fe1f0852508230bfeefff0b88fabde6b"
+generated_from_sha256: "b295d50bc0d4b63d39ca7f2961db90005f52740fb73824cc71c9334b77fdbe49"
 computed_at: "2026-12-28T21:31:30.531319+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:31:30.531319+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.9 / 100 (Moderate) |
+| Research Depth Score | 55.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 66.1 / 100 (437 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 50.3 / 100 (517 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 18.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 97.4% WEIRD / 2.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

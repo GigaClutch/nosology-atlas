@@ -5,11 +5,12 @@ name: "Dissociative Identity Disorder"
 run_id: "survey_dissociative"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 83.2
-research_depth_score: 73.2
+cross_discipline_index: 61.6
+approach_cohesion_index: 40.9
+research_depth_score: 72.1
 research_depth_tier: "Substantial"
 weird_pct: 82.4
-generated_from_sha256: "2e6fcccc1d42bec67942448039506840ada0992bb6bd92325771ea149b3582bf"
+generated_from_sha256: "5d1d80674af4fd0b8b2e9e21fd1a9315dab1a0ec6b336f3088246b54357c1327"
 computed_at: "2026-12-29T14:35:24.349161+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:35:24.349161+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.4%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 73.2 / 100 (Substantial) |
+| Research Depth Score | 72.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 83.2 / 100 (529 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 61.6 / 100 (237 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 82.4% WEIRD / 17.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

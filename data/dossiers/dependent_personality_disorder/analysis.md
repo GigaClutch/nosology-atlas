@@ -5,11 +5,12 @@ name: "Dependent Personality Disorder"
 run_id: "wave0_dependent_pe"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 51.0
-research_depth_score: 58.5
+cross_discipline_index: 62.7
+approach_cohesion_index: 54.4
+research_depth_score: 58.4
 research_depth_tier: "Moderate"
 weird_pct: 77.5
-generated_from_sha256: "2f54aa160f452a4e2bb1bef227b2e98a1c9777dba84d177be5bf803d9bc637cc"
+generated_from_sha256: "0e4f84e0930ad2669e4ad0bf788740b9c217d1b8e963edf8e9615467db14e5c1"
 computed_at: "2026-12-28T21:26:41.014977+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:26:41.014977+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 58.5 / 100 (Moderate) |
+| Research Depth Score | 58.4 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 51.0 / 100 (298 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.7 / 100 (445 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 54.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

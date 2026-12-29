@@ -5,11 +5,12 @@ name: "Social Anxiety Disorder"
 run_id: "wave0_social_anxie"
 validity_index: 69.0
 controversy_index: 95.0
-cross_discipline_index: 57.6
-research_depth_score: 98.7
+cross_discipline_index: 68.9
+approach_cohesion_index: 51.7
+research_depth_score: 99.3
 research_depth_tier: "Comprehensive"
 weird_pct: 84.3
-generated_from_sha256: "799a494f0d263a1988c174f40e8d7ba1cfedf78d12d76feae7f19d59ceb79b77"
+generated_from_sha256: "b1a258b81701c77fbdb0dc396d329b0e77766fdf8a337c6a3a29e33ba3c84a72"
 computed_at: "2026-12-29T14:03:01.442796+00:00"
 ---
 
@@ -23,25 +24,37 @@ computed_at: "2026-12-29T14:03:01.442796+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 31 (10.4%) |
 | Median Empirical Sample N | 316 |
-| Research Depth Score | 98.7 / 100 (Comprehensive) |
+| Research Depth Score | 99.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 69.0 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 57.6 / 100 (1463 resolved links) |
-| BPS Framing Divergence | 59.5 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.9 / 100 (2312 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.7 / 100 |
+| BPS Framing Divergence | 67.3 / 100 |
 | WEIRD Institutional Share | 84.3% WEIRD / 15.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 41% | 39% | 20% |
+| Psychological | 7% | 79% | 14% |
+| Social & Population | 24% | 39% | 36% |
+| Philosophical & Critical | 10% | 37% | 53% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 30% | 45% | 25% |
-| Epidemiology & Public Health | 18% | 39% | 43% |
-| Psychiatry & Clinical Medicine | 52% | 37% | 11% |
-| Clinical Psychology | 8% | 74% | 17% |
-| Neuroscience & Genetics | 75% | 16% | 9% |
-| Philosophy of Psychiatry | 19% | 31% | 49% |
-| Sociology & Anthropology | 8% | 40% | 52% |
-| Lived Experience & Critical Psychiatry | 5% | 42% | 52% |
+| Epidemiology | 26% | 39% | 34% |
+| Psychopharmacology | 80% | 17% | 3% |
+| Psychiatry & Clinical Medicine | 26% | 48% | 26% |
+| Clinical Psychology | 7% | 80% | 13% |
+| Neuroscience | 79% | 14% | 8% |
+| Philosophy of Psychiatry | 12% | 30% | 57% |
+| Phenomenology | 5% | 50% | 45% |
+| Public Health & Policy | 10% | 40% | 50% |
+| Cognitive Psychology & Science | 10% | 70% | 20% |
 
 ## Multi-Decade Research Trajectory
 

@@ -5,11 +5,12 @@ name: "Shell Shock / War Neurosis (Historical)"
 run_id: "wave0_shell_shock_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 72.2
-research_depth_score: 53.9
+cross_discipline_index: 74.9
+approach_cohesion_index: 47.4
+research_depth_score: 55.0
 research_depth_tier: "Moderate"
 weird_pct: 88.9
-generated_from_sha256: "86851605b74daf09f86f32a12a80d2ca4395597d27bf51ca29b235cd19aa60c6"
+generated_from_sha256: "3272918ebd72c2b4e4c0cca7df3776704e30e3aaba26d7b5b80f5969cf7ad411"
 computed_at: "2026-12-29T08:54:49.378716+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:54:49.378716+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 11 (26.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 53.9 / 100 (Moderate) |
+| Research Depth Score | 55.0 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 72.2 / 100 (281 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 74.9 / 100 (363 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 88.9% WEIRD / 11.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
@@ -54,7 +56,7 @@ computed_at: "2026-12-29T08:54:49.378716+00:00"
 |---|---:|
 | Review Or Commentary | 26 |
 | Historical | 7 |
-| Philosophical Conceptual | 4 |
+| Philosophical Conceptual | 3 |
 | Systematic Review | 2 |
 | Qualitative | 2 |
 | Epidemiological Cohort | 1 |

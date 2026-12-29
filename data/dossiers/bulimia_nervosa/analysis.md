@@ -5,11 +5,12 @@ name: "Bulimia Nervosa"
 run_id: "wave0_bulimia_nerv"
 validity_index: 78.2
 controversy_index: 91.0
-cross_discipline_index: 81.5
-research_depth_score: 100.0
+cross_discipline_index: 58.0
+approach_cohesion_index: 44.8
+research_depth_score: 99.0
 research_depth_tier: "Comprehensive"
 weird_pct: 94.4
-generated_from_sha256: "cf966f246206f2be7ae53fa6075d7ef4c9561f93347722f765686b7608b1315b"
+generated_from_sha256: "fa43f8a451ff26d1b04cfd1a721585c5547b618f7325279b4e65ffd94a595263"
 computed_at: "2026-12-29T14:14:45.328733+00:00"
 ---
 
@@ -23,24 +24,38 @@ computed_at: "2026-12-29T14:14:45.328733+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 31 (10.1%) |
 | Median Empirical Sample N | 346 |
-| Research Depth Score | 100.0 / 100 (Comprehensive) |
+| Research Depth Score | 99.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 78.2 / 100 |
 | Corpus Controversy Index | 91.0 / 100 |
-| Interdisciplinary Cohesion | 81.5 / 100 (1376 resolved links) |
-| BPS Framing Divergence | 51.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 58.0 / 100 (581 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 44.8 / 100 |
+| BPS Framing Divergence | 55.9 / 100 |
 | WEIRD Institutional Share | 94.4% WEIRD / 5.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 42% | 37% | 20% |
+| Psychological | 19% | 55% | 26% |
+| Social & Population | 29% | 31% | 40% |
+| Philosophical & Critical | 20% | 62% | 18% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 32% | 39% | 28% |
-| Epidemiology & Public Health | 31% | 30% | 39% |
-| Clinical Psychology | 16% | 64% | 21% |
-| Psychiatry & Clinical Medicine | 44% | 42% | 14% |
-| Neuroscience & Genetics | 74% | 21% | 5% |
-| Sociology & Anthropology | 12% | 33% | 55% |
-| Lived Experience & Critical Psychiatry | 16% | 46% | 37% |
+| Psychiatry & Clinical Medicine | 32% | 42% | 26% |
+| Epidemiology | 34% | 28% | 39% |
+| Clinical Psychology | 16% | 57% | 28% |
+| Neuroscience | 70% | 25% | 5% |
+| Public Health & Policy | 25% | 38% | 37% |
+| Cognitive Psychology & Science | 28% | 50% | 22% |
+| Genetics & Genomics | 85% | 10% | 5% |
+| Psychopharmacology | 63% | 32% | 5% |
+| Sociology | 5% | 30% | 65% |
+| Anthropology & Cross-Cultural | 20% | 45% | 35% |
 | Philosophy of Psychiatry | 20% | 62% | 18% |
 
 ## Multi-Decade Research Trajectory

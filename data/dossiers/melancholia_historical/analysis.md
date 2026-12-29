@@ -5,11 +5,12 @@ name: "Melancholia (Historical Construct)"
 run_id: "wave0_melancholia_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 49.0
-research_depth_score: 57.6
+cross_discipline_index: 63.0
+approach_cohesion_index: 28.2
+research_depth_score: 57.4
 research_depth_tier: "Moderate"
 weird_pct: 91.7
-generated_from_sha256: "938af7076f07bce339aa1c78f162e53e1b8a91f5b01dd6ad5d286034de101fd7"
+generated_from_sha256: "f42e4f1dd314087143ac2bb0d82c95609a95fdbdd6ecc7b4e409403b5e08d8ec"
 computed_at: "2026-12-29T08:54:46.081818+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:54:46.081818+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (30.2%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.6 / 100 (Moderate) |
+| Research Depth Score | 57.4 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 49.0 / 100 (339 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 63.0 / 100 (454 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 28.2 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.7% WEIRD / 8.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
@@ -54,8 +56,8 @@ computed_at: "2026-12-29T08:54:46.081818+00:00"
 |---|---:|
 | Review Or Commentary | 23 |
 | Historical | 6 |
-| Philosophical Conceptual | 5 |
 | Qualitative | 5 |
+| Philosophical Conceptual | 4 |
 | Meta Analysis | 2 |
 | Neuroimaging | 2 |
 | Epidemiological Cohort | 1 |

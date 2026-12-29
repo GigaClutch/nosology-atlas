@@ -361,7 +361,7 @@ class EuropePMCClient:
         if not clean_pmids:
             return {}
 
-        cache_path = self._cache_file("ncbi_ref_disc_v2|" + ",".join(sorted(clean_pmids)), "json")
+        cache_path = self._cache_file("ncbi_ref_disc_v3|" + ",".join(sorted(clean_pmids)), "json")
         if cache_path.exists():
             return json.loads(cache_path.read_text(encoding="utf-8"))
 
@@ -514,46 +514,53 @@ class EuropePMCClient:
         clean_pmid = pmid.strip()
         if not clean_pmid or not clean_pmid.isdigit():
             return [], {}
-        cache_path = self._cache_file(f"epmc_refs_v2|{clean_pmid}|{page_size}", "json")
-        if cache_path.exists():
-            cached = json.loads(cache_path.read_text(encoding="utf-8"))
-            return list(cached.get("ref_ids") or []), dict(cached.get("disc_map") or {})
+        raw_cache_path = self._cache_file(f"epmc_refs_raw_v1|{clean_pmid}|{page_size}", "json")
+        raw_refs: list[dict[str, str]] = []
+        if raw_cache_path.exists():
+            raw_refs = list(json.loads(raw_cache_path.read_text(encoding="utf-8")) or [])
+        else:
+            async with httpx.AsyncClient(timeout=15.0, headers=self._headers) as client:
+                try:
+                    resp = await client.get(
+                        f"{EPMC_BASE}/MED/{clean_pmid}/references",
+                        params={"format": "json", "pageSize": min(page_size, 50)},
+                    )
+                    if resp.status_code == 200:
+                        refs = ((resp.json().get("referenceList") or {}).get("reference")) or []
+                        for r in refs:
+                            rid = str(r.get("id") or "").strip()
+                            if not rid:
+                                continue
+                            raw_refs.append(
+                                {
+                                    "id": rid,
+                                    "title": str(r.get("title") or "").strip(),
+                                    "journal": str(r.get("journalAbbreviation") or "").strip(),
+                                }
+                            )
+                except Exception:
+                    pass
+            tmp = raw_cache_path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(raw_refs, ensure_ascii=False), encoding="utf-8")
+            tmp.replace(raw_cache_path)
 
         ref_ids: list[str] = []
         disc_map: dict[str, str] = {}
-        async with httpx.AsyncClient(timeout=15.0, headers=self._headers) as client:
-            try:
-                resp = await client.get(
-                    f"{EPMC_BASE}/MED/{clean_pmid}/references",
-                    params={"format": "json", "pageSize": min(page_size, 50)},
+        for r in raw_refs:
+            key = f"PMID:{r['id']}"
+            if key not in disc_map:
+                rjournal = r.get("journal") or ""
+                syn = {
+                    "title": r.get("title") or "",
+                    "primary_topic": {"display_name": rjournal},
+                    "topics": [],
+                    "primary_location": {"source": {"display_name": rjournal}},
+                }
+                disc, _ = classify_openalex_discipline(
+                    syn, allow_unclassified=True, use_track_hint=False
                 )
-                if resp.status_code == 200:
-                    refs = ((resp.json().get("referenceList") or {}).get("reference")) or []
-                    for r in refs:
-                        rid = str(r.get("id") or "").strip()
-                        rtitle = str(r.get("title") or "").strip()
-                        rjournal = str(r.get("journalAbbreviation") or "").strip()
-                        if not rid:
-                            continue
-                        key = f"PMID:{rid}"
-                        if key not in disc_map:
-                            syn = {
-                                "title": rtitle,
-                                "primary_topic": {"display_name": rjournal},
-                                "topics": [],
-                                "primary_location": {"source": {"display_name": rjournal}},
-                            }
-                            disc, _ = classify_openalex_discipline(
-                                syn, allow_unclassified=True, use_track_hint=False
-                            )
-                            disc_map[key] = disc
-                            ref_ids.append(key)
-            except Exception:
-                pass
-
-        tmp = cache_path.with_suffix(".tmp")
-        tmp.write_text(json.dumps({"ref_ids": ref_ids, "disc_map": disc_map}), encoding="utf-8")
-        tmp.replace(cache_path)
+                disc_map[key] = disc
+                ref_ids.append(key)
         return ref_ids, disc_map
 
     async def resolve_epmc_references_for_papers(
@@ -563,7 +570,7 @@ class EuropePMCClient:
         max_papers: int = 48,
         refs_per_paper: int = 30,
     ) -> dict[str, str]:
-        """Populate empirical cited references across all 7 disciplines via Europe PMC /references."""
+        """Populate empirical cited references across all 17 disciplines via Europe PMC /references."""
         from collections import defaultdict as _dd
 
         by_disc: dict[str, list[Any]] = _dd(list)

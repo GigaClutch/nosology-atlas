@@ -1,3 +1,5 @@
+export type EpistemicApproach = 'biological' | 'psychological' | 'social' | 'philosophical';
+
 export type DiagnosisStatus = 'core_dsm_icd' | 'contested_emerging' | 'historical';
 
 export type RelationshipType =
@@ -81,7 +83,10 @@ export interface AtlasPayload {
   edges: ComorbidityEdge[];
   meta: {
     static_mode?: boolean;
+    approaches?: Record<string, string>;
     disciplines: Record<string, string>;
+    discipline_to_approach?: Record<string, string>;
+    approach_disciplines?: Record<string, string[]>;
     report_modules: { id: string; title: string }[];
     total_diagnoses: number;
     total_edges: number;
@@ -120,6 +125,7 @@ export interface PaperRecord {
   secondary_disciplines: string[];
   retrieval_track: string;
   study_type_hint: string;
+  canonical_design?: string;
   author_countries: string[];
   abstract: string;
   text_depth: 'full_text' | 'abstract_only' | 'metadata_only';
@@ -239,9 +245,12 @@ export interface AnalysisArtifact {
   };
   publication_timeline: DecadePoint[];
   discipline_counts: Record<string, number>;
+  approach_counts?: Record<string, number>;
   citation_matrix: CitationMatrixData;
+  approach_matrix?: CitationMatrixData | null;
   bps_overall: BPSBreakdown | null;
   bps_by_discipline: Record<string, BPSBreakdown>;
+  bps_by_approach?: Record<string, BPSBreakdown>;
   bps_by_era: Record<string, BPSBreakdown>;
   evidence_pyramid: Record<string, number>;
   weird_analysis: {
@@ -283,37 +292,6 @@ export interface TheoryComparisonRow {
   evidence_status: string;
   mainstream_response: string;
   citations: string[];
-}
-
-export interface ReportModuleContent {
-  module_id: string;
-  title: string;
-  summary_takeaway: string;
-  novice_md: string;
-  intermediate_md: string;
-  expert_md: string;
-  key_citations: string[];
-  discipline_perspectives: DisciplinePerspective[];
-  theory_comparisons: TheoryComparisonRow[];
-}
-
-export interface DiagnosisReport {
-  diagnosis_id: string;
-  run_id: string;
-  executive_summary: {
-    novice: string;
-    intermediate: string;
-    expert: string;
-  };
-  validity_index: number;
-  controversy_index: number;
-  bps_overall: BPSBreakdown;
-  interdisciplinary_cohesion: number;
-  modules: ReportModuleContent[];
-  generated_at: string;
-  model_used: string;
-  prompt_version: string;
-  revision_count: number;
 }
 
 export interface ClaimSpotCheck {
@@ -380,20 +358,8 @@ export interface ResearchRun {
   completed_at: string | null;
 }
 
-export interface DossierBundle {
-  diagnosis: DiagnosisNode;
-  edges: ComorbidityEdge[];
-  runs: ResearchRun[];
-  active_run_id: string | null;
-  papers: PaperRecord[];
-  extractions: PaperExtraction[];
-  analysis: AnalysisArtifact | null;
-  report: DiagnosisReport | null;
-  audit: AuditScorecard | null;
-}
-
 // ---------------------------------------------------------------------------
-// Phase 2 Split Per-Document Types
+// Split Per-Document Types
 // ---------------------------------------------------------------------------
 
 export interface DocumentEntry {
@@ -497,10 +463,12 @@ export interface CitationIndexEntry {
   url: string;
   open_access_url: string;
   primary_discipline: string;
+  approach?: string;
   text_depth: string;
   citation_count: number;
   epistemic_tier?: EpistemicTier | null;
   study_design?: string;
+  canonical_design?: string;
   quotes: string[];
 }
 
@@ -575,7 +543,7 @@ export type AnyPagePayload =
   | AuditPagePayload;
 
 // ---------------------------------------------------------------------------
-// Phase 3 Atlas-Wide Interdisciplinary Observatory Types
+// Atlas-Wide Interdisciplinary Observatory Types (4 Approaches × 17 Disciplines)
 // ---------------------------------------------------------------------------
 
 export interface AggregatedMatrixBlock {
@@ -613,6 +581,8 @@ export interface AsymmetricBoundaryItem {
 export interface DisciplineProfileItem {
   discipline: string;
   label: string;
+  approach?: string;
+  disciplines?: string[];
   total_papers: number;
   share_of_atlas_pct: number;
   self_citation_pct: number;
@@ -643,6 +613,8 @@ export interface ConditionEpistemicRow {
   research_depth_tier: string;
   cohesion: number | null;
   silo_index: number | null;
+  approach_cohesion?: number | null;
+  approach_silo_index?: number | null;
   resolved_reference_edges: number;
   validity_index: number | null;
   controversy_index: number | null;
@@ -654,6 +626,7 @@ export interface ConditionEpistemicRow {
   audit_score: number | null;
   audit_grade: string | null;
   discipline_counts: Record<string, number>;
+  approach_counts?: Record<string, number>;
   missing_outside_views: string[];
   perspectives: Record<string, { framing: string; methods: string; blind_spots: string }>;
 }
@@ -662,6 +635,10 @@ export interface InterdisciplinaryAtlasPayload {
   generated_at: string;
   disciplines: string[];
   discipline_labels: Record<string, string>;
+  approaches?: string[];
+  approach_labels?: Record<string, string>;
+  discipline_to_approach?: Record<string, string>;
+  approach_disciplines?: Record<string, string[]>;
   summary: {
     total_conditions: number;
     audited_hubs: number;
@@ -671,10 +648,13 @@ export interface InterdisciplinaryAtlasPayload {
     total_resolved_citation_edges: number;
     global_cohesion: number;
     global_silo_index: number;
+    approach_cohesion?: number;
+    approach_silo_index?: number;
     mean_weird_pct: number;
     median_research_depth: number;
     mean_framing_divergence: number;
     widest_asymmetric_wall: AsymmetricBoundaryItem | null;
+    widest_approach_wall?: AsymmetricBoundaryItem | null;
     citation_matrix_recalibration?: boolean;
     citation_matrix_recalibration_note?: string;
   };
@@ -683,6 +663,11 @@ export interface InterdisciplinaryAtlasPayload {
   status_matrices: Record<string, AggregatedMatrixBlock>;
   asymmetric_boundaries: AsymmetricBoundaryItem[];
   discipline_profiles: DisciplineProfileItem[];
+  approach_global_matrix?: AggregatedMatrixBlock;
+  approach_cluster_matrices?: Record<string, AggregatedMatrixBlock>;
+  approach_status_matrices?: Record<string, AggregatedMatrixBlock>;
+  approach_asymmetric_boundaries?: AsymmetricBoundaryItem[];
+  approach_profiles?: DisciplineProfileItem[];
   cluster_summaries: {
     cluster: string;
     condition_count: number;

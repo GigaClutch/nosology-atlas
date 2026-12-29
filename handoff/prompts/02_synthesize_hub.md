@@ -27,9 +27,9 @@ Your task is to read the **DIAGNOSIS PROFILE**, **AGENT 5 COMPUTED ANALYTICS**, 
    9. `treatment_landscape`
    10. `cross_cultural_demographic`
    11. `lived_experience_epistemic`
-5. **ALL 7 DISCIPLINES IN `discipline_perspectives`:**
-   - Include all 7 discipline keys (`psychiatry`, `clinical_psychology`, `neuroscience_genetics`, `sociology_anthropology`, `philosophy_of_psychiatry`, `epidemiology_public_health`, `lived_experience_critical`).
-   - For each discipline, articulate its **primary framing**, **preferred methods**, and **structural blind spots** (what is invisible from inside that discipline!). If a discipline has sparse corpus coverage, explicitly disclose that gap!
+5. **INTERDISCIPLINARY COVERAGE IN `discipline_perspectives` (4 Broad Approaches × 17 Granular Disciplines):**
+   - Provide **8–12 perspective entries** spanning **all 4 Broad Epistemic Approaches** (Biological: `psychiatry`, `neuroscience`, `genetics`, `psychopharmacology`; Psychological: `clinical_psychology`, `cognitive_psychology`, `developmental_psychology`; Social: `epidemiology`, `public_health`, `sociology`, `anthropology`, `history_of_psychiatry`; Philosophical & Critical: `philosophy_of_psychiatry`, `phenomenology`, `bioethics_law`, `critical_psychiatry`, `lived_experience`), prioritizing the granular disciplines represented in this diagnosis's corpus and never lumping distinct fields (e.g., separate `neuroscience` from `genetics`!).
+   - For each discipline, articulate its **primary framing**, **preferred methods**, and **structural blind spots** (what is invisible from inside that discipline!). Explicitly disclose sparse or missing approaches/disciplines!
 6. **MAINSTREAM VS. HETERODOX VS. FRINGE (`theory_comparisons`):**
    - Provide **4–6 distinct models/theories** spanning `mainstream_consensus`, `active_debate`, `heterodox_minority`, and (where relevant) `fringe_or_discredited` or `historical` — without strawmanning minority views or creating false equivalence with discredited claims.
 

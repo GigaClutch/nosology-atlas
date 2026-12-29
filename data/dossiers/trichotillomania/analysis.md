@@ -5,11 +5,12 @@ name: "Trichotillomania (Hair-Pulling Disorder)"
 run_id: "survey_trichotillom"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 82.1
-research_depth_score: 74.1
+cross_discipline_index: 73.4
+approach_cohesion_index: 41.6
+research_depth_score: 73.4
 research_depth_tier: "Substantial"
 weird_pct: 80.2
-generated_from_sha256: "96c1ab421ec606f8fad4d547b323f64183f06fd9fa664a099349dd9407f83e0b"
+generated_from_sha256: "1665c79f766e1b6126502da247fa32bb39caa3241e148840800035e806ae8c87"
 computed_at: "2026-12-29T14:34:24.885872+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:34:24.885872+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.1 / 100 (Substantial) |
+| Research Depth Score | 73.4 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 82.1 / 100 (825 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 73.4 / 100 (522 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 80.2% WEIRD / 19.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

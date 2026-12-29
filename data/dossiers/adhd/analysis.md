@@ -5,11 +5,12 @@ name: "Attention-Deficit/Hyperactivity Disorder"
 run_id: "run_a14cb6ffdfcc"
 validity_index: 74.6
 controversy_index: 92.3
-cross_discipline_index: 68.7
+cross_discipline_index: 70.4
+approach_cohesion_index: 49.6
 research_depth_score: 99.8
 research_depth_tier: "Comprehensive"
 weird_pct: 88.6
-generated_from_sha256: "828298e465d8db214a0555f4f39d0f5380287b8fce480d7062cb424b52c5ebb1"
+generated_from_sha256: "d830543f3b9f8da4b0e746ee2de3ebdb745e843f0391fbc48bf6c5eb87eeecc8"
 computed_at: "2026-12-29T14:04:34.615896+00:00"
 ---
 
@@ -26,20 +27,36 @@ computed_at: "2026-12-29T14:04:34.615896+00:00"
 | Research Depth Score | 99.8 / 100 (Comprehensive) |
 | Corpus Validity Index | 74.6 / 100 |
 | Corpus Controversy Index | 92.3 / 100 |
-| Interdisciplinary Cohesion | 68.7 / 100 (1395 resolved links) |
-| BPS Framing Divergence | 57.0 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 70.4 / 100 (2142 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.6 / 100 |
+| BPS Framing Divergence | 44.8 / 100 |
 | WEIRD Institutional Share | 88.6% WEIRD / 11.4% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 52% | 27% | 20% |
+| Psychological | 27% | 52% | 21% |
+| Social & Population | 32% | 32% | 35% |
+| Philosophical & Critical | 26% | 50% | 24% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 43% | 35% | 22% |
-| Psychiatry & Clinical Medicine | 47% | 31% | 22% |
-| Epidemiology & Public Health | 22% | 37% | 41% |
-| Neuroscience & Genetics | 82% | 11% | 6% |
-| Clinical Psychology | 22% | 57% | 22% |
+| Psychiatry & Clinical Medicine | 44% | 31% | 25% |
+| Epidemiology | 32% | 32% | 35% |
+| Developmental Psychology | 21% | 59% | 20% |
+| Neuroscience | 57% | 21% | 21% |
+| Genetics & Genomics | 86% | 9% | 5% |
+| Psychopharmacology | 48% | 36% | 16% |
+| Clinical Psychology | 23% | 53% | 23% |
 | Philosophy of Psychiatry | 12% | 70% | 18% |
+| Cognitive Psychology & Science | 45% | 35% | 20% |
+| Critical Psychiatry | 25% | 40% | 35% |
+| Lived Experience & Mad Studies | 55% | 30% | 15% |
 
 ## Multi-Decade Research Trajectory
 

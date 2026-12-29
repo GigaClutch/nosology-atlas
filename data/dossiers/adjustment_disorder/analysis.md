@@ -5,11 +5,12 @@ name: "Adjustment Disorder"
 run_id: "survey_adjustment_d"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 84.4
-research_depth_score: 74.4
+cross_discipline_index: 48.8
+approach_cohesion_index: 36.4
+research_depth_score: 70.9
 research_depth_tier: "Substantial"
 weird_pct: 84.5
-generated_from_sha256: "64c8f96e08d3833c83951327e1546cf2070e0f0fecaf6a8ec6e173faf7123006"
+generated_from_sha256: "09bf16cca89ccff3a04d7880674f1521165a2e2daa3187be30204ebe44838398"
 computed_at: "2026-12-29T14:22:24.587215+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:22:24.587215+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.4 / 100 (Substantial) |
+| Research Depth Score | 70.9 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 84.4 / 100 (1071 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 48.8 / 100 (121 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 36.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.5% WEIRD / 15.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

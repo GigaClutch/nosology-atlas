@@ -47,26 +47,24 @@ def classify_openalex_discipline(
     allow_unclassified: bool = False,
     use_track_hint: bool = True,
 ) -> tuple[str, list[str]]:
-    """Map OpenAlex topic/field/venue metadata into our standardized 7-discipline taxonomy.
+    """Map scholarly metadata (topics, venue/journal abbreviation, title, optional abstract) into 17 granular disciplines.
 
     When `allow_unclassified=True` and `use_track_hint=False` (used symmetrically for
-    cross-discipline citation matrices), works matching no discipline keywords are
-    returned as `"unclassified"` instead of defaulting into Psychiatry.
+    cross-discipline and cross-approach citation matrices), works matching no discipline
+    keywords are returned as `"unclassified"` instead of defaulting into Psychiatry.
     """
     texts: list[str] = []
     primary_topic = work.get("primary_topic") or {}
-    for key in ("display_name",):
-        if primary_topic.get(key):
-            texts.append(str(primary_topic[key]).lower())
+    if primary_topic.get("display_name"):
+        texts.append(str(primary_topic["display_name"]).lower())
     for nested in ("subfield", "field", "domain"):
         sub = primary_topic.get(nested) or {}
         if sub.get("display_name"):
             texts.append(str(sub["display_name"]).lower())
 
     for topic in (work.get("topics") or [])[:4]:
-        for key in ("display_name",):
-            if topic.get(key):
-                texts.append(str(topic[key]).lower())
+        if topic.get("display_name"):
+            texts.append(str(topic["display_name"]).lower())
         sf = (topic.get("subfield") or {}).get("display_name")
         if sf:
             texts.append(str(sf).lower())
@@ -75,94 +73,242 @@ def classify_openalex_discipline(
         ((work.get("primary_location") or {}).get("source") or {}).get("display_name") or ""
     ).lower()
     title = str(work.get("title") or "").lower()
-    blob = " | ".join(texts + [venue, title])
+    extra = str(work.get("abstract_snippet") or work.get("abstract_text") or "").lower()
+    primary_blob = " | ".join(t for t in (*texts, venue, title) if t)
 
     scores: dict[str, int] = {d.value: 0 for d in Discipline}
 
-    def bump(disc: Discipline, kws: tuple[str, ...], weight: int = 2) -> None:
+    def bump(disc: Discipline, kws: tuple[str, ...], weight: int = 2, *, primary_only: bool = False) -> None:
+        abs_weight = max(1, weight // 2)
         for kw in kws:
-            if kw in blob:
+            if kw in primary_blob:
                 scores[disc.value] += weight
+            elif not primary_only and extra and kw in extra:
+                scores[disc.value] += abs_weight
 
+    # Exact short journal name matches (avoid substring noise like 'genes' inside unrelated words)
+    if venue.strip() in ("genes", "gene", "genes (basel)", "genes brain behav"):
+        scores[Discipline.GENETICS.value] += 4
+
+    # --- BIOLOGICAL & BIOMEDICAL ---
     bump(
-        Discipline.PHILOSOPHY_OF_PSYCHIATRY,
+        Discipline.GENETICS,
         (
-            "philosophy",
-            "epistemolog",
-            "natural kind",
-            "bioethics",
-            "medical ethics",
-            "phenomenolog",
-            "ontology",
-            "conceptual validity",
-            "looping effect",
-            "harmful dysfunction",
-        ),
-        weight=4,
-    )
-    bump(
-        Discipline.SOCIOLOGY_ANTHROPOLOGY,
-        (
-            "sociology",
-            "anthropology",
-            "ethnograph",
-            "medicalization",
-            "cross-cultural",
-            "cultural psychiatry",
-            "social construction",
-            "history of psychiatry",
-            "history of medicine",
-            "social sciences",
-            "stigma",
-        ),
-        weight=3,
-    )
-    bump(
-        Discipline.LIVED_EXPERIENCE_CRITICAL,
-        (
-            "neurodiversity",
-            "critical psychiatry",
-            "mad studies",
-            "lived experience",
-            "service user",
-            "survivor research",
-            "epistemic injustice",
-            "anti-psychiatry",
-            "power threat meaning",
-            "patient perspective",
-        ),
-        weight=4,
-    )
-    bump(
-        Discipline.NEUROSCIENCE_GENETICS,
-        (
-            "neuroscience",
             "genetics",
+            "genomics",
             "gwas",
             "genome-wide",
-            "neuroimaging",
-            "fmri",
-            "molecular psychiatry",
-            "biomarker",
-            "neural circuit",
-            "neurobiology",
             "heritability",
+            "polygenic",
+            "twin study",
+            "twin studies",
+            "epigenetic",
+            "mendelian randomization",
+            "familial risk",
+            "family study",
+            "family studies",
+            "behavior genetics",
+            "behaviour genetics",
+            "molecular genetics",
+            "genetic predisposition",
+            "genetic risk",
+            "genetic factor",
+            "genetic susceptib",
+            "genetic variant",
+            "genetic correlation",
+            "genetic architecture",
+            "candidate gene",
+            "gene expression",
+            "copy number variant",
+            "exome",
+            "allele",
+            "chromosome",
+            "pharmacogenetic",
+            "gene-environment",
+            "am j med genet",
+            "nat genet",
+            "hum mol genet",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.PSYCHOPHARMACOLOGY,
+        (
+            "psychopharmacology",
+            "neuropsychopharmacology",
+            "psychopharmacol",
+            "pharmacotherapy",
+            "pharmacol",
+            "pharmacokinetic",
+            "pharmacodynamic",
+            "antidepressant",
+            "antipsychotic",
+            "ssri",
+            "snri",
+            "mood stabilizer",
+            "lithium",
+            "benzodiazepine",
+            "methylphenidate",
+            "amphetamine",
+            "clonidine",
+            "guanfacine",
+            "bupropion",
+            "ketamine",
+            "psilocybin",
+            "psychedelic",
+            "mdma-assisted",
+            "clozapine",
+            "haloperidol",
+            "serotonin transporter",
+            "dopamine receptor",
+            "receptor agonist",
+            "receptor antagonist",
+            "glutamatergic",
+            "monoamine",
+            "tardive dyskinesia",
+            "antidepressant withdrawal",
+            "j psychopharmacol",
+            "eur neuropsychopharmacol",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.NEUROSCIENCE,
+        (
+            "neuroscience",
+            "neuroimaging",
+            "neurobiology",
+            "neurodevelopmental",
+            "neurology",
+            "neurolog",
+            "pathophysiology",
+            "fmri",
+            "functional mri",
+            "magnetic resonance imaging",
+            "electroencephalograph",
+            "eeg",
+            "positron emission",
+            "neural circuit",
+            "neurocircuit",
+            "neurotransmitter",
+            "neuroinflammat",
+            "neuroplast",
+            "neuromodulat",
+            "transcranial",
             "synaptic",
+            "prefrontal cortex",
+            "amygdala",
+            "hippocamp",
+            "white matter",
+            "gray matter",
+            "grey matter",
+            "connectome",
+            "functional connectivity",
+            "electrophysiolog",
+            "computational neuroscience",
+            "brain network",
+            "neuroanatom",
+            "cortical thickness",
+            "biomarker",
+            "biological psychiatry",
+            "biol psychiatry",
+            "j neurosci",
+            "neuroimage",
+            "mol psychiatry",
+            "nat neurosci",
+            "cereb cortex",
+            "hum brain mapp",
+            "transl psychiatry",
         ),
         weight=3,
     )
     bump(
-        Discipline.EPIDEMIOLOGY_PUBLIC_HEALTH,
+        Discipline.PSYCHIATRY,
         (
-            "epidemiology",
-            "public health",
-            "global burden",
-            "prevalence",
-            "world mental health",
-            "population-based",
-            "health policy",
-            "cohort study",
-            "incidence",
+            "psychiatry",
+            "psychiatric",
+            "psychiatr",
+            "dsm-5",
+            "dsm-iv",
+            "dsm-iii",
+            "icd-11",
+            "icd-10",
+            "nosology",
+            "diagnostic criteria",
+            "lancet psychiatry",
+            "jama psychiatry",
+            "world psychiatry",
+            "am j psychiatry",
+            "br j psychiatry",
+            "arch gen psychiatry",
+            "acta psychiatr",
+            "schizophr bull",
+            "j affect disord",
+            "bipolar disord",
+            "j clin psychiatry",
+            "clinical medicine",
+            "electroconvulsive",
+            "inpatient",
+            "differential diagnosis",
+        ),
+        weight=2,
+    )
+
+    # --- PSYCHOLOGICAL ---
+    bump(
+        Discipline.COGNITIVE_PSYCHOLOGY,
+        (
+            "cognitive psychology",
+            "cognitive science",
+            "experimental psychology",
+            "working memory",
+            "executive function",
+            "attentional bias",
+            "information processing",
+            "predictive processing",
+            "bayesian brain",
+            "decision-making",
+            "cognitive bias",
+            "metacognition",
+            "neuropsycholog",
+            "reaction time",
+            "cognitive control",
+            "inhibitory control",
+            "memory consolidation",
+            "cognitive neuroscience",
+            "trends cogn sci",
+            "j exp psychol",
+            "cogn ther res",
+            "cognition",
+        ),
+        weight=3,
+    )
+    bump(
+        Discipline.DEVELOPMENTAL_PSYCHOLOGY,
+        (
+            "developmental psychology",
+            "developmental psychopathology",
+            "dev psychopathol",
+            "child psychology",
+            "child and adolescent",
+            "child adolesc",
+            "adolescent development",
+            "attachment theory",
+            "attachment style",
+            "early childhood",
+            "adverse childhood",
+            "childhood maltreatment",
+            "childhood trauma",
+            "lifespan",
+            "parent-child",
+            "temperament",
+            "pediatric",
+            "paediatric",
+            "infant",
+            "j child psychol",
+            "child dev",
+            "j am acad child",
+            "eur child adolesc",
         ),
         weight=3,
     )
@@ -172,45 +318,318 @@ def classify_openalex_discipline(
             "clinical psychology",
             "psychotherapy",
             "cognitive behavioral",
+            "cognitive-behavioral",
+            "cognitive behavioural",
             "cbt",
+            "dialectical behavior",
+            "acceptance and commitment",
+            "exposure therapy",
             "psychometric",
             "personality psychology",
-            "developmental psychology",
             "abnormal psychology",
             "psychodynamic",
+            "psychoanaly",
             "hitop",
+            "psychological assessment",
+            "therapeutic alliance",
+            "behavior therapy",
+            "behaviour therapy",
+            "counseling psychology",
+            "j consult clin psychol",
+            "j abnorm psychol",
+            "behav res ther",
+            "clin psychol rev",
+            "psychol med",
+            "psychol bull",
             "psychological",
         ),
         weight=2,
     )
+
+    # --- SOCIAL & POPULATION ---
     bump(
-        Discipline.PSYCHIATRY,
+        Discipline.EPIDEMIOLOGY,
         (
-            "psychiatry",
-            "psychiatric",
-            "dsm-5",
-            "dsm-iv",
-            "icd-11",
-            "nosology",
-            "psychopharmacology",
-            "antidepressant",
-            "antipsychotic",
-            "clinical medicine",
-            "lancet psychiatry",
-            "jama psychiatry",
-            "world psychiatry",
+            "epidemiology",
+            "epidemiological",
+            "epidemiologic",
+            "global burden",
+            "prevalence",
+            "incidence",
+            "world mental health",
+            "population-based",
+            "cohort study",
+            "national comorbidity",
+            "mortality rate",
+            "disability-adjusted",
+            "daly",
+            "registry-based",
+            "nationwide cohort",
+            "int j epidemiol",
+            "am j epidemiol",
+            "eur j epidemiol",
+            "soc psychiatry psychiatr epidemiol",
         ),
-        weight=2,
+        weight=3,
+    )
+    bump(
+        Discipline.PUBLIC_HEALTH,
+        (
+            "public health",
+            "health policy",
+            "mental health services",
+            "health services research",
+            "implementation science",
+            "health systems",
+            "global mental health",
+            "prevention program",
+            "access to care",
+            "treatment gap",
+            "primary care",
+            "community mental health",
+            "social determinants",
+            "world health organization",
+            "cost-effectiveness",
+            "economic burden",
+            "am j public health",
+            "lancet public health",
+            "bmc public health",
+            "psychiatr serv",
+            "health aff",
+        ),
+        weight=3,
+    )
+    bump(
+        Discipline.ANTHROPOLOGY,
+        (
+            "anthropology",
+            "anthropological",
+            "ethnograph",
+            "cross-cultural",
+            "cultural psychiatry",
+            "transcultural psychiatry",
+            "idioms of distress",
+            "culture-bound",
+            "indigenous",
+            "non-western",
+            "cult med psychiatry",
+            "transcult psychiatry",
+            "medical anthropology",
+            "cultural context",
+            "cultural variation",
+            "folk illness",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.HISTORY_OF_PSYCHIATRY,
+        (
+            "history of psychiatry",
+            "hist psychiatry",
+            "history of medicine",
+            "history of psychology",
+            "history of mental",
+            "historiograph",
+            "19th century",
+            "nineteenth century",
+            "20th century",
+            "twentieth century",
+            "lunatic asylum",
+            "psychiatric asylum",
+            "kraepelin",
+            "charcot",
+            "pinel",
+            "bleuler",
+            "dsm-1",
+            "bull hist med",
+            "soc hist med",
+            "j hist behav sci",
+            "historical analysis",
+            "historical origins",
+            "historical evolution",
+            "history of the concept",
+            "historical review",
+            "historical perspective",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.SOCIOLOGY,
+        (
+            "sociology",
+            "sociological",
+            "medicalization",
+            "medicalisation",
+            "social construction",
+            "labeling theory",
+            "labelling theory",
+            "stigma",
+            "socioeconomic",
+            "social class",
+            "social inequality",
+            "gender norms",
+            "racial disparities",
+            "social theory",
+            "sociol health illn",
+            "soc sci med",
+            "social sciences",
+            "neoliberal",
+            "workplace culture",
+        ),
+        weight=3,
+    )
+
+    # --- PHILOSOPHICAL & CRITICAL ---
+    bump(
+        Discipline.PHENOMENOLOGY,
+        (
+            "phenomenolog",
+            "phenomenological psychopathology",
+            "descriptive psychopathology",
+            "existential",
+            "lived world",
+            "lifeworld",
+            "ipseity",
+            "minimal self",
+            "self-disorder",
+            "anomalous self-experience",
+            "jaspers",
+            "binswanger",
+            "minkowski",
+            "merleau-ponty",
+            "husserl",
+            "heidegger",
+            "embodied cognition",
+            "intersubjectiv",
+            "hermeneutic",
+            "first-person experience",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.BIOETHICS_LAW,
+        (
+            "bioethics",
+            "medical ethics",
+            "clinical ethics",
+            "psychiatric ethics",
+            "neuroethics",
+            "ethical implications",
+            "ethical issues",
+            "moral responsibility",
+            "mental health law",
+            "forensic psychiatry",
+            "forensic psychology",
+            "involuntary commitment",
+            "involuntary treatment",
+            "coercive treatment",
+            "legal coercion",
+            "decision-making capacity",
+            "mental capacity",
+            "legal competence",
+            "criminal responsibility",
+            "insanity defense",
+            "advance directive",
+            "j med ethics",
+            "am j bioeth",
+            "int j law psychiatry",
+            "paternalism",
+            "human rights",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.PHILOSOPHY_OF_PSYCHIATRY,
+        (
+            "philosophy",
+            "philosophical",
+            "epistemolog",
+            "natural kind",
+            "ontology",
+            "ontological",
+            "conceptual validity",
+            "looping effect",
+            "harmful dysfunction",
+            "stanford encyclopedia",
+            "philos psychiatr psychol",
+            "conceptual analysis",
+            "philosophy of mind",
+            "philosophy of science",
+            "diagnostic realism",
+            "values-based",
+            "normativism",
+            "naturalism",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.CRITICAL_PSYCHIATRY,
+        (
+            "critical psychiatry",
+            "anti-psychiatry",
+            "antipsychiatry",
+            "power threat meaning",
+            "diagnostic inflation",
+            "diagnostic creep",
+            "overdiagnosis",
+            "overmedicaliz",
+            "over-medicaliz",
+            "pharmaceuticaliz",
+            "pharmaceutical industry",
+            "disease mongering",
+            "chemical imbalance",
+            "biomedical model",
+            "pathologiz",
+            "pathologis",
+            "psychiatrization",
+            "psychiatrisation",
+            "critical psychology",
+            "foucault",
+            "szasz",
+            "moncrieff",
+            "allen frances",
+        ),
+        weight=4,
+    )
+    bump(
+        Discipline.LIVED_EXPERIENCE,
+        (
+            "neurodiversity",
+            "neurodivergent",
+            "mad studies",
+            "lived experience",
+            "service user",
+            "survivor research",
+            "epistemic injustice",
+            "patient perspective",
+            "first-person account",
+            "expert by experience",
+            "experiential knowledge",
+            "mental health peer support",
+            "peer support worker",
+            "recovery movement",
+            "user-led",
+            "patient voice",
+            "autism in adulthood",
+        ),
+        weight=4,
     )
 
     # Track hint gentle tiebreaker (disabled for symmetric citation matrix classification)
     track_map = {
         "mainstream_clinical": Discipline.PSYCHIATRY.value,
-        "neurobiology_genetics": Discipline.NEUROSCIENCE_GENETICS.value,
+        "neurobiology_genetics": Discipline.NEUROSCIENCE.value,
+        "neuroscience": Discipline.NEUROSCIENCE.value,
+        "genetics": Discipline.GENETICS.value,
+        "psychopharmacology": Discipline.PSYCHOPHARMACOLOGY.value,
         "psychology_therapy": Discipline.CLINICAL_PSYCHOLOGY.value,
-        "social_cultural_historical": Discipline.SOCIOLOGY_ANTHROPOLOGY.value,
+        "cognitive_developmental": Discipline.COGNITIVE_PSYCHOLOGY.value,
+        "epidemiology_public_health": Discipline.EPIDEMIOLOGY.value,
+        "social_cultural_historical": Discipline.SOCIOLOGY.value,
+        "history_of_psychiatry": Discipline.HISTORY_OF_PSYCHIATRY.value,
         "philosophy_epistemology": Discipline.PHILOSOPHY_OF_PSYCHIATRY.value,
-        "critical_lived_heterodox": Discipline.LIVED_EXPERIENCE_CRITICAL.value,
+        "phenomenology_bioethics": Discipline.PHENOMENOLOGY.value,
+        "critical_lived_heterodox": Discipline.CRITICAL_PSYCHIATRY.value,
     }
     if use_track_hint and retrieval_track in track_map:
         scores[track_map[retrieval_track]] += 1
@@ -226,6 +645,65 @@ def classify_openalex_discipline(
         primary = Discipline.PSYCHIATRY.value
     secondary = [d for d, s in ranked[1:3] if s >= 2]
     return primary, secondary
+
+
+def reclassify_paper_record(
+    paper: Any,
+    *,
+    include_abstract: bool = True,
+    allow_unclassified: bool = False,
+    use_track_hint: bool = False,
+) -> tuple[str, list[str]]:
+    """Classify a `PaperRecord` using the canonical 17-discipline taxonomy.
+
+    - Set `include_abstract=False, allow_unclassified=True, use_track_hint=False` for
+      strictly symmetric citation-matrix classification (title + venue only, matching cited refs).
+    - Set `include_abstract=True, allow_unclassified=False` for catalog/bibliography tagging.
+    """
+    from backend.models import LEGACY_DISCIPLINE_MAP
+
+    syn: dict[str, Any] = {
+        "title": getattr(paper, "title", "") or "",
+        "primary_topic": {"display_name": getattr(paper, "study_type_hint", "") if include_abstract else ""},
+        "topics": [],
+        "primary_location": {"source": {"display_name": getattr(paper, "venue", "") or ""}},
+    }
+    if include_abstract:
+        syn["abstract_snippet"] = (getattr(paper, "abstract", "") or "")[:650]
+
+    # When not allowing unclassified, try keyword-only first (no track bias!), then fall back cleanly
+    disc, sec = classify_openalex_discipline(
+        syn,
+        retrieval_track=getattr(paper, "retrieval_track", "") or "",
+        allow_unclassified=True,
+        use_track_hint=use_track_hint,
+    )
+    if disc != "unclassified" or allow_unclassified:
+        return disc, sec
+
+    # Deterministic fallback when zero keywords matched in title+venue+abstract:
+    # never perpetuate stale niche labels (e.g. phenomenology/history/critical) without keyword evidence.
+    url = (getattr(paper, "url", "") or "").lower()
+    if "plato.stanford.edu" in url:
+        prev = getattr(paper, "primary_discipline", "") or ""
+        if prev == Discipline.BIOETHICS_LAW.value:
+            return Discipline.BIOETHICS_LAW.value, sec
+        return Discipline.PHILOSOPHY_OF_PSYCHIATRY.value, sec
+
+    safe_track_fallback = {
+        "mainstream_clinical": Discipline.PSYCHIATRY.value,
+        "neurobiology_genetics": Discipline.NEUROSCIENCE.value,
+        "neuroscience": Discipline.NEUROSCIENCE.value,
+        "genetics": Discipline.GENETICS.value,
+        "psychopharmacology": Discipline.PSYCHOPHARMACOLOGY.value,
+        "psychology_therapy": Discipline.CLINICAL_PSYCHOLOGY.value,
+        "cognitive_developmental": Discipline.COGNITIVE_PSYCHOLOGY.value,
+        "epidemiology_public_health": Discipline.EPIDEMIOLOGY.value,
+    }
+    track = getattr(paper, "retrieval_track", "") or ""
+    if track in safe_track_fallback:
+        return safe_track_fallback[track], sec
+    return Discipline.PSYCHIATRY.value, sec
 
 
 def extract_author_countries(work: dict[str, Any]) -> list[str]:

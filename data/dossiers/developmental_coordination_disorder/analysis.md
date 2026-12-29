@@ -5,11 +5,12 @@ name: "Developmental Coordination Disorder"
 run_id: "survey_developmenta"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 84.5
-research_depth_score: 74.1
+cross_discipline_index: 67.8
+approach_cohesion_index: 49.6
+research_depth_score: 71.4
 research_depth_tier: "Substantial"
 weird_pct: 89.7
-generated_from_sha256: "fb199e116fc0f649261cc3071b4bdf0bf0f2d3608774708029dcbb36038eec04"
+generated_from_sha256: "b997b9901e63474a14f4ee8800df207dc513d6dd316678fb06f227a1e9141a00"
 computed_at: "2026-12-29T14:22:06.812582+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:22:06.812582+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.1 / 100 (Substantial) |
+| Research Depth Score | 71.4 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 84.5 / 100 (839 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.8 / 100 (121 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

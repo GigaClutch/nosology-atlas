@@ -5,11 +5,12 @@ name: "Illness Anxiety Disorder"
 run_id: "survey_illness_anxi"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 83.4
-research_depth_score: 73.1
+cross_discipline_index: 65.1
+approach_cohesion_index: 53.6
+research_depth_score: 70.4
 research_depth_tier: "Substantial"
 weird_pct: 94.4
-generated_from_sha256: "ad2751fb52db14763809d9d592da5e6299dd89eac2525e01dc2a13a18a9d274a"
+generated_from_sha256: "7f243d9575d96d2a1817ae44844d8ca9d197316f512dacd83f5eaf2ad4802a88"
 computed_at: "2026-12-29T14:31:43.818964+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:31:43.818964+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (9.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 73.1 / 100 (Substantial) |
+| Research Depth Score | 70.4 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 83.4 / 100 (1116 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 65.1 / 100 (252 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.4% WEIRD / 5.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

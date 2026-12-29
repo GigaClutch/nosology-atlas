@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { ArrowRight, BookOpen, Compass, Eye, GitFork, ListOrdered, Search, Sparkles } from 'lucide-react';
 import { fetchShortestPath, isStaticMode } from '../api';
 import { GraphCanvas } from '../components/GraphCanvas';
@@ -31,16 +31,16 @@ export function AtlasView({
   onOpenDossier,
   onRequestResearch,
 }: AtlasViewProps) {
-  const [surface, setSurfaceState] = useState<AtlasSurface>(initialSurface);
-
-  useEffect(() => {
-    setSurfaceState(initialSurface);
-  }, [initialSurface]);
+  const [localSurface, setLocalSurface] = useState<AtlasSurface>(initialSurface);
+  const surface: AtlasSurface = onSurfaceChange ? initialSurface : localSurface;
 
   const setSurface = useCallback(
     (next: AtlasSurface) => {
-      setSurfaceState(next);
-      onSurfaceChange?.(next);
+      if (onSurfaceChange) {
+        onSurfaceChange(next);
+      } else {
+        setLocalSurface(next);
+      }
     },
     [onSurfaceChange]
   );

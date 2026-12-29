@@ -29,21 +29,45 @@ from backend.models import (
 
 
 def _coerce_discipline(raw: Any) -> str:
+    from backend.models import LEGACY_DISCIPLINE_MAP
+
     val = re.sub(r"[\s\-/]+", "_", str(raw or "").strip().lower())
     valid = {d.value for d in Discipline}
     if val in valid:
         return val
-    if any(k in val for k in ("neuro", "genet", "genom", "biolog", "mol", "pharm", "brain", "imagin")):
-        return Discipline.NEUROSCIENCE_GENETICS.value
-    if any(k in val for k in ("phil", "epistem", "ethic", "phenom", "ontolog")):
+    if val in LEGACY_DISCIPLINE_MAP:
+        return LEGACY_DISCIPLINE_MAP[val]
+    if any(k in val for k in ("genet", "genom", "gwas", "heritab", "twin", "epigenet")):
+        return Discipline.GENETICS.value
+    if any(k in val for k in ("pharm", "antidepress", "antipsychot", "medicat", "drug")):
+        return Discipline.PSYCHOPHARMACOLOGY.value
+    if any(k in val for k in ("neuro", "brain", "imagin", "fmri", "eeg", "biolog", "mol")):
+        return Discipline.NEUROSCIENCE.value
+    if any(k in val for k in ("phenom", "existential", "lifeworld", "ipseity")):
+        return Discipline.PHENOMENOLOGY.value
+    if any(k in val for k in ("bioethic", "ethic", "forensic", "law", "legal", "coercion")):
+        return Discipline.BIOETHICS_LAW.value
+    if any(k in val for k in ("phil", "epistem", "ontolog", "natural_kind")):
         return Discipline.PHILOSOPHY_OF_PSYCHIATRY.value
-    if any(k in val for k in ("socio", "anthro", "cultur", "histor", "social")):
-        return Discipline.SOCIOLOGY_ANTHROPOLOGY.value
-    if any(k in val for k in ("lived", "critical", "neurodiv", "mad", "survivor", "patient", "service_user")):
-        return Discipline.LIVED_EXPERIENCE_CRITICAL.value
-    if any(k in val for k in ("epidem", "public_health", "population", "health_policy", "global")):
-        return Discipline.EPIDEMIOLOGY_PUBLIC_HEALTH.value
-    if any(k in val for k in ("psycholog", "therap", "cognit", "behav", "psychomet", "develop")):
+    if any(k in val for k in ("critical_psych", "anti_psych", "antipsych", "power_threat", "overdiagnos")):
+        return Discipline.CRITICAL_PSYCHIATRY.value
+    if any(k in val for k in ("lived", "neurodiv", "mad", "survivor", "patient", "service_user")):
+        return Discipline.LIVED_EXPERIENCE.value
+    if any(k in val for k in ("histor", "archival", "genealog")):
+        return Discipline.HISTORY_OF_PSYCHIATRY.value
+    if any(k in val for k in ("anthro", "ethnogr", "cross_cultur", "transcultur", "cultur")):
+        return Discipline.ANTHROPOLOGY.value
+    if any(k in val for k in ("socio", "medicaliz", "stigma", "social")):
+        return Discipline.SOCIOLOGY.value
+    if any(k in val for k in ("public_health", "health_policy", "health_service", "global_mental", "policy")):
+        return Discipline.PUBLIC_HEALTH.value
+    if any(k in val for k in ("epidem", "prevalen", "cohort", "population", "burden")):
+        return Discipline.EPIDEMIOLOGY.value
+    if any(k in val for k in ("develop", "child", "adolesc", "lifespan", "attach")):
+        return Discipline.DEVELOPMENTAL_PSYCHOLOGY.value
+    if any(k in val for k in ("cognit", "experiment", "memory", "executive", "neuropsych")):
+        return Discipline.COGNITIVE_PSYCHOLOGY.value
+    if any(k in val for k in ("psycholog", "therap", "cbt", "behav", "psychomet", "psychodynam")):
         return Discipline.CLINICAL_PSYCHOLOGY.value
     return Discipline.PSYCHIATRY.value
 
@@ -252,7 +276,11 @@ Analyze a single scholarly paper about a psychiatric diagnosis or mental health 
 Strict Epistemic Rules:
 1. Only extract findings ACTUALLY present in the provided paper text/abstract. Never extrapolate from outside knowledge.
 2. `bps_bio`, `bps_psycho`, `bps_social` must reflect how much THIS paper emphasizes biological/genetic/neural vs. psychological/cognitive/developmental vs. social/cultural/structural explanations, summing to 1.0.
-3. `primary_discipline` and `secondary_disciplines` MUST use exact enum strings: psychiatry, clinical_psychology, neuroscience_genetics, sociology_anthropology, philosophy_of_psychiatry, epidemiology_public_health, lived_experience_critical.
+3. `primary_discipline` and `secondary_disciplines` MUST use exact enum strings from the 17 granular disciplines:
+   - Biological: psychiatry, neuroscience, genetics, psychopharmacology
+   - Psychological: clinical_psychology, cognitive_psychology, developmental_psychology
+   - Social: epidemiology, public_health, sociology, anthropology, history_of_psychiatry
+   - Philosophical & Critical: philosophy_of_psychiatry, phenomenology, bioethics_law, critical_psychiatry, lived_experience
 4. `validity_stance` MUST be one of: supportive, mixed_critical, skeptical, not_addressed.
 5. `epistemic_tier` MUST be one of: mainstream_consensus, active_debate, heterodox_minority, fringe_or_discredited, historical.
 6. `verbatim_excerpts`: return 1-2 short EXACT verbatim substrings copied character-for-character from the provided text (30–240 chars each) with `{quote, context}`. Never paraphrase a quote."""

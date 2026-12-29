@@ -113,8 +113,22 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    loadData();
-  }, [loadData]);
+    let active = true;
+    Promise.all([fetchAtlas(), fetchHealth()])
+      .then(([atlasData, healthData]) => {
+        if (!active) return;
+        setAtlas(atlasData);
+        setHealth(healthData);
+        setLoadError('');
+      })
+      .catch((err) => {
+        if (!active) return;
+        setLoadError(err instanceof Error ? err.message : 'Unable to connect to Nosology Atlas backend.');
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     const onHash = () => {

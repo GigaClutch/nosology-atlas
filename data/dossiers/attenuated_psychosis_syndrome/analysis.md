@@ -5,11 +5,12 @@ name: "Attenuated Psychosis Syndrome"
 run_id: "wave0_attenuated_p"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 64.9
-research_depth_score: 53.0
+cross_discipline_index: 60.8
+approach_cohesion_index: 42.0
+research_depth_score: 52.1
 research_depth_tier: "Moderate"
 weird_pct: 97.5
-generated_from_sha256: "54c3a88a014756266efd169342c806e3737d3b0316706e933657f6b015bf9a43"
+generated_from_sha256: "b53629730d8dd745272f2cad61e58a60deffc3fff4f1d49ddb0a594d8b1272bc"
 computed_at: "2026-12-29T08:53:34.733264+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:53:34.733264+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 53.0 / 100 (Moderate) |
+| Research Depth Score | 52.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 64.9 / 100 (410 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 60.8 / 100 (474 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 42.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 97.5% WEIRD / 2.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

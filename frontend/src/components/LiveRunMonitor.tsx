@@ -38,7 +38,9 @@ export function LiveRunMonitor({ run, onFinished, onDismiss }: LiveRunMonitorPro
 
   // Keep onFinished in a ref so parent re-renders NEVER reconnect SSE EventSource
   const onFinishedRef = useRef(onFinished);
-  onFinishedRef.current = onFinished;
+  useEffect(() => {
+    onFinishedRef.current = onFinished;
+  }, [onFinished]);
 
   useEffect(() => {
     const unsub = subscribeRunStream(run.run_id, (ev) => {

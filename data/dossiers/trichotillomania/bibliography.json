@@ -25,6 +25,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -92,6 +93,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -123,12 +125,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212053/",
       "is_open_access": true,
       "citation_count": 88,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -185,10 +188,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2222549/",
       "is_open_access": true,
       "citation_count": 259,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "philosophy_of_psychiatry",
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -256,10 +263,12 @@
       "citation_count": 2028,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "developmental_psychology",
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -326,6 +335,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "CH"
@@ -357,10 +367,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252512/",
       "is_open_access": true,
       "citation_count": 96,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -394,14 +405,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2856853/",
       "is_open_access": true,
       "citation_count": 171,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:10406272",
+        "PMID:6497439",
+        "PMID:1245981",
+        "PMID:9559720",
+        "PMID:7615485",
+        "PMID:18032760",
+        "PMID:10328129",
+        "PMID:5638179",
+        "PMID:2565222",
+        "PMID:9789632",
+        "PMID:15555984",
+        "PMID:10773935",
+        "PMID:18998288",
+        "PMID:2776708",
+        "PMID:17304375",
+        "PMID:12960933",
+        "PMID:17476105",
+        "PMID:1432539",
+        "PMID:16538914",
+        "PMID:9689511",
+        "PMID:9773774",
+        "PMID:17450096",
+        "PMID:16922936",
+        "PMID:4752037",
+        "PMID:9663194",
+        "PMID:2361763",
+        "PMID:17192451",
+        "PMID:15046290",
+        "PMID:10779896",
+        "PMID:9684687"
+      ],
       "abstract": "Trichobezoars (hair ball) are usually located in the stomach, but may extend through the pylorus into the duodenum and small bowel (Rapunzel syndrome). They are almost always associated with trichotillomania and trichophagia or other psychiatric disorders. In the literature several treatment options are proposed, including removal by conventional laparotomy, laparoscopy and endoscopy. We present our experience with four patients and provide a review of the recent literature. According to our experience and in line with the published results, conventional laparotomy is still the treatment of choice. In addition, psychiatric consultation is necessary to prevent relapses.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -436,6 +481,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "ZA",
@@ -472,12 +518,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10885776/",
       "is_open_access": true,
       "citation_count": 156,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "psychopharmacology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -540,9 +588,12 @@
       "is_open_access": true,
       "citation_count": 30,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -573,10 +624,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9180086/",
       "is_open_access": true,
       "citation_count": 26,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -615,6 +669,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -646,10 +701,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8480446/",
       "is_open_access": true,
       "citation_count": 25,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -684,14 +740,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4305881/",
       "is_open_access": true,
       "citation_count": 133,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:687078",
+        "PMID:4728933",
+        "PMID:8626897",
+        "PMID:7613900",
+        "PMID:5020540",
+        "PMID:9233879",
+        "PMID:10777200",
+        "PMID:1903684",
+        "PMID:3218281",
+        "PMID:3803851",
+        "PMID:13729500",
+        "PMID:7794603",
+        "PMID:4043697",
+        "PMID:9107659",
+        "PMID:10968861",
+        "PMID:3777332",
+        "PMID:12169994",
+        "PMID:1098508",
+        "PMID:8508090",
+        "PMID:1778143",
+        "PMID:1546591",
+        "PMID:11474411",
+        "PMID:9689511",
+        "PMID:12598994",
+        "PMID:7498697",
+        "PMID:8224699",
+        "PMID:8273686",
+        "PMID:3532177",
+        "PMID:3687231",
+        "PMID:11115920"
+      ],
       "abstract": "Aim Bezoars (BZ) are the most common foreign bodies of gastrointestinal tract. Clinical manifestations vary depending on the location of BZ from no symptoms to acute abdominal syndrome. When located in small bowel, they frequently cause small bowel obstruction (SBO). We aimed to present our experience by reviewing literature. Methods Thirty-four patients with gastrointestinal BZ were presented. The data were collected from hospital records and analyzed retrospectively. Morbidity and mortality rates were statistically analyzed between the subgroups according to SBO and endoscopic or surgical treatment modalities. Results The 34 patients had phytobezoars (PBZ). Two patients with mental retardation and trichotillomania had trichobezoars (TBZ). More than half of them (55.88%) had previous gastric surgery. Also most of them had small bowel bezoars resulting in obstruction. Surgical and endoscopic morbidity rates were 32.14% and 14.28% respectively. The total morbidity rate of this study was 29.41%. Four patients in surgically treated group died. There was no death in endoscopically treated group. The total and surgical mortality rates were 11.76% and 14.28% respectively. The…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -720,14 +808,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4052433/",
       "is_open_access": true,
       "citation_count": 125,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "NL"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:12057828",
+        "PMID:19619566",
+        "PMID:21694623",
+        "PMID:18706700",
+        "PMID:18248965",
+        "PMID:7625469",
+        "PMID:20060129",
+        "PMID:22986077",
+        "PMID:22514296",
+        "PMID:17598730",
+        "PMID:20881948",
+        "PMID:20410712",
+        "PMID:19755575",
+        "PMID:22475505",
+        "PMID:22660917",
+        "PMID:23696790",
+        "PMID:16213689",
+        "PMID:17679637",
+        "PMID:15933483",
+        "PMID:18174505",
+        "PMID:24365484",
+        "PMID:11442441",
+        "PMID:10376114",
+        "PMID:17159458",
+        "PMID:9554428",
+        "PMID:16135618",
+        "PMID:17987065",
+        "PMID:19105218",
+        "PMID:21029471",
+        "PMID:18835296"
+      ],
       "abstract": "Over the past 20 years, motor response inhibition and interference control have received considerable scientific effort and attention, due to their important role in behavior and the development of neuropsychiatric disorders. Results of neuroimaging studies indicate that motor response inhibition and interference control are dependent on cortical-striatal-thalamic-cortical (CSTC) circuits. Structural and functional abnormalities within the CSTC circuits have been reported for many neuropsychiatric disorders, including obsessive-compulsive disorder (OCD) and related disorders, such as attention-deficit hyperactivity disorder, Tourette's syndrome, and trichotillomania. These disorders also share impairments in motor response inhibition and interference control, which may underlie some of their behavioral and cognitive symptoms. Results of task-related neuroimaging studies on inhibitory functions in these disorders show that impaired task performance is related to altered recruitment of the CSTC circuits. Previous research has shown that inhibitory performance is dependent upon dopamine, noradrenaline, and serotonin signaling, neurotransmitters that have been implicated in the…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -758,6 +880,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -790,10 +913,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11131363/",
       "is_open_access": true,
       "citation_count": 18,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -828,14 +952,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10885736/",
       "is_open_access": true,
       "citation_count": 115,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:9672050",
+        "PMID:8328568",
+        "PMID:18412058",
+        "PMID:7873954",
+        "PMID:8187479",
+        "PMID:12923710",
+        "PMID:16753222",
+        "PMID:16511842",
+        "PMID:16212834",
+        "PMID:10960159",
+        "PMID:15635694",
+        "PMID:1985456",
+        "PMID:9204677",
+        "PMID:7881494",
+        "PMID:18412060",
+        "PMID:16219119",
+        "PMID:3605423",
+        "PMID:11305856",
+        "PMID:11277358",
+        "PMID:14625876",
+        "PMID:20533366",
+        "PMID:1586271",
+        "PMID:3806426",
+        "PMID:1634595",
+        "PMID:19446706",
+        "PMID:17074951",
+        "PMID:10768697",
+        "PMID:9114807",
+        "PMID:15892140",
+        "PMID:1550462"
+      ],
       "abstract": "Background Experts have proposed removing obsessive-compulsive disorder (OCD) from the anxiety disorders section and grouping it with putatively related conditions in DSM-5. The current study uses co-morbidity and familiality data to inform these issues. Method Case family data from the OCD Collaborative Genetics Study (382 OCD-affected probands and 974 of their first-degree relatives) were compared with control family data from the Johns Hopkins OCD Family Study (73 non-OCD-affected probands and 233 of their first-degree relatives). Results Anxiety disorders (especially agoraphobia and generalized anxiety disorder), cluster C personality disorders (especially obsessive-compulsive and avoidant), tic disorders, somatoform disorders (hypochondriasis and body dysmorphic disorder), grooming disorders (especially trichotillomania and pathological skin picking) and mood disorders (especially unipolar depressive disorders) were more common in case than control probands; however, the prevalences of eating disorders (anorexia and bulimia nervosa), other impulse-control disorders (pathological gambling, pyromania, kleptomania) and substance dependence (alcohol or drug) did not differ…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -866,12 +1024,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 336,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US",
         "AU"
@@ -936,13 +1095,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1705499/",
       "is_open_access": true,
       "citation_count": 106,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "psychiatry"
+        "psychiatry",
+        "neuroscience"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -977,10 +1137,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6347462/",
       "is_open_access": true,
       "citation_count": 44,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -1014,14 +1177,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3745012/",
       "is_open_access": true,
       "citation_count": 95,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:16449100",
+        "PMID:19581567",
+        "PMID:23452681",
+        "PMID:1938977",
+        "PMID:17932243",
+        "PMID:20441724",
+        "PMID:16000629",
+        "PMID:8657844",
+        "PMID:22342106",
+        "PMID:11247093",
+        "PMID:19136971",
+        "PMID:11029607",
+        "PMID:22549117",
+        "PMID:22137594",
+        "PMID:12751781",
+        "PMID:8895810",
+        "PMID:18955898",
+        "PMID:2761586",
+        "PMID:18534556",
+        "PMID:7559316",
+        "PMID:17517809",
+        "PMID:17194265",
+        "PMID:22437627",
+        "PMID:18183484",
+        "PMID:19320979",
+        "PMID:17606664",
+        "PMID:17852170",
+        "PMID:4089116",
+        "PMID:9100431",
+        "PMID:18436195"
+      ],
       "abstract": "Objective To examine the efficacy of N-acetylcysteine (NAC) for the treatment of pediatric trichotillomania (TTM) in a double-blind, placebo-controlled, add-on study. Method A total of 39 children and adolescents aged 8 to 17 years with pediatric trichotillomania were randomly assigned to receive NAC or matching placebo for 12 weeks. Our primary outcome was change in severity of hairpulling as measured by the Massachusetts General Hospital-Hairpulling Scale (MGH-HPS). Secondary measures assessed hairpulling severity, automatic versus focused pulling, clinician-rated improvement, and comorbid anxiety and depression. Outcomes were examined using linear mixed models to test the treatment×time interaction in an intention-to-treat population. Results No significant difference between N-acetylcysteine and placebo was found on any of the primary or secondary outcome measures. On several measures of hairpulling, subjects significantly improved with time regardless of treatment assignment. In the NAC group, 25% of subjects were judged as treatment responders, compared to 21% in the placebo group. Conclusions We observed no benefit of NAC for the treatment of children with trichotillomania.…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1053,6 +1250,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -1087,10 +1285,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7059154/",
       "is_open_access": true,
       "citation_count": 33,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IT",
         "US"
@@ -1127,9 +1328,12 @@
       "is_open_access": true,
       "citation_count": 79,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -1164,10 +1368,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6908854/",
       "is_open_access": true,
       "citation_count": 25,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "ZA",
         "US"
@@ -1206,6 +1413,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -1247,10 +1455,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7059153/",
       "is_open_access": true,
       "citation_count": 22,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -1282,10 +1491,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491945/",
       "is_open_access": true,
       "citation_count": 21,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -1322,6 +1532,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "IT"
       ],
@@ -1356,12 +1567,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 295,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "psychiatry",
+        "neuroscience"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1417,9 +1630,12 @@
       "is_open_access": false,
       "citation_count": 244,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:5430307",
@@ -1461,10 +1677,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 69,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -1499,10 +1716,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 61,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "BR",
         "US"
@@ -1538,10 +1758,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 114,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "ZA",
         "CA",
@@ -1550,7 +1773,34 @@
         "AU",
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:22257360",
+        "PMID:11823273",
+        "PMID:1550462",
+        "PMID:20529415",
+        "PMID:17953505",
+        "PMID:21733222",
+        "PMID:18757980",
+        "PMID:3741311",
+        "PMID:23206664",
+        "PMID:17382961",
+        "PMID:23244611",
+        "PMID:8262879",
+        "PMID:30487833",
+        "PMID:22361443",
+        "PMID:17545957",
+        "PMID:24512640",
+        "PMID:25655162",
+        "PMID:7802127",
+        "PMID:25388610",
+        "PMID:10972415",
+        "PMID:20187883",
+        "PMID:8871366",
+        "PMID:23482436",
+        "PMID:25388613",
+        "PMID:23128921",
+        "PMID:17202549"
+      ],
       "abstract": "Background To present the rationale for the new Obsessive-Compulsive and Related Disorders (OCRD) grouping in the Mental and Behavioural Disorders chapter of the Eleventh Revision of the World Health Organization's International Classification of Diseases and Related Health Problems (ICD-11), including the conceptualization and essential features of disorders in this grouping. Methods Review of the recommendations of the ICD-11 Working Group on the Classification for OCRD. These sought to maximize clinical utility, global applicability, and scientific validity. Results The rationale for the grouping is based on common clinical features of included disorders including repetitive unwanted thoughts and associated behaviours, and is supported by emerging evidence from imaging, neurochemical, and genetic studies. The proposed grouping includes obsessive-compulsive disorder, body dysmorphic disorder, hypochondriasis, olfactory reference disorder, and hoarding disorder. Body-focused repetitive behaviour disorders, including trichotillomania and excoriation disorder are also included. Tourette disorder, a neurological disorder in ICD-11, and personality disorder with anankastic features…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1580,11 +1830,10 @@
       "is_open_access": false,
       "citation_count": 192,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective The authors' goal was to examine the prevalence of impulse control disorders in psychiatric inpatients. Method They used the Minnesota Impulsive Disorders Interview, a semistructured clinical interview assessing pathological gambling, trichotillomania, kleptomania, pyromania, intermittent explosive disorder, compulsive buying, and compulsive sexual behavior, to screen 204 consecutively admitted psychiatric inpatients. One hundred twelve of the inpatients were women (54.9%), and the mean age of the 204 inpatients was 40.5 years (SD=13.2, range=18-83). Patients whose screen was positive for an impulse control disorder were evaluated with structured clinical interviews. Results Sixty-three patients (30.9%) were diagnosed with at least one current impulse control disorder. The most common impulse control disorders were compulsive buying (N=19 [9.3%]), kleptomania (N=16 [7.8%]), and pathological gambling (N=14 [6.9%]). Patients with and without co-occurring impulse control disorders did not differ significantly from each other on demographic measures or number or type of psychiatric diagnoses other than impulse control disorders. Conclusions Impulse control disorders appear…",
@@ -1617,12 +1866,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 186,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "phenomenology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1657,12 +1907,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3055606/",
       "is_open_access": true,
       "citation_count": 457,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -1728,10 +1977,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894573/",
       "is_open_access": true,
       "citation_count": 335,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1797,10 +2047,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6053660/",
       "is_open_access": true,
       "citation_count": 109,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1831,12 +2082,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11371632/",
       "is_open_access": true,
       "citation_count": 42,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1870,12 +2120,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5970001/",
       "is_open_access": true,
       "citation_count": 72,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1909,10 +2160,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 557,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -1977,12 +2232,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10191892/",
       "is_open_access": true,
       "citation_count": 21,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Grooming dysfunction is a hallmark of the obsessive-compulsive spectrum disorder trichotillomania. Numerous preclinical studies have utilized SAPAP3-deficient mice for understanding the neurobiology of repetitive grooming, suggesting that excessive grooming is caused by increased metabotropic glutamate receptor 5 (mGluR5) activity in striatal direct- and indirect-pathway medium spiny neurons (MSNs). However, the MSN subtype-specific signaling mechanisms that mediate mGluR5-dependent adaptations underlying excessive grooming are not fully understood. Here, we investigated the MSN subtype-specific roles of the striatal signaling hub protein spinophilin in mediating repetitive motor dysfunction associated with mGluR5 function. Methods Quantitative proteomics and immunoblotting were utilized to identify how spinophilin impacts mGluR5 phosphorylation and protein interaction changes. Plasticity and repetitive motor dysfunction associated with mGluR5 action were measured using our novel conditional spinophilin mouse model in which spinophilin was knocked out from striatal direct-pathway MSNs and/or indirect-pathway MSNs. Results Loss of spinophilin only in indirect-pathway…",
@@ -2012,9 +2268,12 @@
       "is_open_access": true,
       "citation_count": 17,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -2049,10 +2308,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8478440/",
       "is_open_access": true,
       "citation_count": 17,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "ZA",
         "CA",
@@ -2087,10 +2347,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6986481/",
       "is_open_access": true,
       "citation_count": 17,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR",
         "CH"
@@ -2125,12 +2386,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932237/",
       "is_open_access": true,
       "citation_count": 16,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "genetics"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "IL",
         "AU"
@@ -2166,10 +2429,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614803/",
       "is_open_access": true,
       "citation_count": 16,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -2205,10 +2469,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9124572/",
       "is_open_access": true,
       "citation_count": 13,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2243,12 +2508,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770943/",
       "is_open_access": true,
       "citation_count": 13,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA"
       ],
@@ -2279,10 +2545,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186756/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2316,12 +2583,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7609214/",
       "is_open_access": true,
       "citation_count": 8,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
+        "neuroscience",
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -2353,10 +2622,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3190970/",
       "is_open_access": true,
       "citation_count": 65,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2391,10 +2661,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2806575/",
       "is_open_access": true,
       "citation_count": 65,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB"
       ],
@@ -2426,10 +2699,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2853748/",
       "is_open_access": true,
       "citation_count": 64,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2463,10 +2737,12 @@
       "citation_count": 59,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "psychopharmacology",
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The atypical antipsychotics have advanced the treatment of schizophrenia and have proved to be effective agents in treating other disorders with or without psychotic features. We review the literature concerning an increasingly reported and interesting adverse effect, atypical antipsychotic-induced obsessive-compulsive symptoms (OCS). The first known report of quetiapine exacerbating OCS in a 43-year-old man with obsessive-compulsive disorder (OCD), trichotillomania, delusional disorder and bipolar II disorder is presented. Mechanisms, including 5-HT2A and 5-HT2C antagonism, serotonergic regulation of dopamine systems and putative dopaminergic subtypes of OCS and OCD, are discussed. Given the paradoxical efficacy of the atypical antipsychotics in pure OCD, the neurobiology and comorbidity of OCD and schizophrenia, as well as the increasing use of atypical antipsychotics, a cautious and rational pharmacotherapeutic treatment approach is recommended.",
@@ -2500,9 +2776,12 @@
       "is_open_access": true,
       "citation_count": 17,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2536,6 +2815,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2570,16 +2850,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3066268/",
       "is_open_access": true,
       "citation_count": 55,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "psychopharmacology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:16818866",
+        "PMID:3465280",
+        "PMID:19051237",
+        "PMID:11252776",
+        "PMID:1634595",
+        "PMID:12842226",
+        "PMID:15083261",
+        "PMID:16244653",
+        "PMID:17701901",
+        "PMID:7802125",
+        "PMID:15094479",
+        "PMID:15322418",
+        "PMID:12490454",
+        "PMID:17713528",
+        "PMID:15024750",
+        "PMID:16536354",
+        "PMID:11144344",
+        "PMID:12029063",
+        "PMID:19199280",
+        "PMID:8543512",
+        "PMID:19349310",
+        "PMID:19152386",
+        "PMID:15297300",
+        "PMID:17894418",
+        "PMID:1985456",
+        "PMID:19096451",
+        "PMID:17943122",
+        "PMID:16490414",
+        "PMID:16818867"
+      ],
       "abstract": "Tourette syndrome (TS) is a childhood-onset neuropsychiatric disorder that is familial and highly heritable. Although genetic influences are thought to play a significant role in the development of TS, no definite TS susceptibility genes have been identified to date. TS is believed to be genetically related to both obsessive-compulsive disorder (OCD) and grooming disorders (GD) such as trichotillomania (TTM). SAP90/PSD95-associated protein 3 (SAPAP3/DLGAP3) is a post-synaptic scaffolding protein that is highly expressed in glutamatergic synapses in the striatum and has recently been investigated as a candidate gene in both OCD and GD studies. Given the shared familial relationship between TS, OCD and TTM, DLGAP3 was evaluated as a candidate TS susceptibility gene. In a family-based sample of 289 TS trios, 22 common single nucleotide polymorphisms (SNPs) in the DLGAP3 region were analyzed. Nominally significant associations were identified between TS and rs11264126 and two haplotypes containing rs11264126 and rs12141243. Secondary analyses demonstrated that these results cannot be explained by the presence of comorbid OCD or TTM in the sample. Although none of these results…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -2608,12 +2920,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4143777/",
       "is_open_access": true,
       "citation_count": 54,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -2647,10 +2960,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671993/",
       "is_open_access": true,
       "citation_count": 51,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2685,6 +3001,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -2716,9 +3033,12 @@
       "is_open_access": true,
       "citation_count": 49,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2753,10 +3073,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7015260/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2791,10 +3112,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3749144/",
       "is_open_access": true,
       "citation_count": 34,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2829,10 +3151,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062660/",
       "is_open_access": true,
       "citation_count": 34,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2867,9 +3192,12 @@
       "is_open_access": true,
       "citation_count": 33,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -2900,10 +3228,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 254,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2963,14 +3292,45 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 148,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:21527287",
+        "PMID:21126735",
+        "PMID:26106146",
+        "PMID:25249953",
+        "PMID:22336565",
+        "PMID:23462319",
+        "PMID:25481621",
+        "PMID:25567428",
+        "PMID:10731224",
+        "PMID:18255035",
+        "PMID:17072591",
+        "PMID:19339053",
+        "PMID:24322203",
+        "PMID:25165438",
+        "PMID:18754005",
+        "PMID:9359974",
+        "PMID:20732630",
+        "PMID:18563061",
+        "PMID:20044075",
+        "PMID:23744950",
+        "PMID:24135697",
+        "PMID:16816237",
+        "PMID:18635808",
+        "PMID:23552889",
+        "PMID:23029329",
+        "PMID:15131308",
+        "PMID:15647499",
+        "PMID:16481566",
+        "PMID:18945905"
+      ],
       "abstract": "Compulsive behaviors are driven by repetitive urges and typically involve the experience of limited voluntary control over these urges, a diminished ability to delay or inhibit these behaviors, and a tendency to perform repetitive acts in a habitual or stereotyped manner. Compulsivity is not only a central characteristic of obsessive-compulsive disorder (OCD) but is also crucial to addiction. Based on this analogy, OCD has been proposed to be part of the concept of behavioral addiction along with other non-drug-related disorders that share compulsivity, such as pathological gambling, skin-picking, trichotillomania and compulsive eating. In this review, we investigate the neurobiological overlap between compulsivity in substance-use disorders, OCD and behavioral addictions as a validation for the construct of compulsivity that could be adopted in the Research Domain Criteria (RDoC). The reviewed data suggest that compulsivity in OCD and addictions is related to impaired reward and punishment processing with attenuated dopamine release in the ventral striatum, negative reinforcement in limbic systems, cognitive and behavioral inflexibility with diminished serotonergic prefrontal…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -3001,10 +3361,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 64,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "ZA",
@@ -3037,10 +3400,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -3075,10 +3441,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 11,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -3108,10 +3475,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 9,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CH"
       ],
@@ -3143,9 +3513,12 @@
       "is_open_access": false,
       "citation_count": 88,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3178,9 +3551,12 @@
       "is_open_access": true,
       "citation_count": 73,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "history_of_psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "ZA"
       ],
@@ -3217,6 +3593,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BR",
         "IT",
@@ -3257,6 +3634,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Introduction Trichobezoar is a rare disorder that almost exclusively affects young females. Up to 90% between 13 and 20 years of age. The current study aims to report and discuss a rare case of Misdiagnosis of Trichobezoar. Case presentation A 18-year-old girl student patient admitted to the Baxshin hospital, with a large trichobezoar filling the entire stomach with a long tail of hair extending within the pylorus into the proximal jejunum at a length of 70 cm; associated with abdominal pain, constipation, and vomiting. Laboratory data showed mild iron deficiency anemia, with a normal liver, and renal function test, patients' electrolytes showed a normal profile. Confirmation of the presence of the mass was done through abdominal Computed Tomography (CT) with contrast. The physician initially diagnosed as alopecia and suspected the abdominal pain was related to the postprandial emesis because the patient didn't provide a history of trichotillomania and used treatment for alopecia for a long time. Discussion The presence of a mass in the abdomen of a child is considered one of the most severe findings. Physical examination of the patient plus a full history taken, and the age of…",
@@ -3293,6 +3671,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3327,12 +3706,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC546013/",
       "is_open_access": true,
       "citation_count": 68,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ZA"
       ],
@@ -3371,6 +3751,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3401,12 +3782,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 299,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -3440,6 +3822,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3494,9 +3877,12 @@
       "is_open_access": false,
       "citation_count": 171,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3527,10 +3913,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 37,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "neuroscience"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "BR"
       ],
@@ -3564,12 +3954,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 36,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US",
         "BR"
@@ -3602,10 +3993,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 142,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3671,10 +4065,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 141,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "phenomenology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -3734,6 +4132,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3785,6 +4184,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -3819,6 +4219,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -3855,6 +4256,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3888,10 +4290,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 116,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3926,12 +4329,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 97,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -3965,13 +4367,34 @@
       "is_open_access": false,
       "citation_count": 95,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:16224024",
+        "PMID:11691706",
+        "PMID:4777653",
+        "PMID:15157815",
+        "PMID:1748781",
+        "PMID:19692854",
+        "PMID:17727824",
+        "PMID:9773774",
+        "PMID:8748437",
+        "PMID:17415079",
+        "PMID:17403968",
+        "PMID:1992841",
+        "PMID:8171173",
+        "PMID:1928474",
+        "PMID:8476406",
+        "PMID:7675997",
+        "PMID:2440514"
+      ],
       "abstract": "This review provides a broad and thorough synthesis of the Trichotillomania (TTM) literature as a resource for health professionals seeking the most current and complete information available. For the treatment provider, up to date information can help inform assessment, treatment, or referral decisions. For the student, this review provides a general overview and broad background information necessary to better understand hair-pulling and associated problems. For the researcher, information can help inform study planning. Prevalence, gender distributions, comorbidities, subtypes, and phenomenological characteristics are presented. Etiological theories are reviewed, and assessment and treatment options are offered. The validity of current DSM requirements is discussed and psychological and psychiatric treatment options are presented and evaluated for their strength of recommendation. Challenges to research and treatment are presented and directions for future research are suggested.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -3998,10 +4421,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 92,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "phenomenology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -4035,12 +4462,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 88,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4098,12 +4526,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 81,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4134,10 +4561,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 79,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4168,12 +4596,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 76,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In spite of intriguing new information about trichotillomania, the most basic information about its prevalence, natural history, and treatment is lacking. While there is evidence that trichotillomania is more common than expected, epidemiological data are needed to establish the true frequency and pattern of associated disorders, and cross-cultural work would also be of great interest. The natural history of the disorder remains uncertain, although there are apparently both chronic and remitting forms, which may differ in age of onset and sex distribution. Finally (as with obsessive compulsive disorder), the relative effectiveness, and long-term benefits, of behavioral and drug treatments are not established. Child psychologists, psychiatrists and pediatricians need to be more aware of this disorder, as the misery from trichotillomania has been greatly under-recognized, and continued research could extend our understanding of developmental psychopathology.",
@@ -4203,12 +4633,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 74,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "phenomenology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "A wide range of psychiatric and medical disorders have been hypothesized to be related to obsessive compulsive disorder (OCD) and thus, together, to form a family of disorders known as obsessive compulsive (or OCD) spectrum disorder. The grouping of these conditions is based on their phenomenological similarities with OCD (i.e., obsessive thinking and/or compulsive behaviors), as well as their having courses of illness, comorbidity and family history patterns, biological abnormalities, and treatment responses similar to OCD. Proposed OCD spectrum disorders have included body dysmorphic disorder, hypochondriasis, anorexia nervosa, trichotillomania, and some forms of delusional disorder, among others. However, conditions with impulsive features have also been hypothesized to belong to this family, including impulse control disorders in general, paraphilias and nonparaphilic sexual addictions, bulimia nervosa and binge eating disorder, and Tourette's disorder. We review the evidence supporting the grouping of these conditions into an OCD spectrum disorder family. We conclude that these disorders are different in some ways from OCD, but that they also have many similarities with OCD…",
@@ -4237,10 +4668,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 74,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Trichotillomania is a disorder characterized by hair-pulling and resulting hair loss. Hair is usually pulled from the scalp, eyelashes, eyebrows, beard, and pubic area. Sufferers often resort to wearing wigs or elaborate hair styles and make-up to camouflage bald patches. It occurs more frequently in women and is associated with considerable distress. The two treatments of choice currently are pharmacotherapy and cognitive-behavioral therapy. The choice of assessment procedures includes self-monitoring, saving hairs, interview, observational rating, digital photograph and computer scoring, significant others' report, and standardized measures. Goals of assessment in trichotillomania and advantages and disadvantages of assessment procedures are discussed. The Trichotillomania Diagnostic Interview is presented as a standardized diagnostic interview.",
@@ -4269,10 +4701,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 74,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -4306,10 +4739,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 72,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB"
       ],
@@ -4345,9 +4779,12 @@
       "is_open_access": false,
       "citation_count": 69,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ZA"
       ],
@@ -4380,10 +4817,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 65,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
@@ -4414,10 +4854,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 65,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -4449,10 +4892,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 64,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "ZA"
       ],
@@ -4484,10 +4928,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 21,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4525,6 +4972,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4555,12 +5003,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5328413/",
       "is_open_access": true,
       "citation_count": 129,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -4626,6 +5073,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "",
@@ -4657,10 +5105,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334903/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA"
       ],
@@ -4695,6 +5144,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -4729,10 +5179,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844164/",
       "is_open_access": true,
       "citation_count": 11,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -4762,10 +5213,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/",
       "is_open_access": true,
       "citation_count": 11,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4802,6 +5254,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -4835,10 +5288,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3143367/",
       "is_open_access": true,
       "citation_count": 50,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -4870,12 +5327,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1664624/",
       "is_open_access": true,
       "citation_count": 49,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4907,10 +5363,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3745006/",
       "is_open_access": true,
       "citation_count": 47,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -4942,10 +5401,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420084/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "GB"
       ],
@@ -4976,10 +5436,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4154151/",
       "is_open_access": true,
       "citation_count": 36,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "IN"
       ],
@@ -5014,10 +5475,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4037675/",
       "is_open_access": true,
       "citation_count": 36,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Various kinds of alopecia can show small round or oval hairless patch. Dermoscopy could be a simple, useful tool for making a correct diagnosis. Objective The aim of this study is to investigate clinical usefulness of dermoscopy for diseases with small round or oval hairless patch on the scalp. Methods Dermoscopic examination was performed for 148 patients with small round or oval hairless patch using DermLite® II pro. The type and its patient number of alopecia investigated in the study were as below: alopecia areata (n=81), trichotillomania (n=24), tinea captis (n=13), traction alopecia (n=12), lichen planopilaris (n=8), discoid lupus erythematosus (n=7), congenital triangular alopecia (n=2) and pseudopelade of Brocq (n=1). The significance of dermoscopic findings for each disease were evaluated. Results Characteristic dermoscopic findings of alopecia areata were tapering hairs and yellow dots. Those of trichotillomania and traction alopecia were broken hairs. Dermoscopic findings of tinea capitis included bent hairs, perifollicular white macules and greasy scales. Discoid lupus erythematosus and lichen planopilaris were characterized by dermoscopic findings of lack…",
@@ -5047,10 +5509,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 106,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5080,12 +5543,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 26,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "anthropology",
       "secondary_disciplines": [
-        "sociology_anthropology"
+        "philosophy_of_psychiatry"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -5115,10 +5579,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 131,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB"
       ],
@@ -5180,10 +5645,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 36,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -5218,9 +5684,12 @@
       "is_open_access": false,
       "citation_count": 81,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective The authors reviewed available studies of DSM-III-R impulse control disorders not elsewhere classified in order to determine the relationship of these disorders to one another and to other psychiatric disorders. Method The review focused on the demographic and clinical characteristics, phenomenology, family history, biology, and response to treatment of individuals with intermittent explosive disorder, kleptomania, pathological gambling, pyromania, and trichotillomania. Analysis was restricted to reports which either indicated use of operational diagnostic criteria or provided descriptions of the impulsive behavior detailed enough that patients could be judged as probably meeting the DSM-III-R criteria. Results Although different impulse control disorders have different sex ratios, all have similar ages at onset and courses. Studies on phenomenology, family history, and response to treatment suggest that intermittent explosive disorder, kleptomania, pathological gambling, pyromania, and trichotillomania may be related to mood disorders, alcohol and psychoactive substance abuse, and anxiety disorders (especially obsessive-compulsive disorder). Biological studies indicate…",
@@ -5253,13 +5722,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 74,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry",
-        "neuroscience_genetics"
+        "genetics",
+        "phenomenology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5319,10 +5789,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 73,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5375,12 +5848,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 71,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5418,6 +5892,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Twenty-five adult subjects with severe morbid onychophagia (nail biting) and no history of obsessive-compulsive disorder were enrolled in a 10-week double-blind cross-over trial of clomipramine hydrochloride and desipramine hydrochloride. For the 14 subjects who completed the study, clomipramine hydrochloride (mean +/- SD dose, 120 +/- 48 mg/d) was superior to desipramine hydrochloride (mean +/- SD dose, 135 +/- 53 mg/d) in decreasing nail biting as measured by a repeated-measures analysis of variance on the Nail Biting Severity, Nailbiting Impairment, and Clinical Progress scales. The high dropout rate at every stage of the study was in sharp contrast to that seen with psychiatric populations. From a neuroethologic perspective, similar biologic systems are hypothesized to mediate a spectrum of grooming behaviors, including onychophagia, trichotillomania, and obsessive-compulsive disorder.",
@@ -5450,12 +5925,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 59,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -5489,10 +5963,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 54,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5543,9 +6020,12 @@
       "is_open_access": false,
       "citation_count": 50,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5581,9 +6061,12 @@
       "is_open_access": false,
       "citation_count": 14,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5615,10 +6098,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 49,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:1992841",
@@ -5655,10 +6139,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 48,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "DK"
       ],
@@ -5692,12 +6177,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 46,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "phenomenology",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5730,10 +6214,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 45,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -5784,12 +6269,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 37,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "FR"
       ],
@@ -5821,10 +6307,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 35,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -5860,6 +6347,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Introduction \n\nIn a very broad sense, agency is virtually everywhere. Whenever\nentities enter into causal relationships, they can be said to act on\neach other and interact with each other, bringing about changes in\neach other. In this very broad sense, it is possible to identify\nagents and agency, and patients and patiency, virtually \neverywhere. [ 1 ] \nUsually, though, the term ‘agency’ is used in a much narrower sense to denote the performance of intentional actions. This\nway of thinking about agency has a long history in philosophy and it\ncan be traced back to Hume and Aristotle, among other historical\nfigures. In contemporary analytic philosophy, it is most commonly\nassociated with the influential work of Anscombe (1957) and Davidson\n(1963). Anscombe’s and Davidson’s views differ\nsignificantly in many respects, but they share the central doctrine\nthat action is to be explained in terms of the intentionality of intentional action. In the debates that followed, the philosophy of\naction revolved largely around the notion of intentional action. For\nsome time, the term ‘agency’ was rarely used, and if it was, it was usually taken to refer to the exercise of the capacity to perfor",
@@ -5893,6 +6381,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Terminology\n\nThe language here is highly contentious. There are exceptions, but in\na long history mental disorders or illnesses have been characterized\nas “evil”, “sinful”, and “willful\nerror” or, at the very least, regarded as unwelcome\n misfortune. [ 1 ] \n With some regularity, conditions listed in the “ Diagnostic\nand Statistical Manual of Mental Disorders ” (DSM) of the\nAmerican Psychiatric Association (APA 2013) and the\n“ International Classification of Disease ” (ICD)\nof the World Health Organization (WHO 2020) have provided new\nclassificatory titles and terminology, such revisions often solely\naimed at reducing negative and stigmatizing associations. Authors\ncited in what follows use “mental disorder”,\n“psychiatric disability”, “psychiatric\ndisorder”, “mental illness”, “madness”,\n“psychopathology”, and “neuro-atypicality”.\nControversy attaches to these terms, as it does to particular\ndiagnostic labels (such as “schizophrenia”). Because some\nwould question whether these mental differences are forms of illness\nor disorder at all, the more neutral but rarely used, “mental\ndifference” perhaps better accommodates each side of this\ncontroversy, so the choice of “disorder” here ",
@@ -5929,6 +6418,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US",
         "NL"
@@ -5964,10 +6454,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068402/",
       "is_open_access": true,
       "citation_count": 11,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA"
       ],
@@ -6000,10 +6491,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9158250/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "DE",
         "CA"
@@ -6042,6 +6534,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES",
         "SE"
@@ -6077,10 +6570,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616490/",
       "is_open_access": true,
       "citation_count": 8,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU",
         "BR"
@@ -6116,10 +6610,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7614223/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -6153,10 +6648,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11677532/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6191,10 +6687,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11947438/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "BR",
         "SE",
@@ -6229,10 +6728,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11658322/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -6266,12 +6766,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869386/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "cognitive_psychology",
+        "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "TR"
       ],
@@ -6303,9 +6805,12 @@
       "is_open_access": false,
       "citation_count": 30,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -6341,10 +6846,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 109,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -6399,10 +6905,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 99,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6457,12 +6964,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 10,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE",
         "CA",
@@ -6500,6 +7008,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -6532,10 +7041,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 92,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6568,10 +7078,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -6603,12 +7116,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 89,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6643,12 +7157,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 78,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "BR"
       ],
@@ -6705,14 +7218,44 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 71,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "psychopharmacology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "BR"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:16224024",
+        "PMID:16463374",
+        "PMID:10581488",
+        "PMID:16963592",
+        "PMID:16818866",
+        "PMID:4777653",
+        "PMID:11309463",
+        "PMID:20327104",
+        "PMID:8757024",
+        "PMID:9513752",
+        "PMID:10960159",
+        "PMID:16247053",
+        "PMID:16389213",
+        "PMID:16585942",
+        "PMID:16520330",
+        "PMID:15896287",
+        "PMID:15962686",
+        "PMID:12450635",
+        "PMID:10494450",
+        "PMID:15453520",
+        "PMID:17572074",
+        "PMID:1992841",
+        "PMID:10459744",
+        "PMID:9569887",
+        "PMID:3479015"
+      ],
       "abstract": "The question of whether Tourette's syndrome (TS) and trichotillomania (TTM) are best conceptualized as obsessive-compulsive spectrum disorders was raised by family studies demonstrating a close relationship between TS and obsessive-compulsive disorder (OCD), and by psychopharmacological research indicating that both TTM and OCD respond more robustly to clomipramine than to desipramine. A range of studies have subsequently allowed comparison of the phenomenology, psychobiology, and management of TS and TTM, with that of OCD. Here we briefly review this literature. The data indicate that there is significant psychobiological overlap between TS and OCD, supporting the idea that TS can be conceptualized as an OCD spectrum disorder. TTM and OCD have only partial overlap in their phenomenology and psychobiology, but there are a number of reasons for why it may be useful to classify TTM and other habit disorders as part of the obsessive-compulsive spectrum of disorders.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -6741,12 +7284,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 70,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "phenomenology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -6781,10 +7325,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 25,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT",
         "US"
@@ -6818,10 +7363,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 69,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "PL"
       ],
@@ -6857,6 +7403,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -6891,13 +7438,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 59,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
-        "clinical_psychology",
         "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6929,9 +7476,12 @@
       "is_open_access": false,
       "citation_count": 57,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6970,6 +7520,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -7001,12 +7552,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 54,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience",
+        "phenomenology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -7039,10 +7592,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 51,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7077,10 +7631,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11676300/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:33616951",
@@ -7142,10 +7697,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10961269/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:37580623",
@@ -7197,9 +7753,12 @@
       "is_open_access": true,
       "citation_count": 5,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA"
       ],
@@ -7229,12 +7788,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11146365/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "lived_experience",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience",
+        "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB"
       ],
@@ -7287,16 +7848,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7729511/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [
         "clinical_psychology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:26941700",
+        "PMID:23452681",
+        "PMID:1938977",
+        "PMID:7943460",
+        "PMID:9256583",
+        "PMID:32797590",
+        "PMID:30640497",
+        "PMID:19840158",
+        "PMID:32214087",
+        "PMID:29488416",
+        "PMID:18473643",
+        "PMID:4880460",
+        "PMID:31806359",
+        "PMID:19218885",
+        "PMID:23675688",
+        "PMID:25972228",
+        "PMID:1985144",
+        "PMID:31380676",
+        "PMID:28279571",
+        "PMID:8935207",
+        "PMID:19498335",
+        "PMID:21842958",
+        "PMID:32334275",
+        "PMID:18489206",
+        "PMID:11888338",
+        "PMID:155684",
+        "PMID:16712686",
+        "PMID:15686284"
+      ],
       "abstract": "Gender differences have been documented in the prevalence of psychological symptoms. Tic disorders and autism spectrum disorder (ASD) are more common in male clinical samples, while selective mutism and trichotillomania are more common in female clinical samples. In a review of 84 published case studies of Japanese children, this study explored gender differences in the prevalence of four categories of symptoms and expressions made in therapy for tics, selective mutism, autism spectrum disorder (ASD), and trichotillomania. Case studies were evaluated using both qualitative coding and statistical analysis. The findings were mostly consistent with epidemiological surveys and empirical research on adults. The gender differences in symptom prevalence and their expression could be summarized as differences in more direct aggression for boys versus indirect aggression for girls. The objective and progress in the therapy were to control impulsive energy for boys and to express energy for girls.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -7325,10 +7916,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9527678/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "IT"
       ],
@@ -7374,16 +7966,49 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465618/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "lived_experience",
       "secondary_disciplines": [
-        "philosophy_of_psychiatry"
+        "phenomenology",
+        "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "IR"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:27581696",
+        "PMID:26941700",
+        "PMID:33882867",
+        "PMID:22551429",
+        "PMID:34785096",
+        "PMID:25368471",
+        "PMID:38757168",
+        "PMID:38101209",
+        "PMID:17872937",
+        "PMID:32051656",
+        "PMID:36842397",
+        "PMID:31371720",
+        "PMID:32334275",
+        "PMID:36856701",
+        "PMID:35512574",
+        "PMID:35802953",
+        "PMID:17194265",
+        "PMID:35405036",
+        "PMID:35118122",
+        "PMID:30152568",
+        "PMID:25281991",
+        "PMID:32067887",
+        "PMID:15649315",
+        "PMID:30099694",
+        "PMID:32264982",
+        "PMID:34869845",
+        "PMID:30953335",
+        "PMID:25405081",
+        "PMID:20413254",
+        "PMID:30901067"
+      ],
       "abstract": "Background Trichotillomania (TTM) is a common psychiatric disorder characterized by a recurrent, irresistible urge to pull out one's hair. This disorder has widespread adverse physical, psychological, social, and emotional effects on the lives of those affected, yet these experiences are under-documented. This study aimed to explore the lived experiences of individuals with TTM in Iran. Methods In this phenomenological study, 12 individuals with TTM (with a mean age of 26.1 ± 6.3 and consisting of seven women and five men) were selected using purposive sampling. Data were collected through in-depth semi-structured interviews and analyzed using Colaizzi's seven-step method. Lincoln and Guba's (2004) criteria were used to ensure trustworthiness, and data management was performed using MAXQDA 2020 software. Results The experiences of individuals with TTM were categorized into six main themes and 23 sub-themes. The main themes included The Compulsion Loop - Trapped in Repetitive Urges, Emotional Struggles, Identity and Socio-Cultural Pressures, The Body as Battlefield - Physical and Psychological Consequences, Journey Towards Recovery and Barriers to the path of recovery. Conclusion…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -7411,10 +8036,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11619955/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Introduction Dermoscopy is a noninvasive diagnostic tool that allows the recognition of morphologic structures not visible to the naked eye. Trichoscopy is useful for the diagnosis and follow-up of hair and scalp disorders. Objective The aim of the present study was to evaluate the causes of focal non-cicatricial alopecia in Egyptian children and to assess the importance of the trichoscope in the diagnosis of each disease. Methods This study was done with 200 Egyptian pediatric patients aged from 2 to 18 years who suffered from focal non-cicatricial alopecia. Clinical and dermoscopic evaluations were performed on all patients, and informed consent was obtained from their parents. Results The most prevalent diagnoses were alopecia areata (42%) and tinea capitis (40.5%), followed by trichotillomania (8%) and tractional alopecia (7%). Congenital triangular alopecia (1.5%) and patchy androgenetic alopecia (1%) were less common. Trichoscopy revealed distinct features in alopecia areata cases, such as short vellus hair, exclamation mark hair, black dots, broken hair, pigtail hair, and upright regrowing hair. The most common trichoscopic features of tinea capitis were comma hair…",
@@ -7445,10 +8071,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8683380/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7482,10 +8109,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8640286/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "lived_experience_critical",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "anthropology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -7524,6 +8154,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Trichotillomania (TTM) is a disorder within Obsessive-Compulsive and Related Disorders, involving repetitive hair-pulling leading to hair loss and functional impairment. It remains under-investigated in the Middle East. The Trichotillomania Dimensional Scale (TTM-D) has not been validated in Arabic-speaking populations. Methods Arabic-speaking participants from Saudi Arabia, Egypt, Lebanon, Palestine, and Jordan were recruited online via snowball sampling (December 2024 and January 2025). The TTM-D was translated using forward-backward translation and expert panel review. Results A total of 1494 participants from five Arab countries completed the survey. The structure of the TTM-D showed mixed model fit (CFI = 0.957, TLI = 0.914, RMSEA = 0.139, SRMR = 0.044), with excellent internal consistency ( α = 0.95, ω = 0.95) and satisfactory convergent validity (AVE = 0.55). Measurement invariance across gender (biological sex) was supported with no significant differences. Concurrent validity was demonstrated through significant correlations with depression-anxiety ( r = 0.29), shame ( r = 0.28-0.30), stress ( r = 0.13), and loneliness ( r = 0.27). Conclusion The Arabic TTM-D…",
@@ -7552,10 +8183,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819159/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -7592,6 +8224,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB"
       ],
@@ -7626,14 +8259,45 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4658278/",
       "is_open_access": true,
       "citation_count": 14,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:17017830",
+        "PMID:12111890",
+        "PMID:22070181",
+        "PMID:8085996",
+        "PMID:25108618",
+        "PMID:16123745",
+        "PMID:17102709",
+        "PMID:22488574",
+        "PMID:1296224",
+        "PMID:16401156",
+        "PMID:16199797",
+        "PMID:8442741",
+        "PMID:19581567",
+        "PMID:16368078",
+        "PMID:17727824",
+        "PMID:24001701",
+        "PMID:16039603",
+        "PMID:8171173",
+        "PMID:21456040",
+        "PMID:12785463",
+        "PMID:2002127",
+        "PMID:2761586",
+        "PMID:20610140",
+        "PMID:8657845",
+        "PMID:20846725",
+        "PMID:24708079",
+        "PMID:8227491",
+        "PMID:8657844",
+        "PMID:26165460"
+      ],
       "abstract": "The Massachusetts General Hospital Hairpulling Scale (MGH-HPS) and the NIMH Trichotillomania Severity Scale (NIMH-TSS) are two widely used measures of trichotillomania severity. Despite their popular use, currently no empirically-supported guidelines exist to determine the degrees of change on these scales that best indicate treatment response. Determination of such criteria could aid in clinical decision-making by defining clinically significant treatment response/recovery and producing accurate power analyses for use in clinical trials research. Adults with trichotillomania (N=69) participated in a randomized controlled trial of psychotherapy and were assessed before and after treatment. Response status was measured via the Clinical Global Impressions-Improvement Scale, and remission status was measured via the Clinical Global Impressions-Severity Scale. For treatment response, a 45% reduction or 7-point raw score change on the MGH-HPS was the best indicator of clinically significant treatment response, and on the NIMH-TSS, a 30-40% reduction or 6-point raw score difference was most effective cutoff. For disorder remission, a 55-60% reduction or 7-point raw score change on the…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -7664,10 +8328,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13872676/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "AU"
@@ -7698,10 +8363,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13538083/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Trichotillomania is predominantly managed via serotonergic pharmacotherapy and behavioral interventions. However, options become scarce when patients exhibit extreme intolerance to first-line agents. Bupropion, a norepinephrine-dopamine reuptake inhibitor (NDRI), has been reported in a limited number of cases as a potential treatment option for hair-pulling disorders but remains infrequently used in clinical practice. Case presentation A 25-year-old female medical student with a 13-year history of severe, stress-triggered Trichotillomania developed debilitating hypersomnia (16-18 hours of sleep/day) during separate trials of fluoxetine and escitalopram. This adverse effect, also historically reported by her mother, forced abrupt drug cessation and caused severe academic decline during medical school. Following intolerance to two selective serotonin reuptake inhibitors (SSRIs), the patient was treated with a combination of bupropion and therapist-guided mindfulness-based behavioral therapy. Over the subsequent two months, she experienced marked improvement in hair-pulling behaviors without recurrence of hypersomnia. Clinical improvement was sustained throughout a…",
@@ -7734,6 +8402,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ZA"
       ],
@@ -7767,10 +8436,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13208157/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT",
         "GB"
@@ -7802,10 +8472,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13132383/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7840,10 +8511,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5873594/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7905,10 +8577,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6423350/",
       "is_open_access": true,
       "citation_count": 3,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:10211659",
@@ -7950,10 +8623,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4759292/",
       "is_open_access": true,
       "citation_count": 2,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7985,12 +8659,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493907/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "clinical_psychology"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8029,6 +8702,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8067,6 +8741,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB",
         "AU"
@@ -8102,9 +8777,12 @@
       "is_open_access": false,
       "citation_count": 4,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "lived_experience"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -8137,10 +8815,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective: Trichotillomania (hairpulling disorder) is a body-focused repetitive behaviour characterised by the recurrent and compulsive pulling of one’s own hair, where both the act of pulling and the visible consequences of hair loss cause distress and impairment. Shame has been identified as central to adult hairpulling, increasing the urge to pull and reinforcing the cycle of behaviour. Yet little is known about how adolescents experience this emotion, despite adolescence being the typical point of onset of trichotillomania and a developmental period marked by heightened sensitivity to shame. Hence, the present study explored how adolescents with problematic hairpulling experience, navigate and make sense of shame. Design: A qualitative methodology was employed. Method: Twelve adolescents with problematic hair-pulling aged 16–19 participated in online semi-structured interviews. Data were analysed using reflexive thematic analysis. Results: : An overarching theme of “There’s something wrong with me” – The Stigmatised Self captured how experiences of pervasive stigma were internalised as shame, permeating participant’s inner lives and social worlds. Under this, five themes were…",
@@ -8171,12 +8850,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 15,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "FR"
       ],
@@ -8215,6 +8893,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Obsessive-compulsive and related disorders (OCRDs) are often underdiagnosed and undertreated despite their negative impact. They include obsessive-compulsive disorder (OCD), body dysmorphic disorder (BDD), hoarding disorder, trichotillomania and excoriation disorder. Aim This scoping review aims to map the current evidence on OCRDs in the MENA region and identify research patterns and gaps. Methods A scoping review was conducted according to JBI and PRISMA-ScR guidelines. PubMed, ProQuest, Embase, among other databases were searched from inception through June 2025, using OCRD and MENA-related terms. Eligible studies were those conducted in MENA countries and involved individuals with DSM-5-defined OCRDs and were published in Arabic or English. Results Of 6174 identified articles, 393 articles across 13 countries, published between 1991 and 2025, were included. Research was highly concentrated in Iran (n = 304). Most articles were cross-sectional, randomized controlled trials, or case-control studies. Sample sizes ranged from 6 to 29,858 participants (median ≈ 106.5, mean ≈ 407). OCD accounted for the majority of clinical samples, followed by BDD. Therapeutic studies (n…",
@@ -8247,10 +8926,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -8281,10 +8961,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ZA"
       ],
@@ -8315,10 +8996,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -8352,6 +9034,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Hair plays an important role in human life. Quantitative or qualitative changes of hair are therefore perceived unfavorably. The psychological consequences of hair loss are described in both androgenic alopecia and alopecia areata. Alopecia areata should be distinguished from other diagnostic units such as trichotillomania. The issue of hair disease requires a multidisciplinary collaboration, in which the dermatologist has a key role to play.",
@@ -8380,10 +9063,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13715404/",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -8414,12 +9098,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9846221/",
       "is_open_access": true,
       "citation_count": 18,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -8454,10 +9139,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561714/",
       "is_open_access": true,
       "citation_count": 20,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8492,10 +9178,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 175,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8552,12 +9239,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 158,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Trichotillomania, a disorder of hair pulling, has been considered a rare condition. Estimations of the prevalence of this disorder have been based largely on clinical experience, and there have been no estimates of its prevalence based on data collected from a large, nonclinical population. Method 2579 freshman college students at two state universities and one liberal arts college were asked to provide written responses to questions designed to practically apply DSM-III-R criteria for trichotillomania and estimate the prevalence of trichotillomania in this population. Results 2534 students (97.9% of the study population) responded. We found a 0.6% lifetime prevalence of DSM-III-R trichotillomania for both male and female respondents. Hair pulling resulting in visible hair loss, but failing to meet full DSM-III-R criteria, was identified in 1.5% of males and 3.4% of females. Conclusion Trichotillomania may not be as rare as previously suspected and may affect males as often as females.",
@@ -8594,6 +9282,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB",
         "IT"
@@ -8629,10 +9318,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 68,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU",
         "GB",
@@ -8672,6 +9362,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -8706,10 +9397,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 105,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8742,10 +9436,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 77,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "FR"
       ],
@@ -8777,10 +9472,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 72,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8816,9 +9512,12 @@
       "is_open_access": false,
       "citation_count": 66,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -8853,10 +9552,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 63,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -8888,12 +9588,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 57,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -8928,10 +9627,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9425589/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "PL"
       ],
@@ -8965,10 +9665,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8287019/",
       "is_open_access": true,
       "citation_count": 10,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -9003,6 +9704,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "TR"
       ],
@@ -9037,6 +9739,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -9072,6 +9775,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US",
         "GB"
@@ -9111,6 +9815,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Trichobezoars are usually formed due to ingestion of hair or hair-like fibres and present with a wide spectrum of clinical manifestations. We report a case of Rapunzel's syndrome associated with trichotillomania in a 16-year-old girl who presented to our Haematology unit with complaints of fatigue, abdominal distention, and early satiety. Initial evaluation demonstrated anaemia, thrombocytosis, and a left hypochondrial mass suggestive of splenomegaly. However, ultrasound of the abdomen showed no hepatosplenomegaly and blood investigations were not suggestive of haematological malignancy. Not long after, the patient presented to the emergency department with suspected acute abdomen. Computed tomography of the abdomen revealed intraluminal gastric and jejunal masses causing small bowel obstruction. Emergency laparotomy confirmed gastric and jejunal trichobezoars, and subsequent psychiatric evaluation confirmed trichotillomania. Clinicians should consider trichobezoar in the differential diagnosis of abdominal pain and a non-tender 'spleen-like' abdominal mass.",
@@ -9142,10 +9847,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7887492/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -9181,9 +9887,12 @@
       "is_open_access": false,
       "citation_count": 269,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:3301116",
@@ -9239,9 +9948,12 @@
       "is_open_access": false,
       "citation_count": 239,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -9276,6 +9988,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -9312,6 +10025,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -9349,6 +10063,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "AU",
         "BR"
@@ -9384,6 +10099,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -9421,6 +10137,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "PL"
       ],
@@ -9458,6 +10175,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective Trichotillomania and skin-picking disorder are underrecognized and often disabling conditions in which individuals repeatedly pull at their hair or pick at their skin, leading to noticeable hair loss or tissue damage. To date there is a severe paucity of evidence-based treatments for these conditions. In this study, the authors sought to determine whether memantine, a glutamate modulator, is more effective than placebo in reducing hair-pulling and skin-picking behavior. Methods One hundred adults with trichotillomania or skin-picking disorder (86 women; mean age, 31.4 years [SD=10.2]) were enrolled in a double-blind trial of memantine (dosing range, 10-20 mg/day) or placebo for 8 weeks. Participants were assessed with measures of pulling and picking severity. Outcomes were examined using a linear mixed-effects model. The prespecified primary outcome measure was treatment-related change on the NIMH Trichotillomania Symptom Severity Scale, modified to include skin picking. Results Compared with placebo, memantine treatment was associated with significant improvements in scores on the NIMH scale, Sheehan Disability Scale, and Clinical Global Impressions severity scale in…",
@@ -9490,10 +10208,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 133,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -9528,10 +10250,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 21,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry",
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH",
         "IT"
@@ -9567,14 +10293,48 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 123,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:17329475",
+        "PMID:11953750",
+        "PMID:11880651",
+        "PMID:8657845",
+        "PMID:3001571",
+        "PMID:1349424",
+        "PMID:11571359",
+        "PMID:1664937",
+        "PMID:17296556",
+        "PMID:1362807",
+        "PMID:15090933",
+        "PMID:15378511",
+        "PMID:10903959",
+        "PMID:12629173",
+        "PMID:17138558",
+        "PMID:16818866",
+        "PMID:11986998",
+        "PMID:17430148",
+        "PMID:1354343",
+        "PMID:15477583",
+        "PMID:10652539",
+        "PMID:16987170",
+        "PMID:11124987",
+        "PMID:17507170",
+        "PMID:12706957",
+        "PMID:9443458",
+        "PMID:15993857",
+        "PMID:1501783",
+        "PMID:9316836",
+        "PMID:2547165"
+      ],
       "abstract": "Recent advances implicate amino acid neurotransmission in the pathophysiology and treatment of mood and anxiety disorders. Riluzole, which is approved and marketed for the treatment of amyotrophic lateral sclerosis, is thought to be neuroprotective through its modulation of glutamatergic neurotransmission. Riluzole has multiple molecular actions in vitro; the two that have been documented to occur at physiologically realistic drug concentrations and are therefore most likely to be clinically relevant are inhibition of certain voltage-gated sodium channels, which can lead to reduced neurotransmitter release, and enhanced astrocytic uptake of extracellular glutamate.Although double-blind, placebo-controlled trials are lacking, several open-label trials have suggested that riluzole, either as monotherapy or as augmentation of standard therapy, reduces symptoms of obsessive-compulsive disorder, unipolar and bipolar depression, and generalized anxiety disorder. In studies of psychiatrically ill patients conducted to date, the drug has been quite well tolerated; common adverse effects include nausea and sedation. Elevation of liver function tests is common and necessitates periodic…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -9605,6 +10365,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "JP",
         "CA"
@@ -9640,14 +10401,31 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 121,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:3674223",
+        "PMID:1992841",
+        "PMID:7883729",
+        "PMID:11458303",
+        "PMID:11301919",
+        "PMID:8839296",
+        "PMID:9300515",
+        "PMID:11466169",
+        "PMID:11479390",
+        "PMID:9619154",
+        "PMID:11276413",
+        "PMID:10442227",
+        "PMID:10686264",
+        "PMID:8561213",
+        "PMID:1454959"
+      ],
       "abstract": "There is relatively little data on the link between childhood trauma and obsessive-compulsive/putative obsessive-compulsive spectrum disorders. The revised Childhood Trauma Questionnaire (CTQ), which assesses physical, emotional, and sexual abuse as well as physical and emotional neglect, was administered to female patients with obsessive-compulsive disorder (OCD; n = 74; age: 36.1 plus minus 16.3), TTM (n = 36; age: 31.8 plus minus 12.3), and a group of normal controls (n = 31; age: 21.5 plus minus 1.0). The findings showed a significantly greater severity of childhood trauma in general, and emotional neglect specifically, in the patient groups compared to the controls. Although various factors may play a role in the etiology of both OCD and trichotillomania (TTM), this study is consistent with some evidence from previous studies suggesting that childhood trauma may play a role in the development of these disorders.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -9679,6 +10457,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9713,6 +10492,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9747,10 +10527,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 15,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -9785,6 +10566,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -9820,6 +10602,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES"
       ],
@@ -9858,6 +10641,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -9896,6 +10680,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -9930,10 +10715,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT",
         "BR"
@@ -9969,6 +10755,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10007,6 +10794,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "BR"
       ],
@@ -10042,6 +10830,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10072,14 +10861,36 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 105,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "philosophy_of_psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:6205031",
+        "PMID:2009039",
+        "PMID:8254151",
+        "PMID:8540570",
+        "PMID:6177256",
+        "PMID:8503438",
+        "PMID:331876",
+        "PMID:3693334",
+        "PMID:7892775",
+        "PMID:9400343",
+        "PMID:8873217",
+        "PMID:8807661",
+        "PMID:2899326",
+        "PMID:7403351",
+        "PMID:9829021",
+        "PMID:1575267",
+        "PMID:8296905",
+        "PMID:9842795"
+      ],
       "abstract": "Disorders characterized by impulsivity include disorders of impulse control (intermittent explosive disorder, pyromania, kleptomania, pathological gambling and trichotillomania), paraphilias, sexual impulsions and sexual addictions and impulsive aggression personality disorders (borderline, antisocial, histrionic and narcissistic personality disorders). Impulsivity has a substantial impact on both individuals and society. Impulse control disorders may be conceptualized as a subset of the obsessive-compulsive spectrum. In this article, we examine the genetic and neurobiological aetiology of these disorders and possible treatment options. The link between serotonergic dysfunction and the pathophysiology of impulsivity is discussed, and studies that examine the efficacy of various selective serotonin reuptake inhibitors and other alternatives in the treatment of impulsive disorders such as pathological gambling, sexual addictions and borderline personality disorder are presented.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -10114,6 +10925,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "AU"
       ],
@@ -10148,10 +10960,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 12,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA"
       ],
@@ -10188,6 +11003,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AU"
       ],
@@ -10222,10 +11038,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 12,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -10260,12 +11077,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 11,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "clinical_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE",
         "CA"
@@ -10302,6 +11120,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -10335,10 +11154,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 11,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10375,6 +11195,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objective It has been proposed by some investigators that trichotillomania, a disorder of chronic hair pulling, is a variant of obsessive-compulsive disorder, and some studies have suggested that the antiobessional agents clomipramine and fluoxetine are useful in treating this disorder. The authors investigated the efficacy of fluoxetine in the treatment of trichotillomania. Method Twenty-one adult chronic hair pullers were recruited into an 18-week placebo-controlled, double-blind crossover study of fluoxetine, in doses up to 80 mg/day. The fluoxetine and placebo treatment phases consisted of 6-week trials of each agent separated by a 5-week washout period. Fifteen subjects (14 female and one male) completed the study; an additional female subject dropped out at 16 weeks after developing a drug reaction. Results No significant Drug by Period interactions were found in weekly subject ratings of hair pulling, weekly subject ratings of the urge to pull hair, weekly assessments of the number of hair-pulling episodes, or the estimated amount of hair pulled per week. Conclusions The short-term efficacy of fluoxetine in the treatment of trichotillomania was not demonstrated in this…",
@@ -10407,10 +11228,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 10,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "IR",
         "GB"
@@ -10443,10 +11265,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 10,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -10484,6 +11307,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "NL"
       ],
@@ -10515,10 +11339,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -10553,10 +11378,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10591,12 +11419,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 90,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "JP"
       ],
@@ -10633,6 +11460,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -10666,6 +11494,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -10698,10 +11527,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 77,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ZA"
       ],
@@ -10751,6 +11581,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10786,6 +11617,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The self-inflicted dermatoses, namely dermatitis artefacta, neurotic excoriations, and trichotillomania, have been reported to be associated with various degrees of psychopathology in the dermatologic literature, but have received surprisingly little emphasis in the psychiatric literature. This probably reflects, firstly the fact that most of these patients initially deny any psychologic problems and hence may not receive psychiatric interventions, and secondly a lack of adequate collaboration between the psychiatrist and dermatologist. These disorders may be associated with serious sequelae, such as suicide and repeated major surgical procedures. Their treatment is also primarily psychiatric. This article critically reviews the literature and comments upon the salient clinical features and treatments for these disorders, which are relevant for the psychiatrist doing consultation-liaison work. Knowledge of these disorders is important in the evaluation of any psychiatric patient, as these disorders are essentially a cutaneous sign of psychopathology.",
@@ -10817,6 +11649,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10851,6 +11684,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10882,14 +11716,46 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 72,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:12562741",
+        "PMID:18365796",
+        "PMID:22642526",
+        "PMID:19267659",
+        "PMID:18358579",
+        "PMID:15033496",
+        "PMID:21276211",
+        "PMID:20196109",
+        "PMID:15981140",
+        "PMID:16613424",
+        "PMID:12788246",
+        "PMID:12527538",
+        "PMID:20395399",
+        "PMID:15709820",
+        "PMID:20444442",
+        "PMID:7984164",
+        "PMID:20953828",
+        "PMID:15930077",
+        "PMID:17064424",
+        "PMID:20015584",
+        "PMID:18419235",
+        "PMID:32847200",
+        "PMID:21718967",
+        "PMID:20431467",
+        "PMID:20545497",
+        "PMID:12369475",
+        "PMID:17932243",
+        "PMID:11282700",
+        "PMID:16818865",
+        "PMID:18277222"
+      ],
       "abstract": "Dialectical behavior therapy (DBT) was originally developed for chronically suicidal adults with borderline personality disorder (BPD) and emotion dysregulation. Randomized controlled trials (RCTs) indicate DBT is associated with improvements in problem behaviors, including suicide ideation and behavior, non-suicidal self-injury (NSSI), attrition, and hospitalization. Positive outcomes with adults have prompted researchers to adapt DBT for adolescents. Given this interest in DBT for adolescents, it is important to review the theoretical rationale and the evidence base for this treatment and its adaptations. A solid theoretical foundation allows for adequate evaluation of content, structural, and developmental adaptations and provides a framework for understanding which symptoms or behaviors are expected to improve with treatment and why. We first summarize the adult DBT literature, including theory, treatment structure and content, and outcome research. Then, we review theoretical underpinnings, adaptations, and outcomes of DBT for adolescents. DBT has been adapted for adolescents with various psychiatric disorders (i.e., BPD, mood disorders, externalizing disorders, eating…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -10921,9 +11787,12 @@
       "is_open_access": false,
       "citation_count": 72,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Positron emission tomography and 18-F-fluorodeoxyglucose were used to study resting cerebral glucose metabolism in 10 adult women with trichotillomania and 20 age-matched female controls. As a group, the patients with trichotillomania showed significantly increased global (mean gray matter) and normalized right and left cerebellar and right superior parietal glucose metabolic rates. Contrary to expectation, this pattern differed from that seen in our previous investigation of obsessive-compulsive disorder. Clomipramine hydrochloride-induced improvement was negatively correlated with anterior cingulate and orbital frontal metabolism, of particular interest because similar results had been obtained for obsessive-compulsive disorder.",
@@ -10959,6 +11828,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "CA"
       ],
@@ -10991,10 +11861,12 @@
       "citation_count": 34,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience",
+        "phenomenology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "ZA"
       ],
@@ -11026,9 +11898,13 @@
       "is_open_access": false,
       "citation_count": 33,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "A case of a 17-year-old female with a diagnosis of Prader-Willi syndrome, including mild mental retardation, compulsive eating with gross obesity and trichotillomania with trichophagia, is presented. She has a long history of multiple cognitive, behavioral, and psychopharmacological treatments, including several inpatient hospitalizations that had produced only limited success. With the introduction of a fluoxetine trial, she demonstrated a marked improvement in weight control and a moderate improvement in hair pulling over a 6-month period of observation.",
@@ -11061,12 +11937,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803344/",
       "is_open_access": true,
       "citation_count": 142,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],

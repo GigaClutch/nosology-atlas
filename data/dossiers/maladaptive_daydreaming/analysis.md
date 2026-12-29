@@ -5,11 +5,12 @@ name: "Maladaptive Daydreaming"
 run_id: "wave0_maladaptive_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 68.5
-research_depth_score: 54.5
+cross_discipline_index: 75.3
+approach_cohesion_index: 58.8
+research_depth_score: 54.7
 research_depth_tier: "Moderate"
 weird_pct: 71.1
-generated_from_sha256: "4525b8637ef009e4523c25c467ba0fe1dd65b23e8c278b4c98c678934abd70ed"
+generated_from_sha256: "211c722174aea404bbd6447a4329f05f600487a2f0917aa32b0c7b17c3faf537"
 computed_at: "2026-12-29T08:51:58.003238+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:51:58.003238+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 54.5 / 100 (Moderate) |
+| Research Depth Score | 54.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 68.5 / 100 (508 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 75.3 / 100 (486 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 58.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 71.1% WEIRD / 28.9% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

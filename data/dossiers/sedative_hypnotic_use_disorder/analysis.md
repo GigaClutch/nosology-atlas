@@ -5,11 +5,12 @@ name: "Sedative, Hypnotic, or Anxiolytic Use Disorder"
 run_id: "wave0_sedative_hyp"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 61.0
-research_depth_score: 58.5
+cross_discipline_index: 55.9
+approach_cohesion_index: 23.9
+research_depth_score: 57.0
 research_depth_tier: "Moderate"
 weird_pct: 89.5
-generated_from_sha256: "be5e7dfa41b71254752ca84055bf0dd15870f5dd5f5fe4796e42aea11bb3c962"
+generated_from_sha256: "796029efa01c2dc2c392930d136816de92f9640fd594e2b8bd6eaf8d23d29447"
 computed_at: "2026-12-28T21:27:47.485303+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:27:47.485303+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 58.5 / 100 (Moderate) |
+| Research Depth Score | 57.0 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 61.0 / 100 (333 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 55.9 / 100 (581 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 23.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.5% WEIRD / 10.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

@@ -5,11 +5,12 @@ name: "Kleptomania"
 run_id: "wave0_kleptomania"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 64.5
-research_depth_score: 55.4
+cross_discipline_index: 56.1
+approach_cohesion_index: 37.9
+research_depth_score: 57.8
 research_depth_tier: "Moderate"
 weird_pct: 66.7
-generated_from_sha256: "762f74c21fc04ea3e7de3b5e44e83cd28f80d0ce20bd873ef43a7da8431612cf"
+generated_from_sha256: "6f396a288282296bf802b2afcf853590b69c8b9f0a234bd725fa035b77ba8a2c"
 computed_at: "2026-12-28T21:27:53.113844+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:27:53.113844+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 55.4 / 100 (Moderate) |
+| Research Depth Score | 57.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 64.5 / 100 (301 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 56.1 / 100 (572 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 37.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 66.7% WEIRD / 33.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

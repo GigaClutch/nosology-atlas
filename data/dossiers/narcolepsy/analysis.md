@@ -5,11 +5,12 @@ name: "Narcolepsy"
 run_id: "wave0_narcolepsy"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 51.8
-research_depth_score: 61.3
+cross_discipline_index: 61.5
+approach_cohesion_index: 46.2
+research_depth_score: 55.3
 research_depth_tier: "Moderate"
 weird_pct: 94.7
-generated_from_sha256: "6cf517e830ef3f126ded298240ece963284eb15368c171c703242c2ef33cb0bb"
+generated_from_sha256: "b97fdf78384676f3b174d59b616ea062d9085176256f2b4aab4bf5d4d2fdbfed"
 computed_at: "2026-12-29T08:50:51.637193+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:50:51.637193+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 61.3 / 100 (Moderate) |
+| Research Depth Score | 55.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 51.8 / 100 (411 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 61.5 / 100 (39 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 46.2 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.7% WEIRD / 5.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

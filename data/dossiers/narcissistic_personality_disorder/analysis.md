@@ -5,11 +5,12 @@ name: "Narcissistic Personality Disorder"
 run_id: "survey_narcissistic"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 83.6
-research_depth_score: 72.3
-research_depth_tier: "Substantial"
+cross_discipline_index: 51.1
+approach_cohesion_index: 38.1
+research_depth_score: 69.6
+research_depth_tier: "Moderate"
 weird_pct: 91.0
-generated_from_sha256: "70179e4050293eca1d5c5160350ec2ee15c865e47a2d970e67aece8fc4b87362"
+generated_from_sha256: "b7470030f7d9db5eb809f6787a685111dc19372c7e3592a45e58bc85d21fb0f6"
 computed_at: "2026-12-29T14:31:57.794019+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:31:57.794019+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (8.0%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 72.3 / 100 (Substantial) |
+| Research Depth Score | 69.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 83.6 / 100 (834 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.1 / 100 (139 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.0% WEIRD / 9.0% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

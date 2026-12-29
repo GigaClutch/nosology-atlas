@@ -87,12 +87,17 @@ def export_static_site(
     diagnoses = atlas_db.list_diagnoses()
     edges = atlas_db.list_edges()
 
+    from backend.models import APPROACH_DISCIPLINES, APPROACH_LABELS, DISCIPLINE_TO_APPROACH
+
     atlas_payload = {
         "diagnoses": [d.model_dump() for d in diagnoses],
         "edges": [e.model_dump() for e in edges],
         "meta": {
             "static_mode": True,
             "disciplines": DISCIPLINE_LABELS,
+            "approaches": APPROACH_LABELS,
+            "discipline_to_approach": DISCIPLINE_TO_APPROACH,
+            "approach_disciplines": APPROACH_DISCIPLINES,
             "report_modules": [{"id": mid, "title": title} for mid, title in REPORT_MODULES],
             "total_diagnoses": len(diagnoses),
             "total_edges": len(edges),

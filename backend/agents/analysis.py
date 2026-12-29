@@ -32,12 +32,17 @@ from backend.models import (
     DecadePoint,
     DiagnosisNode,
     Discipline,
+    EpistemicApproach,
     PaperExtraction,
     PaperRecord,
     RelationshipType,
     ResearchDepthBreakdown,
+    get_discipline_approach,
 )
-from backend.sources.openalex import OpenAlexClient, classify_openalex_discipline
+from backend.sources.openalex import (
+    OpenAlexClient,
+    reclassify_paper_record,
+)
 
 # Standard WEIRD ISO-2 country set (Henrich et al.: Western, Educated, Industrialized, Rich, Democratic)
 WEIRD_COUNTRIES: set[str] = {
@@ -72,6 +77,86 @@ REGION_BY_COUNTRY: dict[str, str] = {
 }
 
 
+def canonical_study_design(raw: str) -> str:
+    """Normalize heterogeneous study design strings into canonical evidence-pyramid buckets."""
+    s = (raw or "").strip().lower().replace("-", "_").replace(" ", "_")
+    if "meta_anal" in s or "umbrella" in s:
+        return "meta_analysis"
+    if "systematic" in s or "scoping" in s or "cochrane" in s:
+        return "systematic_review"
+    if "rct" in s or "random" in s or "clinical_trial" in s:
+        return "rct"
+    if "gwas" in s or "genet" in s or "genom" in s or "mendelian" in s or "twin" in s:
+        return "genetics_gwas"
+    if "neuroimag" in s or "mri" in s or "eeg" in s or "pet" in s or "neurobio" in s:
+        return "neuroimaging"
+    if "cohort" in s or "epidemiol" in s or "longitudinal" in s or "survey" in s or "cross_sectional" in s:
+        return "epidemiological_cohort"
+    if "qualitat" in s or "ethnograph" in s or "interview" in s or "phenomenolog" in s:
+        return "qualitative"
+    if "philosoph" in s or "concept" in s or "epistem" in s or "theoret" in s:
+        return "philosophical_conceptual"
+    if "histor" in s:
+        return "historical"
+    if "guideline" in s or "consensus" in s or "delphi" in s:
+        return "clinical_guideline"
+    return "review_or_commentary"
+
+
+def _build_citation_matrix(
+    order: list[str],
+    raw_mat: list[list[int]],
+    resolved_edges: int,
+    note: str,
+    *,
+    bridge_limit: int = 8,
+) -> CitationMatrixData:
+    """Normalize a raw square citation count matrix into row shares, self-citation rates, and bridges."""
+    n = len(order)
+    norm_mat: list[list[float]] = []
+    self_rates: dict[str, float] = {}
+    bridges: list[CitationBridge] = []
+    total_cross = 0
+    total_all = 0
+
+    for i, d_src in enumerate(order):
+        row_sum = sum(raw_mat[i])
+        if row_sum > 0:
+            row_norm = [round(v / row_sum, 3) for v in raw_mat[i]]
+            self_rates[d_src] = row_norm[i]
+            total_all += row_sum
+            total_cross += row_sum - raw_mat[i][i]
+            for j, d_tgt in enumerate(order):
+                if i != j and raw_mat[i][j] > 0:
+                    bridges.append(
+                        CitationBridge(
+                            source_discipline=d_src,
+                            target_discipline=d_tgt,
+                            citation_share=row_norm[j],
+                            count=raw_mat[i][j],
+                        )
+                    )
+        else:
+            row_norm = [0.0 for _ in range(n)]
+        norm_mat.append(row_norm)
+
+    cross_index = round((total_cross / total_all) * 100.0, 1) if total_all > 0 else 0.0
+    isolated = [d for d, rate in self_rates.items() if rate >= 0.72]
+    bridges.sort(key=lambda b: (-b.count, -b.citation_share))
+
+    return CitationMatrixData(
+        disciplines=order,
+        matrix=norm_mat,
+        raw_counts=raw_mat,
+        self_citation_rates=self_rates,
+        cross_discipline_index=cross_index,
+        isolated_disciplines=isolated,
+        strongest_bridges=bridges[:bridge_limit],
+        resolved_reference_edges=resolved_edges,
+        note=note,
+    )
+
+
 def compute_research_depth(
     *,
     papers_scanned: int,
@@ -90,8 +175,25 @@ def compute_research_depth(
     disc_values = [discipline_counts.get(d.value, 0) for d in Discipline]
     disciplines_covered = sum(1 for c in disc_values if c >= 1)
     disciplines_well_covered = sum(1 for c in disc_values if c >= 5)
-    disc_credit = sum(1.0 if c >= 5 else (0.45 if c >= 1 else 0.0) for c in disc_values)
-    disciplinary_breadth_pts = round(15.0 * (disc_credit / len(Discipline)), 1)
+
+    # 2-tier disciplinary breadth (/15):
+    # - 7.5 pts for coverage across the 4 Broad Epistemic Approaches (1.0 if >=5 works, 0.5 if 1-4)
+    # - 7.5 pts for granular subfield diversity across the 17 Disciplines (saturates at 10 full-credit fields)
+    approach_totals: dict[str, int] = {a.value: 0 for a in EpistemicApproach}
+    for d_key, cnt in discipline_counts.items():
+        if cnt > 0:
+            app = get_discipline_approach(d_key)
+            approach_totals[app] = approach_totals.get(app, 0) + cnt
+    approach_credit = sum(
+        1.0 if c >= 5 else (0.5 if c >= 1 else 0.0)
+        for c in approach_totals.values()
+    )
+    granular_credit = sum(1.0 if c >= 5 else (0.45 if c >= 1 else 0.0) for c in disc_values)
+    disciplinary_breadth_pts = round(
+        7.5 * (approach_credit / len(EpistemicApproach))
+        + 7.5 * min(1.0, granular_credit / 10.0),
+        1,
+    )
 
     citation_graph_pts = round(
         10.0 * min(1.0, math.log1p(max(0, resolved_reference_edges)) / math.log1p(1200)), 1
@@ -672,12 +774,27 @@ async def compute_bibliometric_analysis(
 
     paper_by_id = {p.id: p for p in papers}
     ext_by_id = {e.paper_id: e for e in extractions}
+
+    def _matrix_symmetric_discipline(paper: PaperRecord) -> str:
+        """Classify a catalog paper symmetrically without abstract or retrieval-track hints (Finding #5)."""
+        sym_disc, _ = reclassify_paper_record(
+            paper,
+            include_abstract=False,
+            allow_unclassified=True,
+            use_track_hint=False,
+        )
+        return sym_disc
+
+    # Seed internal paper lookup with the SAME symmetric classifier used for citing papers & external refs
     oa_to_disc: dict[str, str] = {}
+    sym_disc_by_pid: dict[str, str] = {}
     for p in papers:
+        sym_d = _matrix_symmetric_discipline(p)
+        sym_disc_by_pid[p.id] = sym_d
         if p.openalex_id:
-            oa_to_disc[p.openalex_id] = p.primary_discipline
+            oa_to_disc[p.openalex_id] = sym_d
         if p.pmid:
-            oa_to_disc[f"PMID:{p.pmid}"] = p.primary_discipline
+            oa_to_disc[f"PMID:{p.pmid}"] = sym_d
 
     # 1. Corpus summary stats
     years = [p.year for p in papers if p.year]
@@ -724,13 +841,17 @@ async def compute_bibliometric_analysis(
             )
     has_global_timeline = (len(global_by_dec) >= 3) or (len(publication_timeline) >= 4)
 
-    # 3. Discipline distribution
+    # 3. Granular Discipline (17) & Broad Epistemic Approach (4) distributions
     disc_order = [d.value for d in Discipline]
+    approach_order = [a.value for a in EpistemicApproach]
     discipline_counts = {d: 0 for d in disc_order}
+    approach_counts = {a: 0 for a in approach_order}
     for p in papers:
         discipline_counts[p.primary_discipline] = discipline_counts.get(p.primary_discipline, 0) + 1
+        app = get_discipline_approach(p.primary_discipline)
+        approach_counts[app] = approach_counts.get(app, 0) + 1
 
-    # 4. Empirical Cross-Discipline Citation Matrix (stratified round-robin reference resolution across all 7 disciplines!)
+    # 4. Empirical Cross-Discipline Citation Matrix (stratified round-robin across all 17 disciplines)
     oa_refs_by_disc: dict[str, list[str]] = defaultdict(list)
     pmid_refs_by_disc: dict[str, list[str]] = defaultdict(list)
     for p in papers:
@@ -767,7 +888,7 @@ async def compute_bibliometric_analysis(
             emit(
                 "analysis",
                 {
-                    "message": f"Resolving {len(oa_ref_ids)} OpenAlex cited references across all 7 disciplines..."
+                    "message": f"Resolving {len(oa_ref_ids)} OpenAlex cited references across all 17 disciplines..."
                 },
             )
         resolved = await openalex.resolve_work_disciplines(oa_ref_ids, max_ids=650)
@@ -802,24 +923,14 @@ async def compute_bibliometric_analysis(
     disc_idx = {d: i for i, d in enumerate(disc_order)}
     n_disc = len(disc_order)
     raw_mat = [[0 for _ in range(n_disc)] for _ in range(n_disc)]
+    app_idx = {a: i for i, a in enumerate(approach_order)}
+    n_app = len(approach_order)
+    app_raw_mat = [[0 for _ in range(n_app)] for _ in range(n_app)]
     resolved_edges = 0
     unclassified_edges = 0
 
-    def _matrix_citing_discipline(paper: PaperRecord) -> str:
-        """Classify a citing paper symmetrically without retrieval-track hints (Finding #5)."""
-        syn = {
-            "title": paper.title,
-            "primary_topic": {"display_name": ""},
-            "topics": [],
-            "primary_location": {"source": {"display_name": paper.venue or ""}},
-        }
-        sym_disc, _ = classify_openalex_discipline(
-            syn, allow_unclassified=True, use_track_hint=False
-        )
-        return sym_disc
-
     for p in papers:
-        src_disc = _matrix_citing_discipline(p)
+        src_disc = sym_disc_by_pid.get(p.id, "unclassified")
         src_i = disc_idx.get(src_disc)
         for ref_id in p.referenced_work_ids:
             if (p.openalex_id and ref_id == p.openalex_id) or (p.pmid and ref_id == f"PMID:{p.pmid}"):
@@ -831,13 +942,21 @@ async def compute_bibliometric_analysis(
                 unclassified_edges += 1
                 continue
             raw_mat[src_i][disc_idx[tgt_disc]] += 1
+            src_app = get_discipline_approach(src_disc)
+            tgt_app = get_discipline_approach(tgt_disc)
+            if src_app in app_idx and tgt_app in app_idx:
+                app_raw_mat[app_idx[src_app]][app_idx[tgt_app]] += 1
             resolved_edges += 1
 
     corpus_stats["unclassified_reference_edges"] = unclassified_edges
 
     # Fallback co-discipline proxy ONLY if zero reference links resolved
     matrix_note = (
-        "Empirical cross-discipline citation proportions computed symmetrically without search-track hints; "
+        "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; "
+        f"{unclassified_edges} unclassified reference edges excluded."
+    )
+    app_note = (
+        "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; "
         f"{unclassified_edges} unclassified reference edges excluded."
     )
     if resolved_edges == 0 and extractions:
@@ -845,65 +964,41 @@ async def compute_bibliometric_analysis(
             "Computed from paper primary-to-secondary disciplinary co-assignment "
             "(no OpenAlex reference links resolved in this run)."
         )
+        app_note = (
+            "4-approach co-assignment fallback (no OpenAlex/Europe PMC reference links resolved in this run)."
+        )
         for ext in extractions:
             src_i = disc_idx.get(ext.primary_discipline)
             if src_i is None:
                 continue
+            src_app = get_discipline_approach(ext.primary_discipline)
             raw_mat[src_i][src_i] += 1
+            if src_app in app_idx:
+                app_raw_mat[app_idx[src_app]][app_idx[src_app]] += 1
             for sec in ext.secondary_disciplines:
                 if sec in disc_idx:
                     raw_mat[src_i][disc_idx[sec]] += 1
+                    sec_app = get_discipline_approach(sec)
+                    if src_app in app_idx and sec_app in app_idx:
+                        app_raw_mat[app_idx[src_app]][app_idx[sec_app]] += 1
                     resolved_edges += 1
 
-    norm_mat: list[list[float]] = []
-    self_rates: dict[str, float] = {}
-    bridges: list[CitationBridge] = []
-    total_cross = 0
-    total_all = 0
-
-    for i, d_src in enumerate(disc_order):
-        row_sum = sum(raw_mat[i])
-        if row_sum > 0:
-            row_norm = [round(v / row_sum, 3) for v in raw_mat[i]]
-            self_rates[d_src] = row_norm[i]
-            total_all += row_sum
-            total_cross += row_sum - raw_mat[i][i]
-            for j, d_tgt in enumerate(disc_order):
-                if i != j and raw_mat[i][j] > 0:
-                    bridges.append(
-                        CitationBridge(
-                            source_discipline=d_src,
-                            target_discipline=d_tgt,
-                            citation_share=row_norm[j],
-                            count=raw_mat[i][j],
-                        )
-                    )
-        else:
-            row_norm = [0.0 for _ in range(n_disc)]
-        norm_mat.append(row_norm)
-
-    cross_index = round((total_cross / total_all) * 100.0, 1) if total_all > 0 else 0.0
-    isolated = [d for d, rate in self_rates.items() if rate >= 0.72]
-    bridges.sort(key=lambda b: (-b.count, -b.citation_share))
-
-    citation_matrix = CitationMatrixData(
-        disciplines=disc_order,
-        matrix=norm_mat,
-        raw_counts=raw_mat,
-        self_citation_rates=self_rates,
-        cross_discipline_index=cross_index,
-        isolated_disciplines=isolated,
-        strongest_bridges=bridges[:8],
-        resolved_reference_edges=resolved_edges,
-        note=matrix_note,
+    citation_matrix = _build_citation_matrix(
+        disc_order, raw_mat, resolved_edges, matrix_note, bridge_limit=8
     )
+    approach_matrix = _build_citation_matrix(
+        approach_order, app_raw_mat, resolved_edges, app_note, bridge_limit=8
+    )
+    cross_index = citation_matrix.cross_discipline_index
 
-    # 5. Biopsychosocial breakdown (overall, by discipline, by era) + BPS Framing Divergence
+    # 5. Biopsychosocial breakdown (overall, by granular discipline, by broad approach, by era) + BPS Framing Divergence
     bps_overall = _avg_bps(extractions)
     by_disc_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
+    by_app_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
     by_era_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
     for ext in extractions:
         by_disc_groups[ext.primary_discipline].append(ext)
+        by_app_groups[get_discipline_approach(ext.primary_discipline)].append(ext)
         p = paper_by_id.get(ext.paper_id)
         by_era_groups[_era_label(p.year if p else None)].append(ext)
 
@@ -912,6 +1007,14 @@ async def compute_bibliometric_analysis(
         avg_d = _avg_bps(items)
         if avg_d is not None:
             bps_by_discipline[d] = avg_d
+
+    bps_by_approach: dict[str, BPSBreakdown] = {}
+    for a in approach_order:
+        items = by_app_groups.get(a)
+        if items:
+            avg_a = _avg_bps(items)
+            if avg_a is not None:
+                bps_by_approach[a] = avg_a
 
     bps_by_era: dict[str, BPSBreakdown] = {}
     for era in ("Pre-2000", "2000–2014", "2015–Present"):
@@ -931,43 +1034,21 @@ async def compute_bibliometric_analysis(
         corpus_stats["bps_framing_divergence"] = 0.0
 
     # 6. Evidence pyramid (across ALL scanned papers using deep extraction design where available) & epistemic tiers
-    def _canonical_design(raw: str) -> str:
-        s = raw.strip().lower().replace("-", "_").replace(" ", "_")
-        if "meta_anal" in s or "umbrella" in s:
-            return "meta_analysis"
-        if "systematic" in s or "scoping" in s or "cochrane" in s:
-            return "systematic_review"
-        if "rct" in s or "random" in s or "clinical_trial" in s:
-            return "rct"
-        if "gwas" in s or "genet" in s or "genom" in s or "mendelian" in s or "twin" in s:
-            return "genetics_gwas"
-        if "neuroimag" in s or "mri" in s or "eeg" in s or "pet" in s or "neurobio" in s:
-            return "neuroimaging"
-        if "cohort" in s or "epidemiol" in s or "longitudinal" in s or "survey" in s or "cross_sectional" in s:
-            return "epidemiological_cohort"
-        if "qualitat" in s or "ethnograph" in s or "interview" in s or "phenomenolog" in s:
-            return "qualitative"
-        if "philosoph" in s or "concept" in s or "epistem" in s or "theoret" in s:
-            return "philosophical_conceptual"
-        if "histor" in s:
-            return "historical"
-        if "guideline" in s or "consensus" in s or "delphi" in s:
-            return "clinical_guideline"
-        return "review_or_commentary"
-
     pyramid_counter: Counter[str] = Counter()
     for p in papers:
         ext = ext_by_id.get(p.id)
         if ext is not None:
-            pyramid_counter[_canonical_design(ext.study_design)] += 1
+            design = canonical_study_design(ext.study_design)
         else:
-            pyramid_counter[_canonical_design(p.study_type_hint or "review_or_commentary")] += 1
+            design = canonical_study_design(p.study_type_hint or "review_or_commentary")
+        p.canonical_design = design
+        pyramid_counter[design] += 1
     evidence_pyramid = dict(pyramid_counter)
 
     if extractions:
         epistemic_distribution = dict(Counter(e.epistemic_tier.value for e in extractions))
         corpus_stats["extracted_evidence_pyramid"] = dict(
-            Counter(_canonical_design(e.study_design) for e in extractions)
+            Counter(canonical_study_design(e.study_design) for e in extractions)
         )
     else:
         epistemic_distribution = {}
@@ -1004,6 +1085,7 @@ async def compute_bibliometric_analysis(
             "analysis",
             {
                 "cross_discipline_index": cross_index,
+                "approach_cohesion_index": approach_matrix.cross_discipline_index,
                 "weird_pct": weird_analysis["weird_pct"],
                 "validity_index": validity_index,
                 "controversy_index": controversy_index,
@@ -1012,8 +1094,8 @@ async def compute_bibliometric_analysis(
                 "comorbidity_updates": len(comorbidity_updates),
                 "message": (
                     f"Bibliometric analysis complete: Research Depth {research_depth.score}/100 ({research_depth.tier}), "
-                    f"cohesion {cross_index}/100, WEIRD {weird_analysis['weird_pct']}%, "
-                    f"{len(comorbidity_updates)} verified comorbidity links."
+                    f"cohesion {cross_index}/100 (approach {approach_matrix.cross_discipline_index}/100), "
+                    f"WEIRD {weird_analysis['weird_pct']}%, {len(comorbidity_updates)} verified comorbidity links."
                 ),
             },
         )
@@ -1024,9 +1106,12 @@ async def compute_bibliometric_analysis(
         corpus_stats=corpus_stats,
         publication_timeline=publication_timeline,
         discipline_counts=discipline_counts,
+        approach_counts=approach_counts,
         citation_matrix=citation_matrix,
+        approach_matrix=approach_matrix,
         bps_overall=bps_overall,
         bps_by_discipline=bps_by_discipline,
+        bps_by_approach=bps_by_approach,
         bps_by_era=bps_by_era,
         evidence_pyramid=evidence_pyramid,
         weird_analysis=weird_analysis,

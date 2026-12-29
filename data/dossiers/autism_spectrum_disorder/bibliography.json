@@ -25,12 +25,11 @@
       "open_access_url": "https://www.nature.com/articles/s41586-020-2308-7.pdf",
       "is_open_access": true,
       "citation_count": 10583,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "FI",
@@ -140,12 +139,13 @@
       "open_access_url": "https://www.thelancet.com/article/S2215036621003953/pdf",
       "is_open_access": true,
       "citation_count": 8354,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [
         "W1488179480",
@@ -239,12 +239,11 @@
       "open_access_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2020.00014/pdf",
       "is_open_access": true,
       "citation_count": 6715,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "sociology_anthropology"
-      ],
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GR",
         "CH",
@@ -352,10 +351,11 @@
       "open_access_url": "https://www.thelancet.com/article/S0140673618322797/pdf",
       "is_open_access": true,
       "citation_count": 16311,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "ET"
@@ -462,10 +462,11 @@
       "open_access_url": "https://www.thelancet.com/article/S0140673617321542/pdf",
       "is_open_access": true,
       "citation_count": 9546,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "IT",
@@ -579,10 +580,11 @@
       "open_access_url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1001885&type=printable",
       "is_open_access": true,
       "citation_count": 7043,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA",
         "GB",
@@ -691,12 +693,11 @@
       "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/epi.13709",
       "is_open_access": true,
       "citation_count": 6584,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU",
         "IT",
@@ -808,13 +809,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8931527/",
       "is_open_access": true,
       "citation_count": 129,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "neuroscience_genetics",
-        "clinical_psychology"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -881,13 +880,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7365295/",
       "is_open_access": true,
       "citation_count": 325,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "psychiatry",
-        "philosophy_of_psychiatry"
+        "genetics",
+        "phenomenology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "GB",
         "FR"
@@ -959,12 +959,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6454898/",
       "is_open_access": true,
       "citation_count": 2341,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "DK",
         "US",
@@ -1010,7 +1009,26 @@
         "PMID:26793057",
         "PMID:10330412",
         "PMID:10075727",
-        "PMID:25538237"
+        "PMID:25538237",
+        "PMID:25282103",
+        "PMID:10802651",
+        "PMID:27494321",
+        "PMID:26166566",
+        "PMID:28194004",
+        "PMID:21376301",
+        "PMID:25754080",
+        "PMID:25885710",
+        "PMID:23128226",
+        "PMID:28191890",
+        "PMID:23735878",
+        "PMID:22031440",
+        "PMID:20955926",
+        "PMID:27417655",
+        "PMID:26198764",
+        "PMID:25086666",
+        "PMID:24267887",
+        "PMID:12438120",
+        "PMID:22843986"
       ],
       "abstract": "Autism spectrum disorder (ASD) is a highly heritable and heterogeneous group of neurodevelopmental phenotypes diagnosed in more than 1% of children. Common genetic variants contribute substantially to ASD susceptibility, but to date no individual variants have been robustly associated with ASD. With a marked sample-size increase from a unique Danish population resource, we report a genome-wide association meta-analysis of 18,381 individuals with ASD and 27,969 controls that identified five genome-wide-significant loci. Leveraging GWAS results from three phenotypes with significantly overlapping genetic architectures (schizophrenia, major depression, and educational attainment), we identified seven additional loci shared with other traits at equally strict significance levels. Dissecting the polygenic architecture, we found both quantitative and qualitative polygenic heterogeneity across ASD subtypes. These results highlight biological insights, particularly relating to neuronal function and corticogenesis, and establish that GWAS performed at scale will be much more productive in the near term in ASD.",
       "text_depth": "abstract_only",
@@ -1038,12 +1056,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7077032/",
       "is_open_access": true,
       "citation_count": 1290,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:25574825",
@@ -1112,12 +1131,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6015533/",
       "is_open_access": true,
       "citation_count": 320,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "DK",
@@ -1193,12 +1211,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5818813/",
       "is_open_access": true,
       "citation_count": 589,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "genetics"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "SE"
@@ -1239,12 +1258,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4840777/",
       "is_open_access": true,
       "citation_count": 697,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN",
         "US",
@@ -1315,12 +1335,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10694959/",
       "is_open_access": true,
       "citation_count": 25,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CN"
       ],
@@ -1380,11 +1399,10 @@
       "is_open_access": true,
       "citation_count": 12,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "IL",
         "GB",
@@ -1449,12 +1467,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12718276/",
       "is_open_access": true,
       "citation_count": 4,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1522,12 +1539,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8846327/",
       "is_open_access": true,
       "citation_count": 61,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AT",
         "AU",
@@ -1586,12 +1602,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561353/",
       "is_open_access": true,
       "citation_count": 31,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "clinical_psychology"
-      ],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AU",
         "GB"
@@ -1663,13 +1678,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11431671/",
       "is_open_access": true,
       "citation_count": 21,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "neuroscience_genetics",
-        "clinical_psychology"
-      ],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "MX"
       ],
@@ -1737,11 +1750,10 @@
       "is_open_access": true,
       "citation_count": 41,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "clinical_psychology"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -1812,12 +1824,11 @@
       "open_access_url": "https://www.cdc.gov/mmwr/volumes/67/ss/pdfs/ss6706a1-H.pdf",
       "is_open_access": true,
       "citation_count": 6231,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -1918,12 +1929,13 @@
       "open_access_url": "https://doi.org/10.3389/fpsyt.2023.1071181",
       "is_open_access": true,
       "citation_count": 485,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology"
+        "epidemiology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "RU",
         "US"
@@ -2000,12 +2012,11 @@
       "open_access_url": "https://journals.physiology.org/doi/pdf/10.1152/physrev.00018.2018",
       "is_open_access": true,
       "citation_count": 6829,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IE"
       ],
@@ -2107,12 +2118,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9421935/",
       "is_open_access": true,
       "citation_count": 36,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [
-        "neuroscience_genetics"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "ES"
       ],
@@ -2169,12 +2179,11 @@
       "open_access_url": "https://www.nature.com/articles/s41573-020-00114-z.pdf",
       "is_open_access": true,
       "citation_count": 7085,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AT",
         "BG",
@@ -2302,10 +2311,11 @@
       "open_access_url": "https://www.sciencedirect.com/science/article/am/pii/S0140673615606924",
       "is_open_access": true,
       "citation_count": 7839,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "AU",
@@ -2433,10 +2443,11 @@
       "open_access_url": "https://www.sciencedirect.com/science/article/pii/S0730725X12001816",
       "is_open_access": true,
       "citation_count": 10846,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2539,10 +2550,11 @@
       "citation_count": 0,
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "lived_experience_critical"
+        "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Whom is the Debate About? \n\nThere is, not surprisingly, disagreement about how to define cognitive\nor intellectual disability. (We will use these terms interchangeably,\nignoring, unless specifically relevant, their apparent differences in\nbreadth and emphasis.) There are competing psychometric and functional\ndefinitions, based respectively on standard deviations from the mean\nscore on intelligence tests and on “significant limitations both\nin intellectual functioning and in adaptive behavior, which covers\nmany everyday social and practical skills” (American Association\nof Intellectual and Developmental Disabilities, 2011). For this entry,\nwe will consider individuals defined as cognitively disabled in\nfunctional terms, because our interest is in the moral relevance, if\nany, of the absence or substantial limitation of critical cognitive\nfunctions. These limitations are more likely to be captured by\nfunctional than psychometric tests, though as we discuss later, the\nformer as well as the latter may fail to detect significant\nintellectual capacities. We will not assume that, or examine whether,\nindividuals with psychometrically-defined “severe” or\n“profound” intellectual disabiliti",
@@ -2572,11 +2584,11 @@
       "citation_count": 0,
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "lived_experience_critical"
+        "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Models of Disability\n\nMany different characteristics have been considered disabilities.\nParaplegia, deafness, blindness, diabetes, autism, epilepsy,\ndepression, and HIV have all been classified as\n“disabilities”. The term covers such diverse conditions as\nthe congenital absence or adventitious loss of a limb or a sensory\nfunction; progressive neurological conditions like multiple sclerosis;\nchronic diseases like arteriosclerosis; the inability or limited\nability to perform such cognitive functions as remembering faces or\ncalculating sums; and psychiatric disorders like schizophrenia and\nbipolar disorder.\n\nDisabilities like these have been objects of study in sociology,\nmedicine, and policy debates for much longer than they have been\nsubjects of sustained interest in philosophy. These discourses do not\ntend to define “disability” by way of the sort of rigorous\nnecessary and sufficient conditions philosophers often prefer. But\nthey have been centrally concerned with broadly definitional issues,\noften discussed under the heading of “models” of\ndisability—that is, general theoretical perspectives concerned\nto say what in the world social scientists are investigating when they\ninvest",
@@ -2609,12 +2621,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11485171/",
       "is_open_access": true,
       "citation_count": 38,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "neuroscience_genetics"
-      ],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2685,12 +2696,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9535841/",
       "is_open_access": true,
       "citation_count": 8,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "neuroscience_genetics"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -2754,12 +2764,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3714010/",
       "is_open_access": true,
       "citation_count": 2316,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:14601036",
@@ -2825,11 +2836,12 @@
       "citation_count": 0,
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "lived_experience_critical"
+        "lived_experience",
+        "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "historical",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:26134030",
@@ -2877,10 +2889,12 @@
       "citation_count": 297,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "phenomenology",
+        "genetics"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2947,13 +2961,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 205,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "clinical_psychology"
+        "philosophy_of_psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -2988,12 +3002,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 56,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3025,13 +3038,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12974249/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "psychiatry"
+        "critical_psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BR",
         "US"
@@ -3090,13 +3103,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13439246/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "clinical_psychology",
-        "philosophy_of_psychiatry"
-      ],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -3158,13 +3169,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976513/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "lived_experience_critical"
+        "neuroscience"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3235,12 +3246,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9114057/",
       "is_open_access": true,
       "citation_count": 94,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "lived_experience_critical"
-      ],
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "historical",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3310,13 +3320,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 15,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "philosophy_of_psychiatry"
+        "lived_experience",
+        "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US",
         "MX"
@@ -3349,13 +3360,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 95,
-      "primary_discipline": "lived_experience_critical",
-      "secondary_disciplines": [
-        "clinical_psychology",
-        "sociology_anthropology"
-      ],
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3388,10 +3397,11 @@
       "citation_count": 1,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "neuroscience"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "BACKGROUND: The 5th edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM) was published in May, 2013. AIM: To review the changes in the diagnostic criteria for autism spectrum disorder (ASD) and ADHD in DSM-5, compared to DSM-IV. METHOD: The diagnostic criteria for ASD and ADHD in DSM-IV and DSM-5 are compared. The new diagnostic criteria are summarised and relevant literature is discussed. RESULTS: The new category ASD includes the majority of the pervasive developmental disorders; however, in DSM-5, patients without stereotypical patterns of behaviour or interests will, from now on, be classified as having Social Communication Disorder. The threshold for meeting the diagnostic criteria for adhd has been lowered slightly. However, this is supported by clinical and epidemiological data and is unlikely to result in over-diagnosis. CONCLUSION: Research into subtypes of asd may stagnate as a result of the changes introduced in DSM-5. For clinicians, the diagnostic criteria for ASD and ADHD may be more clear-cut and possibly more user-friendly than the diagnostic criteria for these disorders as given in dsm-iv.",
@@ -3421,10 +3431,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7082249/",
       "is_open_access": true,
       "citation_count": 609,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3495,10 +3508,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9270782/",
       "is_open_access": true,
       "citation_count": 334,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "IR"
       ],
@@ -3569,10 +3585,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11917377/",
       "is_open_access": true,
       "citation_count": 69,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "IN"
       ],
@@ -3639,10 +3658,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10313553/",
       "is_open_access": true,
       "citation_count": 131,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -3711,12 +3731,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5360849/",
       "is_open_access": true,
       "citation_count": 662,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "neuroscience_genetics"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "AU"
       ],
@@ -3788,6 +3807,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -3855,10 +3875,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6882132/",
       "is_open_access": true,
       "citation_count": 66,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -3926,10 +3949,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 90,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA"
       ],
@@ -3999,10 +4023,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 101,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "ES"
       ],
@@ -4073,12 +4098,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 118,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "IT",
         "CH",
@@ -4115,10 +4141,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 101,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CN"
       ],
@@ -4151,9 +4178,12 @@
       "is_open_access": false,
       "citation_count": 1787,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -4191,6 +4221,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB",
         "SG"
@@ -4223,9 +4254,12 @@
       "is_open_access": false,
       "citation_count": 164,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4262,10 +4296,11 @@
       "citation_count": 259,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "DE"
@@ -4337,10 +4372,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607626/",
       "is_open_access": true,
       "citation_count": 1603,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4398,10 +4434,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The Autism Spectrum Disorder is a neurobiological based disorder with a high percentage of heritability and a wide list of possible etiologies that presents very heterogeneous changes in neuronal architecture, connectivity and synaptogenesis with characteristic clinical manifestations whose origin points to environmental, immunological, genetic and other causes, without having been confirmed specific biomarkers. Diagnosis continues to be based on typical features including repetitive behaviors and impaired communication and social interaction. Their genetic and non-genetic risk factors are reviewed to advance knowledge about the pathological processes that may be related to their origin.",
@@ -4434,12 +4471,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 143,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US",
         "IT",
@@ -4475,10 +4513,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 67,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IR",
         "US"
@@ -4509,10 +4550,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 32,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4544,10 +4588,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 372,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB",
         "US"
@@ -4579,10 +4626,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 183,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "IT"
       ],
@@ -4614,10 +4664,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 32,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -4650,10 +4701,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "BR"
       ],
@@ -4685,14 +4739,43 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 361,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:7592264",
+        "PMID:25725918",
+        "PMID:27651096",
+        "PMID:18775366",
+        "PMID:17905176",
+        "PMID:25070538",
+        "PMID:26561063",
+        "PMID:26455789",
+        "PMID:20643385",
+        "PMID:21359119",
+        "PMID:7962246",
+        "PMID:12676060",
+        "PMID:26660917",
+        "PMID:26064157",
+        "PMID:11466160",
+        "PMID:19182154",
+        "PMID:29232031",
+        "PMID:17175571",
+        "PMID:22411257",
+        "PMID:26061743",
+        "PMID:24193577",
+        "PMID:26246795",
+        "PMID:27031587",
+        "PMID:16685181",
+        "PMID:14744179"
+      ],
       "abstract": "Autism Spectrum Disorder (ASD) refers to a group of neurodevelopmental disorders including autism, Asperger's syndrome (AS) and pervasive developmental disorder-not otherwise specified (PDD-NOS). The new diagnostic criteria of ASD focuses on two core domains: social communication impairment and restricted interests/repetitive behaviors. The prevalence of ASD has been steadily increasing over the past two decades, with current estimates reaching up to 1 in 36 children. Hereditary factors, parental history of psychiatric disorders, pre-term births, and fetal exposure to psychotropic drugs or insecticides have all been linked to higher risk of ASD. Several scales such as the Childhood Autism Rating Scale (CARS), The Autism Spectrum Disorder-Observation for Children (ASD-OC), The Developmental, Dimensional, and Diagnostic Interview (3di), are available to aid in better assessing the behaviors and symptoms associated with ASD. Nearly 75% of ASD patients suffer from comorbid psychiatric illnesses or conditions, which may include attention-deficit hyperactivity disorder (ADHD), anxiety, bipolar disorder, depression, Tourette syndrome, and others. Both pharmacological and…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -4719,9 +4802,12 @@
       "is_open_access": false,
       "citation_count": 35,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -4753,10 +4839,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12725599/",
       "is_open_access": true,
       "citation_count": 1,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:21558103",
@@ -4810,10 +4899,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5064728/",
       "is_open_access": true,
       "citation_count": 75,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE",
         "ZA",
@@ -4881,10 +4971,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6483964/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "anthropology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE",
         "US",
@@ -4931,10 +5022,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6373303/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "DK"
       ],
@@ -4998,12 +5090,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4399764/",
       "is_open_access": true,
       "citation_count": 20,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "public_health"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:16807320",
@@ -5076,6 +5169,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BE",
         "NL"
@@ -5124,10 +5218,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 25,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES",
         "BE"
@@ -5189,12 +5284,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 32,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "developmental_psychology",
+        "cognitive_psychology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "ES"
       ],
@@ -5264,10 +5361,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 13,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR"
       ],
@@ -5336,10 +5434,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 7,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "sociology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -5378,6 +5477,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "MX"
       ],
@@ -5410,10 +5510,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 42,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB"
       ],
@@ -5447,10 +5548,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 6,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5482,10 +5584,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 5,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -5518,10 +5621,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8867630/",
       "is_open_access": true,
       "citation_count": 30,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "CN"
       ],
@@ -5592,10 +5696,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6356009/",
       "is_open_access": true,
       "citation_count": 31,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -5664,10 +5769,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "phenomenology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -5719,12 +5828,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 39,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -5758,12 +5868,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 168,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -5820,10 +5931,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994421/",
       "is_open_access": true,
       "citation_count": 11,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "NO",
         "US"
@@ -5869,10 +5981,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8002945/",
       "is_open_access": true,
       "citation_count": 20,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ES",
         "PL"
@@ -5944,10 +6057,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 26,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB",
         "DE"
@@ -6019,10 +6133,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 2,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CH",
         "AU"
@@ -6058,10 +6173,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 940,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -6091,12 +6207,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11750762/",
       "is_open_access": true,
       "citation_count": 186,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:28067726",
@@ -6160,10 +6277,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404034/",
       "is_open_access": true,
       "citation_count": 103,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -6234,10 +6354,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9987263/",
       "is_open_access": true,
       "citation_count": 77,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "NG",
         "GB",
@@ -6305,10 +6428,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6566093/",
       "is_open_access": true,
       "citation_count": 690,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "genetics",
+        "public_health"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "SE",
@@ -6377,10 +6504,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 117,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6411,10 +6539,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 14,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6447,10 +6578,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 20,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6480,10 +6612,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 585,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "The clinical features, course, aetiology, epidemiology, differential diagnosis and management of Asperger's syndrome are described. Classification is discussed and reasons are given for including the syndrome, together with early childhood autism, in a wider group of conditions which have, in common, impairment of development of social interaction, communication and imagination.",
@@ -6516,13 +6651,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960395/",
       "is_open_access": true,
       "citation_count": 2963,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics",
         "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "IT",
         "GB",
@@ -6560,10 +6695,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7250485/",
       "is_open_access": true,
       "citation_count": 2227,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6624,10 +6762,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949203/",
       "is_open_access": true,
       "citation_count": 1907,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background Disorders affecting the nervous system are diverse and include neurodevelopmental disorders, late-life neurodegeneration, and newly emergent conditions, such as cognitive impairment following COVID-19. Previous publications from the Global Burden of Disease, Injuries, and Risk Factor Study estimated the burden of 15 neurological conditions in 2015 and 2016, but these analyses did not include neurodevelopmental disorders, as defined by the International Classification of Diseases (ICD)-11, or a subset of cases of congenital, neonatal, and infectious conditions that cause neurological damage. Here, we estimate nervous system health loss caused by 37 unique conditions and their associated risk factors globally, regionally, and nationally from 1990 to 2021. Methods We estimated mortality, prevalence, years lived with disability (YLDs), years of life lost (YLLs), and disability-adjusted life-years (DALYs), with corresponding 95% uncertainty intervals (UIs), by age and sex in 204 countries and territories, from 1990 to 2021. We included morbidity and deaths due to neurological conditions, for which health loss is directly due to damage to the CNS or peripheral nervous system.…",
@@ -6660,10 +6801,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042614/",
       "is_open_access": true,
       "citation_count": 1808,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Problem/condition Autism spectrum disorder (ASD). Period covered 2020. Description of system The Autism and Developmental Disabilities Monitoring (ADDM) Network is an active surveillance program that provides estimates of the prevalence of ASD among children aged 8 years. In 2020, there were 11 ADDM Network sites across the United States (Arizona, Arkansas, California, Georgia, Maryland, Minnesota, Missouri, New Jersey, Tennessee, Utah, and Wisconsin). To ascertain ASD among children aged 8 years, ADDM Network staff review and abstract developmental evaluations and records from community medical and educational service providers. A child met the case definition if their record documented 1) an ASD diagnostic statement in an evaluation, 2) a classification of ASD in special education, or 3) an ASD International Classification of Diseases (ICD) code. Results For 2020, across all 11 ADDM sites, ASD prevalence per 1,000 children aged 8 years ranged from 23.1 in Maryland to 44.9 in California. The overall ASD prevalence was 27.6 per 1,000 (one in 36) children aged 8 years and was 3.8 times as prevalent among boys as among girls (43.0 versus 11.4). Overall, ASD prevalence was lower…",
@@ -6696,10 +6838,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9310578/",
       "is_open_access": true,
       "citation_count": 1806,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CA",
         "US"
@@ -6735,10 +6878,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8900942/",
       "is_open_access": true,
       "citation_count": 1309,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB",
@@ -6806,10 +6950,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8095368/",
       "is_open_access": true,
       "citation_count": 1182,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6847,6 +6995,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -6881,10 +7030,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9653013/",
       "is_open_access": true,
       "citation_count": 740,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -6919,10 +7069,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12011386/",
       "is_open_access": true,
       "citation_count": 715,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Problem/condition Autism spectrum disorder (ASD). Period covered 2022. Description of system The Autism and Developmental Disabilities Monitoring Network is an active surveillance program that estimates prevalence and characteristics of ASD and monitors timing of ASD identification among children aged 4 and 8 years. In 2022, a total of 16 sites (located in Arizona, Arkansas, California, Georgia, Indiana, Maryland, Minnesota, Missouri, New Jersey, Pennsylvania, Puerto Rico, Tennessee, Texas [two sites: Austin and Laredo], Utah, and Wisconsin) conducted surveillance for ASD among children aged 4 and 8 years and suspected ASD among children aged 4 years. Surveillance included children who lived in the surveillance area at any time during 2022. Children were classified as having ASD if they ever received 1) an ASD diagnostic statement in a comprehensive developmental evaluation, 2) autism special education eligibility, or 3) an ASD International Classification of Diseases, Ninth Revision (ICD-9) code in the 299 range or International Classification of Diseases, Tenth Revision (ICD-10) code of F84.0, F84.3, F84.5, F84.8, or F84.9. Children aged 4 years were classified as having…",
@@ -6953,10 +7104,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5127403/",
       "is_open_access": true,
       "citation_count": 1186,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "historical",
+      "canonical_design": "historical",
       "author_countries": [
         "US"
       ],
@@ -6991,10 +7143,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6443102/",
       "is_open_access": true,
       "citation_count": 1144,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CN"
@@ -7026,10 +7181,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5650490/",
       "is_open_access": true,
       "citation_count": 1000,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7064,10 +7222,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6993574/",
       "is_open_access": true,
       "citation_count": 974,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7102,10 +7261,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4519016/",
       "is_open_access": true,
       "citation_count": 965,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7140,10 +7300,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5336143/",
       "is_open_access": true,
       "citation_count": 792,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "genetics"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7177,12 +7341,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4996332/",
       "is_open_access": true,
       "citation_count": 777,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -7217,6 +7383,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -7255,6 +7422,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7289,10 +7457,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076808/",
       "is_open_access": true,
       "citation_count": 651,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "US"
       ],
@@ -7327,10 +7498,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7509081/",
       "is_open_access": true,
       "citation_count": 427,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US",
         "CN"
@@ -7367,6 +7539,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "PL"
       ],
@@ -7401,10 +7574,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3897394/",
       "is_open_access": true,
       "citation_count": 2547,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7470,10 +7644,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4313871/",
       "is_open_access": true,
       "citation_count": 2255,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7539,10 +7714,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2426913/",
       "is_open_access": true,
       "citation_count": 1366,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "CA"
       ],
@@ -7577,10 +7753,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4951085/",
       "is_open_access": true,
       "citation_count": 1352,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -7629,13 +7806,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4440679/",
       "is_open_access": true,
       "citation_count": 1267,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "neuroscience_genetics",
         "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7670,10 +7847,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3939065/",
       "is_open_access": true,
       "citation_count": 993,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -7708,14 +7886,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4511955/",
       "is_open_access": true,
       "citation_count": 954,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DK"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:19047565",
+        "PMID:10882750",
+        "PMID:15920505",
+        "PMID:23403681",
+        "PMID:17996637",
+        "PMID:12393077",
+        "PMID:12623519",
+        "PMID:22326482",
+        "PMID:18984148",
+        "PMID:16609825",
+        "PMID:23370617",
+        "PMID:20023608",
+        "PMID:8699210",
+        "PMID:15488118",
+        "PMID:17996634",
+        "PMID:17507914",
+        "PMID:22456193",
+        "PMID:16108999",
+        "PMID:16140711",
+        "PMID:19490988",
+        "PMID:16108456",
+        "PMID:17624737",
+        "PMID:23352199",
+        "PMID:16796590",
+        "PMID:22648721",
+        "PMID:20558369",
+        "PMID:15238991",
+        "PMID:21358411",
+        "PMID:19805460",
+        "PMID:12417760"
+      ],
       "abstract": "Importance Valproate is used for the treatment of epilepsy and other neuropsychological disorders and may be the only treatment option for women of childbearing potential. However, prenatal exposure to valproate may increase the risk of autism. Objective To determine whether prenatal exposure to valproate is associated with an increased risk of autism in offspring. Design, setting, and participants Population-based study of all children born alive in Denmark from 1996 to 2006. National registers were used to identify children exposed to valproate during pregnancy and diagnosed with autism spectrum disorders (childhood autism [autistic disorder], Asperger syndrome, atypical autism, and other or unspecified pervasive developmental disorders). We analyzed the risks associated with all autism spectrum disorders as well as childhood autism. Data were analyzed by Cox regression adjusting for potential confounders (maternal age at conception, paternal age at conception, parental psychiatric history, gestational age, birth weight, sex, congenital malformations, and parity). Children were followed up from birth until the day of autism spectrum disorder diagnosis, death, emigration, or…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -7746,10 +7956,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4137411/",
       "is_open_access": true,
       "citation_count": 947,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7781,12 +7994,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4110909/",
       "is_open_access": true,
       "citation_count": 912,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7817,10 +8031,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4164392/",
       "is_open_access": true,
       "citation_count": 838,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7859,6 +8076,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FI",
         "BE",
@@ -7895,10 +8113,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4624267/",
       "is_open_access": true,
       "citation_count": 1273,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7933,10 +8152,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4782964/",
       "is_open_access": true,
       "citation_count": 1091,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -7971,10 +8191,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501701/",
       "is_open_access": true,
       "citation_count": 720,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA",
         "US"
@@ -8007,12 +8230,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6090091/",
       "is_open_access": true,
       "citation_count": 693,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "clinical_psychology"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -8047,10 +8269,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8852827/",
       "is_open_access": true,
       "citation_count": 440,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "AU"
@@ -8083,10 +8306,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8541743/",
       "is_open_access": true,
       "citation_count": 440,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8121,10 +8345,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4402723/",
       "is_open_access": true,
       "citation_count": 2395,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8190,10 +8417,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3021798/",
       "is_open_access": true,
       "citation_count": 1574,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "CA"
       ],
@@ -8228,10 +8456,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2082049/",
       "is_open_access": true,
       "citation_count": 1195,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR"
       ],
@@ -8266,10 +8497,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3934107/",
       "is_open_access": true,
       "citation_count": 971,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8304,10 +8536,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995413/",
       "is_open_access": true,
       "citation_count": 857,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -8342,10 +8575,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3851189/",
       "is_open_access": true,
       "citation_count": 856,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -8380,10 +8614,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7588399/",
       "is_open_access": true,
       "citation_count": 386,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BE",
         "IT",
@@ -8420,10 +8655,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9916535/",
       "is_open_access": true,
       "citation_count": 381,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -8458,10 +8694,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4381277/",
       "is_open_access": true,
       "citation_count": 734,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB",
         "SE",
@@ -8498,10 +8737,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6831729/",
       "is_open_access": true,
       "citation_count": 526,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -8535,10 +8777,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6711161/",
       "is_open_access": true,
       "citation_count": 517,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8572,10 +8815,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4228144/",
       "is_open_access": true,
       "citation_count": 702,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "IE"
@@ -8611,10 +8855,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6646998/",
       "is_open_access": true,
       "citation_count": 456,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CN",
         "SE",
@@ -8654,10 +8901,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7102900/",
       "is_open_access": true,
       "citation_count": 418,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US"
       ],
@@ -8688,10 +8936,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710438/",
       "is_open_access": true,
       "citation_count": 402,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8726,10 +8975,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342986/",
       "is_open_access": true,
       "citation_count": 378,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -8763,12 +9013,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6751188/",
       "is_open_access": true,
       "citation_count": 362,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN",
         "US"
@@ -8799,10 +9050,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 815,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR"
       ],
@@ -8837,10 +9091,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 511,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8875,10 +9130,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 810,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB"
       ],
@@ -8910,10 +9166,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6960010/",
       "is_open_access": true,
       "citation_count": 1510,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8952,6 +9209,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9018,9 +9276,12 @@
       "is_open_access": true,
       "citation_count": 376,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "In this comprehensive systematic review and meta-analysis of group design studies of nonpharmacological early interventions designed for young children with autism spectrum disorder (ASD), we report summary effects across 7 early intervention types (behavioral, developmental, naturalistic developmental behavioral intervention [NDBI], TEACCH, sensory-based, animal-assisted, and technology-based), and 15 outcome categories indexing core and related ASD symptoms. A total of 1,615 effect sizes were gathered from 130 independent participant samples. A total of 6,240 participants, who ranged in age from 0-8 years, are represented across the studies. We synthesized effects within intervention and outcome type using a robust variance estimation approach to account for the nesting of effect sizes within studies. We also tracked study quality indicators, and report an additional set of summary effect sizes that restrict included studies to those meeting prespecified quality indicators. Finally, we conducted moderator analyses to evaluate whether summary effects across intervention types were larger for proximal as compared with distal effects, and for context-bound as compared to…",
@@ -9053,10 +9314,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3876182/",
       "is_open_access": true,
       "citation_count": 714,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:16161090",
@@ -9108,10 +9370,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7985844/",
       "is_open_access": true,
       "citation_count": 342,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9150,6 +9413,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9216,9 +9480,12 @@
       "is_open_access": true,
       "citation_count": 330,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AU",
         "SG",
@@ -9255,10 +9522,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9668748/",
       "is_open_access": true,
       "citation_count": 323,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "AU"
@@ -9291,10 +9561,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420889/",
       "is_open_access": true,
       "citation_count": 350,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE",
         "AU",
@@ -9328,12 +9599,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8630768/",
       "is_open_access": true,
       "citation_count": 336,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience",
+        "genetics"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Susceptibility and resilience to stress depend on 1) the timing of the exposure with respect to development, 2) the time across the life span at which effects are measured, and 3) the behavioral or biological phenotype under consideration. This translational review examines preclinical stress models that provide clues to causal mechanisms and their relationship to the more complex phenomenon of stress-related psychiatric and cognitive disorders in humans. We examine how genetic sex and epigenetic regulation of hormones contribute to the proximal and distal effects of stress at different epochs of life. Stress during the prenatal period and early postnatal life puts male offspring at risk of developing diseases involving socialization, such as autism spectrum disorder, and attention and cognition, such as attention-deficit/hyperactivity disorder. While female offspring show resilience to some of the proximal effects of prenatal and early postnatal stress, there is evidence that risk associated with developmental insults is unmasked in female offspring following periods of hormonal activation and flux, including puberty, pregnancy, and perimenopause. Likewise, stress exposures…",
@@ -9363,10 +9636,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 665,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "neuroscience"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "GB"
       ],
@@ -9401,6 +9678,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -9458,10 +9736,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1044,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9498,6 +9777,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -9552,6 +9832,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA"
       ],
@@ -9617,9 +9898,12 @@
       "is_open_access": false,
       "citation_count": 834,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "DE"
       ],
@@ -9651,10 +9935,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5356236/",
       "is_open_access": true,
       "citation_count": 574,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -9720,10 +10005,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5349246/",
       "is_open_access": true,
       "citation_count": 557,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US",
         "BE"
@@ -9755,10 +10041,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7288022/",
       "is_open_access": true,
       "citation_count": 350,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "IT"
       ],
@@ -9793,12 +10080,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7475160/",
       "is_open_access": true,
       "citation_count": 337,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -9828,10 +10116,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6139259/",
       "is_open_access": true,
       "citation_count": 487,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Background The Sustainable Development Goals (SDGs) mandate systematic monitoring of the health and wellbeing of all children to achieve optimal early childhood development. However, global epidemiological data on children with developmental disabilities are scarce. The Global Burden of Diseases, Injuries, and Risk Factors Study 2016 provides a comprehensive assessment of prevalence and years lived with disability (YLDs) for development disabilities among children younger than 5 years in 195 countries and territories from 1990 to 2016. Methods We estimated prevalence and YLDs for epilepsy, intellectual disability, hearing loss, vision loss, autism spectrum disorder, and attention deficit hyperactivity disorder. YLDs were estimated as the product of the prevalence estimate and the disability weight for each mutually exclusive disorder, corrected for comorbidity. We used DisMod-MR 2.1, a Bayesian meta-regression tool, on a pool of primary data derived from systematic reviews of the literature, health surveys, hospital and claims databases, cohort studies, and disease-specific registries. Findings Globally, 52·9 million (95% uncertainty interval [UI] 48·7-57·3; or 8·4% [7·7-9·1])…",
@@ -9864,10 +10153,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245732/",
       "is_open_access": true,
       "citation_count": 331,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychopharmacology",
+        "neuroscience"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -9931,10 +10224,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787212/",
       "is_open_access": true,
       "citation_count": 465,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10000,10 +10294,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7349059/",
       "is_open_access": true,
       "citation_count": 307,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT",
         "GB"
@@ -10068,15 +10363,47 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499611/",
       "is_open_access": true,
       "citation_count": 301,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AT",
         "CH"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:27984732",
+        "PMID:29199283",
+        "PMID:35084981",
+        "PMID:35165191",
+        "PMID:16791213",
+        "PMID:35385734",
+        "PMID:34725479",
+        "PMID:33686214",
+        "PMID:30089906",
+        "PMID:31704293",
+        "PMID:32514112",
+        "PMID:34557778",
+        "PMID:28099430",
+        "PMID:37824650",
+        "PMID:26388286",
+        "PMID:32747759",
+        "PMID:24267887",
+        "PMID:32142682",
+        "PMID:32348727",
+        "PMID:34661293",
+        "PMID:22936215",
+        "PMID:34161768",
+        "PMID:28504681",
+        "PMID:16388308",
+        "PMID:30899105",
+        "PMID:16024819",
+        "PMID:27043002",
+        "PMID:27984734",
+        "PMID:34155100",
+        "PMID:36198796"
+      ],
       "abstract": "The development of the human brain involves unique processes (not observed in many other species) that can contribute to neurodevelopmental disorders 1-4 . Cerebral organoids enable the study of neurodevelopmental disorders in a human context. We have developed the CRISPR-human organoids-single-cell RNA sequencing (CHOOSE) system, which uses verified pairs of guide RNAs, inducible CRISPR-Cas9-based genetic disruption and single-cell transcriptomics for pooled loss-of-function screening in mosaic organoids. Here we show that perturbation of 36 high-risk autism spectrum disorder genes related to transcriptional regulation uncovers their effects on cell fate determination. We find that dorsal intermediate progenitors, ventral progenitors and upper-layer excitatory neurons are among the most vulnerable cell types. We construct a developmental gene regulatory network of cerebral organoids from single-cell transcriptomes and chromatin modalities and identify autism spectrum disorder-associated and perturbation-enriched regulatory modules. Perturbing members of the BRG1/BRM-associated factor (BAF) chromatin remodelling complex leads to enrichment of ventral telencephalon progenitors.…",
       "text_depth": "full_text",
       "cached_text_path": "",
@@ -10107,10 +10434,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1736032/",
       "is_open_access": true,
       "citation_count": 594,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10145,10 +10473,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2923050/",
       "is_open_access": true,
       "citation_count": 587,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -10183,10 +10515,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2703742/",
       "is_open_access": true,
       "citation_count": 554,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10252,10 +10587,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2276348/",
       "is_open_access": true,
       "citation_count": 514,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CA"
       ],
@@ -10290,10 +10628,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3340592/",
       "is_open_access": true,
       "citation_count": 496,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "genetics"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10355,10 +10697,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4125617/",
       "is_open_access": true,
       "citation_count": 455,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10424,6 +10769,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10454,10 +10800,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6539237/",
       "is_open_access": true,
       "citation_count": 286,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CH"
       ],
@@ -10492,10 +10839,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5102250/",
       "is_open_access": true,
       "citation_count": 989,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10530,10 +10878,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7102905/",
       "is_open_access": true,
       "citation_count": 635,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "ES"
@@ -10565,10 +10914,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5005185/",
       "is_open_access": true,
       "citation_count": 471,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10635,9 +10985,13 @@
       "is_open_access": true,
       "citation_count": 457,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "neuroscience"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -10672,10 +11026,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7606807/",
       "is_open_access": true,
       "citation_count": 302,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10708,10 +11063,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146354/",
       "is_open_access": true,
       "citation_count": 277,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "ES"
       ],
@@ -10781,6 +11137,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10815,10 +11172,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2661453/",
       "is_open_access": true,
       "citation_count": 464,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10853,10 +11211,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 739,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -10917,10 +11276,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 382,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE",
         "FR"
@@ -10956,10 +11318,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2840168/",
       "is_open_access": true,
       "citation_count": 642,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "FR"
       ],
@@ -11025,10 +11388,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5693718/",
       "is_open_access": true,
       "citation_count": 416,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CH"
@@ -11094,10 +11458,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465158/",
       "is_open_access": true,
       "citation_count": 394,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -11159,10 +11524,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3869868/",
       "is_open_access": true,
       "citation_count": 544,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -11224,10 +11590,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4694565/",
       "is_open_access": true,
       "citation_count": 371,
-      "primary_discipline": "lived_experience_critical",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -11297,6 +11666,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -11330,12 +11700,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579007/",
       "is_open_access": true,
       "citation_count": 212,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "epidemiology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "FR",
         "GB",
@@ -11372,10 +11743,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7280527/",
       "is_open_access": true,
       "citation_count": 203,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL",
         "US"
@@ -11411,12 +11783,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4475272/",
       "is_open_access": true,
       "citation_count": 310,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "developmental_psychology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -11455,6 +11828,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT"
       ],
@@ -11488,10 +11862,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8604819/",
       "is_open_access": true,
       "citation_count": 189,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB"
       ],
@@ -11522,10 +11897,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7996516/",
       "is_open_access": true,
       "citation_count": 188,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "CH"
       ],
@@ -11560,10 +11936,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4698498/",
       "is_open_access": true,
       "citation_count": 293,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "IT"
       ],
@@ -11594,16 +11971,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7374933/",
       "is_open_access": true,
       "citation_count": 278,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "philosophy_of_psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "GB"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:21989834",
+        "PMID:14982237",
+        "PMID:21865667",
+        "PMID:26056560",
+        "PMID:21434914",
+        "PMID:27739013",
+        "PMID:21070680",
+        "PMID:25398602",
+        "PMID:15819650",
+        "PMID:24424351",
+        "PMID:23408984",
+        "PMID:25195576",
+        "PMID:26360578",
+        "PMID:19807721",
+        "PMID:21949003",
+        "PMID:24527259",
+        "PMID:25076978",
+        "PMID:28233663",
+        "PMID:11055457",
+        "PMID:24233762",
+        "PMID:4880460",
+        "PMID:24126870",
+        "PMID:21356316",
+        "PMID:19948568",
+        "PMID:22484794",
+        "PMID:27979720",
+        "PMID:27687121",
+        "PMID:19218885",
+        "PMID:19490310",
+        "PMID:17360506"
+      ],
       "abstract": "Within research into neurodevelopmental disorders, little is known about the mechanisms underpinning changes in symptom severity across development. When the behavioural presentation of a condition improves/symptoms lessen, this may be because core underlying atypicalities in cognition/neural function have ameliorated. An alternative possibility is 'compensation'; that the behavioural presentation appears improved, despite persisting deficits at cognitive and/or neurobiological levels. There is, however, currently no agreed technical definition of compensation or its behavioural, cognitive and neural characteristics. Furthermore, its workings in neurodevelopmental disorders have not been studied directly. Here, we review current evidence for compensation in neurodevelopmental disorders, using Autism Spectrum Disorder as an example, in order to move towards a better conceptualisation of the construct. We propose a transdiagnostic framework, where compensation represents the processes responsible for an observed mismatch between behaviour and underlying cognition in a neurodevelopmental disorder, at any point in development. Further, we explore potential cognitive and neural…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -11631,10 +12040,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6968965/",
       "is_open_access": true,
       "citation_count": 275,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -11667,10 +12079,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730891/",
       "is_open_access": true,
       "citation_count": 272,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA"
@@ -11706,10 +12119,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3113855/",
       "is_open_access": true,
       "citation_count": 404,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -11771,10 +12185,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10048473/",
       "is_open_access": true,
       "citation_count": 158,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -11809,10 +12226,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446249/",
       "is_open_access": true,
       "citation_count": 155,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US",
         "GB",
@@ -11848,10 +12268,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8564717/",
       "is_open_access": true,
       "citation_count": 152,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "SE",
         "AU"
@@ -11887,12 +12308,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7235270/",
       "is_open_access": true,
       "citation_count": 151,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA",
         "IT",
@@ -11930,9 +12352,12 @@
       "is_open_access": true,
       "citation_count": 245,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -11965,10 +12390,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5056568/",
       "is_open_access": true,
       "citation_count": 245,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "DE",
         "IT"
@@ -12004,10 +12430,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6309163/",
       "is_open_access": true,
       "citation_count": 244,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -12042,10 +12469,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689256/",
       "is_open_access": true,
       "citation_count": 226,
-      "primary_discipline": "lived_experience_critical",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "BR"
@@ -12076,10 +12506,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3645857/",
       "is_open_access": true,
       "citation_count": 328,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12143,10 +12574,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3529133/",
       "is_open_access": true,
       "citation_count": 308,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12181,10 +12613,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3651041/",
       "is_open_access": true,
       "citation_count": 304,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12219,10 +12654,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6521002/",
       "is_open_access": true,
       "citation_count": 187,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "TW"
       ],
@@ -12254,12 +12690,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6706698/",
       "is_open_access": true,
       "citation_count": 179,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB"
       ],
@@ -12294,10 +12729,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3265360/",
       "is_open_access": true,
       "citation_count": 285,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12332,10 +12768,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6634684/",
       "is_open_access": true,
       "citation_count": 280,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -12370,10 +12807,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3707861/",
       "is_open_access": true,
       "citation_count": 279,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12411,6 +12849,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12445,14 +12884,46 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3630989/",
       "is_open_access": true,
       "citation_count": 234,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:22361019",
+        "PMID:15784664",
+        "PMID:10102405",
+        "PMID:21906670",
+        "PMID:19805715",
+        "PMID:16720091",
+        "PMID:22450692",
+        "PMID:21746727",
+        "PMID:22393202",
+        "PMID:21387167",
+        "PMID:15660645",
+        "PMID:22029982",
+        "PMID:22525953",
+        "PMID:18598714",
+        "PMID:17404128",
+        "PMID:22173844",
+        "PMID:16894066",
+        "PMID:15870155",
+        "PMID:22456193",
+        "PMID:19525685",
+        "PMID:16108999",
+        "PMID:21727249",
+        "PMID:21727247",
+        "PMID:21386973",
+        "PMID:20863848",
+        "PMID:22420034",
+        "PMID:22090498",
+        "PMID:19949574",
+        "PMID:7424903",
+        "PMID:20047705"
+      ],
       "abstract": "Objective To study the association between parental depression and maternal antidepressant use during pregnancy with autism spectrum disorders in offspring. Design Population based nested case-control study. Setting Stockholm County, Sweden, 2001-07. Participants 4429 cases of autism spectrum disorder (1828 with and 2601 without intellectual disability) and 43,277 age and sex matched controls in the full sample (1679 cases of autism spectrum disorder and 16,845 controls with data on maternal antidepressant use nested within a cohort (n=589,114) of young people aged 0-17 years. Main outcome measure A diagnosis of autism spectrum disorder, with or without intellectual disability. Exposures Parental depression and other characteristics prospectively recorded in administrative registers before the birth of the child. Maternal antidepressant use, recorded at the first antenatal interview, was available for children born from 1995 onwards. Results A history of maternal (adjusted odds ratio 1.49, 95% confidence interval 1.08 to 2.08) but not paternal depression was associated with an increased risk of autism spectrum disorders in offspring. In the subsample with available data on drugs…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -12485,10 +12956,11 @@
       "citation_count": 352,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US",
         "GB"
@@ -12523,10 +12995,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7610836/",
       "is_open_access": true,
       "citation_count": 966,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -12559,10 +13032,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 966,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12593,10 +13067,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 738,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12629,10 +13104,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 624,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "epidemiology",
+        "genetics"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB",
         "SG",
@@ -12665,10 +13144,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 954,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -12703,10 +13185,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 948,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -12736,10 +13221,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5441062/",
       "is_open_access": true,
       "citation_count": 496,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB"
       ],
@@ -12774,10 +13260,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7105733/",
       "is_open_access": true,
       "citation_count": 326,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NL"
       ],
@@ -12816,6 +13303,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA",
         "GB",
@@ -12850,10 +13338,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10599644/",
       "is_open_access": true,
       "citation_count": 309,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -12888,10 +13377,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7524265/",
       "is_open_access": true,
       "citation_count": 306,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CN"
       ],
@@ -12926,10 +13416,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10726699/",
       "is_open_access": true,
       "citation_count": 303,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -12962,10 +13453,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8484056/",
       "is_open_access": true,
       "citation_count": 273,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13000,10 +13492,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8968718/",
       "is_open_access": true,
       "citation_count": 269,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "GB"
       ],
@@ -13040,10 +13535,11 @@
       "citation_count": 261,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "JP"
       ],
@@ -13078,12 +13574,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10471501/",
       "is_open_access": true,
       "citation_count": 260,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU",
         "US",
@@ -13123,10 +13620,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112727/",
       "is_open_access": true,
       "citation_count": 255,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13160,10 +13658,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1066,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IE"
       ],
@@ -13200,10 +13699,11 @@
       "citation_count": 245,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "genetics"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "ES",
         "SE",
@@ -13244,6 +13744,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -13280,10 +13781,12 @@
       "citation_count": 241,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "developmental_psychology",
+        "epidemiology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "ES",
         "GB"
@@ -13316,10 +13819,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103520/",
       "is_open_access": true,
       "citation_count": 237,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13352,10 +13856,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9700722/",
       "is_open_access": true,
       "citation_count": 236,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13394,6 +13902,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -13426,12 +13935,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9840515/",
       "is_open_access": true,
       "citation_count": 228,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "psychiatry"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NO",
         "GB"
@@ -13467,12 +13977,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7450410/",
       "is_open_access": true,
       "citation_count": 227,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "psychiatry"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Importance Large-scale neuroimaging studies have revealed group differences in cortical thickness across many psychiatric disorders. The underlying neurobiology behind these differences is not well understood. Objective To determine neurobiologic correlates of group differences in cortical thickness between cases and controls in 6 disorders: attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder (ASD), bipolar disorder (BD), major depressive disorder (MDD), obsessive-compulsive disorder (OCD), and schizophrenia. Design, setting, and participants Profiles of group differences in cortical thickness between cases and controls were generated using T1-weighted magnetic resonance images. Similarity between interregional profiles of cell-specific gene expression and those in the group differences in cortical thickness were investigated in each disorder. Next, principal component analysis was used to reveal a shared profile of group difference in thickness across the disorders. Analysis for gene coexpression, clustering, and enrichment for genes associated with these disorders were conducted. Data analysis was conducted between June and December 2019. The analysis…",
@@ -13501,10 +14012,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8113735/",
       "is_open_access": true,
       "citation_count": 223,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13541,6 +14053,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IL"
       ],
@@ -13575,10 +14088,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10322709/",
       "is_open_access": true,
       "citation_count": 217,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "GB"
@@ -13611,14 +14127,48 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7852528/",
       "is_open_access": true,
       "citation_count": 217,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:19244511",
+        "PMID:8624186",
+        "PMID:26337038",
+        "PMID:25385583",
+        "PMID:26748091",
+        "PMID:28424170",
+        "PMID:10051656",
+        "PMID:23168532",
+        "PMID:26338321",
+        "PMID:21135314",
+        "PMID:25449711",
+        "PMID:26318335",
+        "PMID:27889625",
+        "PMID:25852545",
+        "PMID:25082707",
+        "PMID:27929004",
+        "PMID:25816842",
+        "PMID:20182622",
+        "PMID:22492031",
+        "PMID:1865007",
+        "PMID:16481179",
+        "PMID:23975100",
+        "PMID:9138725",
+        "PMID:21884762",
+        "PMID:28384469",
+        "PMID:18469815",
+        "PMID:8689682",
+        "PMID:11850455",
+        "PMID:16883309",
+        "PMID:21468034"
+      ],
       "abstract": "Parvalbumin-expressing interneurons (PV-INs) are highly vulnerable to stressors and have been implicated in many neuro-psychiatric diseases such as schizophrenia, Alzheimer's disease, autism spectrum disorder, and bipolar disorder. We examined the literature about the current knowledge of the physiological properties of PV-INs and gathered results from diverse research areas to provide insight into their vulnerability to stressors. Among the factors that confer heightened vulnerability are the substantial energy requirements, a strong excitatory drive, and a unique developmental trajectory. Understanding these stressors and elaborating on their impact on PV-IN health is a step toward developing therapies to protect these neurons in various disease states and to retain critical brain functions.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -13647,10 +14197,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10693992/",
       "is_open_access": true,
       "citation_count": 216,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13682,10 +14235,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7082240/",
       "is_open_access": true,
       "citation_count": 216,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13715,10 +14271,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7297441/",
       "is_open_access": true,
       "citation_count": 213,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13753,10 +14310,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101189/",
       "is_open_access": true,
       "citation_count": 211,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "GB",
         "US",
@@ -13793,10 +14351,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9474668/",
       "is_open_access": true,
       "citation_count": 211,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "DK"
@@ -13830,10 +14389,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453372/",
       "is_open_access": true,
       "citation_count": 211,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -13868,10 +14428,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9348607/",
       "is_open_access": true,
       "citation_count": 210,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "CA",
         "US"
@@ -13907,10 +14468,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 649,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "SE"
       ],
@@ -13941,10 +14505,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 613,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -13979,10 +14546,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 610,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "FR",
@@ -14022,6 +14590,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "PL",
@@ -14061,6 +14630,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -14105,9 +14675,12 @@
       "is_open_access": false,
       "citation_count": 3320,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -14146,6 +14719,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -14195,14 +14769,46 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1132,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:16374670",
+        "PMID:15215213",
+        "PMID:8292330",
+        "PMID:16897381",
+        "PMID:14514501",
+        "PMID:10354574",
+        "PMID:16597652",
+        "PMID:17241482",
+        "PMID:12937074",
+        "PMID:16460220",
+        "PMID:8655658",
+        "PMID:15769490",
+        "PMID:12938707",
+        "PMID:15887228",
+        "PMID:11039689",
+        "PMID:6630333",
+        "PMID:8798332",
+        "PMID:15496656",
+        "PMID:12135974",
+        "PMID:15877770",
+        "PMID:15098953",
+        "PMID:15749240",
+        "PMID:4880460",
+        "PMID:14959806",
+        "PMID:11571222",
+        "PMID:15843104",
+        "PMID:12661677",
+        "PMID:12349872",
+        "PMID:11902604",
+        "PMID:16374669"
+      ],
       "abstract": "We propose an \"Enhanced Perceptual Functioning\" model encompassing the main differences between autistic and non-autistic social and non-social perceptual processing: locally oriented visual and auditory perception, enhanced low-level discrimination, use of a more posterior network in \"complex\" visual tasks, enhanced perception of first order static stimuli, diminished perception of complex movement, autonomy of low-level information processing toward higher-order operations, and differential relation between perception and general intelligence. Increased perceptual expertise may be implicated in the choice of special ability in savant autistics, and in the variability of apparent presentations within PDD (autism with and without typical speech, Asperger syndrome) in non-savant autistics. The overfunctioning of brain regions typically involved in primary perceptual functions may explain the autistic perceptual endophenotype.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -14231,10 +14837,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 877,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -14268,9 +14875,12 @@
       "is_open_access": false,
       "citation_count": 877,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -14303,10 +14913,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 757,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "US"
@@ -14342,10 +14953,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 749,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -14389,10 +15001,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 685,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -14424,10 +15037,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 683,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -14466,6 +15080,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "NL",
         "US"
@@ -14501,10 +15116,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 310,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "AU"
       ],
@@ -14538,10 +15154,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 632,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB"
       ],
@@ -14580,6 +15197,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "BE"
       ],
@@ -14609,10 +15227,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 619,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "genetics",
+        "neuroscience"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -14650,6 +15272,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -14684,10 +15307,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 276,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "NO",
         "IR"
@@ -14720,10 +15344,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 256,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -14755,12 +15380,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 235,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "neuroscience"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IE"
       ],
@@ -14799,6 +15425,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IT",
         "FR"
@@ -14834,12 +15461,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 213,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "developmental_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -14876,10 +15505,12 @@
       "citation_count": 209,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience",
+        "genetics"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "DE",
         "AU"
@@ -14915,10 +15546,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 244,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Objectives This report presents data on the prevalence of diagnosed autism spectrum disorder (ASD) as reported by parents of school-aged children (ages 6-17 years) in 2011-2012. Prevalence changes from 2007 to 2011-2012 were evaluated using cohort analyses that examine the consistency in the 2007 and 2011-2012 estimates for children whose diagnoses could have been reported in both surveys (i.e., those born in 1994-2005 and diagnosed in or before 2007). Data sources Data were drawn from the 2007 and 2011-2012 National Survey of Children's Health (NSCH), which are independent nationally representative telephone surveys of households with children. The surveys were conducted by the Centers for Disease Control and Prevention's National Center for Health Statistics with funding and direction from the Health Resources and Services Administration's Maternal and Child Health Bureau. Results The prevalence of parent-reported ASD among children aged 6-17 was 2.00% in 2011-2012, a significant increase from 2007 (1.16%). The magnitude of the increase was greatest for boys and for adolescents aged 14-17. Cohort analyses revealed consistent estimates of both the prevalence of parent-reported…",
@@ -14934,9 +15566,9 @@
       "paper_id": "P-027221FDC5",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "genetics_gwas",
@@ -14984,10 +15616,8 @@
       "paper_id": "P-FE08BD579D",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
       "sample_size": null,
@@ -15034,9 +15664,9 @@
       "paper_id": "P-C185E20F86",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [
-        "sociology_anthropology"
+        "sociology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "review_or_commentary",
@@ -15074,7 +15704,7 @@
       "paper_id": "P-811487551D",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
@@ -15111,7 +15741,7 @@
       "paper_id": "P-C899444C1C",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
@@ -15148,7 +15778,7 @@
       "paper_id": "P-3049B9A3B1",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "review_or_commentary",
@@ -15186,10 +15816,8 @@
       "paper_id": "P-07FF51DB61",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "review_or_commentary",
       "sample_size": null,
@@ -15239,9 +15867,8 @@
       "paper_id": "P-40CEFF72FB",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience_genetics",
         "clinical_psychology"
       ],
       "epistemic_tier": "mainstream_consensus",
@@ -15287,7 +15914,7 @@
       "paper_id": "P-FEDAA22C14",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry",
         "philosophy_of_psychiatry"
@@ -15357,9 +15984,9 @@
       "paper_id": "P-70F6402F4A",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "genetics_gwas",
@@ -15420,7 +16047,7 @@
       "paper_id": "P-A9F3A56515",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -15489,7 +16116,7 @@
       "paper_id": "P-5F45B8ACAE",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -15542,9 +16169,9 @@
       "paper_id": "P-2B1665EA1D",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
@@ -15581,7 +16208,7 @@
       "paper_id": "P-8908DAF3CD",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -15627,9 +16254,9 @@
       "paper_id": "P-5752264F92",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "systematic_review",
@@ -15720,7 +16347,7 @@
       "paper_id": "P-7028D13FF9",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -15772,9 +16399,9 @@
       "paper_id": "P-8555CC139D",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "systematic_review",
@@ -15811,7 +16438,7 @@
       "paper_id": "P-4495DD12ED",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
         "clinical_psychology"
       ],
@@ -15861,10 +16488,9 @@
       "paper_id": "P-E18A225827",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "clinical_psychology"
+        "neuroscience"
       ],
       "epistemic_tier": "active_debate",
       "study_design": "review_or_commentary",
@@ -15962,7 +16588,7 @@
       "paper_id": "P-96A82ECF44",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -16019,9 +16645,9 @@
       "paper_id": "P-1B7607CA19",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology"
+        "sociology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "meta_analysis",
@@ -16069,10 +16695,8 @@
       "paper_id": "P-CE7813F4B6",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "epistemic_tier": "active_debate",
       "study_design": "review_or_commentary",
       "sample_size": null,
@@ -16120,9 +16744,9 @@
       "paper_id": "P-592943369F",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
@@ -16166,9 +16790,9 @@
       "paper_id": "P-184EC630D8",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "epidemiology_public_health"
+        "epidemiology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "review_or_commentary",
@@ -16205,7 +16829,7 @@
       "paper_id": "P-68AB7E93B0",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
@@ -16242,7 +16866,7 @@
       "paper_id": "P-1052FCDC21",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "review_or_commentary",
@@ -16281,7 +16905,7 @@
       "run_id": "wave0_autism_spect",
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "lived_experience_critical"
+        "lived_experience"
       ],
       "epistemic_tier": "active_debate",
       "study_design": "philosophical_conceptual",
@@ -16333,8 +16957,8 @@
       "run_id": "wave0_autism_spect",
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "lived_experience_critical"
+        "sociology",
+        "lived_experience"
       ],
       "epistemic_tier": "active_debate",
       "study_design": "philosophical_conceptual",
@@ -16377,9 +17001,9 @@
       "paper_id": "P-317DFF4643",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
-        "neuroscience_genetics"
+        "neuroscience"
       ],
       "epistemic_tier": "active_debate",
       "study_design": "review_or_commentary",
@@ -16429,10 +17053,8 @@
       "paper_id": "P-5C92857A65",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "neuroscience_genetics"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",
       "sample_size": 85,
@@ -16482,7 +17104,7 @@
       "paper_id": "P-F2E91789C7",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -16553,8 +17175,8 @@
       "run_id": "wave0_autism_spect",
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "sociology_anthropology",
-        "lived_experience_critical"
+        "sociology",
+        "lived_experience"
       ],
       "epistemic_tier": "active_debate",
       "study_design": "historical",
@@ -16656,9 +17278,8 @@
       "paper_id": "P-2B689EC0E0",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience_genetics",
         "clinical_psychology"
       ],
       "epistemic_tier": "mainstream_consensus",
@@ -16697,7 +17318,7 @@
       "paper_id": "P-26AD530901",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
         "psychiatry"
       ],
@@ -16756,9 +17377,9 @@
       "paper_id": "P-A9168989BC",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "sociology_anthropology",
+        "sociology",
         "psychiatry"
       ],
       "epistemic_tier": "active_debate",
@@ -16797,9 +17418,8 @@
       "paper_id": "P-A87D3C155C",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "clinical_psychology",
         "philosophy_of_psychiatry"
       ],
       "epistemic_tier": "active_debate",
@@ -16850,10 +17470,10 @@
       "paper_id": "P-5D58343B17",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "neuroscience_genetics",
-        "lived_experience_critical"
+        "neuroscience",
+        "lived_experience"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "review_or_commentary",
@@ -16901,10 +17521,8 @@
       "paper_id": "P-0EA068AC5A",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "lived_experience_critical"
-      ],
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [],
       "epistemic_tier": "active_debate",
       "study_design": "review_or_commentary",
       "sample_size": null,
@@ -16946,9 +17564,9 @@
       "paper_id": "P-481C60F8D2",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "sociology_anthropology",
+        "sociology",
         "philosophy_of_psychiatry"
       ],
       "epistemic_tier": "active_debate",
@@ -16999,10 +17617,10 @@
       "paper_id": "P-EC8CAE0FCA",
       "diagnosis_id": "autism_spectrum_disorder",
       "run_id": "wave0_autism_spect",
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "lived_experience",
       "secondary_disciplines": [
         "clinical_psychology",
-        "sociology_anthropology"
+        "sociology"
       ],
       "epistemic_tier": "mainstream_consensus",
       "study_design": "epidemiological_cohort",

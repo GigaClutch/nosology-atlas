@@ -5,11 +5,12 @@ name: "Paranoid Personality Disorder"
 run_id: "survey_paranoid_per"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 84.8
-research_depth_score: 67.5
+cross_discipline_index: 63.4
+approach_cohesion_index: 27.6
+research_depth_score: 66.3
 research_depth_tier: "Moderate"
 weird_pct: 79.4
-generated_from_sha256: "62d7f05e79d04ca90f992fc31cb5491478d3612dcf52d19fda86168a796900d5"
+generated_from_sha256: "32986f2fc533f94c1e65c692f8dd3e0383627f9ca41a74009c9eedc60fa478f4"
 computed_at: "2026-12-29T14:26:24.060555+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:26:24.060555+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (14.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 67.5 / 100 (Moderate) |
+| Research Depth Score | 66.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 84.8 / 100 (532 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 63.4 / 100 (145 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 27.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 79.4% WEIRD / 20.6% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

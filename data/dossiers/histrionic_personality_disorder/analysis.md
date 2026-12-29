@@ -5,11 +5,12 @@ name: "Histrionic Personality Disorder"
 run_id: "wave0_histrionic_p"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 72.9
-research_depth_score: 57.5
+cross_discipline_index: 64.8
+approach_cohesion_index: 56.3
+research_depth_score: 60.1
 research_depth_tier: "Moderate"
 weird_pct: 84.2
-generated_from_sha256: "ee0cd057dd7767e63d062051fba616cc823045fe9e95e296234e825ad2d85283"
+generated_from_sha256: "17f1b9e5d01d971c7a090e8ca43ea0ba9127092bd669a92cecfbf330fc9b4345"
 computed_at: "2026-12-28T21:26:08.131161+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:26:08.131161+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.5 / 100 (Moderate) |
+| Research Depth Score | 60.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 72.9 / 100 (284 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 64.8 / 100 (446 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 56.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

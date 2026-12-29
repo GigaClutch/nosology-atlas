@@ -5,11 +5,12 @@ name: "Agoraphobia"
 run_id: "survey_agoraphobia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 82.6
-research_depth_score: 74.4
-research_depth_tier: "Substantial"
+cross_discipline_index: 66.7
+approach_cohesion_index: 38.8
+research_depth_score: 69.1
+research_depth_tier: "Moderate"
 weird_pct: 92.9
-generated_from_sha256: "cfccf83db5ea1db31d06a2bc8f4e2a36b340b90f3abab9c1bc0e103e1ce7acc6"
+generated_from_sha256: "bdef66c7ce4691e76ef16d9689ae1a19765d0091b969757c677e123a9cf2e041"
 computed_at: "2026-12-29T14:28:57.562182+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:28:57.562182+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.4 / 100 (Substantial) |
+| Research Depth Score | 69.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 82.6 / 100 (1070 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 66.7 / 100 (183 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

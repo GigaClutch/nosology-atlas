@@ -5,11 +5,12 @@ name: "Dissociative Amnesia"
 run_id: "survey_dissociative"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 74.8
-research_depth_score: 70.3
+cross_discipline_index: 67.3
+approach_cohesion_index: 34.6
+research_depth_score: 70.8
 research_depth_tier: "Substantial"
 weird_pct: 81.9
-generated_from_sha256: "ac8322b3952d4fe098947f7b59296fac39d4a426863faf3401820b9fba9e0970"
+generated_from_sha256: "0192c054b118ddb8fbc74178384343ed281c2627050e2fceb36a7c6e8b49cdf6"
 computed_at: "2026-12-29T14:37:15.726106+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:37:15.726106+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (9.0%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 70.3 / 100 (Substantial) |
+| Research Depth Score | 70.8 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 74.8 / 100 (706 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.3 / 100 (208 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 34.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 81.9% WEIRD / 18.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

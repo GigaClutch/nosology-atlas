@@ -52,10 +52,6 @@ def main() -> None:
     exp_p.add_argument("--skip-frontend-build", action="store_true")
 
     sub.add_parser(
-        "migrate-pilots",
-        help="Convert Phase 1 data/pilot_dossiers/*.json into Storage v2 data/dossiers/<slug>/ at $0 cost",
-    )
-    sub.add_parser(
         "sync-disk",
         help="Synchronize data/dossiers/<slug>/ folders into SQLite using SHA-256 manifests",
     )
@@ -68,37 +64,6 @@ def main() -> None:
     db = AtlasDB()
     if args.cmd == "seed":
         print(json.dumps(seed_atlas_if_empty(db, force=args.force), indent=2))
-        return
-
-    if args.cmd == "migrate-pilots":
-        from backend.config import ROOT_DIR
-        from backend.storage.dossier_store import DossierStore
-
-        seed_atlas_if_empty(db, sync_disk=False, include_bundled=False)
-        store = DossierStore()
-        pilot_dir = ROOT_DIR / "data" / "pilot_dossiers"
-        diag_names = {d.id: d.name for d in db.list_diagnoses()}
-        migrated: list[dict[str, object]] = []
-        for jf in sorted(pilot_dir.glob("*.json")):
-            payload = json.loads(jf.read_text(encoding="utf-8"))
-            diag_id = payload["diagnosis_id"]
-            node = db.get_diagnosis(diag_id)
-            if not node:
-                continue
-            edges = db.list_edges_for_diagnosis(diag_id)
-            manifest = store.migrate_legacy_pilot(
-                pilot_json_path=jf, node=node, all_edges=edges, diag_names=diag_names
-            )
-            migrated.append(
-                {
-                    "diagnosis_id": diag_id,
-                    "research_level": manifest.research_level,
-                    "paper_count": manifest.paper_count,
-                    "manifest_sha256": manifest.manifest_sha256[:12],
-                }
-            )
-        synced = db.sync_dossiers_from_disk(store)
-        print(json.dumps({"migrated": migrated, "synced_to_db": synced}, indent=2))
         return
 
     if args.cmd == "sync-disk":

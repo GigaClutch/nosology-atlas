@@ -5,11 +5,12 @@ name: "Selective Mutism"
 run_id: "wave0_selective_mu"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 52.5
-research_depth_score: 59.1
+cross_discipline_index: 65.5
+approach_cohesion_index: 42.8
+research_depth_score: 58.9
 research_depth_tier: "Moderate"
 weird_pct: 90.0
-generated_from_sha256: "e6d35a5e40cabd90b68792c5bb24ab924cca477583b37bc3d085b5e13815f687"
+generated_from_sha256: "6471987d6ac13c3967c0b48e5b3ef23af504b853c35c13fd4e9ad1affae591f1"
 computed_at: "2026-12-28T21:29:14.489081+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:29:14.489081+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 59.1 / 100 (Moderate) |
+| Research Depth Score | 58.9 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 52.5 / 100 (438 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 65.5 / 100 (704 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 42.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

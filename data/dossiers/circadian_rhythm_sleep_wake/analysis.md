@@ -5,11 +5,12 @@ name: "Circadian Rhythm Sleep-Wake Disorders"
 run_id: "survey_circadian_rh"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 86.3
-research_depth_score: 67.6
+cross_discipline_index: 71.2
+approach_cohesion_index: 31.8
+research_depth_score: 61.4
 research_depth_tier: "Moderate"
 weird_pct: 83.3
-generated_from_sha256: "61730b2cfb2e14c546b1ed333298d033a912303449e30040f7f8548040f508dd"
+generated_from_sha256: "6f08e7a22fcf5cbda8bff60195277dee7826f4b907b2409a758d42ec8e5dd7cc"
 computed_at: "2026-12-29T14:23:18.006424+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:23:18.006424+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (9.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 67.6 / 100 (Moderate) |
+| Research Depth Score | 61.4 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 86.3 / 100 (857 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 71.2 / 100 (66 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 31.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

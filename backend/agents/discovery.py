@@ -248,7 +248,7 @@ def select_stratified_core_papers(
     priority_ids: set[str] | None = None,
     node: DiagnosisNode | None = None,
 ) -> list[PaperRecord]:
-    """Select the highest-signal 40–48 primary papers stratified across all 7 disciplines for deep extraction.
+    """Select the highest-signal 40–48 primary papers stratified across all 17 disciplines (4 broad approaches) for deep extraction.
 
     Enforces Agent 2.5 primary relevance triage:
     - Excludes `peripheral_off_topic` works (generic methods, unrelated SEP entries, veterinary serology).
@@ -340,7 +340,7 @@ def select_stratified_core_papers(
         if p.id in priority_ids:
             add(p)
 
-    # 2. Stratified quota: up to 6 top papers per represented discipline, prioritizing core_primary
+    # 2. Stratified quota: rotate fairly across all 17 disciplines balanced across the 4 broad approaches
     by_disc: dict[str, list[PaperRecord]] = {}
     for p in eligible:
         by_disc.setdefault(p.primary_discipline, []).append(p)
@@ -348,15 +348,26 @@ def select_stratified_core_papers(
         d_list.sort(key=core_score, reverse=True)
 
     disc_priority = [
+        # Round-robin across Philosophical -> Social -> Psychological -> Biological so outside views are never drowned out
         "philosophy_of_psychiatry",
-        "sociology_anthropology",
-        "lived_experience_critical",
-        "epidemiology_public_health",
+        "sociology",
         "clinical_psychology",
-        "neuroscience_genetics",
         "psychiatry",
+        "phenomenology",
+        "anthropology",
+        "cognitive_psychology",
+        "neuroscience",
+        "critical_psychiatry",
+        "history_of_psychiatry",
+        "developmental_psychology",
+        "genetics",
+        "lived_experience",
+        "epidemiology",
+        "psychopharmacology",
+        "bioethics_law",
+        "public_health",
     ]
-    for _round_idx in range(6):
+    for _round_idx in range(4):
         for disc in disc_priority:
             if len(selected) >= target:
                 break
@@ -890,12 +901,14 @@ async def discover_literature(
         text_file.write_text(source_blob, encoding="utf-8")
         paper.cached_text_path = str(text_file)
 
-    # Prioritize OA full-text retrieval stratified across disciplines so humanities/social/critical get OA full texts too
+    # Prioritize OA full-text retrieval stratified across approaches so Philosophical & Social fields get OA full texts too
+    from backend.models import get_discipline_approach
+
     oa_priority = sorted(
         catalog,
         key=lambda p: (
             bool(p.pmcid),
-            p.primary_discipline in ("philosophy_of_psychiatry", "sociology_anthropology", "lived_experience_critical"),
+            get_discipline_approach(p.primary_discipline) in ("philosophical", "social"),
             p.is_open_access,
             p.citation_count,
         ),

@@ -5,11 +5,12 @@ name: "Schizoaffective Disorder"
 run_id: "wave0_schizoaffect"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 55.3
+cross_discipline_index: 51.2
+approach_cohesion_index: 27.8
 research_depth_score: 56.8
 research_depth_tier: "Moderate"
 weird_pct: 83.3
-generated_from_sha256: "9689737e9078fff6af877598fc0b23ea1533d64208c73ebe41a4e517aad89161"
+generated_from_sha256: "f40cbb7f21c525be0dc006ea516b7a41f81a1c499402ec6cb42ed67133c52715"
 computed_at: "2026-12-28T21:29:08.252956+00:00"
 ---
 
@@ -26,11 +27,12 @@ computed_at: "2026-12-28T21:29:08.252956+00:00"
 | Research Depth Score | 56.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 55.3 / 100 (371 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.2 / 100 (492 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 27.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

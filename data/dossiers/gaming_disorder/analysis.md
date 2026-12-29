@@ -5,11 +5,12 @@ name: "Gaming Disorder (Internet Gaming Disorder)"
 run_id: "wave0_gaming_disor"
 validity_index: 66.2
 controversy_index: 94.0
-cross_discipline_index: 83.9
-research_depth_score: 94.2
+cross_discipline_index: 77.5
+approach_cohesion_index: 52.9
+research_depth_score: 93.4
 research_depth_tier: "Comprehensive"
 weird_pct: 61.5
-generated_from_sha256: "7e4b7eed30e4162709cedd7a85dcec88b2299b7025d9132f99252e7301634a19"
+generated_from_sha256: "17b6ed076450e4f288357f0cff5c7a09c22c3c0edd98c1164da233ef1ac77bdb"
 computed_at: "2026-12-29T14:17:46.644661+00:00"
 ---
 
@@ -23,25 +24,39 @@ computed_at: "2026-12-29T14:17:46.644661+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 32 (12.4%) |
 | Median Empirical Sample N | 2052 |
-| Research Depth Score | 94.2 / 100 (Comprehensive) |
+| Research Depth Score | 93.4 / 100 (Comprehensive) |
 | Corpus Validity Index | 66.2 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion | 83.9 / 100 (1375 resolved links) |
-| BPS Framing Divergence | 44.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 77.5 / 100 (694 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 52.9 / 100 |
+| BPS Framing Divergence | 49.3 / 100 |
 | WEIRD Institutional Share | 61.5% WEIRD / 38.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 24% | 46% | 31% |
+| Psychological | 25% | 48% | 27% |
+| Social & Population | 12% | 45% | 43% |
+| Philosophical & Critical | 16% | 43% | 41% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 20% | 45% | 35% |
-| Neuroscience & Genetics | 64% | 27% | 9% |
-| Philosophy of Psychiatry | 22% | 43% | 35% |
-| Epidemiology & Public Health | 14% | 44% | 42% |
-| Psychiatry & Clinical Medicine | 22% | 48% | 29% |
-| Clinical Psychology | 13% | 57% | 30% |
-| Sociology & Anthropology | 3% | 32% | 65% |
-| Lived Experience & Critical Psychiatry | 5% | 48% | 48% |
+| Neuroscience | 77% | 18% | 5% |
+| Critical Psychiatry | 15% | 55% | 30% |
+| Psychiatry & Clinical Medicine | 15% | 50% | 35% |
+| Epidemiology | 16% | 48% | 36% |
+| Cognitive Psychology & Science | 40% | 48% | 12% |
+| Clinical Psychology | 20% | 55% | 25% |
+| Public Health & Policy | 2% | 40% | 57% |
+| Anthropology & Cross-Cultural | 10% | 35% | 55% |
+| Developmental Psychology | 5% | 35% | 60% |
+| Philosophy of Psychiatry | 17% | 35% | 48% |
+| Sociology | 5% | 35% | 60% |
 
 ## Multi-Decade Research Trajectory
 
@@ -73,4 +88,3 @@ computed_at: "2026-12-29T14:17:46.644661+00:00"
 | Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Problematic Internet / Social Media Use | `SPECTRUM_OF` | OR 6.0 | `baseline_nosology` |
 | Gambling Disorder | `SPECTRUM_OF` | OR 3.8 | `baseline_nosology` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 3.6 | `baseline_nosology` |

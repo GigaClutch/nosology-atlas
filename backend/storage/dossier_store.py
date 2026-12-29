@@ -28,15 +28,12 @@ from backend.models import (
     ComorbidityEdge,
     CoreHubReport,
     DiagnosisNode,
-    DiagnosisReport,
     DocumentEntry,
     DossierManifest,
-    KeyTakeaway,
     PaperExtraction,
     PaperRecord,
     ReaderLevel,
     ScopedAuditRecord,
-    TierModuleContent,
     TierReport,
     utc_now_iso,
 )
@@ -466,122 +463,3 @@ class DossierStore:
         if not af.exists():
             return None
         return ScopedAuditRecord.model_validate_json(af.read_text(encoding="utf-8"))
-
-    # ------------------------------------------------------------------
-    # Zero-Cost Migration from Phase 1 Monolithic Pilots
-    # ------------------------------------------------------------------
-
-    def migrate_legacy_pilot(
-        self,
-        *,
-        pilot_json_path: Path,
-        node: DiagnosisNode,
-        all_edges: list[ComorbidityEdge],
-        diag_names: dict[str, str],
-    ) -> DossierManifest:
-        """Convert a Phase 1 `data/pilot_dossiers/<slug>.json` into Storage v2 at $0 cost.
-
-        Creates:
-        - Concise Executive Hub `main.md` + `core_tables.json` (synthesized deterministically
-          from the pilot's executive summary, 11 module takeaways, Mod 5 perspectives, and Mod 6 table)
-        - Separate `bibliography.{json,md}`
-        - Separate `analysis.{json,md}`
-        - Separate `novice.md`, `intermediate.md`, and `expert.md` (preserving all 11 deep modules!)
-        - Scoped `audit.json` (`base` + migrated tier badges)
-        """
-        raw = json.loads(pilot_json_path.read_text(encoding="utf-8"))
-        run_id = str(raw["run"]["run_id"])
-        papers = [PaperRecord.model_validate(p) for p in raw.get("papers", [])]
-        extractions = [PaperExtraction.model_validate(e) for e in raw.get("extractions", [])]
-        analysis = AnalysisArtifact.model_validate(raw["analysis"])
-        legacy_report = DiagnosisReport.model_validate(raw["report"])
-        legacy_audit = AuditScorecard.model_validate(raw["audit"])
-        verified_edges = [ComorbidityEdge.model_validate(e) for e in raw.get("verified_edges", [])]
-
-        # 1. Bibliography
-        self.write_bibliography(
-            node=node, run_id=run_id, papers=papers, extractions=extractions, preliminary=False
-        )
-
-        # 2. Data Analysis
-        merged_edges = verified_edges or all_edges
-        self.write_analysis(
-            node=node, analysis=analysis, edges=merged_edges, diag_names=diag_names, preliminary=False
-        )
-
-        valid_paper_ids = {p.id for p in papers}
-
-        def clean_cites(text: str) -> str:
-            import re
-
-            def _repl(match: re.Match[str]) -> str:
-                pid = match.group(1)
-                return f"[{pid}]" if pid in valid_paper_ids else ""
-
-            out = re.sub(r"\[(P-[A-F0-9]{6,12})\]", _repl, text)
-            return re.sub(r"  +", " ", out).replace(" .", ".").replace(" ,", ",")
-
-        # 3. Main Diagnosis Page (Executive Hub for browsing)
-        mod5 = next((m for m in legacy_report.modules if m.module_id == "interdisciplinary_interfaces"), None)
-        mod6 = next((m for m in legacy_report.modules if m.module_id == "mainstream_vs_fringe"), None)
-        takeaways = [
-            KeyTakeaway(
-                dimension_id=m.module_id,
-                title=m.title,
-                takeaway=clean_cites(m.summary_takeaway),
-                citations=[c for c in m.key_citations if c in valid_paper_ids][:5],
-            )
-            for m in legacy_report.modules
-        ]
-        hub = CoreHubReport(
-            diagnosis_id=node.id,
-            run_id=run_id,
-            overview_md=clean_cites(legacy_report.executive_summary.intermediate),
-            key_takeaways=takeaways,
-            discipline_perspectives=mod5.discipline_perspectives if mod5 else [],
-            theory_comparisons=mod6.theory_comparisons if mod6 else [],
-            validity_index=legacy_report.validity_index,
-            controversy_index=legacy_report.controversy_index,
-            bps_overall=legacy_report.bps_overall,
-            interdisciplinary_cohesion=legacy_report.interdisciplinary_cohesion,
-            generated_at=legacy_report.generated_at,
-            model_used=legacy_report.model_used,
-            prompt_version="hub-migrated-v1",
-            revision_count=legacy_report.revision_count,
-        )
-        _manifest, main_sha = self.write_core_hub(
-            node=node, hub=hub, mark_existing_tiers_stale=False
-        )
-
-        # 4. Separate Novice / Intermediate / Expert deep 11-module pages
-        for lvl in (ReaderLevel.NOVICE, ReaderLevel.INTERMEDIATE, ReaderLevel.EXPERT):
-            exec_md = clean_cites(getattr(legacy_report.executive_summary, lvl.value))
-            tier_mods = [
-                TierModuleContent(
-                    module_id=m.module_id,
-                    title=m.title,
-                    summary_takeaway=clean_cites(m.summary_takeaway),
-                    body_md=clean_cites(getattr(m, f"{lvl.value}_md")),
-                    key_citations=[c for c in m.key_citations if c in valid_paper_ids],
-                )
-                for m in legacy_report.modules
-            ]
-            t_rep = TierReport(
-                diagnosis_id=node.id,
-                run_id=run_id,
-                tier=lvl,
-                executive_summary_md=exec_md,
-                modules=tier_mods,
-                based_on_main_sha256=main_sha,
-                generated_at=legacy_report.generated_at,
-                model_used=legacy_report.model_used,
-                prompt_version="tier-migrated-v1",
-                revision_count=legacy_report.revision_count,
-            )
-            self.write_tier(node=node, tier_report=t_rep)
-
-        # 5. Scoped audit
-        manifest = self.write_audit(diagnosis_id=node.id, scope="base", scorecard=legacy_audit)
-        for lvl in ("novice", "intermediate", "expert"):
-            manifest = self.write_audit(diagnosis_id=node.id, scope=lvl, scorecard=legacy_audit)
-        return manifest

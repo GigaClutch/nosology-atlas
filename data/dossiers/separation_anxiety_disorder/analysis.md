@@ -5,11 +5,12 @@ name: "Separation Anxiety Disorder"
 run_id: "survey_separation_a"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 81.8
-research_depth_score: 74.6
+cross_discipline_index: 70.9
+approach_cohesion_index: 47.7
+research_depth_score: 73.9
 research_depth_tier: "Substantial"
 weird_pct: 83.5
-generated_from_sha256: "5f56ec8a881c54bfb90059c4c19bbdbb4a291fbb4a0c2cfc4c9c6021a49a9dd3"
+generated_from_sha256: "6e28a74793edd46525d9a1122bc34d95358c41223a98a1945dcf4fde3db1e724"
 computed_at: "2026-12-29T14:30:42.608388+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:30:42.608388+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.6 / 100 (Substantial) |
+| Research Depth Score | 73.9 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 81.8 / 100 (1160 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 70.9 / 100 (759 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.5% WEIRD / 16.5% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

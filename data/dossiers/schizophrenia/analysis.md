@@ -5,11 +5,12 @@ name: "Schizophrenia"
 run_id: "wave0_schizophreni"
 validity_index: 63.5
 controversy_index: 95.0
-cross_discipline_index: 64.1
+cross_discipline_index: 62.5
+approach_cohesion_index: 38.8
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 87.2
-generated_from_sha256: "7696892beaacd0e7b18d26523e9d3e558fd8585b302dad2092898a9769945e72"
+generated_from_sha256: "c8d7e5411ad33e0b894fec796d31bef89270707125e46505d7805028f7cfe31c"
 computed_at: "2026-12-29T10:04:42.528773+00:00"
 ---
 
@@ -26,22 +27,37 @@ computed_at: "2026-12-29T10:04:42.528773+00:00"
 | Research Depth Score | 100.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 63.5 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 64.1 / 100 (1184 resolved links) |
-| BPS Framing Divergence | 57.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.5 / 100 (1901 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.8 / 100 |
+| BPS Framing Divergence | 56.2 / 100 |
 | WEIRD Institutional Share | 87.2% WEIRD / 12.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 47% | 31% | 23% |
+| Psychological | 12% | 63% | 25% |
+| Social & Population | 36% | 27% | 38% |
+| Philosophical & Critical | 16% | 49% | 35% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 36% | 35% | 29% |
-| Epidemiology & Public Health | 40% | 22% | 38% |
-| Neuroscience & Genetics | 87% | 8% | 5% |
-| Clinical Psychology | 15% | 58% | 27% |
-| Psychiatry & Clinical Medicine | 40% | 42% | 18% |
-| Sociology & Anthropology | 15% | 29% | 56% |
-| Philosophy of Psychiatry | 15% | 61% | 24% |
-| Lived Experience & Critical Psychiatry | 18% | 42% | 40% |
+| Epidemiology | 42% | 25% | 32% |
+| Public Health & Policy | 45% | 20% | 35% |
+| Genetics & Genomics | 93% | 0% | 7% |
+| Developmental Psychology | 10% | 50% | 40% |
+| Psychiatry & Clinical Medicine | 32% | 40% | 28% |
+| Neuroscience | 65% | 20% | 15% |
+| Clinical Psychology | 12% | 70% | 18% |
+| Philosophy of Psychiatry | 17% | 43% | 40% |
+| Anthropology & Cross-Cultural | 15% | 33% | 52% |
+| Psychopharmacology | 30% | 40% | 30% |
+| Phenomenology | 10% | 70% | 20% |
+| Lived Experience & Mad Studies | 18% | 42% | 40% |
 
 ## Multi-Decade Research Trajectory
 

@@ -25,10 +25,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8827408/",
       "is_open_access": true,
       "citation_count": 50,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "NL"
       ],
@@ -103,6 +104,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "GB",
         "IE",
@@ -170,6 +172,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "BR",
         "US"
@@ -241,10 +244,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 15,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA"
       ],
@@ -316,6 +320,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "AU"
       ],
@@ -350,10 +355,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 69,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "KR"
       ],
@@ -392,13 +398,40 @@
       "secondary_disciplines": [],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "DE",
         "CH",
         "GB",
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:27660922",
+        "PMID:22326102",
+        "PMID:25892679",
+        "PMID:24394627",
+        "PMID:26335630",
+        "PMID:32868188",
+        "PMID:33323480",
+        "PMID:35871961",
+        "PMID:27802955",
+        "PMID:29748138",
+        "PMID:24257969",
+        "PMID:30680218",
+        "PMID:29767323",
+        "PMID:30113379",
+        "PMID:35113899",
+        "PMID:34994034",
+        "PMID:30346242",
+        "PMID:29508705",
+        "PMID:15738493",
+        "PMID:24477456",
+        "PMID:25475522",
+        "PMID:26968024",
+        "PMID:34009748",
+        "PMID:26763172",
+        "PMID:34199207"
+      ],
       "abstract": "OBJECTIVE: Does early mobilisation as standalone or part of a bundle intervention, compared to usual care, prevent and/or shorten delirium in adult patients in Intensive Care Units? BACKGROUND: Early mobilisation is recommended for the prevention and treatment of delirium in critically ill patients, but the evidence remains inconclusive. METHOD: Systematic literature search in Pubmed, CINAHL, PEDRo, Cochrane from inception to March 2022, and hand search in previous meta-analysis. Included were randomized trials or quality-improvement projects. meta-analysis was performed for Odds Ratios or mean differences including 95% Confidence Intervals for presence/duration of delirium. Risk of bias was assessed by using Joanna Briggs Quality criteria. meta-regression was performed to analyse heterogeneity. RESULTS: The search led to 13 studies of low-moderate risk of bias including 2,164 patients. Early mobilisation reduced the risk of delirium by 47 % (13 studies, 2,164 patients, low to moderate risk of bias: Odds Ratio 0.53 (95 % Confidence Interval 0.34 till 0.83, p = 0.01), with significant heterogeneity (I2 = 78 %, p < 0.001). Early mobilisation also reduced the duration of delirium by 1.8 days (3 studies, 296 patients, low-moderate risk of bias: Mean difference -1.78 days (95 % Confidence Interval -2.73 till -0.83 days, p < 0.001), heterogeneity 0 % (p = 0.41). Other analyses such as low risk of bias studies, randomised trials, studies published ≥ 2017, high intensity, and mobilisation as stand-alone intervention showed no significant results, with conflicting certainty of evidence and high heterogeneity. meta-regression could not explain heterogeneity. CONCLUSION: There is an uncertain effect of mobilisation on delirium. Provision of early mobilisation to critical ill patients might prevent delirium. There is a possible effect of early mobilisation to shorten the duration of delirium. Due to the heterogeneity in the findings, further research to define the best method and dosage of early rehabilitation is required.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -428,10 +461,13 @@
       "open_access_url": "https://cmr.asm.org/content/cmr/28/3/603.full.pdf",
       "is_open_access": true,
       "citation_count": 6526,
-      "primary_discipline": "epidemiology_public_health",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "AU",
         "US"
@@ -508,10 +544,11 @@
       "open_access_url": "https://n.neurology.org/content/neurology/89/1/88.full.pdf",
       "is_open_access": true,
       "citation_count": 5045,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "W1586231797",
@@ -585,12 +622,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3312024/pdf/nihms363310.pdf",
       "is_open_access": true,
       "citation_count": 17827,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "CA",
@@ -654,12 +690,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3170532/pdf/awr179.pdf",
       "is_open_access": true,
       "citation_count": 5865,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "AU",
@@ -743,10 +778,11 @@
       "open_access_url": "https://academic.oup.com/eurheartj/article-pdf/42/36/3599/40594787/ehab368.pdf",
       "is_open_access": true,
       "citation_count": 17662,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "IT",
@@ -828,12 +864,14 @@
       "open_access_url": "https://www.scielo.br/j/rbp/a/4pR74J7vkqQcQ746366fN9c/?lang=en&format=pdf",
       "is_open_access": true,
       "citation_count": 157,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "genetics"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US",
         "BR"
@@ -910,10 +948,11 @@
       "open_access_url": "https://www.nejm.org/doi/media/10.1056/NEJMoa0807646/nejmoa0807646_comments.pdf?area=",
       "is_open_access": true,
       "citation_count": 7436,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "BR",
@@ -984,12 +1023,11 @@
       "open_access_url": "https://www.bmj.com/content/bmj/372/bmj.n160.full.pdf",
       "is_open_access": true,
       "citation_count": 17030,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "AU",
         "CA",
@@ -1072,10 +1110,11 @@
       "open_access_url": "https://jamanetwork.com/journals/jamaneurology/articlepdf/2764549/jamaneurology_mao_2020_oi_200025.pdf",
       "is_open_access": true,
       "citation_count": 8738,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN",
         "US"
@@ -1126,12 +1165,11 @@
       "open_access_url": "https://jamanetwork.com/journals/jamaneurology/articlepdf/2768000/jamaneurology_goldberg_2020_oi_200047_1604530404.7132.pdf",
       "is_open_access": true,
       "citation_count": 735,
-      "primary_discipline": "neuroscience_genetics",
-      "secondary_disciplines": [
-        "psychiatry"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "US"
       ],
@@ -1211,6 +1249,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES",
         "BE",
@@ -1294,12 +1333,11 @@
       "open_access_url": "https://www.cmaj.ca/content/cmaj/173/5/489.full.pdf",
       "is_open_access": true,
       "citation_count": 10774,
-      "primary_discipline": "philosophy_of_psychiatry",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA"
       ],
@@ -1372,10 +1410,11 @@
       "open_access_url": "https://academic.oup.com/cid/article-pdf/44/Supplement_2/S27/20907377/44-Supplement_2-S27.pdf",
       "is_open_access": true,
       "citation_count": 6890,
-      "primary_discipline": "epidemiology_public_health",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CA",
         "US",
@@ -1453,12 +1492,11 @@
       "open_access_url": "https://www.bmj.com/content/bmj/349/bmj.g7647.full.pdf",
       "is_open_access": true,
       "citation_count": 14446,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "epidemiology_public_health"
-      ],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "CA",
         "GB",
@@ -1534,10 +1572,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8727852/",
       "is_open_access": true,
       "citation_count": 48,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:11730446",
@@ -1574,7 +1613,17 @@
         "PMID:25639576",
         "PMID:30506354",
         "PMID:26032729",
-        "PMID:24270169"
+        "PMID:24270169",
+        "PMID:26975647",
+        "PMID:27936404",
+        "PMID:23910886",
+        "PMID:30346242",
+        "PMID:19622552",
+        "PMID:23269131",
+        "PMID:30782910",
+        "PMID:26404392",
+        "PMID:16394685",
+        "PMID:16540958"
       ],
       "abstract": "Delirium is a serious and complex problem facing critically ill patients, their families, and the health care system. When delirium develops, it is associated with prolonged hospital stays, increased costs, and long-term cognitive impairment in many patients. This article uses a clinical case to discuss our approach to delirium prevention and treatment in the ICU. We believe that an effective strategy to combat delirium requires implementation and adherence to a pain and sedation protocol as part of bundled care, use of a validated tool to detect delirium when present, and a focus on nonpharmacologic care strategies, including reorientation, early mobility, and incorporating family into care when possible. At present, the evidence does not support the routine administration of medications to prevent or treat delirium. A pharmacologic approach may be needed for agitated delirium, and we discuss our evaluation of the evidence for and against particular medications. Although delirium can be a distressing problem, there is evidence that it can be addressed through careful attention to prevention, detection, and minimizing the long-term impact on patients and their families.",
       "text_depth": "abstract_only",
@@ -1606,10 +1655,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8440491/",
       "is_open_access": true,
       "citation_count": 87,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US",
         "AU"
@@ -1681,10 +1731,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13021135/",
       "is_open_access": true,
       "citation_count": 5,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -1735,10 +1786,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2409147/",
       "is_open_access": true,
       "citation_count": 1201,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1805,10 +1857,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 1,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DE"
       ],
@@ -1858,10 +1913,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "DK"
       ],
@@ -1891,14 +1947,40 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 0,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "US"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:17975326",
+        "PMID:26523710",
+        "PMID:28539696",
+        "PMID:30624765",
+        "PMID:15176482",
+        "PMID:27172148",
+        "PMID:31563402",
+        "PMID:27650668",
+        "PMID:28927477",
+        "PMID:25453461",
+        "PMID:22807630",
+        "PMID:17849932",
+        "PMID:21690030",
+        "PMID:31353267",
+        "PMID:30031420",
+        "PMID:21496140",
+        "PMID:30222232",
+        "PMID:18560791",
+        "PMID:16584967",
+        "PMID:26170729",
+        "PMID:1356550",
+        "PMID:24183563"
+      ],
       "abstract": "Chronic brain failure, also known as dementia or major neurocognitive disorder, is a syndrome of progressive functional decline characterized by both cognitive and neuropsychiatric symptoms. It can be conceptualized like other organ failure syndromes and its impact on quality of life can be mitigated with proper treatment. Dementia is a risk factor for delirium, and their symptoms can be similar. Patients with dementia can present with agitation that can lead to injury. Logic and reason are rarely successful when attempting to redirect someone with advanced dementia. Interactions that offer a sense of choice are more likely to succeed.",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -1930,6 +2012,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. Terminology\n\nThe language here is highly contentious. There are exceptions, but in\na long history mental disorders or illnesses have been characterized\nas “evil”, “sinful”, and “willful\nerror” or, at the very least, regarded as unwelcome\n misfortune. [ 1 ] \n With some regularity, conditions listed in the “ Diagnostic\nand Statistical Manual of Mental Disorders ” (DSM) of the\nAmerican Psychiatric Association (APA 2013) and the\n“ International Classification of Disease ” (ICD)\nof the World Health Organization (WHO 2020) have provided new\nclassificatory titles and terminology, such revisions often solely\naimed at reducing negative and stigmatizing associations. Authors\ncited in what follows use “mental disorder”,\n“psychiatric disability”, “psychiatric\ndisorder”, “mental illness”, “madness”,\n“psychopathology”, and “neuro-atypicality”.\nControversy attaches to these terms, as it does to particular\ndiagnostic labels (such as “schizophrenia”). Because some\nwould question whether these mental differences are forms of illness\nor disorder at all, the more neutral but rarely used, “mental\ndifference” perhaps better accommodates each side of this\ncontroversy, so the choice of “disorder” here ",
@@ -1963,6 +2046,7 @@
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "1. History of the issue \n\nQuestions about the nature of conscious awareness have likely been\nasked for as long as there have been humans. Neolithic burial practices\nappear to express spiritual beliefs and provide early evidence for at\nleast minimally reflective thought about the nature of human\nconsciousness (Pearson 1999, Clark and Riel-Salvatore 2001).\nPreliterate cultures have similarly been found invariably to embrace\nsome form of spiritual or at least animist view that indicates a degree\nof reflection about the nature of conscious awareness.\n\nNonetheless, some have argued that consciousness as we know it today\nis a relatively recent historical development that arose sometime after\nthe Homeric era (Jaynes 1974). According to this view, earlier humans\nincluding those who fought the Trojan War did not experience themselves\nas unified internal subjects of their thoughts and actions, at least\nnot in the ways we do today. Others have claimed that even during the\nclassical period, there was no word of ancient Greek that corresponds\nto “consciousness” (Wilkes 1984, 1988, 1995). Though the\nancients had much to say about mental matters, it is less clear whether\nthey had any specific con",
@@ -1995,13 +2079,11 @@
       "open_access_url": "https://n.neurology.org/content/neurology/34/7/939.full.pdf",
       "is_open_access": true,
       "citation_count": 29810,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [
-        "neuroscience_genetics",
-        "psychiatry"
-      ],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [],
       "referenced_work_ids": [
         "W142363866",
@@ -2054,10 +2136,11 @@
       "open_access_url": "https://repository.ubn.ru.nl//bitstream/handle/2066/121229/121229.pdf",
       "is_open_access": true,
       "citation_count": 6061,
-      "primary_discipline": "neuroscience_genetics",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "DE",
         "NL",
@@ -2135,13 +2218,11 @@
       "open_access_url": "https://www.thelancet.com/article/S2215036620301681/pdf",
       "is_open_access": true,
       "citation_count": 6758,
-      "primary_discipline": "sociology_anthropology",
-      "secondary_disciplines": [
-        "psychiatry",
-        "clinical_psychology"
-      ],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE",
         "GB",
@@ -2220,10 +2301,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9012267/pdf/nihms-1762667.pdf",
       "is_open_access": true,
       "citation_count": 1634,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US",
         "IE",
@@ -2298,13 +2380,14 @@
       "open_access_url": "https://link.springer.com/content/pdf/10.1007/s40656-023-00562-x.pdf",
       "is_open_access": true,
       "citation_count": 3,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "philosophy_of_psychiatry",
-        "sociology_anthropology"
+        "psychiatry",
+        "critical_psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
       "author_countries": [
         "NL"
       ],
@@ -2373,10 +2456,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9415264/pdf/",
       "is_open_access": true,
       "citation_count": 497,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -2450,12 +2534,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13527590/pdf/JEP-32-0.pdf",
       "is_open_access": true,
       "citation_count": 0,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "phenomenology",
       "secondary_disciplines": [
-        "psychiatry"
+        "philosophy_of_psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "ES"
       ],
@@ -2519,10 +2604,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9276239/",
       "is_open_access": true,
       "citation_count": 40,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
       "author_countries": [
         "BR"
       ],
@@ -2593,10 +2679,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446432/",
       "is_open_access": true,
       "citation_count": 6,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -2649,10 +2736,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5801894/",
       "is_open_access": true,
       "citation_count": 33,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "SE"
       ],
@@ -2711,10 +2799,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3914563/",
       "is_open_access": true,
       "citation_count": 13,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "NL"
       ],
@@ -2771,10 +2860,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 18,
-      "primary_discipline": "lived_experience_critical",
+      "primary_discipline": "psychiatry",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "GB",
         "AU",
@@ -2809,10 +2899,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 17,
-      "primary_discipline": "lived_experience_critical",
-      "secondary_disciplines": [],
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "phenomenology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "CA"
       ],
@@ -2844,10 +2937,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 8,
-      "primary_discipline": "sociology_anthropology",
+      "primary_discipline": "anthropology",
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
       "author_countries": [
         "ES"
       ],

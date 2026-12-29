@@ -189,11 +189,16 @@ def health() -> dict[str, Any]:
 def get_atlas() -> dict[str, Any]:
     diagnoses = db.list_diagnoses()
     edges = db.list_edges()
+    from backend.models import APPROACH_DISCIPLINES, APPROACH_LABELS, DISCIPLINE_TO_APPROACH
+
     return {
         "diagnoses": [d.model_dump() for d in diagnoses],
         "edges": [e.model_dump() for e in edges],
         "meta": {
             "disciplines": DISCIPLINE_LABELS,
+            "approaches": APPROACH_LABELS,
+            "discipline_to_approach": DISCIPLINE_TO_APPROACH,
+            "approach_disciplines": APPROACH_DISCIPLINES,
             "report_modules": [{"id": mid, "title": title} for mid, title in REPORT_MODULES],
             "total_diagnoses": len(diagnoses),
             "total_edges": len(edges),
@@ -467,7 +472,6 @@ def get_diagnosis_dossier(diagnosis_id: str, run_id: str | None = None) -> dict[
 
     papers, extractions, _ = _load_bibliography(diagnosis_id, target_run_id)
     analysis = db.get_analysis(target_run_id) if target_run_id else None
-    report = db.get_report(target_run_id) if target_run_id else None
     audit = db.get_audit(target_run_id) if target_run_id else None
     hub_res = store.read_core_hub(diagnosis_id)
 
@@ -481,7 +485,6 @@ def get_diagnosis_dossier(diagnosis_id: str, run_id: str | None = None) -> dict[
         "extractions": [e.model_dump() for e in extractions],
         "analysis": analysis.model_dump() if analysis else None,
         "core_hub": hub_res[0].model_dump() if hub_res else None,
-        "report": report.model_dump() if report else None,
         "audit": audit.model_dump() if audit else None,
     }
 

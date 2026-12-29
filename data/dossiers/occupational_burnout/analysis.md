@@ -5,11 +5,12 @@ name: "Occupational Burnout"
 run_id: "wave0_occupational"
 validity_index: 69.2
 controversy_index: 94.0
-cross_discipline_index: 81.4
-research_depth_score: 99.0
+cross_discipline_index: 72.6
+approach_cohesion_index: 42.6
+research_depth_score: 95.6
 research_depth_tier: "Comprehensive"
 weird_pct: 76.9
-generated_from_sha256: "44113ef3591a143974d7bbf9a35e2d5cb796387c3dced7b02f0228fd8164bd12"
+generated_from_sha256: "31a9c0dff21349b19c80117e7127564afbe861c3c51fd75ce66b88ec3af77508"
 computed_at: "2026-12-29T14:16:51.887470+00:00"
 ---
 
@@ -23,25 +24,37 @@ computed_at: "2026-12-29T14:16:51.887470+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 31 (12.4%) |
 | Median Empirical Sample N | 805 |
-| Research Depth Score | 99.0 / 100 (Comprehensive) |
+| Research Depth Score | 95.6 / 100 (Comprehensive) |
 | Corpus Validity Index | 69.2 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion | 81.4 / 100 (1402 resolved links) |
-| BPS Framing Divergence | 42.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 72.6 / 100 (223 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 42.6 / 100 |
+| BPS Framing Divergence | 48.4 / 100 |
 | WEIRD Institutional Share | 76.9% WEIRD / 23.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 22% | 37% | 41% |
+| Psychological | 24% | 32% | 45% |
+| Social & Population | 15% | 40% | 45% |
+| Philosophical & Critical | 15% | 42% | 43% |
+
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | **Overall Corpus** | 20% | 37% | 43% |
-| Epidemiology & Public Health | 14% | 37% | 49% |
-| Clinical Psychology | 15% | 52% | 33% |
-| Psychiatry & Clinical Medicine | 13% | 43% | 44% |
-| Neuroscience & Genetics | 63% | 22% | 15% |
-| Sociology & Anthropology | 6% | 34% | 61% |
-| Philosophy of Psychiatry | 18% | 45% | 38% |
-| Lived Experience & Critical Psychiatry | 6% | 32% | 61% |
+| Psychiatry & Clinical Medicine | 8% | 42% | 50% |
+| Public Health & Policy | 10% | 40% | 50% |
+| Epidemiology | 19% | 40% | 41% |
+| Clinical Psychology | 17% | 36% | 47% |
+| Genetics & Genomics | 60% | 20% | 20% |
+| Cognitive Psychology & Science | 55% | 20% | 25% |
+| Neuroscience | 70% | 22% | 8% |
+| Philosophy of Psychiatry | 15% | 42% | 43% |
+| Developmental Psychology | 50% | 10% | 40% |
 
 ## Multi-Decade Research Trajectory
 

@@ -5,11 +5,12 @@ name: "Avoidant/Restrictive Food Intake Disorder"
 run_id: "survey_arfid"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 85.0
-research_depth_score: 67.7
+cross_discipline_index: 69.9
+approach_cohesion_index: 60.8
+research_depth_score: 64.2
 research_depth_tier: "Moderate"
 weird_pct: 92.8
-generated_from_sha256: "7e5863917ce807043cdafb2737b6d314bd1fe75a2f47a0cd8b699bd2b60e7da7"
+generated_from_sha256: "94d5a4062397c56ad57235db04a73ce5e1cade8b96c57e2d0a881786fee5ea20"
 computed_at: "2026-12-29T14:38:14.570840+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:38:14.570840+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (10.4%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 67.7 / 100 (Moderate) |
+| Research Depth Score | 64.2 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 85.0 / 100 (1211 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 69.9 / 100 (153 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 60.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.8% WEIRD / 7.2% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

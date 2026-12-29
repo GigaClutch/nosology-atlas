@@ -12,17 +12,14 @@ from typing import Any, AsyncIterator
 from backend.agents.analysis import compute_bibliometric_analysis
 from backend.agents.audit import (
     audit_core_hub,
-    audit_diagnosis_report,
     audit_tier_report,
 )
 from backend.agents.discovery import discover_literature
 from backend.agents.extraction import extract_corpus
 from backend.agents.synthesis import (
     repair_core_hub,
-    repair_report_modules,
     repair_tier_report,
     synthesize_core_hub,
-    synthesize_diagnosis_report,
     synthesize_tier_report,
 )
 from backend.config import settings
@@ -31,11 +28,9 @@ from backend.llm.gateway import CostTracker, LLMGateway
 from backend.models import (
     CoreHubReport,
     DiagnosisNode,
-    KeyTakeaway,
     ReaderLevel,
     ResearchDepth,
     ResearchRun,
-    TierModuleContent,
     TierReport,
     utc_now_iso,
 )
@@ -491,141 +486,49 @@ class PipelineOrchestrator:
                     mark_main_stale=False,
                 )
 
-            # Stage 4 & 5: Decoupled Executive Hub (default) OR Legacy All-Tiers Run
-            if include_tiers:
-                if start_idx <= 3 or not prev_run_id:
-                    update_run("synthesis", 74, "running", "Agent 4: Synthesizing 11 modules across all 3 reader levels...")
-                    report = await synthesize_diagnosis_report(
-                        node=node,
-                        run_id=run.run_id,
-                        papers=papers,
-                        extractions=extractions,
-                        analysis=analysis,
-                        llm=self.llm,
-                        tracker=tracker,
-                        emit=emit_stage,
-                    )
-                    self.db.save_report(report)
-                    update_run("synthesis", 88, "done", f"Synthesized {len(report.modules)} modules across 3 tiers.")
-                else:
-                    prev_report = self.db.get_report(prev_run_id)
-                    assert prev_report is not None
-                    report = prev_report.model_copy(update={"run_id": run.run_id})
-                    self.db.save_report(report)
-                    update_run("synthesis", 88, "skipped", "Reused previous synthesis report.")
+            # Stage 4 & 5: Executive Core Hub Synthesis + Independent Audit (Novice/Intermediate/Expert generated on demand or if include_tiers=True)
+            update_run("synthesis", 74, "running", "Agent 4: Synthesizing Executive Hub...")
+            hub = await synthesize_core_hub(
+                node=node,
+                run_id=run.run_id,
+                papers=papers,
+                extractions=extractions,
+                analysis=analysis,
+                llm=self.llm,
+                tracker=tracker,
+                emit=emit_stage,
+            )
+            update_run("synthesis", 88, "done", f"Executive Hub synthesized ({len(hub.key_takeaways)}/11 takeaways).")
 
-                update_run("audit", 92, "running", "Agent 6: Auditing citations, quotes, balance, and tier fidelity...")
-                scorecard, repair_mods = await audit_diagnosis_report(
+            update_run("audit", 92, "running", "Agent 6: Auditing Executive Hub citations, quotes, and epistemic balance...")
+            scorecard, repair_sections = await audit_core_hub(
+                node=node,
+                hub=hub,
+                papers=papers,
+                extractions=extractions,
+                analysis=analysis,
+                llm=self.llm,
+                tracker=tracker,
+                auto_repaired=False,
+                emit=emit_stage,
+            )
+            if repair_sections and (tracker.total_cost_usd + 0.12 < tracker.max_cost_usd):
+                emit_stage("audit", {"message": f"Audit flagged {len(repair_sections)} hub section(s) for targeted auto-repair..."})
+                feedback_lines = list(scorecard.flagged_caveats)
+                for sc in scorecard.epistemic.claim_spot_checks:
+                    if sc.verdict in ("unsupported", "overstated"):
+                        feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
+                hub = await repair_core_hub(
                     node=node,
-                    report=report,
+                    hub=hub,
                     papers=papers,
                     extractions=extractions,
                     analysis=analysis,
+                    audit_feedback="\n".join(feedback_lines),
                     llm=self.llm,
                     tracker=tracker,
-                    auto_repaired=False,
-                    emit=emit_stage,
                 )
-                if repair_mods and (tracker.total_cost_usd + 0.15 < tracker.max_cost_usd):
-                    emit_stage("audit", {"message": f"Audit flagged {len(repair_mods)} module(s) for targeted auto-repair..."})
-                    feedback_lines = list(scorecard.flagged_caveats)
-                    for sc in scorecard.epistemic.claim_spot_checks:
-                        if sc.verdict in ("unsupported", "overstated"):
-                            feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
-                    report = await repair_report_modules(
-                        node=node,
-                        report=report,
-                        papers=papers,
-                        extractions=extractions,
-                        analysis=analysis,
-                        flagged_module_ids=repair_mods,
-                        audit_feedback="\n".join(feedback_lines),
-                        llm=self.llm,
-                        tracker=tracker,
-                    )
-                    self.db.save_report(report)
-                    scorecard, _ = await audit_diagnosis_report(
-                        node=node,
-                        report=report,
-                        papers=papers,
-                        extractions=extractions,
-                        analysis=analysis,
-                        llm=self.llm,
-                        tracker=tracker,
-                        auto_repaired=True,
-                        emit=emit_stage,
-                    )
-
-                _commit_deferred_base_docs()
-
-                # Mirror legacy full report into Storage v2 Core Hub + 3 separate tier documents
-                mod5 = next((m for m in report.modules if m.module_id == "interdisciplinary_interfaces"), None)
-                mod6 = next((m for m in report.modules if m.module_id == "mainstream_vs_fringe"), None)
-                hub = CoreHubReport(
-                    diagnosis_id=node.id,
-                    run_id=run.run_id,
-                    overview_md=report.executive_summary.intermediate,
-                    key_takeaways=[
-                        KeyTakeaway(
-                            dimension_id=m.module_id,
-                            title=m.title,
-                            takeaway=m.summary_takeaway,
-                            citations=m.key_citations[:5],
-                        )
-                        for m in report.modules
-                    ],
-                    discipline_perspectives=mod5.discipline_perspectives if mod5 else [],
-                    theory_comparisons=mod6.theory_comparisons if mod6 else [],
-                    validity_index=report.validity_index,
-                    controversy_index=report.controversy_index,
-                    bps_overall=report.bps_overall,
-                    interdisciplinary_cohesion=report.interdisciplinary_cohesion,
-                    model_used=report.model_used,
-                    revision_count=report.revision_count,
-                )
-                _, main_sha = self.store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=False)
-                for lvl in (ReaderLevel.NOVICE, ReaderLevel.INTERMEDIATE, ReaderLevel.EXPERT):
-                    t_rep = TierReport(
-                        diagnosis_id=node.id,
-                        run_id=run.run_id,
-                        tier=lvl,
-                        executive_summary_md=getattr(report.executive_summary, lvl.value),
-                        modules=[
-                            TierModuleContent(
-                                module_id=m.module_id,
-                                title=m.title,
-                                summary_takeaway=m.summary_takeaway,
-                                body_md=getattr(m, f"{lvl.value}_md"),
-                                key_citations=m.key_citations,
-                            )
-                            for m in report.modules
-                        ],
-                        based_on_main_sha256=main_sha,
-                        model_used=report.model_used,
-                        revision_count=report.revision_count,
-                    )
-                    self.store.write_tier(node=node, tier_report=t_rep)
-                    self.store.write_audit(diagnosis_id=node.id, scope=lvl.value, scorecard=scorecard)
-                    self.db.save_scoped_audit(node.id, lvl.value, scorecard)
-                self.store.write_audit(diagnosis_id=node.id, scope="base", scorecard=scorecard)
-                self.db.save_scoped_audit(node.id, "base", scorecard)
-            else:
-                # Phase 2 Default: Executive Core Hub ONLY (Novice/Intermediate/Expert generated on demand!)
-                update_run("synthesis", 74, "running", "Agent 4: Synthesizing Executive Hub (on-demand tiers skipped)...")
-                hub = await synthesize_core_hub(
-                    node=node,
-                    run_id=run.run_id,
-                    papers=papers,
-                    extractions=extractions,
-                    analysis=analysis,
-                    llm=self.llm,
-                    tracker=tracker,
-                    emit=emit_stage,
-                )
-                update_run("synthesis", 88, "done", f"Executive Hub synthesized ({len(hub.key_takeaways)}/11 takeaways).")
-
-                update_run("audit", 92, "running", "Agent 6: Auditing Executive Hub citations, quotes, and epistemic balance...")
-                scorecard, repair_sections = await audit_core_hub(
+                scorecard, _ = await audit_core_hub(
                     node=node,
                     hub=hub,
                     papers=papers,
@@ -633,41 +536,26 @@ class PipelineOrchestrator:
                     analysis=analysis,
                     llm=self.llm,
                     tracker=tracker,
-                    auto_repaired=False,
+                    auto_repaired=True,
                     emit=emit_stage,
                 )
-                if repair_sections and (tracker.total_cost_usd + 0.12 < tracker.max_cost_usd):
-                    emit_stage("audit", {"message": f"Audit flagged {len(repair_sections)} hub section(s) for targeted auto-repair..."})
-                    feedback_lines = list(scorecard.flagged_caveats)
-                    for sc in scorecard.epistemic.claim_spot_checks:
-                        if sc.verdict in ("unsupported", "overstated"):
-                            feedback_lines.append(f"[{sc.module_id}] {sc.verdict}: {sc.claim} ({sc.note})")
-                    hub = await repair_core_hub(
-                        node=node,
-                        hub=hub,
-                        papers=papers,
-                        extractions=extractions,
-                        analysis=analysis,
-                        audit_feedback="\n".join(feedback_lines),
-                        llm=self.llm,
-                        tracker=tracker,
-                    )
-                    scorecard, _ = await audit_core_hub(
-                        node=node,
-                        hub=hub,
-                        papers=papers,
-                        extractions=extractions,
-                        analysis=analysis,
-                        llm=self.llm,
-                        tracker=tracker,
-                        auto_repaired=True,
-                        emit=emit_stage,
-                    )
 
-                _commit_deferred_base_docs()
-                self.store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=True)
-                self.store.write_audit(diagnosis_id=node.id, scope="base", scorecard=scorecard)
-                self.db.save_scoped_audit(node.id, "base", scorecard)
+            _commit_deferred_base_docs()
+            self.store.write_core_hub(node=node, hub=hub, mark_existing_tiers_stale=True)
+            self.store.write_audit(diagnosis_id=node.id, scope="base", scorecard=scorecard)
+            self.db.save_scoped_audit(node.id, "base", scorecard)
+
+            if include_tiers:
+                for lvl in (ReaderLevel.NOVICE, ReaderLevel.INTERMEDIATE, ReaderLevel.EXPERT):
+                    remaining = max(0.25, tracker.max_cost_usd - tracker.total_cost_usd)
+                    if tracker.total_cost_usd + 0.15 >= tracker.max_cost_usd:
+                        break
+                    tier_run = await self.execute_tier_sync(
+                        diagnosis_id=node.id,
+                        tier=lvl,
+                        max_cost_usd=remaining,
+                    )
+                    tracker.total_cost_usd += tier_run.total_cost_usd
 
             self.db.save_audit(scorecard)
             run.stage_status["audit"] = "done"

@@ -31,9 +31,12 @@ export function GraphCanvas({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const cyRef = useRef<Core | null>(null);
   const onSelectNodeRef = useRef(onSelectNode);
-  onSelectNodeRef.current = onSelectNode;
   const onOpenDossierRef = useRef(onOpenDossier);
-  onOpenDossierRef.current = onOpenDossier;
+
+  useEffect(() => {
+    onSelectNodeRef.current = onSelectNode;
+    onOpenDossierRef.current = onOpenDossier;
+  }, [onSelectNode, onOpenDossier]);
 
   useEffect(() => {
     if (!containerRef.current) return;

@@ -5,11 +5,12 @@ name: "Opioid Use Disorder"
 run_id: "survey_opioid_use_d"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 82.0
-research_depth_score: 74.1
+cross_discipline_index: 60.5
+approach_cohesion_index: 26.1
+research_depth_score: 70.1
 research_depth_tier: "Substantial"
 weird_pct: 98.7
-generated_from_sha256: "8a82a2f152a8a0677891390cc2d8574e230a92c3dbb26b3aa8b19f84ca022ea4"
+generated_from_sha256: "5498d2a1b7e4e9eebe3d2b65b8d282a784136bec7302cd3ed49ad70ee071f965"
 computed_at: "2026-12-29T14:38:01.739077+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:38:01.739077+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.1 / 100 (Substantial) |
+| Research Depth Score | 70.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 82.0 / 100 (1121 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 60.5 / 100 (119 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 26.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 98.7% WEIRD / 1.3% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

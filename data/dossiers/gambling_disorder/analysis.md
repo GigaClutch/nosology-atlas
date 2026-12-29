@@ -5,11 +5,12 @@ name: "Gambling Disorder"
 run_id: "survey_gambling_dis"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 85.4
-research_depth_score: 74.3
+cross_discipline_index: 77.4
+approach_cohesion_index: 43.8
+research_depth_score: 72.3
 research_depth_tier: "Substantial"
 weird_pct: 94.6
-generated_from_sha256: "a50950c8e13dc6981c02c7a827c223a45eed603322397c4528fa20187452cbbf"
+generated_from_sha256: "4bb858680aff07d19ae718dced62f50206a859108c41b0c2d16d969d75c61e42"
 computed_at: "2026-12-29T14:38:04.535441+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:38:04.535441+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.3 / 100 (Substantial) |
+| Research Depth Score | 72.3 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 85.4 / 100 (947 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 77.4 / 100 (235 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.6% WEIRD / 5.4% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

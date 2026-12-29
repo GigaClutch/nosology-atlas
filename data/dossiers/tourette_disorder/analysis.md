@@ -5,11 +5,12 @@ name: "Tourette's Disorder"
 run_id: "wave0_tourette_dis"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 49.8
-research_depth_score: 58.0
+cross_discipline_index: 60.7
+approach_cohesion_index: 29.6
+research_depth_score: 58.5
 research_depth_tier: "Moderate"
 weird_pct: 85.0
-generated_from_sha256: "9523a0eae0a5bf33e5ff3b02aa10eb82167cbdc28b80509fc7520978beec941d"
+generated_from_sha256: "aa4d5cbe59c701f64acd81f8067a4f16d2edaac7104d437bf7dde6d8e7fdf661"
 computed_at: "2026-12-28T21:27:26.273647+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-28T21:27:26.273647+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 58.0 / 100 (Moderate) |
+| Research Depth Score | 58.5 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 49.8 / 100 (400 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 60.7 / 100 (703 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 29.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 85.0% WEIRD / 15.0% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|

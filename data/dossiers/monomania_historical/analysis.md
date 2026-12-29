@@ -5,11 +5,12 @@ name: "Monomania (Historical Construct)"
 run_id: "wave0_monomania_hi"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 60.6
-research_depth_score: 54.9
+cross_discipline_index: 72.7
+approach_cohesion_index: 45.6
+research_depth_score: 56.1
 research_depth_tier: "Moderate"
 weird_pct: 83.9
-generated_from_sha256: "278c36f6c03437d3fa1794311d41f2af79a026f56027627aff1c221beaf6907b"
+generated_from_sha256: "1c82b7a0cb2156a4b5daa26d077ebef00a0e6c1ee1122d707813bfbf30c242f4"
 computed_at: "2026-12-29T08:54:40.332073+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T08:54:40.332073+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 12 (29.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 54.9 / 100 (Moderate) |
+| Research Depth Score | 56.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 60.6 / 100 (251 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 72.7 / 100 (388 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.9% WEIRD / 16.1% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
@@ -54,8 +56,8 @@ computed_at: "2026-12-29T08:54:40.332073+00:00"
 |---|---:|
 | Review Or Commentary | 20 |
 | Historical | 14 |
-| Philosophical Conceptual | 3 |
 | Neuroimaging | 2 |
+| Philosophical Conceptual | 2 |
 | Meta Analysis | 1 |
 | Qualitative | 1 |
 | Epidemiological Cohort | 1 |

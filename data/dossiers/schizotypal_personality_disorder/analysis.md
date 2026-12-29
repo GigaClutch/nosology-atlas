@@ -5,11 +5,12 @@ name: "Schizotypal Personality Disorder"
 run_id: "survey_schizotypal_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 83.6
-research_depth_score: 74.2
+cross_discipline_index: 67.0
+approach_cohesion_index: 26.6
+research_depth_score: 72.5
 research_depth_tier: "Substantial"
 weird_pct: 91.2
-generated_from_sha256: "484c6415320559f6c48f1b96345ae1f1b621a68d38472348e8a36dbaeb94ae31"
+generated_from_sha256: "20bf0ae57e705410a1c7ad9945735006f7a716f044d2f9625b2ece596224adac"
 computed_at: "2026-12-29T14:34:52.721284+00:00"
 ---
 
@@ -23,14 +24,15 @@ computed_at: "2026-12-29T14:34:52.721284+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.2 / 100 (Substantial) |
+| Research Depth Score | 72.5 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion | 83.6 / 100 (908 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.0 / 100 (376 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 26.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.2% WEIRD / 8.8% Non-WEIRD |
 
-## Biopsychosocial Framing by Discipline
+## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
