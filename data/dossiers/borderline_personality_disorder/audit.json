@@ -1,0 +1,109 @@
+{
+  "diagnosis_id": "borderline_personality_disorder",
+  "base": {
+    "diagnosis_id": "borderline_personality_disorder",
+    "run_id": "wave0_borderline_p",
+    "overall_score": 92.6,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 178,
+      "citations_valid": 178,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 63,
+      "quotes_verified": 63,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "BPD shows near-universal comorbidity—83% mood disorders, 85% anxiety disorders, and 78% substance use disorders—and no psychoactive medication consistently improves core BPD symptoms.",
+          "cited_paper_id": "P-5F092EF6DA",
+          "verdict": "supported",
+          "note": "Directly corroborated by [P-5F092EF6DA]'s digest findings and verbatim quotes citing 83% mood, 85% anxiety, and 78% substance use comorbidity alongside no evidence that any psychoactive medication consistently improves core BPD symptoms."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "High lifetime suicide mortality (up to 10%) and frequent diagnostic non-disclosure underscore persistent translational gaps.",
+          "cited_paper_id": "P-BDD0E50A7C",
+          "verdict": "partially_supported",
+          "note": "[P-BDD0E50A7C] verbatim supports that BPD diagnosis is rarely disclosed and 0/11 cases met all quality criteria, but generalizing from a single N=11 French outpatient audit with missing title metadata to broad clinical practice warrants caution."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "In NESARC-III (N = 36,309), identity disturbance, impulsivity, and intense anger predicted other-directed violence whereas abandonment fears predicted self-harm.",
+          "cited_paper_id": "P-B108EDB9F4",
+          "verdict": "supported",
+          "note": "Directly verified by [P-B108EDB9F4]'s NESARC-III (N=36,309) findings and verbatim quote distinguishing identity disturbance, impulsivity, and intense anger for violence toward others versus avoidance of abandonment for self-harm."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Specialized psychotherapies show moderate superiority over TAU (SMD −0.50 to −0.65) and halved suicide attempts in DBT trials, with no single modality clearly outperforming others.",
+          "cited_paper_id": "P-C54B40EFDE",
+          "verdict": "partially_supported",
+          "note": "[P-C54B40EFDE] did halve suicide attempts (HR 2.66, P=.005), but pluralizing 'DBT trials' blurs a single female-only RCT (N=101) with the 75-RCT Cochrane meta-analysis [P-BAC5D08169], which found smaller low-certainty pooled effects on suicide outcomes (SMD −0.34)."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Minority stress elevates self-harm/suicide risk in LGB populations (RR 2.47).",
+          "cited_paper_id": "P-A786CD6FF8",
+          "verdict": "partially_supported",
+          "note": "[P-A786CD6FF8] confirms a twofold excess lifetime suicide attempt risk (RR 2.47) across 25 LGB population studies, but the meta-analysis investigates general LGB mental health rather than BPD-specific cohorts and does not directly test minority stress in BPD."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "Key active debates examine emerging neuromodulation proposals (neurofeedback and TMS) alongside challenges to locationist affective neurobiology and diagnostic boundaries.",
+          "cited_paper_id": "P-5027E36251",
+          "verdict": "supported",
+          "note": "Following Agent 6 surgical repair (previously reversed as challenging 'untested neuromodulation claims'), the wording now accurately reflects [P-5027E36251]'s discussion of neurofeedback and TMS for their potential to enhance outcomes."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "Neuroscience/genetics investigates familial aggregation of impulsivity, emotion dysregulation, and neuroticism alongside frontolimbic and interoceptive circuitry, while exhibiting 82.6% self-citation.",
+          "cited_paper_id": "P-30918BFFC8",
+          "verdict": "supported",
+          "note": "[P-30918BFFC8] directly documents familial aggregation of impulsivity, emotion dysregulation, and neuroticism in 103 BPD probands and 74 first-degree relatives, aligning accurately with the discipline perspective's empirical scope."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "The Autistic Misdiagnosis & Epistemic Overshadowing Critique rests on preliminary qualitative IPA evidence (N = 10) converging with stigma meta-ethnographies, while large-scale misdiagnosis prevalence estimates remain lacking.",
+          "cited_paper_id": "P-76E496165E",
+          "verdict": "supported",
+          "note": "Faithfully matches [P-76E496165E]'s N=10 IPA findings on perceived misdiagnosis, blame-oriented BPD stigma, and diagnostic overshadowing without overclaiming population-level prevalence."
+        }
+      ],
+      "disciplinary_balance_score": 84.0,
+      "disciplinary_balance_note": "All seven disciplinary lenses are substantively articulated with explicit methodological blind spots, fairly weighing psychotherapy, psychiatry, familial/neurobiological mechanisms, gender/trauma sociology, philosophy, and lived-experience stigma. However, corpus-level asymmetry—including 82.6% neuroscience self-citation, general encyclopedia entries for philosophy, and an initially misattributed organizational-management paper in sociology—constrains empirical parity.",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "Mainstream consensus (biosocial model, MBT/DBT) is cleanly distinguished from active debates (cPTSD continuum, gender threshold bias, autistic misdiagnosis) and historical orthodoxy without strawmanning or false equivalence. Minor weakness: extra-academic pop-psychology demonization and abolitionist critiques are largely outside peer-reviewed coverage, and neuromodulation framing in [P-5027E36251] required audit correction.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Agent 6 repair applied (revision_count=1): Removed off-topic business-management paper [P-A6F14ED9A5] (Smith & Tushman, 2005) from sociology_anthropology key_citations and removed the fabricated 'conceptual analyses of institutional framing' method description.",
+      "Agent 6 repair applied (revision_count=1): Corrected reversed framing of [P-5027E36251] in mainstream_vs_fringe from 'challenge... untested neuromodulation claims' to 'examine... emerging neuromodulation proposals (neurofeedback and TMS)'.",
+      "Treatment takeaway pluralizes 'halved suicide attempts in DBT trials' from a single female-only RCT [P-C54B40EFDE] (N=101), obscuring the contrast with Cochrane's low-certainty pooled suicide-outcome effect (SMD −0.34) [P-BAC5D08169].",
+      "Broad claims about routine diagnostic non-disclosure lean heavily on [P-BDD0E50A7C], an N=11 French outpatient audit with missing title metadata.",
+      "Transdiagnostic non-BPD papers (LGB suicide risk [P-A786CD6FF8], cross-national suicide epidemiology [P-96186B7256], and 'iatrogenic' hospitalization wording extrapolated from [P-CEC908C82A]) are synthesized alongside BPD-specific findings without always marking their general scope."
+    ],
+    "limitations": [
+      "Extreme geographic skew: 97.7% WEIRD vs. 2.3% non-WEIRD across 43 coded papers (only one non-Western clinician stigma study [P-9E54C0CBDA]), compounded by predominantly female psychotherapy RCT samples.",
+      "Substantial corpus dilution (~40% non-BPD-specific transdiagnostic, methodological, or off-topic papers, including a 2005 innovation-management paper [P-A6F14ED9A5], CANMAT bipolar guidelines [P-2D392561D6], and Woebot depression/anxiety RCT [P-70EFD1EAFA]), inflating citation totals and bibliometric ratios.",
+      "Low full-text extraction coverage (29.5% full-text; 1 metadata-only record [P-E16B12067D] and 1 untitled N=11 audit [P-BDD0E50A7C]) restricts granular verification of effect sizes and study quality.",
+      "Philosophy of psychiatry coverage relies solely on two general Stanford Encyclopedia entries rather than BPD-specific philosophical scholarship, and lived-experience studies draw on small qualitative samples (N=10–14)."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:11:46.067323+00:00"
+  },
+  "tiers": {}
+}

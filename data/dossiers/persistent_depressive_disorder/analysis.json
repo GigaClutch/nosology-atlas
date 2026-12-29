@@ -1,0 +1,613 @@
+{
+  "diagnosis_id": "persistent_depressive_disorder",
+  "run_id": "wave0_persistent_d",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "persistent_depressive_disorder",
+    "run_id": "wave0_persistent_d",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 112320,
+      "median_citations": 33.0,
+      "median_sample_size": 147,
+      "empirical_with_sample_n": 15,
+      "year_min": 1996,
+      "year_max": 2024
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 65,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 24,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 289,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 1053,
+        "by_discipline": {
+          "clinical_psychology": 1,
+          "psychiatry": 2
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 1308,
+        "by_discipline": {
+          "clinical_psychology": 3,
+          "epidemiology_public_health": 2,
+          "psychiatry": 2,
+          "lived_experience_critical": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 1796,
+        "by_discipline": {
+          "epidemiology_public_health": 7,
+          "sociology_anthropology": 4,
+          "neuroscience_genetics": 2,
+          "clinical_psychology": 3,
+          "psychiatry": 2,
+          "philosophy_of_psychiatry": 3,
+          "lived_experience_critical": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 3644,
+        "by_discipline": {
+          "epidemiology_public_health": 1,
+          "clinical_psychology": 3,
+          "psychiatry": 3,
+          "philosophy_of_psychiatry": 1,
+          "lived_experience_critical": 3
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 9,
+      "clinical_psychology": 10,
+      "neuroscience_genetics": 2,
+      "sociology_anthropology": 4,
+      "philosophy_of_psychiatry": 4,
+      "epidemiology_public_health": 10,
+      "lived_experience_critical": 5
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.433,
+          0.167,
+          0.067,
+          0.133,
+          0.067,
+          0.133,
+          0.0
+        ],
+        [
+          0.226,
+          0.44,
+          0.06,
+          0.167,
+          0.036,
+          0.071,
+          0.0
+        ],
+        [
+          0.133,
+          0.0,
+          0.767,
+          0.033,
+          0.067,
+          0.0,
+          0.0
+        ],
+        [
+          0.233,
+          0.2,
+          0.0,
+          0.333,
+          0.0,
+          0.233,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.16,
+          0.067,
+          0.025,
+          0.118,
+          0.017,
+          0.613,
+          0.0
+        ],
+        [
+          0.609,
+          0.261,
+          0.022,
+          0.022,
+          0.0,
+          0.087,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          13,
+          5,
+          2,
+          4,
+          2,
+          4,
+          0
+        ],
+        [
+          19,
+          37,
+          5,
+          14,
+          3,
+          6,
+          0
+        ],
+        [
+          4,
+          0,
+          23,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          7,
+          6,
+          0,
+          10,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          8,
+          3,
+          14,
+          2,
+          73,
+          0
+        ],
+        [
+          28,
+          12,
+          1,
+          1,
+          0,
+          4,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.433,
+        "clinical_psychology": 0.44,
+        "neuroscience_genetics": 0.767,
+        "sociology_anthropology": 0.333,
+        "epidemiology_public_health": 0.613,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 54.0,
+      "isolated_disciplines": [
+        "neuroscience_genetics"
+      ],
+      "strongest_bridges": [
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.609,
+          "count": 28
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.226,
+          "count": 19
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.16,
+          "count": 19
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.167,
+          "count": 14
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.118,
+          "count": 14
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.261,
+          "count": 12
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.067,
+          "count": 8
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.233,
+          "count": 7
+        }
+      ],
+      "resolved_reference_edges": 339,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.258,
+      "psycho": 0.42,
+      "social": 0.322
+    },
+    "bps_by_discipline": {
+      "epidemiology_public_health": {
+        "bio": 0.315,
+        "psycho": 0.29,
+        "social": 0.395
+      },
+      "sociology_anthropology": {
+        "bio": 0.087,
+        "psycho": 0.35,
+        "social": 0.563
+      },
+      "clinical_psychology": {
+        "bio": 0.17,
+        "psycho": 0.625,
+        "social": 0.205
+      },
+      "neuroscience_genetics": {
+        "bio": 0.75,
+        "psycho": 0.225,
+        "social": 0.025
+      },
+      "psychiatry": {
+        "bio": 0.333,
+        "psycho": 0.389,
+        "social": 0.278
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.263,
+        "psycho": 0.45,
+        "social": 0.287
+      },
+      "lived_experience_critical": {
+        "bio": 0.12,
+        "psycho": 0.44,
+        "social": 0.44
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.217,
+        "psycho": 0.55,
+        "social": 0.233
+      },
+      "2000–2014": {
+        "bio": 0.263,
+        "psycho": 0.422,
+        "social": 0.315
+      },
+      "2015–Present": {
+        "bio": 0.26,
+        "psycho": 0.404,
+        "social": 0.336
+      }
+    },
+    "evidence_pyramid": {
+      "epidemiological_cohort": 17,
+      "meta_analysis": 4,
+      "review_or_commentary": 9,
+      "systematic_review": 2,
+      "rct": 1,
+      "philosophical_conceptual": 4,
+      "historical": 1,
+      "qualitative": 6
+    },
+    "weird_analysis": {
+      "weird_pct": 100.0,
+      "non_weird_pct": 0.0,
+      "unknown_geo_count": 3,
+      "known_geo_count": 41,
+      "by_region": {
+        "North America": 24,
+        "Western & Northern Europe": 11,
+        "Oceania": 3,
+        "Southern & Eastern Europe": 2,
+        "Middle East & North Africa": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 24
+        },
+        {
+          "country": "DE",
+          "count": 5
+        },
+        {
+          "country": "AU",
+          "count": 3
+        },
+        {
+          "country": "NL",
+          "count": 3
+        },
+        {
+          "country": "IT",
+          "count": 2
+        },
+        {
+          "country": "SE",
+          "count": 2
+        },
+        {
+          "country": "IL",
+          "count": 1
+        },
+        {
+          "country": "GB",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 33,
+      "active_debate": 7,
+      "heterodox_minority": 2,
+      "historical": 2
+    },
+    "validity_index": 63.3,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "antisocial_personality_disorder",
+        "target_name": "Antisocial Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-62A2BE8D3C"
+        ]
+      },
+      {
+        "target_id": "conduct_disorder",
+        "target_name": "Conduct Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-62A2BE8D3C"
+        ]
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-9FC610200A"
+        ]
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C021D83359"
+        ]
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-D1D7540E24"
+        ]
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-30BD3E5579"
+        ]
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-966FAB6AFD"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-29T09:08:59.401417+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "antisocial_personality_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "antisocial_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Baseline dysthymia significantly predicted 3-year emergence of modified APD in juvenile detainees.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-62A2BE8D3C"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275226+00:00"
+    },
+    {
+      "id": "conduct_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "conduct_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Co-evaluated with dysthymia, alcohol use disorder, and GAD as longitudinal predictors in detained youths.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-62A2BE8D3C"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275294+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "generalized_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Co-spiked with chronic depression and suicide across Europe following the 2008 economic crisis.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-9FC610200A"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275314+00:00"
+    },
+    {
+      "id": "persistent_depressive_disorder__comorbid_with__post_traumatic_stress_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Local Haitian distress themes overlapped constructs of depression, dysthymia, anxiety, and PTSD.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-D1D7540E24"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275342+00:00"
+    },
+    {
+      "id": "panic_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "panic_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Contrasted with dysthymia in 9-year qualitative recovery processes ('as a coach' vs. 'as a parent').",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-30BD3E5579"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275355+00:00"
+    },
+    {
+      "id": "autism_spectrum_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "persistent_depressive_disorder",
+      "target_id": "autism_spectrum_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Grouped with treatment-resistant/chronic depression as transdiagnostic targets of RO DBT overcontrol interventions.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-966FAB6AFD"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275368+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__persistent_depressive_disorder",
+      "source_id": "major_depressive_disorder",
+      "target_id": "persistent_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": 4.0,
+      "directionality": "bidirectional",
+      "description": "Dysthymia commonly escapes clinical detection until intensified by a superimposed major depressive episode.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-C021D83359"
+      ],
+      "updated_at": "2026-12-29T09:08:59.275328+00:00"
+    }
+  ]
+}

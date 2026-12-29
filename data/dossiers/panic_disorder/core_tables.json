@@ -1,0 +1,159 @@
+{
+  "diagnosis_id": "panic_disorder",
+  "run_id": "wave0_panic_disord",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Frames panic disorder as a chronic, recurrent syndromic disorder (DSM-5-TR F41.0 / ICD-11 6B01) managed via SSRI/SNRI pharmacotherapy, CBT, and careful comorbidity assessment across mood, agoraphobic, and medical mimics (49.5% bio / 32.5% psycho / 18.0% social).",
+      "primary_methods": "Randomized controlled trials, Cochrane pharmacological network meta-analyses, clinical practice guidelines, and ICD/DSM harmonization audits.",
+      "blind_spots": "High disciplinary self-citation (53.7%), reliance on syndromic categories without validated biomarkers, and tension between short-term benzodiazepine trial superiority and long-term prescribing guidelines.",
+      "key_citations": [
+        "P-9D8EA5931F",
+        "P-A315233BDE",
+        "P-FC807101D9",
+        "P-43A187B044",
+        "P-88FEEFAB74"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Conceptualizes panic disorder through catastrophic threat appraisal, interoceptive conditioning, dimensional HiTOP fear spectra, and self-reinforcing cognitive-behavioral symptom networks (22.5% bio / 57.5% psycho / 20.0% social).",
+      "primary_methods": "Placebo-controlled CBT meta-analyses, psychotherapy network meta-analyses, psychometric factor invariance studies, and formal computational network modeling.",
+      "blind_spots": "Substantial self-citation (50.7%), widespread researcher allegiance and waitlist-control bias inflating CBT efficacy estimates, and stagnation in formalizing verbal cognitive theories.",
+      "key_citations": [
+        "P-C6E9330442",
+        "P-3C2641B06B",
+        "P-ED2D8662EA",
+        "P-C165B43EC3",
+        "P-FC17883B18"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates panic and anxiety through frontolimbic-autonomic circuitry, cardiac heart rate variability, RDoC negative-valence startle chronometry, and oxytocinergic gene-environment methylation pathways (76.7% bio / 16.7% psycho / 6.6% social).",
+      "primary_methods": "Neuroimaging, ERP and startle-blink psychophysiology, autonomic HRV measurement, and candidate gene/epigenetic reviews.",
+      "blind_spots": "Persistent failure to achieve diagnostic sensitivity or specificity for any biomarker, non-replication of candidate polymorphisms, and minimal integration of social determinants.",
+      "key_citations": [
+        "P-B373335CBD",
+        "P-215A880285",
+        "P-1916554711",
+        "P-00B9C44384"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines how social institutions, occupational environments, social capital, and stakeholder power shape what counts as psychiatric disease, who seeks care, and how distress is distributed (13.3% bio / 31.7% psycho / 55.0% social).",
+      "primary_methods": "Population stakeholder surveys, longitudinal occupational mixed-methods cohorts, and societal well-being policy analyses.",
+      "blind_spots": "Limited disorder-specific clinical granularity for panic phenomenology and heavy reliance on psychiatric citation frameworks (73.3% citation share toward psychiatry).",
+      "key_citations": [
+        "P-66A7A2F6AF",
+        "P-B64F2E5F17",
+        "P-D1A61289F8"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether panic and affective syndromes are natural kinds or pragmatic theoretical kinds, analyzes interoceptive bodily awareness, and articulates non-reductionist causal symptom-network ontologies (25.0% bio / 51.7% psycho / 23.3% social).",
+      "primary_methods": "Conceptual analysis, philosophy of emotion and bodily sensation, and theoretical modeling of psychiatric ontology.",
+      "blind_spots": "Low direct empirical testing of philosophical distinctions in clinical panic cohorts and limited engagement with clinical implementation barriers.",
+      "key_citations": [
+        "P-32CA3A8314",
+        "P-FAC4C0E8DD",
+        "P-944D2E6425"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global prevalence, age-of-onset continua, childhood adversity risk, suicide mortality hazards, cross-national unmet treatment needs, and implementation outcomes (27.0% bio / 31.6% psycho / 41.4% social).",
+      "primary_methods": "Cross-national WMH-CIDI household surveys, nationwide health insurance registries, large-scale epidemiological meta-analyses, and implementation taxonomies.",
+      "blind_spots": "Lay-administered structured interviews can conflate methodological variance with cross-cultural differences and obscure subthreshold or culturally specific somatic idioms.",
+      "key_citations": [
+        "P-0BEB7C7F4B",
+        "P-F9319ED60E",
+        "P-77DA53C20D",
+        "P-2198BEBB4E",
+        "P-07ABED732C"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers patient narratives of primary-care treatment resistance, skepticism toward antidepressant cycling, postpartum somatic distress, and participatory co-design of accessible interventions (15.0% bio / 48.3% psycho / 36.7% social).",
+      "primary_methods": "Systematic qualitative thematic syntheses, narrative literature reviews, focus groups, and think-aloud usability evaluations.",
+      "blind_spots": "Small corpus footprint (3 papers, 0.0% self-citation), sparse longitudinal follow-up, and underrepresentation of non-Western patient voices.",
+      "key_citations": [
+        "P-01712A5299",
+        "P-0BA34DC9CD",
+        "P-F06EB639CE"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Biopsychosocial Cognitive-Behavioral & Monoaminergic Consensus Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Panic disorder arises from interacting genetic/neurobiological vulnerability, adverse life stress (e.g., childhood maltreatment), and catastrophic threat appraisals of autonomic sensations, treatable with CBT and SSRIs/SNRIs.",
+      "evidence_status": "Supported by extensive RCTs, ACE meta-analyses (pooled OR = 2.2), and clinical guidelines, though placebo-controlled effect sizes for both SSRIs/SNRIs (SMD = -0.30) and CBT (Hedges' g = 0.39) are only small to medium and specific biomarkers remain unidentified.",
+      "mainstream_response": "Forms the backbone of DSM-5-TR, ICD-11, JAMA, and Canadian clinical guidelines, while acknowledging high comorbidity, relapse, and treatment-resistance rates.",
+      "citations": [
+        "P-A315233BDE",
+        "P-FC807101D9",
+        "P-3E1AC15C62",
+        "P-C6E9330442",
+        "P-E8CB87F472"
+      ]
+    },
+    {
+      "theory_name": "Computational Symptom-Network Theory of Panic Disorder",
+      "tier": "active_debate",
+      "core_claim": "Panic disorder is not a latent common-cause disease entity but an alternative stable state of mutually reinforcing biological, cognitive, and avoidance symptoms formalized as a dynamical system.",
+      "evidence_status": "Computational formalization successfully reproduces five core panic phenomena while exposing empirical descriptive gaps in traditional verbal CBT theories, though longitudinal causal validation remains ongoing.",
+      "mainstream_response": "Widely embraced in clinical methodology and philosophy of psychiatry as a rigorous complement to CBT, though clinicians still debate whether network metrics can replace categorical diagnostic utility.",
+      "citations": [
+        "P-32CA3A8314",
+        "P-C165B43EC3"
+      ]
+    },
+    {
+      "theory_name": "Hierarchical Taxonomy of Psychopathology (HiTOP) Fear Spectrum",
+      "tier": "active_debate",
+      "core_claim": "Panic disorder belongs dimensionally within an empirical Internalizing-Fear spectrum alongside agoraphobia and phobias, resolving DSM/ICD arbitrary thresholds, comorbidity artifacts, and diagnostic instability.",
+      "evidence_status": "Strong psychometric replication of hierarchical symptom covariation across large samples, while biological specificity and routine clinical workflow integration remain under development.",
+      "mainstream_response": "Increasingly influential in psychiatric nosology research and aligned with ICD/DSM harmonization discussions, yet categorical systems retain institutional dominance in healthcare billing and clinical trials.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-43A187B044"
+      ]
+    },
+    {
+      "theory_name": "RDoC Negative Valence Chronometry Framework",
+      "tier": "active_debate",
+      "core_claim": "Panic disorder should be investigated via transdiagnostic neurobehavioral threat-processing dimensions measured through event-related potential and startle-blink time course rather than DSM diagnostic labels.",
+      "evidence_status": "Startle reactivity reliably differentiates fear-based disorders (panic disorder, social phobia) from distress-based GAD, but ERP reproducibility requires stricter methodological standardization.",
+      "mainstream_response": "Supported by NIMH neurobiology programs for dissecting transdiagnostic fear circuitry, though critics note limited bedside diagnostic sensitivity and weak translation to primary care.",
+      "citations": [
+        "P-B373335CBD",
+        "P-215A880285"
+      ]
+    },
+    {
+      "theory_name": "Polyvagal Theory & Cardiac Coherence (HRV) Regulation Models",
+      "tier": "active_debate",
+      "core_claim": "Afferent signaling from the intrinsic cardiac nervous system and vagal heart rate variability rhythms govern frontolimbic threat regulation, with resonance breathing and cardiac coherence restoring physiological stability.",
+      "evidence_status": "Reduced HRV as a transdiagnostic index of impaired autonomic regulatory capacity is empirically supported, whereas polyvagal phylogenetic claims and HeartMath coherence constructs remain contested.",
+      "mainstream_response": "Mainstream autonomic neuroscience accepts neurovisceral integration and HRV metrics as physiological correlates, while maintaining skepticism toward broad clinical claims of polyvagal and coherence biofeedback models.",
+      "citations": [
+        "P-1916554711"
+      ]
+    },
+    {
+      "theory_name": "Unmonitored Herbal & Nutraceutical Self-Treatment",
+      "tier": "heterodox_minority",
+      "core_claim": "Herbal remedies and natural supplements offer safer, balanced alternatives to orthodox psychiatric pharmaceuticals for managing physical and emotional distress.",
+      "evidence_status": "Relied upon by up to 80% of populations globally and widely purchased in Western markets, yet most products lack rigorous clinical trials, quality standardization, and safety monitoring.",
+      "mainstream_response": "Public health authorities warn of unmonitored adverse reactions, inadequate labeling, and dangerous herb-drug interactions with conventional psychotropic medications.",
+      "citations": [
+        "P-1EE09F6602"
+      ]
+    }
+  ]
+}

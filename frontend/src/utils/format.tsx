@@ -105,22 +105,29 @@ export function RichMarkdown({
   if (!text) return null;
 
   const renderInline = (line: string, keyPrefix: string): React.ReactNode[] => {
-    const tokenRegex = /(\[P-[A-Z0-9]{6,16}\]|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+    const tokenRegex = /(\[P-[A-Z0-9]{6,16}(?:\s*[;,]\s*P-[A-Z0-9]{6,16})*\]|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
     const parts = line.split(tokenRegex);
     return parts.map((part, idx) => {
       const k = `${keyPrefix}-${idx}`;
-      if (/^\[P-[A-Z0-9]{6,16}\]$/.test(part)) {
-        const pid = part.slice(1, -1);
+      if (/^\[P-[A-Z0-9]{6,16}(?:\s*[;,]\s*P-[A-Z0-9]{6,16})*\]$/.test(part)) {
+        const pids = part
+          .slice(1, -1)
+          .split(/\s*[;,]\s*/)
+          .filter(Boolean);
         return (
-          <button
-            key={k}
-            type="button"
-            className="cite-btn"
-            title={`Inspect verified source ${pid}`}
-            onClick={() => onCiteClick?.(pid)}
-          >
-            {pid}
-          </button>
+          <React.Fragment key={k}>
+            {pids.map((pid, pi) => (
+              <button
+                key={`${k}-c-${pi}`}
+                type="button"
+                className="cite-btn"
+                title={`Inspect verified source ${pid}`}
+                onClick={() => onCiteClick?.(pid)}
+              >
+                {pid}
+              </button>
+            ))}
+          </React.Fragment>
         );
       }
       if (part.startsWith('**') && part.endsWith('**')) {

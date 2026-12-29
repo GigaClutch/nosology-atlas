@@ -1,0 +1,169 @@
+{
+  "diagnosis_id": "anorexia_nervosa",
+  "run_id": "wave0_anorexia_ner",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Treats anorexia nervosa as a high-mortality, medically urgent psychiatric syndrome requiring early detection, refeeding risk management, nutritional restoration, and psychotherapeutic care despite marked treatment resistance (39.2% bio / 38.3% psycho / 22.5% social).",
+      "primary_methods": "Clinical narrative reviews, pediatric/primary-care practice guides, systematic developmental reviews, and multidisciplinary inpatient clinician interviews.",
+      "blind_spots": "Extreme disciplinary insularity (82.4% self-citation, flagged as the lone isolated discipline), inconsistent clinician training in adolescent underweight management, and limited pharmacological efficacy.",
+      "key_citations": [
+        "P-198A38C148",
+        "P-8141C4ED24",
+        "P-DD1C0C7596",
+        "P-72CBF944DA",
+        "P-CB0E80E1A5"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Focuses on family relational dynamics in FBT (parental warmth rather than hostility) and cognitive-interpersonal mechanisms of severe distress and acquired suicide capability (12.5% bio / 50.0% psycho / 37.5% social).",
+      "primary_methods": "Randomized controlled treatment-process trials (expressed emotion in FBT) and formal psychological theory development.",
+      "blind_spots": "Small footprint in the retrieved corpus (2 papers) with low self-citation (7.7%) and limited integration of metabolic-genomic mechanisms.",
+      "key_citations": [
+        "P-47EB2D8050",
+        "P-F698CBD99C"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Reconceptualizes anorexia nervosa as a heritable metabo-psychiatric disorder shaped by polygenic anthropometric-psychiatric loci, cross-disorder neurodevelopmental pleiotropy, transdiagnostic neural circuitry, and gut-brain microbiota pathways (82.5% bio / 11.3% psycho / 6.2% social).",
+      "primary_methods": "Large-scale GWAS meta-analyses, two-sample Mendelian randomization platforms, transdiagnostic neuroimaging reviews, and preclinical microbiome models.",
+      "blind_spots": "Minimal social-environmental modeling (6.2% social), reverse-causality confounding from acute starvation in neuroimaging and microbiome data, and small-sample statistical power issues across neuroscience.",
+      "key_citations": [
+        "P-73B4299F61",
+        "P-A9F3A56515",
+        "P-CE7813F4B6",
+        "P-69B46B4A91",
+        "P-8415EC2E38"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines gendered stereotypes obscuring male and LGBTQ+ eating disorders, sensationalistic news media framing, evolutionary appearance pressures, and structural biases in public recognition (23.0% bio / 27.0% psycho / 50.0% social).",
+      "primary_methods": "Qualitative media frame analysis, cross-cultural survey synthesis, and gender-disaggregated narrative reviews.",
+      "blind_spots": "Limited integration with acute medical refeeding risks and polygenic metabolic biology.",
+      "key_citations": [
+        "P-291BAA0B29",
+        "P-FBED0595C1",
+        "P-DAECD8C30C",
+        "P-6D557E2535"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Analyzes personal autonomy and decision-making authenticity in treatment refusal, the bioethical defensibility of harm reduction in SEAN, feminist critiques of bodily objectification, and phenomenology of hunger and bodily awareness (18.8% bio / 42.5% psycho / 38.7% social).",
+      "primary_methods": "Applied bioethics, conceptual philosophy of autonomy and embodiment, and feminist philosophical genealogy.",
+      "blind_spots": "High internal self-citation (55.6%) and limited empirical testing of ethical criteria in diverse clinical populations.",
+      "key_citations": [
+        "P-D39AB6DEFF",
+        "P-BD238B0AE0",
+        "P-6EFB8A8001",
+        "P-944D2E6425"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global DALYs, YLDs, and cause-specific eating-disorder YLLs, maps adolescent peak onset across 192 population cohorts, and builds standardized multi-site data infrastructure (44.4% bio / 20.4% psycho / 35.2% social).",
+      "primary_methods": "Global Burden of Disease Bayesian meta-regression (DisMod-MR/CODEm), global onset meta-analyses, national comorbidity surveys, and research informatics consortia.",
+      "blind_spots": "Severe under-capture of suicide and medical-complication deaths from anorexia in vital registration registries, plus zero vital registration data in 27 countries.",
+      "key_citations": [
+        "P-FE08BD579D",
+        "P-0BEB7C7F4B",
+        "P-DC2A665B0F",
+        "P-2F79564127",
+        "P-6F757E3E15"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Foregrounds patient agency, epistemic injustice around 'not sick enough' weight bias, inpatient alienation ('living in a bubble'), perinatal relapse, and opposition to 'chronic' and 'terminal anorexia' labels (12.5% bio / 47.5% psycho / 40.0% social).",
+      "primary_methods": "Interpretive phenomenological analysis, narrative inquiry, qualitative meta-ethnography, focus groups, and first-person critical testimony.",
+      "blind_spots": "Small qualitative sample sizes (n = 7–159), near-zero internal self-citation (2.1%), and exclusive concentration in Western high-income settings.",
+      "key_citations": [
+        "P-B1E2B8722A",
+        "P-A60305424F",
+        "P-B20A76DAFA",
+        "P-53EF06D1B4",
+        "P-CBF20BF369",
+        "P-BE7BE608F1"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Metabo-Psychiatric & Multifactorial Developmental Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Anorexia nervosa arises from interacting polygenic psychiatric and metabolic/anthropometric vulnerabilities alongside developmental stressors, body dissatisfaction, and sociocultural triggers, treated primarily via nutritional restoration and family-based therapy.",
+      "evidence_status": "Supported by eight genome-wide significant AN loci, cross-disorder PGC pleiotropy (N = 727,126), FBT clinical RCTs, and global epidemiology, though causal longitudinal childhood pathways and effective pharmacotherapies remain lacking.",
+      "mainstream_response": "Represents the contemporary clinical and scientific consensus replacing outdated purely psychogenic or parent-blaming models.",
+      "citations": [
+        "P-73B4299F61",
+        "P-A9F3A56515",
+        "P-DD1C0C7596",
+        "P-47EB2D8050",
+        "P-72CBF944DA"
+      ]
+    },
+    {
+      "theory_name": "Harm-Reduction Care Model for Severe and Enduring AN (SEAN)",
+      "tier": "active_debate",
+      "core_claim": "For patients with longstanding (6–12+ years) treatment-refractory anorexia nervosa, shifting goals from curative full weight restoration toward medical stabilization, agency, and quality of life is ethically defensible.",
+      "evidence_status": "Grounded in bioethical analysis and qualitative patient testimony emphasizing agency and dignity, though rigorous long-term comparative clinical trials against curative inpatient protocols are scarce.",
+      "mainstream_response": "Actively debated in psychiatry and bioethics: supporters see pragmatic relief from coercive cycling, whereas critics worry about prematurely conceding recovery potential.",
+      "citations": [
+        "P-BD238B0AE0",
+        "P-B20A76DAFA",
+        "P-BE7BE608F1",
+        "P-D39AB6DEFF"
+      ]
+    },
+    {
+      "theory_name": "Weight-Inclusive / Non-BMI-Centric Nosology & Recovery Framework",
+      "tier": "active_debate",
+      "core_claim": "Low body weight and BMI thresholds should not serve as gatekeeping criteria for diagnosing severity or defining recovery in restrictive eating disorders, given medical danger in atypical AN and iatrogenic harm of 'not sick enough' invalidation.",
+      "evidence_status": "Backed by rising clinical reports of atypical AN in primary care and converging qualitative studies of service users and therapists, though standardized non-BMI outcome metrics remain under development.",
+      "mainstream_response": "Increasingly acknowledged in adolescent guidelines urging awareness of weight bias, yet DSM/ICD criteria and research recovery benchmarks continue to weigh BMI heavily.",
+      "citations": [
+        "P-DD1C0C7596",
+        "P-A60305424F",
+        "P-53EF06D1B4",
+        "P-B20A76DAFA"
+      ]
+    },
+    {
+      "theory_name": "Microbiota-Gut-Brain Axis Dysbiosis Model",
+      "tier": "active_debate",
+      "core_claim": "Altered gut microbial composition and metabolites modulate vagal, immune, and tryptophan signaling to influence mood, appetite, and maintenance of anorexia nervosa.",
+      "evidence_status": "Supported by preclinical animal studies linking microbiota to neurodevelopment and stress reactivity, but human evidence remains preliminary and heavily confounded by starvation and diet.",
+      "mainstream_response": "Viewed as a promising adjunct research avenue alongside functional genomics, while experts caution against inferring causality or premature probiotic treatments.",
+      "citations": [
+        "P-CE7813F4B6",
+        "P-A7A65530A4",
+        "P-73B4299F61"
+      ]
+    },
+    {
+      "theory_name": "'Terminal Anorexia' Diagnostic Subtype Proposal",
+      "tier": "heterodox_minority",
+      "core_claim": "Proposes formalizing a 'terminal anorexia' clinical category for medically compromised longstanding patients to permit palliative pathways or cessation of life-prolonging nutritional intervention.",
+      "evidence_status": "Lacks agreed clinical definition, empirical prognostic validity, or diagnostic consensus; lived-experience testimony documents real-world circulation among vulnerable young sufferers with severe harm.",
+      "mainstream_response": "Strongly contested and widely rejected by lived-experience advocates and many clinicians over hope destruction, collusion with eating-disorder cognition, and lethal ethical precedents.",
+      "citations": [
+        "P-CBF20BF369"
+      ]
+    },
+    {
+      "theory_name": "Evolutionary Sexual-Selection & Intrasexual Competition Hypothesis",
+      "tier": "historical",
+      "core_claim": "Cross-cultural evolutionary sex asymmetries in mate valuation of youth and physical attractiveness drive female intrasexual appearance competition underlying extreme thinness pursuits.",
+      "evidence_status": "Cross-cultural mate-preference surveys (37 cultures, N = 10,047) establish sex-differentiated attractiveness preferences, but direct explanatory power for clinical anorexia nervosa is speculative and cannot account for male AN or metabolic genetics.",
+      "mainstream_response": "Largely superseded by multifactorial metabo-psychiatric and intersectional sociocultural frameworks, while feminist scholars interpret body policing through historical social power rather than evolutionary inevitability.",
+      "citations": [
+        "P-6D557E2535",
+        "P-6EFB8A8001",
+        "P-291BAA0B29"
+      ]
+    }
+  ]
+}

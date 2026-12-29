@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "occupational_burnout",
+  "base": {
+    "diagnosis_id": "occupational_burnout",
+    "run_id": "wave0_occupational",
+    "overall_score": 90.3,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 137,
+      "citations_valid": 137,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 60,
+      "quotes_verified": 60,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "A JAMA review of 182 physician studies (N = 109,628 across 45 countries) documented at least 142 unique burnout definitions yielding prevalence estimates from 0% to 80.5%.",
+          "cited_paper_id": "P-AB8C298DA0",
+          "verdict": "supported",
+          "note": "P-AB8C298DA0 verbatim confirms 182 physician studies across 45 countries (N = 109,628), at least 142 unique burnout definitions, and overall prevalence ranging from 0% to 80.5%."
+        },
+        {
+          "module_id": "overview",
+          "claim": "Burnout's health and safety harms are backed by large-scale meta-analytic, prospective, and cross-sectional/Mendelian randomization evidence (repaired from original 'massive prospective evidence' mischaracterizing P-D030BF148B and P-F237C8A03B).",
+          "cited_paper_id": "P-D030BF148B",
+          "verdict": "supported",
+          "note": "After repairing the original draft's inaccurate 'massive prospective evidence' description, P-D030BF148B is accurately characterized as cross-sectional (N=6,694 Beijing nurses) plus Mendelian randomization of genetically predicted fatigue on chronic back pain (IVW OR=2.60), alongside truly prospective cohorts (P-A79544B975, P-050E3C1952)."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "In a prospective cohort of pediatric residents, depression—not burnout—predicted 6.2x higher medication error rates.",
+          "cited_paper_id": "P-FB7B6B1DF0",
+          "verdict": "supported",
+          "note": "P-FB7B6B1DF0 verbatim reports depressed residents made 6.2 times as many medication errors per resident month, while burnout did not correlate with increased medical errors."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "The hypothesis that DEX-CRH HPA-axis testing separates exhaustion disorder from major depressive disorder via hypocortisolism was refuted in 2024.",
+          "cited_paper_id": "P-0639845651",
+          "verdict": "partially_supported",
+          "note": "P-0639845651 found Exhaustion Disorder outpatients (n=23) were DEX-CRH non-suppressors indistinguishable from MDD inpatients (n=30) in cortisol and ACTH; however, calling the hypothesis definitively 'refuted' from a single small (N=53) inpatient-vs-outpatient comparison overstates statistical finality (better qualified in Theory Comparisons)."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "A 1980–2005 systematic review identified no burnout studies among U.S. and Canadian medical students (repaired from original global claim that 'zero medical-student burnout studies existed before 2005').",
+          "cited_paper_id": "P-BD1C2FA309",
+          "verdict": "supported",
+          "note": "After repairing the original geographic overclaim, P-BD1C2FA309 verbatim supports that no burnout studies were identified in its 1980–2005 systematic review of U.S. and Canadian medical students."
+        },
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "Cross-discipline cohesion unites organizational sociology, epidemiology, psychiatry, and human-factors safety science—from nurse staffing and midwife continuity models to oncology SPIKES communication training.",
+          "cited_paper_id": "P-C924C663B2",
+          "verdict": "partially_supported",
+          "note": "While P-F237C8A03B directly links nurse burnout to patient safety, neither P-C924C663B2 (oncology bad-news delivery confidence) nor P-AB04D8E35C (midwife continuity Cochrane review on childbearing outcomes) documents direct burnout endpoints in the Source Paper Digest."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Italian clinical research coordinators tied burnout chiefly to precarious contracts (31.2%), workload (20.5%), and lack of skills recognition (17.8%), while Saudi pharmacy staff linked medication errors to organizational design.",
+          "cited_paper_id": "P-BFB88584D0",
+          "verdict": "supported",
+          "note": "P-BFB88584D0 verbatim reports contract type (31.2%), workload (20.5%), and lack of skills recognition (17.8%) as top stressors, and paired citation P-AFE9CA1D8B verbatim confirms organizational factors made a major contribution to medication safety and staff wellbeing."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Standalone Individual Emotional Intelligence Lecture Training claims brief didactic EI training suffices to substantially improve hospital nurses' general health, supported only by a small single-center trial with anomalous reporting metrics.",
+          "cited_paper_id": "P-7A70EF7B1F",
+          "verdict": "overstated",
+          "note": "P-7A70EF7B1F is a small Iranian nurse RCT (N=135) evaluating brief EI lectures for general health promotion without burnout endpoints, but characterizing it as claiming EI lectures 'suffice' in unsafe workplaces mildly strawmans the trial, and 'anomalous reporting metrics' is uncorroborated in the Source Paper Digest."
+        }
+      ],
+      "disciplinary_balance_score": 87.0,
+      "disciplinary_balance_note": "All seven disciplinary lenses are active and tightly bridged (cohesion 66.3, zero isolated disciplines), fairly integrating JD-R organizational sociology, occupational epidemiology, psychometric psychology, endocrine/genetic neuroscience, philosophy of disease/well-being, psychiatry, and international qualitative narratives. Balance leans heavily toward healthcare professions over blue-collar, retail, or gig-economy sectors.",
+      "fringe_fairness_score": 79.0,
+      "fringe_fairness_note": "Mainstream JD-R/ICD-11 frameworks and active clinical debates (burnout-depression overlap, BAT vs. MBI, Swedish Exhaustion Disorder, DEX-CRH HPA-axis testing) are adjudicated evenly without false equivalence. However, classifying an Iranian general-health EI lecture RCT [P-7A70EF7B1F] as 'heterodox_minority' and framing it as claiming brief lectures 'suffice' slightly misclassifies and strawmans a routine individual-level intervention while missing genuine fringe claims (e.g., 'adrenal fatigue').",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor repairs (revision_count=1): Corrected study-design mischaracterization in overview_md calling cross-sectional/MR study [P-D030BF148B] and largely cross-sectional nurse meta-analysis [P-F237C8A03B] 'massive prospective evidence', and scoped [P-BD1C2FA309] in historical_trajectory accurately to U.S. and Canadian medical students (1980–2005) instead of claiming zero global studies before 2005.",
+      "Describing the HPA-axis hypocortisolism biomarker hypothesis as definitively 'refuted' [P-0639845651] overstates certainty from a single small (N=53) inpatient MDD vs. outpatient ED comparison.",
+      "Theory Comparison for [P-7A70EF7B1F] cites 'anomalous reporting metrics' not verifiable in the Source Paper Digest and mildly strawmans the study as claiming EI lectures 'suffice' against organizational hazards.",
+      "Two peripheral corpus anchors cited in interdisciplinary_interfaces—oncology SPIKES [P-C924C663B2] and midwife continuity [P-AB04D8E35C]—lack explicit burnout outcome findings in the digest."
+    ],
+    "limitations": [
+      "Pronounced occupational skew toward healthcare workers (physicians, nurses, residents, medical students, pharmacists, intensivists) with sparse representation of non-healthcare industrial, service, informal, or gig-economy labor.",
+      "Extreme measurement non-standardization across the underlying literature (142 physician definitions; ~88% reliance on MBI despite psychometric flaws) and predominance of cross-sectional surveys limit prevalence pooling and causal inference [P-AB8C298DA0, P-B60D132AD3, P-CB6EF34145].",
+      "Corpus authorship remains 78.0% WEIRD despite stronger non-Western sampling than comparable dossiers, while WHO projects the steepest workforce shortfalls (18 million by 2030) in low- and lower-middle-income countries [P-4787456DDC].",
+      "Genuine heterodox or fringe burnout discourses (such as popular 'adrenal fatigue' endocrinology claims or radical construct-abolitionist critiques) are absent from the corpus."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:19:56.136188+00:00"
+  },
+  "tiers": {}
+}

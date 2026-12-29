@@ -1,0 +1,111 @@
+{
+  "diagnosis_id": "generalized_anxiety_disorder",
+  "base": {
+    "diagnosis_id": "generalized_anxiety_disorder",
+    "run_id": "wave0_generalized_",
+    "overall_score": 91.1,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 151,
+      "citations_valid": 151,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 65,
+      "quotes_verified": 65,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 6,
+      "missing_disciplines": [
+        "lived_experience_critical"
+      ],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "the GAD-7 shows high diagnostic accuracy (89% sensitivity, 82% specificity), separates GAD from depression as an independent factor",
+          "cited_paper_id": "P-03A5355126",
+          "verdict": "supported",
+          "note": "Directly verified against P-03A5355126's verbatim quotes reporting 89% sensitivity, 82% specificity, and factor-analytic separation of GAD from depression across 2,740 primary-care patients."
+        },
+        {
+          "module_id": "overview",
+          "claim": "71.7% of Chinese MDD outpatients met GAD criteria",
+          "cited_paper_id": "P-F2CFE0F3A3",
+          "verdict": "supported",
+          "note": "Verified verbatim against P-F2CFE0F3A3 ('667 patients were diagnosed with MDD, of 71.7% of whom had GAD'), illustrating severe clinical comorbidity."
+        },
+        {
+          "module_id": "overview",
+          "claim": "social/epidemiological research exposes racism (r = -.23 across 293 studies)",
+          "cited_paper_id": "P-B002E016E3",
+          "verdict": "partially_supported",
+          "note": "P-B002E016E3 reports r = -.23 (k = 227 within 293 studies) for pooled negative mental health (depression, anxiety, stress combined) rather than GAD diagnosis specifically, slightly compressing construct specificity."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "bias sensitivity eliminated relaxation therapy's advantage [P-5F05877023]",
+          "cited_paper_id": "P-5F05877023",
+          "verdict": "supported",
+          "note": "Directly matches P-5F05877023's verbatim quote showing relaxation therapy lost superiority over treatment as usual (SMD = -0.47, 95% CI -1.18 to 0.23) once high-risk-of-bias RCTs were excluded."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "MBSR improves stress reactivity [P-08B6C2DC24]",
+          "cited_paper_id": "P-08B6C2DC24",
+          "verdict": "supported",
+          "note": "Verified against P-08B6C2DC24's verbatim quote reporting greater TSST stress-challenge anxiety reductions for MBSR over Stress Management Education (P < .05), though the takeaway omits that primary HAMA reductions were equivalent between arms."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "non-WEIRD chronic-illness scale validations in Chinese HIV care (converging with GAD-7) [P-5386E6FF5E] and Indian lupus cohorts [P-1201D70CB8]",
+          "cited_paper_id": "P-1201D70CB8",
+          "verdict": "partially_supported",
+          "note": "After audit repair correcting an initial misattribution claiming these validated GAD-7, the text accurately reflects that P-1201D70CB8 validated Hindi LupusPRO; however, its digest provides no GAD-specific findings, showing tangential corpus fit."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "neuroscience_genetics contrasts biomarker-absent anxiety with biomarker-staged neurodegeneration",
+          "cited_paper_id": "P-033219A776",
+          "verdict": "partially_supported",
+          "note": "P-033219A776 is a preclinical Alzheimer's subjective cognitive decline framework rather than an empirical GAD study; relying on it as half of the 2-paper neuroscience_genetics base underscores the near-absence of GAD neuroimaging and genetics in the corpus."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "psilocybin showed ~80% 6-month response in cancer anxiety (N = 51) but lacks primary GAD trials",
+          "cited_paper_id": "P-72EC2A2713",
+          "verdict": "supported",
+          "note": "Accurately captures P-72EC2A2713's ~80% 6-month sustained response in N = 51 patients with life-threatening cancer while properly flagging the absence of primary GAD RCTs."
+        }
+      ],
+      "disciplinary_balance_score": 78.0,
+      "disciplinary_balance_note": "The synthesis is commendably transparent about its own disciplinary blind spots, explicitly flagging the 1-paper lived-experience footprint and 2-paper neuroscience footprint. Nevertheless, the underlying corpus is heavily skewed toward clinical psychology and psychometric psychiatry while lacking any qualitative GAD lived-experience interviews, GAD GWAS/fMRI studies, or ethnographic sociology of worry.",
+      "fringe_fairness_score": 85.0,
+      "fringe_fairness_note": "All 37 mainstream_consensus, 6 active_debate, and 1 historical papers are mapped accurately to their epistemic tiers, treating HiTOP/RDoC dissolution, anti-natural-kind philosophy, neurodiversity (N+4), mindfulness limits, and psilocybin without strawmanning or false equivalence. Fairness is constrained only by the corpus's complete absence of heterodox_minority or fringe_unvalidated work (e.g., critical-psychiatry critiques of GAD diagnostic expansion or benzodiazepine-withdrawal advocacy).",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Audit repair (revision_count=1): Corrected a misattribution in cross_cultural_demographic that described P-5386E6FF5E (Chinese HIV/AIDS Stress Scale validation) and P-1201D70CB8 (Hindi LupusPRO validation) as cross-cultural validations of the GAD-7 itself; re-verified via mech-audit (151/151 citations, 65/65 quotes).",
+      "Treatment nuance omitted in treatment_landscape: highlights MBSR's stress-reactivity gain in P-08B6C2DC24 without noting that MBSR did not outperform active Stress Management Education on the primary HAMA outcome.",
+      "Uncited global baseline figures (3.2% 12-month, 6.2% lifetime) in Overview sentence 1 and broad pooling of non-GAD-specific negative mental health effect size (r = -.23 in P-B002E016E3) into GAD social epidemiology.",
+      "Tangential medical/instrument papers (DC/TMD P-8F61E76BC3, preclinical Alzheimer's P-033219A776, Hindi LupusPRO P-1201D70CB8, Chinese HIV Stress Scale P-5386E6FF5E) are stretched to populate interdisciplinary and cross-cultural modules."
+    ],
+    "limitations": [
+      "Near-total absence of primary GAD neuroscience and genetics: only 2 papers are coded neuroscience_genetics, one of which (P-033219A776) is a preclinical Alzheimer's disease conceptual framework, leaving zero GAD GWAS and zero GAD fMRI meta-analyses in the corpus.",
+      "Complete absence of qualitative first-person lived-experience scholarship on chronic generalized worry (the sole lived_experience_critical paper, P-525C9584B5, is a quantitative UK neurodiversity bifactor survey).",
+      "Substantial corpus dilution (~10 of 44 papers are tangential chronic-illness scale validations, jaw-pain/TBI/suicide/trichotillomania studies, or general clinical interviews) and 85.4% WEIRD geographic skew.",
+      "Zero heterodox_minority or fringe_unvalidated papers, omitting critical-psychiatry debates over pharmaceutical market expansion of GAD, benzodiazepine dependence/withdrawal lived critiques, and unvalidated somatic/microbiome anxiety claims.",
+      "Sparse catalog representation (<2 papers) in: Lived Experience & Critical Psychiatry."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T08:55:42.689621+00:00"
+  },
+  "tiers": {}
+}

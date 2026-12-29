@@ -1,0 +1,484 @@
+{
+  "diagnosis_id": "occupational_burnout",
+  "run_id": "wave0_occupational",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "occupational_burnout",
+    "run_id": "wave0_occupational",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 91346,
+      "median_citations": 188.5,
+      "median_sample_size": 805,
+      "empirical_with_sample_n": 21,
+      "year_min": 2000,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 2,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 4,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 25,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 56,
+        "by_discipline": {}
+      },
+      {
+        "decade": "2000s",
+        "total": 592,
+        "by_discipline": {
+          "epidemiology_public_health": 1,
+          "sociology_anthropology": 4,
+          "psychiatry": 2,
+          "clinical_psychology": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 3471,
+        "by_discipline": {
+          "epidemiology_public_health": 5,
+          "neuroscience_genetics": 4,
+          "psychiatry": 2,
+          "clinical_psychology": 1,
+          "sociology_anthropology": 2,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 14346,
+        "by_discipline": {
+          "epidemiology_public_health": 7,
+          "clinical_psychology": 4,
+          "psychiatry": 1,
+          "neuroscience_genetics": 3,
+          "sociology_anthropology": 1,
+          "lived_experience_critical": 4
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 5,
+      "clinical_psychology": 6,
+      "neuroscience_genetics": 7,
+      "sociology_anthropology": 7,
+      "philosophy_of_psychiatry": 2,
+      "epidemiology_public_health": 13,
+      "lived_experience_critical": 4
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.255,
+          0.127,
+          0.036,
+          0.127,
+          0.055,
+          0.4,
+          0.0
+        ],
+        [
+          0.172,
+          0.219,
+          0.016,
+          0.219,
+          0.0,
+          0.375,
+          0.0
+        ],
+        [
+          0.344,
+          0.203,
+          0.062,
+          0.016,
+          0.0,
+          0.375,
+          0.0
+        ],
+        [
+          0.024,
+          0.063,
+          0.0,
+          0.472,
+          0.039,
+          0.402,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.328,
+          0.102,
+          0.007,
+          0.095,
+          0.0,
+          0.467,
+          0.0
+        ],
+        [
+          0.5,
+          0.062,
+          0.0,
+          0.0,
+          0.0,
+          0.438,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          14,
+          7,
+          2,
+          7,
+          3,
+          22,
+          0
+        ],
+        [
+          11,
+          14,
+          1,
+          14,
+          0,
+          24,
+          0
+        ],
+        [
+          22,
+          13,
+          4,
+          1,
+          0,
+          24,
+          0
+        ],
+        [
+          3,
+          8,
+          0,
+          60,
+          5,
+          51,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          45,
+          14,
+          1,
+          13,
+          0,
+          64,
+          0
+        ],
+        [
+          8,
+          1,
+          0,
+          0,
+          0,
+          7,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.255,
+        "clinical_psychology": 0.219,
+        "neuroscience_genetics": 0.062,
+        "sociology_anthropology": 0.472,
+        "epidemiology_public_health": 0.467,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 66.3,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.402,
+          "count": 51
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.328,
+          "count": 45
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.375,
+          "count": 24
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.375,
+          "count": 24
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.4,
+          "count": 22
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.344,
+          "count": 22
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.219,
+          "count": 14
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.102,
+          "count": 14
+        }
+      ],
+      "resolved_reference_edges": 463,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.199,
+      "psycho": 0.368,
+      "social": 0.433
+    },
+    "bps_by_discipline": {
+      "epidemiology_public_health": {
+        "bio": 0.138,
+        "psycho": 0.373,
+        "social": 0.489
+      },
+      "clinical_psychology": {
+        "bio": 0.15,
+        "psycho": 0.517,
+        "social": 0.333
+      },
+      "psychiatry": {
+        "bio": 0.13,
+        "psycho": 0.43,
+        "social": 0.44
+      },
+      "neuroscience_genetics": {
+        "bio": 0.629,
+        "psycho": 0.221,
+        "social": 0.15
+      },
+      "sociology_anthropology": {
+        "bio": 0.057,
+        "psycho": 0.336,
+        "social": 0.607
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.175,
+        "psycho": 0.45,
+        "social": 0.375
+      },
+      "lived_experience_critical": {
+        "bio": 0.062,
+        "psycho": 0.325,
+        "social": 0.613
+      }
+    },
+    "bps_by_era": {
+      "2000–2014": {
+        "bio": 0.104,
+        "psycho": 0.388,
+        "social": 0.508
+      },
+      "2015–Present": {
+        "bio": 0.234,
+        "psycho": 0.361,
+        "social": 0.405
+      }
+    },
+    "evidence_pyramid": {
+      "meta_analysis": 7,
+      "systematic_review": 8,
+      "review_or_commentary": 11,
+      "genetics_gwas": 1,
+      "epidemiological_cohort": 9,
+      "historical": 1,
+      "philosophical_conceptual": 2,
+      "qualitative": 4,
+      "rct": 1
+    },
+    "weird_analysis": {
+      "weird_pct": 78.0,
+      "non_weird_pct": 22.0,
+      "unknown_geo_count": 3,
+      "known_geo_count": 41,
+      "by_region": {
+        "Western & Northern Europe": 16,
+        "North America": 10,
+        "Southern & Eastern Europe": 5,
+        "East & Southeast Asia": 4,
+        "Middle East & North Africa": 3,
+        "Latin America": 2,
+        "Oceania": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 9
+        },
+        {
+          "country": "NL",
+          "count": 6
+        },
+        {
+          "country": "IT",
+          "count": 3
+        },
+        {
+          "country": "CN",
+          "count": 3
+        },
+        {
+          "country": "GB",
+          "count": 3
+        },
+        {
+          "country": "IR",
+          "count": 2
+        },
+        {
+          "country": "ES",
+          "count": 2
+        },
+        {
+          "country": "BE",
+          "count": 2
+        },
+        {
+          "country": "BR",
+          "count": 2
+        },
+        {
+          "country": "SE",
+          "count": 2
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 34,
+      "active_debate": 8,
+      "historical": 1,
+      "heterodox_minority": 1
+    },
+    "validity_index": 69.2,
+    "controversy_index": 94.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 20.0,
+        "likelihood_score": 0.47,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-0639845651",
+          "P-CB6EF34145",
+          "P-FB7B6B1DF0"
+        ]
+      },
+      {
+        "target_id": "insomnia_disorder",
+        "target_name": "Insomnia Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A79544B975"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-29T09:12:55.253617+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "insomnia_disorder__comorbid_with__occupational_burnout",
+      "source_id": "occupational_burnout",
+      "target_id": "insomnia_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Prospective cohorts identify burnout as a predictor of depressive symptoms, insomnia, psychotropic medication use, and mental disorder hospitalization.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A79544B975"
+      ],
+      "updated_at": "2026-12-29T09:12:55.128467+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__occupational_burnout",
+      "source_id": "occupational_burnout",
+      "target_id": "major_depressive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.47,
+      "odds_ratio": null,
+      "co_occurrence_pct": 20.0,
+      "directionality": "bidirectional",
+      "description": "ED and MDD showed indistinguishable cortisol/ACTH DEX-CRH non-suppression and oxidative stress profiles, though MDD had higher distress severity.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-0639845651",
+        "P-CB6EF34145",
+        "P-FB7B6B1DF0"
+      ],
+      "updated_at": "2026-12-29T09:12:55.128398+00:00"
+    }
+  ]
+}

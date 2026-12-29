@@ -1,0 +1,164 @@
+{
+  "diagnosis_id": "pathological_demand_avoidance",
+  "run_id": "wave0_pathological",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Evaluates PDA skeptically against DSM-5/ICD-11 validation benchmarks, weighing whether extreme demand avoidance reflects a distinct autism profile, overlapping comorbidities (anxiety, OCD, conduct disorders), or chronic environmental stress.",
+      "primary_methods": "QUADRAS-2 systematic diagnostic reviews, DISCO clinician-interview item extraction, autism-margin taxonomic reviews, and clinical case critiques.",
+      "blind_spots": "Formal diagnostic exclusion can leave clinicians without practical guidance when families report that standard ASD or behavioral pathways fail.",
+      "key_citations": [
+        "P-EBF102E820",
+        "P-2EA7215DE8",
+        "P-CD05D78BAC",
+        "P-B3DE549266",
+        "P-0AB9BD41A3"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Bridges Newson's founding syndrome proposal, comparative behavioral profiling, and modern item-response psychometric development (DAAQ) with critical appraisals warning of parent-report bias and unexamined anxiety mechanisms.",
+      "primary_methods": "Discriminant analysis, comparative behavioral questionnaires, exploratory/confirmatory factor analysis and IRT, systematic quality reviews, and parenting-strategy surveys.",
+      "blind_spots": "Heavy reliance on self-selected parent proxy samples, inconsistent operational definitions, and an absence of blinded longitudinal or intervention RCTs for PDA.",
+      "key_citations": [
+        "P-7AEAB08818",
+        "P-AAB6E41865",
+        "P-964A92736D",
+        "P-7B48B7B3A5",
+        "P-1DBBE2C4D7",
+        "P-494CC1456A"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Operates largely as an isolated discipline focused on broader ASD heritability (70–90%), rare synaptic mutations (such as SHANK3), sex-ratio ascertainment bias, and social-brain network development rather than PDA-specific biology.",
+      "primary_methods": "Genetic case reports, transgenic animal-model reviews, neuroimaging sex-bias syntheses, and developmental social-cognition network reviews.",
+      "blind_spots": "Virtually zero direct neurobiological or genetic validation of PDA as a distinct biological phenotype (85.0% self-citation isolation in the corpus).",
+      "key_citations": [
+        "P-186FC4CD2B",
+        "P-92EC10AD9B",
+        "P-237A81D0EB",
+        "P-3C5C507132",
+        "P-CBAD19F674"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines institutional friction between families, schools, and health services—illuminating parent-blame, service fragmentation across education and healthcare, and bioecological school-attendance stressors.",
+      "primary_methods": "National multi-stakeholder mixed-methods mapping, interpretive phenomenological hermeneutics, and qualitative stakeholder surveys.",
+      "blind_spots": "Smaller clinical differentiation of individual neurocognitive mechanisms underlying extreme avoidance across heterogeneous diagnostic presentations.",
+      "key_citations": [
+        "P-6484A98FB4",
+        "P-F969944A79",
+        "P-C38ED89529"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether PDA represents a genuine psychopathological 'natural kind' or an observer-drawn conventional cluster, situating demand avoidance within tensions between medical and social models of disability.",
+      "primary_methods": "Conceptual analysis of natural kinds, comparative historical epistemology (Newson, Wing, Asperger, Sukhareva), and philosophy of disability frameworks.",
+      "blind_spots": "Ontological debates over natural kinds do not by themselves settle immediate pragmatic questions of school accommodation and clinical support.",
+      "key_citations": [
+        "P-3813452411",
+        "P-D2F3665B4B",
+        "P-C51631D3C6",
+        "P-35D089D3BF"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Tests population prevalence, developmental persistence, and comorbidity distribution in general-population and neurological cohorts, highlighting the scarcity of non-referred epidemiological data.",
+      "primary_methods": "Total-population youth screening cohorts, population-based epilepsy comorbidity cohorts, and meta-analyses of autistic victimisation.",
+      "blind_spots": "Tiny absolute case numbers in population studies (e.g., 9 childhood cases in the Faroe Islands; 4 epilepsy cases) yield imprecise estimates and remain 100% WEIRD.",
+      "key_citations": [
+        "P-09C4AA73BF",
+        "P-F358AA29F4",
+        "P-7B5288BA8E"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers autistic adults, neurodivergent pupils, and mothers navigating demand avoidance—highlighting pervasive anxiety, autonomy needs, school distress, social oppression, and both the validating and pathologizing effects of labels.",
+      "primary_methods": "Interpretative phenomenological analysis, deductive adult testimony analysis, large-scale parent case-control school distress surveys, and thematic analyses.",
+      "blind_spots": "Self-identified online and advocacy cohorts may overrepresent verbally fluent, late-diagnosed, or UK/Irish community perspectives.",
+      "key_citations": [
+        "P-296E82069C",
+        "P-FCC9852351",
+        "P-A76D4CF2D5",
+        "P-8697FA47B3",
+        "P-80D68F8CB6",
+        "P-E6A4EF15B9"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Transdiagnostic Dimensional Formulation (Anxiety, Intolerance of Uncertainty & Rigidity)",
+      "tier": "active_debate",
+      "core_claim": "Extreme demand avoidance reflects interacting transdiagnostic traits—especially anxiety, intolerance of uncertainty, cognitive rigidity, and sensory overload—across autism and other neurodevelopmental conditions rather than a discrete categorical syndrome.",
+      "evidence_status": "Supported by parenting-variance regressions (intolerance of uncertainty predicting 24% of uncertainty-reduction parenting), epilepsy multi-morbidity findings, and critical systematic reviews.",
+      "mainstream_response": "Increasingly preferred by academic child psychiatrists and DSM/ICD-aligned reviewers as scientifically parsimonious and directly actionable for clinical formulation.",
+      "citations": [
+        "P-2EA7215DE8",
+        "P-1DBBE2C4D7",
+        "P-494CC1456A",
+        "P-F358AA29F4",
+        "P-AAB6E41865"
+      ]
+    },
+    {
+      "theory_name": "Newson's Separate Pervasive Developmental Disorder / Autism Subprofile Model",
+      "tier": "active_debate",
+      "core_claim": "PDA constitutes a distinct developmental entity or autism profile characterized by obsessive resistance to everyday demands, socially manipulative avoidance strategies, equal sex ratio, and failure to respond to standard autism routines.",
+      "evidence_status": "Grounded in Newson's 150-case UK clinical series and later DISCO/comparative behavioral profiles, yet rated high risk of bias and circular logic across all 12 diagnostic studies in 2026 review.",
+      "mainstream_response": "Rejected as a standalone diagnosis by DSM-5-TR and ICD-11 committees, though widely referenced clinically in the UK and Ireland as a descriptive autism profile.",
+      "citations": [
+        "P-7AEAB08818",
+        "P-CD05D78BAC",
+        "P-964A92736D",
+        "P-EBF102E820",
+        "P-09C4AA73BF"
+      ]
+    },
+    {
+      "theory_name": "Pervasive Drive for Autonomy (Neurodiversity-Affirming Reframing)",
+      "tier": "active_debate",
+      "core_claim": "Reframes 'pathological' demand avoidance as an anxiety-mediated pervasive drive for autonomy encompassing both external expectations and internal basic needs, calling for trust, safety, and flexible low-demand environments.",
+      "evidence_status": "Supported by emerging Irish adult phenomenological accounts and reflected in the 2026 DAAQ measurement framework, though still awaiting clinician-characterized diagnostic validation.",
+      "mainstream_response": "Welcomed by neurodiversity-informed clinicians for reducing deficit/manipulation stigma, while researchers caution that autonomy-based questionnaire scores remain non-diagnostic.",
+      "citations": [
+        "P-7B48B7B3A5",
+        "P-296E82069C",
+        "P-8697FA47B3",
+        "P-E6A4EF15B9"
+      ]
+    },
+    {
+      "theory_name": "Reactive Chronic-Stress & Unmet-Support Ecological Formulation",
+      "tier": "active_debate",
+      "core_claim": "Extreme demand avoidance emerges primarily as a protective behavioral response to prolonged environmental mismatch, school distress, social oppression, and inadequate educational support rather than an intrinsic child-level subsyndrome.",
+      "evidence_status": "Supported by Danish clinical case histories, UK School Distress data (92.1% neurodivergent, 92.5% anxious, pervasive demand avoidance), and successful environmental school reintegration studies.",
+      "mainstream_response": "Resonates strongly with educational psychology and social-model disability frameworks, though clinicians note severe demand avoidance can also persist in accommodating home settings.",
+      "citations": [
+        "P-B3DE549266",
+        "P-FCC9852351",
+        "P-F321067104",
+        "P-A76D4CF2D5",
+        "P-C51631D3C6"
+      ]
+    },
+    {
+      "theory_name": "Historical Categorical Subtyping of Autism Margins (PDD-NOS / Asperger Precedents)",
+      "tier": "historical",
+      "core_claim": "Earlier nosologies attempted to partition atypical autism presentations into discrete categorical subtypes (PDD-NOS, Asperger syndrome) alongside Newson's proposed PDA category to capture heterogeneous peripheral profiles.",
+      "evidence_status": "Systematic review of 81 PDD-NOS studies (6,644 children) confirmed poor reliability and temporal instability of categorical margin diagnoses, mirroring modern reliability critiques of PDA.",
+      "mainstream_response": "DSM-5 and ICD-11 largely abandoned discrete autism subtypes in favor of a dimensional spectrum with specifiers, setting a high evidentiary bar against re-introducing categorical PDA.",
+      "citations": [
+        "P-0AB9BD41A3",
+        "P-3813452411",
+        "P-6E8E65C62D",
+        "P-35D089D3BF"
+      ]
+    }
+  ]
+}

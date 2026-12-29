@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "social_anxiety_disorder",
+  "base": {
+    "diagnosis_id": "social_anxiety_disorder",
+    "run_id": "wave0_social_anxie",
+    "overall_score": 88.0,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 149,
+      "citations_valid": 149,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 83,
+      "quotes_verified": 83,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "a 37,162-patient network study where social phobia was one of only two internalizing clusters matching DSM boundaries",
+          "cited_paper_id": "P-D650D5917B",
+          "verdict": "supported",
+          "note": "Directly verified against P-D650D5917B's sample (N = 37,162 English youth) and verbatim quote reporting that only two of six internalizing symptom communities aligned with DSM categories (social phobia and panic disorder)."
+        },
+        {
+          "module_id": "overview",
+          "claim": "with one of the earliest median onset windows across psychiatry at 8–13 years",
+          "cited_paper_id": "P-0BEB7C7F4B",
+          "verdict": "partially_supported",
+          "note": "P-0BEB7C7F4B places phobias and separation anxiety at the earliest end of its age-at-onset continuum alongside a broader age-17 median for anxiety/fear-related disorders (paired with 7–14 years for phobias in P-7A7AE7FCD6), so the exact 8–13 window is slightly narrower than what the cited digests explicitly report."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "increasingly biological research emphasis after 2000 [P-02F0117F55]",
+          "cited_paper_id": "P-02F0117F55",
+          "verdict": "partially_supported",
+          "note": "P-02F0117F55 documents 50 years of psychiatric biomarker investment lacking clinical utility rather than a specifically post-2000 biological surge; attributing the corpus's own post-2000 biological weighting increase to P-02F0117F55 over-attributes an internal corpus metric."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "null cognitive-bias tests [P-63F3B09735]",
+          "cited_paper_id": "P-63F3B09735",
+          "verdict": "overstated",
+          "note": "P-63F3B09735 is a single small study (n = 40 socially anxious) testing only affective forecasting accuracy; generalizing it to 'null cognitive-bias tests' plural overstates the scope of the null finding."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Clark–Wells CBT (SMD = 1.42), guided Internet-CBT (SMD = 1.15), and psychodynamic therapy (SMD = 0.98) form evidence-based care",
+          "cited_paper_id": "P-9516E14602",
+          "verdict": "supported",
+          "note": "Directly matches P-9516E14602's Bayesian network meta-analysis across 92 studies (90 RCTs) showing Clark–Wells CBT (SMD = 1.42), psychodynamic therapy (SMD = 0.98), and guided Internet-based CBT efficacy comparable to face-to-face delivery."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "universal somatic symptom prominence in Iranian SAD patients [P-E7CEFFCBD6]",
+          "cited_paper_id": "P-E7CEFFCBD6",
+          "verdict": "overstated",
+          "note": "P-E7CEFFCBD6 analyzed qualitative interviews with 16 Iranian adults and explicitly states somatic symptoms were experienced by 'almost all' participants; framing this as 'universal' across Iranian SAD patients overstates both the wording and small-sample generalizability."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "sociology_anthropology primary methods include systematic mapping of socio-technical educational environments",
+          "cited_paper_id": "P-225076953B",
+          "verdict": "partially_supported",
+          "note": "Although accurately summarizing P-225076953B's method, P-225076953B is an off-topic review of immersive VR in higher education rather than a sociocultural study of SAD, inflating the apparent sociological evidence base."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "community samples show ~two-thirds of AVPD cases lack SAD, and a 10-year twin study (N = 1,761) found a two-factor structure with partially distinct environmental risks (r_E = .59) despite high genetic overlap (r_G = .84)",
+          "cited_paper_id": "P-790D8C90EF",
+          "verdict": "supported",
+          "note": "Accurately synthesizes P-790D8C90EF's community-sample finding (~two-thirds of AVPD cases lack SAD) together with P-B36FDD9E70's longitudinal twin factor structure (N = 1,761; r_G = .84, r_E = .59)."
+        }
+      ],
+      "disciplinary_balance_score": 84.0,
+      "disciplinary_balance_note": "All seven disciplinary lenses are represented with candid blind-spot critiques and transparent reporting of the corpus's psychological skew (45.1%) and WEIRD concentration (87.8%). Balance is moderately weakened by folding an off-topic VR higher-education review (P-225076953B) into sociology_anthropology and relying on very thin lived-experience samples (two qualitative studies, N = 12–29).",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "Mainstream consensus (CBT/SSRIs, modest 32% absolute response, unvalidated biomarkers), active debates (symptom networks, SAD–AVPD boundaries, CBD/ABM), and heterodox minority work (Akiskal's soft bipolar spectrum) are cleanly separated without strawmanning or false equivalence. Minor caveats include labeling modernity-increase hypotheses 'refuted' when P-2198BEBB4E more cautiously notes historical descriptions 'challenge' them, and an initial Overview tier misattribution fixed during audit.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Audit repair (revision_count=1): Fixed a misattributed tier citation in overview_md that listed mainstream_consensus review P-039D986647 (propranolol) among the 7 active_debate papers while omitting the actual 7th active_debate paper (P-9ACA0F51E7); re-verified via mech-audit (149/149 citations, 83/83 quotes).",
+      "Overstatement in evidence_quality_replication: P-63F3B09735 (n = 40 SAD, affective forecasting accuracy only) is generalized as 'null cognitive-bias tests' plural.",
+      "Overstatement in cross_cultural_demographic: P-E7CEFFCBD6 ('almost all' of 16 Iranian interviewees) is overstated as 'universal somatic symptom prominence in Iranian SAD patients', and US qualitative study P-FD848EB4FF is cited for cross-national prevalence dispersion.",
+      "Uncited global baseline figures (4.0% 12-month, 10.7% lifetime) in Overview sentence 1 and missing twin-study citation (P-B36FDD9E70) in Theory Comparison #1's citations list despite citing twin heritability (.66) in its evidence_status."
+    ],
+    "limitations": [
+      "Severe WEIRD geographic skew (87.8% Western/Northern European and U.S. studies) restricts cross-cultural generalizability; only two non-Western primary SAD studies (Ethiopia, Iran) appear in the corpus.",
+      "Corpus noise and tangential inclusions weaken non-clinical disciplines: 1 of 2 sociology_anthropology papers (P-225076953B) is an off-topic higher-education VR review, and several general transdiagnostic papers (P-F698CBD99C, P-182CF4DDAB, P-A29B77ED04) lack SAD-specific empirical testing.",
+      "Lived-experience and sociocultural scholarship rely on tiny qualitative samples (N = 12–29), precluding quantitative testing of how racialized stigma, socioeconomic threat, or somatic idioms shift diagnostic thresholds.",
+      "Neuroimaging and genetic evidence remain heavily group-averaged and cross-sectional or pooled across anxiety disorders, leaving etiology-versus-scar causality and single-patient biomarker utility unresolved."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T08:52:13.509226+00:00"
+  },
+  "tiers": {}
+}

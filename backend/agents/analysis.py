@@ -344,8 +344,14 @@ async def compute_bibliometric_analysis(
             return "clinical_guideline"
         return "review_or_commentary"
 
-    evidence_pyramid = dict(Counter(_canonical_design(e.study_design) for e in extractions))
-    epistemic_distribution = dict(Counter(e.epistemic_tier.value for e in extractions))
+    if extractions:
+        evidence_pyramid = dict(Counter(_canonical_design(e.study_design) for e in extractions))
+        epistemic_distribution = dict(Counter(e.epistemic_tier.value for e in extractions))
+    else:
+        evidence_pyramid = dict(
+            Counter(_canonical_design(p.study_type_hint or "review_or_commentary") for p in papers)
+        )
+        epistemic_distribution = {}
 
     # 7. Geographic / WEIRD bias analysis
     weird_papers = 0

@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "alzheimers_neurocognitive_disorder",
+  "run_id": "wave0_alzheimers_n",
+  "updated_at": "2026-12-29T09:19:47.364399+00:00",
+  "manifest_sha256": "1bb4503d32b9d44f57fb26a6e93f69e15e9191d27b3d640d5ea1966108698464",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 69.1,
+  "controversy_index": 92.5,
+  "bps_overall": {
+    "bio": 0.525,
+    "psycho": 0.268,
+    "social": 0.207
+  },
+  "interdisciplinary_cohesion": 46.0,
+  "audit_score": 92.1,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "c50a1dec39326a994261f2b6291d702826b2763818e34aeaf7410a93e3723245",
+      "word_count": 2413,
+      "generated_at": "2026-12-29T09:19:47.353331+00:00",
+      "audit_score": 92.1,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "4149f053561e24d5e3dd80fba1bef36c6489ba41edec6b19e4c977971a6ace58",
+      "word_count": 6377,
+      "generated_at": "2026-12-29T09:05:15.941030+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "7cee965dc334db21fd8276cfad52786d0da55f5b48c3fa82d09d3cc258e6eebc",
+      "word_count": 250,
+      "generated_at": "2026-12-29T09:05:15.922569+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "60db7c80a9c0627cc5043bfc584103b57965a3145777b36c8c86cde2ba6276f5",
+      "word_count": 0,
+      "generated_at": "2026-12-29T09:19:47.356615+00:00",
+      "audit_score": 92.1,
+      "audit_grade": "A"
+    }
+  }
+}

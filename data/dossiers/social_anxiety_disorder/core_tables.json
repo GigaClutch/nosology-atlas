@@ -1,0 +1,164 @@
+{
+  "diagnosis_id": "social_anxiety_disorder",
+  "run_id": "wave0_social_anxie",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Categorizes SAD as a chronic, early-onset anxiety disorder responsive to SSRIs/SNRIs and CBT, while debating its diagnostic boundaries with AVPD, selective mutism, and bipolar II disorder.",
+      "primary_methods": "Clinical reviews, pharmacological meta-analyses, diagnostic boundary appraisals, and biomarker validation syntheses.",
+      "blind_spots": "Heavy biological/pharmacological weighting (51.7% bio, 11.1% social) and high self-citation (45.8%) can underplay socioeconomic threat and first-person meaning-making.",
+      "key_citations": [
+        "P-FC807101D9",
+        "P-02F0117F55",
+        "P-790D8C90EF",
+        "P-039D986647",
+        "P-8C71BDFFC1"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Models SAD through maladaptive cognitive appraisal, post-event processing, avoidance cycles, and symptom networks treatable via structured CBT, exposure, and guided digital therapies.",
+      "primary_methods": "Randomized controlled trials, Bayesian and pairwise meta-analyses, psychometric factor modeling, and therapist/patient mixed-methods studies.",
+      "blind_spots": "Strong psychological concentration (74.2% psycho, 8.5% bio) risks treating structural barriers and patient non-response prerequisites as purely intrapersonal deficits.",
+      "key_citations": [
+        "P-9516E14602",
+        "P-305317830D",
+        "P-B013D9034F",
+        "P-D650D5917B",
+        "P-4D87F5EFAA"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Conceptualizes SAD as hyperreactivity within amygdala–insula fear circuitry, fronto-limbic white matter dysconnectivity, and heritable avoidance traits overlapping broadly across emotional disorders.",
+      "primary_methods": "Task fMRI/PET and DTI meta-analyses, voxel-based morphometry, monozygotic twin neuroimaging, longitudinal twin biometrics, and anxiety GWAS.",
+      "blind_spots": "Small neuroimaging samples, underpowered disorder-specific GWAS, and inability to separate vulnerability markers from acquired disorder scars limit clinical translation.",
+      "key_citations": [
+        "P-B67BA01E7A",
+        "P-E16B12067D",
+        "P-E933648C5C",
+        "P-29F04C17DD",
+        "P-B36FDD9E70",
+        "P-8A2E233FDC"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Interprets social anxiety through cultural norms, somatic idioms of distress, and institutional expectations governing public scrutiny and interaction.",
+      "primary_methods": "Inductive qualitative content analysis across ethnic groups and systematic mapping of socio-technical educational environments.",
+      "blind_spots": "Sparse representation in the corpus (2 papers) limits large-scale cross-cultural epidemiological testing of how cultural norms modulate diagnostic thresholds.",
+      "key_citations": [
+        "P-E7CEFFCBD6",
+        "P-225076953B"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether SAD and mental disorders represent natural causal kinds or folk-psychological categories, reframing psychopathology via self-sustaining symptom networks and norm-enforced social accountability.",
+      "primary_methods": "Conceptual analysis, philosophical taxonomy critique, game-theoretic norm analysis, and theoretical modeling.",
+      "blind_spots": "Abstract conceptual models rarely generate immediate bedside diagnostic criteria or individualized treatment algorithms.",
+      "key_citations": [
+        "P-32CA3A8314",
+        "P-9ACA0F51E7",
+        "P-A18DAF0441"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Tracks SAD as a high-prevalence, early-onset, chronically disabling public health burden marked by multimorbidity, prolonged treatment delays, and large screening/care gaps.",
+      "primary_methods": "Nationally representative household surveys (NCS, WMH-CIDI), global onset meta-analyses, primary-care diagnostic validation, and university cross-sectional cohorts.",
+      "blind_spots": "Reliance on standardized Western interviews or self-report cutoffs (e.g., SPIN) produces wide cross-site prevalence swings that conflate measurement error with true cultural variance.",
+      "key_citations": [
+        "P-0BEB7C7F4B",
+        "P-2198BEBB4E",
+        "P-A085556276",
+        "P-D6587A7961",
+        "P-A08AA3BB71"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers first-person narratives of navigating the shyness–disorder boundary, progressive relational isolation, anger, and socioeconomic or racialized scrutiny in employment settings.",
+      "primary_methods": "Hermeneutic-phenomenological interviews and qualitative thematic analyses of help-seeking and economically marginalized adults.",
+      "blind_spots": "Small qualitative samples (N = 12–29) and zero recorded corpus self-citation restrict quantitative generalizability and integration into clinical trial endpoints.",
+      "key_citations": [
+        "P-BA7E2CDDC1",
+        "P-FD848EB4FF"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Cognitive-Behavioral & Amygdala–Insula Fear-Circuitry Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "SAD is maintained by negative evaluative beliefs, post-event processing, behavioral avoidance, and heightened amygdala–insula threat reactivity interacting with heritable vulnerability.",
+      "evidence_status": "Strongly supported by meta-analyses of CBT efficacy (g = 0.88; Clark–Wells SMD = 1.42), post-event processing discriminant validity, twin heritability (.66), and fMRI meta-analyses.",
+      "mainstream_response": "Serves as the dominant clinical and translational paradigm, though researchers emphasize modest 32% absolute psychotherapy response rates and lack of individual-level neuroimaging biomarkers.",
+      "citations": [
+        "P-9516E14602",
+        "P-305317830D",
+        "P-B013D9034F",
+        "P-4D87F5EFAA",
+        "P-B67BA01E7A",
+        "P-02F0117F55"
+      ]
+    },
+    {
+      "theory_name": "SAD–AVPD Severity Continuum vs. Qualitative Distinctiveness",
+      "tier": "active_debate",
+      "core_claim": "The severity continuum hypothesis holds that avoidant personality disorder is merely a severe, generalized form of SAD rather than a separate condition.",
+      "evidence_status": "Mixed-to-disconfirmed: community samples show ~two-thirds of AVPD cases lack SAD, and a 10-year twin study (N = 1,761) found a two-factor structure with partially distinct environmental risks (r_E = .59) despite high genetic overlap (r_G = .84).",
+      "mainstream_response": "DSM-5 retains both diagnoses while clinical researchers increasingly advocate three-group comparative trials and attachment/shame-focused adaptations for AVPD.",
+      "citations": [
+        "P-790D8C90EF",
+        "P-B36FDD9E70",
+        "P-8CACE98C43"
+      ]
+    },
+    {
+      "theory_name": "Symptom-Network Model of Internalizing Psychopathology",
+      "tier": "active_debate",
+      "core_claim": "Mental disorders are not latent disease entities causing symptoms, but self-sustaining causal feedback networks of directly interacting biological, psychological, and social symptoms.",
+      "evidence_status": "Supported by dense cross-symptom connectivity in 37,162 English youth, yet social phobia and panic disorder still emerged as two weakly demarcated DSM-consistent symptom communities.",
+      "mainstream_response": "Widely adopted as a psychometric framework explaining 40%–60% comorbidity, though mainstream researchers note cross-sectional networks cannot yet prove causal etiology.",
+      "citations": [
+        "P-32CA3A8314",
+        "P-D650D5917B"
+      ]
+    },
+    {
+      "theory_name": "Novel Mechanistic Interventions (CBD, Propranolol Reconsolidation, ABM)",
+      "tier": "active_debate",
+      "core_claim": "Targeted interventions—cannabidiol, propranolol blockade of fear-memory reconsolidation, and computerized attentional bias modification—can directly disrupt anxiety mechanisms.",
+      "evidence_status": "Preliminary or insufficient: CBD shows g = -0.92 across only 316 participants with wide CIs; propranolol lacks routine clinical RCT support (only one n = 16 SAD trial); ABM suffers from poor qualitative acceptability.",
+      "mainstream_response": "Maintains SSRIs/SNRIs and CBT as first-line treatments while calling for larger confirmatory RCTs and patient-centered redesign before clinical deployment.",
+      "citations": [
+        "P-88E07C1B5B",
+        "P-039D986647",
+        "P-056DB1285C",
+        "P-FC807101D9"
+      ]
+    },
+    {
+      "theory_name": "Soft Bipolar Spectrum Absorption of Social Phobia",
+      "tier": "heterodox_minority",
+      "core_claim": "Broadening bipolarity beyond DSM-IV thresholds (bipolar I–IV and cyclothymic/hyperthymic temperaments) reframes extensive comorbid social phobia and anxious-depressive states as bipolar spectrum manifestations.",
+      "evidence_status": "Supported mainly by clinical-epidemiological comorbidity observations and temperamental models rather than replicated diagnostic validation distinguishing SAD from bipolar II.",
+      "mainstream_response": "Acknowledges bipolar–SAD comorbidity clinically, but rejects expanding bipolar boundaries to 10% of the population or dissolving anxiety categories into affective spectrums.",
+      "citations": [
+        "P-E8EBF4C75C"
+      ]
+    },
+    {
+      "theory_name": "Modernity-Driven Anxiety Epidemic & Pure Traumatic Genesis Models",
+      "tier": "historical",
+      "core_claim": "Popular and earlier clinical models attributed rising social anxiety to 21st-century societal pressures or assumed purely traumatic causation for related childhood speech phobias such as selective mutism.",
+      "evidence_status": "Refuted by historical clinical accounts dating to Hippocrates and Burton (1621), stable modern survey rates, and contemporary multifactorial genetic–psychological–language evidence.",
+      "mainstream_response": "Treats epidemiological variation across time and cultures largely as methodological and diagnostic-recognition shifts rather than a novel modern epidemic.",
+      "citations": [
+        "P-2198BEBB4E",
+        "P-8C71BDFFC1"
+      ]
+    }
+  ]
+}

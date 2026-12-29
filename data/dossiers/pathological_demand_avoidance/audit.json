@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "pathological_demand_avoidance",
+  "base": {
+    "diagnosis_id": "pathological_demand_avoidance",
+    "run_id": "wave0_pathological",
+    "overall_score": 94.2,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 116,
+      "citations_valid": 116,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 51,
+      "quotes_verified": 51,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.31
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Pathological Demand Avoidance (PDA)—also framed as Extreme Demand Avoidance (EDA) or a Pervasive Drive for Autonomy—is neither a DSM-5-TR nor an ICD-11 diagnosis.",
+          "cited_paper_id": "P-2EA7215DE8",
+          "verdict": "partially_supported",
+          "note": "Although substantively accurate and paired with 2026 terminology paper P-7B48B7B3A5, P-2EA7215DE8 is a 2018 commentary referencing absence from DSM-5 and ICD-10 rather than DSM-5-TR (2022) or ICD-11, making the citation chronologically imprecise."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Every empirical diagnostic study appraised in a 2026 QUADRAS-2 systematic review showed high risk of methodological bias and circular logic.",
+          "cited_paper_id": "P-EBF102E820",
+          "verdict": "supported",
+          "note": "Directly verified by P-EBF102E820's digest and verbatim quotes across 12 empirical diagnostic studies: every study was assessed as high risk for methodological bias, raising circular logic that fails to substantiate existing diagnostic criteria."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "The sole general-population autism screen (Faroe Islands) found 9 of 50 DISCO-interviewed autistic youth (~1 in 5 with ASD; 0.18% overall) met childhood 'possible PDA' criteria, yet only 1 of 9 still met full criteria by young adulthood.",
+          "cited_paper_id": "P-09C4AA73BF",
+          "verdict": "supported",
+          "note": "Accurately matches the Faroe Islands total-population screen of 15-to-24-year-olds (67 ASD cases; 50 parent-interviewed on DISCO-11), including verbatim confirmation of 9 'possible clinical diagnosis of PDA' cases and only 1 still meeting full criteria at assessment."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Corpus emphasis shifted from 33.1% biological before 2015 to 37.2% social thereafter as psychosocial studies outpaced isolated genetic case reports (such as a 2018 SHANK3 ASD/PDA case).",
+          "cited_paper_id": "P-186FC4CD2B",
+          "verdict": "supported",
+          "note": "Following Agent 6's targeted repair of a chronological misattribution (the original draft erroneously described the 2018 SHANK3 case report as pre-2015 work that the field moved beyond after 2015), the revised takeaway accurately reflects P-186FC4CD2B as a 2018 UK genetic case report of an 11-year-old boy presenting with severe autism, ADHD, and PDA."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Clinical reports hold that rigid ASD routines and conduct-disorder reward systems often backfire in demand-avoidant youth, while qualitative and parent studies point toward flexibility, reduced uncertainty, accommodation, humor, and relational school adjustments.",
+          "cited_paper_id": "P-CD05D78BAC",
+          "verdict": "supported",
+          "note": "Supported by P-CD05D78BAC (educational management emphasizing novelty, humor, and flexibility rather than rigid typical-ASD routines) and P-964A92736D (conventional ASD routine and conduct reward strategies reported not to work well), while candidly stating that controlled trials are absent."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "After years with zero first-person pediatric studies, emerging adult testimonies frame PDA around pervasive anxiety, trust, safety, and autonomy.",
+          "cited_paper_id": "P-AAB6E41865",
+          "verdict": "partially_supported",
+          "note": "P-AAB6E41865's digest states that 'most studies relied exclusively on parental report for data' rather than confirming literally zero first-person pediatric studies (and P-F321067104 interviewed 9 autistic students—mostly with demand-avoidant histories—in 2017); adult first-person testimony themes are supported by P-296E82069C."
+        },
+        {
+          "module_id": "discipline_perspectives:neuroscience_genetics",
+          "claim": "Neuroscience/genetics operates largely as an isolated discipline focused on broader ASD heritability (70-90%), rare synaptic mutations (SHANK3), sex-ratio ascertainment bias, and social-brain networks with virtually zero PDA-specific biological validation.",
+          "cited_paper_id": "P-92EC10AD9B",
+          "verdict": "supported",
+          "note": "Accurately characterizes the corpus's neuroscience_genetics cluster: P-92EC10AD9B confirms 70-90% ASD heritability and polygenic/de novo/CNV mechanisms, while P-3C5C507132, P-237A81D0EB, and P-CBAD19F674 address general ASD rather than PDA-specific biology."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Transdiagnostic Dimensional Formulation is supported by parenting-variance regressions (intolerance of uncertainty predicting 24% of uncertainty-reduction parenting) and epilepsy multi-morbidity findings.",
+          "cited_paper_id": "P-1DBBE2C4D7",
+          "verdict": "partially_supported",
+          "note": "The digest confirms that socially inflexible non-compliance explained up to 29% of variance in parenting Accommodation, whereas the specific 24% intolerance-of-uncertainty statistic lies past the digest truncation; similarly, specific comorbidities (ASD/ADHD/ODD/anxiety) linked to P-F358AA29F4 extend beyond its visible snippet (which confirms 4/85 epilepsy children with PDA symptoms and IQ < 85)."
+        }
+      ],
+      "disciplinary_balance_score": 89.0,
+      "disciplinary_balance_note": "Skeptical psychiatric bias appraisals, psychometric scale development, educational-institutional sociology, philosophy of natural kinds, and parent/adult lived-experience testimonies are weighed equitably without conflating practical support needs with formal diagnostic validity. Neuroscience/genetics is transparently flagged as an isolated general-ASD silo rather than overstated as PDA-specific biology.",
+      "fringe_fairness_score": 93.0,
+      "fringe_fairness_note": "Appropriately places all four contemporary frameworks—Newson's subprofile, transdiagnostic dimensions, Pervasive Drive for Autonomy, and reactive school-stress accounts—within `active_debate` alongside `historical` PDD-NOS precedents, avoiding premature fringe-labeling of neurodiversity reframings while maintaining clear distance from formally validated DSM/ICD categories.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "REPAIRED (revision_count incremented to 1, mech-audit re-verified 116/116 citations and 51/51 quotes): Fixed a chronological misattribution in `biopsychosocial_balance` that originally stated post-2015 biological decline happened 'as research moved beyond single-gene ASD case reports [P-186FC4CD2B]' even though P-186FC4CD2B was published in 2018 and zero pre-2015 genetic case reports appear in the corpus.",
+      "Overview and `mainstream_vs_fringe` cite 2018 commentary P-2EA7215DE8 (which evaluated DSM-5 and ICD-10) for PDA's exclusion from DSM-5-TR and ICD-11; although substantively true, pairing with 2026 review P-EBF102E820 would tighten chronological accuracy.",
+      "Takeaway `lived_experience_epistemic` asserts 'zero first-person pediatric studies [P-AAB6E41865]', slightly overstating the digest quote ('Most studies relied exclusively on parental report') and overlooking 2017 student interviews in P-F321067104.",
+      "Granular secondary figures—intolerance of uncertainty predicting 24% of uncertainty-reduction parenting (P-1DBBE2C4D7), Newson's 150-case series (P-7AEAB08818), and specific epilepsy comorbidities beyond IQ < 85 (P-F358AA29F4)—extend beyond visible truncated digest snippets."
+    ],
+    "limitations": [
+      "100.0% WEIRD corpus (41/41 geographically coded papers, including 25 from the UK alone plus Northern Europe/Ireland): zero non-Western empirical data exist in the corpus to evaluate whether PDA generalizes outside UK/European clinical and schooling norms.",
+      "General-ASD and tangential corpus papers—including laser-pointer retinal burns (P-FF736994A7), the SenITA general ASD sensory-integration RCT (P-3F0049DE66), SHANK3 animal models (P-237A81D0EB), general ASD genetics (P-92EC10AD9B), and general learning-difficulty cognitive dimensions (P-910D45E02E)—pad the 42-paper denominator and explain why neuroscience appears as an 85% self-citing silo.",
+      "Zero randomized controlled trials or blinded longitudinal intervention trials exist for PDA, and all 12 empirical diagnostic studies carry high risk of methodological bias and circular logic (P-EBF102E820).",
+      "Non-referred population case counts are extremely small (9 childhood possible-PDA cases in the Faroe Islands, only 1 still meeting full criteria in young adulthood, P-09C4AA73BF; 4 cases in an epilepsy cohort, P-F358AA29F4), precluding robust prevalence or developmental-course estimates."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:33:07.254118+00:00"
+  },
+  "tiers": {}
+}

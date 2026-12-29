@@ -1,0 +1,109 @@
+{
+  "diagnosis_id": "insomnia_disorder",
+  "base": {
+    "diagnosis_id": "insomnia_disorder",
+    "run_id": "wave0_insomnia_dis",
+    "overall_score": 91.9,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 199,
+      "citations_valid": 199,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 82,
+      "quotes_verified": 82,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Insomnia Disorder affects ~10% of adults chronically worldwide within a broader chronic sleep-disorder burden affecting up to 70 million people in the U.S. and ~45 million in Europe.",
+          "cited_paper_id": "P-A518F5BB33",
+          "verdict": "supported",
+          "note": "Following surgical repair in hub_draft.json (revision_count=1), the Overview accurately distinguishes [P-896E8F3817]'s ~10% global chronic insomnia prevalence from [P-A518F5BB33]'s all-chronic-sleep-disorders estimate (up to 70M U.S. / ~45M Europe), which the initial draft had conflated with Insomnia Disorder."
+        },
+        {
+          "module_id": "overview",
+          "claim": "Longitudinal epidemiology links persistent insomnia to a 39.8-fold odds ratio for incident major depression.",
+          "cited_paper_id": "P-490FD201B4",
+          "verdict": "partially_supported",
+          "note": "[P-490FD201B4] (1989 NIMH ECA, n=7,954) confirms markedly elevated new major depression risk among respondents with insomnia at both interviews, but repeating the single 1989 39.8-fold odds ratio across three sections without qualifying its era or two-wave persistent-insomnia comparator inflates perceived effect magnitude relative to modern pooled estimates."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Psychological mechanisms span dysfunctional sleep beliefs [P-5A89D5AE8F], occupational burnout, and frontline pandemic stress.",
+          "cited_paper_id": "P-5A89D5AE8F",
+          "verdict": "partially_supported",
+          "note": "[P-5A89D5AE8F] is an uncontrolled 3-month naturalistic pharmacotherapy study of daridorexant in 66 comorbid patients whose digest summarizes mood/anxiety/SUD outcomes rather than dysfunctional sleep beliefs, making it a weak citation choice compared to cognitive-behavioral instruments like [P-241F66B00F]."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Evidence-backed adjuncts include transdiagnostic group exercise (ImPuls RCT, d = 0.35).",
+          "cited_paper_id": "P-26E3A84E1C",
+          "verdict": "partially_supported",
+          "note": "[P-26E3A84E1C] demonstrated superior efficacy for global transdiagnostic symptom severity across 400 German mental health outpatients, of whom only 81 (20%) had primary insomnia; citing d = 0.35 in the takeaway without noting it reflects a mixed-diagnosis global endpoint risks overstating insomnia-specific efficacy."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Middle Eastern validations expose measurement shifts including low clinical reliability on the Persian PSQI (alpha = 0.52).",
+          "cited_paper_id": "P-52EBF903AB",
+          "verdict": "supported",
+          "note": "Directly confirmed by [P-52EBF903AB], which reported Cronbach's alpha = 0.77 overall and 0.78 in controls, falling to 0.52 in the clinical patient group (n=125 psychiatric patients including 25 with primary insomnia)."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Patients prioritize daytime functioning (33.7%) and withdrawal avoidance (27.5%) far above sleep-onset speed (6.4%).",
+          "cited_paper_id": "P-37291DFB5F",
+          "verdict": "supported",
+          "note": "Directly verified in [P-37291DFB5F] (n=602 discrete choice experiment reporting RAI = 33.7% for daytime functioning and 27.5% for withdrawal symptoms), though omitting that data came from phase III daridorexant trials overlooks potential framing and industry-trial context."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "Psychiatry combines CBT-I first-line care with cautious short-term hypnotics and dual orexin receptor antagonists up to >=3 months while real-world prescribing lags behind CBT-I.",
+          "cited_paper_id": "P-961D45612C",
+          "verdict": "supported",
+          "note": "Accurately reflects [P-961D45612C] (2023 European guideline Grade A in-person/digital CBT-I and DORA use up to 3 months or longer) alongside [P-19F4C508C4] documenting persistent reliance on pharmacotherapy in routine care."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Heartfulness meditation as neuroplasticity-mediated Alzheimer's and insomnia prevention is an unsupported causal overclaim drawn from an unsystematic qualitative survey of 10 articles.",
+          "cited_paper_id": "P-9E84E037B9",
+          "verdict": "supported",
+          "note": "Matches [P-9E84E037B9]'s narrative survey of 10 heterogeneous articles claiming alpha/delta EEG changes, improved neuroplasticity, and Alzheimer's control without randomized dementia-prevention endpoints."
+        }
+      ],
+      "disciplinary_balance_score": 80.0,
+      "disciplinary_balance_note": "Clinical psychology, psychiatry, neuroscience, epidemiology, and lived-experience scholarship are well balanced with stronger non-WEIRD validation coverage (27.9%) and candid blind spots; however, sociology/anthropology contains zero actual sociological or ethnographic sleep-inequality studies (only two TCM protocols and one fringe meditation review), and philosophy leans heavily on two general SEP mind/dreaming entries.",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "Mainstream guidelines (32 papers), active mechanistic/adjunct debates (8 papers: microbiome, light therapy, paradoxical intention, sleep epistemology), heterodox TCM protocols/oral microbiome studies (3 papers), and 1 fringe Heartfulness/Alzheimer's review are cleanly demarcated without strawmanning patient access drivers or creating false equivalence.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Repaired Overview prevalence wording in hub_draft.json (revision_count incremented to 1; mech-audit re-verified 199/199 citations): the initial draft conflated [P-A518F5BB33]'s all-chronic-sleep-disorders prevalence (up to 70M U.S. / ~45M Europe) with Insomnia Disorder specifically.",
+      "Repeating the 1989 NIMH ECA 39.8-fold odds ratio ([P-490FD201B4]) across Overview, Historical Trajectory, and Theory Comparisons without modern meta-analytic context risks overstating depression risk magnitude.",
+      "Takeaway citation of [P-5A89D5AE8F] (an uncontrolled n=66 daridorexant study) as the sole source for 'dysfunctional sleep beliefs' is misaligned relative to dedicated cognitive-behavioral instruments in the corpus.",
+      "Citing ImPuls exercise RCT effect size (d = 0.35, [P-26E3A84E1C]) in treatment_landscape omits that it measures global transdiagnostic symptom severity in a cohort where only 20% (n=81) had primary insomnia.",
+      "Discrete-choice preference findings ([P-37291DFB5F]) originate from phase III daridorexant trials and warrant explicit industry-trial framing context."
+    ],
+    "limitations": [
+      "Sociology/anthropology representation (3 papers) lacks any empirical ethnography or structural-inequality research on shift work, housing, noise, or sleep disparities—comprising solely two pre-results TCM protocols and one fringe meditation review.",
+      "Several corpus entries are pre-results study protocols ([P-F0E0E88B2F], [P-FAFDCE51E3], [P-4574B1FDF2]) or cross-sectional microbiome/survey studies that cannot establish causal or comparative treatment efficacy.",
+      "Although non-WEIRD representation (27.9%) exceeds many psychiatric corpora, normative polysomnography data remain severely under-characterized by race/ethnicity ([P-20CC481FE0]) and flagship European RCTs still omit ethnicity and lived-experience co-design ([P-26E3A84E1C]).",
+      "Only 31.8% (14/44) of corpus papers were extracted from full text, constraining methodological risk-of-bias verification."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-28T21:23:44.932301+00:00"
+  },
+  "tiers": {}
+}

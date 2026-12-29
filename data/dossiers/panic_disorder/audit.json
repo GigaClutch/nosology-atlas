@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "panic_disorder",
+  "base": {
+    "diagnosis_id": "panic_disorder",
+    "run_id": "wave0_panic_disord",
+    "overall_score": 86.9,
+    "grade": "B",
+    "mechanical": {
+      "citations_total": 157,
+      "citations_valid": 157,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 63,
+      "quotes_verified": 63,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Panic disorder affects roughly 1% to 4% globally (up to 5.2% lifetime in the United States) with a median onset in the mid-twenties and independent suicide mortality (HR = 1.85; HR = 6.08 with comorbid MDD).",
+          "cited_paper_id": "P-77DA53C20D",
+          "verdict": "supported",
+          "note": "All epidemiological benchmarks match their cited papers: 1–4% prevalence (P-9D8EA5931F), 5.2% U.S. lifetime (P-FC807101D9), mid-20s onset (25–27 in P-0BEB7C7F4B; ~24 in P-A315233BDE), and Taiwan NHI suicide HRs of 1.85 overall and 6.08 with comorbid MDD (P-77DA53C20D)."
+        },
+        {
+          "module_id": "overview",
+          "claim": "Acute Cochrane network meta-analyses rank benzodiazepines highest for short-term efficacy and tolerability, clashing with guidelines favoring SSRIs/SNRIs and CBT despite small-to-medium placebo-controlled effects (SMD = -0.30; Hedges' g = 0.39).",
+          "cited_paper_id": "P-9D8EA5931F",
+          "verdict": "supported",
+          "note": "Directly verified across P-9D8EA5931F (70 RCTs; diazepam/alprazolam superior short-term efficacy and lower dropout vs. long-term guidelines), P-FC807101D9 (panic SMD -0.30), and P-C6E9330442 (small-to-moderate placebo-controlled CBT effect for PD)."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Corpus framing links childhood maltreatment (pooled ACE OR = 2.2), occupational/social stressors, and autonomic-oxytocinergic vulnerability to panic disorder.",
+          "cited_paper_id": "P-B64F2E5F17",
+          "verdict": "overstated",
+          "note": "P-B64F2E5F17 is a study protocol for Canadian correctional officers with no empirical panic outcomes yet, and P-D1A61289F8 is a general well-being economics paper; moreover, pairing P-3E1AC15C62 (OR = 2.2 homogeneous across 20 ACE types) with P-09AA77D563 (maltreatment-specific inpatient effect) glosses over a direct empirical tension between them."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Cochrane reviews rate panic psychotherapy evidence as low to very low due to high attrition, detection, publication, and researcher allegiance bias.",
+          "cited_paper_id": "P-3C2641B06B",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-3C2641B06B (60 panic psychotherapy RCTs, N=3,021), which rated network evidence quality as low to very low with nearly half of trials at high risk of attrition and detection bias alongside selective outcome reporting."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Wide international survey dispersion (4.3% in Shanghai to 26.4% in the US) and 76.3%–85.4% untreated severe cases in less-developed countries.",
+          "cited_paper_id": "P-F9319ED60E",
+          "verdict": "partially_supported",
+          "note": "The statistics accurately reproduce P-F9319ED60E (WHO WMH across 14 countries, N=60,463), but those rates apply to ANY 12-month DSM-IV mental disorder rather than panic disorder specifically, which the takeaway leaves ambiguous."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Qualitative syntheses document stigma-delayed help-seeking, antidepressant skepticism, self-titration, and relapse cycles, plus postpartum guilt and somatic tension.",
+          "cited_paper_id": "P-01712A5299",
+          "verdict": "partially_supported",
+          "note": "P-01712A5299 (11 studies) and P-0BA34DC9CD (14 studies) support these themes across combined common/perinatal anxiety and depressive conditions rather than panic disorder exclusively; additionally, cited paper P-F06EB639CE is a postpartum depression usability study mentioning panic web-CBT only in passing."
+        },
+        {
+          "module_id": "discipline_perspectives:neuroscience_genetics",
+          "claim": "Startle-blink reactivity robustly differentiates fear-based panic disorder from distress-based generalized anxiety disorder, while no neurobiological biomarker achieves diagnostic sensitivity or specificity.",
+          "cited_paper_id": "P-B373335CBD",
+          "verdict": "supported",
+          "note": "Startle differentiation of fear-based disorders (panic, social phobia) from distress-based GAD matches P-B373335CBD verbatim, and absence of diagnostic biomarkers matches P-A315233BDE and P-215A880285 (though P-215A880285 focuses on mood/MDD neuroimaging rather than panic)."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Unmonitored Herbal & Nutraceutical Self-Treatment is relied upon by up to 80% of populations globally for managing physical and emotional distress, representing the heterodox minority position for panic disorder.",
+          "cited_paper_id": "P-1EE09F6602",
+          "verdict": "partially_supported",
+          "note": "The 80% figure and pharmacovigilance concerns accurately reflect P-1EE09F6602, but that statistic covers general primary-healthcare herbal medicine worldwide—not panic-disorder-specific theory or self-treatment—inflating a generic CAM safety paper into a core panic theory comparison."
+        }
+      ],
+      "disciplinary_balance_score": 75.0,
+      "disciplinary_balance_note": "The draft's biopsychosocial ratio (36.0% bio / 38.2% psycho / 25.8% social) and integration of clinical trials, computational symptom networks, HiTOP/RDoC, and stakeholder disease-concept surveys appear balanced on the surface. However, genuine panic-specific sociological, neurobiological, and lived-experience evidence is considerably thinner than aggregate shares imply because roughly one-third of the corpus consists of generic or non-panic papers.",
+      "fringe_fairness_score": 76.0,
+      "fringe_fairness_note": "Mainstream CBT/SSRI consensus and active debates (computational networks, HiTOP, RDoC, polyvagal/HeartMath HRV models) are distinguished cleanly without strawmanning or false equivalence. Fairness is weakened structurally by elevating a generic global herbal-medicine safety paper (P-1EE09F6602) as the sole heterodox theory while omitting classic panic-specific contested models such as Donald Klein's false suffocation alarm, CO2/lactate challenge theories, and hyperventilation accounts.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "No hub_draft.json factual repair was required (quantitative citations accurately match source numbers), but several takeaways over-extrapolate non-panic-specific or protocol papers as direct panic evidence.",
+      "Biopsychosocial Balance cites an empirical-outcome-free correctional-officer study protocol (P-B64F2E5F17) and a general economic well-being paper (P-D1A61289F8) as linking occupational/social stressors to panic disorder, while glossing over the empirical divergence between P-3E1AC15C62 (homogeneous risk across 20 ACE types) and P-09AA77D563 (maltreatment-specific panic prediction).",
+      "Cross-Cultural & Demographic takeaway cites WMH all-disorder 12-month prevalence (4.3%–26.4%) and treatment-gap rates (76.3%–85.4%) from P-F9319ED60E without specifying these cover all DSM-IV mental disorders rather than panic disorder alone.",
+      "Theory Comparisons elevates a general WHO primary-care herbal-medicine pharmacovigilance paper (P-1EE09F6602) into a core panic disorder theory while omitting panic-specific physiological/cognitive theories (false suffocation alarm, CO2 hypersensitivity, hyperventilation)."
+    ],
+    "limitations": [
+      "High dilution by generic or other-condition papers (~15 of 44 papers): includes PCOS guidelines (P-A5DF7B836B), ICHD-3 headache classification (P-B7234BBBD9), chronic pain biopsychosocial review (P-8CF03EF4F4), MDD neuroimaging (P-215A880285), acute stroke morbidity (P-15E7C9BE32), postpartum depression app design (P-F06EB639CE), coronavirus neuropsychiatry (P-DADEA872C2), robvis software, implementation taxonomy, a study protocol (P-B64F2E5F17), and generic SEP/dual-process/well-being essays.",
+      "Striking absence of core panic neurobiology and nosology literature: zero panic-specific GWAS, zero panic fMRI/neuroimaging studies, zero CO2/sodium-lactate challenge or false suffocation alarm studies, and zero agoraphobia-separation outcome studies.",
+      "Extreme WEIRD concentration (92.7% WEIRD vs. 7.3% non-WEIRD), with non-Western panic-specific empirical coverage largely limited to a Taiwan NHI suicide cohort (P-77DA53C20D) and Japanese OASIS validation (P-CC7185CEFA), omitting cultural syndromes of panic (e.g., ataque de nervios, khyâl attacks).",
+      "Lived-experience scholarship is minimal (3 papers, 0.0% self-citation) and lacks panic-disorder-dedicated qualitative cohorts (combining panic with general primary-care anxiety/depression or postpartum depression)."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:05:53.345773+00:00"
+  },
+  "tiers": {}
+}

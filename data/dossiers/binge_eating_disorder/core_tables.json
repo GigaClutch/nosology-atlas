@@ -1,0 +1,170 @@
+{
+  "diagnosis_id": "binge_eating_disorder",
+  "run_id": "wave0_binge_eating",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Positions BED as a distinct, multifactorial eating disorder separable from obesity, evaluating nosological boundaries (including food addiction), impulsive subtypes, and comparative psychotherapy versus pharmacotherapy efficacy.",
+      "primary_methods": "Disease primers, network meta-reviews of RCTs, consecutive clinical cohort phenotyping, and comparative nosological reviews.",
+      "blind_spots": "Low social-contextual emphasis (10.0% social BPS) and limited long-term pharmacological follow-up data beyond acute trials.",
+      "key_citations": [
+        "P-C453B857FD",
+        "P-F2824CC067",
+        "P-4CEB8DAF11",
+        "P-D5E5FDF8F1"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Focuses on emotion regulation deficits (rumination, self-blame, alexithymia), inhibitory self-control, therapeutic alliance, dimensional psychopathology (HiTOP), and evidence-based CBT/self-help and mindful-eating interventions.",
+      "primary_methods": "Treatment meta-analyses (114 studies), comparative clinical case-control studies, prospective behavioral trials, and bariatric clinical cohorts.",
+      "blind_spots": "Poorly understood treatment predictors and mediators, sparse randomized trials for children and adolescents, and limited follow-up past 12 months.",
+      "key_citations": [
+        "P-7917031044",
+        "P-92410E5597",
+        "P-E01D189967",
+        "P-ED2D8662EA",
+        "P-AE4AFBCF10"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Examines genetic architecture, appetite/weight dysregulation, and resting-state hypoconnectivity across striatal-prefrontal reward and cognitive-control networks independent of body weight.",
+      "primary_methods": "Resting-state fMRI with weight-matched controls, GWAS syntheses, and cross-species translational neurobiology reviews.",
+      "blind_spots": "Heavy biological concentration (83.0% bio; 4.0% social), absence of dedicated BED GWAS as of 2021, and inadequate cross-talk among GWAS, imaging, and animal-model teams.",
+      "key_citations": [
+        "P-84C4152848",
+        "P-BE6EB78D31",
+        "P-9295139765"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Analyzes public mental health literacy, explicit weight bias, racism and structural stressors, and stigma-driven delays to care across counter-stereotypical eating disorder presentations.",
+      "primary_methods": "Community vignette surveys, outpatient treatment-delay cohorts, and population-level systematic reviews of discrimination.",
+      "blind_spots": "Structurally isolated from clinical and biomedical citation networks (72.2% self-citation rate) and reliant on cross-sectional vignette designs.",
+      "key_citations": [
+        "P-2663EC7D6D",
+        "P-22D99259DD",
+        "P-E570225C2F",
+        "P-A08C29D91D"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Scrutinizes naturalist versus social-constructivist boundaries of disease and dissects conceptual distinctions between craving, evaluative desire, and loss-of-control action.",
+      "primary_methods": "Analytic philosophy of medicine and philosophy of mind/action.",
+      "blind_spots": "Abstract conceptual analyses rarely engage directly with BED clinical criteria, bariatric adaptations, or patient-reported healthcare barriers.",
+      "key_citations": [
+        "P-FD9B0498AB",
+        "P-AF7B58367E"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global and adolescent prevalence, age-of-onset continua, suicide risk, metabolic and pandemic burdens, and diagnostic integration within obesity medicine.",
+      "primary_methods": "Nationally representative surveys (NCS-A, NCS-R), Global Burden of Disease analyses, age-of-onset meta-analyses, and COVID-19 systematic reviews.",
+      "blind_spots": "Exclusion of BED from GBD 2019 underlying-cause mortality/YLL tracking and reliance on heterogeneous BMI/diagnostic cutoffs across global regions.",
+      "key_citations": [
+        "P-1B7C194412",
+        "P-52A7773A75",
+        "P-543CBF6E15",
+        "P-0BEB7C7F4B",
+        "P-FE08BD579D",
+        "P-77B32F3452"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Foregrounds patients' lived realities of healthcare weight stigma, decades of missed diagnosis, dieting-induced deprivation/shame cycles, primary-care gaps, and real-world medication trade-offs.",
+      "primary_methods": "Qualitative interviews, thematic analyses of patient medication reviews, and qualitative systematic reviews of primary care.",
+      "blind_spots": "High self-citation (66.7%), small predominantly female Western samples, and limited long-term controlled comparisons of weight-neutral versus conventional care.",
+      "key_citations": [
+        "P-9C006B530A",
+        "P-1B66F8C83B",
+        "P-EDE1FE690C",
+        "P-E1C9B6ADBB",
+        "P-3CBE734A88"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Multifactorial Neurobehavioral & Emotion-Regulation Model of BED",
+      "tier": "mainstream_consensus",
+      "core_claim": "BED is a distinct eating disorder arising from genetic/biological appetite and frontostriatal reward-control alterations interacting with emotion dysregulation (rumination, self-blame, alexithymia) and environmental stressors.",
+      "evidence_status": "Strong convergent support from weight-matched fMRI hypoconnectivity studies, emotion-regulation case-control data, and 114-study psychotherapy meta-analyses, though dedicated BED GWAS lag behind AN.",
+      "mainstream_response": "Serves as the consensus framework guiding DSM-5/ICD-11 clinical practice and first-line cognitive-behavioral treatment guidelines.",
+      "citations": [
+        "P-C453B857FD",
+        "P-84C4152848",
+        "P-E01D189967",
+        "P-9295139765",
+        "P-7917031044"
+      ]
+    },
+    {
+      "theory_name": "Food Addiction (Substance/Behavioral Addiction) Model",
+      "tier": "active_debate",
+      "core_claim": "Compulsive overconsumption of hyperpalatable high-fat/high-sugar foods reflects an addictive disorder characterized by intense craving, impaired control, tolerance, and withdrawal overlapping closely with BED.",
+      "evidence_status": "Mixed; patients sometimes experientially liken BED to addiction and phenotypes overlap on loss-of-control eating, but empirical comparisons show divergence on shape/weight overvaluation and no consensus on an isolating addictive food ingredient.",
+      "mainstream_response": "Not recognized as a formal DSM-5-TR or ICD-11 diagnosis because foods possess dual nutritive and hedonic value, making substance-addiction boundaries scientifically contested.",
+      "citations": [
+        "P-D5E5FDF8F1",
+        "P-EDE1FE690C"
+      ]
+    },
+    {
+      "theory_name": "Weight-Neutral / Non-Diet Care Paradigm vs. Weight-Loss-Centric Treatment",
+      "tier": "active_debate",
+      "core_claim": "Intentional weight-loss dieting and healthcare weight stigma trigger deprivation, shame, and worse bingeing; BED care should prioritize behavioral binge abstinence, consistent nourishment, and stigma reduction over BMI loss.",
+      "evidence_status": "Supported by qualitative trials in women with BED and diabetes/prediabetes and prospective mindful-eating reductions in bingeing, though long-term comparative RCTs remain limited.",
+      "mainstream_response": "Major BED primers acknowledge weight loss as a controversial treatment target and generally prioritize behavioral binge recovery first, while medical guidelines still weigh cardiometabolic weight management.",
+      "citations": [
+        "P-9C006B530A",
+        "P-1B66F8C83B",
+        "P-E47962DE80",
+        "P-C453B857FD",
+        "P-E9A105634E"
+      ]
+    },
+    {
+      "theory_name": "Hierarchical Taxonomy of Psychopathology (HiTOP) Dimensional Framework",
+      "tier": "active_debate",
+      "core_claim": "Categorical eating-disorder diagnoses impose arbitrary thresholds (e.g., objective binge-size cutoffs failing post-bariatric patients) and obscure comorbidity; psychopathology is better mapped via dimensional spectra (Internalizing and Disinhibited Externalizing).",
+      "evidence_status": "Supported by high psychiatric comorbidity, severe general-impulsivity BED subtypes (21.3%), and 'bariatric BED' presentations with loss-of-control and secretive eating despite small meal volumes.",
+      "mainstream_response": "Actively adopted in research nosology to resolve heterogeneity and comorbidity, though DSM-5-TR and ICD-11 retain categorical BED criteria for clinical and regulatory utility.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-4CEB8DAF11",
+        "P-AE4AFBCF10"
+      ]
+    },
+    {
+      "theory_name": "Social/Constructivist & Weight-Stigma Critique of BED",
+      "tier": "active_debate",
+      "core_claim": "Diagnostic lines between normal eating, obesity, and mental disorder are partly shaped by social norms, while cultural willpower stereotypes obscure BED recognition and fuel discriminatory healthcare.",
+      "evidence_status": "Strongly corroborated by community vignette studies showing only 33% BED recognition and explicit weight bias as the leading predictor of BED stigma, alongside documented treatment delays.",
+      "mainstream_response": "Mainstream epidemiology and primary-care reviews endorse anti-stigma and literacy initiatives while maintaining BED's clinical validity as a distinct, distressing psychiatric disorder.",
+      "citations": [
+        "P-FD9B0498AB",
+        "P-2663EC7D6D",
+        "P-52A7773A75",
+        "P-E570225C2F"
+      ]
+    },
+    {
+      "theory_name": "Pre-DSM-5 Subsumption of BED under EDNOS / Non-Specific Obesity",
+      "tier": "historical",
+      "core_claim": "Prior to 2013, binge eating without purging was relegated to DSM-IV Eating Disorder Not Otherwise Specified (EDNOS) or treated clinically as simple obesity rather than a standalone eating disorder.",
+      "evidence_status": "Refuted by epidemiological and clinical-validity studies showing BED diverges sharply from non-BED obesity in psychopathology, distress, and treatment needs, and exceeds AN and BN prevalence.",
+      "mainstream_response": "Formally superseded by DSM-5 (2013) and ICD-11 recognition, though legacy blind spots persist in primary care and GBD 2019 mortality accounting.",
+      "citations": [
+        "P-BE6EB78D31",
+        "P-543CBF6E15",
+        "P-1B66F8C83B",
+        "P-FE08BD579D"
+      ]
+    }
+  ]
+}

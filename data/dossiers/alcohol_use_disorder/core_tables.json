@@ -1,0 +1,175 @@
+{
+  "diagnosis_id": "alcohol_use_disorder",
+  "run_id": "wave0_alcohol_use_",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Frames AUD as a highly prevalent, biologically and environmentally mediated medical-psychiatric disorder characterized by heavy drinking, comorbidity, and severe undertreatment requiring combined pharmacotherapy and psychosocial care (BPS 51.4% bio / 27.1% psycho / 21.5% social).",
+      "primary_methods": "Clinical consensus reviews, GRADE practice guidelines, lifespan comorbidity synthesis, pharmacological development reviews, and historical assessments of adjunct therapies.",
+      "blind_spots": "Reliance on theory-free DSM symptom counts that obscure mechanistic heterogeneity, low GRADE certainty in acute settings, and slow uptake of non-abstinent lived-experience recovery endpoints.",
+      "key_citations": [
+        "P-FF5A51CF9D",
+        "P-9E06C2CE43",
+        "P-5C5845B8F4",
+        "P-BE98BAC4BC",
+        "P-51D1AD6D38",
+        "P-014E6BAE70"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Conceptualizes AUD as a dimensional, etiologically heterogeneous behavioral disorder shaped by affect lability, disinhibition, reinforcement learning, and environmental context (BPS 30.0% bio / 42.5% psycho / 27.5% social).",
+      "primary_methods": "Translational systematic reviews of reviews, Cochrane RCT meta-analyses of behavioral/12-step therapies, deep-phenotyping factor analyses, and structured-versus-clinical diagnostic validity comparisons.",
+      "blind_spots": "Moderate trial attrition and selection bias in behavioral comparisons, incomplete integration of neurobiological biomarkers into dimensional assessment models, and predominant North American clinical sampling.",
+      "key_citations": [
+        "P-AD548D6425",
+        "P-567C2CA82F",
+        "P-5DB3EDB9EB",
+        "P-9F50819FB4",
+        "P-DFB02D4251",
+        "P-9250A550C6"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Models AUD as a polygenic, multi-neurotransmitter brain-circuit disorder progressing through binge/intoxication, withdrawal/negative affect, and preoccupation/anticipation cycles with distinct network biotypes (BPS 72.5% bio / 15.6% psycho / 11.9% social).",
+      "primary_methods": "Genome-wide association studies (GWAS), rare-variant deep sequencing, resting-state fMRI graph-theory clustering, Drosophila translational genetics, and neuropharmacological reviews.",
+      "blind_spots": "Large 'missing heritability' gap between twin estimates and identified loci, heavy European-ancestry sampling bias, difficulty separating causal neural vulnerabilities from neurotoxic consequences of alcohol, and limited attention to structural barriers.",
+      "key_citations": [
+        "P-1EE4E2D428",
+        "P-A9BAE0DC20",
+        "P-41ECE3FFDF",
+        "P-485D4F5FE8",
+        "P-474608E1AD",
+        "P-770B4403C8",
+        "P-A84B9C2CB3",
+        "P-0930F03180"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Situates alcohol consumption within millennia of cultural entrenchment, healthcare institutional hierarchies, clinician dehumanization, and culturally grounded community resilience (BPS 15.0% bio / 28.3% psycho / 56.7% social).",
+      "primary_methods": "Cross-sectional path analyses of healthcare stigma, nationally representative Indigenous flourishing analyses, and cultural-historical commentary.",
+      "blind_spots": "Small corpus representation (3 of 44 papers), limited integration with neurobiological and pharmacological efficacy data, and sparse longitudinal causal testing of anti-stigma interventions.",
+      "key_citations": [
+        "P-93099FE3AF",
+        "P-3B7FD626D3",
+        "P-C37FA33D3C"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates conceptual foundations underlying AUD, including intentional agency, habit-shaped character versus causal determinism, and empirically based multilevel pluralism replacing Cartesian organic-functional dichotomies (BPS 16.7% bio / 58.3% psycho / 25.0% social).",
+      "primary_methods": "Analytic philosophy of action, historical-philosophical analysis of free will, and conceptual synthesis of causal difference-makers across psychiatric etiologies.",
+      "blind_spots": "Abstract conceptual formulations often lack direct operationalization into clinical diagnostic criteria or bedside therapeutic protocols, and rely primarily on Western philosophical canons.",
+      "key_citations": [
+        "P-E43004C75B",
+        "P-2B5E3B1F9C",
+        "P-094A80997C"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Evaluates AUD as a leading preventable contributor to global disability, mortality, liver disease, and suicide—requiring population-level availability policies, prospective surveillance, implementation science, and integrated health systems (BPS 37.3% bio / 24.2% psycho / 38.5% social).",
+      "primary_methods": "Global Burden of Disease Bayesian meta-regression, prospective birth cohorts, pharmacotherapy meta-analyses, propensity score causal inference, qualitative implementation audits, and quasi-experimental field evaluations.",
+      "blind_spots": "Retrospective population surveys substantially undercount lifetime disorder, administrative and ICD coding artifacts distort cause-of-death attribution, and observational datasets face confounding unless rigorously adjusted.",
+      "key_citations": [
+        "P-88D8A2924B",
+        "P-811487551D",
+        "P-66BDD43167",
+        "P-C4E5C98EA5",
+        "P-3F49F4CD76",
+        "P-4CCA8D1D3F",
+        "P-31C371DFE1",
+        "P-26DFA2C1D8",
+        "P-1DCE91E52C"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers first-person recovery pathways and family experiences, contesting fatalistic chronic-relapsing and abstinence-only dogma in favor of dynamic biopsychosocial well-being, purpose, and non-judgmental support (BPS 10.0% bio / 45.0% psycho / 45.0% social).",
+      "primary_methods": "Stakeholder-informed narrative synthesis of quantitative and qualitative recovery studies, and interpretative phenomenological analysis (IPA) of concerned significant others.",
+      "blind_spots": "Very small representation in the indexed corpus (2 primary papers; zero self-citation rate), small qualitative sample sizes (e.g., n = 11 in CRAFT IPA), and limited non-Western stakeholder narratives.",
+      "key_citations": [
+        "P-2AAA2A3AFF",
+        "P-A27E7EAA96"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Three-Stage Neurobiological Addiction Cycle & Biopsychosocial Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "AUD arises from interacting genetic (~50%–60% heritability) and environmental vulnerabilities driving multi-neurotransmitter dysregulation across binge/intoxication, withdrawal/negative affect, and preoccupation/anticipation cycles.",
+      "evidence_status": "Strong converging support from twin studies, replicated ADH1B/ALDH2 genetics, neuroimaging, and RCT efficacy of naltrexone, acamprosate, CBT, and AA/TSF.",
+      "mainstream_response": "Forms the prevailing clinical-scientific consensus across psychiatry, neuroscience, and public health, though critics note it under-explains high rates of natural unassisted recovery.",
+      "citations": [
+        "P-1EE4E2D428",
+        "P-A9BAE0DC20",
+        "P-FF5A51CF9D",
+        "P-474608E1AD",
+        "P-C4E5C98EA5"
+      ]
+    },
+    {
+      "theory_name": "Dimensional Etiologic & Neuroclinical Nosologies (ETOH, ANA, rs-fMRI Biotypes)",
+      "tier": "active_debate",
+      "core_claim": "Theory-free categorical DSM-5 criteria conflate distinct underlying phenotypes and should be augmented or replaced by hierarchical dimensional domains (reward/incentive salience, negative emotionality, cognitive control) and brain-network subtypes.",
+      "evidence_status": "Supported by a systematic review of 144 reviews (ETOH), factor validation in N = 1,679 problem drinkers (ANA), and reproducible rs-fMRI externalizing/internalizing subtypes in N = 668 HCP participants.",
+      "mainstream_response": "Widely welcomed for addressing phenotypic heterogeneity and precision treatment matching, but not yet ready to replace DSM/ICD due to pending biomarker validation and prospective clinical utility trials.",
+      "citations": [
+        "P-AD548D6425",
+        "P-5DB3EDB9EB",
+        "P-770B4403C8"
+      ]
+    },
+    {
+      "theory_name": "Multidimensional Non-Abstinence Recovery Model",
+      "tier": "active_debate",
+      "core_claim": "Most individuals with AUD eventually recover—frequently without formal treatment—and recovery is best defined as stable improvements in biopsychosocial functioning and life purpose rather than strict lifetime abstinence.",
+      "evidence_status": "Substantiated by population epidemiological trajectories, qualitative lived-experience studies, and harm-reduction efficacy in primary care and community settings.",
+      "mainstream_response": "Increasingly incorporated into NIAAA heuristic recovery definitions and broadened regulatory endpoints, though still contested by traditional abstinence-oriented residential and 12-step programs.",
+      "citations": [
+        "P-2AAA2A3AFF",
+        "P-1EE4E2D428",
+        "P-31C371DFE1"
+      ]
+    },
+    {
+      "theory_name": "Psychedelic-Assisted Psychotherapy & Contemplative Adjuncts",
+      "tier": "active_debate",
+      "core_claim": "Classic psychedelics (LSD, psilocybin) as structured psychotherapeutic adjuncts—alongside secularized mindfulness and yoga—can facilitate insight, stress regulation, and reduced alcohol relapse.",
+      "evidence_status": "Historical 1950s–1960s LSD studies showed early promise prior to prohibition and modern trials are reviving; mindfulness has growing trial evidence whereas standalone yoga trials remain sparse.",
+      "mainstream_response": "Viewed cautiously as promising investigational or complementary approaches requiring larger controlled RCTs and safety validation before routine clinical deployment.",
+      "citations": [
+        "P-51D1AD6D38",
+        "P-FF5A51CF9D",
+        "P-F814065077"
+      ]
+    },
+    {
+      "theory_name": "Gut-Brain Microbiota Modulation & CRISPR Metabolic Gene Editing",
+      "tier": "heterodox_minority",
+      "core_claim": "Targeting alcohol-induced gut permeability via probiotics or fecal microbiota transplantation can alleviate neuroinflammation and affective comorbidity, while CRISPR editing of ADH/ALDH genes could directly correct genetic vulnerability.",
+      "evidence_status": "Preliminary human evidence suggests probiotic/FMT liver and mood benefits in mild alcoholic hepatitis; CRISPR therapy for alcoholism remains purely speculative with no human clinical trials.",
+      "mainstream_response": "Gut-brain neuroinflammation is recognized as an emerging translational frontier, whereas CRISPR editing for complex polygenic AUD is regarded as premature and ethically/biologically distant.",
+      "citations": [
+        "P-0930F03180",
+        "P-A9BAE0DC20",
+        "P-A84B9C2CB3"
+      ]
+    },
+    {
+      "theory_name": "Cartesian Organic-Functional Dichotomy & Pure Moral Self-Mastery Models",
+      "tier": "fringe_or_discredited",
+      "core_claim": "Treats psychiatric and addictive disorders either as strictly biological 'hardware' lesions versus purely psychological 'software' deficits, or historically as moral failures of rational self-mastery over passions.",
+      "evidence_status": "Refuted by empirical distributions of 11 causal difference-maker levels spanning molecular genetics to culture in alcohol dependence, and undermined by clinician stigma research.",
+      "mainstream_response": "Rejected by contemporary psychiatric philosophy and clinical science in favor of empirically based explanatory pluralism and non-stigmatizing integrated care.",
+      "citations": [
+        "P-E43004C75B",
+        "P-094A80997C",
+        "P-93099FE3AF"
+      ]
+    }
+  ]
+}

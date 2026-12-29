@@ -1,4 +1,7 @@
-"""Polite, disk-cached Stanford Encyclopedia of Philosophy (SEP) enrichment for philosophy of psychiatry."""
+"""Polite, disk-cached Stanford Encyclopedia of Philosophy (SEP) enrichment for philosophy of psychiatry.
+
+All entry slugs below are live-verified against https://plato.stanford.edu/entries/<slug>/.
+"""
 
 from __future__ import annotations
 
@@ -6,7 +9,6 @@ import hashlib
 import html
 import re
 from pathlib import Path
-from typing import Any
 
 import httpx
 
@@ -15,61 +17,296 @@ from backend.models import DiagnosisNode, Discipline, PaperRecord
 
 SEP_BASE = "https://plato.stanford.edu/entries"
 
-# Curated mapping from diagnosis IDs/clusters to directly relevant peer-reviewed SEP entries
+# Verified live SEP entries mapped to specific psychiatric diagnoses & constructs
 SEP_ENTRIES_BY_DIAGNOSIS: dict[str, list[tuple[str, str]]] = {
+    # Mood & Affective
     "major_depressive_disorder": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
-        ("emotion", "Emotion (Stanford Encyclopedia of Philosophy)"),
+        ("mental-disorder", "Mental Disorder"),
+        ("emotion", "Emotion"),
     ],
-    "adhd": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
-        ("attention", "Attention (Stanford Encyclopedia of Philosophy)"),
+    "persistent_depressive_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("emotion", "Emotion"),
     ],
-    "autism_spectrum_disorder": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
-        ("disability", "Disability: Definitions, Models, Experience (SEP)"),
+    "bipolar_i_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("emotion", "Emotion"),
     ],
-    "schizophrenia": [
-        ("delusion", "Delusion (Stanford Encyclopedia of Philosophy)"),
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
+    "bipolar_ii_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("natural-kinds", "Natural Kinds"),
     ],
-    "delusional_disorder": [
-        ("delusion", "Delusion (Stanford Encyclopedia of Philosophy)"),
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
+    "cyclothymic_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("emotion", "Emotion"),
     ],
-    "alcohol_use_disorder": [
-        ("addiction", "Addiction (Stanford Encyclopedia of Philosophy)"),
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
+    "peripartum_postpartum_depression": [
+        ("mental-disorder", "Mental Disorder"),
+        ("feminist-body", "Feminist Perspectives on the Body"),
     ],
-    "opioid_use_disorder": [
-        ("addiction", "Addiction (Stanford Encyclopedia of Philosophy)"),
+    "premenstrual_dysphoric_disorder": [
+        ("health-disease", "Concepts of Disease and Health"),
+        ("feminist-body", "Feminist Perspectives on the Body"),
     ],
-    "gambling_disorder": [
-        ("addiction", "Addiction (Stanford Encyclopedia of Philosophy)"),
+    "disruptive_mood_dysregulation_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("natural-kinds", "Natural Kinds"),
     ],
+    # Anxiety & OCD
+    "generalized_anxiety_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("emotion", "Emotion"),
+    ],
+    "social_anxiety_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("social-norms", "Social Norms"),
+    ],
+    "specific_phobia": [
+        ("emotion", "Emotion"),
+        ("evolutionary-psychology", "Evolutionary Psychology"),
+    ],
+    "panic_disorder": [
+        ("emotion", "Emotion"),
+        ("bodily-awareness", "Bodily Awareness"),
+    ],
+    "obsessive_compulsive_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("agency", "Agency"),
+    ],
+    "body_dysmorphic_disorder": [
+        ("bodily-awareness", "Bodily Awareness"),
+        ("self-knowledge", "Self-Knowledge"),
+    ],
+    "hoarding_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("desire", "Desire"),
+    ],
+    # Trauma & Stress
     "post_traumatic_stress_disorder": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
-        ("memory", "Memory (Stanford Encyclopedia of Philosophy)"),
+        ("mental-disorder", "Mental Disorder"),
+        ("memory", "Memory"),
     ],
     "complex_ptsd": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
+        ("mental-disorder", "Mental Disorder"),
+        ("identity-personal", "Personal Identity"),
     ],
-    "occupational_burnout": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
-        ("wellbeing", "Well-Being (Stanford Encyclopedia of Philosophy)"),
+    "prolonged_grief_disorder": [
+        ("health-disease", "Concepts of Disease and Health"),
+        ("emotion", "Emotion"),
     ],
+    "adjustment_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("health-disease", "Concepts of Disease and Health"),
+    ],
+    # Neurodevelopmental
+    "adhd": [
+        ("mental-disorder", "Mental Disorder"),
+        ("attention", "Attention"),
+    ],
+    "autism_spectrum_disorder": [
+        ("disability", "Disability: Definitions, Models, Experience"),
+        ("cognitive-disability", "Cognitive Disability and Moral Status"),
+    ],
+    "intellectual_developmental_disorder": [
+        ("cognitive-disability", "Cognitive Disability and Moral Status"),
+        ("disability", "Disability: Definitions, Models, Experience"),
+    ],
+    "specific_learning_disorder": [
+        ("disability", "Disability: Definitions, Models, Experience"),
+        ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction"),
+    ],
+    "tourette_disorder": [
+        ("agency", "Agency"),
+        ("neuroscience", "Philosophy of Neuroscience"),
+    ],
+    # Psychotic Spectrum
+    "schizophrenia": [
+        ("delusion", "Delusion"),
+        ("mental-disorder", "Mental Disorder"),
+    ],
+    "schizoaffective_disorder": [
+        ("delusion", "Delusion"),
+        ("natural-kinds", "Natural Kinds"),
+    ],
+    "delusional_disorder": [
+        ("delusion", "Delusion"),
+        ("belief", "Belief"),
+    ],
+    "brief_psychotic_disorder": [
+        ("delusion", "Delusion"),
+        ("mental-illness", "Mental Illness"),
+    ],
+    # Substance & Addictive
+    "alcohol_use_disorder": [
+        ("freewill", "Free Will"),
+        ("agency", "Agency"),
+    ],
+    "tobacco_nicotine_use_disorder": [
+        ("desire", "Desire"),
+        ("agency", "Agency"),
+    ],
+    "cannabis_use_disorder": [
+        ("agency", "Agency"),
+        ("mental-disorder", "Mental Disorder"),
+    ],
+    "opioid_use_disorder": [
+        ("pain", "Pain"),
+        ("agency", "Agency"),
+    ],
+    "stimulant_use_disorder": [
+        ("agency", "Agency"),
+        ("pleasure", "Pleasure"),
+    ],
+    "gambling_disorder": [
+        ("desire", "Desire"),
+        ("agency", "Agency"),
+    ],
+    "gaming_disorder": [
+        ("health-disease", "Concepts of Disease and Health"),
+        ("pleasure", "Pleasure"),
+    ],
+    # Personality
     "borderline_personality_disorder": [
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
-        ("personal-identity", "Personal Identity (Stanford Encyclopedia of Philosophy)"),
+        ("mental-disorder", "Mental Disorder"),
+        ("identity-personal", "Personal Identity"),
+    ],
+    "antisocial_personality_disorder": [
+        ("moral-responsibility", "Moral Responsibility"),
+        ("mental-disorder", "Mental Disorder"),
+    ],
+    "narcissistic_personality_disorder": [
+        ("self-deception", "Self-Deception"),
+        ("self-knowledge", "Self-Knowledge"),
+    ],
+    "avoidant_personality_disorder": [
+        ("mental-disorder", "Mental Disorder"),
+        ("social-norms", "Social Norms"),
+    ],
+    # Eating & Feeding
+    "anorexia_nervosa": [
+        ("bodily-awareness", "Bodily Awareness"),
+        ("feminist-body", "Feminist Perspectives on the Body"),
+    ],
+    "bulimia_nervosa": [
+        ("bodily-awareness", "Bodily Awareness"),
+        ("agency", "Agency"),
+    ],
+    "binge_eating_disorder": [
+        ("desire", "Desire"),
+        ("health-disease", "Concepts of Disease and Health"),
+    ],
+    "orthorexia_nervosa": [
+        ("health-disease", "Concepts of Disease and Health"),
+        ("social-norms", "Social Norms"),
+    ],
+    # Somatic & Dissociative
+    "somatic_symptom_disorder": [
+        ("pain", "Pain"),
+        ("bodily-awareness", "Bodily Awareness"),
+    ],
+    "functional_neurological_disorder": [
+        ("bodily-awareness", "Bodily Awareness"),
+        ("consciousness", "Consciousness"),
     ],
     "dissociative_identity_disorder": [
-        ("personal-identity", "Personal Identity (Stanford Encyclopedia of Philosophy)"),
-        ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
+        ("identity-personal", "Personal Identity"),
+        ("consciousness", "Consciousness"),
+    ],
+    "depersonalization_derealization_disorder": [
+        ("consciousness", "Consciousness"),
+        ("self-knowledge", "Self-Knowledge"),
+    ],
+    # Sleep-Wake
+    "insomnia_disorder": [
+        ("consciousness", "Consciousness"),
+        ("dreams-dreaming", "Dreams and Dreaming"),
+    ],
+    "nightmare_disorder": [
+        ("dreams-dreaming", "Dreams and Dreaming"),
+        ("emotion", "Emotion"),
+    ],
+    "narcolepsy": [
+        ("consciousness", "Consciousness"),
+        ("neuroscience", "Philosophy of Neuroscience"),
+    ],
+    # Neurocognitive
+    "alzheimers_neurocognitive_disorder": [
+        ("memory", "Memory"),
+        ("identity-personal", "Personal Identity"),
+    ],
+    "delirium": [
+        ("consciousness", "Consciousness"),
+        ("mental-disorder", "Mental Disorder"),
+    ],
+    # Contested / Emerging & Historical Landmarks
+    "occupational_burnout": [
+        ("health-disease", "Concepts of Disease and Health"),
+        ("happiness", "Happiness"),
+    ],
+    "pathological_demand_avoidance": [
+        ("disability", "Disability: Definitions, Models, Experience"),
+        ("natural-kinds", "Natural Kinds"),
+    ],
+    "cognitive_disengagement_syndrome": [
+        ("attention", "Attention"),
+        ("natural-kinds", "Natural Kinds"),
+    ],
+    "gender_dysphoria": [
+        ("feminist-body", "Feminist Perspectives on the Body"),
+        ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction"),
+    ],
+    "hysteria_historical": [
+        ("feminist-body", "Feminist Perspectives on the Body"),
+        ("mental-illness", "Mental Illness"),
+    ],
+    "homosexuality_dsm_historical": [
+        ("homosexuality", "Homosexuality"),
+        ("health-disease", "Concepts of Disease and Health"),
+    ],
+    "dementia_praecox_historical": [
+        ("mental-illness", "Mental Illness"),
+        ("natural-kinds", "Natural Kinds"),
+    ],
+    "melancholia_historical": [
+        ("mental-illness", "Mental Illness"),
+        ("emotion", "Emotion"),
+    ],
+    "neurasthenia_historical": [
+        ("health-disease", "Concepts of Disease and Health"),
+        ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction"),
+    ],
+    "shell_shock_historical": [
+        ("mental-illness", "Mental Illness"),
+        ("memory", "Memory"),
+    ],
+    "monomania_historical": [
+        ("delusion", "Delusion"),
+        ("mental-illness", "Mental Illness"),
     ],
 }
 
+# Cluster-level verified SEP fallbacks so all 100 conditions get relevant philosophy-of-psychiatry literature
+SEP_ENTRIES_BY_CLUSTER: dict[str, list[tuple[str, str]]] = {
+    "mood": [("mental-disorder", "Mental Disorder"), ("emotion", "Emotion")],
+    "anxiety": [("mental-disorder", "Mental Disorder"), ("emotion", "Emotion")],
+    "trauma_stress": [("mental-disorder", "Mental Disorder"), ("memory", "Memory")],
+    "neurodevelopmental": [("mental-disorder", "Mental Disorder"), ("disability", "Disability: Definitions, Models, Experience")],
+    "psychotic": [("delusion", "Delusion"), ("mental-disorder", "Mental Disorder")],
+    "obsessive_compulsive": [("mental-disorder", "Mental Disorder"), ("agency", "Agency")],
+    "personality": [("mental-disorder", "Mental Disorder"), ("identity-personal", "Personal Identity")],
+    "substance_addictive": [("agency", "Agency"), ("desire", "Desire")],
+    "eating_feeding": [("bodily-awareness", "Bodily Awareness"), ("health-disease", "Concepts of Disease and Health")],
+    "somatic_dissociative": [("bodily-awareness", "Bodily Awareness"), ("consciousness", "Consciousness")],
+    "sleep_wake": [("dreams-dreaming", "Dreams and Dreaming"), ("consciousness", "Consciousness")],
+    "neurocognitive": [("memory", "Memory"), ("neuroscience", "Philosophy of Neuroscience")],
+    "impulse_disruptive": [("agency", "Agency"), ("moral-responsibility", "Moral Responsibility")],
+    "contested_emerging": [("health-disease", "Concepts of Disease and Health"), ("natural-kinds", "Natural Kinds")],
+    "historical": [("mental-illness", "Mental Illness"), ("social-construction-naturalistic", "Naturalistic Approaches to Social Construction")],
+}
+
 DEFAULT_SEP_ENTRIES: list[tuple[str, str]] = [
-    ("mental-disorder", "Mental Disorder (Stanford Encyclopedia of Philosophy)"),
+    ("mental-disorder", "Mental Disorder"),
+    ("health-disease", "Concepts of Disease and Health"),
 ]
 
 
@@ -78,7 +315,6 @@ def _extract_sep_main_text(raw_html: str, max_chars: int = 16000) -> tuple[str, 
     title_m = re.search(r"<h1[^>]*>(.*?)</h1>", raw_html, re.S | re.I)
     title = html.unescape(re.sub(r"<[^>]+>", "", title_m.group(1))).strip() if title_m else ""
 
-    # Pull citation metadata if present
     year: int | None = None
     pub_m = re.search(r"First published.*?(19|20)\d{2}|substantive revision.*?(19|20)\d{2}", raw_html, re.I)
     if pub_m:
@@ -89,7 +325,6 @@ def _extract_sep_main_text(raw_html: str, max_chars: int = 16000) -> tuple[str, 
     author_m = re.search(r'<meta\s+name="DC\.creator"\s+content="([^"]+)"', raw_html, re.I)
     author = html.unescape(author_m.group(1)).strip() if author_m else "SEP Editorial Authors"
 
-    # Extract main body (#aueditable or #main-text)
     body_m = re.search(r'id="main-text"[^>]*>([\s\S]*?)<div id="bibliography"', raw_html, re.I)
     chunk = body_m.group(1) if body_m else raw_html
     chunk = re.sub(r"<(script|style)[^>]*>[\s\S]*?</\1>", " ", chunk, flags=re.I)
@@ -112,12 +347,16 @@ async def fetch_sep_philosophy_sources(
     texts_dir = settings.cache_dir / "texts" / node.id
     texts_dir.mkdir(parents=True, exist_ok=True)
 
-    targets = SEP_ENTRIES_BY_DIAGNOSIS.get(node.id, DEFAULT_SEP_ENTRIES)[:2]
+    targets = (
+        SEP_ENTRIES_BY_DIAGNOSIS.get(node.id)
+        or SEP_ENTRIES_BY_CLUSTER.get(node.cluster.value)
+        or DEFAULT_SEP_ENTRIES
+    )[:2]
     records: list[PaperRecord] = []
 
     async with httpx.AsyncClient(
         timeout=20.0,
-        headers={"User-Agent": "NosologyAtlas/0.1 (polite academic reference reader)"},
+        headers={"User-Agent": "NosologyAtlas/0.2 (polite academic reference reader)"},
         follow_redirects=True,
     ) as client:
         for slug, fallback_title in targets:

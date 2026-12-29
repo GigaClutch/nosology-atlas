@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "obsessive_compulsive_disorder",
+  "base": {
+    "diagnosis_id": "obsessive_compulsive_disorder",
+    "run_id": "wave0_obsessive_co",
+    "overall_score": 92.9,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 184,
+      "citations_valid": 184,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 72,
+      "quotes_verified": 72,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "30 genome-wide significant GWAS loci across 53,660 cases enriched in cortical, hippocampal, and D1/D2 striatal neurons; genetic liability overlaps with 65 of 112 tested traits including all examined psychiatric disorders",
+          "cited_paper_id": "P-7955FE5CF7",
+          "verdict": "supported",
+          "note": "Directly verified against P-7955FE5CF7's GWAS meta-analysis (53,660 cases, 2,044,417 controls), confirming 30 independent loci, excitatory cortical/hippocampal and D1/D2 striatal enrichment, and pleiotropy across 65 of 112 phenotypes."
+        },
+        {
+          "module_id": "overview",
+          "claim": "lived-experience research exposes widespread public trivialization of OCD (33% of sampled tweets) [P-E270BDEDCF], frequent misdiagnosis of taboo obsessions [P-62AD186C2A], and 'spectrum' illness beliefs linked to lower medication uptake [P-C4C372C837]",
+          "cited_paper_id": "P-E270BDEDCF",
+          "verdict": "partially_supported",
+          "note": "The 33% trivialization figure accurately matches P-E270BDEDCF, but grouping P-E270BDEDCF (sociology_anthropology Twitter content analysis) and P-62AD186C2A (psychiatry clinical vignettes) under 'lived-experience research' loosely conflates external attitude and clinical-vignette studies with first-person patient scholarship."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "tensions between categorical thresholds and a broad general-population symptom continuum (>25% lifetime subthreshold vs. 2.3% full DSM-IV OCD)",
+          "cited_paper_id": "P-87ED3A10B6",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-87ED3A10B6's verbatim quotes from the US NCS-R (n = 2,073), reporting over one quarter with lifetime obsessions/compulsions vs. 2.3% lifetime (1.2% 12-month) DSM-IV OCD."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "active debates contest the unverified primary serotonin-deficit inference [P-E95F5E1BF8]",
+          "cited_paper_id": "P-E95F5E1BF8",
+          "verdict": "partially_supported",
+          "note": "P-E95F5E1BF8 confirms SRI efficacy never uncovered direct serotonergic abnormalities, but it is a mainstream_consensus review describing an already-superseded historical inference (classified as 'historical' in Theory Comparisons) rather than a live active-debate contest."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "comorbidity estimates show extreme unexplained heterogeneity (all I2 > 95% in autism-OCD cohorts) [P-F651D720DA]",
+          "cited_paper_id": "P-F651D720DA",
+          "verdict": "supported",
+          "note": "Directly verified against P-F651D720DA's 96-study meta-analysis (9% pooled OCD in autism) documenting massive unexplained heterogeneity (all I2 > 95%)."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "strong ERP efficacy versus placebo (g = 0.97) and medication (g = 0.59), though no statistical superiority over other active psychotherapies (g = -0.07)",
+          "cited_paper_id": "P-E90C46A006",
+          "verdict": "supported",
+          "note": "Directly matches P-E90C46A006's 39-RCT meta-analysis (n = 1,793) across placebo, pharmacotherapy, and active-psychotherapy comparators."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "lived_experience_critical blind spots note cross-sectional designs cannot yet verify whether spectrum beliefs causally deter pharmacotherapy",
+          "cited_paper_id": "P-C4C372C837",
+          "verdict": "supported",
+          "note": "Accurately and responsibly qualifies P-C4C372C837's cross-sectional IPQ-O finding (N = 348) that unmedicated individuals endorsed stronger spectrum beliefs without overstating causality."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Autoimmune OCD / PANDAS-PANS Immunological Subtype has preliminary clinical and biomarker support from subgroup autoantibody/cytokine findings and proposed red-flag criteria",
+          "cited_paper_id": "P-0BE86BC484",
+          "verdict": "supported",
+          "note": "Accurately reflects P-0BE86BC484's proposed autoimmune OCD red-flag criteria and anti-basal ganglia autoantibody/cytokine findings while appropriately keeping it scoped as a rare secondary subtype."
+        }
+      ],
+      "disciplinary_balance_score": 81.0,
+      "disciplinary_balance_note": "The draft integrates biological, cognitive-behavioral, psychiatric, epidemiological, social-stigma, philosophical, and patient-co-production perspectives fairly and wisely refrains from citing blatantly off-topic corpus papers. However, balance is undermined by undisclosed corpus contamination (three unrelated biomedical papers inflating biological weighting), 93.0% WEIRD concentration, and the absence of qualitative first-person OCD phenomenology or non-Western ethnographic studies.",
+      "fringe_fairness_score": 87.0,
+      "fringe_fairness_note": "Mainstream CSTC/ERP/SRI consensus, active debates (Autoimmune OCD/PANDAS-PANS, HiTOP/symptom networks, folk-psychology critiques), heterodox minority proposals (maladaptive daydreaming), and historical single-pathway serotonin/candidate-gene models are distinguished clearly without strawmanning or false equivalence. Minor deductions reflect placing mainstream critique of serotonin deficit under 'active debates' in mainstream_vs_fringe and lacking critical counter-literature specifically scrutinizing PANDAS/PANS or neurosurgery/DBS ethics.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Undisclosed corpus contamination affects Overview summary analytics: 3 of the 44 corpus papers are explicitly unrelated to OCD (renal-cell carcinoma nivolumab trial P-5F27253BCD, nanoparticle toxicology P-BD4AE27F46, and ESC myocarditis statement P-41F021641D), alongside several tangential works (CATIE schizophrenia P-E09AA3D3C2, long COVID P-3BCD538301); although the prose rightly avoids citing them, they distort reported biological weighting (42.5%) and corpus summary counts.",
+      "Loose disciplinary grouping in Overview paragraph 3: attributes P-E270BDEDCF (Twitter stigma study, sociology_anthropology) and P-62AD186C2A (clinical differential vignettes, psychiatry) under 'lived-experience research'.",
+      "Minor tier inconsistency in mainstream_vs_fringe: places P-E95F5E1BF8's mainstream critique of the primary serotonin-deficit inference under 'active debates', whereas Theory Comparison #6 accurately classifies it as 'historical'.",
+      "Hoarding is listed among four OCD symptom dimensions via P-5A6BFD61B0 without explicitly noting that DSM-5/ICD-11 separated hoarding disorder into a distinct OCRD diagnosis."
+    ],
+    "limitations": [
+      "Severe WEIRD geographic skew (93.0% of geo-tagged studies) and European GWAS ancestry dominance leave cross-cultural symptom expression (e.g., scrupulosity/religious themes in non-Western populations) and global diagnostic validity under-examined.",
+      "Corpus contamination from unrelated medical papers (oncology, myocarditis, nanoparticle toxicology) and generic reference studies dilutes the effective OCD-specific sample below the nominal 44 papers and biases aggregate corpus analytics.",
+      "Thin sociology_anthropology (2 papers) and lived_experience_critical (2 quantitative/consensus papers) footprints provide zero qualitative first-person phenomenological interviews of living with intrusive thoughts, taboo-thought shame, or ERP exposure distress.",
+      "No dedicated critical/skeptical empirical appraisals of PANDAS/PANS immunological interventions or ethical/outcome critiques of ablative neurosurgery and DBS appear in the corpus."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T08:56:53.542279+00:00"
+  },
+  "tiers": {}
+}

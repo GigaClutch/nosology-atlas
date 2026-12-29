@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "catatonia",
+  "run_id": "wave0_catatonia",
+  "updated_at": "2026-12-28T21:31:26.337717+00:00",
+  "manifest_sha256": "a3dd4f3ca892c6bdb8b1e44d83283110667f8df6413da7be072d3a245b8e6e60",
+  "research_level": "preliminary",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 55.0,
+  "controversy_index": 50.0,
+  "bps_overall": {
+    "bio": 0.34,
+    "psycho": 0.33,
+    "social": 0.33
+  },
+  "interdisciplinary_cohesion": 65.3,
+  "audit_score": null,
+  "audit_grade": null,
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "preliminary",
+      "file": "bibliography.md",
+      "sha256": "21a4544bc1a35c12eb8f30e0db98484cb9b98587b1649e6dc19eb60f0aeb1d59",
+      "word_count": 2074,
+      "generated_at": "2026-12-28T21:31:26.334983+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "preliminary",
+      "file": "analysis.md",
+      "sha256": "1a0d43e8e13075e2af4fd95c333876467e1184dae084ed8f11afc0fb7f332380",
+      "word_count": 183,
+      "generated_at": "2026-12-28T21:31:26.325175+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    }
+  }
+}

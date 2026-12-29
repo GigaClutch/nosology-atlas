@@ -1,0 +1,107 @@
+{
+  "diagnosis_id": "homosexuality_dsm_historical",
+  "base": {
+    "diagnosis_id": "homosexuality_dsm_historical",
+    "run_id": "wave0_homosexualit",
+    "overall_score": 95.3,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 128,
+      "citations_valid": 128,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 46,
+      "quotes_verified": 46,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.333
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Codified as a 'Sexual Deviation' in DSM-I (1952), DSM-II (1968), and WHO's ICD-6 (1948) through ICD-9 (1975), homosexuality was declassified by the APA in December 1973, fully excised from DSM-III-R in 1987, and removed from ICD-10 by WHO in 1990/1992.",
+          "cited_paper_id": "P-D5B16644C4",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-D5B16644C4 ('Sexual Deviation' from ICD-6 [1948] through ICD-9 [1975] and DSM-I [1952] through DSM-II sixth printing), corroborated by P-62725EB56D (1973 APA removal), P-5D5840173D, and P-7B4DE06E48 (1992 ICD-10 removal)."
+        },
+        {
+          "module_id": "overview",
+          "claim": "52.8% of Singaporean family physicians held negative attitudes despite 75.6% professional acceptance.",
+          "cited_paper_id": "P-9F02664E62",
+          "verdict": "partially_supported",
+          "note": "The digest confirms 52.8% negative, 8.9% neutral, and 38.3% positive attitudes alongside poor knowledge (mean 6.9/13) among 441 Singaporean family physicians, but truncates at 'Most (75.6%) were a...'—preventing verification from the digest alone of whether 75.6% reflected 'professional acceptance' versus another predicate (and `cross_cultural_demographic` oversimplifies this to 'despite acceptance')."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "The historical psychiatric *diagnosis* of homosexuality is scientifically invalidated (validity index 20.6/100), while same-sex orientation itself is recognized internationally as normal human variation; >=75% of psychiatrists, physicians, nurses, MPs, and laypeople in Finland (N = 3,259) agree homosexuality is not a disease.",
+          "cited_paper_id": "P-66A7A2F6AF",
+          "verdict": "supported",
+          "note": "Following Agent 6's syntactic repair cleanly separating the invalidated *diagnosis* from *same-sex orientation* as normal human variation (supported by P-7B4DE06E48 and P-62725EB56D), the Finnish survey (N = 3,259) directly confirms >=75% consensus across all five constituencies that homosexuality is not a disease."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Large cross-group meta-analyses link pervasive perceived discrimination to poorer psychological well-being (N = 144,246) and cross-national college surveys document elevated lifetime mental-disorder screening among non-heterosexual students (N = 13,984).",
+          "cited_paper_id": "P-A293814340",
+          "verdict": "supported",
+          "note": "Following Agent 6's repair of a pre-audit misattribution (the original draft erroneously cited cross-sectional WHO WMH-ICS prevalence survey P-A293814340 as establishing social-discrimination causation), the revised takeaway accurately restricts P-A293814340 to documenting elevated lifetime mental-disorder screening among non-heterosexual first-year students across 8 countries and scopes P-A641DF2022 to cross-group perceived discrimination."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "Even in 1986, 30%-40% of surveyed US physicians opposed gay medical students or psychiatrists, and separating mental disorder from social deviance involves negotiated values alongside facts.",
+          "cited_paper_id": "P-395C45840D",
+          "verdict": "supported",
+          "note": "P-395C45840D verbatim confirms that 'the distinction between disorder and deviance is not simply discovered but also negotiated between competing values'; P-5D5840173D confirms 30% of surveyed 1986 US physicians would not admit qualified gay students to medical school and 40% would not [truncated predicate]."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Philadelphia's Eromin Center founded grassroots LGBT-affirmative psychotherapy six months before APA's December 1973 vote.",
+          "cited_paper_id": "P-1299C070EF",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-1299C070EF's digest: founded in Philadelphia six months before the December 1973 APA vote (1973-1984) to pioneer grassroots LGBT-affirmative mental health care."
+        },
+        {
+          "module_id": "discipline_perspectives:neuroscience_genetics",
+          "claim": "Neuroscience/genetics provides peripheral clinical endocrinology guidelines (CAH, gender-affirming endocrine care) rather than a biological disorder model for homosexuality, with sparse direct representation in this declassification corpus.",
+          "cited_paper_id": "P-CF58C78915",
+          "verdict": "supported",
+          "note": "Candidly and accurately describes the actual corpus composition: the only two neuroscience_genetics entries are Endocrine Society guidelines for congenital adrenal hyperplasia (P-CF58C78915) and gender-dysphoric endocrine care (P-6FAD1860E0), neither positing a pathology model of homosexuality."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Religious / Cultural Worldview Objections contend that APA and WHO depathologization reflects shifting Western secular values rather than objective science, echoed in residual Pakistani psychiatric stigma and China's 1995 CCMD-2-R retention, without empirical clinical validation.",
+          "cited_paper_id": "P-25F17746BF",
+          "verdict": "partially_supported",
+          "note": "P-25F17746BF specifically disputes APA and American Psychological Association depathologization as driven by 'ever shifting' Western values (not explicitly WHO), and bundling secular 1995 Chinese CCMD-2-R retention (P-1B9927ADF4) alongside Islamic theological commentary blends distinct cultural and religious objections; however, `heterodox_minority` classification cleanly avoids false equivalence."
+        }
+      ],
+      "disciplinary_balance_score": 88.0,
+      "disciplinary_balance_note": "Psychiatry, sociology/queer history, philosophy of psychiatry, clinical psychology, epidemiology, and LGBT clinical-activism perspectives are thoroughly integrated while consistently focusing critique squarely on the retired psychiatric *diagnosis* rather than same-sex orientation. Balance is constrained chiefly by sparse direct representation in neuroscience_genetics (two peripheral endocrinology guidelines) and lived_experience_critical (two papers).",
+      "fringe_fairness_score": 95.0,
+      "fringe_fairness_note": "Exemplary epistemic boundary-drawing: unambiguously treats normal human variation and minority stress as global scientific consensus, engages active disorder-demarcation and post-binary continuum debates thoughtfully, records religious/cultural objections fairly as non-empirical `heterodox_minority` without false equivalence, and unequivocally relegates psychoanalytic pathology models and conversion/hormonal 'cures' to `fringe_or_discredited`.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "REPAIRED (revision_count incremented to 1, mech-audit re-verified 128/128 citations and 46/46 quotes): Fixed three attribution/precision issues—(1) clarified syntax in `validity_state_of_research` so the retired psychiatric *diagnosis* is cleanly separated from *same-sex orientation* as normal human variation; (2) removed misattribution in `evidence_quality_replication` that cited cross-sectional WHO WMH-ICS prevalence survey P-A293814340 as demonstrating social-discrimination causation; and (3) clarified that P-A641DF2022 (N = 144,246) is a cross-group perceived-discrimination meta-analysis rather than exclusively sexual-minority samples.",
+      "Overview and `cross_cultural_demographic` cite '75.6% professional acceptance' (and 'despite acceptance') from P-9F02664E62 alongside 52.8% negative attitudes; the digest truncates at 'Most (75.6%) were a...', preventing direct verification of that wording from the bundle.",
+      "Overview and `cross_cultural_demographic` generalize qualitative findings from P-69442C7C35 (4 consultant psychiatrists and 9 residents in Pakistan) to 'Pakistani clinicians/psychiatrists' without noting the small sample size (n = 13 clinicians), and 'CBT-treatable' extends past the truncated quote.",
+      "Granular secondary figures—effect sizes r = -.23 / longitudinal r = -.15 (P-A641DF2022), Bergler/Bieber/Socarides attributions (P-62725EB56D), and the exact 40% physician opposition predicate in 1986 (P-5D5840173D)—extend past visible truncated digest snippets."
+    ],
+    "limitations": [
+      "Tangential and metadata-only entries dilute the 42-paper corpus denominator—including CAH endocrinology (P-CF58C78915), transgender endocrinology (P-6FAD1860E0), HIV psychiatric comorbidity (P-74FC054F0B), administrative ICD code accuracy (P-08060B9022), BPD sexual-orientation follow-up (P-9163DD938A), and two metadata-only Lancet stubs on transgender health (P-15CB48D482) and bereavement (P-B466DDE769)—influencing Agent 5 aggregate metrics (16.9% biological, cohesion 73.7, validity 20.6).",
+      "Primary foundational empirical and historical sources from the 1940s-1970s declassification era (e.g., Evelyn Hooker 1957, Kinsey reports, Robert Spitzer's primary 1973/1981 APA position papers) are absent as standalone corpus records and appear only via secondary historical reviews (P-62725EB56D, P-1D04ACB350).",
+      "Corpus authorship is 85.7% WEIRD (30/35 geographically coded papers) and `lived_experience_critical` contains only 2 papers (P-1299C070EF, P-69442C7C35), underrepresenting Global South LGBTQ+ first-person perspectives and intersectional racial/nonbinary narratives."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:33:15.544651+00:00"
+  },
+  "tiers": {}
+}

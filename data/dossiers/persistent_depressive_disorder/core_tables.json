@@ -1,0 +1,167 @@
+{
+  "diagnosis_id": "persistent_depressive_disorder",
+  "run_id": "wave0_persistent_d",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Defines PDD as a heterogeneous >=2-year chronic depressive spectrum linked to somatic comorbidity, double depression, early-onset treatment resistance, and intergenerational family risk, advocating modular combined treatment.",
+      "primary_methods": "Real-world clinical cohorts (STAR*D, DEGS1-MH), narrative nosological reviews, archival asylum chart audits, and longitudinal parent-child cohorts.",
+      "blind_spots": "Scarce PDD-specific etiologic and biological markers, modest SSRI remission rates, and historical instability across diagnostic editions.",
+      "key_citations": [
+        "P-C021D83359",
+        "P-BE9D512587",
+        "P-98993BF75C",
+        "P-7698DD0838",
+        "P-471991BE35",
+        "P-2C31FAC173"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Conceptualizes chronic depression via ruminative-cognitive interaction, interpersonal perceptual disconnection (CBASP), maladaptive overcontrol (RO DBT), bereavement growth trajectories, and HiTOP dimensional distress spectra.",
+      "primary_methods": "Umbrella meta-analyses (CBT), latent growth mixture modeling, psychometric interviews (K-SADS-PL), RDoC RCT protocols, and clinical therapy cohorts.",
+      "blind_spots": "Thin RCT replication for PDD-specific modalities (group CBASP, RO DBT) and total absence of ethnic minority/low-income subgroups in CBT meta-analyses.",
+      "key_citations": [
+        "P-A29B77ED04",
+        "P-ED2D8662EA",
+        "P-FD5DF91A38",
+        "P-A113345541",
+        "P-966FAB6AFD",
+        "P-982058F619"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates domain-general affective brain networks under psychological constructionism and bidirectional microbiota gut-brain HPA-axis signaling in mood dysregulation.",
+      "primary_methods": "Neuroimaging meta-analyses and translational preclinical microbiome/HPA reviews.",
+      "blind_spots": "Marked disciplinary isolation (76.7% self-citation; only 2 corpus papers), absence of PDD-specific human neuroimaging/genetic studies, and heavy reliance on animal gut-brain models.",
+      "key_citations": [
+        "P-27FB9865C3",
+        "P-E2BB648648"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Frames chronic depression through childhood abuse/neglect, macroeconomic crises (Eurozone austerity), chronic organized violence, and culturally situated idioms of distress inadequately measured by Western DSM tools.",
+      "primary_methods": "Child maltreatment meta-analyses, transcultural qualitative free-listing, non-Western psychometric validation (IDSS-G), and political-economy viewpoints.",
+      "blind_spots": "Non-Western field studies remain small and still predominantly authored through WEIRD academic partnerships.",
+      "key_citations": [
+        "P-3D4E8779D2",
+        "P-9FC610200A",
+        "P-DA482ECD21",
+        "P-D1D7540E24"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether mood categories represent natural kinds or folk-psychology artifacts, weighs bioethical autonomy against adherence in proposed depot antidepressants, and examines melancholia-creativity dialectics.",
+      "primary_methods": "Conceptual analysis of emotion and mental disorder, bioethical principle evaluation, and interdisciplinary psychobiography.",
+      "blind_spots": "Limited empirical grounding in prospective PDD clinical trials or health-system delivery barriers.",
+      "key_citations": [
+        "P-FAC4C0E8DD",
+        "P-9ACA0F51E7",
+        "P-5CC765F32D",
+        "P-7A83FC5C46"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Tracks persistent global non-fatal YLD burden (top ten in every nation), unchanged cross-national suicide incidence, chronic medical comorbidity (diabetes OR = 2.0), and methodological prevalence distortions.",
+      "primary_methods": "Global Burden of Disease Bayesian meta-regressions (DisMod-MR), comparative risk assessments, comorbidity meta-analyses, and cross-national suicide reviews.",
+      "blind_spots": "GBD modeling aggregates depressive morbidity without isolating PDD-specific mortality/YLL pathways or capturing local cultural idioms.",
+      "key_citations": [
+        "P-FE08BD579D",
+        "P-C899444C1C",
+        "P-68AB7E93B0",
+        "P-082C28453E",
+        "P-CAFF89AB81",
+        "P-96186B7256"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers patient recovery definitions, long-term relational healing (\"tools to handle life\"), provider dismissal in safety-net clinics, primary-care stepped-care deficits, and parent-adolescent causal misalignment.",
+      "primary_methods": "Focus groups, 9-year mixed-methods naturalistic follow-up, grounded-theory FQHC interviews, primary-care provider interviews, and within-family dyadic interviews.",
+      "blind_spots": "Modest qualitative sample sizes (N = 18–94) largely concentrated in Northern Europe and the United States.",
+      "key_citations": [
+        "P-C519AE7D80",
+        "P-30BD3E5579",
+        "P-037BFBB328",
+        "P-1983FBE932",
+        "P-30E67FC8B8"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "DSM-5 Consolidated PDD & Cognitive-Ruminative Vulnerability Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Chronic >=2-year depression forms a clinically valid high-burden category distinct from episodic MDD, sustained by ruminative cognitive styles, early adversity, medical comorbidity, and incomplete SSRI/CBT response.",
+      "evidence_status": "Validated by large population-clinical comparisons (DEGS1-MH, N = 4,528), STAR*D real-world chronicity outcomes (N = 2,876), prospective bereavement modeling (N = 2,512), and rumination reviews.",
+      "mainstream_response": "Serves as the prevailing clinical standard in DSM-5-TR, though clinicians increasingly acknowledge internal heterogeneity across its four subsumed courses.",
+      "citations": [
+        "P-BE9D512587",
+        "P-98993BF75C",
+        "P-A29B77ED04",
+        "P-982058F619",
+        "P-FD5DF91A38"
+      ]
+    },
+    {
+      "theory_name": "Dimensional Course-Based & HiTOP Internalizing Distress Framework",
+      "tier": "active_debate",
+      "core_claim": "Categorical splits among dysthymia, double depression, and chronic MDD are artifacts of arbitrary cutoffs; psychopathology is better mapped quantitatively along chronicity-severity continuums and empirical distress spectra.",
+      "evidence_status": "Strongly supported by structural psychometric research (HiTOP) and Lancet Psychiatry PDD reviews highlighting scarce subtype-specific causal biomarkers.",
+      "mainstream_response": "Actively shaping next-generation psychiatric research and modular personalized care, though categorical codes still dominate clinical billing and regulatory trials.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-C021D83359"
+      ]
+    },
+    {
+      "theory_name": "CBASP Perceptual-Disconnection & RO DBT Overcontrol Psychotherapies",
+      "tier": "active_debate",
+      "core_claim": "Chronic depression reflects specific developmental-interpersonal mechanisms—either perceptual disconnection from social consequences (CBASP) or rigid emotional overcontrol (RO DBT)—requiring specialized psychotherapy beyond generic CBT.",
+      "evidence_status": "Observational inpatient CBASP group data (N = 87) and 14 RO DBT studies (only 1 RCT) show promising interpersonal and symptomatic gains, but controlled comparative replication remains thin.",
+      "mainstream_response": "Widely adopted in specialist European and academic clinics for refractory PDD, with calls for rigorous head-to-head RCTs against standard CBT and combined care.",
+      "citations": [
+        "P-A113345541",
+        "P-966FAB6AFD",
+        "P-30BD3E5579"
+      ]
+    },
+    {
+      "theory_name": "Microbiome Gut-Brain Axis Dysbiosis Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Bidirectional enteric microbiota signaling via vagal, neuro-immune, and HPA-cortisol pathways drives affective dysregulation and comorbid functional gastrointestinal disorders.",
+      "evidence_status": "Well-documented in germ-free rodent, probiotic, and cross-sectional clinical dysbiosis associations, but causal human evidence specific to PDD is still lacking.",
+      "mainstream_response": "Viewed as an exciting translational frontier in affective neuroscience, yet premature for clinical diagnostic or first-line therapeutic translation in chronic depression.",
+      "citations": [
+        "P-E2BB648648"
+      ]
+    },
+    {
+      "theory_name": "Long-Acting Depot Antidepressants & Melancholia-Creativity Dialectics",
+      "tier": "heterodox_minority",
+      "core_claim": "Two distinct minority streams propose either injectable depot antidepressants to enforce adherence in chronic depression or reframe mild/moderate dysthymic tension as an order-chaos catalyst for creativity.",
+      "evidence_status": "Depot antidepressants remain purely conceptual with major bioethical autonomy concerns; empirical creativity reviews confirm severe depression inhibits rather than enhances creative output.",
+      "mainstream_response": "Both remain outside standard clinical guidelines—depot pharmacotherapy faces strong patient-autonomy objections, while romanticizing chronic mood illness is cautioned against clinically.",
+      "citations": [
+        "P-5CC765F32D",
+        "P-7A83FC5C46"
+      ]
+    },
+    {
+      "theory_name": "20th-Century Institutional Melancholia & DSM-III-R/IV Separate Dysthymia",
+      "tier": "historical",
+      "core_claim": "Chronic depressed states were historically classified as institutional \"melancholia\" before shifting to \"dysthymia\" (1960–1980) and later operationalized separately from episodic major depression in DSM-III-R and DSM-IV.",
+      "evidence_status": "Documented via 1,334 Italian asylum records showing poor cross-decade diagnostic stability and 1990s prognostic reviews noting sparse long-term follow-up data.",
+      "mainstream_response": "DSM-5 merged separate dysthymia and chronic MDD categories into PDD in 2013 to reflect shared longitudinal course, though ICD-11 retains Dysthymic Disorder (6A72).",
+      "citations": [
+        "P-2C31FAC173",
+        "P-6A3FD36D40",
+        "P-C021D83359"
+      ]
+    }
+  ]
+}

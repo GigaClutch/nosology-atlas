@@ -1,0 +1,109 @@
+{
+  "diagnosis_id": "bulimia_nervosa",
+  "base": {
+    "diagnosis_id": "bulimia_nervosa",
+    "run_id": "wave0_bulimia_nerv",
+    "overall_score": 90.8,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 200,
+      "citations_valid": 200,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 75,
+      "quotes_verified": 75,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "BN shows a peak eating-disorder onset at age 15.5 (17–22 year disorder continuum) and carries severe renal/electrolyte morbidity alongside elevated mortality (SMR 1.93 across 32,798 person-years; up to fivefold risk in recent cohorts).",
+          "cited_paper_id": "P-C61CD2813A",
+          "verdict": "partially_supported",
+          "note": "[P-C61CD2813A] directly verifies BN's weighted mortality rate (1.7/1,000 person-years) and SMR of 1.93 across 32,798 person-years, and [P-0BEB7C7F4B]/[P-4C529DE8CC] confirm onset and renal/electrolyte risks; however, pairing 'up to fivefold risk in recent cohorts' from [P-43D946470A]'s hedged AN+BN narrative review risks overstating BN-specific mortality relative to meta-analytic SMR 1.93."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "BN exhibits nearly doubled meta-analytic mortality (SMR 1.93; with recent reviews noting up to fivefold risk across AN and BN), yet mortality predictors in BN remain poorly identified and dedicated BN GWAS are lacking.",
+          "cited_paper_id": "P-71917ED4A4",
+          "verdict": "supported",
+          "note": "Following Agent 6 repair adding [P-43D946470A] and qualifying the AN+BN scope of the fivefold review estimate, the takeaway accurately matches [P-C61CD2813A] (SMR 1.93; unidentified BN mortality predictors) and [P-71917ED4A4] (no dedicated BN GWAS performed despite substantial heritability)."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "Overall BN incidence has declined since the early 1990s while ICD-11 and DSM-5 achieved their closest alignment since ICD-8/DSM-II yet retained divergent category specifications across 70% of shared disorders.",
+          "cited_paper_id": "P-43A187B044",
+          "verdict": "partially_supported",
+          "note": "Both declining BN incidence ([P-543CBF6E15], [P-43D946470A]) and the 69.9% (~70%) non-identical rate across 103 shared disorders (19.4% major + 40.8% minor definitional + 9.7% minor structural) match [P-43A187B044], but the general 103-disorder comparison does not detail BN-specific ICD-11 vs. DSM-5 diagnostic divergences."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "Atypical anorexia nervosa's boundary with BN remains clinically undefined.",
+          "cited_paper_id": "P-BDDA916CBA",
+          "verdict": "partially_supported",
+          "note": "[P-BDDA916CBA] systematically compared atypical AN with AN (not BN directly) and stated that atypical AN's nosological relationship to established eating disorders broadly lacks full criteria; narrowing this specifically to an undefined BN boundary modestly extrapolates beyond the review's primary comparison."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "CBT-ED has the strongest meta-analytic support as first-line treatment across body weights, while fluoxetine yields modest adult binge reductions (g = 0.203) and medications remain unapproved in youth; face-to-face therapy dropped 56% during COVID-19 with 22% video uptake.",
+          "cited_paper_id": "P-4B0B759071",
+          "verdict": "supported",
+          "note": "Corroborated across [P-FD5DF91A38], [P-4757A925C9], [P-EAEB676596], [P-4B0B759071] (modest fluoxetine binge reduction, no weight change, small/short sponsored RCT caveats), [P-D8CEB7E1AE], and [P-A27F76A86B] (verbatim 56% face-to-face drop vs. 22% video uptake in N=55 former inpatients)."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Although BN occurs worldwide across all ages and sexes (>1% male lifetime prevalence) and pooled eating-disorder hospitalizations surged 48% during COVID-19, 95.3% of coded papers are WEIRD and as of 2012 no CBT meta-analyses had focused on ethnic minorities or low-income groups.",
+          "cited_paper_id": "P-77B32F3452",
+          "verdict": "supported",
+          "note": "Following Agent 6 repair clarifying that [P-77B32F3452]'s +48% hospitalization surge was pooled across all eating disorders, timestamping [P-FD5DF91A38]'s CBT gap to 2012, and noting [P-CAA1697C05]'s atypical-AN focus for people of color, the claims now faithfully match the cited papers."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "Sociology/anthropology examines blame-oriented public ED stigma, demographic predictors of stigmatizing attitudes, and stigma-driven delays to care, noting limited sample diversity (96.9% female outpatient cohort).",
+          "cited_paper_id": "P-2C79A426AE",
+          "verdict": "supported",
+          "note": "Directly supported by [P-2C79A426AE]'s 46-study scoping review documenting personal-responsibility stigma and negative treatment-seeking impact alongside [P-E570225C2F]'s 5.28-year average delay in a 96.9% female Australian cohort."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "The Microbiota-Gut-Brain Axis hypothesis is backed by robust preclinical animal evidence, whereas causal human BN trials and microbial therapies remain preliminary.",
+          "cited_paper_id": "P-CE7813F4B6",
+          "verdict": "overstated",
+          "note": "[P-CE7813F4B6] is a broad physiological review of gut-brain signaling and animal neurogenesis/myelination models, not a BN-specific trial synthesis; describing 'causal human BN trials' as 'preliminary' implies human BN microbial trials exist in the corpus when none are actually present."
+        }
+      ],
+      "disciplinary_balance_score": 86.0,
+      "disciplinary_balance_note": "All seven disciplinary perspectives are thoughtfully integrated with high bibliometric cohesion (69.1) and candid blind spots, balancing medical/electrolyte psychiatry, CBT/lifespan psychology, polygenic/preclinical neuroscience, stigma sociology, philosophy, epidemiology, and perinatal/higher-weight lived experience. However, heavy epidemiological over-representation from seven Global Burden of Disease reports and general non-BN philosophy/neuroscience papers slightly skews empirical density.",
+      "fringe_fairness_score": 89.0,
+      "fringe_fairness_note": "Mainstream CBT-ED/biopsychosocial consensus is clearly separated from active scientific debates (compulsive-appetite food addiction, HiTOP/atypical-AN boundaries, weight-neutral higher-weight care, and gut-brain hypotheses) and historical misconceptions without strawmanning or false equivalence. Minor overstatement persists in implying preliminary causal human BN trials exist for microbiota-gut-brain therapies.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Agent 6 repair applied (revision_count=1): Added missing citation [P-43D946470A] and qualified AN+BN scope for 'up to fivefold' mortality in validity_state_of_research (previously paired solely with [P-C61CD2813A]'s SMR 1.93).",
+      "Agent 6 repair applied (revision_count=1): Tightened cross_cultural_demographic to clarify that [P-77B32F3452]'s 48% COVID-19 hospitalization surge was pooled across all eating disorders, timestamped [P-FD5DF91A38]'s ethnic-minority CBT meta-analysis gap to 2012, and specified [P-CAA1697C05]'s atypical-AN finding for people of color.",
+      "Overview's lead '~0.6% (12-month) and ~1.5% lifetime' global prevalence figures do not appear directly in the four cited digests (which report up to 3% female / >1% male lifetime prevalence [P-43D946470A]), and 'up to fivefold risk in recent cohorts' relies on a hedged AN+BN narrative statement.",
+      "Theory Comparisons implies 'preliminary' causal human BN trials under the Microbiota-Gut-Brain Axis hypothesis, though the cited paper [P-CE7813F4B6] is a general preclinical/physiological review with no BN clinical trials in the corpus.",
+      "Atypical AN boundary claims cite [P-BDDA916CBA] (which compares atypical AN primarily against AN, not BN directly), and the 70% ICD-11/DSM-5 divergence figure [P-43A187B044] reflects 103 general disorders without specifying BN-specific criterion changes."
+    ],
+    "limitations": [
+      "Severe geographic WEIRD skew (95.3% WEIRD vs. 4.7% non-WEIRD across 43 coded papers) and female-dominated clinical cohorts (e.g., 96.9% female in [P-E570225C2F]; N=55 former inpatients in [P-A27F76A86B]), limiting global and male generalizability.",
+      "Substantial non-BN corpus dilution (~45% of the 44 papers are general or transdiagnostic, including seven GBD mega-papers—six all-disease reports—that heavily inflate the 121,678 citation count and epidemiology share, plus general I-PACE, HiTOP, HRV, gut-brain, child abuse, obesity, suicide, and SEP philosophy entries).",
+      "Low full-text extraction coverage (31.8% full-text) restricts granular audit of exact statistics truncated in digests (e.g., MINI bulimia kappa = 0.53 in [P-0CA636ECE4] and fluoxetine purging p = .099 in [P-4B0B759071]).",
+      "Core primary evidence gaps persist in the underlying literature itself: zero dedicated BN GWAS [P-71917ED4A4], small/short sponsored psychopharmacology RCTs [P-4B0B759071], sparse pediatric trials [P-43BAC2EF93], and consensus-dependent higher-weight guidelines [P-EAEB676596]."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:11:56.628412+00:00"
+  },
+  "tiers": {}
+}

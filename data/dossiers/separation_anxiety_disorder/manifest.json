@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "separation_anxiety_disorder",
+  "run_id": "wave0_separation_a",
+  "updated_at": "2026-12-28T21:19:22.526633+00:00",
+  "manifest_sha256": "eb9fdb48721fddf257835388bde7263ecd36ff04ec54e4d42d6cb37a8a7c07cc",
+  "research_level": "preliminary",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 55.0,
+  "controversy_index": 50.0,
+  "bps_overall": {
+    "bio": 0.34,
+    "psycho": 0.33,
+    "social": 0.33
+  },
+  "interdisciplinary_cohesion": 62.0,
+  "audit_score": null,
+  "audit_grade": null,
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "preliminary",
+      "file": "bibliography.md",
+      "sha256": "efb564f7f32da3c397710248003917850de4dbb63a2c00e86714ede1942cc35d",
+      "word_count": 2263,
+      "generated_at": "2026-12-28T21:19:22.524035+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "preliminary",
+      "file": "analysis.md",
+      "sha256": "9047e430b5362c96a124ab9a824ff399ee232cf51895e4e086fa57252f458225",
+      "word_count": 190,
+      "generated_at": "2026-12-28T21:19:22.514249+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    }
+  }
+}

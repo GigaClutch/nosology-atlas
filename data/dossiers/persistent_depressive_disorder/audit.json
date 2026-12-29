@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "persistent_depressive_disorder",
+  "base": {
+    "diagnosis_id": "persistent_depressive_disorder",
+    "run_id": "wave0_persistent_d",
+    "overall_score": 88.2,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 131,
+      "citations_valid": 131,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 57,
+      "quotes_verified": 57,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "German population and inpatient data (N = 4,528) validate DSM-5 PDD against non-chronic MDD through worse somatic comorbidity, impaired SF-36 mental health, higher outpatient care use, and early-onset treatment resistance.",
+          "cited_paper_id": "P-BE9D512587",
+          "verdict": "partially_supported",
+          "note": "P-BE9D512587 (n=4,483 DEGS1-MH + n=45 Berlin inpatients = 4,528) supports higher somatic comorbidity and disease burden in PDD vs. non-chronic MDD, but markedly earlier onset and greater treatment resistance specifically distinguished clinical inpatient PDD from population PDD rather than PDD from NCMDD uniformly."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "K-SADS-PL interviews establish strong pediatric reliability (kappa .77–1.00).",
+          "cited_paper_id": "P-1A70B782DC",
+          "verdict": "partially_supported",
+          "note": "P-1A70B782DC establishes high interrater agreement (93–100%) and excellent test-retest kappa for major depression, bipolar, and general pediatric disorders (N=66), but the Source Paper Digest does not establish PDD/dysthymia-specific test-retest kappa."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Cognitive rumination interacts with negative cognitive styles to predict depressive duration, while chronic maternal depression quadruples child Axis-I risk and is buffered by sensitive fathering.",
+          "cited_paper_id": "P-A29B77ED04",
+          "verdict": "supported",
+          "note": "P-A29B77ED04 verbatim notes rumination predicts onset more consistently than duration alone yet interacts with negative cognitive styles, and paired citation P-471991BE35 verbatim confirms chronic maternal depression quadruples school-entry Axis-I propensity while sensitive fathering reduces that risk."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "Gender biases favor dysthymia over adjustment disorder in women.",
+          "cited_paper_id": "P-1BBD513BC0",
+          "verdict": "overstated",
+          "note": "P-1BBD513BC0 only reports an empirical diagnostic sex difference—female outpatients were significantly more likely to be diagnosed with major depression or dysthymia than adjustment disorder—without proving clinician 'gender biases' over true prevalence or symptom differences."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Real-world SSRI monotherapy achieves modest remission (28% HAM-D, 33% QIDS-SR in STAR*D) with chronic duration and comorbidity reducing response, while routine Dutch primary care lacked specialized chronic-depression psychotherapies.",
+          "cited_paper_id": "P-98993BF75C",
+          "verdict": "supported",
+          "note": "P-98993BF75C verbatim reports 28% (HAM-D) and 33% (QIDS-SR) remission across 2,876 outpatients (~80% chronic/recurrent), and paired qualitative study P-1983FBE932 verbatim reports specific interventions for chronically depressed patients were unavailable in the interviewed Dutch primary-care cohort."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Fieldwork in Myanmar (IDSS-G outperforming PHQ-9) and northern Haiti ('deep suffering in the heart,' 'thinking too much') proves Western DSM scales under-capture global chronic distress.",
+          "cited_paper_id": "P-DA482ECD21",
+          "verdict": "partially_supported",
+          "note": "P-DA482ECD21 (N=147 Myanmar primary-care patients) confirms Western DSM scales do not fully capture depression globally and IDSS-G adds incremental validity over PHQ-9, and P-D1D7540E24 documents Haitian distress idioms; however, 'proves' rhetorically overstates two localized studies assessing broader depression/trauma rather than chronic PDD specifically."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Dysthymic patients at 9-year follow-up (~50% remitted) sought therapists 'as a parent' unlike panic patients seeking a 'coach,' while underserved FQHC patients report feeling dismissed by providers.",
+          "cited_paper_id": "P-30BD3E5579",
+          "verdict": "supported",
+          "note": "P-30BD3E5579 verbatim contrasts 'As a parent' vs. 'As a coach' therapeutic relationships at 9-year follow-up (N=38, ~50% remitted), and paired citation P-037BFBB328 verbatim highlights feeling dismissed by providers among 34 predominantly non-White FQHC patients."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Heterodox minority streams propose injectable depot antidepressants to enforce adherence in chronic depression or reframe mild/moderate dysthymic tension as a creativity catalyst while confirming severe depression inhibits creativity.",
+          "cited_paper_id": "P-5CC765F32D",
+          "verdict": "partially_supported",
+          "note": "P-7A83FC5C46 matches the severity-creativity distinction verbatim and P-5CC765F32D documents depot antidepressant proposals with bioethical implications, but stating the proposals aim 'to enforce adherence' slightly sharpens P-5CC765F32D's more neutral 'overcome adherence barriers' framing."
+        }
+      ],
+      "disciplinary_balance_score": 78.0,
+      "disciplinary_balance_note": "Clinical psychology, psychiatry, sociology/anthropology, philosophy of psychiatry, and lived-experience perspectives are thoughtfully integrated with notable qualitative depth on patient-defined recovery and safety-net barriers. However, neuroscience_genetics is severely underrepresented (only 2 generic non-PDD papers; 76.7% self-citation), and epidemiological burden claims rely almost entirely on generic MDD/GBD estimates rather than PDD-specific cohorts.",
+      "fringe_fairness_score": 87.0,
+      "fringe_fairness_note": "The draft separates mainstream pharmacotherapy/CBT from active debates (HiTOP dimensionalism, CBASP, RO DBT, ketamine uncertainty, gut-brain dysbiosis) and heterodox minority accounts (depot antidepressants, creativity dialectics) fairly and without false equivalence. Only a minor wording tilt ('enforce adherence' vs. 'overcome adherence barriers') sharpens the ethical framing of depot proposals.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Baseline prevalence rates (1.8% 12-month, 3.5% lifetime) and specific secondary counts (e.g., 7.4% chronic depression / 13.2% chronic grief in P-982058F619, single RCT count in P-966FAB6AFD) fall outside the truncated Source Paper Digest excerpts and could not be verified from the digest alone.",
+      "The observed higher female diagnosis rate of MDD/dysthymia vs. adjustment disorder [P-1BBD513BC0] is characterized as 'gender biases' without empirical proof of clinician bias rather than differential presentation.",
+      "Global Burden of Disease metrics cited across the hub [P-FE08BD579D, P-68AB7E93B0, P-C899444C1C] aggregate Major Depressive Disorder or all depressive disorders rather than isolating Persistent Depressive Disorder specifically.",
+      "In validity_state_of_research, inpatient-vs-population PDD differences (early onset, treatment resistance) in [P-BE9D512587] are slightly conflated with population PDD-vs-non-chronic MDD differences, and K-SADS-PL reliability [P-1A70B782DC] reflects general pediatric mood diagnoses rather than PDD-specific kappa."
+    ],
+    "limitations": [
+      "Institutional authorship is 100.0% WEIRD (41 coded papers, led by 24 US and 5 German affiliations), and umbrella CBT reviews contain zero meta-analyses specifically evaluating ethnic minority or low-income subgroups [P-FD5DF91A38].",
+      "Neuroscience and genetics are critically sparse and isolated (only 2 papers, 76.7% self-citation): neither Lindquist's emotion meta-analysis [P-27FB9865C3] nor the preclinical gut-brain review [P-E2BB648648] investigates PDD specifically.",
+      "Epidemiological and treatment anchors heavily extrapolate from general MDD cohorts (6 GBD papers, STAR*D mixed chronic/recurrent MDD, diabetes/pain depression reviews) due to scarce PDD-specific RCTs and biological cohorts.",
+      "PDD-tailored psychotherapy trials remain limited: inpatient group CBASP lacked randomized comparators [P-A113345541], RO DBT rests on 14 predominantly non-randomized articles [P-966FAB6AFD], and primary-care stepped-care findings derive from small qualitative samples [P-1983FBE932]."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:19:51.838696+00:00"
+  },
+  "tiers": {}
+}

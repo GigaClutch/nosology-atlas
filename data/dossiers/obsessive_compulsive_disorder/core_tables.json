@@ -1,0 +1,167 @@
+{
+  "diagnosis_id": "obsessive_compulsive_disorder",
+  "run_id": "wave0_obsessive_co",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Frames OCD as a chronic, disabling neuropsychiatric disorder anchoring the DSM-5/ICD-11 OCRD chapter, marked by high comorbidity, diagnostic delay, and stepped multimodal care.",
+      "primary_methods": "Clinical practice guidelines (CANMAT/ICOCS), lifespan comorbidity meta-analyses, pharmacological reviews, and differential clinical case assessment.",
+      "blind_spots": "Relatively high self-citation (41.2%) and symptom-checklist reliance can mask dimensional continua, taboo-thought misdiagnosis (e.g., P-OCD), and subjective illness beliefs.",
+      "key_citations": [
+        "P-63CEBCC24C",
+        "P-8C82207524",
+        "P-578695D15A",
+        "P-F5A2709E9D",
+        "P-62AD186C2A"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Conceptualizes OCD through maladaptive cognitive appraisals, behavioral negative reinforcement via neutralizing rituals, and dimensional psychopathology spectra (66.2% psychological BPS emphasis).",
+      "primary_methods": "Placebo-controlled RCTs and meta-analyses of CBT/ERP, psychometric validation, and hierarchical dimensional modeling (HiTOP).",
+      "blind_spots": "Highest disciplinary self-citation rate (53.2%), under-attending to biological heterogeneity (16.9% bio) and non-WEIRD sociocultural barriers; completer analyses can overestimate intent-to-treat efficacy.",
+      "key_citations": [
+        "P-E90C46A006",
+        "P-C6E9330442",
+        "P-15C5E5AD8A",
+        "P-ED2D8662EA",
+        "P-083922CFEA"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Models OCD as a highly polygenic, heritable brain-circuit disorder centered on hyperactive CSTC loops, glutamatergic/dopaminergic/serotonergic signaling, executive deficits, and potential secondary immune subtypes (74.4% bio).",
+      "primary_methods": "Large-scale GWAS meta-analyses, twin and national-register genetic epidemiology, functional neuroimaging, neurocognitive testing, and neuroimmunological reviews.",
+      "blind_spots": "Minimal social framing (8.4% social), historical candidate-gene replication failures, ancestral Eurocentrism, and lack of clinically actionable diagnostic biomarkers.",
+      "key_citations": [
+        "P-7955FE5CF7",
+        "P-E95F5E1BF8",
+        "P-5A6BFD61B0",
+        "P-A679159A10",
+        "P-0BE86BC484"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines how social media discourse, public trivialization, stigma, and institutional research priorities shape illness recognition, help-seeking, and collective mental health responses (60.0% social).",
+      "primary_methods": "Large-scale social media content and thematic qualitative analyses, alongside multidisciplinary policy position papers.",
+      "blind_spots": "Small footprint in the OCD corpus (2 primary papers), with limited ethnographic work on non-Western OCD idioms and sparse direct linkage to neurobiological or trial literature.",
+      "key_citations": [
+        "P-E270BDEDCF",
+        "P-117C61693D"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates the ontology of mental disorder, questioning whether categorical folk-psychological labels track hidden causal structures and offering symptom-network and agency-theoretic alternatives.",
+      "primary_methods": "Conceptual analysis, philosophy of science and action theory, and formal theoretical modeling of causal symptom networks.",
+      "blind_spots": "Low direct empirical testing on clinical OCD cohorts and sparse integration with neurobiological and clinical-trial workflows (only 3 primary papers).",
+      "key_citations": [
+        "P-32CA3A8314",
+        "P-9ACA0F51E7",
+        "P-2B5E3B1F9C"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies OCD's population prevalence, subthreshold continuum, age-of-onset curve, comorbidity burden in neurodevelopmental populations, and structural treatment gaps worldwide.",
+      "primary_methods": "Nationally representative household surveys (NCS-R, WMH-CIDI), global age-of-onset and comorbidity meta-analyses, and GBD disability modeling.",
+      "blind_spots": "Reliance on standardized lay interviews and heterogeneous administrative/clinical registries produces wide cross-national variance and extreme unexplained heterogeneity (I2 > 95%).",
+      "key_citations": [
+        "P-87ED3A10B6",
+        "P-0BEB7C7F4B",
+        "P-F651D720DA",
+        "P-F9319ED60E",
+        "P-9995A51A90"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers patient illness perceptions, spectrum vs. biomedical framing, patient-reported outcome priorities, and co-production of clinical guidelines to counteract stigma and paternalism.",
+      "primary_methods": "Qualitative interviews adapted into patient-centered psychometrics (IPQ-O), adapted Delphi consensus panels with lived-experience experts (ICHOM), and advisory co-authorship.",
+      "blind_spots": "Under-represented as primary literature (2 primary papers; 0% internal self-citation), with cross-sectional designs unable yet to verify whether spectrum beliefs causally deter pharmacotherapy.",
+      "key_citations": [
+        "P-C4C372C837",
+        "P-188BC9FD5B",
+        "P-B62B6A2BB2",
+        "P-F5A2709E9D"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "CSTC Neurocircuit & Polygenic Architecture Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "OCD arises from polygenic vulnerability interacting with hyperactive cortico-striato-thalamo-cortical (CSTC) circuits, striatal D1/D2 medium spiny and cortical excitatory neurons, and glutamatergic/monoaminergic dysregulation.",
+      "evidence_status": "Strongly supported by functional neuroimaging, neuromodulation (TMS/DBS) convergence, 44%–50% familial heritability, and 30 GWAS loci across 53,660 cases, though mechanistic causality remains incomplete.",
+      "mainstream_response": "Serves as the dominant neurobiological framework guiding translational research, glutamatergic drug trials, and circuit-targeted neuromodulation.",
+      "citations": [
+        "P-E95F5E1BF8",
+        "P-7955FE5CF7",
+        "P-A679159A10",
+        "P-63CEBCC24C"
+      ]
+    },
+    {
+      "theory_name": "Cognitive-Behavioral & Exposure-Extinction Learning Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Misappraisal of ubiquitous intrusive thoughts generates acute distress, which neutralizing compulsions negatively reinforce; systematic exposure and response prevention breaks the fear-and-ritual maintenance cycle.",
+      "evidence_status": "Strong empirical efficacy across pediatric and adult RCT meta-analyses (ERP vs. placebo g = 0.97; vs. drug g = 0.59), though ERP did not statistically exceed other active therapies (g = -0.07) and up to half fail full response.",
+      "mainstream_response": "Established globally as front-line psychological treatment, ideally combined with SRIs for optimal clinical outcomes.",
+      "citations": [
+        "P-15C5E5AD8A",
+        "P-E90C46A006",
+        "P-C6E9330442",
+        "P-A679159A10",
+        "P-578695D15A"
+      ]
+    },
+    {
+      "theory_name": "Autoimmune OCD / PANDAS-PANS Immunological Subtype",
+      "tier": "active_debate",
+      "core_claim": "A distinct small subgroup of acute-onset, atypical, or treatment-resistant OCD represents secondary autoimmunity involving anti-basal ganglia/dopamine receptor autoantibodies, elevated cytokines, or post-streptococcal triggers.",
+      "evidence_status": "Preliminary clinical and biomarker support from PANDAS/PANS, autoimmune encephalitis parallels, and subgroup autoantibody findings, with proposed possible/probable/definite red-flag criteria.",
+      "mainstream_response": "Acknowledged within DSM-5 primary-versus-secondary organic distinctions and state-of-the-art reviews as a promising rare subgroup warranting rigorous diagnostic validation rather than universal redefinition.",
+      "citations": [
+        "P-0BE86BC484",
+        "P-58DAE62C17"
+      ]
+    },
+    {
+      "theory_name": "Dimensional Spectra (HiTOP) & Causal Symptom Network Ontology",
+      "tier": "active_debate",
+      "core_claim": "Categorical OCD boundaries are artifacts of arbitrary cutoffs; psychopathology is better represented as quantitative hierarchical spectra (HiTOP) or self-sustaining causal feedback networks among symptoms without a single latent disease.",
+      "evidence_status": "Strong psychometric and epidemiological resonance with >25% subthreshold prevalence, 69% comorbidity, and cross-disorder genetic sharing (65 phenotypes), though routine clinical deployment remains ongoing.",
+      "mainstream_response": "Actively debated and partially echoed in dimensional symptom-factor models, while clinical guidelines still organize stepped care around categorical DSM-5/ICD-11 OCD.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-32CA3A8314",
+        "P-87ED3A10B6",
+        "P-8C82207524",
+        "P-7955FE5CF7"
+      ]
+    },
+    {
+      "theory_name": "Maladaptive Daydreaming as an Independent Comorbid Construct",
+      "tier": "heterodox_minority",
+      "core_claim": "Compulsive, immersive daydreaming constitutes an independent clinical condition not captured by existing nosology, exhibiting distinct comorbidity with OCD, dissociation, depression, and ADHD.",
+      "evidence_status": "Supported by a 40-study meta-analysis (n = 24,977) demonstrating robust associations with OCD and psychopathology, but lacking formal DSM/ICD validation and specificity boundaries.",
+      "mainstream_response": "Not formally recognized in DSM-5-TR or ICD-11; mainstream clinicians debate whether it represents a transdiagnostic coping behavior or an OCRD/dissociative spectrum variant.",
+      "citations": [
+        "P-AFAD5C6BB5"
+      ]
+    },
+    {
+      "theory_name": "Primary Serotonin Deficit & Single Candidate-Gene Hypotheses",
+      "tier": "historical",
+      "core_claim": "Selective efficacy of SRIs implies a primary serotonergic deficiency in OCD driven by discrete candidate genes within serotonin, dopamine, or glutamate pathways.",
+      "evidence_status": "Discredited as a standalone causal account: candidate-gene association studies failed to deliver reproducible results, and SRI efficacy has neither uncovered direct serotonergic pathology nor generated new serotonergic drugs.",
+      "mainstream_response": "Superseded by highly polygenic (~11,500 variants) GWAS architectures and circuit-level CSTC and glutamatergic modulation models.",
+      "citations": [
+        "P-E95F5E1BF8",
+        "P-5A6BFD61B0",
+        "P-7955FE5CF7"
+      ]
+    }
+  ]
+}

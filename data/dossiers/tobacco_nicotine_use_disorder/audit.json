@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "tobacco_nicotine_use_disorder",
+  "base": {
+    "diagnosis_id": "tobacco_nicotine_use_disorder",
+    "run_id": "wave0_tobacco_nico",
+    "overall_score": 87.4,
+    "grade": "B",
+    "mechanical": {
+      "citations_total": 177,
+      "citations_valid": 177,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 82,
+      "quotes_verified": 82,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.273
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Combustible tobacco causes an estimated 7–8 million deaths annually worldwide.",
+          "cited_paper_id": "P-69B888B12E",
+          "verdict": "partially_supported",
+          "note": "Co-cited [P-D62DEA85DD] supports >7 million annual deaths, but [P-69B888B12E] is a 32-smoker cue-reactivity fMRI study whose digest reports amygdala valence confounding rather than global mortality epidemiology; citing small neuroimaging papers instead of WHO/GBD sources weakens citation authority."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "DSM-5 TUD demonstrates strong concurrent and 90-day prospective validity—outperforming DSM-IV nicotine dependence through the addition of craving and dose-dependent severity tiers.",
+          "cited_paper_id": "P-AE01ADA52C",
+          "verdict": "partially_supported",
+          "note": "The digest confirms stronger concurrent and 90-day prospective validity for DSM-5 TUD over DSM-IV nicotine dependence, but the takeaway omits that the cohort consisted exclusively of 396 U.S. adults with problematic substance use rather than general-population smokers."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Cigarette-derived criteria show psychometric misfit in exclusive e-cigarette users, where two DSM-5 role-interference items fail to load.",
+          "cited_paper_id": "P-1DB7BA1F68",
+          "verdict": "supported",
+          "note": "Directly confirmed by [P-1DB7BA1F68] in 134 never-smoking exclusive e-cigarette users, where DSM-5 TUD achieved alpha=0.71 and two responsibility/activity-interference items failed to load significantly."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Current pharmacotherapies (NRT, bupropion, varenicline) plus behavioral care show modest efficacy with high interindividual variability.",
+          "cited_paper_id": "P-BD00F835CE",
+          "verdict": "partially_supported",
+          "note": "[P-BD00F835CE] explicitly states that available smoking cessation pharmacotherapies remain only mildly efficacious with substantial interindividual variability, but its digest does not characterize behavioral therapies as having only modest efficacy."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Nicotine dependence varies inversely with national smoking prevalence across 13 countries (r = -0.73).",
+          "cited_paper_id": "P-78ADCA3458",
+          "verdict": "supported",
+          "note": "Exact match to [P-78ADCA3458], which synthesized 15 population-based studies across 13 countries and found an inverse correlation between mean FTND score and national daily smoking prevalence (r = -0.73, P = 0.001)."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Methodological critiques highlight emotional-valence confounding in fMRI cue-reactivity studies.",
+          "cited_paper_id": "P-69B888B12E",
+          "verdict": "supported",
+          "note": "Directly verified in [P-69B888B12E] (n=32 smokers), which found amygdala responses were significantly stronger to emotional valence than cigarette craving and noted most fMRI cue-reactivity studies fail to adjust for valence."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "Lived-experience scholarship documents sensory needs, social sharing, and resistance to clinical addiction labels in young adult cigarillo, pregnant, and HIV-positive users.",
+          "cited_paper_id": "P-21EEC91241",
+          "verdict": "supported",
+          "note": "Accurately aligns with [P-21EEC91241] (30 young adult cigarillo smokers highlighting product manipulation and social sharing) alongside [P-BC8EAD3B0D] and [P-EC707D1E2B], while candidly noting small purposive qualitative samples (n=15–30) as a blind spot."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "The Self-Medication and Pro-Cognitive Compensation Hypothesis is bolstered by extreme smoking prevalence in schizophrenia (64–80%) and mixed outcomes of neurotypical DLPFC rTMS protocols in schizophrenia.",
+          "cited_paper_id": "P-085B5F2494",
+          "verdict": "overstated",
+          "note": "[P-085B5F2494] confirms 64–79% (up to 80%) smoking prevalence and mixed outcomes across six NIBS trials in schizophrenia, but treating mixed DLPFC rTMS trial results as affirmative evidence bolstering pro-cognitive self-medication is an unverified interpretive leap."
+        }
+      ],
+      "disciplinary_balance_score": 78.0,
+      "disciplinary_balance_note": "All seven perspectives are articulated with candid blind-spot critiques and transparent reporting of the 49.2% biological framing tilt, yet practical balance remains biomedical-heavy because sociology/anthropology rests on just 2 papers, lived experience on 3 small qualitative studies (n=15–30), and philosophy on 2 general SEP entries disconnected from empirical nicotine research.",
+      "fringe_fairness_score": 76.0,
+      "fringe_fairness_note": "Active debates (self-medication, smoker hardening, habit proxies, GLP-1 translational limits, vaping harm reduction vs. youth uptake) are handled without false equivalence, but declaring the Social-Problem/Acute-Episode Model 'Discredited' solely via a 2000 chronic-illness review overstates consensus while omitting contemporary choice, learning, and commercial-determinants critiques of the brain-disease paradigm.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "In Theory Comparisons, mixed DLPFC rTMS outcomes in schizophrenia ([P-085B5F2494]) are overinterpreted as evidence bolstering the self-medication hypothesis.",
+      "Overview cites small fMRI studies ([P-D62DEA85DD], [P-69B888B12E]) for 7–8 million annual tobacco deaths rather than primary WHO/GBD epidemiological reports.",
+      "Validity claims from [P-AE01ADA52C] generalize DSM-5 TUD's superiority over DSM-IV without highlighting that the cohort comprised 396 U.S. adults with problematic substance use.",
+      "Declaring the historical Social-Problem/Acute-Episode Model 'Discredited' relies heavily on [P-C7C551A5B0] (2000) without engaging non-disease behavioral-economics or commercial-determinants scholarship."
+    ],
+    "limitations": [
+      "Roughly 8–10 of the 44 corpus papers are peripheral or non-tobacco works (three ADA diabetes guidelines 2011/2013/2014, MedQA medical-exam NLP benchmark, 2012 cancer survivorship statistics, general serotonin review, CANMAT bipolar guidelines, and general SEP entries), diluting domain specificity.",
+      "Extreme WEIRD geographic skew (97.3% WEIRD; 29 North American studies vs. 2.7% non-WEIRD) restricts cross-cultural generalizability despite known ethnic differences in CYP2A6/CYP2B6 metabolism.",
+      "Corpus is review-heavy (22/44 reviews or commentaries) and contains zero heterodox_minority or fringe_or_discredited papers, creating an epistemic blind spot toward anti-medicalization and industry-countering critiques.",
+      "Only 27.3% (12/44) of papers were extracted from full text, leaving detailed methodological appraisal dependent on abstract-level evidence."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-28T21:23:39.996957+00:00"
+  },
+  "tiers": {}
+}

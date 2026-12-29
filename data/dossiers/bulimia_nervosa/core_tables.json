@@ -1,0 +1,174 @@
+{
+  "diagnosis_id": "bulimia_nervosa",
+  "run_id": "wave0_bulimia_nerv",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Treats BN as a globally burdensome, medically serious psychiatric disorder characterized by binge-purge cycles, renal/electrolyte complications, and specific psychotherapy/pharmacotherapy indications, while probing ICD-11/DSM-5 and atypical-AN boundaries.",
+      "primary_methods": "Disease primers, RCT psychopharmacology meta-analyses, systematic diagnostic comparisons, medical complication reviews, and structured interview validation.",
+      "blind_spots": "Relatively low social-contextual framing (14.3% social BPS) and reliance on short-duration, small-sample sponsored pharmacotherapy trials.",
+      "key_citations": [
+        "P-4757A925C9",
+        "P-4B0B759071",
+        "P-4C529DE8CC",
+        "P-BDDA916CBA",
+        "P-43A187B044",
+        "P-0CA636ECE4"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Centers cognitive-behavioral maintenance cycles, transdiagnostic rumination, suicide capability, dimensional psychopathology (HiTOP), lifespan CBT/FBT interventions, and telehealth continuity during crises.",
+      "primary_methods": "Reviews of CBT meta-analyses, lifespan clinical reviews, former-inpatient pandemic surveys, and pediatric structured diagnostic development.",
+      "blind_spots": "Absence of CBT meta-analyses focused on ethnic minority and low-income groups, persistent treatment non-response, and thin pediatric RCT evidence.",
+      "key_citations": [
+        "P-FD5DF91A38",
+        "P-43BAC2EF93",
+        "P-ED2D8662EA",
+        "P-A27F76A86B",
+        "P-A29B77ED04",
+        "P-F698CBD99C"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates polygenic overlap with psychiatric traits and BMI, frontostriatal reward and inhibitory-control habit shifts (I-PACE), preclinical compulsive-appetite circuits, cardiac vagal self-regulation, and microbiota-gut-brain pathways.",
+      "primary_methods": "Biobank polygenic score profiling with cohort replication, preclinical rodent addiction models, and neurobiological/psychophysiological syntheses.",
+      "blind_spots": "Dominant biological emphasis (74.0% bio; 5.0% social), lack of dedicated BN GWAS, cross-laboratory HRV measurement fragility, and unbridged animal-to-human translation.",
+      "key_citations": [
+        "P-71917ED4A4",
+        "P-09CE6F7084",
+        "P-E8DEA0ADD8",
+        "P-CE7813F4B6",
+        "P-BBC17283FA"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines blame-oriented public ED stigma, demographic predictors of stigmatizing attitudes, gender/sexual-minority inequities, and stigma-driven delays to care.",
+      "primary_methods": "Scoping stigma reviews (46 studies), outpatient treatment-delay surveys, and gender-focused narrative syntheses.",
+      "blind_spots": "Limited empirical sample diversity (e.g., 96.9% female outpatient cohorts) and lack of formal study quality appraisals in scoping stigma syntheses.",
+      "key_citations": [
+        "P-2C79A426AE",
+        "P-E570225C2F",
+        "P-FBED0595C1"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Clarifies conceptual foundations of agency beyond strictly reason-guided intentional action and distinguishes internal first-person bodily sensations (including hunger) from external body perception.",
+      "primary_methods": "Analytic philosophy of action and phenomenology of bodily awareness.",
+      "blind_spots": "High-level philosophical inquiry remains detached from empirical BN diagnostic trials, clinical criteria, and therapeutic evaluation.",
+      "key_citations": [
+        "P-2B5E3B1F9C",
+        "P-944D2E6425"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Maps global incidence, lifetime prevalence across sexes, standardized mortality ratios, age-of-onset continua, longitudinal persistence/relapse, childhood maltreatment risk, and COVID-19 hospitalization surges.",
+      "primary_methods": "Global Burden of Disease meta-regressions, 36-study mortality meta-analyses, 192-study age-of-onset syntheses, and prospective college cohorts.",
+      "blind_spots": "Underestimation of psychiatric premature mortality in GBD cause-of-death frameworks, unidentified BN mortality predictors, and 95.3% WEIRD corpus skew.",
+      "key_citations": [
+        "P-FE08BD579D",
+        "P-0BEB7C7F4B",
+        "P-43D946470A",
+        "P-C61CD2813A",
+        "P-CAA1697C05",
+        "P-E15088FF95",
+        "P-77B32F3452"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Elevates lived realities of higher-weight under-recognition, weight stigma, perinatal and breastfeeding distress, and recovery approaches enabling separation of personal identity from illness.",
+      "primary_methods": "Meta-ethnographies, qualitative thematic analyses, systematic reviews of maternal feeding, and lived-experience co-designed clinical guidelines.",
+      "blind_spots": "Small qualitative samples, reliance on expert/lived-experience consensus where RCTs are missing, and predominantly Anglophone/European cohorts.",
+      "key_citations": [
+        "P-EAEB676596",
+        "P-C3B47573A0",
+        "P-52CDB277AD",
+        "P-5D00418DC4"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Cognitive-Behavioral & Multifactorial Biopsychosocial Model (CBT-ED Consensus)",
+      "tier": "mainstream_consensus",
+      "core_claim": "BN arises from multifactorial genetic, psychological, and sociocultural vulnerabilities and is maintained by self-reinforcing binge-purge cycles, weight/shape overvaluation, and maladaptive emotion regulation such as rumination.",
+      "evidence_status": "Strongest clinical evidence base in BN, supported by 269-meta-analysis CBT syntheses, UK Biobank/ALSPAC polygenic findings, and global Disease Primer consensus, though sizable non-response persists.",
+      "mainstream_response": "Forms the global first-line clinical standard across adult and higher-weight guidelines, with ongoing efforts to improve scalability, primary prevention, and lived-experience co-design.",
+      "citations": [
+        "P-4757A925C9",
+        "P-FD5DF91A38",
+        "P-A29B77ED04",
+        "P-71917ED4A4",
+        "P-43BAC2EF93"
+      ]
+    },
+    {
+      "theory_name": "Food Addiction / Compulsive Appetite & I-PACE Reward-Circuit Model",
+      "tier": "active_debate",
+      "core_claim": "Punishment-resistant 'compulsive appetite' driven by frontostriatal reward and inhibitory-control dysregulation unites substance addictions with BN and BED independently of obesity.",
+      "evidence_status": "Supported by preclinical rodent cross-induction (cocaine, alcohol, and obesogenic diets) and behavioral-addiction circuit models (I-PACE), but human nosological validity as 'food addiction' remains unproven.",
+      "mainstream_response": "Acknowledged as a promising neurobehavioral hypothesis informing future biological targets, yet excluded from formal DSM-5-TR and ICD-11 diagnostic criteria.",
+      "citations": [
+        "P-09CE6F7084",
+        "P-E8DEA0ADD8",
+        "P-4757A925C9"
+      ]
+    },
+    {
+      "theory_name": "Hierarchical Taxonomy of Psychopathology (HiTOP) & Atypical-AN Boundary Critique",
+      "tier": "active_debate",
+      "core_claim": "Categorical eating-disorder diagnoses impose artificial thresholds and mask shared internalizing/comorbid structures, exemplified by ICD-11/DSM-5 divergences and unclear boundaries between BN and atypical anorexia nervosa.",
+      "evidence_status": "Backed by psychometric structural studies, systematic comparisons showing atypical AN matches AN psychopathology without underweight, and college cohort persistence of purging and depression across categories.",
+      "mainstream_response": "Widely influential in nosological research and dimensional assessment, while clinical manuals retain discrete BN criteria to anchor treatment guidelines and epidemiology.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-BDDA916CBA",
+        "P-43A187B044",
+        "P-CAA1697C05"
+      ]
+    },
+    {
+      "theory_name": "Weight-Neutral & Higher-Weight Co-Designed Care Paradigm",
+      "tier": "active_debate",
+      "core_claim": "Stereotypes tying eating disorders to low body weight and personal blame leave higher-weight people with BN under-recognized; care should prioritize weight-neutral psychological therapy, stigma reduction, and lived-experience co-design.",
+      "evidence_status": "Strongly supported by treatment-delay and stigma reviews and codified in NHMRC-standard Australian guidelines, though empirical trials specifically testing weight-neutral protocols remain limited.",
+      "mainstream_response": "Increasingly integrated into contemporary guidelines and Disease Primers, alongside calls for rigorous clinical trials to strengthen the evidence grade.",
+      "citations": [
+        "P-EAEB676596",
+        "P-E570225C2F",
+        "P-2C79A426AE",
+        "P-4757A925C9"
+      ]
+    },
+    {
+      "theory_name": "Microbiota-Gut-Brain Axis & Neurobiological Modulation Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Gut microbial signaling along vagal, immune, and tryptophan pathways—interacting with stress and nutrition—modulates brain regulation and could inspire novel biological interventions for eating and psychiatric disorders.",
+      "evidence_status": "Robust preclinical animal evidence linking microbiota to neurogenesis, microglia, and metabolic regulation, whereas causal human BN trials and microbial therapies remain preliminary.",
+      "mainstream_response": "Viewed with cautious scientific interest as an emerging translational frontier rather than an established clinical treatment pathway.",
+      "citations": [
+        "P-CE7813F4B6",
+        "P-BBC17283FA",
+        "P-4757A925C9"
+      ]
+    },
+    {
+      "theory_name": "BN as a Western Young-Female-Only, Medically Benign Syndrome",
+      "tier": "historical",
+      "core_claim": "Earlier epidemiological and clinical assumptions treated BN primarily as a Western young women's condition carrying far less medical danger than anorexia nervosa.",
+      "evidence_status": "Refuted by global all-gender prevalence (>1% male lifetime; worldwide distribution), 36-study meta-analytic excess mortality (SMR 1.93; up to fivefold in newer reviews), and partially irreversible renal/electrolyte organ damage.",
+      "mainstream_response": "Explicitly rejected by contemporary global epidemiology, medical-complication reviews, and gender-inclusive clinical guidance.",
+      "citations": [
+        "P-43D946470A",
+        "P-C61CD2813A",
+        "P-4C529DE8CC",
+        "P-FBED0595C1"
+      ]
+    }
+  ]
+}

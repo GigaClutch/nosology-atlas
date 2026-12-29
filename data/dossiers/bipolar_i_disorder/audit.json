@@ -1,0 +1,111 @@
+{
+  "diagnosis_id": "bipolar_i_disorder",
+  "base": {
+    "diagnosis_id": "bipolar_i_disorder",
+    "run_id": "wave0_bipolar_i_di",
+    "overall_score": 88.4,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 181,
+      "citations_valid": 181,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 71,
+      "quotes_verified": 71,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 6,
+      "missing_disciplines": [
+        "sociology_anthropology"
+      ],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "clear Swedish registry divergence from BD-II in hospitalization rates, elated episodes, higher BMI, and endocrine/metabolic morbidity (N = 8,766)",
+          "cited_paper_id": "P-205540688F",
+          "verdict": "supported",
+          "note": "Directly verified against P-205540688F's Swedish BipoläR registry study (N = 8,766), whose verbatim quote confirms higher hospitalizations, elated episodes, BMI, and endocrine/nutritional/metabolic disorders in BD-I versus BD-II."
+        },
+        {
+          "module_id": "overview",
+          "claim": "a ~15-fold elevated adult suicide risk",
+          "cited_paper_id": "P-9A1CD5AF32",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-9A1CD5AF32's verbatim quote stating that adult BD-I suicide risk is approximately 15 times higher than the general population."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "72–80% of BD/BD-I's >$195 billion annual US burden arises from indirect social and occupational losses rather than medical bills",
+          "cited_paper_id": "P-5E7888C7D8",
+          "verdict": "supported",
+          "note": "Verified verbatim against P-5E7888C7D8 (56 US studies), confirming >$195 billion annual economic burden with 72–80% stemming from indirect productivity and caregiver losses."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "psychotic symptom subtypes uniquely drive pediatric suicidal ideation [P-9A1CD5AF32]",
+          "cited_paper_id": "P-9A1CD5AF32",
+          "verdict": "overstated",
+          "note": "P-9A1CD5AF32 found cross-sectional associations ('uniquely associated with increased odds') in 379 youth; asserting that psychotic subtypes 'uniquely drive' suicidal ideation overstates correlational evidence as causal."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "CANMAT/ISBD guidelines anchor BD-I care in lithium, divalproex, lamotrigine, and second-generation antipsychotics (such as quetiapine, lurasidone, aripiprazole, cariprazine, and recently approved milsaperidone)",
+          "cited_paper_id": "P-666DCFD7BC",
+          "verdict": "partially_supported",
+          "note": "While P-666DCFD7BC confirms February 2026 FDA approval of milsaperidone for acute manic/mixed episodes, folding it inside a sentence governed by 'CANMAT/ISBD guidelines anchor BD-I care in...' blurs the 2018 CANMAT/ISBD guideline (P-2D392561D6) with a 2026 regulatory approval."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Qualitative evidence from Iran demonstrates that inadequate caregiver training directly fuels medication non-adherence and relapse [P-02F2442845]",
+          "cited_paper_id": "P-02F2442845",
+          "verdict": "overstated",
+          "note": "P-02F2442845 is a qualitative interview study of Iranian family members concluding more cautiously that lack of knowledge 'can have a significant impact on relapse and treatment non-adherence'; claiming it 'demonstrates' that inadequate training 'directly fuels' relapse overstates qualitative design."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "lived_experience_critical blind spots note major French DAiP outcome trials are still in protocol/implementation stages in the corpus",
+          "cited_paper_id": "P-58840DC1D7",
+          "verdict": "supported",
+          "note": "Accurately identifies P-58840DC1D7 as an RCT study protocol (target N = 400) rather than completed outcome evidence for peer-facilitated Psychiatric Advance Directives."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Pooled data across nine epidemiological cohorts (N = 809) showed male preponderance and significantly fewer suicide attempts, anxiety/panic disorders, bulimia, and drug use disorders than classic BD-I",
+          "cited_paper_id": "P-B12C6808CC",
+          "verdict": "supported",
+          "note": "Directly matches P-B12C6808CC's 9-study pooling (304 mania/mild-depression vs. 505 BD-I; N = 809) documenting male preponderance and reduced comorbidity/suicide attempt rates in unipolar mania."
+        }
+      ],
+      "disciplinary_balance_score": 79.0,
+      "disciplinary_balance_note": "The draft candidly flags psychiatry's dominance (17 papers, 61.6% self-citation) alongside thin sociology (1 paper) and lived-experience (2 papers) representation, integrating historical/philosophical and autonomy perspectives thoughtfully. However, the underlying corpus lacks primary bipolar GWAS meta-analyses, primary adjunctive psychotherapy RCTs (e.g., IPSRT, FFT, CBT, structured psychoeducation), and direct first-person qualitative narratives from adults living with BD-I.",
+      "fringe_fairness_score": 83.0,
+      "fringe_fairness_note": "Mainstream phase-specific pharmacotherapy and active nosological debates (neuroprogression staging, Akiskal soft bipolar prototypes I–IV, unipolar mania, HiTOP spectra, and Einheitspsychose) are presented fairly without strawmanning or false equivalence. Deductions reflect an initial tier misattribution of mainstream_consensus review P-7700D33F1F under the 11 active-debate papers in mainstream_vs_fringe (repaired during audit) and the complete absence of heterodox_minority or fringe_unvalidated literature (e.g., Mad Pride/critical-psychiatry critiques of coercion, bipolar-creativity hypotheses, or metabolic/ketogenic psychiatry trials).",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Audit repair (revision_count=1): Fixed a tier misattribution in mainstream_vs_fringe that listed mainstream_consensus review P-7700D33F1F (neuroprogression) among the 11 active-debate papers championing competing nosologies (moving it to mainstream consensus and citing actual active-debate paper P-63DF3DD99F); re-verified via mech-audit (181/181 citations, 71/71 quotes).",
+      "Causal overstatement in lived_experience_epistemic: turns P-02F2442845's qualitative finding ('can have a significant impact on relapse and treatment non-adherence') into 'demonstrates that inadequate caregiver training directly fuels medication non-adherence and relapse'.",
+      "Causal overstatement in nosology_heterogeneity: elevates P-9A1CD5AF32's cross-sectional odds association ('uniquely associated with increased odds') to 'uniquely drive pediatric suicidal ideation'.",
+      "Chronological blur in treatment_landscape: lists February 2026 FDA-approved milsaperidone (P-666DCFD7BC) inside a clause attributed to 2018 CANMAT/ISBD guidelines (P-2D392561D6)."
+    ],
+    "limitations": [
+      "Heavy psychiatric/pharmacological skew (17 of 44 papers; 61.6% psychiatry self-citation) paired with near-total absence of primary adjunctive psychotherapy RCTs/meta-analyses for BD-I (only a pilot cognitive remediation protocol P-119CB3A2B4 is included).",
+      "Absence of any primary bipolar GWAS meta-analysis in the corpus (genetic heritability and schizophrenia-affinity claims rest solely on secondary review P-96463487DA) and inclusion of generic non-BD-specific works (ROS/aging P-C5F11AF7C1, resilience critique P-014406C284, interpersonal suicide theory P-F698CBD99C).",
+      "Severe underrepresentation of sociology_anthropology (1 paper, caregiver interviews in Iran) and lived_experience_critical (2 papers: a digital-adherence review and an uncompleted French DAiP RCT protocol), with zero first-person qualitative accounts from individuals living with BD-I.",
+      "WEIRD geographic dominance (90.2%) and zero heterodox_minority/fringe_unvalidated papers omit critical-psychiatry/Mad Pride perspectives on involuntary hospitalization and long-term mood-stabilizer toxicity as well as emerging metabolic/ketogenic intervention debates.",
+      "Sparse catalog representation (<2 papers) in: Sociology & Anthropology."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T08:58:21.209945+00:00"
+  },
+  "tiers": {}
+}

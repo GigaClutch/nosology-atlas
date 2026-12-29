@@ -1,0 +1,164 @@
+{
+  "diagnosis_id": "bipolar_i_disorder",
+  "run_id": "wave0_bipolar_i_di",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Defines BD-I as a severe, episodic yet chronic neuropsychiatric disorder anchored by syndromal mania, high heritability, cardiometabolic and suicide mortality, and phase-specific pharmacological stabilization.",
+      "primary_methods": "International consensus guidelines (CANMAT/ISBD), phase 3 pharmacotherapy RCTs, national clinical registries (BipoläR), familial risk studies, and clinical psychometric validation.",
+      "blind_spots": "High internal self-citation (61.6%) and pharmacological emphasis (52.6% bio) can obscure social determinants, patient autonomy concerns around coercion, and the majority non-recovery rate.",
+      "key_citations": [
+        "P-96463487DA",
+        "P-2D392561D6",
+        "P-205540688F",
+        "P-AA4F37184B",
+        "P-00EB02550A"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Examines affective dysregulation, transdiagnostic dimensional spectra (HiTOP), cognitive impairment in euthymia, racing-thought phenomenology, family systems, and suicide mechanisms (54.4% psycho).",
+      "primary_methods": "Dimensional structural modeling, cognitive remediation trials, neuropsychological testing (SCIP), psychometric validation (RCTQ-13), and family-process regression models.",
+      "blind_spots": "Dimensional models struggle to integrate episodic manic switching and acute biomedical stabilization needs; many psychological protocols remain pilot-stage or small-sample.",
+      "key_citations": [
+        "P-ED2D8662EA",
+        "P-A448EEF8E9",
+        "P-119CB3A2B4",
+        "P-9172C83948",
+        "P-B30FC69637"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates medial prefrontal-limbic emotion regulation circuitry, data-driven fMRI biotypes, cellular/mitochondrial redox stress, receptor pharmacology, and illness neuroprogression (85.0% bio).",
+      "primary_methods": "Task and resting fMRI clustering, lesion-network synthesis, biochemical/oxidative stress reviews, and neuropharmacology.",
+      "blind_spots": "Lowest social weighting (5.0% social), high self-citation (53.3%), lack of clinically actionable diagnostic biomarkers, and risk of conflating correlational neuroprogression with intrinsic causality.",
+      "key_citations": [
+        "P-215A880285",
+        "P-7700D33F1F",
+        "P-618B4E0560",
+        "P-C5F11AF7C1",
+        "P-3703F711CC"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Explores how family knowledge ecosystems, cultural care structures, and social training deficits mediate treatment adherence and relapse trajectories in real-world non-Western settings (55.0% social).",
+      "primary_methods": "In-depth qualitative interviews and inductive thematic content analysis with patients' families.",
+      "blind_spots": "Severely underrepresented as a primary discipline (1 primary paper; 0% internal self-citation), leaving structural stigma, race, and global socioeconomic determinants largely under-studied.",
+      "key_citations": [
+        "P-02F2442845"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether bipolarity and folk emotion concepts carve natural kinds, traces the cyclical lumping-versus-splitting pendulum since Kraepelin and Einheitspsychose, and critiques diagnostic reification.",
+      "primary_methods": "Historical conceptual analysis, nosological historiography, and analytic philosophy of emotion and mental disorder.",
+      "blind_spots": "Zero internal self-citation in the corpus and limited direct translation into pragmatic acute-care or clinical-trial endpoints.",
+      "key_citations": [
+        "P-F35A455E07",
+        "P-1473B0DBA7",
+        "P-8DF6B84CE4",
+        "P-9ACA0F51E7",
+        "P-FAC4C0E8DD"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global disability burden (GBD), lifespan onset timelines, US societal economic costs (>$195B/yr), cross-national treatment gaps, and epidemiological validity of unipolar mania versus BD-I.",
+      "primary_methods": "Multi-cohort population pooling, GBD Bayesian meta-regression, WHO WMH household surveys, and systematic health-economics reviews.",
+      "blind_spots": "Mortality coding assigns near-zero direct YLLs to bipolar disorder, underestimating suicide/cardiovascular death, while cross-study diagnostic and cost definitions vary widely.",
+      "key_citations": [
+        "P-FE08BD579D",
+        "P-0BEB7C7F4B",
+        "P-5E7888C7D8",
+        "P-B12C6808CC",
+        "P-F9319ED60E"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Prioritizes supported decision-making, reduction of compulsory psychiatric admissions through peer-facilitated Psychiatric Advance Directives, and service-user co-design of digital tools (52.5% social).",
+      "primary_methods": "Multicentre RCTs of peer-facilitated advance directives with qualitative process evaluation and systematic reviews of service-user involvement in adherence.",
+      "blind_spots": "Small primary footprint (2 primary papers; 0% self-citation, 73.9% citations directed to psychiatry), with major French DAiP outcome trials still in protocol/implementation stages in the corpus.",
+      "key_citations": [
+        "P-58840DC1D7",
+        "P-F41577BCA0"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Categorical Bipolar I Nosology & Multimodal Mood-Circuit Framework",
+      "tier": "mainstream_consensus",
+      "core_claim": "BD-I is a distinct heritable (~70%) mood disorder defined by syndromal mania, biologically closer to schizophrenia than BD-II, implicating prefrontal-limbic circuitry, monoaminergic/mitochondrial pathways, and environmental trauma.",
+      "evidence_status": "Strong support for clinical utility, registry differentiation from BD-II (N = 8,766), and phase-specific lithium/antipsychotic efficacy, though pathogenesis remains unknown and no diagnostic biomarker exists.",
+      "mainstream_response": "Forms the backbone of DSM-5-TR, ICD-11, and CANMAT/ISBD international treatment guidelines.",
+      "citations": [
+        "P-96463487DA",
+        "P-205540688F",
+        "P-2D392561D6",
+        "P-215A880285"
+      ]
+    },
+    {
+      "theory_name": "Neuroprogression & Clinical Staging Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Delayed diagnosis, inadequate treatment, and repeated mood episodes drive cumulative pathological brain rewiring, progressive cognitive impairment, and worsening treatment resistance across illness stages.",
+      "evidence_status": "Supported by widespread euthymic cognitive deficits (71.1% in Nigerian BD-I), structural/redox alterations, and fMRI biotype links to depression hospitalizations, but causal progression versus baseline vulnerability remains debated.",
+      "mainstream_response": "Widely invoked to justify early intervention and sustained maintenance therapy, though clinicians caution against fatalistic staging assumptions.",
+      "citations": [
+        "P-7700D33F1F",
+        "P-618B4E0560",
+        "P-9172C83948",
+        "P-C5F11AF7C1"
+      ]
+    },
+    {
+      "theory_name": "Broad Soft Bipolar Spectrum (Prototypes I–IV) & Mood Continuum",
+      "tier": "active_debate",
+      "core_claim": "Strict unipolar-bipolar boundaries and arbitrary DSM episode durations artificially split Kraepelin's manic-depressive continuum; agitated mixed depression and soft bipolar prototypes warrant mood-stabilizer care over antidepressants.",
+      "evidence_status": "Supported by clinical mixed-depression cohorts (N = 195) showing distinct course and antidepressant harm, partially adopted in DSM-5 'mixed features', yet diagnostic expansion remains controversial.",
+      "mainstream_response": "Mainstream nosology adopted the cross-cutting mixed-features specifier while rejecting formal codification of Akiskal prototypes III–IV to guard against overdiagnosis.",
+      "citations": [
+        "P-E7AC8E2ACE",
+        "P-F35A455E07",
+        "P-1437CF60E4",
+        "P-13A6CF9DD1"
+      ]
+    },
+    {
+      "theory_name": "Unipolar Mania as an Independent Diagnosis",
+      "tier": "active_debate",
+      "core_claim": "Recurrent mania without major depressive episodes represents a distinct nosological entity rather than a sub-variant of bipolar I disorder.",
+      "evidence_status": "Pooled data across nine epidemiological cohorts (N = 809) showed male preponderance and significantly fewer suicide attempts, anxiety/panic disorders, bulimia, and drug use disorders than classic BD-I.",
+      "mainstream_response": "Despite epidemiological support, DSM-5-TR and ICD-11 continue to classify unipolar mania within BD-I due to low prevalence and longitudinal risk of later depression.",
+      "citations": [
+        "P-B12C6808CC"
+      ]
+    },
+    {
+      "theory_name": "HiTOP Emotional Dysfunction Superspectrum",
+      "tier": "active_debate",
+      "core_claim": "Categorical BD-I diagnoses suffer from arbitrary boundaries, comorbidity, and unreliability; bipolar affective symptoms belong within empirically derived quantitative spectra anchored by shared genetic and neural validators.",
+      "evidence_status": "Strong psychometric reliability and predictive validity across internalizing/emotional dysfunction dimensions, though mapping acute manic episodes and phase-specific drug indications remains contested.",
+      "mainstream_response": "Gaining traction in research and clinical assessment as a dimensional complement rather than a replacement for DSM/ICD bipolar diagnoses.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-A448EEF8E9"
+      ]
+    },
+    {
+      "theory_name": "Unitary Psychosis (Einheitspsychose) vs. Kraepelinian Dichotomy",
+      "tier": "historical",
+      "core_claim": "Severe psychotic and affective syndromes reflect diachronic stages of a single unitary psychotic process rather than separate natural disease entities (dementia praecox vs. manic-depressive illness).",
+      "evidence_status": "Historically displaced by Kraepelin's dichotomy, yet partially echoed by modern quantitative neurocognitive continuity between BD-I and schizophrenia and high BD-I psychotic overlap (>50% of adults).",
+      "mainstream_response": "Contemporary nosologists take a pragmatic middle path: preserving pluralist categories for clinical differentiation while invoking unitary perspectives to resist reifying DSM labels.",
+      "citations": [
+        "P-1473B0DBA7",
+        "P-9172C83948",
+        "P-9A1CD5AF32"
+      ]
+    }
+  ]
+}

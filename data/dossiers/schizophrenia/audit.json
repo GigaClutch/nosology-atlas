@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "schizophrenia",
+  "base": {
+    "diagnosis_id": "schizophrenia",
+    "run_id": "wave0_schizophreni",
+    "overall_score": 91.1,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 165,
+      "citations_valid": 165,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 73,
+      "quotes_verified": 73,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Schizophrenia has an estimated lifetime prevalence of roughly 1% and generates among the highest per-patient treatment costs and disability burdens globally (repaired from original draft's uncited '0.32–0.45% point prevalence and 0.7%–1% across the lifespan').",
+          "cited_paper_id": "P-07F08F2844",
+          "verdict": "supported",
+          "note": "Original draft misattributed uncited 0.32–0.45% point-prevalence and 0.7%–1% figures to P-07F08F2844, which states a 1% lifetime prevalence and highest per-patient treatment costs; post-repair wording now aligns with P-07F08F2844 (while P-88D8A2924B remains a generic GBD 2019 paper without schizophrenia-specific ranking in the digest)."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "ICD-11 and DSM-5 still diverge across 69.9% of shared disorders.",
+          "cited_paper_id": "P-43A187B044",
+          "verdict": "supported",
+          "note": "Exact match to P-43A187B044's audit of 103 shared categories: 19.4% (20) major differences + 40.8% (42) minor definitional + 9.7% (10) minor specification differences = 69.9% (72/103), accurately framed as cross-disorder."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "General population genomic constraint references anchor parts of the methodological base (repaired from original 'mega-scale genomics [P-027221FDC5] anchor parts of the field'), while neuroimaging samples remain small (N=49) and psychosocial NMA certainty is moderate to very low.",
+          "cited_paper_id": "P-027221FDC5",
+          "verdict": "partially_supported",
+          "note": "Original draft misleadingly framed gnomAD (P-027221FDC5, a general human reference variation catalogue) and WTCCC (P-15B69D3212, which excluded schizophrenia) as schizophrenia-anchoring genomics despite zero schizophrenia GWAS in the corpus; post-repair text clarifies this gap, while P-CB84128B79 (21+28=49) and P-BBFF583F21 (moderate-to-very-low confidence) are accurately cited."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Antipsychotics reduce acute symptoms (NNT 5–8) and relapse (NNT 3) with comparable efficacy and side-effect-driven selection.",
+          "cited_paper_id": "P-07F08F2844",
+          "verdict": "supported",
+          "note": "Directly corroborated by P-07F08F2844's German guideline synthesis reporting acute NNT 5–8, relapse-prevention NNT 3, comparable drug efficacy, and side-effect-guided selection."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Add-on family interventions (OR 0.35) and CBT/CBTp reduce relapse and refractory symptoms.",
+          "cited_paper_id": "P-BBFF583F21",
+          "verdict": "supported",
+          "note": "Matches P-BBFF583F21 (72 RCTs, N=10,364; family interventions OR 0.35, CBT OR 0.45) and complements P-106359A5FB (52 RCTs, N=5,034; add-on CBTp SMD -0.22 in treatment-resistant schizophrenia)."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Zero lived-experience contributors were involved in a 52-RCT treatment-resistant schizophrenia network meta-analysis.",
+          "cited_paper_id": "P-106359A5FB",
+          "verdict": "supported",
+          "note": "Directly supported by P-106359A5FB's verbatim quote ('No people with lived experience were involved throughout the research process') across 52 RCTs."
+        },
+        {
+          "module_id": "discipline_perspectives:neuroscience_genetics",
+          "claim": "Primary methods span general population exome/constraint catalogues (gnomAD, ExAC), cross-disease GWAS benchmarks (WTCCC), task-based fMRI connectivity, and molecular target reviews (repaired from original phrasing implying schizophrenia GWAS).",
+          "cited_paper_id": "P-15B69D3212",
+          "verdict": "partially_supported",
+          "note": "Post-repair wording honestly clarifies that P-15B69D3212 (WTCCC), P-027221FDC5 (gnomAD), and P-6A27D5824C (ExAC) are general/cross-disease resources rather than schizophrenia GWAS, though blind_spots still references 'modest GWAS effect sizes' derived from WTCCC rather than schizophrenia-specific cohorts."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Sociocultural stress and pluralistic Indigenous models posit 'better outcomes in developing societies via local stress-buffering practices' and Māori interpretation through 'spiritual, cultural, and colonial-trauma lenses'.",
+          "cited_paper_id": "P-366BB5043E",
+          "verdict": "partially_supported",
+          "note": "P-366BB5043E carefully hedges that 'reportedly more favorable outcomes in developing nations may rely on locally relevant stress-buffering', which the draft states more categorically; similarly, P-0F2CA317C8's digest specifies 'interpersonal trauma' rather than explicitly naming 'colonial-trauma'."
+        }
+      ],
+      "disciplinary_balance_score": 76.0,
+      "disciplinary_balance_note": "The draft achieves strong cross-cultural and philosophical depth (Kaupapa Māori frameworks, Chinese IPA recovery, phenomenological self-disturbance, Latin American/Moroccan/Indonesian psychometric adaptations) and candidly flags biomedical narrowing (86.7% bio in neuroscience) and sparse lived-experience volume (3/44 papers). However, aggregate balance (35.7% bio / 35.2% psycho / 29.1% social) is partly inflated by generic non-schizophrenia epidemiology, methodology, and social-relationship papers rather than schizophrenia-specific empirical studies across every lens.",
+      "fringe_fairness_score": 87.0,
+      "fringe_fairness_note": "Distinguishes mainstream multimodal care (34 papers), active neurobiological and transcultural debates (9 papers: beyond-dopamine networks, predictive coding, sociocultural recovery critiques), historical paradigms (Kraepelinian subtypes, classic aberrant salience), and the heterodox compensatory neurodiversity account (P-310C8EBEA8) with exceptional fairness—neither strawmanning non-disease models nor granting them unsupported clinical equivalence.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor surgical repair applied (revision_count=1): Overview originally attributed uncited 0.32–0.45% point-prevalence and 0.7%–1% figures to P-07F08F2844 (which reports 1% lifetime prevalence), and evidence_quality_replication/neuroscience_genetics framed generic population catalogues (gnomAD P-027221FDC5, ExAC P-6A27D5824C) and non-schizophrenia WTCCC (P-15B69D3212) as anchoring schizophrenia genomics; all three passages were surgically corrected and re-verified.",
+      "Overview and Theory Comparisons label contemporary dopaminergic belief-updating frameworks 'Bayesian' where P-8C5A4ED18D's digest refers to computational belief updating under uncertainty and abductive inference.",
+      "Theory Comparisons drops P-366BB5043E's 'reportedly/may' hedge on developing-nation schizophrenia outcomes and introduces 'colonial-trauma' where P-0F2CA317C8's digest specifies interpersonal trauma.",
+      "Biopsychosocial Balance cites Holt-Lunstad's general-population mortality meta-analysis (P-6DAFCE530B) and Overview cites GBD 2019's all-disease paper (P-88D8A2924B), neither of which provides schizophrenia-specific empirical figures in the digest."
+    ],
+    "limitations": [
+      "Severe corpus dilution by generic high-citation mega-papers: roughly 18 of 44 corpus papers (~41%) are not schizophrenia-specific (five GBD 2010–2019 all-disease studies, WHO physical activity guidelines, gnomAD, ExAC, WTCCC, Ioannidis 2005, RoB 2, Nisbett & Wilson 1977, Holt-Lunstad 2010, Natural Products drugs, Arksey & O'Malley scoping framework, resilience critique, and a bipolar disorder overview P-DA8773309F).",
+      "Critical domain omissions: the corpus contains zero schizophrenia-specific GWAS or rare-variant sequencing studies (e.g., PGC schizophrenia cohorts), zero comparative antipsychotic RCT network meta-analyses, and zero structural MRI/ENIGMA neuroimaging syntheses.",
+      "Severe WEIRD skew (87.5% WEIRD) combined with absent ethnicity reporting across flagship psychosocial network meta-analyses (P-BBFF583F21, P-106359A5FB) and minimal lived-experience authorship (3/44 papers, including an N=1 case report and N=11 IPA sample).",
+      "Only 29.5% full-text extraction coverage limits verification of granular effect sizes and methodological limitations beyond abstract/digest summaries."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:05:36.529840+00:00"
+  },
+  "tiers": {}
+}

@@ -1,0 +1,109 @@
+{
+  "diagnosis_id": "somatic_symptom_disorder",
+  "base": {
+    "diagnosis_id": "somatic_symptom_disorder",
+    "run_id": "wave0_somatic_symp",
+    "overall_score": 91.6,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 131,
+      "citations_valid": 131,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 77,
+      "quotes_verified": 77,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "General-population self-report questionnaires average 12.9% (95% CI 12.5–13.3%), whereas updated Chinese-integrated estimates place SSD at 4.5% general population, 25.2% primary care, and 33.5% specialized care.",
+          "cited_paper_id": "P-E6E7C8AF6E",
+          "verdict": "supported",
+          "note": "The 12.9% (95% CI 12.5–13.3%) general-population self-report mean matches P-E6E7C8AF6E verbatim, and the paired 4.5%/25.2%/33.5% gradient matches P-C15F9B69CB verbatim."
+        },
+        {
+          "module_id": "overview",
+          "claim": "The literature shifted markedly away from biological dominance in pre-2000 (70.0% biological) toward psychological (45.7%) and social (25.3%) emphases since 2015.",
+          "cited_paper_id": "P-604A7339D0",
+          "verdict": "overstated",
+          "note": "Only one pre-2000 paper appears in the 44-paper corpus—P-604A7339D0 (1997), a small n=17 PTSD hippocampal MRI study unrelated to SSD—so treating a 70.0% pre-2000 biological score as an SSD historical trend overinterprets a single off-topic outlier."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Construct validity and incremental utility remain contested in somatic specialty cohorts such as fibromyalgia (25.6% SSD positivity; 95.0% comorbid anxiety/depression).",
+          "cited_paper_id": "P-E953243F78",
+          "verdict": "supported",
+          "note": "P-E953243F78 directly reports 25.6% of 156 German fibromyalgia outpatients met DSM-5 SSD criteria, 95.0% of SSD-positive cases had comorbid anxiety/depression, and explicitly concludes construct validity and clinical utility were limited."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Structural poverty and parental mental illness act as major social risk factors and work stress is widely endorsed publicly as a perceived cause (repaired from original draft citing teacher-burnout scoping review P-9F97D3DFA6 for SSD occupational stress risk).",
+          "cited_paper_id": "P-656AD703DE",
+          "verdict": "supported",
+          "note": "After repairing the original misattribution of P-9F97D3DFA6 (teacher burnout/anxiety/depression, not SSD), P-656AD703DE confirms ~90% of German survey respondents endorse work stress as a plausible SSD cause alongside poverty (P-41D1510831) and parental mental illness (P-1A60B127D8)."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Vagus nerve stimulation (VNS) remains an experimental augmentation option for SSD.",
+          "cited_paper_id": "P-AABD0D4DC0",
+          "verdict": "partially_supported",
+          "note": "P-AABD0D4DC0 (an untitled 2026 entry) explicitly discusses VNS for 'somatic stress disorder' rather than DSM-5 Somatic Symptom Disorder and notes direct clinical evidence is limited; equating the two labels without flagging the terminological discrepancy stretches scope slightly."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Non-WEIRD studies document high hospital prevalence in China (33.8% via SCID-5; 83–87% on cardiology screening scales).",
+          "cited_paper_id": "P-AAE4D8EC9B",
+          "verdict": "partially_supported",
+          "note": "P-AAE4D8EC9B reports 83.2% (SSS-CN) and 87.0% (PHQ-15) positivity specifically among Chinese cardiovascular outpatients pre-selected for suspected psychological disorders; framing this alongside general hospital prevalence omits major referral selection bias."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Patients require clinicians to validate the reality of bodily sensations rather than dismiss them, while therapists alternate among 'somatoform,' 'functional,' and 'psychosomatic' labels, confusing care pathways.",
+          "cited_paper_id": "P-8DEA9ACE7C",
+          "verdict": "supported",
+          "note": "P-8DEA9ACE7C verbatim emphasizes recognizing the reality of adolescents' bodily feelings while ruling out serious medical causes, and paired citation P-159DDBB4DD confirms therapists treat diagnostic labeling as delicate and shifting labels impede explanatory co-construction."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "The High Hypnotizability diathesis model reunifies dissociative identity disorder, somatization disorder, and conversion disorders as manifestations of hypnotic pathology, whereas mainstream nosology treats hypnotizability as a normal trait.",
+          "cited_paper_id": "P-520D60CC8E",
+          "verdict": "supported",
+          "note": "P-520D60CC8E explicitly challenges contemporary consensus treating hypnotizability as a benign normal trait and argues it is a necessary diathesis for 19th-century hysteria descendants (DID, somatization, conversion), matching the comparison accurately."
+        }
+      ],
+      "disciplinary_balance_score": 86.0,
+      "disciplinary_balance_note": "All seven disciplinary lenses are substantively represented—integrating consultation-liaison psychiatry, CBT psychometrics, interoceptive/nociplastic neuroscience, stigma sociology, pain philosophy, epidemiology, and qualitative patient/therapist voices. Balance leans slightly toward European/WEIRD psychology and psychosomatic psychiatry, while social epidemiology partially relies on legacy DSM-IV somatization or off-topic transdiagnostic anchors.",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "The draft cleanly distinguishes mainstream DSM-5/CBT and interoceptive frameworks from active debates (B-criteria overinclusiveness, Briquet/FND separation, VNS augmentation) and heterodox minority accounts (Dell's high-hypnotizability diathesis, psychoanalytic Couvade) without strawmanning or false equivalence. Minor imprecision remains in elevating an untitled 'somatic stress disorder' VNS abstract alongside established SSD debates.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor repair (revision_count=1): Fixed misattributed citation in biopsychosocial_balance takeaway where teacher-burnout scoping review [P-9F97D3DFA6] was cited for SSD occupational stress risk; replaced with [P-656AD703DE] accurately stating public causal endorsement of work stress.",
+      "The Overview's pre-2000 biological dominance figure (70.0%) is driven by a single pre-2000 paper in the corpus—an n=17 PTSD hippocampal MRI study [P-604A7339D0] unrelated to SSD—and does not represent a reliable historical baseline for SSD.",
+      "The 83–87% Chinese cardiology screening positivity [P-AAE4D8EC9B] comes from cardiovascular outpatients pre-screened for suspected psychological disorders, not unselected hospital cardiology prevalence.",
+      "VNS augmentation [P-AABD0D4DC0] derives from an untitled 2026 entry referencing 'somatic stress disorder' rather than DSM-5 Somatic Symptom Disorder.",
+      "German population survey [P-210643F3DC] notes that SSD public stigma is actually lower than depression stigma on most components, a comparative nuance omitted in the lived-experience takeaway."
+    ],
+    "limitations": [
+      "Corpus exhibits heavy WEIRD geographic skew (85.0% WEIRD across 40 coded papers, led by the US and Germany) and includes several off-topic or transdiagnostic anchor papers (PTSD MRI, teacher burnout, thyroid guidelines, general anxiety/sleep reviews).",
+      "Criterion-standard structured clinical interview prevalence studies in general populations remain absent [P-E6E7C8AF6E], and empirical validation of ICD-11 Bodily Distress Disorder remains virtually absent (0 eligible studies in a 2024 meta-analysis [P-7FCECC7CD6]).",
+      "Longitudinal prospective evidence for psychological predictors of persistent SSD is scarce and mixed (only 5 studies [P-7FCECC7CD6]), constraining causal inference.",
+      "Lived-experience qualitative evidence relies on small localized Western European clinical samples (n=20–30 [P-8DEA9ACE7C, P-159DDBB4DD])."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:19:43.026356+00:00"
+  },
+  "tiers": {}
+}

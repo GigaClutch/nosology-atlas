@@ -1,0 +1,178 @@
+{
+  "diagnosis_id": "occupational_burnout",
+  "run_id": "wave0_occupational",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Debates whether burnout represents an occupationally specific dysphoria or clinical exhaustion disorder, probing differential diagnosis from depression, combined work-and-private stress loads, and return-to-work rehabilitation.",
+      "primary_methods": "Prospective clinical resident cohorts, specialist stress-clinic mixed-methods chart audits, communication protocols (SPIKES), and nosological narrative reviews.",
+      "blind_spots": "Scarcity of controlled psychiatric treatment trials for clinical burnout and unresolved clinical overlap with depressive disorders.",
+      "key_citations": [
+        "P-D03F2143D1",
+        "P-FB7B6B1DF0",
+        "P-F5D5D44358",
+        "P-D7CAC36043",
+        "P-C924C663B2"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Operationalizes burnout measurement (MBI vs. BAT), tracks prospective physical and psychiatric health consequences, and evaluates problem-focused coping and individual emotional-regulation interventions.",
+      "primary_methods": "Psychometric factor validation (N = 1,500), prospective consequence systematic reviews, coping systematic reviews, and randomized field trials.",
+      "blind_spots": "Heavy reliance on MBI (~88% of publications) despite weak subscale reliability, scarce rigorous coping RCTs, and risk of over-individualizing structural workplace stress.",
+      "key_citations": [
+        "P-CB6EF34145",
+        "P-A79544B975",
+        "P-63C7055E96",
+        "P-A4B2522E4F",
+        "P-BD1C2FA309",
+        "P-7A70EF7B1F"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates HPA-axis cortisol/ACTH dynamics, glycemic/metabolic markers (HbA1c), limbic-prefrontal uncoupling, basal ganglia volume loss, epigenetic/HRV longitudinal profiles, and Mendelian randomization linking fatigue to somatic pain.",
+      "primary_methods": "DEX-CRH endocrine challenge testing, immunoassay case-control comparisons, neuroimaging reviews, Mendelian randomization (GWAS), and 12-year longitudinal biobanks (Dresden Burnout Study).",
+      "blind_spots": "No diagnostic biomarker currently exists for burnout or exhaustion disorder, and the popular hypocortisolism differentiation hypothesis failed DEX-CRH replication against MDD.",
+      "key_citations": [
+        "P-0639845651",
+        "P-B27FAD47E2",
+        "P-483F8F6AAB",
+        "P-D030BF148B",
+        "P-3B40AEF1A7",
+        "P-DD63789CB8"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Theorizes burnout as an organizational and socio-historical phenomenon rooted in post-industrial service economies and chronic imbalances between job demands and structural resources, predicting sickness absenteeism and disengagement.",
+      "primary_methods": "Structural equation modeling (JD-R theory), longitudinal organizational surveys, moderated interaction studies, and historical-cultural conceptual tracking.",
+      "blind_spots": "Organizational models often treat burnout as continuous workplace strain without resolving clinical psychiatric severity thresholds or private-life stressor entanglement.",
+      "key_citations": [
+        "P-914D5DD45F",
+        "P-6A003BEC9C",
+        "P-6AEEEE522A",
+        "P-0CC9B70841",
+        "P-77F80894C7",
+        "P-050E3C1952",
+        "P-67DDBBD853"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Examines the demarcation problem separating medical disease from non-disease clinical states of affairs (medical vs. social constructivist models) and distinguishes psychological mood from normative prudential well-being.",
+      "primary_methods": "Analytic philosophy of medicine, normative well-being theory, and conceptual analysis of WHO health definitions.",
+      "blind_spots": "High-level conceptual frameworks do not resolve psychometric cutoff standardization or occupational policy implementation.",
+      "key_citations": [
+        "P-FD9B0498AB",
+        "P-5265F1E425"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global workforce prevalence across nurses, physicians, residents, students, and teachers; links workplace bullying and burnout to patient safety harms; and audits measurement heterogeneity and workforce shortfalls.",
+      "primary_methods": "Large-scale meta-analyses (N up to 288,581), multinational systematic reviews (182 physician studies), and global health workforce policy syntheses.",
+      "blind_spots": "Prevalence pooling is severely undermined by 142 non-standardized definitions and predominance of cross-sectional surveys lacking causal prospective design.",
+      "key_citations": [
+        "P-F237C8A03B",
+        "P-AB8C298DA0",
+        "P-11F538FEEB",
+        "P-0106B67858",
+        "P-B60D132AD3",
+        "P-4787456DDC"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers frontline healthcare and research workers' narratives across China, Italy, Saudi Arabia, and the US—exposing moral distress, precarious labor contracts, hierarchy, and Human Factors organizational error roots.",
+      "primary_methods": "Phenomenological semi-structured interviews (Colaizzi analysis), Human Factors medication-error interviews, surge-framework thematic analysis, and allied-health workforce surveys.",
+      "blind_spots": "Localized single-system qualitative samples (N = 14–33) require replication across non-healthcare precarious labor sectors.",
+      "key_citations": [
+        "P-D9BA70DD84",
+        "P-15DDA320B2",
+        "P-BFB88584D0",
+        "P-AFE9CA1D8B"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Job Demands–Resources (JD-R) & Multidimensional Occupational Syndrome (ICD-11 QD85)",
+      "tier": "mainstream_consensus",
+      "core_claim": "Chronic excessive job demands deplete energy (exhaustion) while scarce job resources foster cynicism/disengagement, forming a non-disease occupational phenomenon with serious worker health and patient safety consequences.",
+      "evidence_status": "Extensively replicated across longitudinal sickness absence cohorts, global meta-analyses of organizational risk factors (109 studies; workplace bullying OR 4.05–15.01), and nurse patient-safety meta-analyses (N = 288,581).",
+      "mainstream_response": "Serves as the global WHO ICD-11 and organizational-psychology consensus framework, driving systems-level staffing and workplace reform.",
+      "citations": [
+        "P-914D5DD45F",
+        "P-6AEEEE522A",
+        "P-050E3C1952",
+        "P-11F538FEEB",
+        "P-F237C8A03B",
+        "P-63C7055E96"
+      ]
+    },
+    {
+      "theory_name": "Burnout-Depression Overlap, Atypical Depression & Measurement Crisis Critique",
+      "tier": "active_debate",
+      "core_claim": "Burnout suffers from arbitrary operationalizations (142 definitions; 0%–80.5% prevalence) and weak MBI psychometrics, raising serious doubts over whether severe burnout is merely atypical depression or work-related neurasthenia.",
+      "evidence_status": "Bolstered by JAMA's 182-study audit (N = 109,628), prospective BMJ resident data showing depression (not burnout) drove 6.2x medication errors, and nearly identical job-satisfaction correlations for burnout (r = 0.478) and depression (r = 0.428).",
+      "mainstream_response": "Catalyzed development of refined instruments like the Burnout Assessment Tool (BAT, N = 1,500) distinguishing four core burnout factors while acknowledging strong depressive co-occurrence.",
+      "citations": [
+        "P-AB8C298DA0",
+        "P-CB6EF34145",
+        "P-FB7B6B1DF0",
+        "P-0106B67858",
+        "P-D03F2143D1"
+      ]
+    },
+    {
+      "theory_name": "Swedish Clinical Exhaustion Disorder (ED) Medicalization Model",
+      "tier": "active_debate",
+      "core_claim": "Severe burnout manifests clinically as a diagnosable medical illness (Exhaustion Disorder) featuring memory/executive deficits, sleep disturbance, frontolimbic uncoupling, and combined work plus private-life stressors.",
+      "evidence_status": "Adopted in Swedish national ICD practice with documented neurocognitive impairments and patient-record data (N = 120) showing combined work/private stressors, yet lacks specific biomarkers.",
+      "mainstream_response": "Debated internationally: praised in Nordic occupational medicine for enabling sick-leave care, yet rejected by DSM-5-TR and WHO ICD-11 to prevent medicalizing structural labor failures.",
+      "citations": [
+        "P-483F8F6AAB",
+        "P-F5D5D44358",
+        "P-77F80894C7"
+      ]
+    },
+    {
+      "theory_name": "HPA-Axis Hypocortisolism Differential Biomarker Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Chronic work-related stress/burnout triggers HPA-axis exhaustion (hypocortisolism), putatively distinguishing it biologically from hypercortisolemic melancholic major depressive disorder.",
+      "evidence_status": "Proposed in earlier narrative reviews, yet directly contradicted by 2024 DEX-CRH clinical testing (N = 53) showing ED patients are non-suppressors indistinguishable from MDD in cortisol, ACTH, and oxidative stress.",
+      "mainstream_response": "Increasingly questioned; biomarker consensus acknowledges no validated laboratory biomarker yet distinguishes clinical burnout from depression, awaiting 12-year Dresden Burnout Study results.",
+      "citations": [
+        "P-B27FAD47E2",
+        "P-0639845651",
+        "P-483F8F6AAB",
+        "P-DD63789CB8"
+      ]
+    },
+    {
+      "theory_name": "Standalone Individual Emotional Intelligence Lecture Training",
+      "tier": "heterodox_minority",
+      "core_claim": "Brief individual-focused didactic emotional intelligence training suffices to substantially improve hospital nurses' general health in high-stress clinical environments.",
+      "evidence_status": "Supported only by small single-center trials (e.g., N = 135 Iranian nurses) with anomalous reporting metrics and no direct burnout reduction endpoints.",
+      "mainstream_response": "Viewed skeptically by mainstream occupational health, which warns that purely individual resilience/EI workshops cannot offset understaffing, bullying, or unsafe organizational design.",
+      "citations": [
+        "P-7A70EF7B1F",
+        "P-F237C8A03B",
+        "P-11F538FEEB"
+      ]
+    },
+    {
+      "theory_name": "Post-Industrial Service-Economy Historical Genealogy (Freudenberger–Maslach)",
+      "tier": "historical",
+      "core_claim": "Burnout originated in 1970s human-service professions during the macro-economic shift from industrial labor to emotionally intensive service work, acquiring divergent medical vs. low-stigma cultural meanings across nations.",
+      "evidence_status": "Well-documented historical synthesis authored by burnout's founding researchers tracing 35 years of conceptual expansion from helping professions to all occupations.",
+      "mainstream_response": "Broadly accepted as the foundational historical context explaining why burnout remains uniquely hybrid between workplace sociology and clinical psychiatry.",
+      "citations": [
+        "P-77F80894C7",
+        "P-4626DC5194",
+        "P-BD1C2FA309"
+      ]
+    }
+  ]
+}

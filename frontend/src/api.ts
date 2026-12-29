@@ -121,15 +121,20 @@ export async function fetchDiagnosisPage(
     );
   }
 
-  // Static mode: fetch per-page JSON; gracefully synthesize empty payload when an ungenerated page returns 404
+  // Static mode: check manifest first so ungenerated tiers/pages never emit browser 404 console noise
   const slug = encodeURIComponent(diagnosisId);
-  const res = await fetch(`./static-data/dossiers/${slug}/${encodeURIComponent(pageType)}.json`);
-  if (res.ok) {
-    return (await res.json()) as AnyPagePayload;
-  }
-
-  // Fallback to manifest.json so ungenerated tiers / bibliographies / analyses render clean empty states
   const mf = await fetchDiagnosisManifest(diagnosisId);
+  const docEntry = mf.manifest.documents?.[pageType];
+  const shouldFetchPage =
+    pageType === 'main' ||
+    (docEntry && docEntry.status !== 'not_generated');
+
+  if (shouldFetchPage) {
+    const res = await fetch(`./static-data/dossiers/${slug}/${encodeURIComponent(pageType)}.json`);
+    if (res.ok) {
+      return (await res.json()) as AnyPagePayload;
+    }
+  }
   if (pageType === 'main') {
     const empty: MainPagePayload = {
       page_type: 'main',

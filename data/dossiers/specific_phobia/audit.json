@@ -1,0 +1,113 @@
+{
+  "diagnosis_id": "specific_phobia",
+  "base": {
+    "diagnosis_id": "specific_phobia",
+    "run_id": "wave0_specific_pho",
+    "overall_score": 87.9,
+    "grade": "B",
+    "mechanical": {
+      "citations_total": 153,
+      "citations_valid": 153,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 88,
+      "quotes_verified": 88,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 5,
+      "missing_disciplines": [
+        "sociology_anthropology",
+        "lived_experience_critical"
+      ],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "WHO World Mental Health Survey data across 22 countries (N = 124,902) document 7.4% lifetime and 5.5% 12-month prevalence, a 2:1 female-to-male ratio (9.8% vs. 4.9%), and median onset of 8 years.",
+          "cited_paper_id": "P-BB3C9ADAF2",
+          "verdict": "supported",
+          "note": "Closely verified by [P-BB3C9ADAF2], which confirms 7.4% cross-national lifetime and 5.5% 12-month prevalence across 22 countries (N = 124,902), twice the prevalence in females (9.8%), early onset, 18.7% severe role impairment, and 60.2% lifetime comorbidity."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "In dental phobia, RCTs support CBT and acute-surgery hypnosis while refuting aromatherapy, music, acupuncture, and VRET.",
+          "cited_paper_id": "P-EB1EC8CB7F",
+          "verdict": "overstated",
+          "note": "[P-EB1EC8CB7F] found low-to-moderate certainty support for CBT in dental phobia and moderate-certainty support for hypnosis specifically for acute oral-surgery state anxiety (distinct from dental phobia); framing insufficient or null pooled evidence across 67 meta-analyzed RCTs as definitively 'refuting' those modalities overstates certainty."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Exposure-based CBT is the gold-standard intervention with placebo-controlled anxiety response OR = 4.06.",
+          "cited_paper_id": "P-E3ECC77BC0",
+          "verdict": "partially_supported",
+          "note": "[P-E3ECC77BC0] confirms OR = 4.06 (95% CI 2.78–5.92), but specifically as a pooled completer-only response rate across all adult anxiety disorders where only 6–8 of 27 trials reported intent-to-treat data; omitting the completer-only caveat inflates apparent efficacy."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "VR scaling is constrained by insurance reimbursement barriers (only 17.6% able to bill).",
+          "cited_paper_id": "P-5C7EEE912E",
+          "verdict": "partially_supported",
+          "note": "Literally accurate to [P-5C7EEE912E], yet reporting '17.6%' without disclosing the tiny convenience denominator (n = 3 of 17 survey completers out of 128 contacted clinicians, only 35.3% treating specific phobia) implies far greater precision and generalizability than warranted."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "CBT meta-analyses note predominantly low trial quality, scarce intent-to-treat analyses, and only k = 1 RCT with >=12-month follow-up for specific phobia.",
+          "cited_paper_id": "P-046235D781",
+          "verdict": "supported",
+          "note": "Directly confirmed by [P-046235D781] (69 predominantly low-quality RCTs, N = 4,118; >=12-month specific phobia follow-up k = 1) paired with [P-E3ECC77BC0] on sparse ITT reporting."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Patient surveys show strong willingness for both in vivo exposure (82.0%) and VRET (90.2%), citing embarrassment, shame, and symptom exacerbation as barriers to in vivo exposure.",
+          "cited_paper_id": "P-AFECA982FB",
+          "verdict": "supported",
+          "note": "Directly matches [P-AFECA982FB] (n = 184), though the takeaway omits that respondents spanned specific phobia, social phobia, and PTSD combined rather than specific phobia exclusively."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "Neuroscience models Specific Phobia through amygdala–insula hyperreactivity and focal defensive startle potentiation separating focal fear from chronic anxious-misery.",
+          "cited_paper_id": "P-DD3C758CBD",
+          "verdict": "supported",
+          "note": "Well corroborated by [P-DD3C758CBD] (robust fear-potentiated startle in focal fear disorders like specific phobia vs. inverse gradient in chronic distress) and [P-B67BA01E7A] (consistent amygdala and insula hyperactivation)."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Real-time fMRI neurofeedback meta-analysis of 31 trials shows pooled anxiety gains (g = 0.77) but only 8/22 controlled trials beat controls immediately with high heterogeneity.",
+          "cited_paper_id": "P-CF253134C4",
+          "verdict": "partially_supported",
+          "note": "Numbers accurately match [P-CF253134C4], but the comparison blurs that the meta-analysis pooled heterogeneous psychiatric depression/anxiety trials rather than specific-phobia-dedicated RCTs, while co-paired [P-00B9C44384] anchors OXTR DNA methylation primarily in social anxiety disorder."
+        }
+      ],
+      "disciplinary_balance_score": 74.0,
+      "disciplinary_balance_note": "Clinical psychology (16 papers), neuroscience/genetics (9), epidemiology (8), and psychiatry (7) are synthesized thoughtfully with candid blind-spot accounting, yet non-clinical lenses are starkly thin: only 1 sociology/anthropology paper, 1 lived-experience survey (mixing SP, social phobia, and PTSD), and 2 general SEP philosophy entries disconnected from phobia nosology.",
+      "fringe_fairness_score": 83.0,
+      "fringe_fairness_note": "Mainstream exposure CBT/OST and active debates (HiTOP fear spectrum, psychological constructionism vs. evolutionary fear modules, VRET limits, neurofeedback, OXTR epigenetics) are distinguished cleanly, though calling dental meta-analytic null findings 'refuting' complementary/VRET approaches overstates certainty and bundling Western sensory adjuncts with South Asian pluralistic healing systems under a single heterodox_minority entry flattens trial-evidence critique with cultural pluralism.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Takeaway mainstream_vs_fringe overstates [P-EB1EC8CB7F] by claiming RCTs 'refut[e]' aromatherapy, music, acupuncture, and VRET in dental phobia and loosely groups acute oral-surgery state-anxiety hypnosis under dental phobia.",
+      "Treatment takeaway reports [P-E3ECC77BC0]'s OR = 4.06 without clarifying it is a completer-only pooled anxiety estimate across trials where only 6–8 of 27 reported intent-to-treat outcomes.",
+      "Citing 'only 17.6% able to bill' for VR ([P-5C7EEE912E]) masks a tiny survey denominator (3 of 17 completers; 13.3% response rate).",
+      "ASPECT one-session treatment non-inferiority takeaways ([P-8D2F088136]) omit that COVID-19 disrupted primary outcome completion for 48 of 268 randomized children.",
+      "Several cited papers pool specific phobia with other disorders ([P-AFECA982FB], [P-8F98C373C8], [P-CF253134C4]) or measure pandemic fear ([P-D081CF236D], [P-B8E522D620]) rather than DSM-5 Specific Phobia alone."
+    ],
+    "limitations": [
+      "Severe WEIRD dominance (92.9% WEIRD among 42 localized studies) and European-only GWAS meta-analyses ([P-B65D27078D]) limit cross-cultural biological and clinical validity.",
+      "Extreme underrepresentation of lived-experience (1/44) and sociology/anthropology (1/44) literature, alongside zero heterodox_minority or fringe_or_discredited corpus papers, yields modest cross-discipline cohesion (46.0) and high neuroscience/psychology self-citation.",
+      "Corpus includes redundant or loosely related entries—including both the ASPECT trial protocol ([P-1D2C21ADDF]) and completed trial ([P-8D2F088136]), two Fear of COVID-19 validations, a general workplace stress review ([P-28458570AB]), and two general SEP philosophy entries.",
+      "Only 31.8% (14/44) of corpus papers were extracted from full text, and longitudinal >=12-month specific-phobia CBT durability data remain virtually absent (k = 1 RCT).",
+      "Sparse catalog representation (<2 papers) in: Sociology & Anthropology, Lived Experience & Critical Psychiatry."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-28T21:23:55.006885+00:00"
+  },
+  "tiers": {}
+}

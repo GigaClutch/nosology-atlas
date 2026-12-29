@@ -1,0 +1,630 @@
+{
+  "diagnosis_id": "somatic_symptom_disorder",
+  "run_id": "wave0_somatic_symp",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "somatic_symptom_disorder",
+    "run_id": "wave0_somatic_symp",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 13,
+      "abstract_only_count": 31,
+      "full_text_pct": 29.5,
+      "total_citations": 31051,
+      "median_citations": 0.0,
+      "median_sample_size": 403,
+      "empirical_with_sample_n": 18,
+      "year_min": 1997,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 60,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 44,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 94,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 194,
+        "by_discipline": {
+          "neuroscience_genetics": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 409,
+        "by_discipline": {
+          "psychiatry": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 1723,
+        "by_discipline": {
+          "epidemiology_public_health": 2,
+          "neuroscience_genetics": 5,
+          "psychiatry": 7,
+          "clinical_psychology": 2,
+          "sociology_anthropology": 1,
+          "philosophy_of_psychiatry": 2,
+          "lived_experience_critical": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 5390,
+        "by_discipline": {
+          "epidemiology_public_health": 3,
+          "psychiatry": 4,
+          "clinical_psychology": 6,
+          "neuroscience_genetics": 2,
+          "sociology_anthropology": 4,
+          "lived_experience_critical": 2
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 12,
+      "clinical_psychology": 8,
+      "neuroscience_genetics": 8,
+      "sociology_anthropology": 5,
+      "philosophy_of_psychiatry": 3,
+      "epidemiology_public_health": 5,
+      "lived_experience_critical": 3
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.395,
+          0.295,
+          0.039,
+          0.047,
+          0.124,
+          0.101,
+          0.0
+        ],
+        [
+          0.449,
+          0.256,
+          0.064,
+          0.051,
+          0.0,
+          0.179,
+          0.0
+        ],
+        [
+          0.3,
+          0.033,
+          0.589,
+          0.033,
+          0.0,
+          0.044,
+          0.0
+        ],
+        [
+          0.2,
+          0.133,
+          0.0,
+          0.533,
+          0.0,
+          0.133,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.033,
+          0.2,
+          0.033,
+          0.067,
+          0.033,
+          0.633,
+          0.0
+        ],
+        [
+          0.667,
+          0.152,
+          0.0,
+          0.0,
+          0.03,
+          0.152,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          51,
+          38,
+          5,
+          6,
+          16,
+          13,
+          0
+        ],
+        [
+          35,
+          20,
+          5,
+          4,
+          0,
+          14,
+          0
+        ],
+        [
+          27,
+          3,
+          53,
+          3,
+          0,
+          4,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          8,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          1,
+          2,
+          1,
+          19,
+          0
+        ],
+        [
+          22,
+          5,
+          0,
+          0,
+          1,
+          5,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.395,
+        "clinical_psychology": 0.256,
+        "neuroscience_genetics": 0.589,
+        "sociology_anthropology": 0.533,
+        "epidemiology_public_health": 0.633,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 59.7,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.295,
+          "count": 38
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.449,
+          "count": 35
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.3,
+          "count": 27
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.667,
+          "count": 22
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "philosophy_of_psychiatry",
+          "citation_share": 0.124,
+          "count": 16
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.179,
+          "count": 14
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.101,
+          "count": 13
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.2,
+          "count": 6
+        }
+      ],
+      "resolved_reference_edges": 375,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.339,
+      "psycho": 0.436,
+      "social": 0.225
+    },
+    "bps_by_discipline": {
+      "epidemiology_public_health": {
+        "bio": 0.24,
+        "psycho": 0.38,
+        "social": 0.38
+      },
+      "neuroscience_genetics": {
+        "bio": 0.681,
+        "psycho": 0.256,
+        "social": 0.063
+      },
+      "psychiatry": {
+        "bio": 0.383,
+        "psycho": 0.417,
+        "social": 0.2
+      },
+      "clinical_psychology": {
+        "bio": 0.188,
+        "psycho": 0.681,
+        "social": 0.131
+      },
+      "sociology_anthropology": {
+        "bio": 0.14,
+        "psycho": 0.35,
+        "social": 0.51
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.333,
+        "psycho": 0.567,
+        "social": 0.1
+      },
+      "lived_experience_critical": {
+        "bio": 0.15,
+        "psycho": 0.45,
+        "social": 0.4
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.7,
+        "psycho": 0.15,
+        "social": 0.15
+      },
+      "2000–2014": {
+        "bio": 0.483,
+        "psycho": 0.389,
+        "social": 0.128
+      },
+      "2015–Present": {
+        "bio": 0.29,
+        "psycho": 0.457,
+        "social": 0.253
+      }
+    },
+    "evidence_pyramid": {
+      "systematic_review": 6,
+      "review_or_commentary": 15,
+      "neuroimaging": 1,
+      "meta_analysis": 3,
+      "qualitative": 5,
+      "epidemiological_cohort": 12,
+      "philosophical_conceptual": 2
+    },
+    "weird_analysis": {
+      "weird_pct": 85.0,
+      "non_weird_pct": 15.0,
+      "unknown_geo_count": 4,
+      "known_geo_count": 40,
+      "by_region": {
+        "Western & Northern Europe": 18,
+        "North America": 16,
+        "East & Southeast Asia": 3,
+        "Middle East & North Africa": 2,
+        "South Asia": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 15
+        },
+        {
+          "country": "DE",
+          "count": 14
+        },
+        {
+          "country": "CN",
+          "count": 3
+        },
+        {
+          "country": "FR",
+          "count": 2
+        },
+        {
+          "country": "CA",
+          "count": 1
+        },
+        {
+          "country": "GB",
+          "count": 1
+        },
+        {
+          "country": "TR",
+          "count": 1
+        },
+        {
+          "country": "IN",
+          "count": 1
+        },
+        {
+          "country": "IR",
+          "count": 1
+        },
+        {
+          "country": "NL",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 35,
+      "active_debate": 6,
+      "historical": 1,
+      "heterodox_minority": 2
+    },
+    "validity_index": 64.2,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.85,
+        "supporting_paper_count": 7,
+        "supporting_paper_ids": [
+          "P-9F97D3DFA6",
+          "P-2198BEBB4E",
+          "P-80431EE330",
+          "P-7FCECC7CD6",
+          "P-AABD0D4DC0",
+          "P-D798CD89B7",
+          "P-055C152B39"
+        ]
+      },
+      {
+        "target_id": "illness_anxiety_disorder",
+        "target_name": "Illness Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-91F92FCA8C"
+        ]
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-7FCECC7CD6",
+          "P-D798CD89B7"
+        ]
+      },
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-C7A34C7D45"
+        ]
+      },
+      {
+        "target_id": "adhd",
+        "target_name": "Attention-Deficit/Hyperactivity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 12.0,
+        "likelihood_score": 0.42,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-00C77E2ADC"
+        ]
+      },
+      {
+        "target_id": "dissociative_identity_disorder",
+        "target_name": "Dissociative Identity Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-520D60CC8E"
+        ]
+      },
+      {
+        "target_id": "functional_neurological_disorder",
+        "target_name": "Functional Neurological Symptom Disorder (Conversion)",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-520D60CC8E"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-29T09:01:26.620465+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "major_depressive_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "major_depressive_disorder",
+      "target_id": "somatic_symptom_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.85,
+      "odds_ratio": 4.1,
+      "co_occurrence_pct": 40.0,
+      "directionality": "bidirectional",
+      "description": "Chronic stress and burnout predict increased depression (4% to 77% moderate to severe prevalence).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-9F97D3DFA6",
+        "P-2198BEBB4E",
+        "P-80431EE330",
+        "P-7FCECC7CD6",
+        "P-AABD0D4DC0",
+        "P-D798CD89B7",
+        "P-055C152B39"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412063+00:00"
+    },
+    {
+      "id": "social_anxiety_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Patients with SSD show elevated general anxiety (SMD = 1.55) and health anxiety (SMD = 1.31).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-7FCECC7CD6",
+        "P-D798CD89B7"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412234+00:00"
+    },
+    {
+      "id": "functional_neurological_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "functional_neurological_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 5.0,
+      "co_occurrence_pct": 32.0,
+      "directionality": "bidirectional",
+      "description": "Complex conversion disorders share elevated hypnotizability and dissociative features with somatization disorder.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-520D60CC8E"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412394+00:00"
+    },
+    {
+      "id": "illness_anxiety_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "illness_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Patients with pathological health anxiety are assigned to SSD or IAD depending on somatic symptom intensity.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-91F92FCA8C"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412199+00:00"
+    },
+    {
+      "id": "borderline_personality_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "borderline_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Present in the reported 31-year-old emergency department SSD case.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-C7A34C7D45"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412257+00:00"
+    },
+    {
+      "id": "dissociative_identity_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "dissociative_identity_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Grouped with somatization disorder and complex conversion disorders as highly dissociative hysteria-descendant diagnoses.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-520D60CC8E"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412344+00:00"
+    },
+    {
+      "id": "adhd__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "adhd",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.42,
+      "odds_ratio": null,
+      "co_occurrence_pct": 12.0,
+      "directionality": "bidirectional",
+      "description": "Most common psychiatric diagnosis (12%) among HIV+ youths in the cohort.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-00C77E2ADC"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412317+00:00"
+    }
+  ]
+}

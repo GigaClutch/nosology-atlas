@@ -1,0 +1,110 @@
+{
+  "diagnosis_id": "autism_spectrum_disorder",
+  "base": {
+    "diagnosis_id": "autism_spectrum_disorder",
+    "run_id": "wave0_autism_spect",
+    "overall_score": 90.8,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 179,
+      "citations_valid": 179,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 66,
+      "quotes_verified": 66,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 6,
+      "missing_disciplines": [
+        "sociology_anthropology"
+      ],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "ASD has a pooled global prevalence of 0.72% (95% CI 0.61–0.85) across 79 international studies, while U.S. active surveillance climbed 243% from 2000 to 2018 reaching 16.8/1,000 in 2014 and ~230/10,000 in 2018 (repaired from original uncited 'roughly 1.0–1.5%' headline).",
+          "cited_paper_id": "P-1B7607CA19",
+          "verdict": "supported",
+          "note": "Original draft opened with an uncited '1.0–1.5%' global prevalence directly contradicting P-1B7607CA19's 95% CI (0.61%–0.85%); post-repair wording now accurately reflects P-1B7607CA19 and P-96A82ECF44."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "Intellectual heterogeneity spans 31% IQ <70 versus 44% IQ >85, alongside 3–6x elevated schizophrenia risk and 109 cross-disorder pleiotropic loci.",
+          "cited_paper_id": "P-96A82ECF44",
+          "verdict": "supported",
+          "note": "P-96A82ECF44 confirms 31% IQ <70 and 25% borderline IQ 71–85 (leaving 44% IQ >85), while P-40CEFF72FB verifies 3–6x elevated schizophrenia risk and P-A9F3A56515 confirms 109 cross-disorder pleiotropic loci."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Mega-scale genomics (N=727,126) and Cochrane synthesis (131 RCTs, N=7,014) anchor parts of ASD research, though pharmacotherapy certainty is largely low to very low.",
+          "cited_paper_id": "P-4495DD12ED",
+          "verdict": "supported",
+          "note": "Exact match: P-A9F3A56515 sums to 727,126 across eight psychiatric disorders (complementing P-70F6402F4A's 46,350 ASD-specific GWAS), and P-4495DD12ED confirms 131 RCTs (N=7,014) with short-term atypical antipsychotic SMD -0.90 (moderate certainty) but predominantly low-to-very-low GRADE certainty overall."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Lack of FDA-approved core-symptom drugs makes naturalistic neurodiversity-affirming therapies, active music therapy, sensory-adapted care, and early syndromic gene targeting 'central'.",
+          "cited_paper_id": "P-8555CC139D",
+          "verdict": "overstated",
+          "note": "P-5D58343B17 confirms no FDA-approved core-symptom medications and a shift toward naturalistic neurodiversity-affirming therapies, but elevating active music therapy (P-8555CC139D: 10 RCTs pooled across five distinct disorders), pediatric dental-anxiety adaptation (P-5752264F92), and rare monogenic SCN2A targeting (P-5F45B8ACAE) as 'central' to ASD care reflects corpus artifacts rather than clinical centrality."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "U.S. surveillance shows lower identification among Black and Hispanic youth and a 4:1 male ratio linked to elevated female camouflaging.",
+          "cited_paper_id": "P-96A82ECF44",
+          "verdict": "partially_supported",
+          "note": "P-96A82ECF44 confirms the 4:1 male-to-female identification ratio and higher prevalence in non-Hispanic white children, and P-EC8CAE0FCA confirms elevated female camouflaging (N=502); however, linking the entire 4:1 ratio to camouflaging slightly simplifies ongoing debates over biological sex differences versus diagnostic ascertainment bias."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Autistic camouflaging creates a gap between outward behavior and internal experience, driving late adult diagnosis in females and gender-diverse people.",
+          "cited_paper_id": "P-EC8CAE0FCA",
+          "verdict": "partially_supported",
+          "note": "P-EC8CAE0FCA directly supports higher female camouflaging across all three CAT-Q subscales and elevated Assimilation/Compensation in adulthood-diagnosed adults, while the digest quotes state camouflaging 'potentially' drives delayed diagnosis and do not explicitly report the gender-diverse subgroup outcome."
+        },
+        {
+          "module_id": "discipline_perspectives:sociology_anthropology",
+          "claim": "Frames ASD as a historically malleable category whose rising prevalence reflects cultural shifts toward inclusion, harm avoidance, masking narratives, and identity-seeking self-diagnosis.",
+          "cited_paper_id": "P-A87D3C155C",
+          "verdict": "supported",
+          "note": "Accurately summarizes P-A87D3C155C (Uta Frith's 2026 critique) and transparently flags in blind_spots that this entire disciplinary perspective rests on just 1 conceptual paper without ethnographic fieldwork."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Heavy metal toxicity, impaired methylation, and unified ASD-ADHD continuum hypothesis is classified as fringe/discredited and rejected by mainstream genetics and clinical nosology.",
+          "cited_paper_id": "P-26AD530901",
+          "verdict": "supported",
+          "note": "Accurately represents P-26AD530901's claims (androgen metabolism, impaired methylation, heavy metal toxicity) without strawmanning while appropriately contrasting them against P-74F3C1ABEC (distinct ASD/ADHD categories) and P-A9F3A56515 (pleiotropic genetics)."
+        }
+      ],
+      "disciplinary_balance_score": 79.0,
+      "disciplinary_balance_note": "The draft candidly documents the corpus's biological skew (51.5% bio; 86.9% in neuroscience) and gives substantive space to philosophy of disability, bioethics, camouflaging research, and neurodiversity critiques. Still, sociology/anthropology (1 conceptual opinion piece by a cognitive neuroscientist) and lived-experience/critical scholarship (2 papers, neither capturing nonspeaking or high-support-needs perspectives) are thin relative to biomedical genetics.",
+      "fringe_fairness_score": 90.0,
+      "fringe_fairness_note": "Exemplary epistemic stratification across mainstream genetics (31 papers), active debates (11 papers: neurodiversity/social model, concept creep, gut-brain/dietary translational work), heterodox neuroimmunology (P-7028D13FF9), and fringe heavy-metal toxicity claims (P-26AD530901). Each rival perspective's strongest rationale and empirical limits are stated neutrally without strawmanning or false equivalence.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor surgical repair applied (revision_count=1): Overview originally opened with an uncited 'roughly 1.0–1.5%' global prevalence directly contradicting P-1B7607CA19's pooled estimate (0.72%, 95% CI 0.61–0.85); Overview was corrected to lead with the cited global meta-analysis and re-verified.",
+      "Treatment Landscape takeaway overstates corpus-specific niche papers—music therapy (P-8555CC139D, 10 RCTs across five conditions), pediatric dental anxiety (P-5752264F92), and monogenic SCN2A gene targeting (P-5F45B8ACAE)—as 'central' to ASD treatment while mainstream early behavioral/developmental trial syntheses are missing.",
+      "Cross-cultural and lived-experience takeaways slightly sharpen causal language around camouflaging (P-EC8CAE0FCA says 'potentially driving delayed diagnosis', not definitively explaining the 4:1 sex ratio, and gender-diverse findings are not directly visible in the digest quotes)."
+    ],
+    "limitations": [
+      "Roughly 9–10 of 44 corpus papers are generic biomedical/epidemiological or software papers not specific to ASD (gnomAD, three all-cause GBD YLD studies, air pollution review, RECORD statement, natural-products drug discovery, 3D Slicer imaging software) plus tangential comorbidity niches (atopic dermatitis, maladaptive daydreaming, pediatric dental anxiety, ophthalmology).",
+      "Major clinical evidence gap: the corpus lacks meta-analyses of core early developmental/behavioral interventions (e.g., naturalistic developmental behavioral interventions, ESDM, speech/occupational therapy, adult support services), relying on a single narrative overview (P-5D58343B17) and an ABA ethics evaluation (P-0EA068AC5A).",
+      "Sociology/anthropology is represented by only 1 conceptual debate piece (P-A87D3C155C), and lived-experience studies (2 papers) rely on self-report verbal adult cohorts without co-occurring intellectual disability, omitting nonspeaking/high-support-needs autistic people and caregiver perspectives.",
+      "Severe WEIRD/ancestry concentration (87.2% WEIRD; European-only five-disorder PGC GWAS P-F2E91789C7; scarce LMIC prevalence surveillance) and 31.8% full-text extraction coverage.",
+      "Sparse catalog representation (<2 papers) in: Sociology & Anthropology."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:05:46.381204+00:00"
+  },
+  "tiers": {}
+}

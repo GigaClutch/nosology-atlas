@@ -1,0 +1,176 @@
+{
+  "diagnosis_id": "insomnia_disorder",
+  "run_id": "wave0_insomnia_dis",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Treats insomnia disorder as an independent, comorbidly entangled clinical condition requiring stepped evidence-based guidelines—combining CBT-I first-line care with cautious short-term hypnotics, orexin receptor antagonists, and transdiagnostic exercise adjuncts (44.2% bio / 41.7% psycho / 14.1% social).",
+      "primary_methods": "GRADE clinical practice guideline syntheses, large EHR retrospective cohorts (TriNetX), phase 3 pragmatic multisite RCTs (ImPuls), and naturalistic pharmacotherapy cohorts.",
+      "blind_spots": "Real-world prescribing leans heavily on medications over under-resourced CBT-I, while flagship clinical trials frequently omit ethnicity reporting and lived-experience co-design.",
+      "key_citations": [
+        "P-FDE1D2FA6C",
+        "P-961D45612C",
+        "P-9F5267CAAB",
+        "P-5A89D5AE8F",
+        "P-26E3A84E1C",
+        "P-19F4C508C4"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Emphasizes cognitive-behavioral maintenance processes—safety behaviors, dysfunctional sleep beliefs, daytime functional impairment, and bidirectional mood–anxiety feedback loops (21.2% bio / 62.7% psycho / 16.1% social).",
+      "primary_methods": "Psychometric scale validation (ISI, IDSIQ, SRBQ-20, SQS, cross-cultural PSQI/SCI), item response theory, multigroup confirmatory factor analysis, systematic reviews, and behavioral/light-therapy meta-analyses.",
+      "blind_spots": "CBT-I trial samples severely underrepresent racial/ethnic minority groups and serious mental illness, and legacy behavioral scales or techniques (SRBQ, paradoxical intention) persisted for decades without modern validation.",
+      "key_citations": [
+        "P-7CB550AE37",
+        "P-77DDFC8269",
+        "P-241F66B00F",
+        "P-76CD5DAF9C",
+        "P-9DEC63C11A",
+        "P-EA0888A8B1"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates objective sleep architecture across the lifespan, slow-wave memory consolidation, sleep–immune cytokine crosstalk (`TNF`, `IL-1β`), systemic inflammation, and emerging gut/oral microbiome signatures (80.0% bio / 11.4% psycho / 8.6% social).",
+      "primary_methods": "Polysomnography and actigraphy meta-analyses, controlled experimental sleep-deprivation immunology, 16S rRNA microbiome sequencing, and translational neurobiology reviews.",
+      "blind_spots": "Laboratory paradigms suffer low ecological validity, objective PSG parameters frequently diverge from subjective distress, racial data in normative PSG remain scant, and human microbiome cohorts are small and cross-sectional.",
+      "key_citations": [
+        "P-20CC481FE0",
+        "P-3E1C7406E2",
+        "P-0321D6A5B4",
+        "P-62EFE2515E",
+        "P-1204B65C0F",
+        "P-91765EE5F9"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines culturally situated healing practices and health-system barriers—including Traditional Chinese Medicine herbal baths, herbal granules, and meditative traditions sought when CBT-I access fails or hypnotic side effects deter patients (43.3% bio / 30.0% psycho / 26.7% social).",
+      "primary_methods": "Clinical trial and systematic review protocols bridging traditional medical frameworks with RCT methodology, alongside narrative reviews of contemplative practices.",
+      "blind_spots": "Small corpus representation (3 papers) dominated by pre-results protocols and one uncritical narrative review, lacking ethnographic or structural-inequality fieldwork on sleep environments.",
+      "key_citations": [
+        "P-F0E0E88B2F",
+        "P-FAFDCE51E3",
+        "P-9E84E037B9"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Analyzes what defines a sleep disorder—synthesizing Harmful Dysfunction Analysis with Symptom Network Theory—while probing conceptual puzzles of consciousness and epistemic reliability across waking and sleeping states (15.0% bio / 73.3% psycho / 11.7% social).",
+      "primary_methods": "Medical epistemology, conceptual analysis of ICSD-3-TR diagnostic categories, and historical philosophy of mind and dreaming.",
+      "blind_spots": "General philosophy-of-mind entries on dreaming and consciousness remain largely decoupled from empirical insomnia trials and clinical guideline implementation.",
+      "key_citations": [
+        "P-5D6F22A3FA",
+        "P-81C5A858EF",
+        "P-85F0168656"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies population insomnia burden, occupational burnout, pandemic frontline distress, military veteran disparities, and long-term psychiatric and cardiometabolic sequelae (32.1% bio / 35.0% psycho / 32.9% social).",
+      "primary_methods": "Large community prospective cohorts (NIMH ECA), postal and hospital surveys, PRISMA/MOOSE systematic reviews, and cross-national prevalence syntheses.",
+      "blind_spots": "Observational studies frequently rely on non-standard ad-hoc insomnia criteria and cross-sectional designs, limiting causal inference for outcomes such as stroke and obscuring treatment-access disparities.",
+      "key_citations": [
+        "P-490FD201B4",
+        "P-A518F5BB33",
+        "P-A79544B975",
+        "P-37D8EBFF5A",
+        "P-78FB2A757C",
+        "P-C7C3599638",
+        "P-896E8F3817"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers patient-defined priorities and lived suffering—documenting that daytime functioning and withdrawal avoidance outrank sleep latency, exposing SMI exclusion from CBT-I, and demanding culturally concordant digital interventions (14.0% bio / 50.0% psycho / 36.0% social).",
+      "primary_methods": "Husserlian and inductive phenomenological interviews, discrete choice experiments inside phase III trials, stakeholder cultural-adaptation interviews, and qualitative RCT methodology reviews.",
+      "blind_spots": "Qualitative interview cohorts are small (n = 9–20), and culturally adapted interventions still require randomized trials to prove improved clinical outcomes.",
+      "key_citations": [
+        "P-37291DFB5F",
+        "P-97015AA755",
+        "P-36BA9F0AFB",
+        "P-B3C47470AE",
+        "P-D75967B262"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Cognitive-Behavioral Hyperarousal & Bidirectional Psychopathology Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Chronic insomnia is maintained by cognitive-behavioral safety behaviors, dysfunctional sleep beliefs, and autonomic/HPA hyperarousal, acting as an independent, bidirectionally linked risk factor for depression and anxiety rather than a mere secondary symptom.",
+      "evidence_status": "Strongly corroborated by Grade A first-line efficacy of in-person and digital CBT-I, validated safety-behavior and daytime-impact scales, longitudinal bidirectionality syntheses, and a 39.8-fold depression odds ratio for persistent insomnia.",
+      "mainstream_response": "Forms the consensus foundation of DSM-5-TR, ICSD-3-TR, and 2023 European guidelines, though real-world implementation lags behind pharmacotherapy.",
+      "citations": [
+        "P-FDE1D2FA6C",
+        "P-961D45612C",
+        "P-490FD201B4",
+        "P-76CD5DAF9C",
+        "P-241F66B00F",
+        "P-A518F5BB33"
+      ]
+    },
+    {
+      "theory_name": "Epistemic Hub: Harmful Dysfunction Analysis + Symptom Network Theory",
+      "tier": "active_debate",
+      "core_claim": "Because sleep medicine lacks a consensus general definition of sleep disorder, combining Wakefield's Harmful Dysfunction Analysis with dynamical Symptom Network Theory offers a dual framework distinguishing normal sleep variation from ICSD-3-TR insomnia disorder.",
+      "evidence_status": "Conceptual epistemological synthesis (2025) motivated by persistent diagnostic heterogeneity across sleep organizations and normative lifespan shifts in objective sleep architecture.",
+      "mainstream_response": "Emerging philosophical proposal engaging ICSD-3-TR clinicians to resolve normal-versus-pathological boundary disputes, not yet formally codified in clinical guidelines.",
+      "citations": [
+        "P-5D6F22A3FA",
+        "P-20CC481FE0"
+      ]
+    },
+    {
+      "theory_name": "Microbiome–Gut–Brain Axis & Inflammatory Cytokine Model",
+      "tier": "active_debate",
+      "core_claim": "Depletion of SCFA-producing gut anaerobes and expansion of pathobionts elevate systemic proinflammatory cytokines (`IL-1β`, `TNF`), contributing to sleep-architecture disruption, insomnia chronicity, and inflammatory depressive comorbidity.",
+      "evidence_status": "Well-established sleep–immune cytokine crosstalk in experimental models, coupled with preliminary human case-control evidence (n = 96) identifying distinct acute (`Lachnospira`/`Bacteroides`) and chronic (`Faecalibacterium`/`Blautia`) gut signatures.",
+      "mainstream_response": "Viewed as a promising mechanistic frontier linking sleep, immunology, and mood, but human causality and auxiliary diagnostic utility remain unverified.",
+      "citations": [
+        "P-1204B65C0F",
+        "P-3E1C7406E2",
+        "P-62EFE2515E"
+      ]
+    },
+    {
+      "theory_name": "Chronobiological Light Therapy, Transdiagnostic Exercise & Paradoxical Intention Adjuncts",
+      "tier": "active_debate",
+      "core_claim": "Non-pharmacological alternatives—circadian bright light exposure, structured outdoor group exercise (ImPuls), and paradoxical intention to stay awake—can augment CBT-I or bridge persistent access and response gaps.",
+      "evidence_status": "Mixed to promising: ImPuls demonstrated phase 3 RCT efficacy (n = 400, d = 0.35) on global severity, bright light therapy selectively improved WASO across 13 meta-analyzed trials despite heterogeneity and publication bias, while paradoxical intention lacks modern post-1970s trials and is entering pilot testing.",
+      "mainstream_response": "The 2023 European guideline endorses light therapy and exercise as Grade B adjuncts to CBT-I while awaiting refined dosing parameters and updated monotherapy trials.",
+      "citations": [
+        "P-EA0888A8B1",
+        "P-26E3A84E1C",
+        "P-4574B1FDF2",
+        "P-961D45612C"
+      ]
+    },
+    {
+      "theory_name": "Traditional Chinese Medicine (Herbal Bath Meridians, CSG Granules & Tongue-Coating Oral Microbiome)",
+      "tier": "heterodox_minority",
+      "core_claim": "TCM herbal granules (CSG), transdermal herbal baths acting on meridians and acupoints, and tongue-coating diagnostic profiles linked to oral bacterial diversity offer culturally accessible, low-side-effect alternatives for insomnia management.",
+      "evidence_status": "Primarily pre-results systematic review and RCT protocols plus exploratory 16S rRNA tongue-coating sequencing; authors acknowledge comparative TCM efficacy evidence remains sparse or unknown.",
+      "mainstream_response": "Mainstream European sleep guidelines explicitly advise against phytotherapeutics and complementary/alternative therapies (Grade A / low to very-low evidence), though acknowledging CBT-I access gaps fuel patient uptake.",
+      "citations": [
+        "P-F0E0E88B2F",
+        "P-FAFDCE51E3",
+        "P-0151E41974",
+        "P-FDE1D2FA6C",
+        "P-961D45612C"
+      ]
+    },
+    {
+      "theory_name": "Heartfulness Meditation as Neuroplasticity-Mediated Alzheimer's & Insomnia Prevention",
+      "tier": "fringe_or_discredited",
+      "core_claim": "Regular Heartfulness meditation increases alpha and delta EEG activity, induces 'tremendous change in neuroplasticity,' restores sound sleep in chronic insomnia, and suppresses the risk of Alzheimer's disease.",
+      "evidence_status": "Unsupported causal overclaim drawn from an unsystematic qualitative survey of 10 heterogeneous articles lacking randomized dementia-prevention endpoints.",
+      "mainstream_response": "Falls outside evidence-based sleep medicine guidelines, which require rigorously graded randomized trial evidence before recommending complementary interventions.",
+      "citations": [
+        "P-9E84E037B9",
+        "P-FDE1D2FA6C"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "obsessive_compulsive_disorder",
+  "run_id": "wave0_obsessive_co",
+  "updated_at": "2026-12-29T08:56:53.547738+00:00",
+  "manifest_sha256": "59e04bcf0b5442ab751fc44ab2a21e931e6cfc40f92310f91c429df4b169c7b4",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 69.0,
+  "controversy_index": 90.6,
+  "bps_overall": {
+    "bio": 0.425,
+    "psycho": 0.357,
+    "social": 0.218
+  },
+  "interdisciplinary_cohesion": 59.7,
+  "audit_score": 92.9,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "090a5e12b5ce4913ccc7d92d2088b08c69ec5c2be9b0282b0f8bc233bd064e89",
+      "word_count": 2471,
+      "generated_at": "2026-12-29T08:56:53.541673+00:00",
+      "audit_score": 92.9,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "d7c8e8158cd84f22f0f772dbaed8d3d9aafb98b27382767ee7b55c6ff4e51d67",
+      "word_count": 6363,
+      "generated_at": "2026-12-28T21:16:53.536517+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "c3bf893072c57e743f596dd35cdc4bb3c7230fbe6d216eeee409456be92fd9b4",
+      "word_count": 339,
+      "generated_at": "2026-12-28T21:16:53.511996+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "33e958bdfab4471a5ef24257ee9e4e03721bf1b0738448044b93b7c04c99d86f",
+      "word_count": 0,
+      "generated_at": "2026-12-29T08:56:53.542279+00:00",
+      "audit_score": 92.9,
+      "audit_grade": "A"
+    }
+  }
+}

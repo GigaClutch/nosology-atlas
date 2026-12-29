@@ -1,0 +1,361 @@
+{
+  "diagnosis_id": "opioid_use_disorder",
+  "run_id": "wave0_opioid_use_d",
+  "preliminary": true,
+  "analysis": {
+    "diagnosis_id": "opioid_use_disorder",
+    "run_id": "wave0_opioid_use_d",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 0,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 89923,
+      "median_citations": 0.0,
+      "median_sample_size": null,
+      "empirical_with_sample_n": 0,
+      "year_min": 2005,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 332,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 1219,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 1355,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 2423,
+        "by_discipline": {}
+      },
+      {
+        "decade": "2000s",
+        "total": 5746,
+        "by_discipline": {
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 15182,
+        "by_discipline": {
+          "epidemiology_public_health": 7,
+          "clinical_psychology": 1,
+          "sociology_anthropology": 1,
+          "philosophy_of_psychiatry": 2,
+          "lived_experience_critical": 2
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 39978,
+        "by_discipline": {
+          "epidemiology_public_health": 7,
+          "neuroscience_genetics": 6,
+          "clinical_psychology": 6,
+          "sociology_anthropology": 1,
+          "philosophy_of_psychiatry": 5,
+          "lived_experience_critical": 5
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 0,
+      "clinical_psychology": 7,
+      "neuroscience_genetics": 6,
+      "sociology_anthropology": 2,
+      "philosophy_of_psychiatry": 8,
+      "epidemiology_public_health": 14,
+      "lived_experience_critical": 7
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.667,
+          0.255,
+          0.02,
+          0.0,
+          0.0,
+          0.059,
+          0.0
+        ],
+        [
+          0.571,
+          0.024,
+          0.214,
+          0.012,
+          0.0,
+          0.179,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.467,
+          0.067,
+          0.067,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.234,
+          0.015,
+          0.054,
+          0.083,
+          0.01,
+          0.605,
+          0.0
+        ],
+        [
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5
+        ]
+      ],
+      "raw_counts": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          34,
+          13,
+          1,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          48,
+          2,
+          18,
+          1,
+          0,
+          15,
+          0
+        ],
+        [
+          12,
+          0,
+          0,
+          14,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          3,
+          11,
+          17,
+          2,
+          124,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "self_citation_rates": {
+        "clinical_psychology": 0.255,
+        "neuroscience_genetics": 0.214,
+        "sociology_anthropology": 0.467,
+        "epidemiology_public_health": 0.605,
+        "lived_experience_critical": 0.5
+      },
+      "cross_discipline_index": 54.3,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.571,
+          "count": 48
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.234,
+          "count": 48
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.667,
+          "count": 34
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.083,
+          "count": 17
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.179,
+          "count": 15
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.4,
+          "count": 12
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "neuroscience_genetics",
+          "citation_share": 0.054,
+          "count": 11
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.059,
+          "count": 3
+        }
+      ],
+      "resolved_reference_edges": 372,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.34,
+      "psycho": 0.33,
+      "social": 0.33
+    },
+    "bps_by_discipline": {},
+    "bps_by_era": {},
+    "evidence_pyramid": {
+      "review_or_commentary": 28,
+      "historical": 2,
+      "epidemiological_cohort": 2,
+      "meta_analysis": 1,
+      "systematic_review": 1,
+      "qualitative": 7,
+      "philosophical_conceptual": 3
+    },
+    "weird_analysis": {
+      "weird_pct": 100.0,
+      "non_weird_pct": 0.0,
+      "unknown_geo_count": 0,
+      "known_geo_count": 44,
+      "by_region": {
+        "North America": 36,
+        "Western & Northern Europe": 6,
+        "Oceania": 2
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 34
+        },
+        {
+          "country": "GB",
+          "count": 3
+        },
+        {
+          "country": "AU",
+          "count": 2
+        },
+        {
+          "country": "DE",
+          "count": 2
+        },
+        {
+          "country": "CA",
+          "count": 2
+        },
+        {
+          "country": "CH",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {},
+    "validity_index": 55.0,
+    "controversy_index": 50.0,
+    "comorbidity_updates": [],
+    "computed_at": "2026-12-28T21:24:05.170240+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "alcohol_use_disorder__comorbid_with__opioid_use_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "opioid_use_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 4.2,
+      "co_occurrence_pct": 32.0,
+      "directionality": "bidirectional",
+      "description": "Co-managed within inpatient addiction medicine consult services",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-26DFA2C1D8"
+      ],
+      "updated_at": "2026-12-28T21:09:32.905337+00:00"
+    }
+  ]
+}

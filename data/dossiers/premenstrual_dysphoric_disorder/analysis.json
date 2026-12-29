@@ -1,0 +1,392 @@
+{
+  "diagnosis_id": "premenstrual_dysphoric_disorder",
+  "run_id": "wave0_premenstrual",
+  "preliminary": true,
+  "analysis": {
+    "diagnosis_id": "premenstrual_dysphoric_disorder",
+    "run_id": "wave0_premenstrual",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 0,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 31177,
+      "median_citations": 483.0,
+      "median_sample_size": null,
+      "empirical_with_sample_n": 0,
+      "year_min": 1998,
+      "year_max": 2025
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 203,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 84,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 311,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 529,
+        "by_discipline": {
+          "epidemiology_public_health": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 1308,
+        "by_discipline": {
+          "psychiatry": 1,
+          "neuroscience_genetics": 1,
+          "epidemiology_public_health": 2,
+          "clinical_psychology": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 2769,
+        "by_discipline": {
+          "neuroscience_genetics": 5,
+          "sociology_anthropology": 1,
+          "psychiatry": 6,
+          "clinical_psychology": 1,
+          "epidemiology_public_health": 3,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 5555,
+        "by_discipline": {
+          "epidemiology_public_health": 12,
+          "neuroscience_genetics": 1,
+          "sociology_anthropology": 3,
+          "psychiatry": 2,
+          "philosophy_of_psychiatry": 1,
+          "lived_experience_critical": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 9,
+      "clinical_psychology": 2,
+      "neuroscience_genetics": 7,
+      "sociology_anthropology": 4,
+      "philosophy_of_psychiatry": 3,
+      "epidemiology_public_health": 18,
+      "lived_experience_critical": 1
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.312,
+          0.26,
+          0.062,
+          0.042,
+          0.146,
+          0.177,
+          0.0
+        ],
+        [
+          0.0,
+          0.267,
+          0.133,
+          0.467,
+          0.0,
+          0.133,
+          0.0
+        ],
+        [
+          0.148,
+          0.049,
+          0.691,
+          0.025,
+          0.012,
+          0.074,
+          0.0
+        ],
+        [
+          0.29,
+          0.065,
+          0.065,
+          0.29,
+          0.0,
+          0.29,
+          0.0
+        ],
+        [
+          0.333,
+          0.2,
+          0.0,
+          0.067,
+          0.0,
+          0.4,
+          0.0
+        ],
+        [
+          0.182,
+          0.045,
+          0.152,
+          0.015,
+          0.015,
+          0.591,
+          0.0
+        ],
+        [
+          0.812,
+          0.0,
+          0.062,
+          0.0,
+          0.0,
+          0.125,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          30,
+          25,
+          6,
+          4,
+          14,
+          17,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          7,
+          0,
+          2,
+          0
+        ],
+        [
+          12,
+          4,
+          56,
+          2,
+          1,
+          6,
+          0
+        ],
+        [
+          9,
+          2,
+          2,
+          9,
+          0,
+          9,
+          0
+        ],
+        [
+          5,
+          3,
+          0,
+          1,
+          0,
+          6,
+          0
+        ],
+        [
+          12,
+          3,
+          10,
+          1,
+          1,
+          39,
+          0
+        ],
+        [
+          13,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.312,
+        "clinical_psychology": 0.267,
+        "neuroscience_genetics": 0.691,
+        "sociology_anthropology": 0.29,
+        "philosophy_of_psychiatry": 0.0,
+        "epidemiology_public_health": 0.591,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 56.9,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.26,
+          "count": 25
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.177,
+          "count": 17
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "philosophy_of_psychiatry",
+          "citation_share": 0.146,
+          "count": 14
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.812,
+          "count": 13
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.182,
+          "count": 12
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.148,
+          "count": 12
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "neuroscience_genetics",
+          "citation_share": 0.152,
+          "count": 10
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.29,
+          "count": 9
+        }
+      ],
+      "resolved_reference_edges": 320,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.34,
+      "psycho": 0.33,
+      "social": 0.33
+    },
+    "bps_by_discipline": {},
+    "bps_by_era": {},
+    "evidence_pyramid": {
+      "review_or_commentary": 25,
+      "meta_analysis": 4,
+      "epidemiological_cohort": 6,
+      "philosophical_conceptual": 3,
+      "systematic_review": 1,
+      "qualitative": 4,
+      "rct": 1
+    },
+    "weird_analysis": {
+      "weird_pct": 81.8,
+      "non_weird_pct": 18.2,
+      "unknown_geo_count": 0,
+      "known_geo_count": 44,
+      "by_region": {
+        "North America": 19,
+        "Western & Northern Europe": 14,
+        "Middle East & North Africa": 2,
+        "Oceania": 2,
+        "South Asia": 2,
+        "Southern & Eastern Europe": 2,
+        "Other / Multi-region": 1,
+        "Latin America": 1,
+        "East & Southeast Asia": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 14
+        },
+        {
+          "country": "GB",
+          "count": 7
+        },
+        {
+          "country": "CA",
+          "count": 5
+        },
+        {
+          "country": "DE",
+          "count": 2
+        },
+        {
+          "country": "AU",
+          "count": 2
+        },
+        {
+          "country": "IN",
+          "count": 2
+        },
+        {
+          "country": "NL",
+          "count": 2
+        },
+        {
+          "country": "CH",
+          "count": 1
+        },
+        {
+          "country": "SA",
+          "count": 1
+        },
+        {
+          "country": "AT",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {},
+    "validity_index": 55.0,
+    "controversy_index": 50.0,
+    "comorbidity_updates": [],
+    "computed_at": "2026-12-28T21:16:23.562747+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "adhd__comorbid_with__premenstrual_dysphoric_disorder",
+      "source_id": "adhd",
+      "target_id": "premenstrual_dysphoric_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Increased vulnerability in undiagnosed women with ADHD",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-CE51D4A4B3"
+      ],
+      "updated_at": "2026-12-28T14:48:53.961283+00:00"
+    }
+  ]
+}

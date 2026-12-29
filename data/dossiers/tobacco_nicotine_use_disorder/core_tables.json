@@ -1,0 +1,166 @@
+{
+  "diagnosis_id": "tobacco_nicotine_use_disorder",
+  "run_id": "wave0_tobacco_nico",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Conceptualizes TUD as a chronic, relapsing medical and brain disorder integrated into Chronic Care Models alongside severe psychiatric comorbidities such as schizophrenia, bipolar disorder, and other SUDs (51.4% bio / 29.3% psycho / 19.3% social).",
+      "primary_methods": "Structured diagnostic interviews (DSM-IV/DSM-5 criteria), prospective longitudinal ecological validation, NESARC survival modeling, clinical practice guidelines, and neuromodulation clinical reviews.",
+      "blind_spots": "Standard neurotypical rTMS protocols and cigarette-centric diagnostic thresholds underperform in severe mental illness and non-combustible nicotine users, while structural and commercial drivers receive secondary attention.",
+      "key_citations": [
+        "P-FBA0E44262",
+        "P-C7C551A5B0",
+        "P-AE01ADA52C",
+        "P-A81FDDB1AB",
+        "P-085B5F2494"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Emphasizes cognitive-affective mechanisms—craving, affect-regulation self-medication, habit automaticity, cessation barriers, and multi-substance co-use motives—with predominantly psychological framing (14.3% bio / 67.9% psycho / 17.8% social).",
+      "primary_methods": "Psychometric scale development and confirmatory factor analysis, timeline follow-back behavioral metrics, mixed-methods cohorts, and prospective barrier-to-outcome regression models.",
+      "blind_spots": "Self-report habit and craving scales frequently diverge from behavioral regularity metrics and neurobiological markers, and clinical samples rarely test cross-cultural measurement invariance outside WEIRD settings.",
+      "key_citations": [
+        "P-EFCBDB0846",
+        "P-1DB7BA1F68",
+        "P-A4144F783E",
+        "P-39AB45C313",
+        "P-76CA24A0C6",
+        "P-326101B291"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Frames nicotine dependence through molecular nAChR reward–aversion circuitry, insula–amygdala craving networks, pharmacogenetic variation (`CYP2A6`, `CHRNA5-A3-B4`), epigenetics, and polygenic architecture (83.0% bio / 11.3% psycho / 5.7% social).",
+      "primary_methods": "GWAS, rare-variant sequencing, epigenome-wide methylation arrays, resting-state and cue-reactivity fMRI, and translational rodent-to-human pharmacologic modeling.",
+      "blind_spots": "Common variants leave substantial missing heritability, cue-reactivity fMRI often confounds emotional valence with craving, and translational gaps persist for pharmacogenetics, epigenetics, and GLP-1 therapies.",
+      "key_citations": [
+        "P-1A3899D2C6",
+        "P-9E382CF673",
+        "P-D62DEA85DD",
+        "P-69B888B12E",
+        "P-0C7F28DFEC",
+        "P-7C2F6F35AA"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Centers structural, commercial, and intersectional forces—showing how cumulative racial/sexual-minority discrimination and regulatory loopholes shape TUD risk and nicotine demand (7.5% bio / 25.0% psycho / 67.5% social).",
+      "primary_methods": "Age-stratified intersectional regression in national surveys (NESARC-III) and qualitative content analysis of digital tobacco-policy discourse.",
+      "blind_spots": "Small corpus representation (2 papers) limits direct integration with neurobiological vulnerability models and longitudinal causal testing across non-U.S. regulatory regimes.",
+      "key_citations": [
+        "P-571DCE5A73",
+        "P-0E61CD35E1"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates conceptual foundations of agency, intentional action, and desire—distinguishing reason-guided action from behavioral dispositions and habits (5.0% bio / 87.5% psycho / 7.5% social).",
+      "primary_methods": "Analytic conceptual analysis and philosophy-of-action theory comparing standard Anscombe–Davidson accounts with non-standard agency and desire theories.",
+      "blind_spots": "Philosophical entries in this corpus remain largely general and abstract, rarely engaging directly with empirical nicotine neuroscience, DSM-5 TUD criteria, or tobacco policy.",
+      "key_citations": [
+        "P-2B5E3B1F9C",
+        "P-AF7B58367E"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Tracks population prevalence, cross-national dependence gradients, psychiatric comorbidity, causal-inference methodology, and chronic disease standards (48.7% bio / 23.8% psycho / 27.5% social).",
+      "primary_methods": "Nationally representative face-to-face surveys (NESARC, WMH-CIDI), cross-national ecological correlations, Mendelian randomisation methodological frameworks, and clinical evidence-grading guidelines.",
+      "blind_spots": "Cross-sectional and ecological designs cannot definitively confirm longitudinal smoker hardening or eliminate residual confounding, and epidemiological corpora remain overwhelmingly North American and European.",
+      "key_citations": [
+        "P-F514C67339",
+        "P-78ADCA3458",
+        "P-9995A51A90",
+        "P-0C2339AB26"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Prioritizes first-person narratives of smokers and vapers—documenting stigma, sensory needs, stress management, social sharing, and resistance to clinical addiction labels (15.0% bio / 41.7% psycho / 43.3% social).",
+      "primary_methods": "Phenomenological and semi-structured qualitative interviews with marginalized, pregnant, young adult, and HIV-positive tobacco/vape users.",
+      "blind_spots": "Small purposive qualitative samples (n = 15–30) limit statistical generalizability and cannot alone resolve long-term clinical safety of harm-reduction products.",
+      "key_citations": [
+        "P-21EEC91241",
+        "P-BC8EAD3B0D",
+        "P-EC707D1E2B"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Chronic Brain-Disease and nAChR Reward–Aversion Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Persistent nicotine use induces lasting adaptations in α4β2* reward and α3β4*/α5 aversion nAChR circuits, anterior insula craving networks, and executive control systems, shaped by polygenic (`CHRNA5-A3-B4`, `CYP2A6`) and developmental risk factors.",
+      "evidence_status": "Strongly supported across twin studies (40–70% heritability), large GWAS, neuroimaging, and clinical evidence that chronic-care pharmacotherapy, behavioral therapy, and rTMS outperform acute-only treatment.",
+      "mainstream_response": "Serves as the dominant clinical and neuroscientific paradigm, though increasingly broadened to incorporate social determinants, stigma, and non-cigarette product diversity.",
+      "citations": [
+        "P-FBA0E44262",
+        "P-1A3899D2C6",
+        "P-9E382CF673",
+        "P-D62DEA85DD",
+        "P-C7C551A5B0"
+      ]
+    },
+    {
+      "theory_name": "Self-Medication and Pro-Cognitive Compensation Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Individuals with psychiatric distress or severe mental illness (e.g., schizophrenia, PTSD) preferentially initiate and sustain nicotine use to alleviate painful affect states or compensate for illness-related cognitive and network deficits.",
+      "evidence_status": "Mixed in diagnostic epidemiology; bolstered by extreme smoking prevalence in schizophrenia (64–80%) and mixed outcomes of neurotypical DLPFC rTMS protocols in schizophrenia, but challenged by bidirectional onset trajectories and shared pedigree genetics.",
+      "mainstream_response": "Widely treated as one plausible mechanism within multifactorial comorbidity models rather than a sole causal explanation, prompting calls for schizophrenia-specific neural targeting.",
+      "citations": [
+        "P-EFCBDB0846",
+        "P-085B5F2494",
+        "P-A81FDDB1AB",
+        "P-A8890B0590"
+      ]
+    },
+    {
+      "theory_name": "Smoker Hardening Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "As population-level tobacco control drives smoking prevalence downward, less-dependent smokers quit disproportionately, leaving a residual population with progressively higher nicotine dependence requiring intensive clinical care.",
+      "evidence_status": "Supported by a strong cross-national inverse correlation (r = -0.73, P = 0.001) between daily smoking prevalence and FTND scores across 13 countries and higher FTND among current versus former smokers, though cross-sectional data cannot prove within-country longitudinal hardening.",
+      "mainstream_response": "Actively debated in tobacco epidemiology because rising low-intensity, poly-product, and youth vaping patterns complicate a simple uniform hardening trajectory.",
+      "citations": [
+        "P-78ADCA3458",
+        "P-1A3899D2C6"
+      ]
+    },
+    {
+      "theory_name": "Habit-Dominance and Behavioral Patterness Model",
+      "tier": "active_debate",
+      "core_claim": "Severe tobacco addiction reflects an overreliance on automated habitual responding that should manifest both in subjective habit strength and in low intraindividual behavioral variability ('patterness').",
+      "evidence_status": "Mixed: in 416 heavy-drinking smokers, self-reported habit (SRHI) robustly tracked smoking severity and smoking ICC tracked nicotine dependence, but behavioral patterness indices did not converge with SRHI scores.",
+      "mainstream_response": "Regarded as a promising but still unvalidated translational phenotype requiring brain-based validation and clearer philosophical differentiation between automatic dispositions and genuine desires.",
+      "citations": [
+        "P-A4144F783E",
+        "P-AF7B58367E"
+      ]
+    },
+    {
+      "theory_name": "E-Cigarette Harm Reduction vs. Youth Gateway and Commercial Loophole Model",
+      "tier": "active_debate",
+      "core_claim": "Contests whether e-cigarettes function primarily as pragmatic harm-reduction tools for smokers unable to quit (e.g., during pregnancy or with HIV) versus engines of pediatric nicotine addiction (>1500% surge) sustained by flavor-ban loopholes and transition to combustibles.",
+      "evidence_status": "Qualitative studies document adult switching facilitators alongside safety uncertainty and stigma, while epidemiological and social-media data confirm dramatic youth uptake, dependence expressions, and regulatory evasion.",
+      "mainstream_response": "Remains one of tobacco control's sharpest policy fault lines, pushing calls for comprehensive loophole-free regulation paired with targeted education and adult cessation support.",
+      "citations": [
+        "P-BC8EAD3B0D",
+        "P-EC707D1E2B",
+        "P-1A3899D2C6",
+        "P-0E61CD35E1"
+      ]
+    },
+    {
+      "theory_name": "Social-Problem and Acute-Episode Model of Tobacco Dependence",
+      "tier": "historical",
+      "core_claim": "Historically framed tobacco and drug dependence primarily as a social or willpower problem manageable through isolated acute episodes rather than a chronic medical illness warranting insurance parity and ongoing pharmacotherapy.",
+      "evidence_status": "Discredited by comparative evidence showing heritability, brain adaptations, medication adherence, and relapse dynamics parallel type 2 diabetes, hypertension, and asthma, and that 94–97% of unaided quit attempts fail within 6–12 months.",
+      "mainstream_response": "Replaced across modern psychiatry and public health by Chronic Care Models combining pharmacotherapy, behavioral support, neuromodulation, and anti-stigma policy reform.",
+      "citations": [
+        "P-C7C551A5B0",
+        "P-FBA0E44262",
+        "P-D62DEA85DD"
+      ]
+    }
+  ]
+}

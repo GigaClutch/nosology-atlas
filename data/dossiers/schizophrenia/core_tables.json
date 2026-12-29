@@ -1,0 +1,166 @@
+{
+  "diagnosis_id": "schizophrenia",
+  "run_id": "wave0_schizophreni",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Operationalized clinical syndrome defined by positive, negative, and disorganized dimensions requiring side-effect-guided pharmacotherapy combined with psychosocial rehabilitation and regular re-evaluation.",
+      "primary_methods": "Diagnostic manual harmonization (DSM-5/ICD-11), standardized rating scales (PANSS, VAGUS), systematic clinical guidelines, and differential symptom reviews.",
+      "blind_spots": "High self-citation rate (47.2%), under-weighting of social determinants (18.2% social BPS), unresolved biological etiology, and blurred boundaries with schizoaffective disorder, depression, and OCD.",
+      "key_citations": [
+        "P-6F82CCEC82",
+        "P-43A187B044",
+        "P-07F08F2844",
+        "P-9021A9C333",
+        "P-E92F2B9E59"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Dimensional symptom and functional-impairment profile responsive to cognitive-behavioral, family, and psychosocial interventions targeting negative symptoms, relapse prevention, and antipsychotic-refractory distress.",
+      "primary_methods": "Randomized controlled trials, pairwise and network meta-analyses, psychometric construct evaluations, and cognitive-behavioral formulation.",
+      "blind_spots": "Scant reporting of participant ethnicity, zero lived-experience involvement in flagship NMAs, moderate-to-very-low GRADE certainty in many comparisons, and limits of verbal self-report introspection.",
+      "key_citations": [
+        "P-BBFF583F21",
+        "P-106359A5FB",
+        "P-84CF83C986",
+        "P-014406C284",
+        "P-A012D11B91"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Complex polygenic and circuit-level neurobiological disorder involving interacting dopaminergic, glutamatergic, GABAergic, serotonergic, immune-oxidative, and predictive-coding pathways.",
+      "primary_methods": "General population exome/constraint catalogues (gnomAD, ExAC) and cross-disease GWAS benchmarks (WTCCC), alongside task-based fMRI connectivity paradigms and molecular target reviews (with schizophrenia-specific GWAS absent from this corpus).",
+      "blind_spots": "Extreme biological narrowing (86.7% bio, 5.0% social BPS), modest GWAS effect sizes, historical European-ancestry dominance and Middle Eastern/Central Asian sampling gaps, and small task-fMRI sample sizes.",
+      "key_citations": [
+        "P-468D747979",
+        "P-CB84128B79",
+        "P-027221FDC5",
+        "P-6A27D5824C",
+        "P-15B69D3212"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Socioculturally mediated experience whose course, stigma burden, quality of life, and explanatory meaning depend heavily on local stress-coping norms, health-system investment, and cultural ontologies.",
+      "primary_methods": "Ethnographic case studies, Kaupapa Māori qualitative interviews, cross-cultural psychometric adaptations (EMIC, SWN), multicentric QoL cohorts, and social-determinant meta-analyses.",
+      "blind_spots": "Smaller localized samples, limited mechanistic integration with neurobiology (15.0% bio BPS), and ongoing tension over how to reconcile universal measurement tools with locally distinct explanatory models.",
+      "key_citations": [
+        "P-366BB5043E",
+        "P-0F2CA317C8",
+        "P-E0A609B581",
+        "P-E20774EE03",
+        "P-68873FB37F"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Conceptually contested diagnostic category raising foundational questions about folk psychology vs. scientific taxonomy, the doxastic nature of delusions, agency, and phenomenological disturbances of basic self-experience.",
+      "primary_methods": "Conceptual analysis, philosophy of mind and science, applied phenomenological psychopathology, and historical-nosological critique.",
+      "blind_spots": "Primarily theoretical without direct large-scale empirical testing, heavily skewed toward psychological/conceptual framing (61.3% psycho, 15.0% bio BPS), and largely rooted in Western philosophical canons.",
+      "key_citations": [
+        "P-9ACA0F51E7",
+        "P-23B6EC4126",
+        "P-66617A8F43",
+        "P-543B33F313"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "High-burden non-communicable contributor to global non-fatal disability (YLDs), mortality disparities, and health-system costs requiring rigorous risk-of-bias appraisal and population-level surveillance.",
+      "primary_methods": "Global Burden of Disease Bayesian meta-regression (DisMod-MR 2.1, CODEm), comparative risk assessment, trial risk-of-bias tools (RoB 2), and meta-research simulations.",
+      "blind_spots": "Highest disciplinary self-citation rate (59.1%), macro-level disease aggregation that obscures fine-grained psychiatric phenomenology, and dependence on uneven civil/clinical data infrastructure across low-SDI regions.",
+      "key_citations": [
+        "P-88D8A2924B",
+        "P-811487551D",
+        "P-C899444C1C",
+        "P-3D108C4A62",
+        "P-F32F245131"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Traumatic yet navigable life experience shaped by family dynamics, agency, posttraumatic growth, and potential ecological neurodiversity, where first-person voices remain systematically marginalized in clinical innovation.",
+      "primary_methods": "Interpretive phenomenological analysis (IPA), co-authored patient perspective case reports, and evolutionary-computational neurodiversity critique.",
+      "blind_spots": "Smallest representation in the corpus (3 of 44 papers; 0.0% self-citation), small qualitative samples (e.g., N=11, N=1), and conceptual neurodiversity hypotheses that currently lack direct clinical validation.",
+      "key_citations": [
+        "P-DEF16FBD69",
+        "P-507ADBE30E",
+        "P-310C8EBEA8"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Multimodal Biopsychosocial Clinical Model (Antipsychotics + Psychosocial Rehabilitation)",
+      "tier": "mainstream_consensus",
+      "core_claim": "Schizophrenia is a severe, heterogeneous syndrome best managed by combining side-effect-guided antipsychotic medication for symptom/relapse control with CBT, family interventions, and psychosocial rehabilitation.",
+      "evidence_status": "Strongest clinical evidence base: systematic guidelines (acute NNT 5–8, relapse NNT 3) and large network meta-analyses (N=10,364 for relapse; N=5,034 for treatment-resistant schizophrenia) support combined pharmacotherapy and psychosocial care.",
+      "mainstream_response": "Serves as the current international clinical standard, though mainstream researchers acknowledge unmet needs for negative symptoms, anhedonia, cognition, and real-world functional recovery.",
+      "citations": [
+        "P-07F08F2844",
+        "P-BBFF583F21",
+        "P-106359A5FB",
+        "P-1F4494D574",
+        "P-CB788EADCC"
+      ]
+    },
+    {
+      "theory_name": "Beyond-Dopamine Multi-Node Network Pathophysiology (Glutamate, GABA, Immune & Oxidative Hub)",
+      "tier": "active_debate",
+      "core_claim": "Core pathophysiology extends beyond isolated dopamine dysregulation to interlocking dopaminergic, glutamatergic, serotonergic, GABAergic, oxidative-stress, and inflammatory cytokine networks disrupting macro- and microcircuits.",
+      "evidence_status": "Supported by converging molecular and preclinical/translational evidence, but phase-specific non-dopaminergic therapeutics remain largely investigational rather than established clinical standards.",
+      "mainstream_response": "Widely welcomed as a necessary expansion beyond first-generation dopamine blockade, especially for cognitive and negative symptoms poorly addressed by current antipsychotics.",
+      "citations": [
+        "P-468D747979"
+      ]
+    },
+    {
+      "theory_name": "Predictive Processing & Computational Dopamine Belief-Updating Models",
+      "tier": "active_debate",
+      "core_claim": "Delusions and hallucinations stem from altered hierarchical predictive signaling—combining weaker external belief acquisition with heightened top-down belief impact on sensory processing—and dopaminergic dysfunction in belief updating under uncertainty and abductive inference.",
+      "evidence_status": "Promising computational-neuroscience synthesis backed by mechanistic circuit updates and small experimental fMRI evidence (e.g., enhanced OFC–V5 belief-related connectivity, N=49), requiring large-scale replication.",
+      "mainstream_response": "Increasingly regarded as a more rigorous successor to classic aberrant salience theory, bridging neurochemistry, cognitive neuroscience, and clinical phenomenology.",
+      "citations": [
+        "P-8C5A4ED18D",
+        "P-CB84128B79"
+      ]
+    },
+    {
+      "theory_name": "Sociocultural Stress & Pluralistic Indigenous Explanatory Models",
+      "tier": "active_debate",
+      "core_claim": "Sociocultural context fundamentally shapes schizophrenia outcomes—including better outcomes in developing societies via local stress-buffering practices—and non-Western communities (e.g., Māori) primarily interpret psychotic experiences through resilient spiritual, cultural, and colonial-trauma lenses.",
+      "evidence_status": "Grounded in ethnographic and qualitative transcultural research (including N=57 Kaupapa Māori interviews), challenging universalist biomedical export while facing debate over cross-cultural measurement comparability.",
+      "mainstream_response": "Partially acknowledged via cultural formulation and cross-cultural scale adaptations, yet mainstream clinics frequently leave service users and Indigenous clinicians fearful of pathologization when sharing spiritual models.",
+      "citations": [
+        "P-366BB5043E",
+        "P-0F2CA317C8",
+        "P-68873FB37F"
+      ]
+    },
+    {
+      "theory_name": "Compensatory Neurodiversity & Anti-Disease / 'Mental Difference' Perspectives",
+      "tier": "heterodox_minority",
+      "core_claim": "Questions whether schizophrenia constitutes a medical illness at all, reframing schizophrenia-spectrum cognitive biases (such as overdetection of intentionality) as adaptive compensatory strategies tailored to ecological niches whose extreme endpoints only appear non-functional.",
+      "evidence_status": "Purely theoretical and philosophical-conceptual; currently lacks direct empirical clinical testing and remains a minority position in psychiatric science.",
+      "mainstream_response": "Mainstream psychiatry retains a disorder/illness framework due to severe disability, relapse risk, and high treatment need, while selectively adopting less stigmatizing terminology and dimensional spectra.",
+      "citations": [
+        "P-310C8EBEA8",
+        "P-9ACA0F51E7"
+      ]
+    },
+    {
+      "theory_name": "Classic Kraepelinian Subtypes, Schneiderian First-Rank Primacy & Classic Aberrant Salience",
+      "tier": "historical",
+      "core_claim": "Treated schizophrenia as a unitary disease classifiable into distinct clinical subtypes, privileged Schneiderian first-rank symptoms diagnostically, and attributed delusions directly to dopamine-driven aberrant motivational salience.",
+      "evidence_status": "Classic subtypes and first-rank primacy failed to explain clinical heterogeneity and were removed in DSM-5; twenty-year empirical re-evaluation finds Kapur's specific neural/behavioral aberrant salience predictions lacking.",
+      "mainstream_response": "Historically foundational for modern nosology and computational psychiatry, but superseded by dimensional DSM-5 specifiers, phenomenological self-disturbance research, and contemporary Bayesian belief-updating models.",
+      "citations": [
+        "P-6F82CCEC82",
+        "P-8C5A4ED18D",
+        "P-66617A8F43"
+      ]
+    }
+  ]
+}

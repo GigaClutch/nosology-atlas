@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "post_traumatic_stress_disorder",
+  "base": {
+    "diagnosis_id": "post_traumatic_stress_disorder",
+    "run_id": "wave0_post_traumat",
+    "overall_score": 92.0,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 159,
+      "citations_valid": 159,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 76,
+      "quotes_verified": 76,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "conditional onset in only 5.6% globally (8.3% U.S.) of the 69.7% exposed to trauma",
+          "cited_paper_id": "P-81241EB4F2",
+          "verdict": "supported",
+          "note": "Directly matches P-81241EB4F2's findings and verbatim quote reporting 69.7% global trauma exposure with 5.6% global (8.3% U.S.) conditional PTSD onset, though the uncited opening clause conflates 3.9% global lifetime prevalence with 12-month prevalence."
+        },
+        {
+          "module_id": "overview",
+          "claim": "clinical complex PTSD (CPTSD) samples (44.7% vs. 6.2% global pooled CPTSD)",
+          "cited_paper_id": "P-15365A603D",
+          "verdict": "supported",
+          "note": "Directly verified against P-15365A603D's meta-analysis of 167 studies (N = 138,681), reporting 6.2% (95% CI 3.7%–10.3%) global pooled CPTSD prevalence and 44.7% in clinical samples."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "PTSD is anchored by 95 genome-wide significant GWAS risk loci (80 newly identified)",
+          "cited_paper_id": "P-8D2E3FF7CD",
+          "verdict": "supported",
+          "note": "After audit repair of an initial overstatement ('95 replicated GWAS risk loci'), this now directly matches P-8D2E3FF7CD's verbatim quote ('95 genome-wide significant loci (80 new)')."
+        },
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "interdisciplinary links span cardiometabolic/ICU medicine [P-C728FDCBF1, P-AEC0D23E36]",
+          "cited_paper_id": "P-C728FDCBF1",
+          "verdict": "partially_supported",
+          "note": "P-C728FDCBF1 is a generic 2016 European cardiovascular disease prevention guideline (and P-AEC0D23E36 a general ICU guideline) without PTSD-specific findings in its digest; citing it as a PTSD interdisciplinary bridge stretches tangential corpus artifacts."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "pooled dropout averages 16% and rises with trauma focus",
+          "cited_paper_id": "P-A8937BC19B",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-A8937BC19B's verbatim quotes reporting a 16% (95% CI 14%–18%) pooled psychotherapy RCT dropout rate and significantly higher dropout in trauma-focused therapies."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "non-WEIRD and minority studies show context-shifting factor structures in Eritrean refugees [P-C027DD3EF4]",
+          "cited_paper_id": "P-C027DD3EF4",
+          "verdict": "partially_supported",
+          "note": "P-C027DD3EF4 demonstrated a context-shifting factor structure for the CES-D depression scale (which correlated at r = 0.538 with Primary Care PTSD), rather than a PTSD symptom scale itself."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "neuroscience_genetics blind spots include a >20:1 European GWAS ancestry imbalance",
+          "cited_paper_id": "P-8D2E3FF7CD",
+          "verdict": "supported",
+          "note": "Directly verified against P-8D2E3FF7CD's cohort breakdown (1,222,882 European vs. 58,051 admixed African/Native American participants, >20:1 imbalance)."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "a 170-family Gaza study finding parental silence showed no adverse association with child PTSD while factual meaning-making was protective",
+          "cited_paper_id": "P-D0EAB83F5A",
+          "verdict": "supported",
+          "note": "Verified verbatim against P-D0EAB83F5A (170 Palestinian families in Gaza), where factual/meaning-making family communication was linked to absence of child PTSD while maintaining silence showed no adverse mental health association."
+        }
+      ],
+      "disciplinary_balance_score": 82.0,
+      "disciplinary_balance_note": "The synthesis achieves an unusually even biopsychosocial distribution (30.3% bio / 39.2% psycho / 30.5% social) and substantively engages decolonizing, Indigenous, LGB minority-stress, and refugee perspectives alongside GWAS and psychotherapy RCTs. Balance is tempered by heavy reliance on ~10 generic non-PTSD guidelines/method papers in the corpus and minimal primary pharmacotherapy RCT evidence.",
+      "fringe_fairness_score": 80.0,
+      "fringe_fairness_note": "Mainstream consensus (TF-CBT/EMDR, CPTSD) and active debates (DSM-5 vs. ICD-11, Criterion A expansion, structural/decolonizing frameworks, novel/MDMA therapies) are fairly presented without strawmanning or false equivalence. However, the corpus contains zero heterodox_minority or fringe_unvalidated papers—omitting key debates such as recovered-memory controversies, trauma-medicalization critiques, and methodological critiques of MDMA-assisted trials—and initially misclassified two mainstream reviews under active debate (repaired during audit).",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Audit repair (revision_count=1): Corrected unsupported '95 replicated GWAS risk loci' in validity_state_of_research to '95 genome-wide significant GWAS risk loci (80 newly identified)' matching P-8D2E3FF7CD verbatim, and fixed tier misattributions in overview_md and mainstream_vs_fringe that had listed mainstream_consensus reviews P-B2B660B25A and P-B3A2A340DC among the 9 active_debate papers (restoring P-014406C284 and P-9ACA0F51E7); re-verified via mech-audit (159/159 citations, 76/76 quotes).",
+      "Uncited opening epidemiology inconsistency in Overview: lists 3.9% as global 12-month prevalence and 6.8% as global lifetime prevalence, whereas 3.9% (69.7% trauma exposure × 5.6% conditional PTSD in P-81241EB4F2) is actually the global WMH lifetime figure and 6.8% is a U.S. lifetime benchmark.",
+      "Over-attribution of generic non-PTSD guideline papers (P-C728FDCBF1 European CVD guidelines, P-AEC0D23E36 ICU guidelines) as PTSD interdisciplinary links in interdisciplinary_interfaces.",
+      "Imprecision in cross_cultural_demographic: attributes a context-shifting factor structure in Eritrean refugees (P-C027DD3EF4) broadly without noting it tested the CES-D depression scale rather than a PTSD diagnostic instrument."
+    ],
+    "limitations": [
+      "Extreme WEIRD geographic skew (95.3% Western/Northern origin) and >20:1 European GWAS ancestry dominance severely constrain global and biological generalizability.",
+      "High corpus noise (~10 of 44 papers are generic reporting guidelines or non-PTSD reference works such as PRISMA 2020, PRISMA-S, European CVD prevention, ICU PADIS, HRV norms, and qualitative sample-size methodology), diluting domain-specific PTSD evidence density.",
+      "Complete absence of heterodox_minority and fringe_unvalidated papers (0/44) leaves major epistemic controversies—including trauma-medicalization critiques, recovered-memory disputes, and FDA/methodological critiques of MDMA-assisted psychotherapy—unexamined.",
+      "Primary pharmacological RCT meta-analyses (e.g., SSRIs, prazosin) are largely absent from the corpus despite psychiatry's framing emphasizing combined psychotherapy-pharmacotherapy care."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T08:54:11.963622+00:00"
+  },
+  "tiers": {}
+}

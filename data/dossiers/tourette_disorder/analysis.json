@@ -1,0 +1,389 @@
+{
+  "diagnosis_id": "tourette_disorder",
+  "run_id": "wave0_tourette_dis",
+  "preliminary": true,
+  "analysis": {
+    "diagnosis_id": "tourette_disorder",
+    "run_id": "wave0_tourette_dis",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 0,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 36009,
+      "median_citations": 1.5,
+      "median_sample_size": null,
+      "empirical_with_sample_n": 0,
+      "year_min": 1989,
+      "year_max": 2025
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 134,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 264,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 781,
+        "by_discipline": {
+          "clinical_psychology": 1
+        }
+      },
+      {
+        "decade": "1990s",
+        "total": 1429,
+        "by_discipline": {
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 2597,
+        "by_discipline": {
+          "neuroscience_genetics": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 3781,
+        "by_discipline": {
+          "clinical_psychology": 4,
+          "neuroscience_genetics": 6,
+          "psychiatry": 9,
+          "sociology_anthropology": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 3489,
+        "by_discipline": {
+          "psychiatry": 5,
+          "neuroscience_genetics": 6,
+          "sociology_anthropology": 4,
+          "clinical_psychology": 1,
+          "lived_experience_critical": 3
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 14,
+      "clinical_psychology": 6,
+      "neuroscience_genetics": 13,
+      "sociology_anthropology": 5,
+      "philosophy_of_psychiatry": 3,
+      "epidemiology_public_health": 0,
+      "lived_experience_critical": 3
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.605,
+          0.116,
+          0.039,
+          0.039,
+          0.008,
+          0.186,
+          0.008
+        ],
+        [
+          0.35,
+          0.317,
+          0.083,
+          0.183,
+          0.0,
+          0.05,
+          0.017
+        ],
+        [
+          0.128,
+          0.014,
+          0.681,
+          0.05,
+          0.007,
+          0.121,
+          0.0
+        ],
+        [
+          0.306,
+          0.167,
+          0.167,
+          0.194,
+          0.056,
+          0.111,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.647,
+          0.176,
+          0.0,
+          0.0,
+          0.0,
+          0.147,
+          0.029
+        ]
+      ],
+      "raw_counts": [
+        [
+          78,
+          15,
+          5,
+          5,
+          1,
+          24,
+          1
+        ],
+        [
+          21,
+          19,
+          5,
+          11,
+          0,
+          3,
+          1
+        ],
+        [
+          18,
+          2,
+          96,
+          7,
+          1,
+          17,
+          0
+        ],
+        [
+          11,
+          6,
+          6,
+          7,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          6,
+          0,
+          0,
+          0,
+          5,
+          1
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.605,
+        "clinical_psychology": 0.317,
+        "neuroscience_genetics": 0.681,
+        "sociology_anthropology": 0.194,
+        "lived_experience_critical": 0.029
+      },
+      "cross_discipline_index": 49.8,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.186,
+          "count": 24
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.647,
+          "count": 22
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.35,
+          "count": 21
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.128,
+          "count": 18
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.121,
+          "count": 17
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.116,
+          "count": 15
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.306,
+          "count": 11
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.183,
+          "count": 11
+        }
+      ],
+      "resolved_reference_edges": 400,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.34,
+      "psycho": 0.33,
+      "social": 0.33
+    },
+    "bps_by_discipline": {},
+    "bps_by_era": {},
+    "evidence_pyramid": {
+      "review_or_commentary": 27,
+      "meta_analysis": 2,
+      "neuroimaging": 1,
+      "genetics_gwas": 2,
+      "historical": 2,
+      "epidemiological_cohort": 2,
+      "rct": 2,
+      "philosophical_conceptual": 2,
+      "qualitative": 3,
+      "systematic_review": 1
+    },
+    "weird_analysis": {
+      "weird_pct": 85.7,
+      "non_weird_pct": 14.3,
+      "unknown_geo_count": 2,
+      "known_geo_count": 42,
+      "by_region": {
+        "North America": 24,
+        "Western & Northern Europe": 8,
+        "Southern & Eastern Europe": 5,
+        "East & Southeast Asia": 2,
+        "Oceania": 1,
+        "Latin America": 1,
+        "South Asia": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 20
+        },
+        {
+          "country": "CA",
+          "count": 4
+        },
+        {
+          "country": "PL",
+          "count": 2
+        },
+        {
+          "country": "GB",
+          "count": 2
+        },
+        {
+          "country": "DE",
+          "count": 2
+        },
+        {
+          "country": "IT",
+          "count": 2
+        },
+        {
+          "country": "FR",
+          "count": 1
+        },
+        {
+          "country": "TW",
+          "count": 1
+        },
+        {
+          "country": "DK",
+          "count": 1
+        },
+        {
+          "country": "ES",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {},
+    "validity_index": 55.0,
+    "controversy_index": 50.0,
+    "comorbidity_updates": [],
+    "computed_at": "2026-12-28T21:27:26.273647+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "obsessive_compulsive_disorder__comorbid_with__tourette_disorder",
+      "source_id": "tourette_disorder",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": 10.5,
+      "co_occurrence_pct": 40.0,
+      "directionality": "bidirectional",
+      "description": "Shared genetic risk with OCD in twin and genome-wide studies",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-5A6BFD61B0",
+        "P-7955FE5CF7"
+      ],
+      "updated_at": "2026-12-28T21:16:53.375005+00:00"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "social_anxiety_disorder",
+  "run_id": "wave0_social_anxie",
+  "updated_at": "2026-12-29T08:52:13.516479+00:00",
+  "manifest_sha256": "db069e58895e6ee9cff656c413ae4e721f4541a3e0efccdad8099a799cfd7517",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 69.0,
+  "controversy_index": 95.0,
+  "bps_overall": {
+    "bio": 0.302,
+    "psycho": 0.451,
+    "social": 0.247
+  },
+  "interdisciplinary_cohesion": 69.6,
+  "audit_score": 88.0,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "04c5bb7bf8408594cfc00896c431f3a6084cd49594951312d773621387fea4e3",
+      "word_count": 2214,
+      "generated_at": "2026-12-29T08:52:13.508500+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "789199a7ec5b8ec1bbd8bc8fe7e02408702bae8f506b8b6343500bb923dcd6ad",
+      "word_count": 7121,
+      "generated_at": "2026-12-28T21:15:44.251780+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "00a2a8200799a9ff59bde4f260bd9ce5eef55abef20d2d2aa1677d787874a227",
+      "word_count": 315,
+      "generated_at": "2026-12-28T21:15:44.230055+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "48a0b1e4ef3787f79f6d862414b449ad2ee14c1f17a77c257709a1a55fd5b574",
+      "word_count": 0,
+      "generated_at": "2026-12-29T08:52:13.509226+00:00",
+      "audit_score": 88.0,
+      "audit_grade": "A"
+    }
+  }
+}

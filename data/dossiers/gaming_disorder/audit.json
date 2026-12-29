@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "gaming_disorder",
+  "base": {
+    "diagnosis_id": "gaming_disorder",
+    "run_id": "wave0_gaming_disor",
+    "overall_score": 90.2,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 116,
+      "citations_valid": 116,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 53,
+      "quotes_verified": 53,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Pooled meta-analytic prevalence stands at 3.05% globally (226,247 participants across 17 countries) but drops to 1.96% under rigorous random sampling, with choice of screening instrument alone explaining 77% of variance.",
+          "cited_paper_id": "P-5BB599DD96",
+          "verdict": "partially_supported",
+          "note": "The digest confirms 3.05% pooled prevalence across 53 studies (226,247 participants in 17 countries), adjustment to 1.96%, and methodological inflation from measurement/sampling. However, the draft omits the wide adjusted confidence interval (0.19%-17.12%) visible in the quote, and the specific '77% of variance' figure cannot be verified from the truncated digest."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Four-year cohort data link IGD to an 83% elevated risk of incident suicidal ideation beyond comorbid disorders.",
+          "cited_paper_id": "P-9E999A8F6E",
+          "verdict": "supported",
+          "note": "Directly supported by the four-year Mexican college cohort (n = 2,586), which reports an 83% increased risk of incident suicide ideation after controlling for age, sex, mood, anxiety, and substance use disorders (though 'beyond comorbid disorders' slightly generalizes beyond those specific covariates)."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Helpline analyses find 'loss of control' absent among gamers.",
+          "cited_paper_id": "P-A96390D31D",
+          "verdict": "overstated",
+          "note": "Analyzing 14,564 helpline contacts, P-A96390D31D found that 'loss of control' was elicited in the lexical class corresponding to gambling specificities rather than by gamers and their relatives. Extrapolating from comparative helpline text clusters to claim loss of control is 'absent among gamers' overstates the empirical finding (also repeated in Theory Comparisons)."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "DSM-5's 9-criterion polythetic IGD proposal and ICD-11's narrower 3-feature plus impairment GD definition produce stark epidemiological divergence (10.3% vs. 5.0% in the same Singapore sample).",
+          "cited_paper_id": "P-FEE5DEE5CA",
+          "verdict": "supported",
+          "note": "Verbatim quote from the representative Singapore young-adult sample (n = 1,008) confirms 10.3% prevalence for DSM-5 IGD versus 5.0% for ICD-11 GD, with higher male prevalence under both definitions (14.6% and 7.2%)."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "16 of 17 English scales omit or distort manual criterion components.",
+          "cited_paper_id": "P-5F26B58732",
+          "verdict": "supported",
+          "note": "Directly confirmed by the qualitative content validity analysis of 17 English-language IGD/GD instruments, which found that operationalizations in all but one instrument omitted or altered core semantic components of DSM-5/ICD-11 criteria."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "An RCT of group parent training reduced symptoms in at-risk adolescents though not in already pathological gamers.",
+          "cited_paper_id": "P-BBE55A2E79",
+          "verdict": "supported",
+          "note": "Matches the digest quote from the RCT of 76 parents of adolescents (aged 12-20): 'GD symptomatology improved for at-risk users, though not for pathological users,' noting that symptomatology outcomes were parent-rated."
+        },
+        {
+          "module_id": "discipline_perspectives:neuroscience_genetics",
+          "claim": "Neuroscience investigates dopamine-mediated reward circuitry, ventral-to-dorsal fronto-striatal habit shifts, impaired executive control, and gray/white-matter correlates while recognizing ADHD executive-network confounding.",
+          "cited_paper_id": "P-A1CAC06DC6",
+          "verdict": "supported",
+          "note": "The digest confirms dopamine-mediated reward activation, reduced impulse-control activity, gray/white-matter decreases, and ADHD executive-control comorbidity susceptibility (paired with fronto-striatal I-PACE dynamics in P-E8DEA0ADD8 and null EEG findings in P-6709242F5A), though the corpus lacks behavioral-genetics studies of gaming disorder."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Anti-Medical Societal Systems Theory of Gaming Disorder holds that gaming disorder is produced by broader societal conditions rather than individual psychopathology and rejects the medical model outright.",
+          "cited_paper_id": "P-827D6E8002",
+          "verdict": "overstated",
+          "note": "The single cited study of 461 Istanbul schoolboys actually modeled an individual psychological trait (narcissism) mediated by gaming disorder to predict lower happiness, while recommending macro-level social-work systems interventions over the medical model. Treating this localized study as a standalone anti-psychopathology theory slightly overstates its scope."
+        }
+      ],
+      "disciplinary_balance_score": 88.0,
+      "disciplinary_balance_note": "All seven disciplinary lenses—neuroimaging, clinical psychology, psychiatry, sociology, philosophy of medicine, epidemiology, and gamer lived-experience narratives—are fairly weighed with candid blind spots. Minor imbalance persists because the neuroscience subset contains zero gaming-disorder genetics studies and comorbidity claims occasionally conflate broader Internet addiction (P-398B0126A5, n = 168) with gaming disorder.",
+      "fringe_fairness_score": 85.0,
+      "fringe_fairness_note": "Mainstream WHO/I-PACE formulations are cleanly separated from active 'problematic use' and moral-panic debates without strawmanning either clinical harm or overpathologization critiques. Two minor calibration issues remain: lumping 'smartphone use' into the fringe/discredited unbounded-expansionism bucket despite its active-debate status in the corpus (P-86F5E9F77E, P-C9D82E2F89), and over-generalizing one Istanbul schoolboy study (P-827D6E8002) into a sweeping anti-medical theory.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Both `validity_state_of_research` and `Theory Comparisons` overstate P-A96390D31D by claiming helpline analyses found 'loss of control' absent among gamers; the study found only that 'loss of control' was elicited in the gambling-specific helpline text class rather than by gaming helpline callers/relatives.",
+      "Overview reports P-5BB599DD96's adjusted 1.96% prevalence without noting its extremely wide confidence interval (0.19%-17.12%), and cites 77% instrument-explained variance, Cluster B poorer remission (P-398B0126A5), and 14.5%-21.5% adolescent stigma rates (P-09A1F25368) that lie beyond visible digest snippets.",
+      "Takeaway `interdisciplinary_interfaces` cites P-398B0126A5 (29.6% vs. 9.3% personality disorder comorbidity) without noting that it assessed broader Internet addiction in a small German subsample (n = 168); `nosology_heterogeneity` also lists P-4EBD886EBB in its citation array without citing it inline.",
+      "Theory Comparisons places 'smartphone use' inside `fringe_or_discredited` unbounded leisure-addiction expansionism even though corpus papers place smartphone use in `mainstream_consensus` (P-86F5E9F77E) and `active_debate` (P-C9D82E2F89)."
+    ],
+    "limitations": [
+      "Tangential and off-topic corpus entries—including the Fear of COVID-19 Scale (P-3FA6F7559A), Generation R prenatal cohort update (P-30013F88C2), IOC elite-athlete mental health consensus (P-5BCFBBD074), metaverse tourism marketing (P-19F17075FF), Internet pornography addiction (P-CE49B38BD6), and social media/smartphone studies—dilute the 44-paper denominator used for Agent 5 quantitative biopsychosocial, validity, and cohesion metrics.",
+      "Corpus authorship is 79.5% WEIRD despite South Korea and China contributing the largest primary epidemiological samples (P-D0221280E5), creating an interpretive asymmetry between Western theoretical authorship and East Asian empirical cohorts.",
+      "No primary behavioral or molecular genetics studies of gaming disorder appear in the neuroscience_genetics subset, and randomized clinical treatment evidence is thin (only one 76-parent training RCT, P-BBE55A2E79, which showed no symptom reduction in already pathological gamers).",
+      "Severe diagnostic heterogeneity across 35 assessment methods (prevalence 0.21%-57.50%, P-D0221280E5) and semantic omissions in 16 of 17 English scales (P-5F26B58732) undermine construct replication across studies."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:33:03.108615+00:00"
+  },
+  "tiers": {}
+}

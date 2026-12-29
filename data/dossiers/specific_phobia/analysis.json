@@ -1,0 +1,598 @@
+{
+  "diagnosis_id": "specific_phobia",
+  "run_id": "wave0_specific_pho",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "specific_phobia",
+    "run_id": "wave0_specific_pho",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 63725,
+      "median_citations": 0.0,
+      "median_sample_size": 1165,
+      "empirical_with_sample_n": 20,
+      "year_min": 1994,
+      "year_max": 2025
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 17,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 52,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 108,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 351,
+        "by_discipline": {
+          "epidemiology_public_health": 1,
+          "clinical_psychology": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 1711,
+        "by_discipline": {
+          "epidemiology_public_health": 3,
+          "neuroscience_genetics": 3,
+          "clinical_psychology": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 6543,
+        "by_discipline": {
+          "clinical_psychology": 7,
+          "epidemiology_public_health": 2,
+          "neuroscience_genetics": 4,
+          "psychiatry": 6,
+          "philosophy_of_psychiatry": 1,
+          "sociology_anthropology": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 10003,
+        "by_discipline": {
+          "epidemiology_public_health": 2,
+          "neuroscience_genetics": 2,
+          "clinical_psychology": 7,
+          "lived_experience_critical": 1,
+          "psychiatry": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 7,
+      "clinical_psychology": 16,
+      "neuroscience_genetics": 9,
+      "sociology_anthropology": 1,
+      "philosophy_of_psychiatry": 2,
+      "epidemiology_public_health": 8,
+      "lived_experience_critical": 1
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.458,
+          0.021,
+          0.0,
+          0.0,
+          0.0,
+          0.521,
+          0.0
+        ],
+        [
+          0.282,
+          0.573,
+          0.008,
+          0.081,
+          0.008,
+          0.048,
+          0.0
+        ],
+        [
+          0.103,
+          0.075,
+          0.626,
+          0.056,
+          0.019,
+          0.121,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.155,
+          0.172,
+          0.026,
+          0.086,
+          0.095,
+          0.466,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          22,
+          1,
+          0,
+          0,
+          0,
+          25,
+          0
+        ],
+        [
+          35,
+          71,
+          1,
+          10,
+          1,
+          6,
+          0
+        ],
+        [
+          11,
+          8,
+          67,
+          6,
+          2,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          20,
+          3,
+          10,
+          11,
+          54,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.458,
+        "clinical_psychology": 0.573,
+        "neuroscience_genetics": 0.626,
+        "sociology_anthropology": 0.0,
+        "epidemiology_public_health": 0.466
+      },
+      "cross_discipline_index": 46.0,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.282,
+          "count": 35
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.521,
+          "count": 25
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.172,
+          "count": 20
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.155,
+          "count": 18
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.121,
+          "count": 13
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.103,
+          "count": 11
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "philosophy_of_psychiatry",
+          "citation_share": 0.095,
+          "count": 11
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.086,
+          "count": 10
+        }
+      ],
+      "resolved_reference_edges": 396,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.307,
+      "psycho": 0.459,
+      "social": 0.234
+    },
+    "bps_by_discipline": {
+      "epidemiology_public_health": {
+        "bio": 0.231,
+        "psycho": 0.362,
+        "social": 0.407
+      },
+      "neuroscience_genetics": {
+        "bio": 0.672,
+        "psycho": 0.244,
+        "social": 0.084
+      },
+      "clinical_psychology": {
+        "bio": 0.128,
+        "psycho": 0.672,
+        "social": 0.2
+      },
+      "psychiatry": {
+        "bio": 0.379,
+        "psycho": 0.364,
+        "social": 0.257
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.325,
+        "psycho": 0.475,
+        "social": 0.2
+      },
+      "sociology_anthropology": {
+        "bio": 0.2,
+        "psycho": 0.25,
+        "social": 0.55
+      },
+      "lived_experience_critical": {
+        "bio": 0.05,
+        "psycho": 0.6,
+        "social": 0.35
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.225,
+        "psycho": 0.45,
+        "social": 0.325
+      },
+      "2000–2014": {
+        "bio": 0.429,
+        "psycho": 0.367,
+        "social": 0.204
+      },
+      "2015–Present": {
+        "bio": 0.263,
+        "psycho": 0.497,
+        "social": 0.24
+      }
+    },
+    "evidence_pyramid": {
+      "meta_analysis": 10,
+      "review_or_commentary": 10,
+      "epidemiological_cohort": 12,
+      "genetics_gwas": 1,
+      "systematic_review": 3,
+      "philosophical_conceptual": 2,
+      "historical": 1,
+      "neuroimaging": 1,
+      "qualitative": 2,
+      "rct": 2
+    },
+    "weird_analysis": {
+      "weird_pct": 92.9,
+      "non_weird_pct": 7.1,
+      "unknown_geo_count": 2,
+      "known_geo_count": 42,
+      "by_region": {
+        "North America": 21,
+        "Western & Northern Europe": 16,
+        "East & Southeast Asia": 1,
+        "Oceania": 1,
+        "Southern & Eastern Europe": 1,
+        "Latin America": 1,
+        "South Asia": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 21
+        },
+        {
+          "country": "GB",
+          "count": 6
+        },
+        {
+          "country": "DE",
+          "count": 3
+        },
+        {
+          "country": "FR",
+          "count": 3
+        },
+        {
+          "country": "NL",
+          "count": 3
+        },
+        {
+          "country": "CH",
+          "count": 1
+        },
+        {
+          "country": "JP",
+          "count": 1
+        },
+        {
+          "country": "AU",
+          "count": 1
+        },
+        {
+          "country": "IT",
+          "count": 1
+        },
+        {
+          "country": "BR",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 34,
+      "active_debate": 10
+    },
+    "validity_index": 76.1,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": 1.3,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-A085556276",
+          "P-8F089D6792"
+        ]
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-7DC13DCEBE"
+        ]
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-25A1BDBD4F"
+        ]
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": 2.1,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.63,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-84C0C0F75C"
+        ]
+      },
+      {
+        "target_id": "social_anxiety_disorder",
+        "target_name": "Social Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.72,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-A40E8A1E3D",
+          "P-B21C14841A",
+          "P-F365FC9776"
+        ]
+      },
+      {
+        "target_id": "separation_anxiety_disorder",
+        "target_name": "Separation Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 70.0,
+        "likelihood_score": 0.77,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-F98F3A494A"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-28T21:14:23.294577+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "separation_anxiety_disorder__comorbid_with__specific_phobia",
+      "source_id": "specific_phobia",
+      "target_id": "separation_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.77,
+      "odds_ratio": null,
+      "co_occurrence_pct": 70.0,
+      "directionality": "bidirectional",
+      "description": "Over 70% of preschool ASD sample met DSM-5 anxiety criteria, led by Specific Phobia and Separation Anxiety",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-F98F3A494A"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178351+00:00"
+    },
+    {
+      "id": "social_anxiety_disorder__comorbid_with__specific_phobia",
+      "source_id": "specific_phobia",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Childhood anxiety disorders are highly comorbid in clinical trial samples",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A40E8A1E3D",
+        "P-B21C14841A",
+        "P-F365FC9776"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178333+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__specific_phobia",
+      "source_id": "major_depressive_disorder",
+      "target_id": "specific_phobia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.63,
+      "odds_ratio": 2.1,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Adjusted odds ratio 2.1 (95% CI, 1.84–2.35) between DSM-5 MDD and specific phobia in NESARC-III",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-84C0C0F75C"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178319+00:00"
+    },
+    {
+      "id": "alcohol_use_disorder__comorbid_with__specific_phobia",
+      "source_id": "specific_phobia",
+      "target_id": "alcohol_use_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 1.3,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Co-ranked with simple phobia as the four most prevalent disorders in US NCS with concentrated multimorbidity",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A085556276",
+        "P-8F089D6792"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178246+00:00"
+    },
+    {
+      "id": "post_traumatic_stress_disorder__comorbid_with__specific_phobia",
+      "source_id": "specific_phobia",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Post-traumatic anxiety syndromes including specific phobia co-occur within broader trauma sequelae",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-25A1BDBD4F"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178300+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__specific_phobia",
+      "source_id": "generalized_anxiety_disorder",
+      "target_id": "specific_phobia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 3.1,
+      "co_occurrence_pct": 28.0,
+      "directionality": "bidirectional",
+      "description": "Share broad internalizing genetic risk with phobia while loading on a distinct anxious-misery genetic subfactor",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-7DC13DCEBE"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178281+00:00"
+    }
+  ]
+}

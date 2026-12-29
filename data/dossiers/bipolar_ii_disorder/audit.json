@@ -1,0 +1,112 @@
+{
+  "diagnosis_id": "bipolar_ii_disorder",
+  "base": {
+    "diagnosis_id": "bipolar_ii_disorder",
+    "run_id": "wave0_bipolar_ii_d",
+    "overall_score": 89.5,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 185,
+      "citations_valid": 185,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 66,
+      "quotes_verified": 66,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 5,
+      "missing_disciplines": [
+        "sociology_anthropology",
+        "epidemiology_public_health"
+      ],
+      "full_text_ratio": 0.279
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "12-month prevalence is estimated around 0.3% for BD-II specifically (and 0.8% across the broader bipolar spectrum) (repaired from original draft's '0.3%–0.8% and lifetime prevalence near 1.2%').",
+          "cited_paper_id": "P-1B3E10D5F2",
+          "verdict": "supported",
+          "note": "Original draft misattributed P-1B3E10D5F2's 0.8% bipolar-spectrum 12-month prevalence as BD-II's upper bound and included an uncited 1.2% lifetime figure; post-repair wording now matches P-1B3E10D5F2 verbatim (0.3% BD-II, 0.8% bipolar spectrum)."
+        },
+        {
+          "module_id": "overview",
+          "claim": "Depressive episodes outnumber hypomanic episodes 39:1 and completed suicide rates in BD-II are at least equivalent to BD-I.",
+          "cited_paper_id": "P-756A62BB8F",
+          "verdict": "supported",
+          "note": "Both the 39:1 depressive-to-hypomanic episode ratio and the completed suicide rate at least equivalent to BD-I are directly verified in verbatim quotes from P-756A62BB8F."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Large European-ancestry GWAS meta-analyses (41,917 and 29,764 cases) confirm high but imperfect BD-I/BD-II genetic correlation, with BD-II aligning closer to MDD and BD-I closer to schizophrenia.",
+          "cited_paper_id": "P-B56AD9E6B6",
+          "verdict": "supported",
+          "note": "P-B56AD9E6B6 (20,352 discovery + 9,412 follow-up = 29,764 European-ancestry cases) directly confirms stronger BD-II genetic correlation with MDD and BD-I with schizophrenia, complementing P-687AA84F38 (41,917 cases)."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "8 of 19 discovery loci attenuated upon replication and PRS explained only ~4% of liability variance.",
+          "cited_paper_id": "P-B56AD9E6B6",
+          "verdict": "supported",
+          "note": "Matches P-B56AD9E6B6's exact findings (8 of 19 discovery genome-wide significant variants lost significance in combined replication; PRS liability R2 = 0.04)."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Experimental psilocybin-assisted therapy (g = 1.07 in a small waitlist trial) carries unresolved switch and blinding risks.",
+          "cited_paper_id": "P-577D15E7C4",
+          "verdict": "partially_supported",
+          "note": "P-577D15E7C4 is a small N=30 waitlist RCT pooling both treatment-resistant MDD and BD-II patients without psychosis; omitting that the sample was mixed MDD/BD-II in this takeaway risks overstating BD-II-specific efficacy (though Theory Comparisons clarifies the mixed sample)."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Uniquely in BD-II—unlike BD-I or schizophrenia—patient self-reported insight scores correlate poorly with clinician insight ratings, exposing an epistemic disconnect in clinical encounters.",
+          "cited_paper_id": "P-7B90C8C187",
+          "verdict": "overstated",
+          "note": "P-7B90C8C187 does show Birchwood Insight Scale subscales correlated poorly with observer YMRS/PANSS insight items specifically in BD-II (n=138), but extrapolating a psychometric mismatch of psychosis/mania-oriented scales into an 'epistemic disconnect in clinical encounters' stretches beyond the scale-validation study."
+        },
+        {
+          "module_id": "discipline_perspectives:neuroscience_genetics",
+          "claim": "184 resting-state EEG studies showed cross-disorder non-specificity and weak consistency (2.2x dominant-to-alternate ratio).",
+          "cited_paper_id": "P-6709242F5A",
+          "verdict": "supported",
+          "note": "Directly supported by P-6709242F5A's review of 184 resting-state EEG studies across 10 psychiatric disorders reporting non-specific frequency-band changes and a 2.2x dominant-to-alternate result ratio."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Borderline Personality Disorder as part of the bipolar spectrum is 'refuted' by diagnostic concordance analyses showing 80–90% non-overlap (~20% BPD in BD-II; ~10% BD-II in BPD).",
+          "cited_paper_id": "P-DFB53149AA",
+          "verdict": "partially_supported",
+          "note": "The 20% BPD-in-BD-II, 10% BD-II-in-BPD, and 80–90% non-overlap statistics accurately match P-DFB53149AA, but the source concludes these data 'challenge the notion' rather than definitively refuting it, and no primary proponent paper of the BPD-bipolar-spectrum thesis appears in the corpus."
+        }
+      ],
+      "disciplinary_balance_score": 80.0,
+      "disciplinary_balance_note": "The synthesis transparently exposes the corpus's biological tilt (43.7% bio, 21/43 psychiatry papers, 63.1% self-citation) and gives substantive voice to five qualitative lived-experience studies and historical philosophy, yet sociology/anthropology (1 disaster case study) and epidemiology (1 diagnostic-boundary review) remain structurally thin and clinical psychiatric framing still anchors most takeaways.",
+      "fringe_fairness_score": 81.0,
+      "fringe_fairness_note": "Mainstream consensus (29 papers), active debates (13 papers: ICD-11 subtyping, mixed-depression continuum, psilocybin, candidate biomarkers), and heterodox accounts are cleanly separated without false equivalence. However, declaring BPD-as-bipolar-spectrum 'refuted' via critic-only sourcing and labeling the Japanese binarian melancholia critique 'empirically superseded' on the basis of DSM/ICD manual adoption conflates institutional consensus with empirical refutation.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor surgical repair applied (revision_count=1): Overview originally conflated P-1B3E10D5F2's 0.8% bipolar-spectrum 12-month prevalence into BD-II's own prevalence range ('0.3%–0.8% and lifetime near 1.2%') and misstated P-B66E79A0D7's average 11.0-year lithium latency in BD-II women as 'up to 11.0 years'; both sentences were corrected to match the cited papers and re-verified.",
+      "Lived-experience takeaway over-interprets P-7B90C8C187's poor correlation between Birchwood Insight Scale self-reports and observer YMRS/PANSS items—a psychometric validity limitation in non-psychotic BD-II—as an 'epistemic disconnect in clinical encounters'.",
+      "Treatment takeaway cites g = 1.07 from P-577D15E7C4 without noting the N=30 waitlist trial pooled MDD and BD-II patients together (clarified only in Theory Comparisons), and Theory Comparisons sharpens P-DFB53149AA's 'challenge' into 'refuted' while pluralizing a single corpus editorial (P-146454C841) into 'critical BJP editorials'.",
+      "Overview characterizes P-A7203309A3 as having 'cleanly separated' BD-II from MDD; while large specialty group-level differences are well documented, individual clinical diagnostic overlap remains substantial."
+    ],
+    "limitations": [
+      "Severe disciplinary asymmetry in corpus composition: 21 of 43 papers are psychiatry, while sociology/anthropology (1 single-patient Fukushima case study, P-0D68B88E2A) and epidemiology/public health (1 clinical boundary review, P-DFB53149AA) lack population-level burden, socioeconomic, and cultural-idiom coverage.",
+      "Zero primary proponent papers represent the heterodox BPD-as-bipolar-spectrum position (evaluated solely through critic P-DFB53149AA), and two of four philosophy entries are generic Stanford Encyclopedia articles (P-D2F3665B4B, P-9ACA0F51E7) not specific to BD-II.",
+      "Heavy WEIRD/Eurocentric bias: 87.2% of geo-tagged studies are WEIRD, all 57 PGC GWAS cohorts in P-687AA84F38 are exclusively European-ancestry, and all five lived-experience cohorts come from Sweden, Australia, and Norway.",
+      "Low full-text extraction coverage (27.9%) and chronic scarcity of BD-II-dedicated pharmacotherapy and psychotherapy RCTs force reliance on extrapolated BD-I/MDD clinical guidelines.",
+      "Sparse catalog representation (<2 papers) in: Sociology & Anthropology, Epidemiology & Public Health."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:05:29.958163+00:00"
+  },
+  "tiers": {}
+}

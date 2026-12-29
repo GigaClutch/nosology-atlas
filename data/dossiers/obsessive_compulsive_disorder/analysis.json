@@ -1,0 +1,611 @@
+{
+  "diagnosis_id": "obsessive_compulsive_disorder",
+  "run_id": "wave0_obsessive_co",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "obsessive_compulsive_disorder",
+    "run_id": "wave0_obsessive_co",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 86768,
+      "median_citations": 163.0,
+      "median_sample_size": 2843,
+      "empirical_with_sample_n": 15,
+      "year_min": 1997,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 448,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 443,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 1122,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 4911,
+        "by_discipline": {
+          "psychiatry": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 13362,
+        "by_discipline": {
+          "epidemiology_public_health": 3,
+          "psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 37132,
+        "by_discipline": {
+          "epidemiology_public_health": 4,
+          "neuroscience_genetics": 2,
+          "psychiatry": 2,
+          "clinical_psychology": 3,
+          "philosophy_of_psychiatry": 3,
+          "lived_experience_critical": 1,
+          "sociology_anthropology": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 66483,
+        "by_discipline": {
+          "psychiatry": 7,
+          "neuroscience_genetics": 7,
+          "clinical_psychology": 5,
+          "epidemiology_public_health": 2,
+          "sociology_anthropology": 1,
+          "lived_experience_critical": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 11,
+      "clinical_psychology": 8,
+      "neuroscience_genetics": 9,
+      "sociology_anthropology": 2,
+      "philosophy_of_psychiatry": 3,
+      "epidemiology_public_health": 9,
+      "lived_experience_critical": 2
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.412,
+          0.227,
+          0.067,
+          0.017,
+          0.084,
+          0.193,
+          0.0
+        ],
+        [
+          0.286,
+          0.532,
+          0.0,
+          0.104,
+          0.0,
+          0.078,
+          0.0
+        ],
+        [
+          0.106,
+          0.309,
+          0.457,
+          0.074,
+          0.011,
+          0.043,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.467,
+          0.067,
+          0.267,
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.397,
+          0.103,
+          0.044,
+          0.088,
+          0.074,
+          0.294,
+          0.0
+        ],
+        [
+          0.429,
+          0.429,
+          0.0,
+          0.0,
+          0.0,
+          0.143,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          49,
+          27,
+          8,
+          2,
+          10,
+          23,
+          0
+        ],
+        [
+          22,
+          41,
+          0,
+          8,
+          0,
+          6,
+          0
+        ],
+        [
+          10,
+          29,
+          43,
+          7,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1,
+          4,
+          3,
+          0,
+          0
+        ],
+        [
+          27,
+          7,
+          3,
+          6,
+          5,
+          20,
+          0
+        ],
+        [
+          6,
+          6,
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.412,
+        "clinical_psychology": 0.532,
+        "neuroscience_genetics": 0.457,
+        "philosophy_of_psychiatry": 0.2,
+        "epidemiology_public_health": 0.294,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 59.7,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.309,
+          "count": 29
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.397,
+          "count": 27
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.227,
+          "count": 27
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.193,
+          "count": 23
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.286,
+          "count": 22
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.106,
+          "count": 10
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "philosophy_of_psychiatry",
+          "citation_share": 0.084,
+          "count": 10
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.104,
+          "count": 8
+        }
+      ],
+      "resolved_reference_edges": 387,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.425,
+      "psycho": 0.357,
+      "social": 0.218
+    },
+    "bps_by_discipline": {
+      "psychiatry": {
+        "bio": 0.45,
+        "psycho": 0.359,
+        "social": 0.191
+      },
+      "epidemiology_public_health": {
+        "bio": 0.5,
+        "psycho": 0.217,
+        "social": 0.283
+      },
+      "neuroscience_genetics": {
+        "bio": 0.744,
+        "psycho": 0.172,
+        "social": 0.084
+      },
+      "clinical_psychology": {
+        "bio": 0.169,
+        "psycho": 0.662,
+        "social": 0.169
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.193,
+        "psycho": 0.463,
+        "social": 0.344
+      },
+      "sociology_anthropology": {
+        "bio": 0.15,
+        "psycho": 0.25,
+        "social": 0.6
+      },
+      "lived_experience_critical": {
+        "bio": 0.15,
+        "psycho": 0.525,
+        "social": 0.325
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.25,
+        "psycho": 0.55,
+        "social": 0.2
+      },
+      "2000–2014": {
+        "bio": 0.487,
+        "psycho": 0.212,
+        "social": 0.301
+      },
+      "2015–Present": {
+        "bio": 0.415,
+        "psycho": 0.384,
+        "social": 0.201
+      }
+    },
+    "evidence_pyramid": {
+      "meta_analysis": 9,
+      "epidemiological_cohort": 2,
+      "review_or_commentary": 20,
+      "genetics_gwas": 2,
+      "rct": 2,
+      "philosophical_conceptual": 3,
+      "systematic_review": 5,
+      "qualitative": 1
+    },
+    "weird_analysis": {
+      "weird_pct": 93.0,
+      "non_weird_pct": 7.0,
+      "unknown_geo_count": 1,
+      "known_geo_count": 43,
+      "by_region": {
+        "North America": 18,
+        "Western & Northern Europe": 17,
+        "Southern & Eastern Europe": 2,
+        "Oceania": 2,
+        "South Asia": 1,
+        "East & Southeast Asia": 1,
+        "Middle East & North Africa": 1,
+        "Sub-Saharan Africa": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 15
+        },
+        {
+          "country": "GB",
+          "count": 7
+        },
+        {
+          "country": "CH",
+          "count": 3
+        },
+        {
+          "country": "CA",
+          "count": 3
+        },
+        {
+          "country": "DE",
+          "count": 2
+        },
+        {
+          "country": "SE",
+          "count": 2
+        },
+        {
+          "country": "IT",
+          "count": 2
+        },
+        {
+          "country": "AU",
+          "count": 2
+        },
+        {
+          "country": "IN",
+          "count": 1
+        },
+        {
+          "country": "NO",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 39,
+      "active_debate": 5
+    },
+    "validity_index": 69.0,
+    "controversy_index": 90.6,
+    "comorbidity_updates": [
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-8C82207524"
+        ]
+      },
+      {
+        "target_id": "tourette_disorder",
+        "target_name": "Tourette's Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-5A6BFD61B0",
+          "P-7955FE5CF7"
+        ]
+      },
+      {
+        "target_id": "anorexia_nervosa",
+        "target_name": "Anorexia Nervosa",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-5A6BFD61B0"
+        ]
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-72E661EF9B"
+        ]
+      },
+      {
+        "target_id": "maladaptive_daydreaming",
+        "target_name": "Maladaptive Daydreaming",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-AFAD5C6BB5"
+        ]
+      },
+      {
+        "target_id": "autism_spectrum_disorder",
+        "target_name": "Autism Spectrum Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 9.0,
+        "likelihood_score": 0.4,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-F651D720DA"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-28T21:16:53.511996+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "adhd__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "adhd",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Included in ENIGMA comparative neuroimaging study of psychiatric disorders",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-1A6E7DD617",
+        "P-AFAD5C6BB5",
+        "P-E2BAF7167A"
+      ],
+      "updated_at": "2026-12-28T14:48:53.961211+00:00"
+    },
+    {
+      "id": "obsessive_compulsive_disorder__comorbid_with__tourette_disorder",
+      "source_id": "tourette_disorder",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": 10.5,
+      "co_occurrence_pct": 40.0,
+      "directionality": "bidirectional",
+      "description": "Shared genetic risk with OCD in twin and genome-wide studies",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-5A6BFD61B0",
+        "P-7955FE5CF7"
+      ],
+      "updated_at": "2026-12-28T21:16:53.375005+00:00"
+    },
+    {
+      "id": "anorexia_nervosa__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "anorexia_nervosa",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 5.8,
+      "co_occurrence_pct": 30.0,
+      "directionality": "bidirectional",
+      "description": "Shared genetic risk with OCD in twin and genome-wide studies",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-5A6BFD61B0"
+      ],
+      "updated_at": "2026-12-28T21:16:53.375023+00:00"
+    },
+    {
+      "id": "maladaptive_daydreaming__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "obsessive_compulsive_disorder",
+      "target_id": "maladaptive_daydreaming",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Positively correlated with OCD across 40 studies (n=24,977)",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-AFAD5C6BB5"
+      ],
+      "updated_at": "2026-12-28T21:16:53.375050+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "major_depressive_disorder",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 4.6,
+      "co_occurrence_pct": 42.0,
+      "directionality": "bidirectional",
+      "description": "Commonest mood disorder comorbidity, predominating in adults",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-8C82207524"
+      ],
+      "updated_at": "2026-12-28T21:16:53.374968+00:00"
+    },
+    {
+      "id": "obsessive_compulsive_disorder__comorbid_with__schizophrenia",
+      "source_id": "schizophrenia",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 4.8,
+      "co_occurrence_pct": 13.0,
+      "directionality": "bidirectional",
+      "description": "Noted as substantially overlapping and comorbid with OCD",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-72E661EF9B"
+      ],
+      "updated_at": "2026-12-28T21:16:53.375037+00:00"
+    },
+    {
+      "id": "autism_spectrum_disorder__comorbid_with__obsessive_compulsive_disorder",
+      "source_id": "autism_spectrum_disorder",
+      "target_id": "obsessive_compulsive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.4,
+      "odds_ratio": 5.2,
+      "co_occurrence_pct": 9.0,
+      "directionality": "bidirectional",
+      "description": "Pooled 9% (95% CI 7-10%) co-occurring OCD prevalence in autism across 96 meta-analyzed studies",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-F651D720DA"
+      ],
+      "updated_at": "2026-12-28T21:16:53.375071+00:00"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "anorexia_nervosa",
+  "base": {
+    "diagnosis_id": "anorexia_nervosa",
+    "run_id": "wave0_anorexia_ner",
+    "overall_score": 89.9,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 166,
+      "citations_valid": 166,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 51,
+      "quotes_verified": 51,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Peak onset occurs in adolescence (global feeding/eating disorder peak 15.5 years; median 18 years; 82.4% before age 25), within an overall eating-disorder lifetime prevalence of 2%–5% and up to 0.3% lifetime AN diagnosis in males (repaired from original uncited 'lifetime prevalence near 1.2%').",
+          "cited_paper_id": "P-0BEB7C7F4B",
+          "verdict": "supported",
+          "note": "Original draft attributed an uncited 'lifetime prevalence near 1.2%' to P-0BEB7C7F4B (onset meta-analysis) and P-291BAA0B29 (male AN: up to 0.3%); post-repair wording now accurately reflects P-0BEB7C7F4B, P-FBED0595C1 (2%–5% all eating disorders), and P-291BAA0B29."
+        },
+        {
+          "module_id": "overview",
+          "claim": "Anorexia nervosa carries the highest mortality rate among psychiatric illnesses (6x elevated in affected males) and, alongside bulimia nervosa, was the sole mental disorder modeled as an underlying cause of death in GBD 2019 (17,361.5 eating-disorder YLLs).",
+          "cited_paper_id": "P-FE08BD579D",
+          "verdict": "supported",
+          "note": "Directly corroborated by verbatim quotes across P-FE08BD579D (only AN and BN modeled for deaths/YLLs; 17,361.5 eating-disorder YLLs), P-8141C4ED24 (highest psychiatric mortality rate), and P-291BAA0B29 (6-times higher male mortality)."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "GWAS have identified eight genome-wide significant loci showing both psychiatric and metabolic/anthropometric correlations alongside 109 cross-disorder pleiotropic loci.",
+          "cited_paper_id": "P-73B4299F61",
+          "verdict": "supported",
+          "note": "Matches P-73B4299F61 (review reporting eight significant AN loci with psychiatric and metabolic correlations) and P-A9F3A56515 (109 cross-disorder pleiotropic loci across eight disorders including AN), though no primary AN GWAS paper itself is in the corpus."
+        },
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "Fertile interfaces connect Mendelian randomization genomics, interpersonal suicide theory, bioethical autonomy analysis, and philosophy of interoceptive bodily awareness.",
+          "cited_paper_id": "P-8F50F63D5A",
+          "verdict": "overstated",
+          "note": "While P-D39AB6DEFF explicitly applies autonomy ethics to anorexia nervosa, P-8F50F63D5A (MR-Base platform), P-F698CBD99C (general Interpersonal Theory of Suicide), and P-944D2E6425 (generic SEP Bodily Awareness article) are domain-general works not empirically applied to AN in the corpus, overstating demonstrated interdisciplinary integration."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Renourishment plus family-based therapy—where maternal and paternal warmth predict recovery—is first-line for adolescents, while inpatient programs create 'living in a bubble' tensions.",
+          "cited_paper_id": "P-47EB2D8050",
+          "verdict": "supported",
+          "note": "Supported by P-47EB2D8050 (86-adolescent FBT RCT showing low baseline high-EE at 32.9% and maternal warmth p=.014 predicting outcome), P-DD1C0C7596 (nutritional rehabilitation + FBT first-line), and P-B1E2B8722A (11 qualitative inpatient studies, N=159)."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "First-person accounts reject low-BMI gatekeeping and 'chronic' or 'terminal' labels in favor of 'severe and enduring' framing.",
+          "cited_paper_id": "P-B20A76DAFA",
+          "verdict": "supported",
+          "note": "Accurately reflects P-B20A76DAFA (N=11 women preferring 'severe and enduring' over 'chronic' and disliking low-weight definitions), P-A60305424F (N=7 'not sick enough' study), and P-CBF20BF369 (first-person critique of 'terminal anorexia'), though drawn from very small Western qualitative samples."
+        },
+        {
+          "module_id": "discipline_perspectives:sociology_anthropology",
+          "claim": "Examines gendered stereotypes obscuring male and LGBTQ+ eating disorders, sensationalistic UK news tweets, and evolutionary appearance pressures.",
+          "cited_paper_id": "P-DAECD8C30C",
+          "verdict": "supported",
+          "note": "Supported by P-DAECD8C30C (332 UK newspaper tweets showing sensationalistic imagery), P-291BAA0B29 (male AN), and P-FBED0595C1 (gender/sexual minority disparities), though sociology/anthropology also includes an off-topic AI-in-higher-education review (P-2F3E875C56) not mentioned in the synthesis."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "'Terminal Anorexia' diagnostic subtype proposal lacks agreed definition or prognostic validity and is widely rejected as iatrogenic, while Evolutionary Sexual-Selection hypothesis is evaluated via a 37-culture mate-preference survey.",
+          "cited_paper_id": "P-CBF20BF369",
+          "verdict": "partially_supported",
+          "note": "The critique of 'terminal anorexia' accurately mirrors P-CBF20BF369, but no primary proponent paper proposing clinical criteria for terminal AN is in the corpus, making representation one-sided; similarly, P-6D557E2535 (Buss 1989) is a general mate-preference study rather than a clinical anorexia study."
+        }
+      ],
+      "disciplinary_balance_score": 77.0,
+      "disciplinary_balance_note": "The draft thoughtfully integrates metabo-psychiatric genomics, adolescent clinical care, applied bioethics (autonomy and harm reduction), feminist philosophy, and an unusually rich set of eight lived-experience qualitative studies while exposing psychiatry's extreme insularity (82.4% self-citation). Balance is constrained by tiny clinical psychology coverage (only 2 papers, zero adult psychotherapy RCTs) and reliance on generic/off-topic epidemiology and methodology papers.",
+      "fringe_fairness_score": 80.0,
+      "fringe_fairness_note": "Distinguishes mainstream metabo-psychiatric/FBT consensus (29 papers), active clinical-ethical debates (13 papers: SEAN harm reduction, weight-inclusive non-BMI criteria, gut-brain dysbiosis), historical evolutionary framing, and the contested 'terminal anorexia' proposal without false equivalence. However, 'terminal anorexia' is represented exclusively through a critical lived-experience commentary (P-CBF20BF369) with no primary clinical proponent paper in the corpus, and Buss's general mate-preference survey (P-6D557E2535) stands in for clinical evolutionary AN models.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor surgical repair applied (revision_count=1): Overview originally attributed an uncited 'lifetime prevalence near 1.2%' to onset meta-analysis P-0BEB7C7F4B and male-AN review P-291BAA0B29; Overview was repaired to cite corpus-verified eating-disorder lifetime prevalence (2%–5%, P-FBED0595C1) and male AN prevalence (up to 0.3%, P-291BAA0B29) and re-verified.",
+      "Interdisciplinary Interfaces takeaway overstates actual integration by citing domain-general papers not empirically applied to AN in the corpus (MR-Base P-8F50F63D5A, Interpersonal Theory of Suicide P-F698CBD99C, SEP Bodily Awareness P-944D2E6425).",
+      "The heterodox 'terminal anorexia' proposal is assessed solely via critic P-CBF20BF369 without a primary proponent paper in the corpus, limiting symmetric primary-source verification of proponents' exact criteria and clinical caveats.",
+      "Lived-experience generalizations ('First-person accounts reject...') rest on small Western samples (n=7 to n=11 in single studies; n=159 in inpatient meta-synthesis), appropriately noted in Discipline Perspectives but phrased broadly in Key Takeaways."
+    ],
+    "limitations": [
+      "Substantial corpus dilution by off-topic or generic mega-papers (~15 of 44 papers): includes completely off-topic papers on bacterial antimicrobial resistance (P-F2B1354BE9) and AI in higher education (P-2F3E875C56), six generic all-cause GBD mortality/YLD papers, REDCap software (P-6F757E3E15), MR-Base (P-8F50F63D5A), neuroscience power critique (P-8415EC2E38), Buss's general mate-preference study (P-6D557E2535), and generic suicide/SEP entries.",
+      "Severe clinical-trial omissions: clinical psychology has only 2 papers (1 adolescent FBT expressed-emotion trial, P-47EB2D8050, plus general suicide theory), leaving adult AN psychotherapy RCTs (CBT-E, MANTRA, SSCM), pharmacotherapy trials (e.g., olanzapine), and primary AN GWAS papers absent from the corpus.",
+      "Extreme WEIRD concentration (97.6% WEIRD vs. 2.4% non-WEIRD—the highest among these flagship dossiers), with non-Western scholarship restricted to a single 16-clinician Taiwanese pediatric ward interview study (P-CB0E80E1A5) and zero non-Western patient or community epidemiological cohorts.",
+      "Small empirical median sample size (N=86) and structural vital-registration gaps (27 countries with zero vital registration data; GBD YLLs under-capturing suicide and medical-complication mortality in AN)."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:05:58.293019+00:00"
+  },
+  "tiers": {}
+}

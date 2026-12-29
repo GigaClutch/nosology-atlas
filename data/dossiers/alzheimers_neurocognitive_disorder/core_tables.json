@@ -1,0 +1,165 @@
+{
+  "diagnosis_id": "alzheimers_neurocognitive_disorder",
+  "run_id": "wave0_alzheimers_n",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Manages AD across diagnostic evaluation, primary-care disclosure, neuropsychiatric symptoms (BPSD), MCI subtyping, and the bidirectional interface between midlife/late-life depression and dementia.",
+      "primary_methods": "Clinical practice guidelines (DETeCD-ADRD), DSM-5/ICD-11 nosological audits, BPSD treatment reviews, and clinical-behavioral staging frameworks.",
+      "blind_spots": "Frequent off-label pharmacotherapy and limited stringent trial evidence for both symptomatic drugs and holistic integration of anti-amyloid antibodies.",
+      "key_citations": [
+        "P-68F46004DC",
+        "P-51751BFAA3",
+        "P-04EA390818",
+        "P-803E6E1DFE",
+        "P-5D4C07E0BF",
+        "P-75807AE326"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Characterizes normative vs. pathological cognitive trajectories, linguistic heterogeneity, modern technological IADL decline, and multidomain lifestyle, psychoeducational, or VR interventions.",
+      "primary_methods": "Normative neuropsychological cohorts (Framingham), aphasia/IADL psychometrics, phase 2 behavioral/lifestyle RCTs, and VR pilot trials.",
+      "blind_spots": "Non-pharmacological trials remain underpowered (N = 17–51) with short follow-up windows, while standard cognitive/IADL batteries require continual modernization.",
+      "key_citations": [
+        "P-CA29C16458",
+        "P-2B104C4EBC",
+        "P-B36240A9D7",
+        "P-0C761AD9B5",
+        "P-5B90BA6A5C",
+        "P-6A4D8AC66E"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Defines AD through amyloid-β/tau neuropathology, monogenic EOAD vs. polygenic APOE ε4 LOAD architecture, tau-PET neuropsychiatric mapping, EEG/retinal/MRI biomarkers, and nonlinear cellular inflection points.",
+      "primary_methods": "PET/MRI neuroimaging, CSF/plasma biomarker assays, GWAS/co-expression networks (WGCNA), Cochrane diagnostic/therapeutic meta-analyses, and rodent translational paradigms.",
+      "blind_spots": "Persistent pathology-symptom dissociation, over-reliance on industry-funded amyloid-lowering trials, and high bias in single-modality structural MRI prediction.",
+      "key_citations": [
+        "P-49A9EE44B5",
+        "P-865B4A36DE",
+        "P-FFCC5DDA65",
+        "P-28EF19AA4C",
+        "P-A2A4F16088",
+        "P-D6D18F9E38",
+        "P-38F0CA3C65"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Situates ADRD within life-course structural power systems (racism, classism, sexism, homophobia) and cultural caregiving ideologies that redistribute massive unpaid care burdens onto families.",
+      "primary_methods": "Bronfenbrenner ecological macrosystem synthesis, systematic reviews of caregiving ideologies and financial strain.",
+      "blind_spots": "Small volume of dedicated empirical ADRD studies (2 papers in corpus), underscoring systematic underfunding of structural-determinant cohort data.",
+      "key_citations": [
+        "P-47E52546BC",
+        "P-D3C322EDE9"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Examines how progressive episodic memory loss and cognitive decline challenge Lockean mental-property accounts of personhood, numerical persistence, and individualistic vs. extended/collective memory.",
+      "primary_methods": "Analytic philosophy of personal identity, metaphysics and taxonomy of memory, conceptual synthesis.",
+      "blind_spots": "Rarely engages directly with clinical staging biomarkers, caregiver dyad pragmatics, or health-system diagnostic pathways.",
+      "key_citations": [
+        "P-FD6D7E8316",
+        "P-AC362D1B39"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global aging-driven non-fatal YLD expansion, prospective biobank risk stratification (UK Biobank), competing chronic-disease mortality declines, and socioeconomic/racial health gaps.",
+      "primary_methods": "Global Burden of Disease Bayesian meta-regression (DisMod-MR), national surveillance registries, and 500,000-person prospective biobank cohorts.",
+      "blind_spots": "High disciplinary isolation (75.2% self-citation rate) and predominantly WEIRD biobank/registry data limiting generalizability to low-resource settings.",
+      "key_citations": [
+        "P-88D8A2924B",
+        "P-811487551D",
+        "P-A037286725",
+        "P-43401B0CEC",
+        "P-7D8BC6A6C6"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Foregrounds person-centered relational care and first-hand voices of people living with AD and family caregivers to build realistic health-state descriptions for clinical practice and economic evaluation.",
+      "primary_methods": "Stakeholder focus groups (persons with AD, caregivers, clinicians), thematic framework analysis, and person-centered care practice reviews.",
+      "blind_spots": "Limited large-scale longitudinal outcome trials quantifying person-centered interventions, and reliance on public proxy HRQoL ratings in advanced dementia.",
+      "key_citations": [
+        "P-ACA5B8DD45",
+        "P-ED23B34E05"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Biomarker-Integrated Amyloid/Tau Neuropathological Spectrum (NIA-AA)",
+      "tier": "mainstream_consensus",
+      "core_claim": "AD comprises a decades-long pathophysiological continuum defined by extracellular Aβ plaques, intracellular hyperphosphorylated tau tangles, and neurodegeneration spanning preclinical, MCI, and amnestic or non-amnestic dementia phases.",
+      "evidence_status": "Strongly supported by genetics (PSEN1/PSEN2/APP/APOE ε4), in vivo PET/CSF tracking (tau-PET linking specifically to NPS), and clinicopathological validation, though pathology-symptom overlap remains imperfect.",
+      "mainstream_response": "Serves as the dominant clinical-research staging framework (NIA-AA, DETeCD-ADRD), with clinical syndrome assessment still anchoring routine primary care.",
+      "citations": [
+        "P-49A9EE44B5",
+        "P-865B4A36DE",
+        "P-F947CB01D1",
+        "P-D6D18F9E38",
+        "P-68F46004DC"
+      ]
+    },
+    {
+      "theory_name": "Nonlinear Biological Inflection-Point & Homeostatic Resilience Model",
+      "tier": "active_debate",
+      "core_claim": "Rejects a simple linear amyloid-to-tau-to-dementia cascade, proposing instead threshold-driven cellular phase transitions (notably amyloid-induced tau phosphorylation) accumulating as a tissue mosaic until homeostatic resilience collapses.",
+      "evidence_status": "High-impact 2026 Nature synthesis reconciling why extensive amyloid deposition often occurs without dementia and unifying familial and sporadic AD mechanisms; awaits longitudinal biomarker testing.",
+      "mainstream_response": "Rapidly gaining traction in molecular neuroscience as a corrective to linear amyloid-cascade assumptions and modest anti-amyloid clinical trial results.",
+      "citations": [
+        "P-FFCC5DDA65",
+        "P-6ACF0CA0DC"
+      ]
+    },
+    {
+      "theory_name": "Anti-β-Amyloid Monoclonal Antibody Disease Modification",
+      "tier": "active_debate",
+      "core_claim": "Passive immunotherapy (aducanumab, lecanemab, donanemab) clearing CNS amyloid burden slows clinical progression in MCI and mild AD dementia.",
+      "evidence_status": "2026 Cochrane review (17 industry-funded RCTs, N = 20,342) finds little to no 18-month cognitive/global severity difference (ADAS-Cog SMD -0.11; CDR-SB SMD -0.12) alongside substantial ARIA-E (~42% in ApoE4 carriers on aducanumab) and ARIA-H hemorrhage risks including fatalities.",
+      "mainstream_response": "Deeply controversial among dementia specialists balancing regulatory approvals against marginal clinical effect sizes, MRI safety infrastructure, and holistic care priorities.",
+      "citations": [
+        "P-28EF19AA4C",
+        "P-A2A4F16088",
+        "P-04EA390818"
+      ]
+    },
+    {
+      "theory_name": "Intensive Multidomain Lifestyle Modification in Established Early AD",
+      "tier": "active_debate",
+      "core_claim": "Comprehensive diet, exercise, stress-management, and social interventions can stabilize or improve cognition and raise plasma Aβ42/40 ratios within 20 weeks in MCI/early AD, operating largely via non-amyloid pathways.",
+      "evidence_status": "Supported epidemiologically (~40% modifiable dementia burden) and by a 2024 phase 2 RCT (N = 51) showing CGIC, CDR-SB, CDR-G, microbiome, and Aβ42/40 improvements, though constrained by small N, short duration, and retrospective registration.",
+      "mainstream_response": "Lifestyle prevention is mainstream consensus for risk reduction, whereas claims of reversing or halting established AD dementia remain actively debated pending large blinded phase 3 trials.",
+      "citations": [
+        "P-CA29C16458",
+        "P-B36240A9D7"
+      ]
+    },
+    {
+      "theory_name": "Ecological Macrosystem & Structural Determinants Framework of ADRD",
+      "tier": "active_debate",
+      "core_claim": "Structural power systems—racism, classism, sexism, and socioeconomic inequality—accrue across the life course as fundamental upstream drivers of ADRD risk and outcome disparities.",
+      "evidence_status": "Backed by broader population mortality disparity data and emerging ecological syntheses, yet empirically understudied in traditional biomarker-centric ADRD cohorts.",
+      "mainstream_response": "Increasingly recognized by major dementia associations, though still underrepresented relative to biomedical research funding.",
+      "citations": [
+        "P-47E52546BC",
+        "P-43401B0CEC",
+        "P-D3C322EDE9"
+      ]
+    },
+    {
+      "theory_name": "1984 NINCDS-ADRDA Clinical-Exclusionary Diagnosis Model",
+      "tier": "historical",
+      "core_claim": "Defined AD strictly as an insidious amnestic dementia diagnosed clinically by excluding other systemic/neurological causes, maintaining that laboratory tests could not positively establish AD antemortem.",
+      "evidence_status": "Achieved 81% sensitivity and 70% specificity across clinicopathological studies over 27 years, but omitted preclinical stages, non-amnestic AD variants, and antemortem fluid/imaging biomarkers.",
+      "mainstream_response": "Historically foundational and formally superseded by the 2011 NIA-AA biomarker-informed criteria while preserving core clinical assessment in primary care.",
+      "citations": [
+        "P-75807AE326",
+        "P-49A9EE44B5"
+      ]
+    }
+  ]
+}

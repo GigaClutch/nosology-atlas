@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "insomnia_disorder",
+  "run_id": "wave0_insomnia_dis",
+  "updated_at": "2026-12-28T21:23:44.937381+00:00",
+  "manifest_sha256": "3e9152bb71521f3d6a0330b2157dfda4ad90abf8076f45b2d28c815bbbe456fa",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 75.0,
+  "controversy_index": 95.0,
+  "bps_overall": {
+    "bio": 0.357,
+    "psycho": 0.443,
+    "social": 0.2
+  },
+  "interdisciplinary_cohesion": 69.9,
+  "audit_score": 91.9,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "76cf5ab76c94e5592cc0a067b83b8c88c563b08878a035c8415aca2dac376daa",
+      "word_count": 2627,
+      "generated_at": "2026-12-28T21:23:44.931562+00:00",
+      "audit_score": 91.9,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "476e370e3ec92ce006ef2afa3fe92dbc9da9bbc06701ad75a630f23682655b6c",
+      "word_count": 7402,
+      "generated_at": "2026-12-28T21:15:33.662476+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "851ba195aedb488a3b9e3152117a5859330fc40d5e2c453c68e927b03d148252",
+      "word_count": 294,
+      "generated_at": "2026-12-28T21:15:33.641609+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "05028441a328686a35c925ded66b320a9b4ba689df3c04fa69718ce537d0956e",
+      "word_count": 0,
+      "generated_at": "2026-12-28T21:23:44.932301+00:00",
+      "audit_score": 91.9,
+      "audit_grade": "A"
+    }
+  }
+}

@@ -1,0 +1,679 @@
+{
+  "diagnosis_id": "social_anxiety_disorder",
+  "run_id": "wave0_social_anxie",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "social_anxiety_disorder",
+    "run_id": "wave0_social_anxie",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 81582,
+      "median_citations": 0.0,
+      "median_sample_size": 316,
+      "empirical_with_sample_n": 15,
+      "year_min": 1994,
+      "year_max": 2025
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 41,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 57,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1980s",
+        "total": 242,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 1170,
+        "by_discipline": {
+          "epidemiology_public_health": 1,
+          "clinical_psychology": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 4137,
+        "by_discipline": {
+          "neuroscience_genetics": 1,
+          "epidemiology_public_health": 3,
+          "clinical_psychology": 2,
+          "psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 15430,
+        "by_discipline": {
+          "epidemiology_public_health": 1,
+          "psychiatry": 4,
+          "neuroscience_genetics": 5,
+          "philosophy_of_psychiatry": 3,
+          "clinical_psychology": 6,
+          "sociology_anthropology": 2,
+          "lived_experience_critical": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 31783,
+        "by_discipline": {
+          "clinical_psychology": 4,
+          "psychiatry": 4,
+          "neuroscience_genetics": 1,
+          "epidemiology_public_health": 3,
+          "lived_experience_critical": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 9,
+      "clinical_psychology": 13,
+      "neuroscience_genetics": 7,
+      "sociology_anthropology": 2,
+      "philosophy_of_psychiatry": 3,
+      "epidemiology_public_health": 8,
+      "lived_experience_critical": 2
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.458,
+          0.356,
+          0.068,
+          0.051,
+          0.0,
+          0.068,
+          0.0
+        ],
+        [
+          0.081,
+          0.349,
+          0.047,
+          0.337,
+          0.081,
+          0.105,
+          0.0
+        ],
+        [
+          0.545,
+          0.091,
+          0.202,
+          0.01,
+          0.0,
+          0.152,
+          0.0
+        ],
+        [
+          0.467,
+          0.0,
+          0.067,
+          0.267,
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.467,
+          0.067,
+          0.267,
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.253,
+          0.222,
+          0.02,
+          0.111,
+          0.091,
+          0.303,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.5,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          27,
+          21,
+          4,
+          3,
+          0,
+          4,
+          0
+        ],
+        [
+          7,
+          30,
+          4,
+          29,
+          7,
+          9,
+          0
+        ],
+        [
+          54,
+          9,
+          20,
+          1,
+          0,
+          15,
+          0
+        ],
+        [
+          7,
+          0,
+          1,
+          4,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1,
+          4,
+          3,
+          0,
+          0
+        ],
+        [
+          25,
+          22,
+          2,
+          11,
+          9,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.458,
+        "clinical_psychology": 0.349,
+        "neuroscience_genetics": 0.202,
+        "sociology_anthropology": 0.267,
+        "philosophy_of_psychiatry": 0.2,
+        "epidemiology_public_health": 0.303,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 69.6,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.545,
+          "count": 54
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.337,
+          "count": 29
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.253,
+          "count": 25
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.222,
+          "count": 22
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.356,
+          "count": 21
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.152,
+          "count": 15
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.111,
+          "count": 11
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.105,
+          "count": 9
+        }
+      ],
+      "resolved_reference_edges": 375,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.302,
+      "psycho": 0.451,
+      "social": 0.247
+    },
+    "bps_by_discipline": {
+      "epidemiology_public_health": {
+        "bio": 0.181,
+        "psycho": 0.388,
+        "social": 0.431
+      },
+      "psychiatry": {
+        "bio": 0.517,
+        "psycho": 0.372,
+        "social": 0.111
+      },
+      "clinical_psychology": {
+        "bio": 0.085,
+        "psycho": 0.742,
+        "social": 0.173
+      },
+      "neuroscience_genetics": {
+        "bio": 0.75,
+        "psycho": 0.164,
+        "social": 0.086
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.193,
+        "psycho": 0.313,
+        "social": 0.494
+      },
+      "sociology_anthropology": {
+        "bio": 0.075,
+        "psycho": 0.4,
+        "social": 0.525
+      },
+      "lived_experience_critical": {
+        "bio": 0.05,
+        "psycho": 0.425,
+        "social": 0.525
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.125,
+        "psycho": 0.525,
+        "social": 0.35
+      },
+      "2000–2014": {
+        "bio": 0.309,
+        "psycho": 0.418,
+        "social": 0.273
+      },
+      "2015–Present": {
+        "bio": 0.311,
+        "psycho": 0.458,
+        "social": 0.231
+      }
+    },
+    "evidence_pyramid": {
+      "review_or_commentary": 12,
+      "meta_analysis": 10,
+      "neuroimaging": 2,
+      "philosophical_conceptual": 4,
+      "systematic_review": 2,
+      "epidemiological_cohort": 9,
+      "qualitative": 5
+    },
+    "weird_analysis": {
+      "weird_pct": 87.8,
+      "non_weird_pct": 12.2,
+      "unknown_geo_count": 3,
+      "known_geo_count": 41,
+      "by_region": {
+        "North America": 21,
+        "Western & Northern Europe": 13,
+        "East & Southeast Asia": 3,
+        "Oceania": 2,
+        "Other / Multi-region": 1,
+        "Middle East & North Africa": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 21
+        },
+        {
+          "country": "NL",
+          "count": 4
+        },
+        {
+          "country": "DE",
+          "count": 3
+        },
+        {
+          "country": "GB",
+          "count": 3
+        },
+        {
+          "country": "CN",
+          "count": 2
+        },
+        {
+          "country": "NO",
+          "count": 2
+        },
+        {
+          "country": "AU",
+          "count": 2
+        },
+        {
+          "country": "JP",
+          "count": 1
+        },
+        {
+          "country": "CH",
+          "count": 1
+        },
+        {
+          "country": "ET",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 36,
+      "active_debate": 7,
+      "heterodox_minority": 1
+    },
+    "validity_index": 69.0,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "selective_mutism",
+        "target_name": "Selective Mutism",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-8C71BDFFC1"
+        ]
+      },
+      {
+        "target_id": "major_depressive_disorder",
+        "target_name": "Major Depressive Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 55.0,
+        "likelihood_score": 0.68,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-8C71BDFFC1",
+          "P-E933648C5C",
+          "P-A29B77ED04"
+        ]
+      },
+      {
+        "target_id": "generalized_anxiety_disorder",
+        "target_name": "Generalized Anxiety Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-E4AF46DE8B",
+          "P-25A00C825E"
+        ]
+      },
+      {
+        "target_id": "bipolar_ii_disorder",
+        "target_name": "Bipolar II Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.64,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-E933648C5C",
+          "P-E8EBF4C75C"
+        ]
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-D6587A7961"
+        ]
+      },
+      {
+        "target_id": "avoidant_personality_disorder",
+        "target_name": "Avoidant Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 41.5,
+        "likelihood_score": 0.6,
+        "supporting_paper_count": 3,
+        "supporting_paper_ids": [
+          "P-790D8C90EF",
+          "P-B36FDD9E70",
+          "P-8CACE98C43"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-28T21:15:44.230055+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "complex_ptsd__comorbid_with__social_anxiety_disorder",
+      "source_id": "complex_ptsd",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.8,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Psychological interventions not effective for anxiety symptoms; phase-based approaches showed benefit for emotional dysregulation",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-25B1628AE9",
+        "P-DED0A08CCB",
+        "P-C98810D32C",
+        "P-8FD6270C32"
+      ],
+      "updated_at": "2026-12-28T14:57:48.117480+00:00"
+    },
+    {
+      "id": "social_anxiety_disorder__comorbid_with__specific_phobia",
+      "source_id": "specific_phobia",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.72,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Childhood anxiety disorders are highly comorbid in clinical trial samples",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A40E8A1E3D",
+        "P-B21C14841A",
+        "P-F365FC9776"
+      ],
+      "updated_at": "2026-12-28T21:14:23.178333+00:00"
+    },
+    {
+      "id": "major_depressive_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "major_depressive_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.68,
+      "odds_ratio": 4.5,
+      "co_occurrence_pct": 55.0,
+      "directionality": "bidirectional",
+      "description": "Frequently comorbid alongside social phobia in selective mutism.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-8C71BDFFC1",
+        "P-E933648C5C",
+        "P-A29B77ED04"
+      ],
+      "updated_at": "2026-12-28T21:15:44.086198+00:00"
+    },
+    {
+      "id": "bipolar_ii_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "social_anxiety_disorder",
+      "target_id": "bipolar_ii_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "High comorbidity of anxiety disorders including SAD reported in bipolar disorders.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-E933648C5C",
+        "P-E8EBF4C75C"
+      ],
+      "updated_at": "2026-12-28T21:15:44.086246+00:00"
+    },
+    {
+      "id": "generalized_anxiety_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "generalized_anxiety_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.64,
+      "odds_ratio": 5.2,
+      "co_occurrence_pct": 36.0,
+      "directionality": "bidirectional",
+      "description": "Commonly co-occur with social phobia as the 'pediatric anxiety triad'.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-E4AF46DE8B",
+        "P-25A00C825E"
+      ],
+      "updated_at": "2026-12-28T21:15:44.086225+00:00"
+    },
+    {
+      "id": "avoidant_personality_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "social_anxiety_disorder",
+      "target_id": "avoidant_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.6,
+      "odds_ratio": null,
+      "co_occurrence_pct": 41.5,
+      "directionality": "bidirectional",
+      "description": "In community studies ~2/3 of AVPD cases do not meet SAD criteria (~33% overlap); clinical samples report 29% (MDD sample) to 48% (PD day hospital) SAD overlap in AVPD.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-790D8C90EF",
+        "P-B36FDD9E70",
+        "P-8CACE98C43"
+      ],
+      "updated_at": "2026-12-28T21:15:44.086420+00:00"
+    },
+    {
+      "id": "selective_mutism__comorbid_with__social_anxiety_disorder",
+      "source_id": "social_anxiety_disorder",
+      "target_id": "selective_mutism",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Very often co-occurs with social phobia and depression.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-8C71BDFFC1"
+      ],
+      "updated_at": "2026-12-28T21:15:44.086135+00:00"
+    },
+    {
+      "id": "panic_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "social_anxiety_disorder",
+      "target_id": "panic_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Substantial cumulative impairment as number of co-occurring anxiety disorders increases (P < 0.001).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-D6587A7961"
+      ],
+      "updated_at": "2026-12-28T21:15:44.086267+00:00"
+    },
+    {
+      "id": "insomnia_disorder__comorbid_with__social_anxiety_disorder",
+      "source_id": "insomnia_disorder",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Grouped directly with insomnia as a unified 'anxiety and insomnia' factor in the 28-item General Health Questionnaire.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-591CA207B0"
+      ],
+      "updated_at": "2026-12-28T21:15:33.521346+00:00"
+    },
+    {
+      "id": "adhd__comorbid_with__social_anxiety_disorder",
+      "source_id": "adhd",
+      "target_id": "social_anxiety_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.39,
+      "odds_ratio": null,
+      "co_occurrence_pct": 6.5,
+      "directionality": "bidirectional",
+      "description": "Girls with ADHD at increased risk for anxiety",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-1A2391749D",
+        "P-CBB9DD2238",
+        "P-A64AD3458A",
+        "P-AFAD5C6BB5",
+        "P-E2BAF7167A",
+        "P-FB418F9502",
+        "P-CB61C5180D"
+      ],
+      "updated_at": "2026-12-28T14:48:53.961134+00:00"
+    }
+  ]
+}

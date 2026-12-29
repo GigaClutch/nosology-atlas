@@ -1,0 +1,168 @@
+{
+  "diagnosis_id": "autism_spectrum_disorder",
+  "run_id": "wave0_autism_spect",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Heterogeneous neurodevelopmental syndrome sitting at the severe tail of continuous social-communication traits, marked by extensive psychiatric and medical comorbidity and treated via multimodal behavioral and symptom-targeted care.",
+      "primary_methods": "DSM-5 diagnostic reviews, Cochrane pharmacotherapy systematic reviews, prospective clinical comorbidity cohorts, and stratified precision-therapeutics appraisals.",
+      "blind_spots": "Low social-environmental weighting (11.9% social BPS), lack of FDA-approved core-symptom pharmacotherapies, predominantly low-certainty drug trial evidence, and risk of subtype-research stagnation after DSM-5 consolidation.",
+      "key_citations": [
+        "P-4495DD12ED",
+        "P-5D58343B17",
+        "P-2B689EC0E0",
+        "P-40CEFF72FB",
+        "P-2A1BA672BD"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Developmental profile of social-communication, executive, sensory, and emotional regulation differences requiring sensory-adapted environments, behavioral/music interventions, and careful comorbidity assessment.",
+      "primary_methods": "Behavioral intervention appraisals (ABA), PRISMA systematic reviews, transdiagnostic meta-analyses, and neuropsychological/caregiver assessment cohorts.",
+      "blind_spots": "Weak construct validity and specificity of traditional executive-function tests, frequent failure to control for co-occurring ADHD, and unresolved ethical conflict over normalizing ABA targets.",
+      "key_citations": [
+        "P-317DFF4643",
+        "P-0EA068AC5A",
+        "P-8555CC139D",
+        "P-5752264F92",
+        "P-5C92857A65"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Highly heritable, etiologically diverse neurodevelopmental continuum spanning rare penetrant monogenic/CNV variants (SCN2A, 16p11.2, CDH8) and highly pleiotropic prenatal polygenic risk.",
+      "primary_methods": "Mega-scale GWAS and cross-disorder meta-analyses, exome constraint databases (gnomAD), translational rodent behavioral assays, and emerging gut-brain/neuroimmune reviews.",
+      "blind_spots": "Overwhelming biological narrowing (86.9% bio, 6.2% social BPS; 44.2% self-citation), European-ancestry GWAS bias, animal-to-human translation gaps in microbiome studies, and occasional fringe heavy-metal claims.",
+      "key_citations": [
+        "P-70F6402F4A",
+        "P-A9F3A56515",
+        "P-F2E91789C7",
+        "P-FEDAA22C14",
+        "P-5F45B8ACAE"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Historically malleable diagnostic category whose surging prevalence reflects cultural shifts toward inclusion, harm avoidance, masking narratives, and identity-seeking self-diagnosis alongside clinical criteria expansion.",
+      "primary_methods": "Cultural-historical critique of diagnostic thresholds, conceptual analysis of identity formation, and synthesis of childhood- vs. adult-diagnosed divergence.",
+      "blind_spots": "Minimal primary corpus representation (1 of 44 papers; 0.0% self-citation), reliance on conceptual critique rather than large ethnographic samples, and contested reception among late-diagnosed autistic communities.",
+      "key_citations": [
+        "P-A87D3C155C"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Paradigmatic battleground between naturalist medical-deficit conceptions and normative social/neurodiversity models, raising fundamental bioethical questions about language, severity, cognitive assessment, and moral status.",
+      "primary_methods": "Conceptual and historical-epistemological analysis, philosophy of disability (medical vs. social models), and bioethics of cognitive impairment.",
+      "blind_spots": "Heavy social-conceptual weighting (50.0% social, 16.7% bio BPS), limited empirical data generation, and unresolved tension over how purely social models accommodate profound support needs.",
+      "key_citations": [
+        "P-C51631D3C6",
+        "P-DD32C36265",
+        "P-244A676226"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Globally expanding, high-cost non-fatal developmental burden shaped by active surveillance methodologies, healthcare access disparities, registry coding validation, and environmental exposures.",
+      "primary_methods": "Three-level prevalence meta-analyses, CDC ADDM records-review surveillance, Global Burden of Disease Bayesian modeling, Swedish heritability cohorts, and RECORD reporting standards.",
+      "blind_spots": "Highest disciplinary self-citation rate (52.7%), scarce prevalence surveillance in LMICs, underestimation of premature mortality (YLLs) in GBD mental disorder models, and under-validated routine administrative data.",
+      "key_citations": [
+        "P-1B7607CA19",
+        "P-96A82ECF44",
+        "P-FE08BD579D",
+        "P-A9168989BC",
+        "P-3049B9A3B1"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Natural variation in human neurobiology where outward conformity via social camouflaging masks internal autistic experience, motivating a shift from pathology to identity and participatory healthcare reform.",
+      "primary_methods": "Psychometric camouflaging cohorts across sex, gender identity, and diagnostic timing (CAT-Q, N=502) and neurodiversity-in-medicine conceptual frameworks.",
+      "blind_spots": "Underrepresented in corpus volume (2 of 44 papers), reliance on self-report samples largely without co-occurring intellectual disability, and ongoing debate over integrating identity framing with high-need medical care.",
+      "key_citations": [
+        "P-EC8CAE0FCA",
+        "P-481C60F8D2"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Polygenic & Genotype-First Neurodevelopmental Continuum Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "ASD represents the severe tail of a continuous population trait distribution driven by highly heritable, pleiotropic prenatal polygenic risk alongside rare high-penetrance monogenic and CNV variants (e.g., SCN2A, 16p11.2, CDH8) shared across neurodevelopmental disorders.",
+      "evidence_status": "Strongest empirical foundation in the corpus: supported by ASD GWAS (N=46,350), eight-disorder PGC meta-analysis (N=727,126; 109 pleiotropic loci), Swedish heritability reanalyses, and mechanistic SCN2A genotype-phenotype correlations.",
+      "mainstream_response": "Forms the dominant biomedical research paradigm guiding RDoC reconceptualization and stratified precision-medicine trials, though clinical biomarkers remain elusive for non-syndromic ASD.",
+      "citations": [
+        "P-70F6402F4A",
+        "P-A9F3A56515",
+        "P-F2E91789C7",
+        "P-FEDAA22C14",
+        "P-5F45B8ACAE",
+        "P-2B689EC0E0"
+      ]
+    },
+    {
+      "theory_name": "Neurodiversity & Social Model of Disability Paradigm",
+      "tier": "active_debate",
+      "core_claim": "Frames autism as natural neurological heterogeneity rather than a disease to cure, attributing much disability to exclusionary environments, supporting identity-first language and participatory co-production, and recognizing camouflaging behind late diagnosis.",
+      "evidence_status": "Empirically supported on social camouflaging across sex, gender diversity, and adult diagnostic timing (N=502) and grounded in philosophy of disability; increasingly transforming clinical practice toward naturalistic, neurodiversity-affirming models.",
+      "mainstream_response": "Rapidly gaining institutional influence in behavioral therapy and healthcare ethics, though mainstream clinicians and philosophers debate how well a purely normative model addresses severe intellectual disability, self-injury, and high medical support needs.",
+      "citations": [
+        "P-481C60F8D2",
+        "P-EC8CAE0FCA",
+        "P-C51631D3C6",
+        "P-244A676226",
+        "P-5D58343B17"
+      ]
+    },
+    {
+      "theory_name": "Diagnostic Concept Creep & Threshold-Lowering Critique",
+      "tier": "active_debate",
+      "core_claim": "Argues that massive ASD prevalence increases (e.g., 243% in U.S. ADDM since 2000) are substantially driven by broadened criteria, cultural desires for inclusion, harm avoidance, reliance on self-report/masking, and identity-seeking self-diagnosis—producing distinct childhood- vs. adult-diagnosed populations.",
+      "evidence_status": "Backed by global meta-analytic trends showing highest rates in high-income North American records-review surveillance and wide inter-site U.S. variation (13.1–29.3/1,000), though causal attribution to 'misdiagnosis' vs. corrected under-ascertainment remains fiercely contested.",
+      "mainstream_response": "Mainstream epidemiologists acknowledge diagnostic expansion and absent biomarkers complicate prevalence interpretation, while camouflaging researchers counter that adult-diagnosed cohorts reflect genuine previously missed autistic traits.",
+      "citations": [
+        "P-A87D3C155C",
+        "P-A9168989BC",
+        "P-1B7607CA19",
+        "P-96A82ECF44",
+        "P-EC8CAE0FCA"
+      ]
+    },
+    {
+      "theory_name": "Microbiota-Gut-Brain Axis & Therapeutic Dietary Modulation",
+      "tier": "active_debate",
+      "core_claim": "Proposes that gut microbiota perturbations, GI dysfunction, and oxidative stress interact via immune, vagal, and metabolic signaling to influence ASD symptoms, motivating ketogenic, gluten-free/casein-free, antioxidant, and probiotic diets.",
+      "evidence_status": "Preclinical animal models strongly link gut microbes to microglial activation and neurodevelopment, but human translational studies are still ongoing and clinical evidence for therapeutic diets remains explicitly limited.",
+      "mainstream_response": "Recognized as a legitimate emerging translational frontier for GI comorbidities and nutrition, while clinicians caution against unvalidated restrictive diets given elevated food selectivity and nutrient-deficiency risks.",
+      "citations": [
+        "P-CE7813F4B6",
+        "P-E18A225827"
+      ]
+    },
+    {
+      "theory_name": "Environmental Insult & Dynamic Neuroimmune-Microbiome Pathogenesis Model",
+      "tier": "heterodox_minority",
+      "core_claim": "Rejects a static genetic encephalopathy view of autism, proposing instead that ASD arises primarily from environmental insults triggering dynamic nervous-immune-microbiome dysregulation amenable to holistic non-reductionist treatments targeting core features.",
+      "evidence_status": "Advanced via narrative synthesis rather than large controlled clinical trials; explicitly acknowledges that immune maladaptations remain among the most controversial concepts in ASD research.",
+      "mainstream_response": "Mainstream genomics and developmental neuroscience recognize prenatal and immune-related pathways as modest contributors within a predominantly heritable neurodevelopmental architecture, but reject displacing genetic models with sweeping environmental-insult claims.",
+      "citations": [
+        "P-7028D13FF9",
+        "P-A9F3A56515",
+        "P-70F6402F4A"
+      ]
+    },
+    {
+      "theory_name": "Heavy Metal Toxicity, Impaired Methylation & Unified ASD-ADHD Continuum",
+      "tier": "fringe_or_discredited",
+      "core_claim": "Posits that ASD and ADHD share a single pathophysiological origin driven by heavy metal toxicity, impaired methylation, and altered androgen metabolism.",
+      "evidence_status": "Supported only by a selective narrative comparison lacking rigorous epidemiological or causal genetic validation; mainstream reviews conclude ASD and ADHD remain distinct diagnostic categories despite shared heritability and comorbidity.",
+      "mainstream_response": "Broadly rejected by mainstream psychiatric genetics and clinical nosology, which attribute ASD-ADHD overlap to pleiotropic neurodevelopmental genetics rather than heavy metal toxicity.",
+      "citations": [
+        "P-26AD530901",
+        "P-74F3C1ABEC",
+        "P-A9F3A56515"
+      ]
+    }
+  ]
+}

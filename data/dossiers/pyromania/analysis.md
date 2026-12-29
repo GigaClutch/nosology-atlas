@@ -1,0 +1,63 @@
+---
+doc_type: "analysis"
+diagnosis_id: "pyromania"
+name: "Pyromania"
+run_id: "wave0_pyromania"
+validity_index: 55.0
+controversy_index: 50.0
+cross_discipline_index: 63.7
+weird_pct: 84.2
+generated_from_sha256: "c2ea0b9408d0dd33fbbff285dd93992d095e1f2ebc912ef29a89cbf5c2cb7148"
+computed_at: "2026-12-28T21:31:29.698185+00:00"
+---
+
+# Pyromania — Quantitative Data Analysis & Bibliometrics
+
+## Corpus Overview
+
+| Metric | Value |
+|---|---|
+| Total Cataloged Works | 42 |
+| Extracted Works | 0 |
+| Open-Access Full Text | 14 (33.3%) |
+| Median Empirical Sample N | N/A |
+| Corpus Validity Index | 55.0 / 100 |
+| Corpus Controversy Index | 50.0 / 100 |
+| Interdisciplinary Cohesion | 63.7 / 100 (300 resolved links) |
+| WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
+
+## Biopsychosocial Framing by Discipline
+
+| Discipline | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| **Overall Corpus** | 34% | 33% | 33% |
+
+## Multi-Decade Research Trajectory
+
+| Decade | Indexed Works |
+|---|---:|
+| Pre-1970 | 34 |
+| 1970s | 16 |
+| 1980s | 24 |
+| 1990s | 132 |
+| 2000s | 195 |
+| 2010s | 485 |
+| 2020s | 422 |
+
+## Study Design / Evidence Mix
+
+| Study Design | Papers |
+|---|---:|
+| Review Or Commentary | 31 |
+| Philosophical Conceptual | 4 |
+| Epidemiological Cohort | 3 |
+| Meta Analysis | 1 |
+| Systematic Review | 1 |
+| Qualitative | 1 |
+| Historical | 1 |
+
+## Linked Comorbidities & Nosology Edges
+
+| Linked Condition | Relationship | Odds Ratio / Overlap | Source |
+|---|---|---|---|
+| Monomania (Historical Construct) | `HISTORICAL_PREDECESSOR` | 85% | `baseline_nosology` |

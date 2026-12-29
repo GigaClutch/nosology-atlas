@@ -1,0 +1,169 @@
+{
+  "diagnosis_id": "somatic_symptom_disorder",
+  "run_id": "wave0_somatic_symp",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Operationalizes SSD as a consultation-liaison and primary-care psychiatric syndrome defined by distressing somatic symptoms plus positive psychological B-criteria, debating boundaries with medical comorbidity, FND, and ICD-11.",
+      "primary_methods": "Structured diagnostic interviews (SCID-5), nosological DSM-5/ICD-11 comparative audits, clinical case evaluations, and scoping reviews.",
+      "blind_spots": "Risk of overdiagnosing mild-to-moderate SSD in physically ill medical outpatients and under-specifying how to distinguish adaptive illness worry from psychopathology.",
+      "key_citations": [
+        "P-A6FADA13C4",
+        "P-43A187B044",
+        "P-C15F9B69CB",
+        "P-055C152B39",
+        "P-E953243F78",
+        "P-B8EBE82A95"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Models SSD through maladaptive symptom-related cognitions, health anxiety, alexithymia, fear-avoidance, and behavioral checking, positioning CBT and mindfulness as primary therapeutic targets.",
+      "primary_methods": "Psychometric factor analyses (SSD-12, HAS, CSI-24, SSS-CN), case-control meta-analyses, and randomized controlled psychotherapy trials.",
+      "blind_spots": "Overreliance on cross-sectional self-report scales that inflate community prevalence relative to structured interviews, with scarce longitudinal predictive studies.",
+      "key_citations": [
+        "P-E6E7C8AF6E",
+        "P-7FCECC7CD6",
+        "P-91F92FCA8C",
+        "P-1B9D271691",
+        "P-92EB3981FA",
+        "P-80431EE330"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates brain-body signaling through interoceptive predictive processing, autonomic/sleep arousal dysregulation, central sensitization, neuroinflammation (tryptophan-kynurenine pathway), and overlapping functional/organic neural circuits.",
+      "primary_methods": "Neuroimaging (MRI, fMRI, PET), polysomnographic meta-analyses, neurophysiological inhibition assays, and translational mechanistic reviews.",
+      "blind_spots": "Lack of consensus interoceptive taxonomy, absence of disorder-specific diagnostic biomarkers, and tendency toward neurological reductionism that sidelines psychosocial context.",
+      "key_citations": [
+        "P-F51F89546C",
+        "P-39FD6D9104",
+        "P-08C12D7888",
+        "P-3877653402",
+        "P-AABD0D4DC0",
+        "P-57452C2174"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines SSD and health anxiety through public stigma, moralizing causal attributions (work stress vs. lack of willpower), societal medicalization, cyberchondria, and culturally patterned somatic idioms such as Couvade syndrome.",
+      "primary_methods": "Representative population vignette surveys, attribution path modeling, cultural case analysis, and medical-sociology commentary.",
+      "blind_spots": "Vignette surveys capture lay attitudes rather than real-world clinical encounters or longitudinal stigma impacts on symptom chronification.",
+      "key_citations": [
+        "P-656AD703DE",
+        "P-210643F3DC",
+        "P-7C5B5EECE4",
+        "P-0DAFA3BFA2",
+        "P-CBC4393FEF"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates mind-body dualism, the act-object duality of pain without tissue injury, epistemic privilege in first-person bodily awareness, and historical continuities from 19th-century hysteria to contemporary somatic categories.",
+      "primary_methods": "Conceptual analysis, phenomenology of bodily perception, philosophy of mind, and historical-nosological critique.",
+      "blind_spots": "Abstract conceptual analyses rarely supply operational clinical thresholds to guide primary-care triage or resolve B-criteria measurement ambiguity.",
+      "key_citations": [
+        "P-944D2E6425",
+        "P-F5850C4B82",
+        "P-520D60CC8E"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Maps population-to-hospital prevalence gradients, socioeconomic and occupational stress determinants, healthcare utilization, and clinic-sampling biases across high- and low-resource health systems.",
+      "primary_methods": "Population-based cohort clustering, multi-site outpatient prevalence surveys, scoping reviews, and mixed-studies systematic reviews.",
+      "blind_spots": "Heavy WEIRD geographic bias (85.0%) and methodological heterogeneity between self-report screening tools and structured clinical diagnostic interviews.",
+      "key_citations": [
+        "P-D798CD89B7",
+        "P-41D1510831",
+        "P-2198BEBB4E",
+        "P-9F97D3DFA6",
+        "P-1A60B127D8"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers patient and clinician narratives around epistemic validation of bodily suffering, relational family dynamics, diagnostic delays in primary care, and stigma-laden shifts in clinical terminology.",
+      "primary_methods": "Semi-structured qualitative interviews, photo-elicitation visual narratives, focus groups, and mixed-methods primary-care barrier protocols.",
+      "blind_spots": "Small localized European clinical samples (n = 20–30) limit generalizability to non-Western populations and under-served medical settings.",
+      "key_citations": [
+        "P-8DEA9ACE7C",
+        "P-159DDBB4DD",
+        "P-44A4E60D35"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Positive Psychological B-Criteria & Cognitive-Behavioral Model (DSM-5 SSD)",
+      "tier": "mainstream_consensus",
+      "core_claim": "Distressing somatic symptoms—whether medically explained or unexplained—become a psychiatric disorder when accompanied by disproportionate symptom-related cognitions, health anxiety, or excessive health behaviors, treatable primarily via CBT.",
+      "evidence_status": "Supported by scoping reviews, large-scale psychometric studies, and meta-analyses showing strong psychological impairment correlates and CBT efficacy, though longitudinal validation remains sparse.",
+      "mainstream_response": "Adopted as the DSM-5 standard (and paralleled in ICD-11 BDD), with ongoing consensus efforts to sharpen B-criteria operationalization and establish interview-based community prevalence.",
+      "citations": [
+        "P-E6E7C8AF6E",
+        "P-91F92FCA8C",
+        "P-7FCECC7CD6",
+        "P-1B9D271691"
+      ]
+    },
+    {
+      "theory_name": "Interoceptive & Nociplastic Brain-Body Processing Framework",
+      "tier": "mainstream_consensus",
+      "core_claim": "Altered central sensing, integration, and neural amplification of internal bodily and nociceptive signals (including central sensitization and neuroinflammation) generate real physical distress independent of peripheral tissue damage.",
+      "evidence_status": "Strong transdiagnostic neuroscience convergence across autonomic, visceral, and pain systems, though interoceptive taxonomy and specific clinical biomarkers remain unstandardized.",
+      "mainstream_response": "Widely embraced across neuroscience and pain medicine (e.g., ICD-11 chronic primary pain), with calls to integrate rather than discard psychosocial mechanisms.",
+      "citations": [
+        "P-F51F89546C",
+        "P-F3049E4994",
+        "P-08C12D7888",
+        "P-3877653402"
+      ]
+    },
+    {
+      "theory_name": "DSM-5 SSD Overinclusiveness & Medicalization Critique",
+      "tier": "active_debate",
+      "core_claim": "Eliminating the \"medically unexplained\" boundary renders SSD overly broad, risking false-positive psychiatric labeling of medically ill patients (e.g., fibromyalgia, general hospital outpatients) and conflating SSD with comorbid anxiety/depression.",
+      "evidence_status": "Backed by empirical findings of 33.8% outpatient positivity in China, 12.9% self-report population rates, and limited incremental clinical utility in German fibromyalgia clinics.",
+      "mainstream_response": "Acknowledged by SSD researchers as a key risk for mild-to-moderate cases, motivating tighter B-criteria thresholds, severity specifiers, and structured interview studies.",
+      "citations": [
+        "P-E6E7C8AF6E",
+        "P-E953243F78",
+        "P-055C152B39",
+        "P-D798CD89B7"
+      ]
+    },
+    {
+      "theory_name": "Vagus Nerve Stimulation (VNS) Psychotherapeutic Augmentation",
+      "tier": "active_debate",
+      "core_claim": "Targeted neuromodulation of vagal-autonomic pathways may directly modify the physiological and affective substrate of somatic stress disorder and enhance multimodal psychotherapy.",
+      "evidence_status": "Preliminary and largely extrapolated from mixed neuromodulation findings in depression, anxiety, and chronic pain; direct controlled trials in SSD are currently lacking.",
+      "mainstream_response": "Viewed cautiously as an exploratory translational hypothesis requiring systematic controlled evaluation before clinical adoption.",
+      "citations": [
+        "P-AABD0D4DC0"
+      ]
+    },
+    {
+      "theory_name": "High Hypnotizability as a Necessary Diathesis for Hysteria-Spectrum Disorders",
+      "tier": "heterodox_minority",
+      "core_claim": "Reunifies dissociative identity disorder, somatization disorder, and complex conversion disorders as manifestations of hypnotic pathology requiring an underlying high-hypnotizability diathesis.",
+      "evidence_status": "Theoretical synthesis drawing on selective observational correlations; lacks large-scale prospective epidemiological confirmation under modern DSM-5 SSD criteria.",
+      "mainstream_response": "Remains outside mainstream nosology, which treats hypnotizability as a normal population trait and separates somatic symptom disorders from dissociative disorders.",
+      "citations": [
+        "P-520D60CC8E"
+      ]
+    },
+    {
+      "theory_name": "Briquet's Hysteria & DSM-IV Medically Unexplained Somatoform Taxonomy",
+      "tier": "historical",
+      "core_claim": "Conceptualized somatization as a unified brain-neurosis syndrome (Briquet, 1859) and later as seven DSM-IV somatoform disorders defined strictly by ruling out organic medical explanations.",
+      "evidence_status": "Historically foundational for clinical description and FND-pain comorbidity insights, but empirically limited by low diagnostic reliability of proving symptoms \"medically unexplained.\"",
+      "mainstream_response": "Replaced in DSM-5 (2013) to overcome dualism and stigma, though some neuropsychiatrists advocate selectively restoring Briquet's FND-with-prominent-pain intersection.",
+      "citations": [
+        "P-B8EBE82A95",
+        "P-49EFD0FA77",
+        "P-E6E7C8AF6E"
+      ]
+    }
+  ]
+}

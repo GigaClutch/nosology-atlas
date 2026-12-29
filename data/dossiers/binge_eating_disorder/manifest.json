@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "binge_eating_disorder",
+  "run_id": "wave0_binge_eating",
+  "updated_at": "2026-12-29T09:11:52.412099+00:00",
+  "manifest_sha256": "ccbeb824dbbde834c469c79185ed499881cb76f796875d52aef979e3e64b9b35",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 79.8,
+  "controversy_index": 89.1,
+  "bps_overall": {
+    "bio": 0.307,
+    "psycho": 0.418,
+    "social": 0.275
+  },
+  "interdisciplinary_cohesion": 59.5,
+  "audit_score": 93.2,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "d12c0f24377f434b4f26fb92a5937e88ed01f2af18de59920b7ce9a2f10ed86b",
+      "word_count": 2338,
+      "generated_at": "2026-12-29T09:11:52.405580+00:00",
+      "audit_score": 93.2,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "692fc4a4acb23791ff4a78702f1f307b5bbbadd67495a635e3b33321103326c4",
+      "word_count": 6842,
+      "generated_at": "2026-12-29T08:50:16.242328+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "63b844af3e79486a759109ad54943f6c5c73fd8299e2b21fc2edc00c2a2368d6",
+      "word_count": 266,
+      "generated_at": "2026-12-29T08:50:16.217932+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "6b4f65ecc4d352945112a2338026cbfcff2abf2773add6d149329da757a10943",
+      "word_count": 0,
+      "generated_at": "2026-12-29T09:11:52.406273+00:00",
+      "audit_score": 93.2,
+      "audit_grade": "A"
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "diagnosis_id": "orthorexia_nervosa",
+  "run_id": "wave0_orthorexia_n",
+  "preliminary": true,
+  "analysis": {
+    "diagnosis_id": "orthorexia_nervosa",
+    "run_id": "wave0_orthorexia_n",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 0,
+      "full_text_count": 14,
+      "abstract_only_count": 30,
+      "full_text_pct": 31.8,
+      "total_citations": 6865,
+      "median_citations": 0.0,
+      "median_sample_size": null,
+      "empirical_with_sample_n": 0,
+      "year_min": 2008,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "1990s",
+        "total": 2,
+        "by_discipline": {}
+      },
+      {
+        "decade": "2000s",
+        "total": 55,
+        "by_discipline": {
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 545,
+        "by_discipline": {
+          "psychiatry": 4,
+          "sociology_anthropology": 5,
+          "clinical_psychology": 1,
+          "philosophy_of_psychiatry": 1,
+          "lived_experience_critical": 1
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 2597,
+        "by_discipline": {
+          "sociology_anthropology": 10,
+          "epidemiology_public_health": 4,
+          "neuroscience_genetics": 3,
+          "clinical_psychology": 4,
+          "philosophy_of_psychiatry": 4,
+          "psychiatry": 2,
+          "lived_experience_critical": 4
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 6,
+      "clinical_psychology": 5,
+      "neuroscience_genetics": 3,
+      "sociology_anthropology": 15,
+      "philosophy_of_psychiatry": 6,
+      "epidemiology_public_health": 4,
+      "lived_experience_critical": 5
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.259,
+          0.198,
+          0.049,
+          0.173,
+          0.012,
+          0.309,
+          0.0
+        ],
+        [
+          0.596,
+          0.106,
+          0.0,
+          0.043,
+          0.0,
+          0.255,
+          0.0
+        ],
+        [
+          0.289,
+          0.022,
+          0.4,
+          0.067,
+          0.0,
+          0.222,
+          0.0
+        ],
+        [
+          0.254,
+          0.133,
+          0.017,
+          0.42,
+          0.006,
+          0.171,
+          0.0
+        ],
+        [
+          0.565,
+          0.113,
+          0.0,
+          0.032,
+          0.0,
+          0.29,
+          0.0
+        ],
+        [
+          0.491,
+          0.018,
+          0.036,
+          0.036,
+          0.0,
+          0.418,
+          0.0
+        ],
+        [
+          0.5,
+          0.105,
+          0.0,
+          0.105,
+          0.0,
+          0.289,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          21,
+          16,
+          4,
+          14,
+          1,
+          25,
+          0
+        ],
+        [
+          28,
+          5,
+          0,
+          2,
+          0,
+          12,
+          0
+        ],
+        [
+          13,
+          1,
+          18,
+          3,
+          0,
+          10,
+          0
+        ],
+        [
+          46,
+          24,
+          3,
+          76,
+          1,
+          31,
+          0
+        ],
+        [
+          35,
+          7,
+          0,
+          2,
+          0,
+          18,
+          0
+        ],
+        [
+          27,
+          1,
+          2,
+          2,
+          0,
+          23,
+          0
+        ],
+        [
+          19,
+          4,
+          0,
+          4,
+          0,
+          11,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.259,
+        "clinical_psychology": 0.106,
+        "neuroscience_genetics": 0.4,
+        "sociology_anthropology": 0.42,
+        "philosophy_of_psychiatry": 0.0,
+        "epidemiology_public_health": 0.418,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 71.9,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.254,
+          "count": 46
+        },
+        {
+          "source_discipline": "philosophy_of_psychiatry",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.565,
+          "count": 35
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.171,
+          "count": 31
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.596,
+          "count": 28
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.491,
+          "count": 27
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.309,
+          "count": 25
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.133,
+          "count": 24
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.5,
+          "count": 19
+        }
+      ],
+      "resolved_reference_edges": 509,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.34,
+      "psycho": 0.33,
+      "social": 0.33
+    },
+    "bps_by_discipline": {},
+    "bps_by_era": {},
+    "evidence_pyramid": {
+      "review_or_commentary": 29,
+      "systematic_review": 1,
+      "rct": 1,
+      "historical": 1,
+      "meta_analysis": 1,
+      "philosophical_conceptual": 4,
+      "qualitative": 7
+    },
+    "weird_analysis": {
+      "weird_pct": 77.5,
+      "non_weird_pct": 22.5,
+      "unknown_geo_count": 4,
+      "known_geo_count": 40,
+      "by_region": {
+        "Western & Northern Europe": 11,
+        "Southern & Eastern Europe": 10,
+        "North America": 9,
+        "Oceania": 3,
+        "Middle East & North Africa": 3,
+        "East & Southeast Asia": 3,
+        "Other / Multi-region": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 8
+        },
+        {
+          "country": "IT",
+          "count": 6
+        },
+        {
+          "country": "GB",
+          "count": 4
+        },
+        {
+          "country": "AU",
+          "count": 3
+        },
+        {
+          "country": "CN",
+          "count": 3
+        },
+        {
+          "country": "ES",
+          "count": 2
+        },
+        {
+          "country": "NL",
+          "count": 2
+        },
+        {
+          "country": "TR",
+          "count": 2
+        },
+        {
+          "country": "PL",
+          "count": 2
+        },
+        {
+          "country": "FR",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {},
+    "validity_index": 55.0,
+    "controversy_index": 50.0,
+    "comorbidity_updates": [],
+    "computed_at": "2026-12-29T08:52:11.025919+00:00"
+  },
+  "verified_edges": []
+}

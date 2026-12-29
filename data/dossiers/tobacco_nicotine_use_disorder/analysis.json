@@ -1,0 +1,547 @@
+{
+  "diagnosis_id": "tobacco_nicotine_use_disorder",
+  "run_id": "wave0_tobacco_nico",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "tobacco_nicotine_use_disorder",
+    "run_id": "wave0_tobacco_nico",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 12,
+      "abstract_only_count": 32,
+      "full_text_pct": 27.3,
+      "total_citations": 55637,
+      "median_citations": 0.0,
+      "median_sample_size": 416,
+      "empirical_with_sample_n": 17,
+      "year_min": 1997,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "1990s",
+        "total": 1,
+        "by_discipline": {
+          "clinical_psychology": 1
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 26,
+        "by_discipline": {
+          "epidemiology_public_health": 3,
+          "neuroscience_genetics": 2,
+          "clinical_psychology": 1,
+          "psychiatry": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 330,
+        "by_discipline": {
+          "epidemiology_public_health": 5,
+          "neuroscience_genetics": 5,
+          "philosophy_of_psychiatry": 1,
+          "clinical_psychology": 2,
+          "psychiatry": 2,
+          "lived_experience_critical": 2
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 1158,
+        "by_discipline": {
+          "psychiatry": 4,
+          "neuroscience_genetics": 8,
+          "sociology_anthropology": 2,
+          "clinical_psychology": 3,
+          "lived_experience_critical": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 7,
+      "clinical_psychology": 7,
+      "neuroscience_genetics": 15,
+      "sociology_anthropology": 2,
+      "philosophy_of_psychiatry": 2,
+      "epidemiology_public_health": 8,
+      "lived_experience_critical": 3
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.489,
+          0.021,
+          0.0,
+          0.0,
+          0.0,
+          0.489,
+          0.0
+        ],
+        [
+          0.364,
+          0.303,
+          0.015,
+          0.091,
+          0.03,
+          0.197,
+          0.0
+        ],
+        [
+          0.429,
+          0.021,
+          0.371,
+          0.0,
+          0.0,
+          0.179,
+          0.0
+        ],
+        [
+          0.467,
+          0.067,
+          0.0,
+          0.0,
+          0.0,
+          0.467,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.398,
+          0.059,
+          0.017,
+          0.034,
+          0.034,
+          0.458,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          23,
+          1,
+          0,
+          0,
+          0,
+          23,
+          0
+        ],
+        [
+          24,
+          20,
+          1,
+          6,
+          2,
+          13,
+          0
+        ],
+        [
+          60,
+          3,
+          52,
+          0,
+          0,
+          25,
+          0
+        ],
+        [
+          7,
+          1,
+          0,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          47,
+          7,
+          2,
+          4,
+          4,
+          54,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.489,
+        "clinical_psychology": 0.303,
+        "neuroscience_genetics": 0.371,
+        "sociology_anthropology": 0.0,
+        "epidemiology_public_health": 0.458
+      },
+      "cross_discipline_index": 61.4,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.429,
+          "count": 60
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.398,
+          "count": 47
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.179,
+          "count": 25
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.364,
+          "count": 24
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.489,
+          "count": 23
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.197,
+          "count": 13
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.467,
+          "count": 7
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "epidemiology_public_health",
+          "citation_share": 0.467,
+          "count": 7
+        }
+      ],
+      "resolved_reference_edges": 386,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.492,
+      "psycho": 0.316,
+      "social": 0.192
+    },
+    "bps_by_discipline": {
+      "epidemiology_public_health": {
+        "bio": 0.487,
+        "psycho": 0.238,
+        "social": 0.275
+      },
+      "neuroscience_genetics": {
+        "bio": 0.83,
+        "psycho": 0.113,
+        "social": 0.057
+      },
+      "psychiatry": {
+        "bio": 0.514,
+        "psycho": 0.293,
+        "social": 0.193
+      },
+      "clinical_psychology": {
+        "bio": 0.143,
+        "psycho": 0.679,
+        "social": 0.178
+      },
+      "sociology_anthropology": {
+        "bio": 0.075,
+        "psycho": 0.25,
+        "social": 0.675
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.05,
+        "psycho": 0.875,
+        "social": 0.075
+      },
+      "lived_experience_critical": {
+        "bio": 0.15,
+        "psycho": 0.417,
+        "social": 0.433
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.15,
+        "psycho": 0.7,
+        "social": 0.15
+      },
+      "2000–2014": {
+        "bio": 0.571,
+        "psycho": 0.259,
+        "social": 0.17
+      },
+      "2015–Present": {
+        "bio": 0.454,
+        "psycho": 0.338,
+        "social": 0.208
+      }
+    },
+    "evidence_pyramid": {
+      "review_or_commentary": 22,
+      "genetics_gwas": 2,
+      "epidemiological_cohort": 12,
+      "neuroimaging": 2,
+      "philosophical_conceptual": 2,
+      "qualitative": 4
+    },
+    "weird_analysis": {
+      "weird_pct": 97.3,
+      "non_weird_pct": 2.7,
+      "unknown_geo_count": 7,
+      "known_geo_count": 37,
+      "by_region": {
+        "North America": 29,
+        "Western & Northern Europe": 6,
+        "Southern & Eastern Europe": 1,
+        "Middle East & North Africa": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 27
+        },
+        {
+          "country": "GB",
+          "count": 2
+        },
+        {
+          "country": "CA",
+          "count": 2
+        },
+        {
+          "country": "CH",
+          "count": 1
+        },
+        {
+          "country": "DE",
+          "count": 1
+        },
+        {
+          "country": "AT",
+          "count": 1
+        },
+        {
+          "country": "ES",
+          "count": 1
+        },
+        {
+          "country": "SE",
+          "count": 1
+        },
+        {
+          "country": "IR",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 36,
+      "active_debate": 8
+    },
+    "validity_index": 76.8,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": 80.0,
+        "likelihood_score": 0.83,
+        "supporting_paper_count": 2,
+        "supporting_paper_ids": [
+          "P-EFCBDB0846",
+          "P-085B5F2494"
+        ]
+      },
+      {
+        "target_id": "post_traumatic_stress_disorder",
+        "target_name": "Post-Traumatic Stress Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-EFCBDB0846"
+        ]
+      },
+      {
+        "target_id": "alcohol_use_disorder",
+        "target_name": "Alcohol Use Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 50.0,
+        "likelihood_score": 0.65,
+        "supporting_paper_count": 4,
+        "supporting_paper_ids": [
+          "P-474608E1AD",
+          "P-BA47B98002",
+          "P-A81FDDB1AB",
+          "P-A8890B0590"
+        ]
+      },
+      {
+        "target_id": "bipolar_i_disorder",
+        "target_name": "Bipolar I Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 72.6,
+        "likelihood_score": 0.79,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A81FDDB1AB"
+        ]
+      },
+      {
+        "target_id": "bipolar_ii_disorder",
+        "target_name": "Bipolar II Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": 32.0,
+        "likelihood_score": 0.54,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-A8890B0590"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-28T21:10:40.990568+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "schizophrenia__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "schizophrenia",
+      "target_id": "tobacco_nicotine_use_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.83,
+      "odds_ratio": 6.5,
+      "co_occurrence_pct": 80.0,
+      "directionality": "bidirectional",
+      "description": "Analyzed in relation to nicotine dependence and self-medication of subjective distress.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-EFCBDB0846",
+        "P-085B5F2494"
+      ],
+      "updated_at": "2026-12-28T21:10:40.852395+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "tobacco_nicotine_use_disorder",
+      "target_id": "bipolar_i_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.79,
+      "odds_ratio": null,
+      "co_occurrence_pct": 72.6,
+      "directionality": "bidirectional",
+      "description": "Bidirectional onset risk; 72.6% of comorbid BD-I+ND cases were BD-prior (n=386) vs. ND-prior (n=135).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A81FDDB1AB"
+      ],
+      "updated_at": "2026-12-28T21:10:40.852475+00:00"
+    },
+    {
+      "id": "alcohol_use_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "alcohol_use_disorder",
+      "target_id": "tobacco_nicotine_use_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.65,
+      "odds_ratio": 5.8,
+      "co_occurrence_pct": 50.0,
+      "directionality": "bidirectional",
+      "description": "Compared alongside nicotine dependence regarding ALDH2 vs nAChR susceptibility loci and missing heritability.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-474608E1AD",
+        "P-BA47B98002",
+        "P-A81FDDB1AB",
+        "P-A8890B0590"
+      ],
+      "updated_at": "2026-12-28T21:10:40.852457+00:00"
+    },
+    {
+      "id": "post_traumatic_stress_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "tobacco_nicotine_use_disorder",
+      "target_id": "post_traumatic_stress_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Discussed as comorbid with substance use disorders driven by painful affect self-medication.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-EFCBDB0846"
+      ],
+      "updated_at": "2026-12-28T21:10:40.852434+00:00"
+    },
+    {
+      "id": "bipolar_ii_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "tobacco_nicotine_use_disorder",
+      "target_id": "bipolar_ii_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.54,
+      "odds_ratio": null,
+      "co_occurrence_pct": 32.0,
+      "directionality": "bidirectional",
+      "description": "32% of Costa Rican pedigree sample met bipolar disorder criteria and 32% met lifetime nicotine dependence, with significant genetic correlation.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A8890B0590"
+      ],
+      "updated_at": "2026-12-28T21:10:40.852492+00:00"
+    }
+  ]
+}

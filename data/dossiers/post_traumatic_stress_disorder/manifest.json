@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "post_traumatic_stress_disorder",
+  "run_id": "wave0_post_traumat",
+  "updated_at": "2026-12-29T08:54:11.971014+00:00",
+  "manifest_sha256": "76553ac2b18274abbf83c4e24af628f26e0908fce402f938550351bdaebbfacb",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 13,
+  "validity_index": 68.5,
+  "controversy_index": 95.0,
+  "bps_overall": {
+    "bio": 0.303,
+    "psycho": 0.392,
+    "social": 0.305
+  },
+  "interdisciplinary_cohesion": 60.5,
+  "audit_score": 92.0,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "09133a42806b5dd2845bcaa5fefef872a8e46c9504b2c2e26ac57d3a0bebabe6",
+      "word_count": 2350,
+      "generated_at": "2026-12-29T08:54:11.962977+00:00",
+      "audit_score": 92.0,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "548be9a99fc3a11c8141a370cf67e5f4a51b3665816cf20ca5ec522be34a58d3",
+      "word_count": 6594,
+      "generated_at": "2026-12-28T21:19:51.204420+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "facff7f14f950578c2fd172bd46516a9acf133c814d42257f63b85f545fe2de5",
+      "word_count": 351,
+      "generated_at": "2026-12-28T21:19:51.182490+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "d276c11272dbd83c9997e248eb7b268af5c9a98ea0f004e8855d563d8bebd439",
+      "word_count": 0,
+      "generated_at": "2026-12-29T08:54:11.963622+00:00",
+      "audit_score": 92.0,
+      "audit_grade": "A"
+    }
+  }
+}

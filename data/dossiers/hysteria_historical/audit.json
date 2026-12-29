@@ -1,0 +1,106 @@
+{
+  "diagnosis_id": "hysteria_historical",
+  "base": {
+    "diagnosis_id": "hysteria_historical",
+    "run_id": "wave0_hysteria_his",
+    "overall_score": 92.7,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 111,
+      "citations_valid": 111,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 48,
+      "quotes_verified": 48,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.295
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Hysteria's clinical territory has been redistributed across Functional Neurological Disorder (FND; the second most common outpatient neurological diagnosis, now diagnosed via positive 'rule-in' signs), while modern FND neuroimaging remains early-stage with no cohort over 100 patients.",
+          "cited_paper_id": "P-157172D2CE",
+          "verdict": "supported",
+          "note": "Directly confirmed by P-157172D2CE's digest and verbatim quotes: FND (formerly conversion disorder/hysteria) is the second most common outpatient neurological diagnosis, positively diagnosed via 'rule-in' physical signs, and neuroimaging remains early-stage with no samples > 100 patients."
+        },
+        {
+          "module_id": "overview",
+          "claim": "Biological framing rebounded from 14.1% in 2000-2014 to 34.3% in 2015-Present as FND neuroimaging and predictive-processing/interoceptive neuroscience revive Charcot's 1889 'dynamic lesion' concept.",
+          "cited_paper_id": "P-AE0CE4D04D",
+          "verdict": "overstated",
+          "note": "While P-157172D2CE revives Charcot's concept for FND, P-AE0CE4D04D is a general active interoceptive inference paper that does not address hysteria or Charcot in the digest. Moreover, attributing the corpus's 14.1%-to-34.3% biological jump purely to FND/predictive processing overlooks major post-2015 off-topic biomedical noise (Moringa oleifera P-DE10C9164F, psychedelics P-4FE6E5666D/P-44BFCA16A8, breast cancer P-0C1C94A8CC)."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Modern prospective evidence refutes premorbid 'hysterical personality' causes of somatic illness.",
+          "cited_paper_id": "P-D2ACC81CB0",
+          "verdict": "supported",
+          "note": "Directly matches P-D2ACC81CB0's digest and verbatim quote: negative prospective studies from the 1980s onward refute premorbid personality etiology, locating somatic/dissociative presentations in 'existential wounds and not in pre-trauma personality.'"
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "Male WWI functional casualties overturned strictly female myths despite stigmatizing 'psychopathic constitution' labels and harsh affective-shock and punitive regimens.",
+          "cited_paper_id": "P-18D13417C0",
+          "verdict": "supported",
+          "note": "Accurately reflects archival Berlin and Jena WWI hospital case notes showing mass male functional neurological casualties attributed by German military psychiatrists to a 'psychopathic constitution' and subjected to coercive shock methods criticized even by contemporary psychiatrists."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Historical hysteria lacked objective diagnostic markers and invited organic misdiagnosis, as re-evaluated in Blaise Pascal's probable celiac disease and subdural hematoma.",
+          "cited_paper_id": "P-8975432B09",
+          "verdict": "partially_supported",
+          "note": "The digest confirms that re-examining Pascal's letters and autopsy challenges three centuries of retrospective hysteria/melancholia labels in favor of organic illness (paired with P-B0610AF01C on absent objective signs), but the specific diagnoses 'celiac disease and subdural hematoma' lie beyond the truncated digest snippet."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Modern successor care emphasizes biopsychosocial FND rehabilitation, psychodynamic and cognitive-behavioral therapies, trauma-focused EMDR, and clear non-stigmatizing communication.",
+          "cited_paper_id": "P-157172D2CE",
+          "verdict": "partially_supported",
+          "note": "P-10E721B779 supports psychodynamic/CBT (with trauma therapy truncated) and P-9732491B31 supports clear non-stigmatizing communication, whereas P-157172D2CE is a neuroimaging state-of-the-field agenda paper mentioning a biopsychosocial framework rather than evaluating FND rehabilitation outcomes."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "A 20-year rural Indian resurvey documented sharp declines in hysteria diagnoses as depression rose, while Indian male case reports challenged female-hysteria stereotypes.",
+          "cited_paper_id": "P-707053C998",
+          "verdict": "supported",
+          "note": "P-707053C998 verbatim confirms that rates of anxiety, hysteria, and phobia fell dramatically while depression and mania rose significantly over 20 years in two rural Indian villages; minor caveat on the adjacent clause, which pluralizes P-87E8657D7D (a single case report of one 70-year-old Indian man) into 'Indian male case reports.'"
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Phenomenological 'Affective Permeability' & Existential Position Concept abandons hysteria as a medical diagnosis but retains a de-feminized phenomenological concept describing heightened permeability to others' gaze and social atmospheres.",
+          "cited_paper_id": "P-5B8AEE8608",
+          "verdict": "supported",
+          "note": "Accurately synthesizes P-5B8AEE8608 ('affective permeability to environmental atmospheres') and P-8FB6799ACF (de-feminizing/de-sexualizing hysteria outside medical nosography), fairly categorized as `heterodox_minority` without clinical overclaiming."
+        }
+      ],
+      "disciplinary_balance_score": 87.0,
+      "disciplinary_balance_note": "Psychiatry, trauma psychology, FND neurology, medical history/sociology, feminist and phenomenological philosophy, cross-cultural epidemiology, and patient-art/lived-experience perspectives are well integrated and critically balanced. Minor imbalance stems from heavily noisy corpus records in neuroscience, epidemiology, and sociology that distort quantitative Agent 5 discipline weights even though the synthesis prose filters out the irrelevant papers.",
+      "fringe_fairness_score": 94.0,
+      "fringe_fairness_note": "Draws a crisp, fair epistemic boundary between mainstream FND/biopsychosocial successors, active trauma-dissociation/hypnotizability debates, niche European phenomenological repurposing (`heterodox_minority`, presented fairly while noting re-stigmatization risks), and scientifically falsified or politicized relics (`fringe_or_discredited`: wandering uterus, demonic possession, WWI psychopathic constitution).",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Overview and `biopsychosocial_balance` overstate the driver of the corpus's 14.1%-to-34.3% biological rebound by crediting FND neuroimaging and predictive processing (P-157172D2CE, P-AE0CE4D04D); P-AE0CE4D04D does not link active inference to Charcot/hysteria, and post-2015 biological weights are substantially confounded by off-topic biomedical/pharmacology papers in the corpus.",
+      "Takeaway `treatment_landscape` stretches neuroimaging review P-157172D2CE to support 'biopsychosocial FND rehabilitation', and `cross_cultural_demographic` pluralizes P-87E8657D7D (a single case report of one 70-year-old Indian man) into 'Indian male case reports'.",
+      "Several granular specifics—Blaise Pascal's 'probable celiac disease and subdural hematoma' (P-8975432B09), patient-art reclamation of dermatographism (P-CACD3B00FB), trauma-focused EMDR (P-10E721B779), and 'pension denial' (P-18D13417C0)—fall beyond truncated digest snippets."
+    ],
+    "limitations": [
+      "Severe corpus noise (~25-30% off-topic or tangential entries in the 44-paper corpus): includes breast cancer awareness (P-0C1C94A8CC), Indonesian employee motivation/leadership (P-71417E98D8), Moringa oleifera ethnopharmacology (P-DE10C9164F), a metadata-only psychedelics stub (P-44BFCA16A8), psychedelic REBUS modeling (P-4FE6E5666D), autism prevalence (P-B5863F17A6), and a retired SEP stub (P-328EB3EB9A). Although the prose wisely avoids mis-citing these junk entries, they remain in the Agent 5 denominator—distorting biological/social percentages, cohesion (61.6), validity (31.6), and the apparent 21.1% non-WEIRD share.",
+      "Primary 19th-century clinical monographs (Charcot, Janet, Breuer & Freud) and unmediated first-person patient testimonies from historical asylums are absent from the corpus, entering exclusively through modern secondary historiography and physicians' case notes.",
+      "Modern FND neuroimaging research in the corpus remains preliminary, with no cohort exceeding 100 patients and sparse independent replication (P-157172D2CE)."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:33:11.449036+00:00"
+  },
+  "tiers": {}
+}

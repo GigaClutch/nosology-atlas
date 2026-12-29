@@ -1,0 +1,61 @@
+---
+doc_type: "analysis"
+diagnosis_id: "orthorexia_nervosa"
+name: "Orthorexia Nervosa"
+run_id: "wave0_orthorexia_n"
+validity_index: 55.0
+controversy_index: 50.0
+cross_discipline_index: 71.9
+weird_pct: 77.5
+generated_from_sha256: "aef704a17a800ad55677499181c2d6f4cdb554b0670747fa9b5c0d5a1810bf7f"
+computed_at: "2026-12-29T08:52:11.025919+00:00"
+---
+
+# Orthorexia Nervosa — Quantitative Data Analysis & Bibliometrics
+
+## Corpus Overview
+
+| Metric | Value |
+|---|---|
+| Total Cataloged Works | 44 |
+| Extracted Works | 0 |
+| Open-Access Full Text | 14 (31.8%) |
+| Median Empirical Sample N | N/A |
+| Corpus Validity Index | 55.0 / 100 |
+| Corpus Controversy Index | 50.0 / 100 |
+| Interdisciplinary Cohesion | 71.9 / 100 (509 resolved links) |
+| WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
+
+## Biopsychosocial Framing by Discipline
+
+| Discipline | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| **Overall Corpus** | 34% | 33% | 33% |
+
+## Multi-Decade Research Trajectory
+
+| Decade | Indexed Works |
+|---|---:|
+| 1990s | 2 |
+| 2000s | 55 |
+| 2010s | 545 |
+| 2020s | 2,597 |
+
+## Study Design / Evidence Mix
+
+| Study Design | Papers |
+|---|---:|
+| Review Or Commentary | 29 |
+| Qualitative | 7 |
+| Philosophical Conceptual | 4 |
+| Systematic Review | 1 |
+| Rct | 1 |
+| Historical | 1 |
+| Meta Analysis | 1 |
+
+## Linked Comorbidities & Nosology Edges
+
+| Linked Condition | Relationship | Odds Ratio / Overlap | Source |
+|---|---|---|---|
+| Anorexia Nervosa | `SYMPTOM_OVERLAP` | 78% | `baseline_nosology` |
+| Obsessive-Compulsive Disorder | `SYMPTOM_OVERLAP` | 74% | `baseline_nosology` |

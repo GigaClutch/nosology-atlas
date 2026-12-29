@@ -1,0 +1,166 @@
+{
+  "diagnosis_id": "borderline_personality_disorder",
+  "run_id": "wave0_borderline_p",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Conceptualizes BPD as a reliable, severe psychiatric syndrome emerging in adolescence with high psychiatric comorbidity, elevated suicide risk, and dimensional severity/trait overlap in ICD-11.",
+      "primary_methods": "Clinical umbrella reviews, longitudinal diagnostic cohorts, structural equation modeling of suicide attempts, clinical practice audits, and treatment synthesis.",
+      "blind_spots": "Relatively modest integration of consumer-defined recovery goals and frequent clinical reluctance to disclose the BPD diagnosis or address clinician-held stigma.",
+      "key_citations": [
+        "P-424BD732C5",
+        "P-5F092EF6DA",
+        "P-D5AE628346",
+        "P-CEC908C82A",
+        "P-BDD0E50A7C"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Frames BPD primarily through emotion dysregulation, biosocial developmental transactions, mentalizing deficits, rumination, and maladaptive coping processes amenable to structured psychotherapy.",
+      "primary_methods": "Psychotherapy RCTs (DBT, MBT-A), Cochrane and umbrella meta-analyses, developmental psychopathology reviews, and trauma-treatment syntheses.",
+      "blind_spots": "Overwhelmingly female and WEIRD trial samples, limited long-term prospective testing of biosocial ontogeny in youth, and scarce data on psychotherapy non-responders.",
+      "key_citations": [
+        "P-C54B40EFDE",
+        "P-BAC5D08169",
+        "P-724C5011C6",
+        "P-46428463FF",
+        "P-4C7C54BDC1"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates familial endophenotypes (impulsivity, neuroticism, emotion dysregulation), frontolimbic and interoceptive circuitry, and serotonergic/dopaminergic/glutamatergic mechanisms.",
+      "primary_methods": "Family phenotype studies, functional MRI meta-analyses, preprocessing standardization pipelines, and translational neurobiology reviews.",
+      "blind_spots": "Highest disciplinary insularity in the corpus (82.6% self-citation; 5.0% social framing), risking biological reductionism and weak translation to everyday clinical heterogeneity.",
+      "key_citations": [
+        "P-30918BFFC8",
+        "P-5027E36251",
+        "P-5CCE2699AE",
+        "P-27FB9865C3",
+        "P-C1A0362214"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines BPD as shaped by gendered diagnostic conventions, sampling biases between clinical and community populations, and early adversity/polytrauma contexts.",
+      "primary_methods": "Narrative gender syntheses and 20-year childhood trauma systematic reviews.",
+      "blind_spots": "Limited causal-inference designs capable of separating trauma sequelae from genetic/temperamental confounding and scarce non-Western ethnographic datasets.",
+      "key_citations": [
+        "P-ED2EF94BC6",
+        "P-57D626E8EE"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether personality disorders constitute natural-kind medical diseases or value-laden behavioral classifications, and analyzes narrative identity disruption versus diachronic selfhood.",
+      "primary_methods": "Conceptual taxonomy analysis, philosophy of medicine, and personal identity metaphysics.",
+      "blind_spots": "Operates largely at an abstract conceptual level without direct empirical testing of clinical utility or patient-level treatment outcomes.",
+      "key_citations": [
+        "P-9ACA0F51E7",
+        "P-FD6D7E8316"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Maps population prevalence, subthreshold presentations, psychiatric comorbidity (AUD, mood, anxiety), suicidal behavior, and criterion-specific violence toward self and others.",
+      "primary_methods": "Nationally representative household surveys (NESARC-III), cross-national suicide reviews, and minority-health meta-analyses.",
+      "blind_spots": "Cross-sectional survey reliance constrains causal inference, and broad population categories can obscure phenomenological overlap with cPTSD or autism.",
+      "key_citations": [
+        "P-B108EDB9F4",
+        "P-8F089D6792",
+        "P-96186B7256",
+        "P-A786CD6FF8"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers consumer-defined holistic recovery, structural clinician stigma and 'othering,' and epistemic injustice when neurodivergent adults are mislabeled with BPD/EUPD.",
+      "primary_methods": "Interpretative phenomenological analysis (IPA) and qualitative meta-ethnography.",
+      "blind_spots": "Small qualitative sample sizes (e.g., N = 10–14) limit statistical generalizability across diverse clinical severity tiers and non-Anglophone health systems.",
+      "key_citations": [
+        "P-D460F1BF2B",
+        "P-2756772DF8",
+        "P-76E496165E"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Biosocial Developmental Model (Linehan / Crowell Extension)",
+      "tier": "mainstream_consensus",
+      "core_claim": "BPD develops through repeated developmental transactions between early biological vulnerability (impulsivity and heightened emotional sensitivity) and invalidating or traumatic social environments, culminating in chronic emotion dysregulation.",
+      "evidence_status": "Strong clinical utility and foundational basis for DBT, supported by familial aggregation of impulsivity/dysregulation and trauma associations, though prospective childhood testing remains limited.",
+      "mainstream_response": "Widely endorsed as the leading integrative etiological model across psychiatry and clinical psychology, while investigators call for stronger longitudinal causal-inference studies in at-risk youth.",
+      "citations": [
+        "P-724C5011C6",
+        "P-C54B40EFDE",
+        "P-30918BFFC8",
+        "P-57D626E8EE"
+      ]
+    },
+    {
+      "theory_name": "Mentalizing & Epistemic Trust Framework",
+      "tier": "mainstream_consensus",
+      "core_claim": "Fragile mentalizing capacity and disrupted attachment-linked epistemic trust represent core transdiagnostic vulnerabilities driving affective storms, interpersonal chaos, and self-harm in BPD.",
+      "evidence_status": "Supported by RCT and meta-analytic efficacy of MBT and adolescent MBT-A on BPD severity and self-harm, plus SEM evidence linking insecure attachment and depression to adolescent suicide attempts.",
+      "mainstream_response": "Accepted as a core evidence-based psychotherapeutic paradigm alongside DBT, TFP, and schema therapy, with equivalent moderate effect sizes over treatment as usual.",
+      "citations": [
+        "P-4C7C54BDC1",
+        "P-424BD732C5",
+        "P-BAC5D08169",
+        "P-E6F81563E5"
+      ]
+    },
+    {
+      "theory_name": "PTSD–cPTSD–BPD Stress-Response & Developmental Trauma Continuum",
+      "tier": "active_debate",
+      "core_claim": "PTSD, ICD-11 complex PTSD, and BPD represent overlapping yet distinct stress-response syndromes along a developmental trauma continuum, raising dispute over whether traumatized patients are misclassified under personality pathology.",
+      "evidence_status": "Empirical comparisons support distinction alongside frequent comorbidity, while 20-year systematic reviews confirm high childhood polytrauma prevalence in BPD without establishing single-cause specificity.",
+      "mainstream_response": "ICD-11 formally retained both cPTSD and a Borderline pattern qualifier, while clinical reviews urge trauma-informed assessment without collapsing BPD into PTSD.",
+      "citations": [
+        "P-46428463FF",
+        "P-57D626E8EE",
+        "P-25B1628AE9"
+      ]
+    },
+    {
+      "theory_name": "Gendered Diagnostic Construct & Sampling Bias Hypothesis",
+      "tier": "active_debate",
+      "core_claim": "The apparent ~75% female predominance in clinical BPD settings stems from gender bias in diagnostic thresholds and clinical help-seeking rather than true sex prevalence differences, as men present more with anger, impulsivity, and substance-linked aggression.",
+      "evidence_status": "Supported by conflicting community versus clinical sex ratios and consistent sex-differentiated criterion endorsements in narrative reviews and aggression analyses.",
+      "mainstream_response": "Increasingly acknowledged in recent psychiatric reviews, prompting calls for gender-sensitive assessment and inclusion of men in psychotherapy trials historically restricted to women.",
+      "citations": [
+        "P-ED2EF94BC6",
+        "P-96B2AF9F8A",
+        "P-C54B40EFDE",
+        "P-BAC5D08169"
+      ]
+    },
+    {
+      "theory_name": "Autistic Misdiagnosis & Epistemic Overshadowing Critique",
+      "tier": "active_debate",
+      "core_claim": "Unrecognized autistic adults—particularly women—are frequently misdiagnosed with BPD/EUPD, exposing them to blame-oriented stigma, diagnostic overshadowing, and inappropriate interventions.",
+      "evidence_status": "Preliminary qualitative IPA evidence (N = 10) converges with systematic meta-ethnographies documenting severe clinician stigma and withholding of information in BPD care.",
+      "mainstream_response": "Stimulating growing clinical attention to neurodevelopmental differential diagnosis in adult women, though large-scale epidemiological prevalence estimates of misdiagnosis remain lacking.",
+      "citations": [
+        "P-76E496165E",
+        "P-D460F1BF2B",
+        "P-30918BFFC8"
+      ]
+    },
+    {
+      "theory_name": "BPD as Untreatable Adult-Only Character Pathology",
+      "tier": "historical",
+      "core_claim": "Early clinical orthodoxy framed BPD as an intractable, adult-only character defect unsuitable for adolescent diagnosis and largely unresponsive to therapeutic intervention.",
+      "evidence_status": "Refuted by contemporary longitudinal evidence of coherent adolescent onset (after age 12) and 75 psychotherapy RCTs demonstrating clinically meaningful symptom reduction.",
+      "mainstream_response": "Explicitly superseded in modern Lancet and World Psychiatry consensus reviews, though residual clinician pessimism still contributes to diagnostic non-disclosure in routine practice.",
+      "citations": [
+        "P-D5AE628346",
+        "P-424BD732C5",
+        "P-BAC5D08169",
+        "P-BDD0E50A7C"
+      ]
+    }
+  ]
+}

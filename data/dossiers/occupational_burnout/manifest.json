@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "occupational_burnout",
+  "run_id": "wave0_occupational",
+  "updated_at": "2026-12-29T09:19:56.141627+00:00",
+  "manifest_sha256": "47f719cfce7ca177cfd23cd6b86db2ad99955f8abca93103209cd77b78eece64",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 14,
+  "validity_index": 69.2,
+  "controversy_index": 94.0,
+  "bps_overall": {
+    "bio": 0.199,
+    "psycho": 0.368,
+    "social": 0.433
+  },
+  "interdisciplinary_cohesion": 66.3,
+  "audit_score": 90.3,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "a2d3b280a53649594957c0f77095f724775d962fdbf4423ee644656800bbe44e",
+      "word_count": 2510,
+      "generated_at": "2026-12-29T09:19:56.135515+00:00",
+      "audit_score": 90.3,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "4eb7900488edf55a388fa476fcf25792b868bf09d5ad2218f33681938f905a86",
+      "word_count": 6319,
+      "generated_at": "2026-12-29T09:12:55.272125+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "8c8c3a975f18fdcb6aa58ee8ce02c59988a43677c574f15f56d66caa0c3f79b2",
+      "word_count": 236,
+      "generated_at": "2026-12-29T09:12:55.253617+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "4b63adb144840a13b24fa653865d41062c34aaf62225ac5af914b3c1c202333a",
+      "word_count": 0,
+      "generated_at": "2026-12-29T09:19:56.136188+00:00",
+      "audit_score": 90.3,
+      "audit_grade": "A"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "diagnosis_id": "hysteria_historical",
+  "run_id": "wave0_hysteria_his",
+  "updated_at": "2026-12-29T09:33:11.453754+00:00",
+  "manifest_sha256": "969a6982c06f3dd408dcf23ad7a86311289425c9f07f148a60374d395e60132e",
+  "research_level": "core_hub",
+  "paper_count": 44,
+  "full_text_count": 13,
+  "validity_index": 31.6,
+  "controversy_index": 93.6,
+  "bps_overall": {
+    "bio": 0.252,
+    "psycho": 0.388,
+    "social": 0.36
+  },
+  "interdisciplinary_cohesion": 61.6,
+  "audit_score": 92.7,
+  "audit_grade": "A",
+  "documents": {
+    "main": {
+      "doc_type": "main",
+      "status": "ready",
+      "file": "main.md",
+      "sha256": "e2ad5b0e25eae253d0b836d03ea456b31a7986cd61bed2b3e5a35cfde25b382c",
+      "word_count": 2101,
+      "generated_at": "2026-12-29T09:33:11.448350+00:00",
+      "audit_score": 92.7,
+      "audit_grade": "A"
+    },
+    "bibliography": {
+      "doc_type": "bibliography",
+      "status": "ready",
+      "file": "bibliography.md",
+      "sha256": "a0ff04869e2d1e724ae04eb676f1ce19858c49395a358e822c1a6af13514dc21",
+      "word_count": 5086,
+      "generated_at": "2026-12-29T09:22:53.459340+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "analysis": {
+      "doc_type": "analysis",
+      "status": "ready",
+      "file": "analysis.md",
+      "sha256": "cb54d539faf23ecc8db62003126daf2b98977fec95828dfed904baf29a0ed751",
+      "word_count": 242,
+      "generated_at": "2026-12-29T09:22:53.443688+00:00",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "novice": {
+      "doc_type": "novice",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "intermediate": {
+      "doc_type": "intermediate",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "expert": {
+      "doc_type": "expert",
+      "status": "not_generated",
+      "file": "",
+      "sha256": "",
+      "word_count": 0,
+      "generated_at": "",
+      "audit_score": null,
+      "audit_grade": null
+    },
+    "audit": {
+      "doc_type": "audit",
+      "status": "ready",
+      "file": "audit.json",
+      "sha256": "b64f62b6372d16670e065672ac51c12ff2c675dd58a720154295195f4f835e69",
+      "word_count": 0,
+      "generated_at": "2026-12-29T09:33:11.449036+00:00",
+      "audit_score": 92.7,
+      "audit_grade": "A"
+    }
+  }
+}

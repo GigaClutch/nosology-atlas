@@ -1,0 +1,175 @@
+{
+  "diagnosis_id": "gaming_disorder",
+  "run_id": "wave0_gaming_disor",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Conceptualizes severe uncontrolled gaming as a clinically impairing addictive behavior requiring clear functional-impairment thresholds, comorbidity screening, and pragmatic ICD-11 coding to enable treatment access.",
+      "primary_methods": "Clinical narrative reviews, international Delphi diagnostic consensus surveys, structured clinical interviews, and psychiatric comorbidity syntheses.",
+      "blind_spots": "Reliance on substance-use analogies (tolerance, withdrawal) can conflate passionate engagement with disease, while pharmacological evidence lags behind diagnostic formalization.",
+      "key_citations": [
+        "P-A302B69EFD",
+        "P-ABA65A24D4",
+        "P-8017D2D451",
+        "P-692BB2457C",
+        "P-398B0126A5"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Models problematic gaming via cognitive-affective process interactions (I-PACE), impulsivity facets, coping strategies, and psychometric validity—spanning both clinical CBT advocates and critics of addiction overextension.",
+      "primary_methods": "Process modeling, factor analysis, qualitative content validity audits of scales, systematic reviews, and randomized parent-training trials.",
+      "blind_spots": "Proliferation of incompatible self-report scales with weak semantic fidelity to manual criteria and limited long-term clinical trials for severe pathological cases.",
+      "key_citations": [
+        "P-710CF634F9",
+        "P-9965325F65",
+        "P-5F26B58732",
+        "P-59EF166895",
+        "P-BBE55A2E79",
+        "P-C9D82E2F89"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Investigates dopamine-mediated reward circuitry, ventral-to-dorsal fronto-striatal habit shifts, impaired executive control, and gray/white-matter structural correlates shared with—or distinct from—substance addictions.",
+      "primary_methods": "Cue-reactivity and resting-state neuroimaging reviews, EEG spectral reviews, and neurocognitive process modeling.",
+      "blind_spots": "Cross-sectional neuroimaging cannot separate preexisting neurodevelopmental traits (such as ADHD) from gaming exposure, and resting-state EEG fails to yield disorder-specific biomarkers.",
+      "key_citations": [
+        "P-A1CAC06DC6",
+        "P-E8DEA0ADD8",
+        "P-6709242F5A",
+        "P-4E27915D97",
+        "P-CE49B38BD6"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Interprets gaming distress as culturally mediated by local achievement pressures, peer ecosystems, socioeconomic monetization, and societal stressors rather than purely endogenous individual pathology.",
+      "primary_methods": "Ethnographically derived cross-cultural factor analysis, propensity-matched cross-regional comparisons, and mixed-methods social-systems studies.",
+      "blind_spots": "Less granular differentiation between culturally normative heavy play and severe clinical functional collapse requiring targeted psychiatric intervention.",
+      "key_citations": [
+        "P-8BC241FB4B",
+        "P-827D6E8002",
+        "P-19F17075FF"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates disease demarcation criteria, naturalistic dysfunction versus social constructivism, and operational exclusion rules required to prevent overpathologizing ordinary hedonic pursuits.",
+      "primary_methods": "Conceptual analysis, philosophy of medicine demarcation frameworks, and open-science operational definition proposals.",
+      "blind_spots": "Abstract exclusion frameworks require empirical operationalization in clinical settings to resolve borderline cases of distress and impairment.",
+      "key_citations": [
+        "P-296B4AE237",
+        "P-FD9B0498AB",
+        "P-8915286C17"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Quantifies global and regional prevalence, demographic disparities, adverse childhood determinants, prospective suicidality outcomes, and measurement-driven variance across populations.",
+      "primary_methods": "Random-effects meta-analyses, rapid scoping reviews, nationally representative cross-sectional surveys, decision-tree modeling, and multi-year prospective cohorts.",
+      "blind_spots": "Heavy dependence on convenience sampling and non-equivalent brief self-report cut-offs inflates prevalence estimates and obscures temporal stability.",
+      "key_citations": [
+        "P-5BB599DD96",
+        "P-D0221280E5",
+        "P-FEE5DEE5CA",
+        "P-9E999A8F6E",
+        "P-90C7CF600B",
+        "P-E18B814641"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Centers gamer narratives, gender-specific experiences, helpline help-seeking discourse, and adolescent reactions to medicalization—highlighting compensatory need-fulfillment alongside stigma and labeling risks.",
+      "primary_methods": "Qualitative focus groups, large-scale computerized text analysis of helpline corpora, adolescent medicalization-impact surveys, and international female-gamer surveys.",
+      "blind_spots": "Self-selected community and helpline samples may underrepresent severe treatment-resistant cases or diverge from structured clinical diagnostic cohorts.",
+      "key_citations": [
+        "P-96AFFAB6E1",
+        "P-09A1F25368",
+        "P-A96390D31D",
+        "P-6D25247629"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "ICD-11 Behavioral Addiction & I-PACE Process Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Persistent impaired control, prioritization of gaming over life interests, and continuation despite harm arise from dynamic interactions among neurobiological predispositions, fronto-striatal habit loops, affective triggers, and diminished executive control.",
+      "evidence_status": "Endorsed by WHO ICD-11 and international Delphi experts for clinical utility and specificity, supported by neuroimaging analogies and longitudinal suicidality links, though biomarker specificity remains unproven.",
+      "mainstream_response": "Serves as the leading clinical reference model while researchers continue refining assessment fidelity and disentangling comorbidities such as ADHD and depression.",
+      "citations": [
+        "P-ABA65A24D4",
+        "P-710CF634F9",
+        "P-E8DEA0ADD8",
+        "P-A302B69EFD",
+        "P-9E999A8F6E"
+      ]
+    },
+    {
+      "theory_name": "DSM-5 Substance-Analogous 9-Criterion IGD Model",
+      "tier": "active_debate",
+      "core_claim": "Operationalizes Internet gaming disorder via nine substance-derived criteria—including tolerance, withdrawal, deception, and escapism—requiring five or more symptoms over 12 months with impairment.",
+      "evidence_status": "Produces over double the prevalence of ICD-11 GD in direct comparison (10.3% vs. 5.0%), with Delphi experts judging tolerance, deception, and escapism as low-validity indicators prone to false positives.",
+      "mainstream_response": "Retained as a Section III research construct rather than an official DSM diagnosis while psychometricians urge dropping non-specific substance-borrowed items.",
+      "citations": [
+        "P-FEE5DEE5CA",
+        "P-ABA65A24D4",
+        "P-8017D2D451",
+        "P-5F26B58732"
+      ]
+    },
+    {
+      "theory_name": "Compensatory Problematic Use & Unmet Basic Psychological Needs Model",
+      "tier": "active_debate",
+      "core_claim": "Excessive gaming reflects maladaptive coping or reliance on games to satisfy thwarted offline autonomy, competence, and relatedness—rather than a true addiction disease—warranting non-addiction 'problematic use' terminology.",
+      "evidence_status": "Supported by qualitative focus groups, pandemic coping reviews, helpline contrasts showing absence of 'loss of control' among gamers, and impulsivity differences from substance addictions.",
+      "mainstream_response": "Increasingly integrated into psychosocial formulations and CBT targeting offline needs, though addiction clinicians maintain that severe impaired-control cases still merit formal disorder status.",
+      "citations": [
+        "P-C9D82E2F89",
+        "P-96AFFAB6E1",
+        "P-A96390D31D",
+        "P-1CB5E3F534",
+        "P-59EF166895"
+      ]
+    },
+    {
+      "theory_name": "Moral Panic & Overpathologizing Everyday Life Critique",
+      "tier": "active_debate",
+      "core_claim": "Formalizing gaming disorder stems from atheoretical confirmatory checklists and generational anxiety over youth digital leisure, risking stigmatizing labeling effects and family conflict.",
+      "evidence_status": "Supported by extreme screening-driven prevalence inflation (77% variance by scale) and Chinese adolescent survey data showing 14.5%–21.5% perceived labeling or family pressure upon learning of medicalization.",
+      "mainstream_response": "Addiction researchers acknowledge early confirmatory excesses and propose strict functional-impairment exclusion criteria, arguing clear diagnostic thresholds curb rather than fuel moral panic.",
+      "citations": [
+        "P-9965325F65",
+        "P-296B4AE237",
+        "P-8017D2D451",
+        "P-09A1F25368",
+        "P-5BB599DD96"
+      ]
+    },
+    {
+      "theory_name": "Anti-Medical Societal Systems Theory of Gaming Disorder",
+      "tier": "heterodox_minority",
+      "core_claim": "Gaming disorder is produced by broader societal conditions rather than individual psychopathology and should be addressed via macro-level social-work systems interventions instead of the medical model.",
+      "evidence_status": "Articulated in localized mixed-methods youth research linking narcissism, gaming disorder, and diminished happiness via compensation theory, but lacks comparative intervention trials.",
+      "mainstream_response": "Mainstream public health acknowledges social determinants like adverse childhood experiences and academic stress, yet rejects abandoning individualized clinical diagnosis and psychotherapy.",
+      "citations": [
+        "P-827D6E8002",
+        "P-90C7CF600B"
+      ]
+    },
+    {
+      "theory_name": "Unbounded Daily-Life Behavioral Addiction Expansionism",
+      "tier": "fringe_or_discredited",
+      "core_claim": "Applies confirmatory substance-addiction symptom checklists indiscriminately to nearly any rewarding pastime (e.g., studying, tanning, tango dancing, smartphone use) to posit endless novel behavioral addictions.",
+      "evidence_status": "Widely critiqued for lacking etiological models, longitudinal stability, and clinical severity thresholds.",
+      "mainstream_response": "Explicitly repudiated by behavioral addiction methodologists and DSM-5/ICD-11 committees, who restrict formal recognition to narrowly defined gambling and (in ICD-11) gaming disorders.",
+      "citations": [
+        "P-9965325F65",
+        "P-296B4AE237",
+        "P-C9D82E2F89",
+        "P-A302B69EFD"
+      ]
+    }
+  ]
+}

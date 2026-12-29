@@ -1,0 +1,108 @@
+{
+  "diagnosis_id": "alcohol_use_disorder",
+  "base": {
+    "diagnosis_id": "alcohol_use_disorder",
+    "run_id": "wave0_alcohol_use_",
+    "overall_score": 88.4,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 157,
+      "citations_valid": 157,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 88,
+      "quotes_verified": 88,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "Annual US deaths exceed 140,000 alongside at least $249 billion in economic costs.",
+          "cited_paper_id": "P-A84B9C2CB3",
+          "verdict": "partially_supported",
+          "note": "Co-cited [P-9250A550C6] directly verifies at least $249 billion in annual US economic costs, whereas [P-A84B9C2CB3] is a Drosophila alcohol-genetics review whose digest covers 60% polygenic heritability rather than macroeconomic burden; citing a fruit-fly genetics paper for national economic cost is unnecessary citation padding."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "AUD is divided by debates over moral agency versus brain-disease determinism.",
+          "cited_paper_id": "P-094A80997C",
+          "verdict": "partially_supported",
+          "note": "[P-094A80997C] is a general Stanford Encyclopedia of Philosophy entry on classical free will (Plato, Aristotle, Stoics) and co-cited [P-E43004C75B] targets Cartesian organic-functional dualism across psychiatric disorders; neither directly surveys contemporary AUD-specific moral-versus-brain-disease disputes."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "rs-fMRI clustering reveals distinct externalizing and internalizing brain-network subtypes with identical DSM symptom counts.",
+          "cited_paper_id": "P-770B4403C8",
+          "verdict": "partially_supported",
+          "note": "[P-770B4403C8] identifies two reproducible rs-fMRI subtypes in N = 668 Human Connectome Project participants, but omits that only 22% (~147) had AUD in a non-clinical young-adult community sample without external clinical cohort replication."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Oral naltrexone 50 mg/d (NNT = 11 for heavy drinking; NNT = 18 for any drinking) and acamprosate (NNT = 11 for any drinking) are first-line medications.",
+          "cited_paper_id": "P-C4E5C98EA5",
+          "verdict": "supported",
+          "note": "Exact NNT estimates match [P-C4E5C98EA5] (118 RCTs, N = 20,976) supporting both agents as first-line alongside psychosocial care, though the takeaway omits wide 95% confidence intervals (e.g., 1–32 for acamprosate) and gastrointestinal adverse events."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Emergency department pharmacotherapy guidelines rely on low or very low GRADE certainty.",
+          "cited_paper_id": "P-BE98BAC4BC",
+          "verdict": "supported",
+          "note": "Directly confirmed by [P-BE98BAC4BC] (SAEM GRACE-4), which notes every ED pharmacotherapy recommendation for alcohol withdrawal syndrome and AUD rests on low or very low GRADE certainty."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Stakeholder and qualitative studies challenge fatalistic chronic-relapsing framing by showing most individuals recover along heterogeneous, often non-abstinent pathways.",
+          "cited_paper_id": "P-2AAA2A3AFF",
+          "verdict": "supported",
+          "note": "Directly supported by [P-2AAA2A3AFF], which documents that most people with AUD eventually recover with or without formal treatment and critiques abstinence-only definitions in favor of dynamic biopsychosocial change."
+        },
+        {
+          "module_id": "discipline_perspectives",
+          "claim": "Clinical psychology builds on Cochrane RCT meta-analyses of behavioral/12-step therapies while facing moderate trial attrition and selection bias.",
+          "cited_paper_id": "P-567C2CA82F",
+          "verdict": "supported",
+          "note": "Accurately mirrors [P-567C2CA82F] (27 studies, N = 10,565), which documented high-certainty RCT efficacy of manualized AA/TSF on 12-month continuous abstinence alongside high selection bias (11/27 studies) and >20% attrition bias (9/27 studies)."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "Classifies Gut-Brain Microbiota Modulation & CRISPR Metabolic Gene Editing jointly as heterodox_minority while noting gut-brain neuroinflammation is an emerging translational frontier and CRISPR is purely speculative.",
+          "cited_paper_id": "P-0930F03180",
+          "verdict": "overstated",
+          "note": "[P-0930F03180] is classified active_debate in the corpus; bundling emerging translational gut-brain probiotic/FMT research under the same heterodox_minority label as purely speculative CRISPR editing for polygenic AUD blurs distinct evidentiary tiers despite accurate prose caveats."
+        }
+      ],
+      "disciplinary_balance_score": 82.0,
+      "disciplinary_balance_note": "The draft achieves an unusually even corpus-wide biopsychosocial balance (40.5% bio / 30.0% psycho / 29.5% social) incorporating Kendler's multilevel pluralism, clinician dehumanization, Indigenous resilience, and non-abstinent recovery, yet structural underrepresentation persists with only 2 lived-experience papers, 3 sociology/anthropology papers, and 2 general non-AUD SEP philosophy entries.",
+      "fringe_fairness_score": 78.0,
+      "fringe_fairness_note": "Mainstream multimodal treatments and active scientific debates (ETOH/ANA/biotypes, non-abstinent recovery, psychedelics, mindfulness) are weighed fairly without false equivalence, but two theory groupings distort epistemic boundaries: pairing emerging gut-brain microbiota work with speculative CRISPR editing under heterodox_minority, and lumping classical virtue/self-mastery philosophy ([P-094A80997C]) with Cartesian dualism under fringe_or_discredited.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Overview's temporal trend claim that biological emphasis rose from '10.0% pre-2000 to 42.4% since 2015' is an n=1 artifact driven by a single 1997 paper ([P-10110C904D]) in the corpus.",
+      "Overview cites a Drosophila genetics review ([P-A84B9C2CB3]) alongside [P-9250A550C6] for $249 billion in US economic costs, and invokes general SEP Free Will ([P-094A80997C]) for AUD moral-vs.-brain-disease debates.",
+      "Overview describes AA/TSF Cochrane findings as 'high-certainty RCT meta-analyses' without noting high selection bias (11/27 studies) and >20% attrition bias (9/27 studies) on secondary outcomes ([P-567C2CA82F]).",
+      "Theory Comparisons conflate evidentiary tiers by grouping emerging gut-brain microbiota research with speculative CRISPR gene editing under heterodox_minority and pairing classical self-mastery philosophy with Cartesian dualism under fringe_or_discredited."
+    ],
+    "limitations": [
+      "Severe WEIRD and US concentration (90.9% WEIRD; 32/44 US studies) and European-ancestry GWAS dominance limit global transferability despite well-known ancestry-specific ADH1B/ALDH2 variants ([P-485D4F5FE8]).",
+      "Corpus includes 7 broad/non-AUD-specific anchor papers (four all-cause GBD studies, one general propensity-score tutorial [P-7C26682C78], and two general SEP philosophy entries), inflating corpus size without adding AUD-specific empirical depth.",
+      "Zero corpus papers occupy heterodox_minority or fringe_or_discredited tiers, and contemporary philosophy of addiction and commercial-determinants (alcohol industry/policy) scholarship are absent.",
+      "Only 31.8% (14/44) of papers were extracted from full text, limiting granular appraisal of trial risk of bias and subgroup heterogeneity."
+    ],
+    "auto_repaired": false,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-28T21:23:49.892036+00:00"
+  },
+  "tiers": {}
+}

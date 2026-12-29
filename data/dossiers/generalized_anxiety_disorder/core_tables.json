@@ -1,0 +1,170 @@
+{
+  "diagnosis_id": "generalized_anxiety_disorder",
+  "run_id": "wave0_generalized_",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Diagnoses GAD as a chronic six-month uncontrollable worry disorder commonly masked by somatic complaints in primary care, balancing first-line SSRIs/SNRIs and CBT against persistent diagnostic boundary disputes with MDD and panic.",
+      "primary_methods": "Primary-care criterion-standard validation studies, international practice guidelines, clinical comorbidity cohorts, historical nosological reviews, and psychedelic crossover RCTs.",
+      "blind_spots": "Relatively high self-citation (39.3%) and clinic-centered somatic/pharmacological focus leave first-person worry phenomenology and structural socioeconomic determinants underexamined.",
+      "key_citations": [
+        "P-03A5355126",
+        "P-A315233BDE",
+        "P-E8CB87F472",
+        "P-338E04A9A3",
+        "P-F2CFE0F3A3",
+        "P-3E073D6EFA"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Models GAD via chronic cognitive worry, repetitive negative thinking, experiential avoidance, and modifiable stress resilience, while spearheading both RCT efficacy testing and HiTOP dimensional nosology reform.",
+      "primary_methods": "Network and placebo-controlled psychotherapy meta-analyses, active-controlled mindfulness RCTs, psychometric inventory development (BAI, CD-RISC, CBT Skills Scale), and dimensional modeling.",
+      "blind_spots": "Heavy psychological focus (72.3% psycho, 11.9% bio) and completer-vs-ITT analytic disparities under-integrate neurobiological and structural determinants.",
+      "key_citations": [
+        "P-5F05877023",
+        "P-C6E9330442",
+        "P-ED2D8662EA",
+        "P-08B6C2DC24",
+        "P-33240D08B1",
+        "P-FC17883B18"
+      ]
+    },
+    {
+      "discipline": "neuroscience_genetics",
+      "framing": "Links GAD to early-life stress programming of the HPA axis, glucocorticoid/mineralocorticoid receptor imbalance, and state-dependent cortisol relapse vulnerability, while contrasting biomarker-absent anxiety with biomarker-staged neurodegeneration.",
+      "primary_methods": "Neuroendocrine stress-axis reviews and biomarker-staged conceptual frameworks.",
+      "blind_spots": "Severely underrepresented in this corpus (only 2 papers; 66.7% self-citation, 12.5% social), reflecting the historical scarcity of GAD-specific genetic and neuroimaging biomarkers.",
+      "key_citations": [
+        "P-FC8BFE706C",
+        "P-033219A776"
+      ]
+    },
+    {
+      "discipline": "sociology_anthropology",
+      "framing": "Examines anxiety through structural inequities such as interpersonal and systemic racism (allostatic load) and cross-cultural chronic illness stress contexts in China and India.",
+      "primary_methods": "Large-scale discrimination meta-analyses (293 studies) and cross-cultural psychometric validation in chronic medical cohorts (HIV, SLE).",
+      "blind_spots": "Small corpus footprint (3 papers; 41.9% self-citation) limits ethnographic depth on how cultural norms shape everyday versus pathological worry.",
+      "key_citations": [
+        "P-B002E016E3",
+        "P-5386E6FF5E",
+        "P-1201D70CB8"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Interrogates whether folk concepts of emotion and mental disorder correspond to natural kinds and tracks historical semantic drift from classical melancholia and panophobias to modern DSM categories.",
+      "primary_methods": "Conceptual analysis, affective-science philosophy, and historical nosology scholarship.",
+      "blind_spots": "Provides potent critiques of taxonomic ontology but rarely resolves practical clinical screening or treatment-selection dilemmas.",
+      "key_citations": [
+        "P-FAC4C0E8DD",
+        "P-9ACA0F51E7",
+        "P-8DF6B84CE4"
+      ]
+    },
+    {
+      "discipline": "epidemiology_public_health",
+      "framing": "Maps GAD prevalence, late median adult onset (30–35 years), cross-national GAD-7 measurement invariance, primary-care undertreatment (41%), occupational pandemic surges, and somatic/neurological morbidity (seizure recurrence).",
+      "primary_methods": "Nationally representative household surveys (Germany N = 5,030; 4-country Europe N = 6,054), global onset meta-analyses (N = 708,561), primary-care diagnostic cohorts, and prospective hazard modeling.",
+      "blind_spots": "Brief screening instruments (GAD-7/GAD-2) capture cross-sectional symptom severity well but cannot adjudicate long-standing categorical versus dimensional boundary debates.",
+      "key_citations": [
+        "P-0BEB7C7F4B",
+        "P-954AA4A79C",
+        "P-7E71DB5F11",
+        "P-D6587A7961",
+        "P-B5CC5CB620",
+        "P-37D8EBFF5A"
+      ]
+    },
+    {
+      "discipline": "lived_experience_critical",
+      "framing": "Integrates lived-experience neurodiversity perspectives into population-level transdiagnostic modeling of cognitive, sensory, and anxious/depressive variation beyond discrete diagnostic boxes.",
+      "primary_methods": "Representative population survey with confirmatory bifactor modeling informed by lived experience and practice.",
+      "blind_spots": "Only 1 paper in the entire GAD corpus (0% self-citation), exposing a glaring absence of direct qualitative first-person research on living with chronic generalized worry.",
+      "key_citations": [
+        "P-525C9584B5"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Cognitive-Worry, CBT & HPA/GABA Biopsychosocial Model",
+      "tier": "mainstream_consensus",
+      "core_claim": "GAD is a chronic six-month disorder of uncontrollable worry and autonomic tension shaped by polygenic susceptibility, amygdala/GABA dysregulation, and early-life HPA-axis alterations, treatable via CBT and SSRIs/SNRIs.",
+      "evidence_status": "Strongly supported by 65 psychotherapy RCTs (N = 5,048) establishing CBT's unique 3–12-month durability (SMD = -0.60), large placebo-controlled CBT effects, GAD-7 psychometric invariance, and HPA-axis relapse links.",
+      "mainstream_response": "Anchor of contemporary DSM-5/ICD-11 guidelines, which endorse CBT and SSRIs/SNRIs first-line while restricting routine benzodiazepine prescribing.",
+      "citations": [
+        "P-5F05877023",
+        "P-C6E9330442",
+        "P-A315233BDE",
+        "P-FC8BFE706C",
+        "P-E604B821C9",
+        "P-03A5355126"
+      ]
+    },
+    {
+      "theory_name": "HiTOP Dimensional Internalizing Distress Spectrum vs. Independent GAD",
+      "tier": "active_debate",
+      "core_claim": "High comorbidity (e.g., 71.7% GAD in Chinese MDD outpatients), shared worry–rumination mechanisms, and arbitrary normality cutoffs indicate GAD belongs within a dimensional Internalizing Distress spectrum rather than a discrete disease silo.",
+      "evidence_status": "Backed by extensive quantitative structural psychopathology and high GAD–PHQ intercorrelations (r = 0.64), yet primary-care factor analyses still find GAD and depression load onto distinguishable dimensions with independent disability impacts.",
+      "mainstream_response": "Widely influential in research nosology and risk stratification, while clinical practice retains discrete GAD diagnoses for screening and reimbursement.",
+      "citations": [
+        "P-ED2D8662EA",
+        "P-F2CFE0F3A3",
+        "P-A29B77ED04",
+        "P-954AA4A79C",
+        "P-03A5355126"
+      ]
+    },
+    {
+      "theory_name": "RDoC 'Anxious Apprehension / Potential Threat' & Anti-Natural-Kind Critiques",
+      "tier": "active_debate",
+      "core_claim": "Categorical GAD reflects folk-psychological emotion groupings rather than a biological natural kind and should be deconstructed into transdiagnostic constructs such as RDoC 'potential threat' / 'anxious apprehension.'",
+      "evidence_status": "Supported conceptually by historical boundary instability since DSM-III and philosophy of emotion/psychiatry analyses, though clinical biomarker translation remains unachieved compared to neurodegenerative staging models.",
+      "mainstream_response": "Adopted by biological research funders (NIMH RDoC) to overcome diagnostic heterogeneity without yet replacing bedside DSM-5/ICD-11 categories.",
+      "citations": [
+        "P-338E04A9A3",
+        "P-FAC4C0E8DD",
+        "P-9ACA0F51E7",
+        "P-033219A776"
+      ]
+    },
+    {
+      "theory_name": "Mindfulness-Based Interventions & Psilocybin-Assisted Anxiolysis",
+      "tier": "active_debate",
+      "core_claim": "Third-wave mindfulness therapies reduce worry via nonjudgmental acceptance and lower stress reactivity, while high-dose psilocybin produces rapid, sustained anxiety reduction mediated by mystical-type experiences.",
+      "evidence_status": "Third-wave CBT shows acute GAD efficacy (SMD = -0.76) and MBSR improves CGI/BAI and TSST reactivity (N = 93), yet only standard CBT kept 3–12-month superiority; psilocybin showed ~80% 6-month response in cancer anxiety (N = 51) but lacks primary GAD trials.",
+      "mainstream_response": "Third-wave CBT/MBSR are accepted as evidence-informed alternatives, whereas psychedelic-assisted anxiolysis remains investigational outside specialty trials.",
+      "citations": [
+        "P-5F05877023",
+        "P-08B6C2DC24",
+        "P-33240D08B1",
+        "P-72EC2A2713"
+      ]
+    },
+    {
+      "theory_name": "Transdiagnostic Neurodiversity (N+4) & Structural Stress Determinants",
+      "tier": "active_debate",
+      "core_claim": "Generalized anxiety co-varies continuously with broader population neurocognitive phenotypes (N+4) and is powerfully shaped by structural stressors including interpersonal/systemic racism and low neighborhood collective efficacy.",
+      "evidence_status": "Supported by a 293-study racism meta-analysis (r = -.23 for negative mental health), a representative UK N+4 bifactor study (N = 995), and a prospective urban epilepsy cohort linking GAD and low collective efficacy to tripled seizure recurrence.",
+      "mainstream_response": "Growing recognition in public health and transdiagnostic research, though rarely operationalized in conventional pharmacological or CBT trial protocols.",
+      "citations": [
+        "P-525C9584B5",
+        "P-B002E016E3",
+        "P-B5CC5CB620"
+      ]
+    },
+    {
+      "theory_name": "Pre-DSM Neurasthenia, Anxiety Neurosis & Modernity-Epidemic Hypotheses",
+      "tier": "historical",
+      "core_claim": "Earlier medical eras subsumed generalized worry and panic under broad somatic umbrellas ('panophobia,' 'neurasthenia,' 'anxiety neurosis'), while modern popular theories attribute anxiety to a recent 21st-century societal epidemic.",
+      "evidence_status": "Broad somatic umbrellas were superseded by DSM-III splitting (1980) and cognitive worry criteria (DSM-III-R), while modern epidemiology finds no recent secular rise in anxiety disorder prevalence and attributes cross-national variance largely to methodology.",
+      "mainstream_response": "Treated as foundational historical context demonstrating both the endurance of pathological anxiety across eras and the fluidity of diagnostic boundaries.",
+      "citations": [
+        "P-8DF6B84CE4",
+        "P-338E04A9A3",
+        "P-2198BEBB4E"
+      ]
+    }
+  ]
+}

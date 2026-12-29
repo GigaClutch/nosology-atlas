@@ -1,0 +1,557 @@
+{
+  "diagnosis_id": "bipolar_i_disorder",
+  "run_id": "wave0_bipolar_i_di",
+  "preliminary": false,
+  "analysis": {
+    "diagnosis_id": "bipolar_i_disorder",
+    "run_id": "wave0_bipolar_i_di",
+    "corpus_stats": {
+      "total_papers": 44,
+      "extracted_papers": 44,
+      "full_text_count": 13,
+      "abstract_only_count": 31,
+      "full_text_pct": 29.5,
+      "total_citations": 74247,
+      "median_citations": 0.0,
+      "median_sample_size": 342,
+      "empirical_with_sample_n": 18,
+      "year_min": 1978,
+      "year_max": 2026
+    },
+    "publication_timeline": [
+      {
+        "decade": "Pre-1970",
+        "total": 3,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1970s",
+        "total": 10,
+        "by_discipline": {
+          "psychiatry": 1
+        }
+      },
+      {
+        "decade": "1980s",
+        "total": 56,
+        "by_discipline": {}
+      },
+      {
+        "decade": "1990s",
+        "total": 345,
+        "by_discipline": {
+          "psychiatry": 2
+        }
+      },
+      {
+        "decade": "2000s",
+        "total": 2904,
+        "by_discipline": {
+          "clinical_psychology": 1,
+          "neuroscience_genetics": 1,
+          "epidemiology_public_health": 2,
+          "psychiatry": 1
+        }
+      },
+      {
+        "decade": "2010s",
+        "total": 8138,
+        "by_discipline": {
+          "philosophy_of_psychiatry": 4,
+          "psychiatry": 7,
+          "clinical_psychology": 4,
+          "epidemiology_public_health": 1,
+          "lived_experience_critical": 2
+        }
+      },
+      {
+        "decade": "2020s",
+        "total": 9556,
+        "by_discipline": {
+          "psychiatry": 6,
+          "epidemiology_public_health": 3,
+          "neuroscience_genetics": 4,
+          "clinical_psychology": 3,
+          "sociology_anthropology": 1,
+          "philosophy_of_psychiatry": 1
+        }
+      }
+    ],
+    "discipline_counts": {
+      "psychiatry": 17,
+      "clinical_psychology": 8,
+      "neuroscience_genetics": 5,
+      "sociology_anthropology": 1,
+      "philosophy_of_psychiatry": 5,
+      "epidemiology_public_health": 6,
+      "lived_experience_critical": 2
+    },
+    "citation_matrix": {
+      "disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "neuroscience_genetics",
+        "sociology_anthropology",
+        "philosophy_of_psychiatry",
+        "epidemiology_public_health",
+        "lived_experience_critical"
+      ],
+      "matrix": [
+        [
+          0.616,
+          0.214,
+          0.027,
+          0.018,
+          0.045,
+          0.08,
+          0.0
+        ],
+        [
+          0.213,
+          0.255,
+          0.043,
+          0.426,
+          0.032,
+          0.032,
+          0.0
+        ],
+        [
+          0.311,
+          0.089,
+          0.533,
+          0.0,
+          0.022,
+          0.044,
+          0.0
+        ],
+        [
+          0.765,
+          0.118,
+          0.0,
+          0.0,
+          0.0,
+          0.118,
+          0.0
+        ],
+        [
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.31,
+          0.141,
+          0.014,
+          0.056,
+          0.099,
+          0.38,
+          0.0
+        ],
+        [
+          0.739,
+          0.217,
+          0.0,
+          0.0,
+          0.0,
+          0.043,
+          0.0
+        ]
+      ],
+      "raw_counts": [
+        [
+          69,
+          24,
+          3,
+          2,
+          5,
+          9,
+          0
+        ],
+        [
+          20,
+          24,
+          4,
+          40,
+          3,
+          3,
+          0
+        ],
+        [
+          14,
+          4,
+          24,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          13,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          10,
+          1,
+          4,
+          7,
+          27,
+          0
+        ],
+        [
+          17,
+          5,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "self_citation_rates": {
+        "psychiatry": 0.616,
+        "clinical_psychology": 0.255,
+        "neuroscience_genetics": 0.533,
+        "sociology_anthropology": 0.0,
+        "philosophy_of_psychiatry": 0.0,
+        "epidemiology_public_health": 0.38,
+        "lived_experience_critical": 0.0
+      },
+      "cross_discipline_index": 60.7,
+      "isolated_disciplines": [],
+      "strongest_bridges": [
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "sociology_anthropology",
+          "citation_share": 0.426,
+          "count": 40
+        },
+        {
+          "source_discipline": "psychiatry",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.214,
+          "count": 24
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.31,
+          "count": 22
+        },
+        {
+          "source_discipline": "clinical_psychology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.213,
+          "count": 20
+        },
+        {
+          "source_discipline": "lived_experience_critical",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.739,
+          "count": 17
+        },
+        {
+          "source_discipline": "neuroscience_genetics",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.311,
+          "count": 14
+        },
+        {
+          "source_discipline": "sociology_anthropology",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.765,
+          "count": 13
+        },
+        {
+          "source_discipline": "epidemiology_public_health",
+          "target_discipline": "clinical_psychology",
+          "citation_share": 0.141,
+          "count": 10
+        }
+      ],
+      "resolved_reference_edges": 366,
+      "note": "Empirical cross-discipline citation proportions computed from verified PubMed / OpenAlex reference lists."
+    },
+    "bps_overall": {
+      "bio": 0.419,
+      "psycho": 0.341,
+      "social": 0.24
+    },
+    "bps_by_discipline": {
+      "psychiatry": {
+        "bio": 0.526,
+        "psycho": 0.315,
+        "social": 0.159
+      },
+      "philosophy_of_psychiatry": {
+        "bio": 0.24,
+        "psycho": 0.43,
+        "social": 0.33
+      },
+      "epidemiology_public_health": {
+        "bio": 0.308,
+        "psycho": 0.275,
+        "social": 0.417
+      },
+      "neuroscience_genetics": {
+        "bio": 0.85,
+        "psycho": 0.1,
+        "social": 0.05
+      },
+      "clinical_psychology": {
+        "bio": 0.225,
+        "psycho": 0.544,
+        "social": 0.231
+      },
+      "sociology_anthropology": {
+        "bio": 0.2,
+        "psycho": 0.25,
+        "social": 0.55
+      },
+      "lived_experience_critical": {
+        "bio": 0.1,
+        "psycho": 0.375,
+        "social": 0.525
+      }
+    },
+    "bps_by_era": {
+      "Pre-2000": {
+        "bio": 0.367,
+        "psycho": 0.483,
+        "social": 0.15
+      },
+      "2000–2014": {
+        "bio": 0.331,
+        "psycho": 0.369,
+        "social": 0.3
+      },
+      "2015–Present": {
+        "bio": 0.445,
+        "psycho": 0.321,
+        "social": 0.234
+      }
+    },
+    "evidence_pyramid": {
+      "review_or_commentary": 16,
+      "historical": 3,
+      "epidemiological_cohort": 10,
+      "rct": 4,
+      "meta_analysis": 2,
+      "neuroimaging": 3,
+      "systematic_review": 3,
+      "philosophical_conceptual": 2,
+      "qualitative": 1
+    },
+    "weird_analysis": {
+      "weird_pct": 90.2,
+      "non_weird_pct": 9.8,
+      "unknown_geo_count": 3,
+      "known_geo_count": 41,
+      "by_region": {
+        "North America": 22,
+        "Western & Northern Europe": 11,
+        "Oceania": 2,
+        "Southern & Eastern Europe": 2,
+        "Other / Multi-region": 1,
+        "South Asia": 1,
+        "Middle East & North Africa": 1,
+        "Sub-Saharan Africa": 1
+      },
+      "top_countries": [
+        {
+          "country": "US",
+          "count": 19
+        },
+        {
+          "country": "GB",
+          "count": 4
+        },
+        {
+          "country": "FR",
+          "count": 3
+        },
+        {
+          "country": "CA",
+          "count": 3
+        },
+        {
+          "country": "CH",
+          "count": 2
+        },
+        {
+          "country": "IT",
+          "count": 2
+        },
+        {
+          "country": "AU",
+          "count": 1
+        },
+        {
+          "country": "SE",
+          "count": 1
+        },
+        {
+          "country": "SK",
+          "count": 1
+        },
+        {
+          "country": "NZ",
+          "count": 1
+        }
+      ]
+    },
+    "epistemic_distribution": {
+      "mainstream_consensus": 33,
+      "active_debate": 11
+    },
+    "validity_index": 66.3,
+    "controversy_index": 95.0,
+    "comorbidity_updates": [
+      {
+        "target_id": "borderline_personality_disorder",
+        "target_name": "Borderline Personality Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-756A62BB8F"
+        ]
+      },
+      {
+        "target_id": "conduct_disorder",
+        "target_name": "Conduct Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-7120823CA7"
+        ]
+      },
+      {
+        "target_id": "schizophrenia",
+        "target_name": "Schizophrenia",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-96463487DA"
+        ]
+      },
+      {
+        "target_id": "panic_disorder",
+        "target_name": "Panic Disorder",
+        "odds_ratio": null,
+        "co_occurrence_pct": null,
+        "likelihood_score": 0.56,
+        "supporting_paper_count": 1,
+        "supporting_paper_ids": [
+          "P-B12C6808CC"
+        ]
+      }
+    ],
+    "computed_at": "2026-12-28T21:20:51.701580+00:00"
+  },
+  "verified_edges": [
+    {
+      "id": "bipolar_i_disorder__comorbid_with__tobacco_nicotine_use_disorder",
+      "source_id": "tobacco_nicotine_use_disorder",
+      "target_id": "bipolar_i_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.79,
+      "odds_ratio": null,
+      "co_occurrence_pct": 72.6,
+      "directionality": "bidirectional",
+      "description": "Bidirectional onset risk; 72.6% of comorbid BD-I+ND cases were BD-prior (n=386) vs. ND-prior (n=135).",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-A81FDDB1AB"
+      ],
+      "updated_at": "2026-12-28T21:10:40.852475+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__borderline_personality_disorder",
+      "source_id": "bipolar_i_disorder",
+      "target_id": "borderline_personality_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Symptom overlap complicates diagnostic differentiation from bipolar II disorder",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-756A62BB8F"
+      ],
+      "updated_at": "2026-12-28T21:20:51.580153+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__conduct_disorder",
+      "source_id": "bipolar_i_disorder",
+      "target_id": "conduct_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Co-segregates familially with pediatric bipolar I disorder in first-degree relatives",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-7120823CA7"
+      ],
+      "updated_at": "2026-12-28T21:20:51.580217+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__schizophrenia",
+      "source_id": "bipolar_i_disorder",
+      "target_id": "schizophrenia",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Bipolar I disorder shares closer genetic association with schizophrenia relative to bipolar II",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-96463487DA"
+      ],
+      "updated_at": "2026-12-28T21:20:51.580236+00:00"
+    },
+    {
+      "id": "bipolar_i_disorder__comorbid_with__panic_disorder",
+      "source_id": "bipolar_i_disorder",
+      "target_id": "panic_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": null,
+      "co_occurrence_pct": null,
+      "directionality": "bidirectional",
+      "description": "Significantly more prevalent in classic bipolar I disorder than in unipolar mania across nine cohorts",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-B12C6808CC"
+      ],
+      "updated_at": "2026-12-28T21:20:51.580250+00:00"
+    }
+  ]
+}

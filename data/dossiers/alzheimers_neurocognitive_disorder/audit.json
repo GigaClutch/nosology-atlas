@@ -1,0 +1,109 @@
+{
+  "diagnosis_id": "alzheimers_neurocognitive_disorder",
+  "base": {
+    "diagnosis_id": "alzheimers_neurocognitive_disorder",
+    "run_id": "wave0_alzheimers_n",
+    "overall_score": 92.1,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 125,
+      "citations_valid": 125,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 62,
+      "quotes_verified": 62,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 7,
+      "missing_disciplines": [],
+      "full_text_ratio": 0.318
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "overview",
+          "claim": "AD accounts for 60–80% of all dementia cases, with global dementia cases projected to expand to 139 million by 2050 amid rapid demographic aging.",
+          "cited_paper_id": "P-865B4A36DE",
+          "verdict": "supported",
+          "note": "P-865B4A36DE directly states AD accounts for 60–80% of dementia and projects 139 million global dementia cases by 2050, corroborated on global aging disability shifts by P-88D8A2924B."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "The 2011 NIA-AA framework upgraded the 1984 NINCDS-ADRDA benchmark (81% sensitivity, 70% specificity), though amyloid/tau pathology does not guarantee dementia onset and imaging modalities yield discrepant staging.",
+          "cited_paper_id": "P-49A9EE44B5",
+          "verdict": "supported",
+          "note": "P-49A9EE44B5 reports 81% sensitivity and 70% specificity for the 1984 criteria while integrating research biomarkers, and paired citation P-6ACF0CA0DC verbatim confirms pathological markers do not always cause severe dementia and diagnostic modalities can disagree."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "Regional tau pathology links to neuropsychiatric symptoms (>80% of AD dementia patients), while modifiable lifestyle/vascular risks account for ~40% of global dementia burden—largely independent of amyloid.",
+          "cited_paper_id": "P-CA29C16458",
+          "verdict": "partially_supported",
+          "note": "Tau-linked NPS (>80% of demented individuals) is verbatim in P-D6D18F9E38, and P-CA29C16458 cites the Lancet Commission's ~40% modifiable risk figure; however, asserting these risks act 'largely independent of amyloid' sits in mild tension with P-CA29C16458's own headline result reporting a plasma Aβ42/40 ratio increase (p = 0.003)."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "Approximately 1 in 4.5 CSF-positive AD patients display visually normal EEGs and slower cognitive decline.",
+          "cited_paper_id": "P-1D9D1D2DBA",
+          "verdict": "partially_supported",
+          "note": "While P-1D9D1D2DBA confirms milder clinical presentation and progression with visually normal EEGs, the source digest itself contains an arithmetic discrepancy ('Among 544 CSF amyloid- and tau-positive AD dementia patients... roughly 1 in 4.5 (n = 208)', whereas 208/544 is 38.2%, ~1 in 2.6), which the draft repeats uncritically."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "All 17/17 anti-Aβ monoclonal antibody RCTs (N = 20,342) were pharmaceutical industry-funded, and most structural MRI MCI cohorts (33 studies, N = 3,935; 34% progression) had high risk of bias.",
+          "cited_paper_id": "P-28EF19AA4C",
+          "verdict": "supported",
+          "note": "P-28EF19AA4C verbatim confirms 17 included RCTs with 20,342 participants all funded by the pharmaceutical industry, and paired citation P-38F0CA3C65 verbatim confirms 33 structural MRI cohorts (N = 3,935, 34% progression) of mostly poor methodological quality."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Formal caregiver training is first-line for BPSD—reserving antipsychotics for severe safety risks—while off-label cholinesterase inhibitors lack efficacy in MCI.",
+          "cited_paper_id": "P-51751BFAA3",
+          "verdict": "supported",
+          "note": "P-51751BFAA3 verbatim identifies formal caregiver training as the most effective BPSD intervention and restricts antipsychotics to significant safety risk or severe distress, while paired citation P-B36240A9D7 verbatim notes cholinesterase inhibitors are widely prescribed for MCI despite lacking efficacy evidence."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Macro-level structural drivers—racism, classism, sexism, and socioeconomic disparities—remain severely understudied in ADRD cohorts (P-47E52546BC), even as broader US surveillance confirms persistent two-fold racial mortality disparities in cancer (P-43401B0CEC) [repaired from original misattribution].",
+          "cited_paper_id": "P-47E52546BC",
+          "verdict": "supported",
+          "note": "After repairing the original draft's misattribution of Cancer statistics, 2024 (P-43401B0CEC) directly to ADRD cohorts in overview_md and cross_cultural_demographic, P-47E52546BC directly confirms macrosystem influences are little discussed in AD/ADRD while P-43401B0CEC is accurately scoped to broader US cancer mortality disparities."
+        },
+        {
+          "module_id": "theory_comparisons",
+          "claim": "The Nonlinear Biological Inflection-Point model challenges the linear amyloid-to-tau-to-neurodegeneration cascade to reconcile clinicopathological dissociation and unify familial and sporadic AD.",
+          "cited_paper_id": "P-FFCC5DDA65",
+          "verdict": "supported",
+          "note": "P-FFCC5DDA65 directly challenges the linear amyloid-to-tau-to-neurodegeneration depiction and explicitly states its nonlinear transition framework reconciles pathology-symptom dissociation and clarifies shared familial/sporadic architecture."
+        }
+      ],
+      "disciplinary_balance_score": 79.0,
+      "disciplinary_balance_note": "Neuroscience/genetics, clinical psychiatry, and clinical psychology are thoroughly synthesized alongside thoughtful lived-experience caregiving and person-centered care perspectives. However, social-structural and epidemiological balance is weakened at the corpus level: sociology/anthropology contains only 2 papers, and half of epidemiology_public_health consists of off-topic US Cancer Statistics reports rather than ADRD epidemiology.",
+      "fringe_fairness_score": 84.0,
+      "fringe_fairness_note": "The draft adjudicates mainstream consensus versus active debates (nonlinear inflection points, anti-Aβ antibody risk-benefit, N=51 lifestyle RCT, VR, retinal AI) with disciplined skepticism, avoiding both hype and strawmanning. However, the corpus includes zero heterodox or fringe papers—omitting real-world contested hypotheses (e.g., infectious/microbial, vascular-primary, or anti-medicalization 'normal aging' critiques) from epistemic comparison.",
+      "tier_consistency_score": 100.0,
+      "tier_consistency_note": "Executive Hub base audit; on-demand Novice/Intermediate/Expert reading-level pages are audited separately when generated."
+    },
+    "flagged_caveats": [
+      "Auditor repair (revision_count=1): Fixed misattributed citations in overview_md and cross_cultural_demographic where Cancer statistics, 2024 [P-43401B0CEC] was cited directly for structural drivers being understudied in ADRD cohorts; explicitly separated ADRD macrosystem critique [P-47E52546BC] from broader US cancer mortality disparities [P-43401B0CEC].",
+      "Arithmetic discrepancy inherited from the source digest for [P-1D9D1D2DBA]: n=208 out of 544 CSF-positive AD patients is 38.2% (~1 in 2.6), contradicting the stated '1 in 4.5' ratio.",
+      "The 'isolated discipline' epidemiology_public_health metric (75.2% self-citation) is heavily distorted by corpus contamination: 4 of the 8 epidemiology papers are annual ACS Cancer Statistics reports (2019, 2022, 2023, 2024) rather than AD-specific epidemiological cohorts.",
+      "Calling the N=51 phase 2 lifestyle trial 'reversal signals' in mainstream_vs_fringe is rhetorically strong, though appropriately qualified as small, short (20-week), and retrospectively registered in Theory Comparisons.",
+      "Specific numeric details—UK Biobank's projected 30,000 AD cases by 2027 [P-A037286725], Cochrane antibody SMDs (-0.11/-0.12) [P-28EF19AA4C], and MRI sensitivity/specificity (0.73/0.71) [P-38F0CA3C65]—fall past the truncated Source Paper Digest excerpts and could not be independently verified from the digest alone."
+    ],
+    "limitations": [
+      "Severe corpus contamination in epidemiology_public_health: four ACS Cancer Statistics papers [P-F9C1583819, P-FB8B643E62, P-43401B0CEC, P-7D8BC6A6C6] plus a Parkinson's pain paper [P-DD7FD61268] displace dedicated ADRD epidemiological studies and inflate disciplinary self-citation.",
+      "Heavy WEIRD geographic skew (86.0% WEIRD across 43 coded papers; 22 from the US) leaves non-Western dementia prevalence, caregiving systems, and genetic diversity under-represented.",
+      "Zero heterodox_minority or fringe papers are included in the 44-paper corpus, omitting notable non-amyloid hypotheses (e.g., microbial/pathogen, metabolic 'type 3 diabetes', or critical gerontology anti-medicalization accounts).",
+      "Every included anti-Aβ monoclonal antibody RCT (17/17; N = 20,342) was pharmaceutical industry-funded [P-28EF19AA4C], while non-pharmacological lifestyle and VR RCTs remain tiny pilot trials (N = 17–51 [P-CA29C16458, P-2B104C4EBC])."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {},
+    "audited_at": "2026-12-29T09:19:47.356615+00:00"
+  },
+  "tiers": {}
+}
