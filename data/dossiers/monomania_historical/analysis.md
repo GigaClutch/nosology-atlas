@@ -6,8 +6,10 @@ run_id: "wave0_monomania_hi"
 validity_index: 35.0
 controversy_index: 50.0
 cross_discipline_index: 60.6
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 84.8
-generated_from_sha256: "4090579bcb07deec03618f791efaf72ed74cd18bfe68db22f17b4fe7d29cac70"
+generated_from_sha256: "e615a5617c5862d393513e4d4e66b7208afa8ecf1c9dc2c77ebb8ecdef1fa7f6"
 computed_at: "2026-12-29T08:54:40.332073+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-29T08:54:40.332073+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 42 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.0%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 35.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 60.6 / 100 (251 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.8% WEIRD / 15.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

@@ -6,8 +6,10 @@ run_id: "wave0_functional_n"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 60.6
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 78.6
-generated_from_sha256: "789f8447f1f7344e72d0e604ea853b2b1cf058d866bbdb5f167e546b90b5d6d8"
+generated_from_sha256: "b06954f5e93e17055af0b52331ec9ef086fbf12b25b4aea645614854383aae25"
 computed_at: "2026-12-28T21:29:54.788073+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:29:54.788073+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 60.6 / 100 (282 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 78.6% WEIRD / 21.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
@@ -62,4 +66,4 @@ computed_at: "2026-12-28T21:29:54.788073+00:00"
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Hysteria (Historical Construct) | `HISTORICAL_PREDECESSOR` | 93% | `baseline_nosology` |
-| Somatic Symptom Disorder | `COMORBID_WITH` | OR 5.0 | `baseline_nosology` |
+| Somatic Symptom Disorder | `COMORBID_WITH` | OR 5.0 | `literature_verified` |

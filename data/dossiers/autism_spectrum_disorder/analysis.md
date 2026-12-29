@@ -5,10 +5,12 @@ name: "Autism Spectrum Disorder"
 run_id: "wave0_autism_spect"
 validity_index: 67.4
 controversy_index: 94.0
-cross_discipline_index: 56.4
-weird_pct: 87.2
-generated_from_sha256: "b1b7ec3e33235e2665e8e2da2dfec17e6d3a250e9cf25594694854af753f3ba3"
-computed_at: "2026-12-28T21:23:29.798072+00:00"
+cross_discipline_index: 78.8
+research_depth_score: 100.0
+research_depth_tier: "Comprehensive"
+weird_pct: 91.6
+generated_from_sha256: "7d9c39882430b8f195905c329bab833cdfd7f37bc078f17d6f16b1c0b09a9ba3"
+computed_at: "2026-12-29T14:13:04.489744+00:00"
 ---
 
 # Autism Spectrum Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:23:29.798072+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 304 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 44 (14.5%) |
 | Median Empirical Sample N | 15995 |
+| Research Depth Score | 100.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 67.4 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion | 56.4 / 100 (369 resolved links) |
-| WEIRD Institutional Share | 87.2% WEIRD / 12.8% Non-WEIRD |
+| Interdisciplinary Cohesion | 78.8 / 100 (1627 resolved links) |
+| BPS Framing Divergence | 56.0 / 100 |
+| WEIRD Institutional Share | 91.6% WEIRD / 8.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,45 +47,38 @@ computed_at: "2026-12-28T21:23:29.798072+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 358 |
-| 1970s | 1,158 |
-| 1980s | 2,450 |
-| 1990s | 4,926 |
-| 2000s | 21,962 |
-| 2010s | 108,807 |
-| 2020s | 228,598 |
+| 1980s | 1 |
+| 1990s | 73 |
+| 2000s | 849 |
+| 2010s | 14,474 |
+| 2020s | 27,053 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 20 |
-| Epidemiological Cohort | 9 |
-| Genetics Gwas | 4 |
-| Systematic Review | 4 |
-| Philosophical Conceptual | 3 |
-| Historical | 2 |
-| Meta Analysis | 2 |
+| Review Or Commentary | 175 |
+| Meta Analysis | 30 |
+| Epidemiological Cohort | 29 |
+| Systematic Review | 18 |
+| Genetics Gwas | 15 |
+| Neuroimaging | 12 |
+| Qualitative | 9 |
+| Historical | 6 |
+| Philosophical Conceptual | 5 |
+| Rct | 5 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Pathological Demand Avoidance (Extreme Demand Avoidance) | `SPECTRUM_OF` | 88% | `baseline_nosology` |
-| Sensory Processing Disorder | `SYMPTOM_OVERLAP` | 75.0% | `baseline_nosology` |
+| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | OR 46.61 | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 8.5 | `literature_verified` |
-| Schizophrenia | `COMORBID_WITH` | 85% | `literature_verified` |
-| Avoidant/Restrictive Food Intake Disorder | `COMORBID_WITH` | OR 7.2 | `baseline_nosology` |
-| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
-| Insomnia Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
-| Developmental Coordination Disorder | `COMORBID_WITH` | OR 6.0 | `baseline_nosology` |
-| Schizoid Personality Disorder | `DIFFERENTIAL_BOUNDARY` | 72% | `baseline_nosology` |
-| Social Anxiety Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
-| Anorexia Nervosa | `COMORBID_WITH` | OR 4.4 | `baseline_nosology` |
-| Gender Dysphoria / Gender Incongruence | `COMORBID_WITH` | OR 3.9 | `baseline_nosology` |
-| Reactive Attachment Disorder | `DIFFERENTIAL_BOUNDARY` | 64% | `baseline_nosology` |
-| Major Depressive Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |
 | Maladaptive Daydreaming | `COMORBID_WITH` | 56% | `literature_verified` |
 | Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
+| Borderline Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
 | Intellectual Developmental Disorder | `COMORBID_WITH` | OR 7.5 | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |

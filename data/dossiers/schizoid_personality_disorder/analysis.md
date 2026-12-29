@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "schizoid_personality_disorder"
 name: "Schizoid Personality Disorder"
-run_id: "wave0_schizoid_per"
+run_id: "survey_schizoid_per"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 62.3
-weird_pct: 80.5
-generated_from_sha256: "b1b74675eaff9ec93fbb27587c5670cdeebbc8d45d0703b61f1f235f54fa4af0"
-computed_at: "2026-12-28T21:25:03.096116+00:00"
+cross_discipline_index: 63.0
+research_depth_score: 63.1
+research_depth_tier: "Moderate"
+weird_pct: 92.2
+generated_from_sha256: "befde44c61f5909f540b3f665c9b4b6fd7db775c734be91a3180782ae1c639df"
+computed_at: "2026-12-29T14:36:44.260280+00:00"
 ---
 
 # Schizoid Personality Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:25:03.096116+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 43 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 10 (23.3%) |
+| Total Cataloged Works | 103 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 12 (11.7%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 63.1 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 62.3 / 100 (239 resolved links) |
-| WEIRD Institutional Share | 80.5% WEIRD / 19.5% Non-WEIRD |
+| Interdisciplinary Cohesion | 63.0 / 100 (654 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 92.2% WEIRD / 7.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,23 +40,24 @@ computed_at: "2026-12-28T21:25:03.096116+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 60 |
-| 1970s | 77 |
-| 1980s | 121 |
-| 1990s | 248 |
-| 2000s | 468 |
-| 2010s | 768 |
-| 2020s | 902 |
+| 1980s | 6 |
+| 1990s | 20 |
+| 2000s | 29 |
+| 2010s | 36 |
+| 2020s | 21 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 28 |
-| Epidemiological Cohort | 6 |
-| Philosophical Conceptual | 3 |
-| Meta Analysis | 3 |
-| Qualitative | 3 |
+| Review Or Commentary | 71 |
+| Qualitative | 13 |
+| Epidemiological Cohort | 9 |
+| Philosophical Conceptual | 4 |
+| Historical | 3 |
+| Genetics Gwas | 1 |
+| Meta Analysis | 1 |
+| Rct | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

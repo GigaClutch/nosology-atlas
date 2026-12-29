@@ -395,6 +395,209 @@ class EuropePMCClient:
             tmp.replace(cache_path)
         return resolved
 
+    async def search_europepmc_core(
+        self,
+        query: str,
+        *,
+        page_size: int = 50,
+        sort: str = "CITED desc",
+    ) -> list[dict[str, Any]]:
+        """High-throughput, zero-budget-cap Europe PMC REST search returning normalized article dicts.
+
+        Includes real `citedByCount`, full `abstractText`, `pmcid`, `pmid`, `doi`, MeSH headings,
+        publication types, open-access status, and inferred author countries.
+        """
+        capped = min(max(1, page_size), 100)
+        cache_path = self._cache_file(f"epmc_core_v1|{query}|{capped}|{sort}", "json")
+        if cache_path.exists():
+            return json.loads(cache_path.read_text(encoding="utf-8"))
+
+        params = {
+            "query": query,
+            "resultType": "core",
+            "format": "json",
+            "pageSize": capped,
+            "sort": sort,
+        }
+        raw_results: list[dict[str, Any]] = []
+        async with httpx.AsyncClient(timeout=22.0, headers=self._headers) as client:
+            for attempt in range(3):
+                try:
+                    resp = await client.get(f"{EPMC_BASE}/search", params=params)
+                    if resp.status_code == 429:
+                        await asyncio.sleep(1.0 * (attempt + 1))
+                        continue
+                    resp.raise_for_status()
+                    raw_results = list((resp.json().get("resultList") or {}).get("result") or [])
+                    break
+                except Exception:
+                    if attempt < 2:
+                        await asyncio.sleep(0.8 * (attempt + 1))
+
+        parsed: list[dict[str, Any]] = []
+        for item in raw_results:
+            title = str(item.get("title") or "").strip().rstrip(".")
+            if not title:
+                continue
+            abstract = re.sub(r"<[^>]+>", " ", str(item.get("abstractText") or "")).strip()
+            abstract = re.sub(r"\s+", " ", abstract)
+            pmid = str(item.get("pmid") or "").strip()
+            pmcid = str(item.get("pmcid") or "").strip().upper()
+            doi = normalize_doi(item.get("doi"))
+            venue = str(
+                item.get("journalTitle")
+                or ((item.get("journalInfo") or {}).get("journal") or {}).get("title")
+                or ""
+            ).strip()
+            year_raw = item.get("pubYear")
+            year: int | None = None
+            if year_raw and str(year_raw).isdigit():
+                year = int(str(year_raw))
+
+            authors: list[str] = []
+            affiliations: list[str] = []
+            if item.get("affiliation"):
+                affiliations.append(str(item["affiliation"]))
+            for au in ((item.get("authorList") or {}).get("author") or [])[:6]:
+                full = str(au.get("fullName") or au.get("collectiveName") or "").strip()
+                if full:
+                    authors.append(full)
+                for ad in (au.get("authorAffiliationDetailsList") or {}).get("authorAffiliation") or []:
+                    aff_s = str(ad.get("affiliation") or "").strip()
+                    if aff_s:
+                        affiliations.append(aff_s)
+
+            mesh_terms = [
+                str(mh.get("descriptorName") or "").strip()
+                for mh in ((item.get("meshHeadingList") or {}).get("meshHeading") or [])[:12]
+                if mh.get("descriptorName")
+            ]
+            pub_types = [
+                str(pt).strip()
+                for pt in ((item.get("pubTypeList") or {}).get("pubType") or [])
+                if pt
+            ]
+            parsed.append(
+                {
+                    "pmid": pmid,
+                    "pmcid": pmcid,
+                    "doi": doi,
+                    "title": title,
+                    "abstract": abstract,
+                    "year": year,
+                    "venue": venue,
+                    "authors": authors[:6],
+                    "author_countries": infer_countries_from_affiliations(affiliations),
+                    "mesh_terms": mesh_terms,
+                    "pub_types": pub_types,
+                    "citation_count": int(item.get("citedByCount") or 0),
+                    "is_open_access": str(item.get("isOpenAccess") or "").upper() == "Y" or bool(pmcid),
+                    "referenced_work_ids": [],
+                }
+            )
+
+        if parsed:
+            tmp = cache_path.with_suffix(".tmp")
+            tmp.write_text(json.dumps(parsed, ensure_ascii=False), encoding="utf-8")
+            tmp.replace(cache_path)
+        return parsed
+
+    async def fetch_europepmc_references(
+        self,
+        pmid: str,
+        *,
+        page_size: int = 35,
+    ) -> tuple[list[str], dict[str, str]]:
+        """Fetch cited references for a PMID from Europe PMC and classify each reference's discipline directly."""
+        clean_pmid = pmid.strip()
+        if not clean_pmid or not clean_pmid.isdigit():
+            return [], {}
+        cache_path = self._cache_file(f"epmc_refs_v1|{clean_pmid}|{page_size}", "json")
+        if cache_path.exists():
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            return list(cached.get("ref_ids") or []), dict(cached.get("disc_map") or {})
+
+        ref_ids: list[str] = []
+        disc_map: dict[str, str] = {}
+        async with httpx.AsyncClient(timeout=15.0, headers=self._headers) as client:
+            try:
+                resp = await client.get(
+                    f"{EPMC_BASE}/MED/{clean_pmid}/references",
+                    params={"format": "json", "pageSize": min(page_size, 50)},
+                )
+                if resp.status_code == 200:
+                    refs = ((resp.json().get("referenceList") or {}).get("reference")) or []
+                    for r in refs:
+                        rid = str(r.get("id") or "").strip()
+                        rtitle = str(r.get("title") or "").strip()
+                        rjournal = str(r.get("journalAbbreviation") or "").strip()
+                        if not rid:
+                            continue
+                        key = f"PMID:{rid}"
+                        if key not in disc_map:
+                            syn = {
+                                "title": rtitle,
+                                "primary_topic": {"display_name": rjournal},
+                                "topics": [],
+                                "primary_location": {"source": {"display_name": rjournal}},
+                            }
+                            disc, _ = classify_openalex_discipline(syn)
+                            disc_map[key] = disc
+                            ref_ids.append(key)
+            except Exception:
+                pass
+
+        tmp = cache_path.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"ref_ids": ref_ids, "disc_map": disc_map}), encoding="utf-8")
+        tmp.replace(cache_path)
+        return ref_ids, disc_map
+
+    async def resolve_epmc_references_for_papers(
+        self,
+        papers: list[Any],
+        *,
+        max_papers: int = 48,
+        refs_per_paper: int = 30,
+    ) -> dict[str, str]:
+        """Populate empirical cited references across all 7 disciplines via Europe PMC /references."""
+        from collections import defaultdict as _dd
+
+        by_disc: dict[str, list[Any]] = _dd(list)
+        for p in papers:
+            if getattr(p, "pmid", "") and str(p.pmid).isdigit():
+                by_disc[p.primary_discipline].append(p)
+        for lst in by_disc.values():
+            lst.sort(key=lambda x: (-int(getattr(x, "citation_count", 0) or 0), -(getattr(x, "year", 0) or 0)))
+
+        # Round-robin pick up to max_papers across all represented disciplines
+        chosen: list[Any] = []
+        queues = list(by_disc.values())
+        idx = 0
+        while queues and len(chosen) < max_papers:
+            q = queues[idx % len(queues)]
+            if not q:
+                queues.pop(idx % len(queues))
+                continue
+            chosen.append(q.pop(0))
+            idx += 1
+
+        sem = asyncio.Semaphore(6)
+        combined_disc_map: dict[str, str] = {}
+
+        async def _one(p: Any) -> None:
+            async with sem:
+                rids, dmap = await self.fetch_europepmc_references(str(p.pmid), page_size=refs_per_paper)
+                if rids:
+                    existing = set(p.referenced_work_ids)
+                    for rid in rids:
+                        if rid not in existing:
+                            p.referenced_work_ids.append(rid)
+                            existing.add(rid)
+                    combined_disc_map.update(dmap)
+
+        await asyncio.gather(*(_one(p) for p in chosen))
+        return combined_disc_map
+
     async def search(self, query: str, *, page_size: int = 12) -> list[dict[str, Any]]:
         """Compatibility wrapper: searches Europe PMC if reachable, silently returning [] on network error."""
         cache_path = self._cache_file(f"epmc_search|{query}|{page_size}", "json")
@@ -428,7 +631,7 @@ class EuropePMCClient:
         return ""
 
     async def fetch_full_text(self, pmcid: str, max_chars: int = 18000) -> str:
-        """Download and parse open-access full-text JATS XML via NCBI PMC (with Europe PMC fallback)."""
+        """Download and parse open-access full-text JATS XML via Europe PMC (fast) with NCBI PMC fallback."""
         clean_id = pmcid.strip().upper()
         if not clean_id:
             return ""
@@ -439,7 +642,21 @@ class EuropePMCClient:
         if cache_path.exists():
             return cache_path.read_text(encoding="utf-8")[:max_chars]
 
-        # Primary: official NCBI PMC efetch full-text XML via paced _ncbi_get()
+        # Primary (fast, no 3 req/sec lock): Europe PMC fullTextXML
+        async with httpx.AsyncClient(timeout=14.0, headers=self._headers) as client:
+            try:
+                resp = await client.get(f"{EPMC_BASE}/{clean_id}/fullTextXML")
+                if resp.status_code == 200 and "<body" in resp.text:
+                    parsed = parse_pmc_fulltext_xml(resp.text, max_chars=max_chars)
+                    if len(parsed) > 400:
+                        tmp = cache_path.with_suffix(".tmp")
+                        tmp.write_text(parsed, encoding="utf-8")
+                        tmp.replace(cache_path)
+                        return parsed
+            except Exception:
+                pass
+
+        # Fallback: official NCBI PMC efetch full-text XML via paced _ncbi_get()
         async with self._ncbi_lock:
             async with httpx.AsyncClient(timeout=25.0, headers=self._headers) as client:
                 try:
@@ -457,18 +674,4 @@ class EuropePMCClient:
                             return parsed
                 except Exception:
                     pass
-
-        # Fallback: Europe PMC fullTextXML (short timeout in case TLS/host unavailable)
-        async with httpx.AsyncClient(timeout=6.0, headers=self._headers) as client:
-            try:
-                resp = await client.get(f"{EPMC_BASE}/{clean_id}/fullTextXML")
-                if resp.status_code == 200 and resp.text.strip():
-                    parsed = parse_pmc_fulltext_xml(resp.text, max_chars=max_chars)
-                    if parsed:
-                        tmp = cache_path.with_suffix(".tmp")
-                        tmp.write_text(parsed, encoding="utf-8")
-                        tmp.replace(cache_path)
-                    return parsed
-            except Exception:
-                pass
         return ""

@@ -6,8 +6,10 @@ run_id: "wave0_moral_injury"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 74.0
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 88.1
-generated_from_sha256: "5f63ecb336ed0499c956725bfc0a1054840be104c2974ade7783309db19db3ba"
+generated_from_sha256: "d67596ec92cce15450d7f188455f89e1f43d64b1e8397b3ae4ffdd9bd685607c"
 computed_at: "2026-12-29T08:53:18.829442+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-29T08:53:18.829442+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 74.0 / 100 (419 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 88.1% WEIRD / 11.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

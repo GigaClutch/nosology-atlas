@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "acute_stress_disorder"
 name: "Acute Stress Disorder"
-run_id: "wave0_acute_stress"
+run_id: "survey_acute_stress"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 66.7
+cross_discipline_index: 81.7
+research_depth_score: 74.4
+research_depth_tier: "Substantial"
 weird_pct: 83.3
-generated_from_sha256: "ec8d89c4b1822087a693173a9fe36e3127ff0f3249f1a5fa31a7bf13eed68f85"
-computed_at: "2026-12-28T21:20:17.140095+00:00"
+generated_from_sha256: "3a3f2ec201f6c80954e281174800c79479824d5306ae82292dcaef99d9944c06"
+computed_at: "2026-12-29T14:32:14.655351+00:00"
 ---
 
 # Acute Stress Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,13 +19,15 @@ computed_at: "2026-12-28T21:20:17.140095+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 272 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (7.4%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 74.4 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 66.7 / 100 (318 resolved links) |
+| Interdisciplinary Cohesion | 81.7 / 100 (1115 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
@@ -36,24 +40,24 @@ computed_at: "2026-12-28T21:20:17.140095+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 2 |
-| 1970s | 1 |
-| 1980s | 2 |
-| 1990s | 98 |
-| 2000s | 1,148 |
-| 2010s | 3,233 |
-| 2020s | 7,346 |
+| 1990s | 35 |
+| 2000s | 259 |
+| 2010s | 291 |
+| 2020s | 391 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 24 |
-| Meta Analysis | 6 |
-| Epidemiological Cohort | 6 |
-| Philosophical Conceptual | 4 |
-| Qualitative | 2 |
-| Systematic Review | 2 |
+| Review Or Commentary | 145 |
+| Epidemiological Cohort | 45 |
+| Meta Analysis | 20 |
+| Systematic Review | 18 |
+| Rct | 15 |
+| Qualitative | 14 |
+| Philosophical Conceptual | 6 |
+| Neuroimaging | 5 |
+| Historical | 4 |
 
 ## Linked Comorbidities & Nosology Edges
 

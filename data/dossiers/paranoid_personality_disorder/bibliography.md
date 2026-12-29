@@ -2,158 +2,161 @@
 doc_type: "bibliography"
 diagnosis_id: "paranoid_personality_disorder"
 name: "Paranoid Personality Disorder"
-paper_count: 44
+paper_count: 131
 extracted_count: 0
-full_text_count: 14
-generated_from_sha256: "89364ed5eb633d12f0a3c0aed9ffff667295a39305c8f4e3524b9f271975653c"
+full_text_count: 19
+generated_from_sha256: "588ab1bb05e91756f6a0ae83e51592fc1b738c630a5f910b7ab105f37f18b871"
 ---
 
 # Paranoid Personality Disorder — Verified Bibliography & Source Catalog
 
-Total verified works: **44** · Extracted: **0** · Open-access full texts: **14**
+Total verified works: **131** · Extracted: **0** · Open-access full texts: **19**
 
-## Psychiatry & Clinical Medicine (7) {#psychiatry}
+## Psychiatry & Clinical Medicine (70) {#psychiatry}
 
-### `P-DA55A6A03E` Body Dysmorphic Disorder: A Survey of Fifty Cases
-*David M. Veale, Anne Boocock, Kevin Gournay, Windy Dryden et al.* (1996). **The British Journal of Psychiatry**. Abstract · 784 citations · DOI: `10.1192/bjp.169.2.196` — [Source](https://doi.org/10.1192/bjp.169.2.196)
+- **`P-52E268DB5E`** Zanarini MC, Skodol AE, Bender D et al. (2000). *The Collaborative Longitudinal Personality Disorders Study: reliability of axis I and II diagnoses*. Journal of personality disorders · 486 cites · `10.1521/pedi.2000.14.4.291` ([Source](https://doi.org/10.1521/pedi.2000.14.4.291))
+- **`P-D46239E012`** Baron M, Gruen R, Rainer JD et al. (1985). *A family study of schizophrenic and normal control probands: implications for the spectrum concept of schizophrenia*. The American journal of psychiatry · 135 cites · `10.1176/ajp.142.4.447` ([Source](https://doi.org/10.1176/ajp.142.4.447))
+- **`P-0778C05AF5`** Corruble E, Ginestet D, Guelfi JD (1996). *Comorbidity of personality disorders and unipolar major depression: a review*. Journal of affective disorders · 106 cites · `10.1016/0165-0327(95)00091-7` ([Source](https://doi.org/10.1016/0165-0327(95)00091-7))
+- **`P-2BA0C61A7A`** Kendler KS, Gruenberg AM (1984). *An independent analysis of the Danish Adoption Study of Schizophrenia. VI. The relationship between psychiatric disorders as defined by DSM-III in the relatives and adoptees*. Archives of general psychiatry · 78 cites · `10.1001/archpsyc.1984.01790170029004` ([Source](https://doi.org/10.1001/archpsyc.1984.01790170029004))
+- **`P-848E64EBA5`** Siever LJ, Silverman JM, Horvath TB et al. (1990). *Increased morbid risk for schizophrenia-related disorders in relatives of schizotypal personality disordered patients*. Archives of general psychiatry · 74 cites · `10.1001/archpsyc.1990.01810190034005` ([Source](https://doi.org/10.1001/archpsyc.1990.01810190034005))
+- **`P-E5818C7DA1`** Lenzenweger MF (2015). *Thinking clearly about schizotypy: hewing to the schizophrenia liability core, considering interesting tangents, and avoiding conceptual quicksand*. Schizophrenia bulletin · 66 cites · `10.1093/schbul/sbu184` ([Source](https://doi.org/10.1093/schbul/sbu184))
+- **`P-C809379AED`** Kendler KS, Masterson CC, Davis KL (1985). *Psychiatric illness in first-degree relatives of patients with paranoid psychosis, schizophrenia and medical illness*. The British journal of psychiatry : the journal of mental science · 57 cites · `10.1192/bjp.147.5.524` ([Source](https://doi.org/10.1192/bjp.147.5.524))
+- **`P-B3FF5830FF`** Chang CJ, Chen WJ, Liu SK et al. (2002). *Morbidity risk of psychiatric disorders among the first degree relatives of schizophrenia patients in Taiwan*. Schizophrenia bulletin · 47 cites · `10.1093/oxfordjournals.schbul.a006947` ([Source](https://doi.org/10.1093/oxfordjournals.schbul.a006947))
+- **`P-9F9A21EF28`** Kendler KS, Gruenberg AM (1982). *Genetic relationship between paranoid personality disorder and the "schizophrenic spectrum" disorders*. The American journal of psychiatry · 43 cites · `10.1176/ajp.139.9.1185` ([Source](https://doi.org/10.1176/ajp.139.9.1185))
+- **`P-A35CB3C463`** Maier W, Lichtermann D, Minges J et al. (1994). *Personality disorders among the relatives of schizophrenia patients*. Schizophrenia bulletin · 37 cites · `10.1093/schbul/20.3.481` ([Source](https://doi.org/10.1093/schbul/20.3.481))
+- **`P-4649B33777`** Morcillo C, Duarte CS, Sala R et al. (2012). *Conduct disorder and adult psychiatric diagnoses: associations and gender differences in the U.S. adult population*. Journal of psychiatric research · 32 cites · `10.1016/j.jpsychires.2011.10.012` ([Source](https://doi.org/10.1016/j.jpsychires.2011.10.012))
+- **`P-41495D3A52`** de Portugal E, González N, Haro JM et al. (2008). *A descriptive case-register study of delusional disorder*. European psychiatry : the journal of the Association of European Psychiatrists · 31 cites · `10.1016/j.eurpsy.2007.10.001` ([Source](https://doi.org/10.1016/j.eurpsy.2007.10.001))
+- **`P-92839BADD5`** Høivik MS, Lydersen S, Drugli MB et al. (2015). *Video feedback compared to treatment as usual in families with parent-child interactions problems: a randomized controlled trial*. Child and adolescent psychiatry and mental health · 30 cites · `10.1186/s13034-015-0036-9` ([Source](https://doi.org/10.1186/s13034-015-0036-9))
+- **`P-B8336D5F0D`** Esterberg ML, Goulding SM, Walker EF (2010). *Cluster A Personality Disorders: Schizotypal, Schizoid and Paranoid Personality Disorders in Childhood and Adolescence*. Journal of psychopathology and behavioral assessment · 29 cites · `10.1007/s10862-010-9183-8` ([Source](https://doi.org/10.1007/s10862-010-9183-8))
+- **`P-6697C15F07`** Casey JE, Joyce PR (1999). *Personality disorder and the Temperament and Character Inventory in the elderly*. Acta psychiatrica Scandinavica · 26 cites · `10.1111/j.1600-0447.1999.tb10865.x` ([Source](https://doi.org/10.1111/j.1600-0447.1999.tb10865.x))
+- **`P-89989F1BC8`** Webb CT, Levinson DF (1993). *Schizotypal and paranoid personality disorder in the relatives of patients with schizophrenia and affective disorders: a review*. Schizophrenia research · 26 cites · `10.1016/0920-9964(93)90041-g` ([Source](https://doi.org/10.1016/0920-9964(93)90041-g))
+- **`P-EAF7C219C5`** Meyer TD, Hautzinger M (1999). *Two-year stability of Psychosis Proneness Scales and their relations to personality disorder traits*. Journal of personality assessment · 22 cites · `10.1207/s15327752jpa7303_11` ([Source](https://doi.org/10.1207/s15327752jpa7303_11))
+- **`P-F4B6D91BC9`** Chen CC, Tsai SY, Su LW et al. (1999). *Psychiatric co-morbidity among male heroin addicts: differences between hospital and incarcerated subjects in Taiwan*. Addiction (Abingdon, England) · 22 cites · `10.1046/j.1360-0443.1999.9468256.x` ([Source](https://doi.org/10.1046/j.1360-0443.1999.9468256.x))
+- **`P-82C6587DD3`** McGurk SR, Mueser KT, Mischel R et al. (2013). *Vocational functioning in schizotypal and paranoid personality disorders*. Psychiatry research · 21 cites · `10.1016/j.psychres.2013.06.019` ([Source](https://doi.org/10.1016/j.psychres.2013.06.019))
+- **`P-1FAE957621`** Chun CA, Barrantes-Vidal N, Sheinbaum T et al. (2017). *Expression of schizophrenia-spectrum personality traits in daily life*. Personality disorders · 17 cites · `10.1037/per0000141` ([Source](https://doi.org/10.1037/per0000141))
+- **`P-B49B06D900`** Varma SL, Sharma I (1993). *Psychiatric morbidity in the first-degree relatives of schizophrenic patients*. The British journal of psychiatry : the journal of mental science · 17 cites · `10.1192/bjp.162.5.672` ([Source](https://doi.org/10.1192/bjp.162.5.672))
+- **`P-702111AAFC`** Haghighatfard A, Andalib S, Amini Faskhodi M et al. (2018). *Gene expression study of mitochondrial complex I in schizophrenia and paranoid personality disorder*. The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry · 16 cites · `10.1080/15622975.2017.1282171` ([Source](https://doi.org/10.1080/15622975.2017.1282171))
+- **`P-8A1CE40102`** Falkum E, Pedersen G, Karterud S (2009). *Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition, paranoid personality disorder diagnosis: a unitary or a two-dimensional construct?*. Comprehensive psychiatry · 16 cites · `10.1016/j.comppsych.2009.01.003` ([Source](https://doi.org/10.1016/j.comppsych.2009.01.003))
+- **`P-3AF573BA11`** Vaughn MG, Define RS, Delisi M et al. (2011). *Sociodemographic, behavioral, and substance use correlates of reckless driving in the United States: findings from a national Sample*. Journal of psychiatric research · 15 cites · `10.1016/j.jpsychires.2010.06.016` ([Source](https://doi.org/10.1016/j.jpsychires.2010.06.016))
+- **`P-4B697A4921`** Fernando K, Carter JD, Frampton CM et al. (2011). *Childhood-, teenage-, and adult-onset depression: diagnostic and individual characteristics in a clinical sample*. Comprehensive psychiatry · 15 cites · `10.1016/j.comppsych.2010.12.006` ([Source](https://doi.org/10.1016/j.comppsych.2010.12.006))
+- **`P-229E621979`** Liu Y, Shen X, Zhu Y et al. (2007). *Mismatch negativity in paranoid, schizotypal, and antisocial personality disorders*. Neurophysiologie clinique = Clinical neurophysiology · 14 cites · `10.1016/j.neucli.2007.03.001` ([Source](https://doi.org/10.1016/j.neucli.2007.03.001))
+- **`P-54056143BC`** Carbone JT, Holzer KJ, Vaughn MG et al. (2020). *Homicidal Ideation and Forensic Psychopathology: Evidence From the 2016 Nationwide Emergency Department Sample (NEDS)*. Journal of forensic sciences · 13 cites · `10.1111/1556-4029.14156` ([Source](https://doi.org/10.1111/1556-4029.14156))
+- **`P-0A5A2DC711`** Donges US, Dukalski B, Kersting A et al. (2015). *Automatic processing of facial affects in patients with borderline personality disorder: associations with symptomatology and comorbid disorders*. Annals of general psychiatry · 13 cites · `10.1186/s12991-015-0058-y` ([Source](https://doi.org/10.1186/s12991-015-0058-y))
+- **`P-34782778CB`** Natsuaki MN, Cicchetti D, Rogosch FA (2009). *Examining the developmental history of child maltreatment, peer relations, and externalizing problems among adolescents with symptoms of paranoid personality disorder*. Development and psychopathology · 13 cites · `10.1017/s0954579409990101` ([Source](https://doi.org/10.1017/s0954579409990101))
+- **`P-E70EA25F12`** Fernández-Montalvo J, Echeburúa E (2008). *[Personality disorders and psychopathy in men convicted for severe intimate partner violence]*. Psicothema · 13 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/18413077/))
+- **`P-D5FB8BBB40`** Ramos-Zaldívar HM, Martínez-Irías DG, Espinoza-Moreno NA et al. (2016). *A novel description of a syndrome consisting of 7q21.3 deletion including DYNC1I1 with preserved DLX5/6 without ectrodactyly: a case report*. Journal of medical case reports · 11 cites · `10.1186/s13256-016-0921-8` ([Source](https://doi.org/10.1186/s13256-016-0921-8))
+- **`P-56ABDDF014`** Hammond CJ, Shirk SD, Foster DW et al. (2020). *Cannabis use, problem-gambling severity, and psychiatric disorders: Data from the National Epidemiological Survey on Alcohol and Related Conditions*. Psychology of addictive behaviors : journal of the Society of Psychologists in Addictive Behaviors · 10 cites · `10.1037/adb0000472` ([Source](https://doi.org/10.1037/adb0000472))
+- **`P-7056D13E43`** Ferreira CCG, de Sá Pereira Belfort D, Neto PMC et al. (2020). *Reversible Pulmonary Hypertension Secondary to Scurvy in a Patient with a Psychiatric Disorder: a Case Report and Literature Review*. European journal of case reports in internal medicine · 10 cites · `10.12890/2020_001404` ([Source](https://doi.org/10.12890/2020_001404))
+- **`P-A56255FC52`** Dakwar E, Levin FR, Olfson M et al. (2014). *First treatment contact for ADHD: predictors of and gender differences in treatment seeking*. Psychiatric services (Washington, D.C.) · 9 cites · `10.1176/appi.ps.201300298` ([Source](https://doi.org/10.1176/appi.ps.201300298))
+- **`P-1A7F5C23FC`** Masferrer L, Mancini AD, Caparrós B (2020). *Understanding the Relationship Between Complicated Grief Symptoms and Patterns of Personality Disorders in a Substance Users' Sample: A Network Analysis Approach*. Frontiers in psychology · 8 cites · `10.3389/fpsyg.2020.566785` ([Source](https://doi.org/10.3389/fpsyg.2020.566785))
+- **`P-21A5E9C159`** Agosti V, Hellerstein DJ, Stewart JW (2009). *Does personality disorder decrease the likelihood of remission in early-onset chronic depression?*. Comprehensive psychiatry · 8 cites · `10.1016/j.comppsych.2009.01.009` ([Source](https://doi.org/10.1016/j.comppsych.2009.01.009))
+- **`P-16155C798D`** Reich J, Braginsky Y (1994). *Paranoid personality traits in a panic disorder population: a pilot study*. Comprehensive psychiatry · 8 cites · `10.1016/0010-440x(94)90017-5` ([Source](https://doi.org/10.1016/0010-440x(94)90017-5))
+- **`P-D2EB3510BA`** Szabó D, Békés V, Lévay EE et al. (2023). *Moral injury in psychiatric patients with personality and other clinical disorders: development, psychometric properties, and validity of the Moral Injury Events Scale-Civilian Version*. European journal of psychotraumatology · 7 cites · `10.1080/20008066.2023.2247227` ([Source](https://doi.org/10.1080/20008066.2023.2247227))
+- **`P-8826C2C51D`** Pinkofsky HB (1997). *Mnemonics for DSM-IV personality disorders*. Psychiatric services (Washington, D.C.) · 6 cites · `10.1176/ps.48.9.1197` ([Source](https://doi.org/10.1176/ps.48.9.1197))
+- **`P-1610B8AA0A`** Melca IA, Rodrigues CL, Serra-Pinheiro MA et al. (2013). *Delusional misidentification syndromes in obsessive-compulsive disorder*. The Psychiatric quarterly · 5 cites · `10.1007/s11126-012-9237-z` ([Source](https://doi.org/10.1007/s11126-012-9237-z))
+- **`P-14A532740F`** Zhang D, Yu L, Chen Y et al. (2023). *Connectome-based predictive modeling predicts paranoid ideation in young men with paranoid personality disorder: a resting-state functional magnetic resonance imaging study*. Cerebral cortex (New York, N.Y. : 1991) · 4 cites · `10.1093/cercor/bhac531` ([Source](https://doi.org/10.1093/cercor/bhac531))
+- **`P-0C6F7AB9C6`** Wang Q, Liu G, Li J et al. (2020). *Effects of interaction of NOS1AP gene polymorphisms and childhood abuse on paranoid personality disorder features among male violent offenders in China*. Journal of psychiatric research · 4 cites · `10.1016/j.jpsychires.2020.07.026` ([Source](https://doi.org/10.1016/j.jpsychires.2020.07.026))
+- **`P-BAA5B073B6`** Raza GT, DeMarce JM, Lash SJ et al. (2014). *Paranoid personality disorder in the United States: the role of race, illicit drug use, and income*. Journal of ethnicity in substance abuse · 4 cites · `10.1080/15332640.2013.850463` ([Source](https://doi.org/10.1080/15332640.2013.850463))
+- **`P-F071C080F9`** Salmon E, Degueldre C, Franco G et al. (1996). *Frontal lobe dementia presenting as personality disorder*. Acta neurologica Belgica · 4 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/8711986/))
+- **`P-219C93000B`** Mohammadi MR, Hojjat SK, Mostafavi SA et al. (2021). *Parents' Personality Disorders as Predictor of Substance Use Disorder in Children and Adolescents*. Archives of Iranian medicine · 3 cites · `10.34172/aim.2021.69` ([Source](https://doi.org/10.34172/aim.2021.69))
+- **`P-D5C2DF559D`** Forcen FE, Martinez FL, Moya AM (2012). *Varenicline precipitating psychosis in a patient with no previous psychiatric history: a case report of a Spanish patient who was later diagnosed with paranoid personality disorder*. Clinical schizophrenia & related psychoses · 3 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/22182460/))
+- **`P-5D8F21D9CF`** Andrade C, Bhakta SG, Fernandes PP (2010). *Familial vulnerability to an unusual cognitive adverse effect of topiramate: Discussion of mechanisms*. Indian journal of psychiatry · 3 cites · `10.4103/0019-5545.70986` ([Source](https://doi.org/10.4103/0019-5545.70986))
+- **`P-2F496EC042`** Kelly BD, Casey P, Dunn G et al. (2007). *The role of personality disorder in 'difficult to reach' patients with depression: findings from the ODIN study*. European psychiatry : the journal of the Association of European Psychiatrists · 3 cites · `10.1016/j.eurpsy.2006.07.003` ([Source](https://doi.org/10.1016/j.eurpsy.2006.07.003))
+- **`P-B1526C0E7E`** Stanley B, Bundy E, Beberman R (2001). *Skills training as an adjunctive treatment for personality disorders*. Journal of psychiatric practice · 3 cites · `10.1097/00131746-200109000-00005` ([Source](https://doi.org/10.1097/00131746-200109000-00005))
+- **`P-F6FFA8DC0D`** Meng Y, Li Y, Cao H et al. (2020). *Development of two psychological experience questionnaires for screening violence-related mental health disorders of non-psychiatric inpatients*. Health and quality of life outcomes · 2 cites · `10.1186/s12955-020-01399-9` ([Source](https://doi.org/10.1186/s12955-020-01399-9))
+- **`P-78DA8990F1`** Kapfhammer HP (2017). *[The concept of schizoidia in psychiatry : From schizoidia to schizotypy and cluster A personality disorders]*. Neuropsychiatrie : Klinik, Diagnostik, Therapie und Rehabilitation : Organ der Gesellschaft Osterreichischer Nervenarzte und Psychiater · 2 cites · `10.1007/s40211-017-0237-y` ([Source](https://doi.org/10.1007/s40211-017-0237-y))
+- **`P-A73410F167`** Birkeland SF (2013). *Paranoid personality disorder and the schizophrenia spectrum-Where to draw the line?*. Personality and mental health · 2 cites · `10.1002/pmh.1244` ([Source](https://doi.org/10.1002/pmh.1244))
+- **`P-29E15867E3`** Cheli S, Goldzweig G, Chiarello F et al. (2024). *Evolutionary systems therapy for paranoid personality disorder: A seven cases series*. Bulletin of the Menninger Clinic · 1 cites · `10.1521/bumc.2024.88.1.61` ([Source](https://doi.org/10.1521/bumc.2024.88.1.61))
+- **`P-805AD0CC00`** Fanti E, Di Sarno M, Di Pierro R (2024). *When the Others Are Dangerous: Paranoid Presentations in Subclinical Forms of Personality Disorders*. Journal of personality disorders · 1 cites · `10.1521/pedi.2024.38.6.573` ([Source](https://doi.org/10.1521/pedi.2024.38.6.573))
+- **`P-5A90F8E6C7`** Potměšil P, Kostýlková L, Kopeček M (2022). *Increased amisulpride serum concentration in a patient treated with concomitant pregabalin and trazodone: a case report*. Therapeutic advances in psychopharmacology · 1 cites · `10.1177/20451253221136754` ([Source](https://doi.org/10.1177/20451253221136754))
+- **`P-F36121EDCA`** Esposito CM, Enrico P, Sciortino D et al. (2021). *Case Report: The Association Between Chromosomal Anomalies and Cluster A Personality Disorders: The Case of Two Siblings With 16p11.2 Deletion and a Review of the Literature*. Frontiers in psychiatry · 1 cites · `10.3389/fpsyt.2021.689359` ([Source](https://doi.org/10.3389/fpsyt.2021.689359))
+- **`P-5ECDA230AA`** Lee SH, Ko MJ, Nam TK et al. (2020). *Impact of adolescent complex regional pain syndrome on the psychopathology of young men ahead of military service: a retrospective cohort analysis of Korean conscription data*. Military Medical Research · 1 cites · `10.1186/s40779-020-00294-0` ([Source](https://doi.org/10.1186/s40779-020-00294-0))
+- **`P-23DB648BC5`** Iroka N, Jehangir W, Ii JL et al. (2015). *Paranoid personality masking an atypical case of frontotemporal dementia*. Journal of clinical medicine research · 1 cites · `10.14740/jocmr2099w` ([Source](https://doi.org/10.14740/jocmr2099w))
+- **`P-56514E6540`** Birkeland SF (2013). *Psychopharmacological treatment and course in paranoid personality disorder: a case series*. International clinical psychopharmacology · 1 cites · `10.1097/yic.0b013e328363f676` ([Source](https://doi.org/10.1097/yic.0b013e328363f676))
+- **`P-FEDECED648`** Boxer PA (1993). *Assessment of potential violence in the paranoid worker*. Journal of occupational medicine. : official publication of the Industrial Medical Association · 1 cites · `10.1097/00043764-199302000-00012` ([Source](https://doi.org/10.1097/00043764-199302000-00012))
+- **`P-A10A3A9D5A`** Yang W, Yang Z, Xi J et al. (2026). *Personality disorders and cardiometabolic diseases: A Mendelian randomization study*. Medicine · 0 cites · `10.1097/md.0000000000046702` ([Source](https://doi.org/10.1097/md.0000000000046702))
+- **`P-17D823FBBA`** Jain L, Torrico TJ (2024). *Paranoid Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/39163470/))
+- **`P-9CF1B8E32F`** Álvarez-García R, Abascal-Peiró S, Gonzalo de Miguel A et al. (2024). *Differences in adherence to treatment, relapses and healthcare costs between delusional disorder and paranoid personality disorder*. European psychiatry : the journal of the Association of European Psychiatrists · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11860840/))
+- **`P-09BF634830`** Jacobs K (2023). *Changes of intuition in paranoid personality disorder*. Frontiers in psychiatry · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10807694/))
+- **`P-5B14F48C68`** Haghighatfard A, Salehi M, Saberi SM et al. (2022). *Expression Study of NDUFS1, NDUFV1, and NDUFV2 in Schizophrenia and Paranoid Personality Disorder : Role of Mitochondrial Complex I in SCZ and PPD*. Galen medical journal · 0 cites · `10.31661/gmj.v11i.2165` ([Source](https://doi.org/10.31661/gmj.v11i.2165))
+- **`P-8E79D9F8F8`** Mu X, Xu J, Lin P et al. (2022). *A Case Report of Leukocytosis During Modified Electroconvulsive Therapy of Paranoid Personality Disorder*. Frontiers in psychiatry · 0 cites · `10.3389/fpsyt.2022.899847` ([Source](https://doi.org/10.3389/fpsyt.2022.899847))
+- **`P-A536778CD9`** Nzamba Nzamba D, Benallel K, Kaddaf A et al. (2022). *Psychotic symptoms and Parkinson’s Disease: Clinical and Therapeutic Aspects*. European psychiatry : the journal of the Association of European Psychiatrists · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9567882/))
+- **`P-F1F8D87897`** Santos Carrasco I, Gonçalves Cerejeira J, Fernández Lozano M et al. (2022). *Mutism. What to expect?*. European psychiatry : the journal of the Association of European Psychiatrists · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9566487/))
+- **`P-034D97C839`** Martinez G, Dafonte A, Rodriguez L (2021). *Psychopathology and treatment of Prader-Willi syndrome in adulthood: About a clinical case*. European psychiatry : the journal of the Association of European Psychiatrists · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9480150/))
+- **`P-B7995CD7E2`** Unknown (2021). *"You are not doing enough for me" Personality Disorders in the Time of COVID-19*. The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC7962752/))
 
-### `P-8FE0BD4AFB` The Collaborative Longitudinal Personality Disorders Study: baseline Axis I/II and II/II diagnostic co‐occurrence
-*Thomas H. McGlashan, Carlos M. Grilo, Andrew E. Skodol, John G. Gunderson et al.* (2000). **Acta Psychiatrica Scandinavica**. Abstract · 659 citations · DOI: `10.1034/j.1600-0447.2000.102004256.x` — [Source](https://doi.org/10.1034/j.1600-0447.2000.102004256.x)
+## Clinical Psychology (28) {#clinical_psychology}
 
-### `P-56982B58E4` Axis I and II Psychiatric Disorders After Traumatic Brain Injury: A 30-Year Follow-Up Study
-*Salla Koponen, Tero J. Taiminen, Raija I. Portin, Leena Himanen et al.* (2002). **American Journal of Psychiatry**. Abstract · 648 citations · DOI: `10.1176/appi.ajp.159.8.1315` — [Source](https://doi.org/10.1176/appi.ajp.159.8.1315)
+- **`P-C8AFB204C2`** Stevens JR (1990). *Psychiatric consequences of temporal lobectomy for intractable seizures: a 20-30-year follow-up of 14 cases*. Psychological medicine · 49 cites · `10.1017/s0033291700017049` ([Source](https://doi.org/10.1017/s0033291700017049))
+- **`P-91FD54E111`** Jane JS, Oltmanns TF, South SC et al. (2007). *Gender bias in diagnostic criteria for personality disorders: an item response theory analysis*. Journal of abnormal psychology · 37 cites · `10.1037/0021-843x.116.1.166` ([Source](https://doi.org/10.1037/0021-843x.116.1.166))
+- **`P-98BFEA72A2`** Raine A, Lencz T, Yaralian P et al. (2002). *Prefrontal structural and functional deficits in schizotypal personality disorder*. Schizophrenia bulletin · 28 cites · `10.1093/oxfordjournals.schbul.a006957` ([Source](https://doi.org/10.1093/oxfordjournals.schbul.a006957))
+- **`P-2938C8265B`** Lynch TR, Cheavens JS (2008). *Dialectical behavior therapy for comorbid personality disorders*. Journal of clinical psychology · 26 cites · `10.1002/jclp.20449` ([Source](https://doi.org/10.1002/jclp.20449))
+- **`P-EFC8088DB5`** Edens JF, Marcus DK, Morey LC (2009). *Paranoid personality has a dimensional latent structure: taxometric analyses of community and clinical samples*. Journal of abnormal psychology · 20 cites · `10.1037/a0016313` ([Source](https://doi.org/10.1037/a0016313))
+- **`P-8054AC3A90`** Kellett S, Hardy G (2014). *Treatment of paranoid personality disorder with cognitive analytic therapy: a mixed methods single case experimental design*. Clinical psychology & psychotherapy · 17 cites · `10.1002/cpp.1845` ([Source](https://doi.org/10.1002/cpp.1845))
+- **`P-864C54B874`** Iacovino JM, Jackson JJ, Oltmanns TF (2014). *The relative impact of socioeconomic status and childhood trauma on Black-White differences in paranoid personality disorder symptoms*. Journal of abnormal psychology · 10 cites · `10.1037/a0035258` ([Source](https://doi.org/10.1037/a0035258))
+- **`P-9C70E5872A`** Kemp KC, Bathery AJ, Barrantes-Vidal N et al. (2020). *A brief questionnaire measure of multidimensional schizotypy predicts interview-rated symptoms and impairment*. PloS one · 9 cites · `10.1371/journal.pone.0237614` ([Source](https://doi.org/10.1371/journal.pone.0237614))
+- **`P-34F6CC6C9A`** Vaughn MG, Fu Q, Beaver D et al. (2010). *Are personality disorders associated with social welfare burden in the United States?*. Journal of personality disorders · 9 cites · `10.1521/pedi.2010.24.6.709` ([Source](https://doi.org/10.1521/pedi.2010.24.6.709))
+- **`P-4C4AB98829`** Skodol AE, Gallaher PE, Oldham JM (1996). *Excessive dependency and depression: is the relationship specific?*. The Journal of nervous and mental disease · 9 cites · `10.1097/00005053-199603000-00005` ([Source](https://doi.org/10.1097/00005053-199603000-00005))
+- **`P-AA8545EB46`** Scheffers F, van Vugt E, Lanctôt N et al. (2019). *Experiences of (young) women after out of home placement: An examination of personality disorder symptoms through the lens of child maltreatment*. Child abuse & neglect · 8 cites · `10.1016/j.chiabu.2019.03.022` ([Source](https://doi.org/10.1016/j.chiabu.2019.03.022))
+- **`P-361C60775E`** Cheli S, Cavalletti V, Popolo R et al. (2021). *A case study on a severe paranoid personality disorder client treated with metacognitive interpersonal therapy*. Journal of clinical psychology · 7 cites · `10.1002/jclp.23201` ([Source](https://doi.org/10.1002/jclp.23201))
+- **`P-1580C42319`** Weertman A, Arntz A, Schouten E et al. (2006). *Dependent personality traits and information processing: assessing the interpretation of ambiguous information using the Thematic Apperception Test*. The British journal of clinical psychology · 6 cites · `10.1348/014466505x85853` ([Source](https://doi.org/10.1348/014466505x85853))
+- **`P-AE507FFBE5`** Salvatore G, Nicolò G, Dimaggio G (2005). *Impoverished dialogical relationship patterns in paranoid personality disorder*. American journal of psychotherapy · 5 cites · `10.1176/appi.psychotherapy.2005.59.3.247` ([Source](https://doi.org/10.1176/appi.psychotherapy.2005.59.3.247))
+- **`P-D68841B42D`** Vaglum S, Vaglum P (1989). *Comorbidity for borderline and schizotypal personality disorders. A study of alcoholic women*. The Journal of nervous and mental disease · 5 cites · `10.1097/00005053-198905000-00005` ([Source](https://doi.org/10.1097/00005053-198905000-00005))
+- **`P-CC596DC4BC`** Mahmood ST, Tripodi SJ, Vaughn MG et al. (2012). *Effects of personality disorder and impulsivity on emotional adaptations in prison among women offenders*. The Psychiatric quarterly · 4 cites · `10.1007/s11126-012-9215-5` ([Source](https://doi.org/10.1007/s11126-012-9215-5))
+- **`P-4F363866F4`** Miller S, Brown J, Sees C (2004). *A preliminary study identifying risk factors in drop-out from a prison therapeutic community*. Journal of clinical forensic medicine · 4 cites · `10.1016/j.jcfm.2003.12.003` ([Source](https://doi.org/10.1016/j.jcfm.2003.12.003))
+- **`P-77606775D9`** Akhtar S (1990). *Paranoid personality disorder: a synthesis of developmental, dynamic, and descriptive features*. American journal of psychotherapy · 4 cites · `10.1176/appi.psychotherapy.1990.44.1.5` ([Source](https://doi.org/10.1176/appi.psychotherapy.1990.44.1.5))
+- **`P-54E3F6C56A`** Völlm BA, Farooq S, Jones H et al. (2011). *Pharmacological interventions for paranoid personality disorder*. The Cochrane database of systematic reviews · 3 cites · `10.1002/14651858.cd009100` ([Source](https://doi.org/10.1002/14651858.cd009100))
+- **`P-B4837D3451`** Gallozzi A, Scafa F, Mongiovì MC et al. (2022). *[The new Maugeri diagnostic protocol for work-related stress and mobbing (MASD-2)]*. Giornale italiano di medicina del lavoro ed ergonomia · 2 cites · `10.4081/gimle.578` ([Source](https://doi.org/10.4081/gimle.578))
+- **`P-4387449A27`** Koch J, Modesitt T, Palmer M et al. (2016). *Review of pharmacologic treatment in cluster A personality disorders*. The mental health clinician · 2 cites · `10.9740/mhc.2016.03.75` ([Source](https://doi.org/10.9740/mhc.2016.03.75))
+- **`P-514EE3FE71`** Gharraee B, Shabani A, Masoumian S et al. (2021). *Psychometric Properties of the Persian Structured Clinical Interview for Personality Disorders of DSM-5-Personality Version (SCID-5-PD)*. Scholarly source · 1 cites · `10.21203/rs.3.rs-670472/v1` ([Source](https://doi.org/10.21203/rs.3.rs-670472/v1))
+- **`P-666BDDFBF3`** Carvalho LF, Lima Costa AR (2018). *Clinical cut-off point for the Distrust dimension of the Dimensional Clinical Personality Inventory 2 (IDCP-2)*. Scandinavian journal of psychology · 1 cites · `10.1111/sjop.12465` ([Source](https://doi.org/10.1111/sjop.12465))
+- **`P-E738A0CDCD`** Torrico TJ, Jamil RT, Fleisher C et al. (2026). *Borderline Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28613633/))
+- **`P-576C7318B5`** Mitra P, Torrico TJ, Fluyau D (2024). *Narcissistic Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32310461/))
+- **`P-7F3652C467`** Hansen BJ, Thomas J, Torrico TJ (2024). *Dependent Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/39163425/))
+- **`P-BCA55DED1C`** Torrico TJ, Sapra A (2024). *Avoidant Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32644751/))
+- **`P-58E30B7729`** Paoli B (2023). *Therapeutic aphorisms for paranoid personality disorder and paranoid ideation treatment: psychological opposites and complementaries in brief therapy*. Frontiers in psychology · 0 cites · `10.3389/fpsyg.2023.1278721` ([Source](https://doi.org/10.3389/fpsyg.2023.1278721))
 
-### `P-B52764F0B2` Emotional Dysregulation in Children and Adolescents With Psychiatric Disorders. A Narrative Review
-*Frank W. Paulus, Susanne Ohmann, Eva Möhler, Paul Lukas Plener et al.* (2021). **Frontiers in Psychiatry**. OA Full Text · 514 citations · DOI: `10.3389/fpsyt.2021.628252` — [Source](https://doi.org/10.3389/fpsyt.2021.628252)
+## Neuroscience & Genetics (7) {#neuroscience_genetics}
 
-### `P-8327D68ABC` The Structure of Genetic and Environmental Risk Factors for DSM-IV Personality Disorders: A Multivariate Twin Study
-*Kenneth S. Kendler, Steven H. Aggen, Nikolai Olavi Czajkowski, Espen Røysamb et al.* (2008). **Archives of General Psychiatry**. OA Full Text · 346 citations · DOI: `10.1001/archpsyc.65.12.1438` — [Source](https://doi.org/10.1001/archpsyc.65.12.1438)
+- **`P-A010264A13`** Ishigooka J, Iwao M, Suzuki M et al. (1998). *Demographic features of patients seeking cosmetic surgery*. Psychiatry and clinical neurosciences · 106 cites · `10.1046/j.1440-1819.1998.00388.x` ([Source](https://doi.org/10.1046/j.1440-1819.1998.00388.x))
+- **`P-68EE9C778E`** Serra L, Silvestri G, Petrucci A et al. (2014). *Abnormal functional brain connectivity and personality traits in myotonic dystrophy type 1*. JAMA neurology · 56 cites · `10.1001/jamaneurol.2014.130` ([Source](https://doi.org/10.1001/jamaneurol.2014.130))
+- **`P-39BC5735B8`** Kendler KS, Myers J, Torgersen S et al. (2007). *The heritability of cluster A personality disorders assessed by both personal interview and questionnaire*. Psychological medicine · 54 cites · `10.1017/s0033291706009755` ([Source](https://doi.org/10.1017/s0033291706009755))
+- **`P-BADF9200DE`** Lee R (2017). *Mistrustful and Misunderstood: A Review of Paranoid Personality Disorder*. Current behavioral neuroscience reports · 26 cites · `10.1007/s40473-017-0116-7` ([Source](https://doi.org/10.1007/s40473-017-0116-7))
+- **`P-E842E0BAFF`** Nakamura K, Kitanishi K, Miyake Y et al. (2002). *The neurotic versus delusional subtype of taijin-kyofu-sho: their DSM diagnoses*. Psychiatry and clinical neurosciences · 19 cites · `10.1046/j.1440-1819.2002.01061.x` ([Source](https://doi.org/10.1046/j.1440-1819.2002.01061.x))
+- **`P-5AB6A06978`** Dorfman A, Shields G, DeLisi LE (1993). *DSM-III-R personality disorders in parents of schizophrenic patients*. American journal of medical genetics · 6 cites · `10.1002/ajmg.1320480112` ([Source](https://doi.org/10.1002/ajmg.1320480112))
+- **`P-303E41C150`** O'Higgins M, Benito A, Real-López M et al. (2023). *Relationship of DRD5 and MAO-B VNTR polymorphisms with paranoid and antisocial personality disorders in polydrug users*. Personality and mental health · 2 cites · `10.1002/pmh.1563` ([Source](https://doi.org/10.1002/pmh.1563))
 
-### `P-8E79D9F8F8` A Case Report of Leukocytosis During Modified Electroconvulsive Therapy of Paranoid Personality Disorder
-*Xingyu Mu, Jiao Xu, Peilin Lin, Ya Luo et al.* (2022). **Frontiers in Psychiatry**. OA Full Text · 2 citations · DOI: `10.3389/fpsyt.2022.899847` — [Source](https://doi.org/10.3389/fpsyt.2022.899847)
+## Sociology & Anthropology (5) {#sociology_anthropology}
 
-### `P-4649B33777` Conduct disorder and adult psychiatric diagnoses: associations and gender differences in the U.S. adult population
-*Carmen Morcillo, Cristiane S Duarte, Regina Sala, Shuai Wang et al.* (2012). **Journal of psychiatric research**. OA Full Text · 0 citations · DOI: `10.1016/j.jpsychires.2011.10.012` — [Source](https://doi.org/10.1016/j.jpsychires.2011.10.012)
+- **`P-328EC00910`** Carabellese F, Candelli C, La Tegola D et al. (2013). *Female same gender stalking: a brief review of the literature and case report*. Forensic science international · 2 cites · `10.1016/j.forsciint.2013.03.018` ([Source](https://doi.org/10.1016/j.forsciint.2013.03.018))
+- **`P-5BB442730F`** Barbieri C, Di Vella G, Bosco C et al. (2022). *A firearm double homicide committed by a paranoid neigh- bor: a psychopathological study*. La Clinica terapeutica · 1 cites · `10.7417/ct.2022.2401` ([Source](https://doi.org/10.7417/ct.2022.2401))
+- **`P-582397256D`** Bouthier M, Mahé V (2019). *[Paranoid personality disorder and criminal offense]*. L'Encephale · 1 cites · `10.1016/j.encep.2018.07.005` ([Source](https://doi.org/10.1016/j.encep.2018.07.005))
+- **`P-03AF019B4A`** Jargin SV (2025). *Mental disorder in Vladimir Putin: Hypothesis*. Psychiatria Danubina · 0 cites · `10.24869/psyd.2025.364` ([Source](https://doi.org/10.24869/psyd.2025.364))
+- **`P-269BB53CF7`** Jalal F, Ibrahim L, Lim Q et al. (2021). *What Does SGLT2 Inhibition Add in Managing Hyponatremia Secondary to Syndrome of Inappropriate Antidiuresis (SIAD)?*. Journal of the Endocrine Society · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8089897/))
 
-## Clinical Psychology (13) {#clinical_psychology}
+## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
-### `P-E22BEEFDD2` Putatively psychosis-prone subjects 10 years later.
-*Loren J. Chapman, Jean P. Chapman, Thomas Richard Kwapil, Mark Eckblad et al.* (1994). **Journal of Abnormal Psychology**. Abstract · 1093 citations · DOI: `10.1037/0021-843x.103.2.171` — [Source](https://doi.org/10.1037/0021-843x.103.2.171)
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
+- **`P-03FB3DA6A9`** de Portugal E, González N, del Amo V et al. (2013). *Empirical redefinition of delusional disorder and its phenomenology: the DELIREMP study*. Comprehensive psychiatry · 27 cites · `10.1016/j.comppsych.2012.08.002` ([Source](https://doi.org/10.1016/j.comppsych.2012.08.002))
+- **`P-D453FFA9E3`** Gladis MM, Levinson DF, Mowry BJ (1994). *Delusions in schizophrenia spectrum disorders: diagnostic issues*. Schizophrenia bulletin · 2 cites · `10.1093/schbul/20.4.747` ([Source](https://doi.org/10.1093/schbul/20.4.747))
+- **`P-DCBE60BB81`** Haider II, Bukharie F, Hamid F et al. (2014). *Reliability of the ICD-10 International Personality Disorder Examination (Urdu Translation): A preliminary study*. Pakistan journal of medical sciences · 1 cites · `10.12669/pjms.306.5692` ([Source](https://doi.org/10.12669/pjms.306.5692))
+- **`P-C13219976A`** Francois Z, Torrico TJ (2024). *Schizotypal Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/38753930/))
 
-### `P-49B89EDA5C` Amygdala hyperreactivity in borderline personality disorder: implications for emotional dysregulation
-*Nelson H. Donegan, Charles A. Sanislow, Hilary P. Blumberg, Robert K. Fulbright et al.* (2003). **Biological Psychiatry**. Abstract · 807 citations · DOI: `10.1016/s0006-3223(03)00636-x` — [Source](https://doi.org/10.1016/s0006-3223(03)00636-x)
+## Epidemiology & Public Health (15) {#epidemiology_public_health}
 
-### `P-F9F1EE4029` Social anxiety disorder: questions and answers for the DSM-V
-*Susan Maria Bögels, Lynn E. Alden, Deborah Casamassa Beidel, Lee Anna Clark et al.* (2010). **Depression and Anxiety**. Abstract · 694 citations · DOI: `10.1002/da.20670` — [Source](https://doi.org/10.1002/da.20670)
-
-### `P-8F60062189` Overweight and Obesity Are Associated With Psychiatric Disorders: Results From the National Epidemiologic Survey on Alcohol and Related Conditions
-*Nancy M. Petry, Danielle Barry, Robert H. Pietrzak, Julie Ann Wagner* (2008). **Psychosomatic Medicine**. Abstract · 628 citations · DOI: `10.1097/psy.0b013e3181651651` — [Source](https://doi.org/10.1097/psy.0b013e3181651651)
-
-### `P-848842772F` Social anhedonia as a predictor of the development of schizophrenia-spectrum disorders.
-*Thomas Richard Kwapil* (1998). **Journal of Abnormal Psychology**. Abstract · 589 citations · DOI: `10.1037/0021-843x.107.4.558` — [Source](https://doi.org/10.1037/0021-843x.107.4.558)
-
-### `P-CA0CDC5528` Results of a Multicenter Randomized Controlled Trial of the Clinical Effectiveness of Schema Therapy for Personality Disorders
-*Lotte L. M. Bamelis, Silvia M. A. A. Evers, Philip Spinhoven, Arnoud Roger Arntz* (2013). **American Journal of Psychiatry**. Abstract · 585 citations · DOI: `10.1176/appi.ajp.2013.12040518` — [Source](https://doi.org/10.1176/appi.ajp.2013.12040518)
-
-### `P-FA686EEBC2` Neuromotor Precursors of Schizophrenia
-*Elaine F. Walker, Tammy M. Savoie, D. Davis* (1994). **Schizophrenia Bulletin**. Abstract · 494 citations · DOI: `10.1093/schbul/20.3.441` — [Source](https://doi.org/10.1093/schbul/20.3.441)
-
-### `P-E42E8E18F8` Internet-Based Cognitive Behavior Therapy vs. Cognitive Behavioral Group Therapy for Social Anxiety Disorder: A Randomized Controlled Non-inferiority Trial
-*Erik Hedman‐Lagerlöf, Gerhard Andersson, Brjánn Ljótsson, Erik Andersson et al.* (2011). **PLoS ONE**. OA Full Text · 338 citations · DOI: `10.1371/journal.pone.0018001` — [Source](https://doi.org/10.1371/journal.pone.0018001)
-
-### `P-E98A68ED68` Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): II. Externalizing superspectrum
-*Robert Frank Krueger, Kelsey A. Hobbs, Christopher C. Conway, Danielle M. Dick et al.* (2021). **World Psychiatry**. Abstract · 320 citations · DOI: `10.1002/wps.20844` — [Source](https://doi.org/10.1002/wps.20844)
-
-### `P-58E30B7729` Therapeutic aphorisms for paranoid personality disorder and paranoid ideation treatment: psychological opposites and complementaries in brief therapy
-*Bernardo Paoli* (2024). **Frontiers in Psychology**. OA Full Text · 2 citations · DOI: `10.3389/fpsyg.2023.1278721` — [Source](https://doi.org/10.3389/fpsyg.2023.1278721)
-
-### `P-671E86AE06` Case report: Schema therapy for a case of treatment resistant schizotypal and paranoid personality disorder with a trauma history
-*Stine Bjerrum Møeller, Ida‐Marie T. P. Arendt, Jacob Stig Jarnot Meline, Randi Øibakken* (2024). **European Journal of Trauma & Dissociation**. Abstract · 2 citations · DOI: `10.1016/j.ejtd.2024.100414` — [Source](https://doi.org/10.1016/j.ejtd.2024.100414)
-
-### `P-05AB89DA98` The Benefits of Using Couple/Individual Therapies and Medical Interventions in the Treatment of Paranoid Personality Disordered Spouse: A Case Study
-*Mary Frances Ezeakunne* (2023). **International Journal For Psychotherapy In Africa**. Abstract · 0 citations — [Source](https://ezenwaohaetorc.org/journals/index.php/IJPA/article/view/2248)
-
-### `P-1EB70FD1B9` Proposal for an HiTOP-based evaluation scale of traits of the Paranoid Personality Disorder
-*Gisele Magarotto Machado, Lucas de Francisco Carvalho* (2021). **Archives of Psychiatry and Psychotherapy**. Abstract · 0 citations · DOI: `10.12740/app/130856` — [Source](https://doi.org/10.12740/app/130856)
-
-## Neuroscience & Genetics (1) {#neuroscience_genetics}
-
-### `P-3D78F37A89` The Distancing-Embracing model of the enjoyment of negative emotions in art reception
-*Winfried Menninghaus, Valentin Wagner, Julian Hanich, Eugen Wassiliwizky et al.* (2017). **Behavioral and Brain Sciences**. Abstract · 503 citations · DOI: `10.1017/s0140525x17000309` — [Source](https://doi.org/10.1017/s0140525x17000309)
-
-## Sociology & Anthropology (8) {#sociology_anthropology}
-
-### `P-BBA3435492` Nonsuicidal Self-injury: A Systematic Review
-*Annarosa Cipriano, Stefania Cella, Paolo Cotrufo* (2017). **Frontiers in Psychology**. OA Full Text · 923 citations · DOI: `10.3389/fpsyg.2017.01946` — [Source](https://doi.org/10.3389/fpsyg.2017.01946)
-
-### `P-52E268DB5E` The Collaborative Longitudinal Personality Disorders Study: Reliability of Axis I and II Diagnoses
-*Mary C. Zanarini, Andrew E. Skodol, Donna S. Bender, Regina T. Dolan et al.* (2000). **Journal of Personality Disorders**. Abstract · 914 citations · DOI: `10.1521/pedi.2000.14.4.291` — [Source](https://doi.org/10.1521/pedi.2000.14.4.291)
-
-### `P-DE4EA7D625` Childhood Maltreatment and Mental Health Problems: A Systematic Review and Meta-Analysis of Quasi-Experimental Studies
-*Jessie R. Baldwin, Biyao Wang, Lucy Karwatowska, Tabea Schoeler et al.* (2023). **American Journal of Psychiatry**. OA Full Text · 443 citations · DOI: `10.1176/appi.ajp.20220174` — [Source](https://doi.org/10.1176/appi.ajp.20220174)
-
-### `P-93A0476A49` Clinical Features and Psychiatric Comorbidity of Subjects With Pathological Gambling Behavior
-*Donald W. Black, Trent Moyer* (1998). **Psychiatric Services**. Abstract · 423 citations · DOI: `10.1176/ps.49.11.1434` — [Source](https://doi.org/10.1176/ps.49.11.1434)
-
-### `P-241BE2B54A` Causal Dynamics of Paranoid Personality Disorder
-*Mai Tiza Husna* (2024). **ANFUSINA: Journal of Psychology**. Abstract · 1 citations · DOI: `10.24042/00202471908400` — [Source](https://doi.org/10.24042/00202471908400)
-
-### `P-B79F265D26` A Psychological Analysis of Paranoid Personality Disorder in William Shakespeare’s Drama The Winter’s Tale
-*Perveen Sonia Mahid, M. Manugeren, Hidayati Hidayati* (2026). **JOURNAL OF LANGUAGE**. Abstract · 0 citations · DOI: `10.30743/jol.v8i1.13294` — [Source](https://doi.org/10.30743/jol.v8i1.13294)
-
-### `P-926AC03A4A` General Overview of Paranoid Personality Disorder
-*Yijia Jia* (2023). **Lecture Notes in Education Psychology and Public Media**. Abstract · 0 citations · DOI: `10.54254/2753-7048/2/2022488` — [Source](https://doi.org/10.54254/2753-7048/2/2022488)
-
-### `P-5B5BC4CE9A` Paranoid personality disorder: short commentary
-*Maristella mastore* (2021). **Acta Psychopathologica**. Abstract · 0 citations — [Source](https://psychopathology.imedpub.com/paranoid-personality-disorder-short-commentary.pdf)
-
-## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
-
-### `P-4E27676EF2` The diagnostic concept of schizophrenia: its history, evolution, and future prospects
-*Assen V Jablensky* (2010). **Dialogues in Clinical Neuroscience**. OA Full Text · 555 citations · DOI: `10.31887/dcns.2010.12.3/ajablensky` — [Source](https://doi.org/10.31887/dcns.2010.12.3/ajablensky)
-
-### `P-B9582BB24E` The structure of paranoia in the general population
-*Paul E. Bebbington, Orla McBride, Craig Steel, Elizabeth Kuipers et al.* (2013). **The British Journal of Psychiatry**. Abstract · 364 citations · DOI: `10.1192/bjp.bp.112.119032` — [Source](https://doi.org/10.1192/bjp.bp.112.119032)
-
-### `P-495DF8CCE6` Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): I. Psychosis superspectrum
-*Roman Kotov, Katherine Grace Jonas, William T. Carpenter, Michael N. Dretsch et al.* (2020). **World Psychiatry**. Abstract · 350 citations · DOI: `10.1002/wps.20730` — [Source](https://doi.org/10.1002/wps.20730)
-
-### `P-5A5C781B19` Affective Traits in Schizophrenia and Schizotypy
-*William P. Horan, Jack J. Blanchard, Lee Anna Clark, Michael Foster Green* (2008). **Schizophrenia Bulletin**. Abstract · 336 citations · DOI: `10.1093/schbul/sbn083` — [Source](https://doi.org/10.1093/schbul/sbn083)
-
-### `P-6418AAB1B2` The Structured Interview for Schizotypy (SIS): A Preliminary Report
-*Kenneth S. Kendler, Jeffrey Alan Lieberman, Dermot Walsh* (1989). **Schizophrenia Bulletin**. Abstract · 335 citations · DOI: `10.1093/schbul/15.4.559` — [Source](https://doi.org/10.1093/schbul/15.4.559)
-
-### `P-BDCB0676E7` Healthy Individuals With Auditory Verbal Hallucinations; Who Are They? Psychiatric Assessments of a Selected Sample of 103 Subjects
-*Iris E. Sommer, Kirstin Daalman, Thomas Rietkerk, Kelly M. J. Diederen et al.* (2008). **Schizophrenia Bulletin**. Abstract · 330 citations · DOI: `10.1093/schbul/sbn130` — [Source](https://doi.org/10.1093/schbul/sbn130)
-
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-
-### `P-FD6D7E8316` Personal Identity (Stanford Encyclopedia of Philosophy)
-*Olson, Eric T.* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/identity-personal/)
-
-### `P-0855699825` Changes of intuition in paranoid personality disorder
-*Kerrin Artemis Jacobs* (2024). **Frontiers in Psychiatry**. OA Full Text · 8 citations · DOI: `10.3389/fpsyt.2023.1307629` — [Source](https://doi.org/10.3389/fpsyt.2023.1307629)
-
-### `P-27C28D379A` Living in the Shadow of Fear and Threat: A Descriptive Phenomenological Exploration of Life Experiences of Male Adolescents with Fathers Diagnosed with Paranoid Personality Disorder
-*Mahdi Shamloo Kazemi, Anahita Khodabakhshi‐Koolaee, Mohammad Pourebrahimi* (2025). **Iranian Journal of Psychiatry and Behavioral Sciences**. Abstract · 0 citations · DOI: `10.5812/ijpbs-159976` — [Source](https://doi.org/10.5812/ijpbs-159976)
-
-## Epidemiology & Public Health (4) {#epidemiology_public_health}
-
-### `P-F35EA8D113` The Prevalence of Personality Disorders in a Community Sample
-*Svenn Omar Torgersen, Einar Kringlen, Victoria Cramer* (2001). **Archives of General Psychiatry**. Abstract · 1678 citations · DOI: `10.1001/archpsyc.58.6.590` — [Source](https://doi.org/10.1001/archpsyc.58.6.590)
-
-### `P-101F4EFAED` Prevalence, Correlates, and Disability of Personality Disorders in the United States: Results From the National Epidemiologic Survey on Alcohol and Related Conditions
-*Bridget F. Grant, Deborah S. Hasin, Frederick S. Stinson, Deborah A. Dawson et al.* (2004). **The Journal of Clinical Psychiatry**. Abstract · 862 citations · DOI: `10.4088/jcp.v65n0711` — [Source](https://doi.org/10.4088/jcp.v65n0711)
-
-### `P-C63A8E6C93` Prevalence and correlates of major depressive disorder: a systematic review
-*Luís Gutiérrez-Rojas, Alejandro Porras‐Segovia, Henry Dunne, Nelson Andrade‐González et al.* (2020). **Brazilian Journal of Psychiatry**. OA Full Text · 601 citations · DOI: `10.1590/1516-4446-2020-0650` — [Source](https://doi.org/10.1590/1516-4446-2020-0650)
-
-### `P-C37AC1C60C` Prevalence of personality disorders in the general adult population in Western countries: systematic review and meta-analysis
-*Jana Volkert, Thorsten‐Christian Gablonski, Sven Rabung* (2018). **The British Journal of Psychiatry**. Abstract · 453 citations · DOI: `10.1192/bjp.2018.202` — [Source](https://doi.org/10.1192/bjp.2018.202)
-
-## Lived Experience & Critical Psychiatry (1) {#lived_experience_critical}
-
-### `P-CC7D8C00A4` Time perception and lived experience in personality disorders: differences across types, dimensions and severity
-*Anna Sterna, Eisuke Sakakibara, Marcin Moskalewicz* (2025). **PeerJ**. OA Full Text · 7 citations · DOI: `10.7717/peerj.19403` — [Source](https://doi.org/10.7717/peerj.19403)
+- **`P-101F4EFAED`** Grant BF, Hasin DS, Stinson FS et al. (2004). *Prevalence, correlates, and disability of personality disorders in the United States: results from the national epidemiologic survey on alcohol and related conditions*. The Journal of clinical psychiatry · 401 cites · `10.4088/jcp.v65n0711` ([Source](https://doi.org/10.4088/jcp.v65n0711))
+- **`P-0C86CFD053`** Tienari P, Wynne LC, Läksy K et al. (2003). *Genetic boundaries of the schizophrenia spectrum: evidence from the Finnish Adoptive Family Study of Schizophrenia*. The American journal of psychiatry · 111 cites · `10.1176/appi.ajp.160.9.1587` ([Source](https://doi.org/10.1176/appi.ajp.160.9.1587))
+- **`P-9B18BB3C2C`** Kendler KS, Neale MC, Walsh D (1995). *Evaluating the spectrum concept of schizophrenia in the Roscommon Family Study*. The American journal of psychiatry · 111 cites · `10.1176/ajp.152.5.749` ([Source](https://doi.org/10.1176/ajp.152.5.749))
+- **`P-C85685543F`** Golier JA, Yehuda R, Bierer LM et al. (2003). *The relationship of borderline personality disorder to posttraumatic stress disorder and traumatic events*. The American journal of psychiatry · 108 cites · `10.1176/appi.ajp.160.11.2018` ([Source](https://doi.org/10.1176/appi.ajp.160.11.2018))
+- **`P-92528A6EA3`** Morgenstern J, Langenbucher J, Labouvie E et al. (1997). *The comorbidity of alcoholism and personality disorders in a clinical population: prevalence rates and relation to alcohol typology variables*. Journal of abnormal psychology · 57 cites · `10.1037//0021-843x.106.1.74` ([Source](https://doi.org/10.1037//0021-843x.106.1.74))
+- **`P-180A9A0704`** Hans SL, Auerbach JG, Styr B et al. (2004). *Offspring of parents with schizophrenia: mental disorders during childhood and adolescence*. Schizophrenia bulletin · 53 cites · `10.1093/oxfordjournals.schbul.a007080` ([Source](https://doi.org/10.1093/oxfordjournals.schbul.a007080))
+- **`P-003EC06EF6`** Vaughn MG, Fu Q, DeLisi M et al. (2010). *Criminal victimization and comorbid substance use and psychiatric disorders in the United States: results from the NESARC*. Annals of epidemiology · 37 cites · `10.1016/j.annepidem.2009.11.011` ([Source](https://doi.org/10.1016/j.annepidem.2009.11.011))
+- **`P-4DBC308F9E`** Reichborn-Kjennerud T, Czajkowski N, Røysamb E et al. (2010). *Major depression and dimensional representations of DSM-IV personality disorders: a population-based twin study*. Psychological medicine · 26 cites · `10.1017/s0033291709991954` ([Source](https://doi.org/10.1017/s0033291709991954))
+- **`P-7D1A6A15FD`** Gómez-Beneyto M, Salazar-Fraile J, Martí-Sanjuan V et al. (2006). *Posttraumatic stress disorder in primary care with special reference to personality disorder comorbidity*. The British journal of general practice : the journal of the Royal College of General Practitioners · 9 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/16638250/))
+- **`P-407B629E8E`** Chabrol H, Chouicha K, Montovany A et al. (2002). *[Personality disorders in a nonclinical sample of adolescents]*. L'Encephale · 9 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/12506264/))
+- **`P-9007F8EFEA`** Davies SJC, Iwajomo T, de Oliveira C et al. (2021). *The impact of psychiatric and medical comorbidity on the risk of mortality: a population-based analysis*. Psychological medicine · 8 cites · `10.1017/s003329171900326x` ([Source](https://doi.org/10.1017/s003329171900326x))
+- **`P-E6854FB60E`** Yang M, Mamy J, Zhou L et al. (2014). *Gender differences in prevalence and correlates of antisocial personality disorder among heroin dependent users in compulsory isolation treatment in China*. Addictive behaviors · 8 cites · `10.1016/j.addbeh.2013.11.003` ([Source](https://doi.org/10.1016/j.addbeh.2013.11.003))
+- **`P-CD8FDC1268`** Pera SB, Dailliet A (2005). *[Homicide by mentally ill: clinical and criminological analysis]*. L'Encephale · 8 cites · `10.1016/s0013-7006(05)82413-3` ([Source](https://doi.org/10.1016/s0013-7006(05)82413-3))
+- **`P-9CE5FFE23F`** Fulton M, Winokur G (1993). *A comparative study of paranoid and schizoid personality disorders*. The American journal of psychiatry · 8 cites · `10.1176/ajp.150.9.1363` ([Source](https://doi.org/10.1176/ajp.150.9.1363))
+- **`P-AFC44F5CE5`** Soni A, Sengupta S, Treasaden I (2021). *Establishing prevalence of diagnosis of personality disorder across high secure forensic services using the ICD 10 and ICD 11 classification*. BJPsych open · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC8771776/))

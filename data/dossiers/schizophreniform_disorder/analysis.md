@@ -6,8 +6,10 @@ run_id: "wave0_schizophreni"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 69.5
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 90.5
-generated_from_sha256: "67a183ba02e822e23c05e78b432bd09f8429c1c63c6c384dac7a6c724e6144e2"
+generated_from_sha256: "8ee66eb9b2af7de7955b4157bdf99c3919e3320706a3f6b430b03d036caa256c"
 computed_at: "2026-12-28T21:30:29.161031+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:30:29.161031+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 42 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (31.0%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 69.5 / 100 (249 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.5% WEIRD / 9.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

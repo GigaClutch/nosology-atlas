@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "nightmare_disorder"
 name: "Nightmare Disorder"
-run_id: "wave0_nightmare_di"
+run_id: "survey_nightmare_di"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 56.7
-weird_pct: 90.0
-generated_from_sha256: "ff2868d9ae9f4699d692308bf7af214e51b7760432957959e442e711740fdb7b"
-computed_at: "2026-12-28T21:15:26.967585+00:00"
+cross_discipline_index: 74.0
+research_depth_score: 68.1
+research_depth_tier: "Moderate"
+weird_pct: 85.1
+generated_from_sha256: "9b88cf3981eb8d4adacb1dfb1556a35f03f2ea3440860b4de1d0125823976ee4"
+computed_at: "2026-12-29T14:24:30.566334+00:00"
 ---
 
 # Nightmare Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:15:26.967585+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 43 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 13 (30.2%) |
+| Total Cataloged Works | 122 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 19 (15.6%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 68.1 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 56.7 / 100 (344 resolved links) |
-| WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 74.0 / 100 (1079 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 85.1% WEIRD / 14.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,25 +40,24 @@ computed_at: "2026-12-28T21:15:26.967585+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| 1970s | 1 |
-| 1980s | 1 |
-| 1990s | 5 |
-| 2000s | 58 |
-| 2010s | 283 |
-| 2020s | 872 |
+| 1990s | 1 |
+| 2000s | 7 |
+| 2010s | 38 |
+| 2020s | 77 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 28 |
-| Systematic Review | 7 |
-| Qualitative | 2 |
-| Philosophical Conceptual | 2 |
-| Genetics Gwas | 1 |
-| Historical | 1 |
-| Rct | 1 |
-| Epidemiological Cohort | 1 |
+| Review Or Commentary | 87 |
+| Rct | 11 |
+| Epidemiological Cohort | 6 |
+| Qualitative | 5 |
+| Systematic Review | 4 |
+| Meta Analysis | 3 |
+| Philosophical Conceptual | 3 |
+| Historical | 2 |
+| Neuroimaging | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "disruptive_mood_dysregulation_disorder"
 name: "Disruptive Mood Dysregulation Disorder"
-run_id: "wave0_disruptive_m"
+run_id: "survey_disruptive_m"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 63.3
-weird_pct: 86.0
-generated_from_sha256: "516db35aaf40626534ec815a5b13cfd9e0b8fd1a0236f87a68d0dd9929a5c09d"
-computed_at: "2026-12-28T21:21:20.092894+00:00"
+cross_discipline_index: 83.3
+research_depth_score: 65.0
+research_depth_tier: "Moderate"
+weird_pct: 81.3
+generated_from_sha256: "0d347ce7ef7002026f9916d401a6ceadd98b6d91791ecc2cb3de0f60f50066bf"
+computed_at: "2026-12-29T14:34:42.076813+00:00"
 ---
 
 # Disruptive Mood Dysregulation Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:21:20.092894+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 182 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 19 (10.4%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 65.0 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 63.3 / 100 (447 resolved links) |
-| WEIRD Institutional Share | 86.0% WEIRD / 14.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 83.3 / 100 (1169 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 81.3% WEIRD / 18.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -37,20 +41,22 @@ computed_at: "2026-12-28T21:21:20.092894+00:00"
 | Decade | Indexed Works |
 |---|---:|
 | 2000s | 1 |
-| 2010s | 592 |
-| 2020s | 1,592 |
+| 2010s | 138 |
+| 2020s | 155 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 31 |
-| Philosophical Conceptual | 3 |
-| Systematic Review | 3 |
-| Epidemiological Cohort | 3 |
-| Qualitative | 2 |
-| Rct | 1 |
-| Historical | 1 |
+| Review Or Commentary | 119 |
+| Epidemiological Cohort | 21 |
+| Qualitative | 9 |
+| Rct | 9 |
+| Philosophical Conceptual | 8 |
+| Systematic Review | 5 |
+| Neuroimaging | 4 |
+| Meta Analysis | 4 |
+| Historical | 3 |
 
 ## Linked Comorbidities & Nosology Edges
 

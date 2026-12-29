@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "trichotillomania"
 name: "Trichotillomania (Hair-Pulling Disorder)"
-run_id: "wave0_trichotillom"
+run_id: "survey_trichotillom"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 59.8
-weird_pct: 86.0
-generated_from_sha256: "ac85d467c1a7217c8d88de0ff72043f2ecbd8524aa3d2f44305986dc2417dd8d"
-computed_at: "2026-12-28T21:21:15.036427+00:00"
+cross_discipline_index: 82.1
+research_depth_score: 74.1
+research_depth_tier: "Substantial"
+weird_pct: 80.4
+generated_from_sha256: "6dbb38d637ad60fa4042d62722753299020b6baa06e7cfe130175905f541e35e"
+computed_at: "2026-12-29T14:34:24.885872+00:00"
 ---
 
 # Trichotillomania (Hair-Pulling Disorder) — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:21:15.036427+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 43 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 13 (30.2%) |
+| Total Cataloged Works | 280 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 74.1 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 59.8 / 100 (388 resolved links) |
-| WEIRD Institutional Share | 86.0% WEIRD / 14.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 82.1 / 100 (825 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 80.4% WEIRD / 19.6% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,26 +40,28 @@ computed_at: "2026-12-28T21:21:15.036427+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 47 |
-| 1970s | 67 |
-| 1980s | 163 |
-| 1990s | 440 |
-| 2000s | 964 |
-| 2010s | 2,830 |
-| 2020s | 4,050 |
+| Pre-1970 | 35 |
+| 1970s | 34 |
+| 1980s | 54 |
+| 1990s | 208 |
+| 2000s | 301 |
+| 2010s | 527 |
+| 2020s | 538 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 27 |
-| Qualitative | 5 |
-| Systematic Review | 3 |
-| Philosophical Conceptual | 3 |
-| Epidemiological Cohort | 2 |
-| Rct | 1 |
-| Neuroimaging | 1 |
-| Historical | 1 |
+| Review Or Commentary | 167 |
+| Rct | 22 |
+| Qualitative | 21 |
+| Systematic Review | 19 |
+| Historical | 16 |
+| Epidemiological Cohort | 12 |
+| Meta Analysis | 11 |
+| Philosophical Conceptual | 8 |
+| Neuroimaging | 3 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
@@ -63,3 +69,4 @@ computed_at: "2026-12-28T21:21:15.036427+00:00"
 |---|---|---|---|
 | Excoriation (Skin-Picking) Disorder | `COMORBID_WITH` | OR 9.5 | `baseline_nosology` |
 | Obsessive-Compulsive Disorder | `SPECTRUM_OF` | OR 4.5 | `baseline_nosology` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

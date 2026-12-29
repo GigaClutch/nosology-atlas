@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "antisocial_personality_disorder"
 name: "Antisocial Personality Disorder"
-run_id: "wave0_antisocial_p"
+run_id: "survey_antisocial_p"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 62.1
-weird_pct: 90.0
-generated_from_sha256: "29932e1994ed2c3eee1c25775df5056b4a11e5d1c2d4a429d9179552bcd370ea"
-computed_at: "2026-12-28T21:18:18.974116+00:00"
+cross_discipline_index: 88.5
+research_depth_score: 73.0
+research_depth_tier: "Substantial"
+weird_pct: 92.8
+generated_from_sha256: "f86abf098851ae30d3e9271168a2264a548a5ef7467e71af85cc04d9a82fa10e"
+computed_at: "2026-12-29T14:29:43.352023+00:00"
 ---
 
 # Antisocial Personality Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:18:18.974116+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 13 (29.5%) |
+| Total Cataloged Works | 280 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 73.0 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 62.1 / 100 (367 resolved links) |
-| WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 88.5 / 100 (374 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 92.8% WEIRD / 7.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,25 +40,27 @@ computed_at: "2026-12-28T21:18:18.974116+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 39 |
-| 1970s | 70 |
-| 1980s | 285 |
-| 1990s | 1,219 |
-| 2000s | 3,182 |
-| 2010s | 7,608 |
-| 2020s | 8,517 |
+| 1970s | 4 |
+| 1980s | 78 |
+| 1990s | 396 |
+| 2000s | 656 |
+| 2010s | 737 |
+| 2020s | 381 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 16 |
-| Epidemiological Cohort | 7 |
-| Philosophical Conceptual | 5 |
-| Qualitative | 5 |
-| Meta Analysis | 4 |
-| Systematic Review | 4 |
-| Rct | 3 |
+| Review Or Commentary | 148 |
+| Epidemiological Cohort | 54 |
+| Qualitative | 20 |
+| Meta Analysis | 12 |
+| Historical | 12 |
+| Systematic Review | 12 |
+| Rct | 8 |
+| Philosophical Conceptual | 7 |
+| Neuroimaging | 6 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
@@ -69,3 +75,4 @@ computed_at: "2026-12-28T21:18:18.974116+00:00"
 | Gambling Disorder | `COMORBID_WITH` | OR 4.6 | `baseline_nosology` |
 | Borderline Personality Disorder | `COMORBID_WITH` | OR 5.0 | `baseline_nosology` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |

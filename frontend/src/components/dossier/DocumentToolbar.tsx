@@ -25,6 +25,8 @@ interface DocumentToolbarProps {
   papers?: PaperRecord[];
   showRawMd: boolean;
   onToggleRawMd: () => void;
+  citeMode?: 'superscript' | 'id';
+  onToggleCiteMode?: () => void;
   onNavigatePage: (page: DocType) => void;
 }
 
@@ -60,6 +62,8 @@ export function DocumentToolbar({
   papers = [],
   showRawMd,
   onToggleRawMd,
+  citeMode = 'superscript',
+  onToggleCiteMode,
   onNavigatePage,
 }: DocumentToolbarProps) {
   const [copied, setCopied] = useState(false);
@@ -81,6 +85,7 @@ export function DocumentToolbar({
   };
 
   const canShowMarkdown = Boolean(rawMd && rawMd.trim().length > 0);
+  const isProsePage = activePage === 'main' || activePage === 'novice' || activePage === 'intermediate' || activePage === 'expert';
 
   return (
     <div className="doc-toolbar-wrap no-print">
@@ -132,6 +137,17 @@ export function DocumentToolbar({
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+          {isProsePage && onToggleCiteMode && (
+            <button
+              type="button"
+              id="btn-toggle-cite-mode"
+              className="btn btn-sm"
+              onClick={onToggleCiteMode}
+              title="Switch between reader-friendly superscript citation numbers and raw [P-...] source IDs"
+            >
+              {citeMode === 'superscript' ? 'Cites: ¹ ²' : 'Cites: [P-ID]'}
+            </button>
+          )}
           {canShowMarkdown && (
             <button
               type="button"

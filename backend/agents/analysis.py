@@ -34,6 +34,7 @@ from backend.models import (
     PaperExtraction,
     PaperRecord,
     RelationshipType,
+    ResearchDepthBreakdown,
 )
 from backend.sources.openalex import OpenAlexClient
 
@@ -68,6 +69,78 @@ REGION_BY_COUNTRY: dict[str, str] = {
     "IR": "Middle East & North Africa", "SA": "Middle East & North Africa",
     "EG": "Middle East & North Africa",
 }
+
+
+def compute_research_depth(
+    *,
+    papers_scanned: int,
+    papers_deep_extracted: int,
+    full_text_count: int,
+    discipline_counts: dict[str, int],
+    resolved_reference_edges: int,
+    has_global_timeline: bool,
+    is_audited: bool,
+) -> ResearchDepthBreakdown:
+    """Deterministic 0-100 Research Depth Score expressing breadth, depth, and verification rigor."""
+    corpus_scale_pts = round(30.0 * min(1.0, math.log1p(max(0, papers_scanned)) / math.log1p(300)), 1)
+    deep_extraction_pts = round(20.0 * min(1.0, max(0, papers_deep_extracted) / 40.0), 1)
+    full_text_pts = round(15.0 * min(1.0, max(0, full_text_count) / 15.0), 1)
+
+    disc_values = [discipline_counts.get(d.value, 0) for d in Discipline]
+    disciplines_covered = sum(1 for c in disc_values if c >= 1)
+    disciplines_well_covered = sum(1 for c in disc_values if c >= 5)
+    disc_credit = sum(1.0 if c >= 5 else (0.45 if c >= 1 else 0.0) for c in disc_values)
+    disciplinary_breadth_pts = round(15.0 * (disc_credit / len(Discipline)), 1)
+
+    citation_graph_pts = round(
+        10.0 * min(1.0, math.log1p(max(0, resolved_reference_edges)) / math.log1p(1200)), 1
+    )
+    context_audit_pts = round((5.0 if has_global_timeline else 0.0) + (5.0 if is_audited else 0.0), 1)
+
+    total = round(
+        min(
+            100.0,
+            max(
+                0.0,
+                corpus_scale_pts
+                + deep_extraction_pts
+                + full_text_pts
+                + disciplinary_breadth_pts
+                + citation_graph_pts
+                + context_audit_pts,
+            ),
+        ),
+        1,
+    )
+    if total >= 85.0:
+        tier = "Comprehensive"
+    elif total >= 70.0:
+        tier = "Substantial"
+    elif total >= 50.0:
+        tier = "Moderate"
+    elif total >= 30.0:
+        tier = "Foundational"
+    else:
+        tier = "Preliminary"
+
+    return ResearchDepthBreakdown(
+        score=total,
+        tier=tier,  # type: ignore[arg-type]
+        corpus_scale_pts=corpus_scale_pts,
+        deep_extraction_pts=deep_extraction_pts,
+        full_text_pts=full_text_pts,
+        disciplinary_breadth_pts=disciplinary_breadth_pts,
+        citation_graph_pts=citation_graph_pts,
+        context_audit_pts=context_audit_pts,
+        papers_scanned=papers_scanned,
+        papers_deep_extracted=papers_deep_extracted,
+        full_text_count=full_text_count,
+        disciplines_covered=disciplines_covered,
+        disciplines_well_covered=disciplines_well_covered,
+        resolved_reference_edges=resolved_reference_edges,
+        has_global_timeline=has_global_timeline,
+        is_audited=is_audited,
+    )
 
 
 def _decade_label(year: int) -> str:
@@ -128,13 +201,15 @@ async def compute_bibliometric_analysis(
     db: AtlasDB | None = None,
     openalex: OpenAlexClient | None = None,
     epmc: Any = None,
+    is_audited: bool = False,
     emit: Callable[[str, dict[str, Any]], None] | None = None,
 ) -> AnalysisArtifact:
-    """Compute all deterministic bibliometric, interdisciplinary, WEIRD, and comorbidity analytics."""
+    """Compute all deterministic bibliometric, interdisciplinary, WEIRD, Research Depth, and comorbidity analytics."""
     if emit:
         emit("analysis", {"message": "Computing bibliometrics, citation matrix, and WEIRD distribution..."})
 
     paper_by_id = {p.id: p for p in papers}
+    ext_by_id = {e.paper_id: e for e in extractions}
     oa_to_disc: dict[str, str] = {}
     for p in papers:
         if p.openalex_id:
@@ -149,7 +224,7 @@ async def compute_bibliometric_analysis(
     full_text_count = sum(1 for p in papers if p.text_depth == "full_text")
     abstract_only_count = sum(1 for p in papers if p.text_depth == "abstract_only")
 
-    corpus_stats = {
+    corpus_stats: dict[str, Any] = {
         "total_papers": len(papers),
         "extracted_papers": len(extractions),
         "full_text_count": full_text_count,
@@ -185,6 +260,7 @@ async def compute_bibliometric_analysis(
                     by_discipline=dict(cat_by_dec_disc[dec]),
                 )
             )
+    has_global_timeline = (len(global_by_dec) >= 3) or (len(publication_timeline) >= 4)
 
     # 3. Discipline distribution
     disc_order = [d.value for d in Discipline]
@@ -192,27 +268,47 @@ async def compute_bibliometric_analysis(
     for p in papers:
         discipline_counts[p.primary_discipline] = discipline_counts.get(p.primary_discipline, 0) + 1
 
-    # 4. Empirical Cross-Discipline Citation Matrix (OpenAlex referenced_works + PubMed ReferenceList)
-    oa_ref_ids: list[str] = []
-    pmid_ref_ids: list[str] = []
+    # 4. Empirical Cross-Discipline Citation Matrix (stratified round-robin reference resolution across all 7 disciplines!)
+    oa_refs_by_disc: dict[str, list[str]] = defaultdict(list)
+    pmid_refs_by_disc: dict[str, list[str]] = defaultdict(list)
     for p in papers:
         for ref_id in p.referenced_work_ids[:15]:
             if ref_id in oa_to_disc:
                 continue
             if ref_id.startswith("PMID:"):
-                pmid_ref_ids.append(ref_id)
+                pmid_refs_by_disc[p.primary_discipline].append(ref_id)
             else:
-                oa_ref_ids.append(ref_id)
+                oa_refs_by_disc[p.primary_discipline].append(ref_id)
+
+    def _round_robin_ids(buckets: dict[str, list[str]], cap: int) -> list[str]:
+        out: list[str] = []
+        seen: set[str] = set()
+        queues = [list(buckets.get(d, [])) for d in disc_order if buckets.get(d)]
+        idx = 0
+        while queues and len(out) < cap:
+            q = queues[idx % len(queues)]
+            if not q:
+                queues.pop(idx % len(queues))
+                continue
+            val = q.pop(0)
+            if val not in seen:
+                seen.add(val)
+                out.append(val)
+            idx += 1
+        return out
+
+    oa_ref_ids = _round_robin_ids(oa_refs_by_disc, 650)
+    pmid_ref_ids = _round_robin_ids(pmid_refs_by_disc, 180)
 
     if openalex is not None and oa_ref_ids:
         if emit:
             emit(
                 "analysis",
                 {
-                    "message": f"Resolving {min(len(set(oa_ref_ids)), 200)} OpenAlex cited references to measure cross-discipline communication..."
+                    "message": f"Resolving {len(oa_ref_ids)} OpenAlex cited references across all 7 disciplines..."
                 },
             )
-        resolved = await openalex.resolve_work_disciplines(oa_ref_ids, max_ids=200)
+        resolved = await openalex.resolve_work_disciplines(oa_ref_ids, max_ids=650)
         oa_to_disc.update(resolved)
 
     if epmc is not None and pmid_ref_ids and hasattr(epmc, "resolve_pmid_disciplines"):
@@ -220,11 +316,26 @@ async def compute_bibliometric_analysis(
             emit(
                 "analysis",
                 {
-                    "message": f"Resolving {min(len(set(pmid_ref_ids)), 150)} PubMed cited references to compute empirical cross-discipline matrix..."
+                    "message": f"Resolving {len(pmid_ref_ids)} PubMed cited references for empirical cross-discipline matrix..."
                 },
             )
-        resolved_pmids = await epmc.resolve_pmid_disciplines(pmid_ref_ids, max_ids=150)
+        resolved_pmids = await epmc.resolve_pmid_disciplines(pmid_ref_ids, max_ids=180)
         oa_to_disc.update(resolved_pmids)
+
+    # Zero-cap Europe PMC /references enrichment whenever OpenAlex resolved fewer than 450 edges
+    pre_resolved = sum(
+        1 for p in papers for rid in p.referenced_work_ids if rid in oa_to_disc
+    )
+    if pre_resolved < 450 and epmc is not None and hasattr(epmc, "resolve_epmc_references_for_papers"):
+        if emit:
+            emit(
+                "analysis",
+                {"message": "Enriching cross-discipline citation matrix via Europe PMC reference lists..."},
+            )
+        epmc_disc_map = await epmc.resolve_epmc_references_for_papers(
+            papers, max_papers=48, refs_per_paper=30
+        )
+        oa_to_disc.update(epmc_disc_map)
 
     disc_idx = {d: i for i, d in enumerate(disc_order)}
     n_disc = len(disc_order)
@@ -303,7 +414,7 @@ async def compute_bibliometric_analysis(
         note=matrix_note,
     )
 
-    # 5. Biopsychosocial breakdown (overall, by discipline, by era)
+    # 5. Biopsychosocial breakdown (overall, by discipline, by era) + BPS Framing Divergence
     bps_overall = _avg_bps(extractions)
     by_disc_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
     by_era_groups: dict[str, list[PaperExtraction]] = defaultdict(list)
@@ -319,7 +430,17 @@ async def compute_bibliometric_analysis(
         if by_era_groups.get(era)
     }
 
-    # 6. Evidence pyramid & epistemic tier counts (canonicalize free-text variants cleanly)
+    if len(bps_by_discipline) >= 2:
+        bio_sd = statistics.pstdev([v.bio for v in bps_by_discipline.values()])
+        psy_sd = statistics.pstdev([v.psycho for v in bps_by_discipline.values()])
+        soc_sd = statistics.pstdev([v.social for v in bps_by_discipline.values()])
+        mean_sd = (bio_sd + psy_sd + soc_sd) / 3.0
+        # Normalize theoretical max (~0.33 average SD across simplex) onto 0..100 scale
+        corpus_stats["bps_framing_divergence"] = round(min(100.0, mean_sd * 300.0), 1)
+    else:
+        corpus_stats["bps_framing_divergence"] = 0.0
+
+    # 6. Evidence pyramid (across ALL scanned papers using deep extraction design where available) & epistemic tiers
     def _canonical_design(raw: str) -> str:
         s = raw.strip().lower().replace("-", "_").replace(" ", "_")
         if "meta_anal" in s or "umbrella" in s:
@@ -344,13 +465,21 @@ async def compute_bibliometric_analysis(
             return "clinical_guideline"
         return "review_or_commentary"
 
+    pyramid_counter: Counter[str] = Counter()
+    for p in papers:
+        ext = ext_by_id.get(p.id)
+        if ext is not None:
+            pyramid_counter[_canonical_design(ext.study_design)] += 1
+        else:
+            pyramid_counter[_canonical_design(p.study_type_hint or "review_or_commentary")] += 1
+    evidence_pyramid = dict(pyramid_counter)
+
     if extractions:
-        evidence_pyramid = dict(Counter(_canonical_design(e.study_design) for e in extractions))
         epistemic_distribution = dict(Counter(e.epistemic_tier.value for e in extractions))
-    else:
-        evidence_pyramid = dict(
-            Counter(_canonical_design(p.study_type_hint or "review_or_commentary") for p in papers)
+        corpus_stats["extracted_evidence_pyramid"] = dict(
+            Counter(_canonical_design(e.study_design) for e in extractions)
         )
+    else:
         epistemic_distribution = {}
 
     # 7. Geographic / WEIRD bias analysis
@@ -387,7 +516,6 @@ async def compute_bibliometric_analysis(
     stance_weights = {"supportive": 85.0, "mixed_critical": 52.0, "skeptical": 18.0}
     addressed = [stance_weights[e.validity_stance] for e in extractions if e.validity_stance in stance_weights]
     raw_validity = statistics.mean(addressed) if addressed else 55.0
-    # Slight calibration adjustment for historical / contested nosology status
     if node.status.value == "historical":
         raw_validity = min(raw_validity, 35.0)
     validity_index = round(max(5.0, min(95.0, raw_validity)), 1)
@@ -405,7 +533,18 @@ async def compute_bibliometric_analysis(
     else:
         controversy_index = 50.0
 
-    # 9. Literature-backed comorbidity updates into AtlasDB
+    # 9. Transparent Research Depth Score (0..100)
+    research_depth = compute_research_depth(
+        papers_scanned=len(papers),
+        papers_deep_extracted=len(extractions),
+        full_text_count=full_text_count,
+        discipline_counts=discipline_counts,
+        resolved_reference_edges=resolved_edges,
+        has_global_timeline=has_global_timeline,
+        is_audited=is_audited,
+    )
+
+    # 10. Literature-backed comorbidity updates into AtlasDB
     comorbidity_updates: list[dict[str, Any]] = []
     if db is not None and extractions:
         all_nodes = db.list_diagnoses()
@@ -439,7 +578,6 @@ async def compute_bibliometric_analysis(
         for tgt_id, info in grouped.items():
             med_or = round(statistics.median(info["odds_ratios"]), 2) if info["odds_ratios"] else None
             med_pct = round(statistics.median(info["co_pcts"]), 1) if info["co_pcts"] else None
-            # Convert OR or co-occurrence % cleanly into a 0.35..0.95 likelihood score
             if med_or is not None:
                 likelihood = round(min(0.95, max(0.35, 0.35 + 0.25 * math.log1p(med_or))), 2)
             elif med_pct is not None:
@@ -485,10 +623,13 @@ async def compute_bibliometric_analysis(
                 "weird_pct": weird_analysis["weird_pct"],
                 "validity_index": validity_index,
                 "controversy_index": controversy_index,
+                "research_depth_score": research_depth.score,
+                "research_depth_tier": research_depth.tier,
                 "comorbidity_updates": len(comorbidity_updates),
                 "message": (
-                    f"Bibliometric analysis complete: cross-discipline cohesion {cross_index}/100, "
-                    f"WEIRD share {weird_analysis['weird_pct']}%, {len(comorbidity_updates)} literature-verified comorbidity links."
+                    f"Bibliometric analysis complete: Research Depth {research_depth.score}/100 ({research_depth.tier}), "
+                    f"cohesion {cross_index}/100, WEIRD {weird_analysis['weird_pct']}%, "
+                    f"{len(comorbidity_updates)} verified comorbidity links."
                 ),
             },
         )
@@ -508,5 +649,6 @@ async def compute_bibliometric_analysis(
         epistemic_distribution=epistemic_distribution,
         validity_index=validity_index,
         controversy_index=controversy_index,
+        research_depth=research_depth,
         comorbidity_updates=comorbidity_updates,
     )

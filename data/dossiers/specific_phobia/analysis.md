@@ -5,10 +5,12 @@ name: "Specific Phobia"
 run_id: "wave0_specific_pho"
 validity_index: 76.1
 controversy_index: 95.0
-cross_discipline_index: 46.0
-weird_pct: 92.9
-generated_from_sha256: "279a172991a0e9a1975e26ac52844939f4c4e1069e6d26288e8692e5a9ad4237"
-computed_at: "2026-12-28T21:14:23.294577+00:00"
+cross_discipline_index: 55.5
+research_depth_score: 97.8
+research_depth_tier: "Comprehensive"
+weird_pct: 93.5
+generated_from_sha256: "9c0b80fd4a4dde28dd8016f83cfd76e6fcebe769d76e93395c8b167776965dde"
+computed_at: "2026-12-29T14:00:34.353686+00:00"
 ---
 
 # Specific Phobia — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:14:23.294577+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 249 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 28 (11.2%) |
 | Median Empirical Sample N | 1165 |
+| Research Depth Score | 97.8 / 100 (Comprehensive) |
 | Corpus Validity Index | 76.1 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 46.0 / 100 (396 resolved links) |
-| WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
+| Interdisciplinary Cohesion | 55.5 / 100 (1370 resolved links) |
+| BPS Framing Divergence | 48.6 / 100 |
+| WEIRD Institutional Share | 93.5% WEIRD / 6.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,28 +47,28 @@ computed_at: "2026-12-28T21:14:23.294577+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 17 |
-| 1970s | 52 |
-| 1980s | 108 |
-| 1990s | 351 |
-| 2000s | 1,711 |
-| 2010s | 6,543 |
-| 2020s | 10,003 |
+| Pre-1970 | 3 |
+| 1970s | 19 |
+| 1980s | 16 |
+| 1990s | 103 |
+| 2000s | 512 |
+| 2010s | 933 |
+| 2020s | 780 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Epidemiological Cohort | 12 |
-| Meta Analysis | 10 |
-| Review Or Commentary | 10 |
-| Systematic Review | 3 |
-| Philosophical Conceptual | 2 |
-| Qualitative | 2 |
-| Rct | 2 |
+| Review Or Commentary | 109 |
+| Epidemiological Cohort | 44 |
+| Meta Analysis | 36 |
+| Qualitative | 19 |
+| Systematic Review | 18 |
+| Neuroimaging | 9 |
+| Rct | 8 |
+| Philosophical Conceptual | 3 |
+| Historical | 2 |
 | Genetics Gwas | 1 |
-| Historical | 1 |
-| Neuroimaging | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
@@ -72,8 +76,6 @@ computed_at: "2026-12-28T21:14:23.294577+00:00"
 |---|---|---|---|
 | Separation Anxiety Disorder | `COMORBID_WITH` | 70.0% | `literature_verified` |
 | Social Anxiety Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
-| Panic Disorder | `COMORBID_WITH` | OR 3.4 | `baseline_nosology` |
-| Agoraphobia | `SYMPTOM_OVERLAP` | OR 4.2 | `baseline_nosology` |
 | Major Depressive Disorder | `COMORBID_WITH` | OR 2.1 | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | OR 1.3 | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

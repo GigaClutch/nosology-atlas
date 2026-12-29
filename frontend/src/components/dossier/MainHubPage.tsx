@@ -9,6 +9,7 @@ import type {
   ResearchRun,
 } from '../../types';
 import {
+  CiteChip,
   DISCIPLINE_META,
   EPISTEMIC_TIER_META,
   RELATIONSHIP_LABELS,
@@ -16,6 +17,7 @@ import {
 } from '../../utils/format';
 import { docPageHref } from './DocumentToolbar';
 import { TierCardsStrip } from './TierCardsStrip';
+import { MetricInfo } from '../MetricInfo';
 
 interface MainHubPageProps {
   payload: MainPagePayload;
@@ -50,15 +52,30 @@ export function MainHubPage({
   const hasPreliminaryData =
     !hub && (bibStatus === 'preliminary' || bibStatus === 'ready' || anStatus === 'preliminary' || anStatus === 'ready');
 
+  const depthScore = manifest.research_depth_score ?? diagnosis.research_depth_score ?? null;
+  const depthTier = manifest.research_depth_tier || diagnosis.research_depth_tier || '';
+  const extractedCount = manifest.extracted_count ?? diagnosis.extracted_count ?? 0;
+
   return (
     <div className="hub-stack">
       {/* Case A: Full Executive Hub ready */}
       {hub ? (
         <>
-          {/* 4-Card Executive Metric Strip */}
-          <div className="metrics-strip">
+          {/* 5-Card Executive Metric Strip with Hover & Modal Transparency */}
+          <div className="metrics-strip metrics-strip-5">
             <div className="metric-panel">
-              <div className="metric-panel-label">Construct Validity Index</div>
+              <div className="metric-panel-label">
+                <span>Construct Validity Index</span>
+                <MetricInfo
+                  metricId="validity_index"
+                  liveContextTitle={`${diagnosis.short_name} — Validity Index`}
+                  liveRows={[
+                    { label: 'Computed Validity Index', value: `${hub.validity_index.toFixed(1)} / 100` },
+                    { label: 'Nosological Status', value: diagnosis.status.replace(/_/g, ' ') },
+                    { label: 'Deeply Extracted Works', value: `${extractedCount || manifest.paper_count}` },
+                  ]}
+                />
+              </div>
               <div className="metric-panel-value">
                 {hub.validity_index.toFixed(1)}
                 <span style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'var(--sans)' }}> / 100</span>
@@ -69,7 +86,17 @@ export function MainHubPage({
             </div>
 
             <div className="metric-panel">
-              <div className="metric-panel-label">Controversy &amp; Debate Index</div>
+              <div className="metric-panel-label">
+                <span>Controversy &amp; Debate</span>
+                <MetricInfo
+                  metricId="controversy_index"
+                  liveContextTitle={`${diagnosis.short_name} — Controversy Index`}
+                  liveRows={[
+                    { label: 'Computed Controversy Index', value: `${hub.controversy_index.toFixed(1)} / 100` },
+                    { label: 'Theories Compared', value: `${hub.theory_comparisons.length}` },
+                  ]}
+                />
+              </div>
               <div className="metric-panel-value">
                 {hub.controversy_index.toFixed(1)}
                 <span style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'var(--sans)' }}> / 100</span>
@@ -80,8 +107,19 @@ export function MainHubPage({
             </div>
 
             <div className="metric-panel">
-              <div className="metric-panel-label">Biopsychosocial Balance</div>
-              <div style={{ fontSize: 12.5, fontFamily: 'var(--mono)', marginBottom: 8 }}>
+              <div className="metric-panel-label">
+                <span>Biopsychosocial Balance</span>
+                <MetricInfo
+                  metricId="bps_balance"
+                  liveContextTitle={`${diagnosis.short_name} — Corpus Causal Weighting`}
+                  liveRows={[
+                    { label: 'Biological Emphasis', value: `${Math.round(hub.bps_overall.bio * 100)}%` },
+                    { label: 'Psychological Emphasis', value: `${Math.round(hub.bps_overall.psycho * 100)}%` },
+                    { label: 'Social / Structural Emphasis', value: `${Math.round(hub.bps_overall.social * 100)}%` },
+                  ]}
+                />
+              </div>
+              <div style={{ fontSize: 12, fontFamily: 'var(--mono)', marginBottom: 8 }}>
                 <span style={{ color: 'var(--bio)' }}>Bio {Math.round(hub.bps_overall.bio * 100)}%</span> ·{' '}
                 <span style={{ color: 'var(--psycho)' }}>Psy {Math.round(hub.bps_overall.psycho * 100)}%</span> ·{' '}
                 <span style={{ color: 'var(--social)' }}>Soc {Math.round(hub.bps_overall.social * 100)}%</span>
@@ -94,13 +132,56 @@ export function MainHubPage({
             </div>
 
             <div className="metric-panel">
-              <div className="metric-panel-label">Interdisciplinary Cohesion</div>
+              <div className="metric-panel-label">
+                <span>Interdisciplinary Cohesion</span>
+                <MetricInfo
+                  metricId="interdisciplinary_cohesion"
+                  liveContextTitle={`${diagnosis.short_name} — Cross-Discipline Citation Flow`}
+                  liveRows={[
+                    { label: 'Cross-Discipline Cohesion', value: `${(manifest.interdisciplinary_cohesion ?? hub.interdisciplinary_cohesion).toFixed(1)} / 100` },
+                    { label: 'Disciplinary Silo Index', value: `${(100 - (manifest.interdisciplinary_cohesion ?? hub.interdisciplinary_cohesion)).toFixed(1)}%` },
+                    { label: 'Total Surveyed Works', value: `${manifest.paper_count}` },
+                  ]}
+                />
+              </div>
               <div className="metric-panel-value">
-                {hub.interdisciplinary_cohesion.toFixed(1)}
+                {(manifest.interdisciplinary_cohesion ?? hub.interdisciplinary_cohesion).toFixed(1)}
                 <span style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'var(--sans)' }}> / 100</span>
               </div>
               <div style={{ fontSize: 11.5, color: 'var(--muted)' }}>
-                {manifest.paper_count} verified sources · {manifest.full_text_count} full-text OA
+                Silo rate {(100 - (manifest.interdisciplinary_cohesion ?? hub.interdisciplinary_cohesion)).toFixed(0)}% · 7-field graph
+              </div>
+            </div>
+
+            <div className="metric-panel">
+              <div className="metric-panel-label">
+                <span>Research Depth Score</span>
+                <MetricInfo
+                  metricId="research_depth_score"
+                  liveContextTitle={`${diagnosis.short_name} — Research Depth Summary`}
+                  liveRows={[
+                    { label: 'Depth Score & Tier', value: depthScore != null ? `${depthScore.toFixed(1)} / 100 (${depthTier})` : 'Pending' },
+                    { label: 'Total Surveyed Works', value: `${manifest.paper_count}` },
+                    { label: 'Deeply Extracted Core', value: `${extractedCount}` },
+                    { label: 'Open-Access Full Texts', value: `${manifest.full_text_count}` },
+                  ]}
+                />
+              </div>
+              <div className="metric-panel-value" style={{ display: 'flex', alignItems: 'baseline', gap: 6, flexWrap: 'wrap' }}>
+                {depthScore != null ? (
+                  <>
+                    <span>
+                      {depthScore.toFixed(1)}
+                      <span style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'var(--sans)' }}> / 100</span>
+                    </span>
+                    {depthTier && <span className={`depth-pill depth-${depthTier.toLowerCase()}`}>{depthTier}</span>}
+                  </>
+                ) : (
+                  <span style={{ fontSize: 16, color: 'var(--muted)' }}>{manifest.paper_count} works</span>
+                )}
+              </div>
+              <div style={{ fontSize: 11.5, color: 'var(--muted)' }}>
+                {manifest.paper_count} scanned · {extractedCount || manifest.paper_count} extracted · {manifest.full_text_count} OA FT
               </div>
             </div>
           </div>
@@ -109,7 +190,7 @@ export function MainHubPage({
           <section className="exec-summary-box">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10, marginBottom: 10 }}>
               <div className="kv-label" style={{ margin: 0 }}>
-                Executive Overview · Click any [P-…] tag to inspect the verified source
+                Executive Overview · Hover or click any citation to inspect the verified source
               </div>
               {audit_base && (
                 <button
@@ -222,14 +303,7 @@ export function MainHubPage({
                     {kt.citations.length > 0 && (
                       <div className="meta-row" style={{ marginTop: 8 }}>
                         {kt.citations.slice(0, 4).map((cid) => (
-                          <button
-                            key={cid}
-                            type="button"
-                            className="cite-btn"
-                            onClick={() => onCiteClick(cid)}
-                          >
-                            {cid}
-                          </button>
+                          <CiteChip key={cid} paperId={cid} onCiteClick={onCiteClick} />
                         ))}
                       </div>
                     )}
@@ -275,14 +349,7 @@ export function MainHubPage({
                       {dp.key_citations.length > 0 && (
                         <div className="meta-row" style={{ marginTop: 6 }}>
                           {dp.key_citations.slice(0, 4).map((cid) => (
-                            <button
-                              key={cid}
-                              type="button"
-                              className="cite-btn"
-                              onClick={() => onCiteClick(cid)}
-                            >
-                              {cid}
-                            </button>
+                            <CiteChip key={cid} paperId={cid} onCiteClick={onCiteClick} />
                           ))}
                         </div>
                       )}

@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "circadian_rhythm_sleep_wake"
 name: "Circadian Rhythm Sleep-Wake Disorders"
-run_id: "wave0_circadian_rh"
+run_id: "survey_circadian_rh"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 52.3
-weird_pct: 83.3
-generated_from_sha256: "8015d8215d5aba54212e08f4c4401df6da6f9c95c8732c8450cd56fa37238022"
-computed_at: "2026-12-28T21:14:26.255080+00:00"
+cross_discipline_index: 86.3
+research_depth_score: 67.6
+research_depth_tier: "Moderate"
+weird_pct: 83.5
+generated_from_sha256: "cf3ac6a863af9144db3979a227eef4c0d9a911277dcaf783a9f16f0ae0093731"
+computed_at: "2026-12-29T14:23:18.006424+00:00"
 ---
 
 # Circadian Rhythm Sleep-Wake Disorders — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:14:26.255080+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (33.3%) |
+| Total Cataloged Works | 209 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 19 (9.1%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 67.6 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 52.3 / 100 (377 resolved links) |
-| WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
+| Interdisciplinary Cohesion | 86.3 / 100 (857 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 83.5% WEIRD / 16.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,25 +40,24 @@ computed_at: "2026-12-28T21:14:26.255080+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 20 |
-| 1970s | 36 |
-| 1980s | 35 |
-| 1990s | 112 |
-| 2000s | 262 |
-| 2010s | 802 |
-| 2020s | 2,805 |
+| 2000s | 18 |
+| 2010s | 49 |
+| 2020s | 97 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 26 |
+| Review Or Commentary | 149 |
+| Epidemiological Cohort | 16 |
+| Rct | 13 |
+| Meta Analysis | 9 |
+| Historical | 6 |
 | Qualitative | 4 |
-| Systematic Review | 3 |
+| Systematic Review | 4 |
 | Philosophical Conceptual | 3 |
-| Meta Analysis | 2 |
-| Epidemiological Cohort | 2 |
-| Historical | 2 |
+| Genetics Gwas | 3 |
+| Neuroimaging | 2 |
 
 ## Linked Comorbidities & Nosology Edges
 

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { AuditScorecard, ScopedAuditRecord } from '../types';
 import { DISCIPLINE_META } from '../utils/format';
+import { MetricInfo } from './MetricInfo';
 
 export function ScopedAuditPanel({
   scoped,
@@ -83,8 +84,19 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
           </div>
           <div>
             <div className="kv-label">Agent 6 Independent Epistemic &amp; Mechanical Audit</div>
-            <h3 className="chart-title" style={{ fontSize: 24, marginBottom: 4 }}>
+            <h3 className="chart-title" style={{ fontSize: 24, marginBottom: 4, display: 'inline-flex', alignItems: 'center', gap: 8 }}>
               Overall Trust Score: {audit.overall_score.toFixed(1)} / 100
+              <MetricInfo
+                metricId="audit_trust_score"
+                liveContextTitle="Audit Scorecard Breakdown"
+                liveRows={[
+                  { label: 'Overall Score & Grade', value: `${audit.overall_score.toFixed(1)} / 100 (Grade ${audit.grade})` },
+                  { label: 'Citation Validity', value: `${m.citations_valid}/${m.citations_total} (${Math.round(m.citation_pass_rate * 100)}%)` },
+                  { label: 'Verbatim Quote Match', value: `${m.quotes_verified}/${m.quotes_total} (${Math.round(m.quote_pass_rate * 100)}%)` },
+                  { label: 'Disciplinary Balance', value: `${Math.round(e.disciplinary_balance_score)} / 100` },
+                  { label: 'Mainstream vs. Fringe Fairness', value: `${Math.round(e.fringe_fairness_score)} / 100` },
+                ]}
+              />
             </h3>
             <div style={{ fontSize: 12.5, color: 'var(--muted)' }}>
               Audited {new Date(audit.audited_at).toLocaleString()} · Run Cost:{' '}
@@ -107,7 +119,9 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
-                <span>Verified Citations</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                  Verified Citations <MetricInfo metricId="citation_pass_rate" size={12} />
+                </span>
                 <strong style={{ fontFamily: 'var(--mono)' }}>
                   {m.citations_valid} / {m.citations_total} ({Math.round(m.citation_pass_rate * 100)}%)
                 </strong>
@@ -118,7 +132,9 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
             </div>
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13 }}>
-                <span>Verbatim Quotes Matched in Source Text</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                  Verbatim Quotes Matched in Source Text <MetricInfo metricId="quote_verification" size={12} />
+                </span>
                 <strong style={{ fontFamily: 'var(--mono)' }}>
                   {m.quotes_verified} / {m.quotes_total} ({Math.round(m.quote_pass_rate * 100)}%)
                 </strong>
@@ -157,13 +173,16 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
           <p className="chart-subtitle">Skeptical verifier pass auditing balance, fringe treatment, and tier consistency.</p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
             {[
-              { label: 'Disciplinary Balance', score: e.disciplinary_balance_score, note: e.disciplinary_balance_note },
-              { label: 'Mainstream vs. Fringe Fairness', score: e.fringe_fairness_score, note: e.fringe_fairness_note },
-              { label: 'Novice / Intermediate / Expert Consistency', score: e.tier_consistency_score, note: e.tier_consistency_note },
+              { label: 'Disciplinary Balance', metricId: 'disciplinary_balance' as const, score: e.disciplinary_balance_score, note: e.disciplinary_balance_note },
+              { label: 'Mainstream vs. Fringe Fairness', metricId: 'fringe_fairness' as const, score: e.fringe_fairness_score, note: e.fringe_fairness_note },
+              { label: 'Analytical & Tier Consistency', metricId: null, score: e.tier_consistency_score, note: e.tier_consistency_note },
             ].map((item) => (
               <div key={item.label}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 13, fontWeight: 600 }}>
-                  <span>{item.label}</span>
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                    {item.label}
+                    {item.metricId && <MetricInfo metricId={item.metricId} size={12} />}
+                  </span>
                   <span style={{ fontFamily: 'var(--mono)' }}>{Math.round(item.score)} / 100</span>
                 </div>
                 <div className="meter-track" style={{ margin: '5px 0' }}>

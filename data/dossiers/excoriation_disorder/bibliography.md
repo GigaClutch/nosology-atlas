@@ -2,152 +2,211 @@
 doc_type: "bibliography"
 diagnosis_id: "excoriation_disorder"
 name: "Excoriation (Skin-Picking) Disorder"
-paper_count: 42
+paper_count: 178
 extracted_count: 0
-full_text_count: 14
-generated_from_sha256: "7748654046327b85e53d021924fc2687cdae2af7780c2962ea89bd53078f36f2"
+full_text_count: 19
+generated_from_sha256: "8be91e65c2ab64db0e8519e1b28559ae6ac688d754c78ddd1767282da9fa40e4"
 ---
 
 # Excoriation (Skin-Picking) Disorder — Verified Bibliography & Source Catalog
 
-Total verified works: **42** · Extracted: **0** · Open-access full texts: **14**
+Total verified works: **178** · Extracted: **0** · Open-access full texts: **19**
 
-## Psychiatry & Clinical Medicine (12) {#psychiatry}
+## Psychiatry & Clinical Medicine (92) {#psychiatry}
 
-### `P-5D270E7ACC` The development of the ICD-11 Clinical Descriptions and Diagnostic Guidelines for Mental and Behavioural Disorders
-*Michael B. First, Geoffrey M. Reed, Steven E. Hyman, Shekhar Saxena* (2015). **World Psychiatry**. Abstract · 427 citations · DOI: `10.1002/wps.20189` — [Source](https://doi.org/10.1002/wps.20189)
+- **`P-F58BD2A019`** Monzani B, Rijsdijk F, Harris J et al. (2014). *The structure of genetic and environmental risk factors for dimensional representations of DSM-5 obsessive-compulsive spectrum disorders*. JAMA psychiatry · 128 cites · `10.1001/jamapsychiatry.2013.3524` ([Source](https://doi.org/10.1001/jamapsychiatry.2013.3524))
+- **`P-19ABC0A6CD`** Stein DJ, Kogan CS, Atmaca M et al. (2016). *The classification of Obsessive-Compulsive and Related Disorders in the ICD-11*. Journal of affective disorders · 114 cites · `10.1016/j.jad.2015.10.061` ([Source](https://doi.org/10.1016/j.jad.2015.10.061))
+- **`P-F8BF71F03C`** Grant JE, Chamberlain SR, Redden SA et al. (2016). *N-Acetylcysteine in the Treatment of Excoriation Disorder: A Randomized Clinical Trial*. JAMA psychiatry · 111 cites · `10.1001/jamapsychiatry.2016.0060` ([Source](https://doi.org/10.1001/jamapsychiatry.2016.0060))
+- **`P-76212D3CB9`** Grant JE, Odlaug BL, Chamberlain SR et al. (2012). *Skin picking disorder*. The American journal of psychiatry · 111 cites · `10.1176/appi.ajp.2012.12040508` ([Source](https://doi.org/10.1176/appi.ajp.2012.12040508))
+- **`P-6BC2CE2258`** Minarini A, Ferrari S, Galletti M et al. (2017). *N-acetylcysteine in the treatment of psychiatric disorders: current status and future prospects*. Expert opinion on drug metabolism & toxicology · 89 cites · `10.1080/17425255.2017.1251580` ([Source](https://doi.org/10.1080/17425255.2017.1251580))
+- **`P-54147D9A83`** Lochner C, Roos A, Stein DJ (2017). *Excoriation (skin-picking) disorder: a systematic review of treatment options*. Neuropsychiatric disease and treatment · 73 cites · `10.2147/ndt.s121138` ([Source](https://doi.org/10.2147/ndt.s121138))
+- **`P-4BE8CB933F`** Van Ameringen M, Patterson B, Simpson W (2014). *DSM-5 obsessive-compulsive and related disorders: clinical implications of new criteria*. Depression and anxiety · 66 cites · `10.1002/da.22259` ([Source](https://doi.org/10.1002/da.22259))
+- **`P-23BE3A78F0`** Chamberlain SR, Lochner C, Stein DJ et al. (2016). *Behavioural addiction-A rising tide?*. European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology · 64 cites · `10.1016/j.euroneuro.2015.08.013` ([Source](https://doi.org/10.1016/j.euroneuro.2015.08.013))
+- **`P-F47621ED39`** Selles RR, McGuire JF, Small BJ et al. (2016). *A systematic review and meta-analysis of psychiatric treatments for excoriation (skin-picking) disorder*. General hospital psychiatry · 52 cites · `10.1016/j.genhosppsych.2016.04.001` ([Source](https://doi.org/10.1016/j.genhosppsych.2016.04.001))
+- **`P-D0BCFDF75E`** Grant JE, Odlaug BL, Hampshire A et al. (2013). *White matter abnormalities in skin picking disorder: a diffusion tensor imaging study*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 51 cites · `10.1038/npp.2012.241` ([Source](https://doi.org/10.1038/npp.2012.241))
+- **`P-AABF83F252`** Grant JE, Chamberlain SR (2023). *Impaired cognitive flexibility across psychiatric disorders*. CNS spectrums · 50 cites · `10.1017/s1092852923002237` ([Source](https://doi.org/10.1017/s1092852923002237))
+- **`P-2C01E89FCE`** Schumer MC, Bartley CA, Bloch MH (2016). *Systematic Review of Pharmacological and Behavioral Treatments for Skin Picking Disorder*. Journal of clinical psychopharmacology · 48 cites · `10.1097/jcp.0000000000000462` ([Source](https://doi.org/10.1097/jcp.0000000000000462))
+- **`P-F873A27684`** Odlaug BL, Lust K, Schreiber LR et al. (2013). *Skin picking disorder in university students: health correlates and gender differences*. General hospital psychiatry · 40 cites · `10.1016/j.genhosppsych.2012.08.006` ([Source](https://doi.org/10.1016/j.genhosppsych.2012.08.006))
+- **`P-9B3473FBE4`** Fontenelle LF, Albertella L, Brierley ME et al. (2021). *Correlates of obsessive-compulsive and related disorders symptom severity during the COVID-19 pandemic*. Journal of psychiatric research · 38 cites · `10.1016/j.jpsychires.2021.03.046` ([Source](https://doi.org/10.1016/j.jpsychires.2021.03.046))
+- **`P-DCE908E6CB`** Jones G, Keuthen N, Greenberg E (2018). *Assessment and treatment of trichotillomania (hair pulling disorder) and excoriation (skin picking) disorder*. Clinics in dermatology · 36 cites · `10.1016/j.clindermatol.2018.08.008` ([Source](https://doi.org/10.1016/j.clindermatol.2018.08.008))
+- **`P-A8D6B680B2`** Grant JE, Peris TS, Ricketts EJ et al. (2021). *Identifying subtypes of trichotillomania (hair pulling disorder) and excoriation (skin picking) disorder using mixture modeling in a multicenter sample*. Journal of psychiatric research · 33 cites · `10.1016/j.jpsychires.2020.11.001` ([Source](https://doi.org/10.1016/j.jpsychires.2020.11.001))
+- **`P-458C861EC4`** Sani G, Gualtieri I, Paolini M et al. (2019). *Drug Treatment of Trichotillomania (Hair-Pulling Disorder), Excoriation (Skin-picking) Disorder, and Nail-biting (Onychophagia)*. Current neuropharmacology · 33 cites · `10.2174/1570159x17666190320164223` ([Source](https://doi.org/10.2174/1570159x17666190320164223))
+- **`P-6C721585E0`** Grados MA, Atkins EB, Kovacikova GI et al. (2015). *A selective review of glutamate pharmacological therapy in obsessive-compulsive and related disorders*. Psychology research and behavior management · 31 cites · `10.2147/prbm.s58601` ([Source](https://doi.org/10.2147/prbm.s58601))
+- **`P-522B885FEA`** Lin A, Farhat LC, Flores JM et al. (2023). *Characteristics of trichotillomania and excoriation disorder across the lifespan*. Psychiatry research · 30 cites · `10.1016/j.psychres.2023.115120` ([Source](https://doi.org/10.1016/j.psychres.2023.115120))
+- **`P-1032C19E8D`** Grant JE, Chamberlain SR (2022). *Characteristics of 262 adults with skin picking disorder*. Comprehensive psychiatry · 30 cites · `10.1016/j.comppsych.2022.152338` ([Source](https://doi.org/10.1016/j.comppsych.2022.152338))
+- **`P-C433158E86`** Özten E, Sayar GH, Eryılmaz G et al. (2015). *The relationship of psychological trauma with trichotillomania and skin picking*. Neuropsychiatric disease and treatment · 30 cites · `10.2147/ndt.s79554` ([Source](https://doi.org/10.2147/ndt.s79554))
+- **`P-0624E2AD54`** Pellegrini L, Maietti E, Rucci P et al. (2021). *Suicidality in patients with obsessive-compulsive and related disorders (OCRDs): A meta-analysis*. Comprehensive psychiatry · 29 cites · `10.1016/j.comppsych.2021.152246` ([Source](https://doi.org/10.1016/j.comppsych.2021.152246))
+- **`P-03CF11E3BD`** Grant JE, Stein DJ (2014). *Body-focused repetitive behavior disorders in ICD-11*. Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999) · 29 cites · `10.1590/1516-4446-2013-1228` ([Source](https://doi.org/10.1590/1516-4446-2013-1228))
+- **`P-DE5F9C9B85`** Grant JE, Chesivoir E, Valle S et al. (2023). *Double-Blind Placebo-Controlled Study of Memantine in Trichotillomania and Skin-Picking Disorder*. The American journal of psychiatry · 26 cites · `10.1176/appi.ajp.20220737` ([Source](https://doi.org/10.1176/appi.ajp.20220737))
+- **`P-824676F1B2`** Torales J, Díaz NR, Barrios I et al. (2020). *Psychodermatology of skin picking (excoriation disorder): A comprehensive review*. Dermatologic therapy · 23 cites · `10.1111/dth.13661` ([Source](https://doi.org/10.1111/dth.13661))
+- **`P-8C3CFDA8D6`** Fineberg NA, Baldwin DS, Menchon JM et al. (2013). *Manifesto for a European research network into obsessive-compulsive and related disorders*. European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology · 23 cites · `10.1016/j.euroneuro.2012.06.006` ([Source](https://doi.org/10.1016/j.euroneuro.2012.06.006))
+- **`P-D5910B2111`** Rothenberger A, Roessner V (2019). *Psychopharmacotherapy of Obsessive-Compulsive Symptoms within the Framework of Tourette Syndrome*. Current neuropharmacology · 22 cites · `10.2174/1570159x16666180828095131` ([Source](https://doi.org/10.2174/1570159x16666180828095131))
+- **`P-CF0242450B`** Singer HS (2011). *Stereotypic movement disorders*. Handbook of clinical neurology · 22 cites · `10.1016/b978-0-444-52014-2.00045-8` ([Source](https://doi.org/10.1016/b978-0-444-52014-2.00045-8))
+- **`P-A8800A64E2`** Janeczek M, Moy L, Riopelle A et al. (2019). *The Potential Uses of N-acetylcysteine in Dermatology: A Review*. The Journal of clinical and aesthetic dermatology · 20 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/31320973/))
+- **`P-B241FC0675`** Gupta MA, Jarosz P, Gupta AK (2017). *Posttraumatic stress disorder (PTSD) and the dermatology patient*. Clinics in dermatology · 20 cites · `10.1016/j.clindermatol.2017.01.005` ([Source](https://doi.org/10.1016/j.clindermatol.2017.01.005))
+- **`P-0C9AB22169`** Misery L, Chastaing M, Touboul S et al. (2012). *Psychogenic skin excoriations: diagnostic criteria, semiological analysis and psychiatric profiles*. Acta dermato-venereologica · 20 cites · `10.2340/00015555-1320` ([Source](https://doi.org/10.2340/00015555-1320))
+- **`P-C464C6CDF5`** Grant JE, Chamberlain SR (2021). *Trichotillomania and Skin-Picking Disorder: An Update*. Focus (American Psychiatric Publishing) · 19 cites · `10.1176/appi.focus.20210013` ([Source](https://doi.org/10.1176/appi.focus.20210013))
+- **`P-CB524BD87C`** Silva-Netto R, Jesus G, Nogueira M et al. (2014). *N-acetylcysteine in the treatment of skin-picking disorder*. Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999) · 19 cites · `10.1590/1516-4446-2013-1154` ([Source](https://doi.org/10.1590/1516-4446-2013-1154))
+- **`P-0D405ABAA7`** Wabnegger A, Schienle A (2019). *The Role of the Cerebellum in Skin-Picking Disorder*. Cerebellum (London, England) · 18 cites · `10.1007/s12311-018-0957-y` ([Source](https://doi.org/10.1007/s12311-018-0957-y))
+- **`P-D9DADACEAB`** Gupta MA, Gupta AK (2019). *Self-induced dermatoses: A great imitator*. Clinics in dermatology · 18 cites · `10.1016/j.clindermatol.2019.01.006` ([Source](https://doi.org/10.1016/j.clindermatol.2019.01.006))
+- **`P-03C0D97FCD`** Krooks JA, Weatherall AG, Holland PJ (2018). *Review of epidemiology, clinical presentation, diagnosis, and treatment of common primary psychiatric causes of cutaneous disease*. The Journal of dermatological treatment · 18 cites · `10.1080/09546634.2017.1395389` ([Source](https://doi.org/10.1080/09546634.2017.1395389))
+- **`P-787E00E3CB`** Okumuş HG, Akdemir D (2023). *Body Focused Repetitive Behavior Disorders: Behavioral Models and Neurobiological Mechanisms*. Turk psikiyatri dergisi = Turkish journal of psychiatry · 17 cites · `10.5080/u26213` ([Source](https://doi.org/10.5080/u26213))
+- **`P-430485C02D`** Cox RC, Parmar AM, Olatunji BO (2020). *Sleep in obsessive-compulsive and related disorders: a selective review and synthesis*. Current opinion in psychology · 17 cites · `10.1016/j.copsyc.2019.08.018` ([Source](https://doi.org/10.1016/j.copsyc.2019.08.018))
+- **`P-529D7F6DB5`** Gerstenblith TA, Jaramillo-Huff A, Ruutiainen T et al. (2019). *Trichotillomania comorbidity in a sample enriched for familial obsessive-compulsive disorder*. Comprehensive psychiatry · 17 cites · `10.1016/j.comppsych.2019.152123` ([Source](https://doi.org/10.1016/j.comppsych.2019.152123))
+- **`P-FA6F9DAE77`** Grant JE, Redden SA, Leppink EW et al. (2016). *Psychosocial dysfunction associated with skin picking disorder and trichotillomania*. Psychiatry research · 17 cites · `10.1016/j.psychres.2016.03.004` ([Source](https://doi.org/10.1016/j.psychres.2016.03.004))
+- **`P-305B5AD629`** Percinel I, Yazici KU (2014). *Glutamatergic dysfunction in skin-picking disorder: treatment of a pediatric patient with N-acetylcysteine*. Journal of clinical psychopharmacology · 17 cites · `10.1097/jcp.0000000000000210` ([Source](https://doi.org/10.1097/jcp.0000000000000210))
+- **`P-EFD3277AA6`** Lochner C, Grant JE, Odlaug BL et al. (2012). *DSM-5 field survey: hair-pulling disorder (trichotillomania)*. Depression and anxiety · 17 cites · `10.1002/da.22011` ([Source](https://doi.org/10.1002/da.22011))
+- **`P-2FD82C2B1D`** Grant JE, Peris TS, Ricketts EJ et al. (2022). *Reward processing in trichotillomania and skin picking disorder*. Brain imaging and behavior · 16 cites · `10.1007/s11682-021-00533-5` ([Source](https://doi.org/10.1007/s11682-021-00533-5))
+- **`P-58F066829C`** Gupta MA, Vujcic B, Pur DR et al. (2018). *Use of antipsychotic drugs in dermatology*. Clinics in dermatology · 16 cites · `10.1016/j.clindermatol.2018.08.006` ([Source](https://doi.org/10.1016/j.clindermatol.2018.08.006))
+- **`P-45179132F0`** Grant JE, Chamberlain SR (2017). *Clinical correlates of symptom severity in skin picking disorder*. Comprehensive psychiatry · 16 cites · `10.1016/j.comppsych.2017.07.001` ([Source](https://doi.org/10.1016/j.comppsych.2017.07.001))
+- **`P-36840901B4`** Leppink EW, Lust K, Grant JE (2016). *Depression in university students: associations with impulse control disorders*. International journal of psychiatry in clinical practice · 15 cites · `10.1080/13651501.2016.1197272` ([Source](https://doi.org/10.1080/13651501.2016.1197272))
+- **`P-D2F8151EDB`** Ricketts EJ, Peris TS, Grant JE et al. (2024). *Clinical Characteristics of Youth with Trichotillomania (Hair-Pulling Disorder) and Excoriation (Skin-Picking) Disorder*. Child psychiatry and human development · 14 cites · `10.1007/s10578-022-01458-w` ([Source](https://doi.org/10.1007/s10578-022-01458-w))
+- **`P-3680095537`** Grant JE, Leppink EW, Tsai J et al. (2016). *Does comorbidity matter in body-focused repetitive behavior disorders?*. Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists · 13 cites · `10.1177/104012371602800306` ([Source](https://doi.org/10.1177/104012371602800306))
+- **`P-C1863FDF5E`** Lochner C, Grant JE, Odlaug BL et al. (2012). *DSM-5 field survey: skin picking disorder*. Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists · 13 cites · `10.1177/104012371202400408` ([Source](https://doi.org/10.1177/104012371202400408))
+- **`P-CDA53F205D`** Grant JE, Valle S, Chesivoir E et al. (2022). *Tetrahydrocannabinol fails to reduce hair pulling or skin picking: results of a double-blind, placebo-controlled study of dronabinol*. International clinical psychopharmacology · 11 cites · `10.1097/yic.0000000000000382` ([Source](https://doi.org/10.1097/yic.0000000000000382))
+- **`P-8DBBCAF24C`** Cavic E, Valle S, Chamberlain SR et al. (2021). *Sleep quality and its clinical associations in trichotillomania and skin picking disorder*. Comprehensive psychiatry · 11 cites · `10.1016/j.comppsych.2020.152221` ([Source](https://doi.org/10.1016/j.comppsych.2020.152221))
+- **`P-B12671E896`** Schienle A, Potthoff J, Wabnegger A (2018). *Voxel-based morphometry analysis of structural brain scans in skin-picking disorder*. Comprehensive psychiatry · 11 cites · `10.1016/j.comppsych.2018.04.010` ([Source](https://doi.org/10.1016/j.comppsych.2018.04.010))
+- **`P-BD9C70EDB9`** Gupta MA, Pur DR, Vujcic B et al. (2018). *Use of antiepileptic mood stabilizers in dermatology*. Clinics in dermatology · 11 cites · `10.1016/j.clindermatol.2018.08.005` ([Source](https://doi.org/10.1016/j.clindermatol.2018.08.005))
+- **`P-311AF3522C`** Oliveira EC, Leppink EW, Derbyshire KL et al. (2015). *Excoriation disorder: impulsivity and its clinical associations*. Journal of anxiety disorders · 11 cites · `10.1016/j.janxdis.2014.12.010` ([Source](https://doi.org/10.1016/j.janxdis.2014.12.010))
+- **`P-3D7E827B8D`** Kara T, Akaltun İ (2018). *Newly Developed Skin Picking After Methylphenidate Treatment in Attention Deficit Hyperactivity Disorder: Possible Mechanisms*. Clinical neuropharmacology · 10 cites · `10.1097/wnf.0000000000000262` ([Source](https://doi.org/10.1097/wnf.0000000000000262))
+- **`P-2BAB7E5351`** Keuthen NJ, Curley EE, Scharf JM et al. (2016). *Predictors of comorbid obsessive-compulsive disorder and skin-picking disorder in trichotillomania*. Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists · 10 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/27901519/))
+- **`P-F1B3E968B8`** Grant JE, Chamberlain SR (2022). *The role of compulsivity in body-focused repetitive behaviors*. Journal of psychiatric research · 9 cites · `10.1016/j.jpsychires.2022.05.001` ([Source](https://doi.org/10.1016/j.jpsychires.2022.05.001))
+- **`P-8E6913B11D`** Mattina GF, Slyepchenko A, Steiner M (2020). *Obsessive-compulsive and related disorders*. Handbook of clinical neurology · 9 cites · `10.1016/b978-0-444-64123-6.00025-4` ([Source](https://doi.org/10.1016/b978-0-444-64123-6.00025-4))
+- **`P-B12F00650B`** Silva B, Canas-Simião H, Cavanna AE (2020). *Neuropsychiatric Aspects of Impulse Control Disorders*. The Psychiatric clinics of North America · 9 cites · `10.1016/j.psc.2020.02.001` ([Source](https://doi.org/10.1016/j.psc.2020.02.001))
+- **`P-8BF7A48C78`** Moreno-Amador B, Piqueras JA, Rodríguez-Jiménez T et al. (2023). *Measuring symptoms of obsessive-compulsive and related disorders using a single dimensional self-report scale*. Frontiers in psychiatry · 8 cites · `10.3389/fpsyt.2023.958015` ([Source](https://doi.org/10.3389/fpsyt.2023.958015))
+- **`P-D932270863`** Asplund M, Lenhard F, Andersson E et al. (2022). *Internet-delivered acceptance-based behavior therapy for trichotillomania and skin-picking disorder in a psychiatric setting: A feasibility trial*. Internet interventions · 8 cites · `10.1016/j.invent.2022.100573` ([Source](https://doi.org/10.1016/j.invent.2022.100573))
+- **`P-0F5A8A473B`** Mostaghimi L (2021). *Psychocutaneous Medicine Clinic: Wisconsin Experience*. Journal of the Academy of Consultation-Liaison Psychiatry · 8 cites · `10.1016/j.jaclp.2021.04.008` ([Source](https://doi.org/10.1016/j.jaclp.2021.04.008))
+- **`P-22088A214D`** Grant JE, Chamberlain SR (2021). *Personality traits and their clinical associations in trichotillomania and skin picking disorder*. BMC psychiatry · 8 cites · `10.1186/s12888-021-03209-y` ([Source](https://doi.org/10.1186/s12888-021-03209-y))
+- **`P-616934D36D`** Parsa L, Pixley JN, Fried RG (2023). *"Pick" wisely: An approach to diagnosis and management of pathologic skin picking*. Clinics in dermatology · 7 cites · `10.1016/j.clindermatol.2023.03.003` ([Source](https://doi.org/10.1016/j.clindermatol.2023.03.003))
+- **`P-1CC1C716E7`** Oliveirra ECB, Fitzpatrick CL, Kim HS et al. (2019). *Obsessive-compulsive or addiction? Categorical diagnostic analysis of excoriation disorder compared to obsessive-compulsive disorder and gambling disorder*. Psychiatry research · 7 cites · `10.1016/j.psychres.2019.112518` ([Source](https://doi.org/10.1016/j.psychres.2019.112518))
+- **`P-19175702D0`** Snorrason I, Stein DJ, Woods DW (2013). *Classification of excoriation (skin picking) disorder: current status and future directions*. Acta psychiatrica Scandinavica · 7 cites · `10.1111/acps.12153` ([Source](https://doi.org/10.1111/acps.12153))
+- **`P-839E438EEA`** Wu J, Li N, Gu J et al. (2025). *Post-marketing safety evaluation of Vortioxetine: A decade-long pharmacovigilance study based on the FAERS database*. Journal of affective disorders · 6 cites · `10.1016/j.jad.2025.03.007` ([Source](https://doi.org/10.1016/j.jad.2025.03.007))
+- **`P-2B7F44AD90`** Lochner C, Maré KT, Stein DJ (2024). *Structured clinical interview for diagnosing obsessive-compulsive spectrum disorders*. Comprehensive psychiatry · 6 cites · `10.1016/j.comppsych.2024.152494` ([Source](https://doi.org/10.1016/j.comppsych.2024.152494))
+- **`P-E02537DED6`** Rautio D, Andrén P, Bjureberg L et al. (2024). *Body-Focused Repetitive Behavior Disorders in Children and Adolescents: Clinical Characteristics and Treatment Outcomes in a Naturalistic Setting*. Behavior therapy · 6 cites · `10.1016/j.beth.2023.07.010` ([Source](https://doi.org/10.1016/j.beth.2023.07.010))
+- **`P-8BC2500275`** Nemeh MN, Hogeling M (2022). *Pediatric skin picking disorder: A review of management*. Pediatric dermatology · 6 cites · `10.1111/pde.14953` ([Source](https://doi.org/10.1111/pde.14953))
+- **`P-C84CB1E7B0`** Grant JE, Valle S, Aslan IH et al. (2021). *Clinical presentation of body-focused repetitive behaviors in minority ethnic groups*. Comprehensive psychiatry · 6 cites · `10.1016/j.comppsych.2021.152272` ([Source](https://doi.org/10.1016/j.comppsych.2021.152272))
+- **`P-F003C4FFA2`** Grant JE, Redden SA, Chamberlain SR (2017). *Cold pressor pain in skin picking disorder*. Psychiatry research · 6 cites · `10.1016/j.psychres.2016.12.050` ([Source](https://doi.org/10.1016/j.psychres.2016.12.050))
+- **`P-80F71F6B4B`** Barber KE, Cram IF, Smith EC et al. (2025). *Anxiety and body-focused repetitive behaviors: A systematic review and meta-analysis of comorbidity rates and symptom associations*. Journal of psychiatric research · 5 cites · `10.1016/j.jpsychires.2024.11.062` ([Source](https://doi.org/10.1016/j.jpsychires.2024.11.062))
+- **`P-A2BDB52559`** Barber KE, Fitzgerald JM (2025). *Emotion regulation deficits in skin picking (excoriation) disorder: A systematic review*. Journal of affective disorders · 5 cites · `10.1016/j.jad.2025.119500` ([Source](https://doi.org/10.1016/j.jad.2025.119500))
+- **`P-E53373FEDC`** Chen D, Farhat LC, Lebowitz ER et al. (2025). *Investigating the familiality of trichotillomania and excoriation disorder*. Psychiatry research · 5 cites · `10.1016/j.psychres.2025.116560` ([Source](https://doi.org/10.1016/j.psychres.2025.116560))
+- **`P-710AD909F5`** Kłosowska J, Cieśla A, Szymańska D et al. (2024). *Interoception, emotion regulation strategies and skin-picking behaviors - Results of an intensive longitudinal study*. Journal of psychiatric research · 5 cites · `10.1016/j.jpsychires.2024.09.040` ([Source](https://doi.org/10.1016/j.jpsychires.2024.09.040))
+- **`P-79EBC828C8`** Grant JE, Collins M, Chamberlain SR et al. (2024). *Disorders of impulsivity in trichotillomania and skin picking disorder*. Journal of psychiatric research · 5 cites · `10.1016/j.jpsychires.2023.12.011` ([Source](https://doi.org/10.1016/j.jpsychires.2023.12.011))
+- **`P-07E5796711`** Kamberoğlu Turan I, Turan S (2023). *Emotion regulation and executive functions in adolescents with skin picking disorder*. Applied neuropsychology. Child · 5 cites · `10.1080/21622965.2022.2078978` ([Source](https://doi.org/10.1080/21622965.2022.2078978))
+- **`P-08AF4FBE3E`** Kashetsky N, Wong A, Lam JM et al. (2023). *Efficacy of N-acetylcysteine in trichotillomania (hair-pulling disorder), skin-picking disorder and onychophagia (compulsive nail-biting)*. Journal of the European Academy of Dermatology and Venereology : JEADV · 5 cites · `10.1111/jdv.18508` ([Source](https://doi.org/10.1111/jdv.18508))
+- **`P-1263A5B03D`** Di Ponzio M, Makris N, Tenerini C et al. (2022). *rTMS investigation of resistant Obsessive-Compulsive Related Disorders: Efficacy of targeting the reward system*. Frontiers in psychiatry · 5 cites · `10.3389/fpsyt.2022.1035469` ([Source](https://doi.org/10.3389/fpsyt.2022.1035469))
+- **`P-035C102C00`** Pirdoğan Aydın E, Güler Kenar J, Kıvanç Altunay İ et al. (2021). *Clinical Characteristics and Comorbidities of Patients with Trichotillomania and Skin Picking Disorder Who Admitted to a Psychodermatology Outpatient Clinic: A Comparative Study*. Turk psikiyatri dergisi = Turkish journal of psychiatry · 5 cites · `10.5080/u25437` ([Source](https://doi.org/10.5080/u25437))
+- **`P-A82B1AF2A8`** Malayala SV, Rehman H, Vasireddy D (2021). *Dermatillomania: A Case Report and Literature Review*. Cureus · 5 cites · `10.7759/cureus.12932` ([Source](https://doi.org/10.7759/cureus.12932))
+- **`P-AF169A736B`** Aydin EP, Kenar JG, Altunay İK et al. (2020). *Repetitive Transcranial Magnetic Stimulation in the Treatment of Skin Picking Disorder: An Exploratory Trial*. The journal of ECT · 5 cites · `10.1097/yct.0000000000000616` ([Source](https://doi.org/10.1097/yct.0000000000000616))
+- **`P-0A3BB06E4A`** Twohig MP, Capel LK, Levin ME (2024). *A Review of Research on Acceptance and Commitment Therapy for Anxiety and Obsessive-Compulsive and Related Disorders*. The Psychiatric clinics of North America · 4 cites · `10.1016/j.psc.2024.04.013` ([Source](https://doi.org/10.1016/j.psc.2024.04.013))
+- **`P-1BBD24B187`** Johnsen N, Poppens M, Cheng K (2024). *Acne excoriée: Diagnostic overview and management*. International journal of dermatology · 4 cites · `10.1111/ijd.16964` ([Source](https://doi.org/10.1111/ijd.16964))
+- **`P-5518B4F3FC`** Mandarino MJ, Stummer L, Trueba AF et al. (2024). *Review of Management Considerations for Excoriation Disorder in Older Adults*. The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry · 4 cites · `10.1016/j.jagp.2024.02.013` ([Source](https://doi.org/10.1016/j.jagp.2024.02.013))
+- **`P-60E82BA31C`** Varghese K, Yan X, Cao F (2024). *Low-Dose Naltrexone for Excoriation Disorder*. Cureus · 4 cites · `10.7759/cureus.55336` ([Source](https://doi.org/10.7759/cureus.55336))
+- **`P-02A0658157`** Mosca M, Martin K, Hong J et al. (2022). *A review of the diagnosis and management of pediatric psychodermatologic conditions: Part II*. Pediatric dermatology · 4 cites · `10.1111/pde.14885` ([Source](https://doi.org/10.1111/pde.14885))
+- **`P-E10B94F19F`** Loos E, Sekar S, Rosin C et al. (2025). *The Relationship Between Chronic Pruritus, Attention-Deficit/Hyperactivity Disorder, and Skin Picking-A Case Series and Narrative Review*. Journal of clinical medicine · 3 cites · `10.3390/jcm14051774` ([Source](https://doi.org/10.3390/jcm14051774))
+- **`P-4188A11007`** Grant JE, Chamberlain SR (2022). *Natural recovery in trichotillomania*. The Australian and New Zealand journal of psychiatry · 3 cites · `10.1177/00048674211066004` ([Source](https://doi.org/10.1177/00048674211066004))
+- **`P-8A26CAC344`** Kawahito M, Murayama K, Tomiyama H et al. (2025). *Case Report: Behavioral analysis guided intervention targeting triggers and urges in skin-picking disorder with comorbid onychophagia*. Frontiers in psychiatry · 0 cites · `10.3389/fpsyt.2025.1738977` ([Source](https://doi.org/10.3389/fpsyt.2025.1738977))
+- **`P-7DD28EAF19`** Vasiliu O, Mangalagiu A, Petrescu B et al. (2024). *Skin picking disorder in the elderly- What is the available evidence?*. European psychiatry : the journal of the Association of European Psychiatrists · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11862471/))
 
-### `P-3B4C3A2233` Prevalence of skin picking (excoriation) disorder
-*Jon Edgar Grant, Samuel Robin Chamberlain* (2020). **Journal of Psychiatric Research**. OA Full Text · 128 citations · DOI: `10.1016/j.jpsychires.2020.06.033` — [Source](https://doi.org/10.1016/j.jpsychires.2020.06.033)
+## Clinical Psychology (22) {#clinical_psychology}
 
-### `P-45F03D6B8A` Pharmacologic Management of Skin-Picking Disorder: An Updated Review
-*Nina Modanlo, Xiaofeng Yan, James A Bourgeois* (2025). **Journal of the Academy of Consultation-Liaison Psychiatry**. Abstract · 0 citations · DOI: `10.1016/j.jaclp.2025.05.002` — [Source](https://doi.org/10.1016/j.jaclp.2025.05.002)
+- **`P-8EBBF1033D`** Snorrason I, Belleau EL, Woods DW (2012). *How related are hair pulling disorder (trichotillomania) and skin picking disorder? A review of evidence for comorbidity, similarities and shared etiology*. Clinical psychology review · 89 cites · `10.1016/j.cpr.2012.05.008` ([Source](https://doi.org/10.1016/j.cpr.2012.05.008))
+- **`P-ECB6F97B34`** Lee HG, Stull C, Yosipovitch G (2017). *Psychiatric disorders and pruritus*. Clinics in dermatology · 31 cites · `10.1016/j.clindermatol.2017.01.008` ([Source](https://doi.org/10.1016/j.clindermatol.2017.01.008))
+- **`P-23B4FE4422`** Murphy YE, Flessner CA (2015). *Family functioning in paediatric obsessive compulsive and related disorders*. The British journal of clinical psychology · 30 cites · `10.1111/bjc.12088` ([Source](https://doi.org/10.1111/bjc.12088))
+- **`P-896C955536`** Jafferany M, Patel A (2019). *Skin-Picking Disorder: A Guide to Diagnosis and Management*. CNS drugs · 28 cites · `10.1007/s40263-019-00621-7` ([Source](https://doi.org/10.1007/s40263-019-00621-7))
+- **`P-00BD9EA83E`** Piquet-Pessôa M, Fontenelle LF (2016). *Opioid antagonists in broadly defined behavioral addictions: a narrative review*. Expert opinion on pharmacotherapy · 26 cites · `10.1517/14656566.2016.1145660` ([Source](https://doi.org/10.1517/14656566.2016.1145660))
+- **`P-58FD8D165A`** Gallinat C, Keuthen NJ, Backenstrass M (2016). *[A Self-Report Instrument for the Assessment of Dermatillomania: Reliability and Validity of the German Skin Picking Scale-Revised]*. Psychotherapie, Psychosomatik, medizinische Psychologie · 24 cites · `10.1055/s-0042-107255` ([Source](https://doi.org/10.1055/s-0042-107255))
+- **`P-FCE0FF3191`** Snorrason I, Beard C, Peckham AD et al. (2021). *Transdiagnostic dimensions in obsessive-compulsive and related disorders: associations with internalizing and externalizing symptoms*. Psychological medicine · 20 cites · `10.1017/s0033291720000380` ([Source](https://doi.org/10.1017/s0033291720000380))
+- **`P-BCDCB2EF8C`** Gallinat C, Moessner M, Haenssle HA et al. (2019). *An Internet-Based Self-Help Intervention for Skin Picking (SaveMySkin): Pilot Randomized Controlled Trial*. Journal of medical Internet research · 19 cites · `10.2196/15011` ([Source](https://doi.org/10.2196/15011))
+- **`P-8F55776050`** Snorrason I, Olafsson RP, Flessner CA et al. (2013). *The Skin Picking Impact Scale: Factor structure, validity and development of a short version*. Scandinavian journal of psychology · 15 cites · `10.1111/sjop.12057` ([Source](https://doi.org/10.1111/sjop.12057))
+- **`P-32B581C496`** Sampaio DG, Grant JE (2018). *Body-focused repetitive behaviors and the dermatology patient*. Clinics in dermatology · 14 cites · `10.1016/j.clindermatol.2018.08.004` ([Source](https://doi.org/10.1016/j.clindermatol.2018.08.004))
+- **`P-0223D1DD01`** Ekore RI, Ekore JO (2021). *Excoriation (skin-picking) disorder among adolescents and young adults with acne-induced postinflammatory hyperpigmentation and scars*. International journal of dermatology · 13 cites · `10.1111/ijd.15587` ([Source](https://doi.org/10.1111/ijd.15587))
+- **`P-449FC01EDA`** Rahman SM, Abduelmula A, Jafferany M (2023). *Psychopathological symptoms in dermatology: A basic approach toward psychocutaneous disorders*. International journal of dermatology · 11 cites · `10.1111/ijd.16344` ([Source](https://doi.org/10.1111/ijd.16344))
+- **`P-48A8F45A5C`** Grant JE, Aslan IH, Chamberlain SR (2022). *Statistical predictors of psychosocial impairment in body-focused repetitive behaviors*. CNS spectrums · 8 cites · `10.1017/s1092852921000468` ([Source](https://doi.org/10.1017/s1092852921000468))
+- **`P-070139DE11`** Asplund M, Rück C, Lenhard F et al. (2021). *ACT-enhanced group behavior therapy for trichotillomania and skin-picking disorder: A feasibility study*. Journal of clinical psychology · 8 cites · `10.1002/jclp.23147` ([Source](https://doi.org/10.1002/jclp.23147))
+- **`P-8256EC318D`** Xavier ACM, de Souza CMB, Flores LHF et al. (2020). *Skin picking treatment with the Rothbaum cognitive behavioral therapy protocol: a randomized clinical trial*. Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999) · 7 cites · `10.1590/1516-4446-2019-0636` ([Source](https://doi.org/10.1590/1516-4446-2019-0636))
+- **`P-5936DC220E`** Anderson S, Clarke V, Thomas Z (2023). *The problem with picking: Permittance, escape and shame in problematic skin picking*. Psychology and psychotherapy · 6 cites · `10.1111/papt.12427` ([Source](https://doi.org/10.1111/papt.12427))
+- **`P-E32FE961C6`** Clark C, Abdi P, Li K et al. (2025). *Systematic Review of Psychodermatologic Assessment Tools: Diagnostic Accuracy and Clinical Utility*. Journal of cutaneous medicine and surgery · 5 cites · `10.1177/12034754241311267` ([Source](https://doi.org/10.1177/12034754241311267))
+- **`P-5D4C085F4D`** Rahman SM, Jafferany M, Barkauskaite R (2023). *Habit-reversal training: a psychotherapeutic approach in treating body-focused repetitive behaviour disorders*. Clinical and experimental dermatology · 5 cites · `10.1093/ced/llad247` ([Source](https://doi.org/10.1093/ced/llad247))
+- **`P-289D826FFB`** Schlintl C, Schienle A (2023). *Reduction of Pathological Skin-Picking Via Expressive Writing: A Randomized Controlled Trial*. Clinical psychology in Europe · 4 cites · `10.32872/cpe.11215` ([Source](https://doi.org/10.32872/cpe.11215))
+- **`P-626B39A0E9`** Xavier ACM, Prati C, Brandão MG et al. (2022). *Comorbidity of psychiatric and dermatologic disorders with skin picking disorder and validation of the Skin Picking Scale Revised for Brazilian Portuguese*. Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999) · 4 cites · `10.47626/1516-4446-2021-2400` ([Source](https://doi.org/10.47626/1516-4446-2021-2400))
+- **`P-28695478A4`** Abdalla M, Elgamal SE, Mukhtar R et al. (2026). *Obsessive-Compulsive and Related Disorders in the Middle East and North Africa Region: A Scoping Review*. Clinical psychology & psychotherapy · 0 cites · `10.1002/cpp.70352` ([Source](https://doi.org/10.1002/cpp.70352))
+- **`P-468420B161`** Bandodcar AS, Valke MV (2026). *Skin Picking Disorder in India: A Systematic Review of Clinical Characteristics, Comorbidities, and Treatment Outcomes from Published Case Reports and Case Series*. Indian journal of psychological medicine · 0 cites · `10.1177/02537176261491905` ([Source](https://doi.org/10.1177/02537176261491905))
 
-### `P-0A3BB06E4A` A Review of Research on Acceptance and Commitment Therapy for Anxiety and Obsessive-Compulsive and Related Disorders
-*Michael P Twohig, Leila K Capel, Michael E Levin* (2024). **The Psychiatric clinics of North America**. Abstract · 0 citations · DOI: `10.1016/j.psc.2024.04.013` — [Source](https://doi.org/10.1016/j.psc.2024.04.013)
+## Neuroscience & Genetics (27) {#neuroscience_genetics}
 
-### `P-8BF7A48C78` Measuring symptoms of obsessive-compulsive and related disorders using a single dimensional self-report scale
-*Beatriz Moreno-Amador, José A Piqueras, Tíscar Rodríguez-Jiménez, Agustín E Martínez-González et al.* (2023). **Frontiers in psychiatry**. Abstract · 0 citations · DOI: `10.3389/fpsyt.2023.958015` — [Source](https://doi.org/10.3389/fpsyt.2023.958015)
+- **`P-33F9A25320`** Browne HA, Gair SL, Scharf JM et al. (2014). *Genetics of obsessive-compulsive disorder and related disorders*. The Psychiatric clinics of North America · 54 cites · `10.1016/j.psc.2014.06.002` ([Source](https://doi.org/10.1016/j.psc.2014.06.002))
+- **`P-599832CD80`** Odlaug BL, Hampshire A, Chamberlain SR et al. (2016). *Abnormal brain activation in excoriation (skin-picking) disorder: evidence from an executive planning fMRI study*. The British journal of psychiatry : the journal of mental science · 35 cites · `10.1192/bjp.bp.114.155192` ([Source](https://doi.org/10.1192/bjp.bp.114.155192))
+- **`P-8902320AB5`** Monzani B, Rijsdijk F, Cherkas L et al. (2012). *Prevalence and heritability of skin picking in an adult community sample: a twin study*. American journal of medical genetics. Part B, Neuropsychiatric genetics : the official publication of the International Society of Psychiatric Genetics · 35 cites · `10.1002/ajmg.b.32067` ([Source](https://doi.org/10.1002/ajmg.b.32067))
+- **`P-1D8C0C12D9`** Roos A, Grant JE, Fouche JP et al. (2015). *A comparison of brain volume and cortical thickness in excoriation (skin picking) disorder and trichotillomania (hair pulling disorder) in women*. Behavioural brain research · 33 cites · `10.1016/j.bbr.2014.11.029` ([Source](https://doi.org/10.1016/j.bbr.2014.11.029))
+- **`P-EA88CF29E0`** Lee MT, Mpavaenda DN, Fineberg NA (2019). *Habit Reversal Therapy in Obsessive Compulsive Related Disorders: A Systematic Review of the Evidence and CONSORT Evaluation of Randomized Controlled Trials*. Frontiers in behavioral neuroscience · 21 cites · `10.3389/fnbeh.2019.00079` ([Source](https://doi.org/10.3389/fnbeh.2019.00079))
+- **`P-B2A5F3F842`** Schienle A, Übel S, Wabnegger A (2018). *Visual symptom provocation in skin picking disorder: an fMRI study*. Brain imaging and behavior · 18 cites · `10.1007/s11682-017-9792-x` ([Source](https://doi.org/10.1007/s11682-017-9792-x))
+- **`P-90B5183D64`** Harries MD, Chamberlain SR, Redden SA et al. (2017). *A structural MRI study of excoriation (skin-picking) disorder and its relationship to clinical severity*. Psychiatry research. Neuroimaging · 17 cites · `10.1016/j.pscychresns.2017.09.006` ([Source](https://doi.org/10.1016/j.pscychresns.2017.09.006))
+- **`P-8341789ED3`** Snorrason I, Olafsson RP, Houghton DC et al. (2015). *'Wanting' and 'liking' skin picking: A validation of the Skin Picking Reward Scale*. Journal of behavioral addictions · 16 cites · `10.1556/2006.4.2015.033` ([Source](https://doi.org/10.1556/2006.4.2015.033))
+- **`P-72ACA41291`** Schienle A, Übel S, Wabnegger A (2018). *Neuronal responses to the scratching and caressing of one's own skin in patients with skin-picking disorder*. Human brain mapping · 15 cites · `10.1002/hbm.23914` ([Source](https://doi.org/10.1002/hbm.23914))
+- **`P-D6B87275D8`** Zheng H, Yang W, Zhang B et al. (2020). *Reduced anterior cingulate glutamate of comorbid skin-picking disorder in adults with obsessive-compulsive disorder*. Journal of affective disorders · 14 cites · `10.1016/j.jad.2020.01.059` ([Source](https://doi.org/10.1016/j.jad.2020.01.059))
+- **`P-373CC03CCD`** Wabnegger A, Übel S, Suchar G et al. (2018). *Increased emotional reactivity to affective pictures in patients with skin-picking disorder: Evidence from functional magnetic resonance imaging*. Behavioural brain research · 14 cites · `10.1016/j.bbr.2017.08.040` ([Source](https://doi.org/10.1016/j.bbr.2017.08.040))
+- **`P-A39DC9666A`** George NM, Whitaker J, Vieira G et al. (2015). *Antioxidant Therapies for Ulcerative Dermatitis: A Potential Model for Skin Picking Disorder*. PloS one · 13 cites · `10.1371/journal.pone.0132092` ([Source](https://doi.org/10.1371/journal.pone.0132092))
+- **`P-EE75C30F1D`** Gupta MA, Gupta AK (2014). *Current concepts in psychodermatology*. Current psychiatry reports · 12 cites · `10.1007/s11920-014-0449-9` ([Source](https://doi.org/10.1007/s11920-014-0449-9))
+- **`P-6DFA18E36C`** Blum AW, Chamberlain SR, Harries MD et al. (2018). *Neuroanatomical Correlates of Impulsive Action in Excoriation (Skin-Picking) Disorder*. The Journal of neuropsychiatry and clinical neurosciences · 11 cites · `10.1176/appi.neuropsych.17050090` ([Source](https://doi.org/10.1176/appi.neuropsych.17050090))
+- **`P-12B43D9049`** Mavrogiorgou P, Bader A, Stockfleth E et al. (2015). *Obsessive-compulsive disorder in dermatology*. Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG · 10 cites · `10.1111/ddg.12781` ([Source](https://doi.org/10.1111/ddg.12781))
+- **`P-FB470EF970`** Grünblatt E (2021). *Genetics of OCD and Related Disorders; Searching for Shared Factors*. Current topics in behavioral neurosciences · 9 cites · `10.1007/7854_2020_194` ([Source](https://doi.org/10.1007/7854_2020_194))
+- **`P-579C77334A`** Badenoch J, Searle T, Watson I et al. (2020). *Sensory symptoms in body-focused repetitive behaviors, restless legs syndrome, and Tourette syndrome: An overlap?*. Neuroscience and biobehavioral reviews · 8 cites · `10.1016/j.neubiorev.2020.10.008` ([Source](https://doi.org/10.1016/j.neubiorev.2020.10.008))
+- **`P-2E35C90E72`** Schienle A, Schlintl C, Wabnegger A (2024). *Brain mechanisms for processing caress-like touch in skin-picking disorder*. European archives of psychiatry and clinical neuroscience · 7 cites · `10.1007/s00406-023-01669-9` ([Source](https://doi.org/10.1007/s00406-023-01669-9))
+- **`P-43CFF0B463`** Grant JE, Bethlehem RAI, Chamberlain SR et al. (2023). *Neurobiology of subtypes of trichotillomania and skin picking disorder*. CNS spectrums · 7 cites · `10.1017/s109285292100095x` ([Source](https://doi.org/10.1017/s109285292100095x))
+- **`P-F3AD1CDB0A`** Gallinat C, Moessner M, Wilhelm M et al. (2024). *Patterns of Skin Picking in Skin Picking Disorder: Ecological Momentary Assessment Study*. Interactive journal of medical research · 6 cites · `10.2196/53831` ([Source](https://doi.org/10.2196/53831))
+- **`P-3D686A1ABE`** Schienle A, Schlintl C, Wabnegger A (2022). *A neurobiological evaluation of soft touch training for patients with skin-picking disorder*. NeuroImage. Clinical · 6 cites · `10.1016/j.nicl.2022.103254` ([Source](https://doi.org/10.1016/j.nicl.2022.103254))
+- **`P-93C68456B3`** Ravipati P, Conti B, Chiesa E et al. (2021). *Dermatillomania: Strategies for Developing Protective Biomaterials/Cloth*. Pharmaceutics · 6 cites · `10.3390/pharmaceutics13030341` ([Source](https://doi.org/10.3390/pharmaceutics13030341))
+- **`P-003BFD8028`** Alfahaad H, Aldehri M, Alsaiari SA et al. (2024). *Exploring skin picking disorder: aetiology, treatment, and future directions*. Postepy dermatologii i alergologii · 5 cites · `10.5114/ada.2024.142579` ([Source](https://doi.org/10.5114/ada.2024.142579))
+- **`P-C8580B05BC`** Reid M, Lin A, Farhat LC et al. (2024). *The genetics of trichotillomania and excoriation disorder: A systematic review*. Comprehensive psychiatry · 5 cites · `10.1016/j.comppsych.2024.152506` ([Source](https://doi.org/10.1016/j.comppsych.2024.152506))
+- **`P-5AC5E920E0`** Schienle A, Wabnegger A (2024). *Structural neuroimaging of skin-picking disorder*. Progress in neuro-psychopharmacology & biological psychiatry · 3 cites · `10.1016/j.pnpbp.2024.111024` ([Source](https://doi.org/10.1016/j.pnpbp.2024.111024))
+- **`P-89F7E4182D`** Mattheisen M, Pato MT, Pato CN et al. (2021). *What Have We Learned About the Genetics of Obsessive-Compulsive and Related Disorders in Recent Years?*. Focus (American Psychiatric Publishing) · 3 cites · `10.1176/appi.focus.20210017` ([Source](https://doi.org/10.1176/appi.focus.20210017))
+- **`P-CD696C445B`** Wabnegger A, Schienle A (2024). *Atypical cerebellar activity and connectivity during affective touch in adults with skin-picking disorder*. Brain imaging and behavior · 2 cites · `10.1007/s11682-023-00824-z` ([Source](https://doi.org/10.1007/s11682-023-00824-z))
 
-### `P-CC2D16C1F4` Mapping the future of interventional psychiatry for the obsessive-compulsive related disorders: A scoping review
-*Rahat Hossain, Mark Sinyor, Sean Nestor, Margaret A Richter et al.* (2023). **Psychiatry research**. Abstract · 0 citations · DOI: `10.1016/j.psychres.2022.115007` — [Source](https://doi.org/10.1016/j.psychres.2022.115007)
+## Sociology & Anthropology (7) {#sociology_anthropology}
 
-### `P-21772CC899` [Acne]
-*Ante Karoglan, Harald P M Gollnick* (2021). **Der Hautarzt; Zeitschrift fur Dermatologie, Venerologie, und verwandte Gebiete**. Abstract · 0 citations · DOI: `10.1007/s00105-021-04856-8` — [Source](https://doi.org/10.1007/s00105-021-04856-8)
+- **`P-C29B10CA56`** Gupta MA, Vujcic B, Gupta AK (2017). *Dissociation and conversion symptoms in dermatology*. Clinics in dermatology · 15 cites · `10.1016/j.clindermatol.2017.01.003` ([Source](https://doi.org/10.1016/j.clindermatol.2017.01.003))
+- **`P-9580F4AED0`** Leibovici V, Koran LM, Murad S et al. (2015). *Excoriation (skin-picking) disorder in adults: a cross-cultural survey of Israeli Jewish and Arab samples*. Comprehensive psychiatry · 13 cites · `10.1016/j.comppsych.2014.12.008` ([Source](https://doi.org/10.1016/j.comppsych.2014.12.008))
+- **`P-170C361FA0`** Ricketts EJ, Snorrason I, Rozenman M et al. (2017). *Sleep functioning in adults with trichotillomania (hair-pulling disorder), excoriation (skin-picking) disorder, and a non-affected comparison sample*. Journal of obsessive-compulsive and related disorders · 12 cites · `10.1016/j.jocrd.2017.01.006` ([Source](https://doi.org/10.1016/j.jocrd.2017.01.006))
+- **`P-591DFC51F2`** Mosca M, Martin K, Hadeler E et al. (2022). *Review of the diagnosis and management of pediatric psychodermatologic conditions: Part I*. Pediatric dermatology · 9 cites · `10.1111/pde.14888` ([Source](https://doi.org/10.1111/pde.14888))
+- **`P-EB25B32E88`** Roi C, Bazzano A (2017). *Improvement in Excoriation (Skin-Picking) with use of Risperidone in a Patient with Developmental Disability*. Pediatric reports · 9 cites · `10.4081/pr.2017.6946` ([Source](https://doi.org/10.4081/pr.2017.6946))
+- **`P-E2A4D86273`** Luca M, Vecchio C, Luca A et al. (2012). *Haloperidol augmentation of fluvoxamine in skin picking disorder: a case report*. Journal of medical case reports · 9 cites · `10.1186/1752-1947-6-219` ([Source](https://doi.org/10.1186/1752-1947-6-219))
+- **`P-D4C7B2BE24`** Fontenelle LF, Destrée L, Brierley ME et al. (2022). *The place of obsessive-compulsive and related disorders in the compulsive-impulsive spectrum: a cluster-analytic study*. CNS spectrums · 8 cites · `10.1017/s109285292100033x` ([Source](https://doi.org/10.1017/s109285292100033x))
 
-### `P-C464C6CDF5` Trichotillomania and Skin-Picking Disorder: An Update
-*Jon E Grant, Samuel R Chamberlain* (2021). **Focus (American Psychiatric Publishing)**. Abstract · 0 citations · DOI: `10.1176/appi.focus.20210013` — [Source](https://doi.org/10.1176/appi.focus.20210013)
+## Philosophy of Psychiatry (9) {#philosophy_of_psychiatry}
 
-### `P-8E6913B11D` Obsessive-compulsive and related disorders
-*Gabriella Francesca Mattina, Anastasiya Slyepchenko, Meir Steiner* (2020). **Handbook of clinical neurology**. Abstract · 0 citations · DOI: `10.1016/b978-0-444-64123-6.00025-4` — [Source](https://doi.org/10.1016/b978-0-444-64123-6.00025-4)
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-2B5E3B1F9C`** Schlosser, Markus (2015). *Agency (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/agency/))
+- **`P-D31DF082C9`** Stein DJ, Grant JE, Franklin ME et al. (2010). *Trichotillomania (hair pulling disorder), skin picking disorder, and stereotypic movement disorder: toward DSM-V*. Depression and anxiety · 109 cites · `10.1002/da.20700` ([Source](https://doi.org/10.1002/da.20700))
+- **`P-2EB2BB0665`** Bradley B (2021). *From biosociality to biosolidarity: the looping effects of finding and forming social networks for body-focused repetitive behaviours*. Anthropology & medicine · 26 cites · `10.1080/13648470.2020.1864807` ([Source](https://doi.org/10.1080/13648470.2020.1864807))
+- **`P-C17C7B614A`** Gallinat C, Stürmlinger LL, Schaber S et al. (2021). *Pathological Skin Picking: Phenomenology and Associations With Emotions, Self-Esteem, Body Image, and Subjective Physical Well-Being*. Frontiers in psychiatry · 15 cites · `10.3389/fpsyt.2021.732717` ([Source](https://doi.org/10.3389/fpsyt.2021.732717))
+- **`P-F400BBB777`** Grant JE, Collins M, Chamberlain SR (2024). *Borderline personality disorder in Trichotillomania and skin picking disorder: a survey study*. BMC psychology · 5 cites · `10.1186/s40359-024-02258-8` ([Source](https://doi.org/10.1186/s40359-024-02258-8))
+- **`P-2B14FA5286`** Mathew AS, Rech MA, Lee HJ (2021). *Evaluating the role of Approach-Avoidance Training on action-tendencies in individuals with skin-picking disorder: A preliminary randomized experiment*. Journal of behavioral addictions · 4 cites · `10.1556/2006.2021.00031` ([Source](https://doi.org/10.1556/2006.2021.00031))
+- **`P-2C3D7E810E`** Schmidt J, Gallinat C, Martin A (2023). *Appearance-related concerns in individuals with pathological skin picking-a comparison with individuals with dermatological conditions and skin-healthy controls*. Frontiers in medicine · 3 cites · `10.3389/fmed.2023.1075743` ([Source](https://doi.org/10.3389/fmed.2023.1075743))
+- **`P-D3135A4999`** Snorrason I, Kuckertz JM, Swisher VS et al. (2023). *Hair pulling disorder and skin picking disorder have relatively limited associations with negative emotionality: A meta-analytic comparison across obsessive-compulsive and related disorders*. Journal of anxiety disorders · 3 cites · `10.1016/j.janxdis.2023.102743` ([Source](https://doi.org/10.1016/j.janxdis.2023.102743))
 
-### `P-54147D9A83` Excoriation (skin-picking) disorder: a systematic review of treatment options
-*Christine Lochner, Annerine Roos, Dan J Stein* (2017). **Neuropsychiatric disease and treatment**. OA Full Text · 0 citations · DOI: `10.2147/ndt.s121138` — [Source](https://doi.org/10.2147/ndt.s121138)
+## Epidemiology & Public Health (19) {#epidemiology_public_health}
 
-### `P-F47621ED39` A systematic review and meta-analysis of psychiatric treatments for excoriation (skin-picking) disorder
-*Robert R Selles, Joseph F McGuire, Brent J Small, Eric A Storch* (2016). **General hospital psychiatry**. Abstract · 0 citations · DOI: `10.1016/j.genhosppsych.2016.04.001` — [Source](https://doi.org/10.1016/j.genhosppsych.2016.04.001)
+- **`P-217FB1E562`** Nunes-Neto PR, Köhler CA, Schuch FB et al. (2018). *Food addiction: Prevalence, psychopathological correlates and associations with quality of life in a large sample*. Journal of psychiatric research · 75 cites · `10.1016/j.jpsychires.2017.10.003` ([Source](https://doi.org/10.1016/j.jpsychires.2017.10.003))
+- **`P-3B4C3A2233`** Grant JE, Chamberlain SR (2020). *Prevalence of skin picking (excoriation) disorder*. Journal of psychiatric research · 59 cites · `10.1016/j.jpsychires.2020.06.033` ([Source](https://doi.org/10.1016/j.jpsychires.2020.06.033))
+- **`P-B338B47244`** Machado MO, Köhler CA, Stubbs B et al. (2018). *Skin picking disorder: prevalence, correlates, and associations with quality of life in a large sample*. CNS spectrums · 39 cites · `10.1017/s1092852918000871` ([Source](https://doi.org/10.1017/s1092852918000871))
+- **`P-E29FBE2837`** Lee DK, Lipner SR (2022). *The Potential of <i>N</i>-Acetylcysteine for Treatment of Trichotillomania, Excoriation Disorder, Onychophagia, and Onychotillomania: An Updated Literature Review*. International journal of environmental research and public health · 26 cites · `10.3390/ijerph19116370` ([Source](https://doi.org/10.3390/ijerph19116370))
+- **`P-58B2A35EF9`** Farhat LC, Reid M, Bloch MH et al. (2023). *Prevalence and gender distribution of excoriation (skin-picking) disorder: A systematic review and meta-analysis*. Journal of psychiatric research · 25 cites · `10.1016/j.jpsychires.2023.03.034` ([Source](https://doi.org/10.1016/j.jpsychires.2023.03.034))
+- **`P-219C793651`** Snorrason I, Ricketts EJ, Flessner CA et al. (2012). *Skin picking disorder is associated with other body-focused repetitive behaviors: findings from an internet study*. Annals of clinical psychiatry : official journal of the American Academy of Clinical Psychiatrists · 24 cites · `10.1177/104012371202400407` ([Source](https://doi.org/10.1177/104012371202400407))
+- **`P-FA9A009FB4`** Siddiqui EU, Naeem SS, Naqvi H et al. (2012). *Prevalence of body-focused repetitive behaviors in three large medical colleges of Karachi: a cross-sectional study*. BMC research notes · 23 cites · `10.1186/1756-0500-5-614` ([Source](https://doi.org/10.1186/1756-0500-5-614))
+- **`P-30AD72B4E6`** Greenberg E, Tung ES, Gauvin C et al. (2018). *Prevalence and predictors of hair pulling disorder and excoriation disorder in Tourette syndrome*. European child & adolescent psychiatry · 21 cites · `10.1007/s00787-017-1074-z` ([Source](https://doi.org/10.1007/s00787-017-1074-z))
+- **`P-52EC1144D7`** Prochwicz K, Kałużna-Wielobób A, Kłosowska J (2016). *Skin picking in a non-clinical sample of young Polish adults. Prevalence and characteristics*. Comprehensive psychiatry · 21 cites · `10.1016/j.comppsych.2016.08.013` ([Source](https://doi.org/10.1016/j.comppsych.2016.08.013))
+- **`P-66BAE62D7C`** Miller ML, Roche AI, Lemon E et al. (2022). *Obsessive-compulsive and related disorder symptoms in the perinatal period: prevalence and associations with postpartum functioning*. Archives of women's mental health · 18 cites · `10.1007/s00737-022-01239-3` ([Source](https://doi.org/10.1007/s00737-022-01239-3))
+- **`P-6D3836E1EC`** Kwon C, Sutaria N, Khanna R et al. (2020). *Epidemiology and Comorbidities of Excoriation Disorder: A Retrospective Case-Control Study*. Journal of clinical medicine · 17 cites · `10.3390/jcm9092703` ([Source](https://doi.org/10.3390/jcm9092703))
+- **`P-C1452A5FB2`** Turk T, Liu C, Straube S et al. (2022). *The global prevalence of primary psychodermatologic disorders: a systematic review*. Journal of the European Academy of Dermatology and Venereology : JEADV · 12 cites · `10.1111/jdv.18478` ([Source](https://doi.org/10.1111/jdv.18478))
+- **`P-FDF7A7DDBF`** Leibovici V, Murad S, Cooper-Kazaz R et al. (2014). *Excoriation (skin picking) disorder in Israeli University students: prevalence and associated mental health correlates*. General hospital psychiatry · 12 cites · `10.1016/j.genhosppsych.2014.07.008` ([Source](https://doi.org/10.1016/j.genhosppsych.2014.07.008))
+- **`P-2BD0922E5B`** Zhang J, Grant JE (2022). *Significance of family history in understanding and subtyping trichotillomania*. Comprehensive psychiatry · 6 cites · `10.1016/j.comppsych.2022.152349` ([Source](https://doi.org/10.1016/j.comppsych.2022.152349))
+- **`P-D2250CACAD`** Snorrason I, Lee HJ (2022). *Assessing Excoriation (Skin-Picking) Disorder: Clinical Recommendations and Preliminary Examination of a Comprehensive Interview*. International journal of environmental research and public health · 6 cites · `10.3390/ijerph19116717` ([Source](https://doi.org/10.3390/ijerph19116717))
+- **`P-0EAAF81331`** Snorrason I, Keuthen NJ, Beard C et al. (2023). *Prevalence and Correlates of Hair Pulling Disorder and Skin Picking Disorder in an Acute Psychiatric Sample*. The Journal of nervous and mental disease · 5 cites · `10.1097/nmd.0000000000001593` ([Source](https://doi.org/10.1097/nmd.0000000000001593))
+- **`P-7A5D854237`** Jeong YD, Son Y, Jeon S et al. (2026). *Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study*. The American journal of psychiatry · 4 cites · `10.1176/appi.ajp.20250944` ([Source](https://doi.org/10.1176/appi.ajp.20250944))
+- **`P-A32CDBDA62`** Boutouis S, Grant JE (2026). *Compulsive exercise in adults with trichotillomania and skin picking disorder*. Journal of behavioral addictions · 0 cites · `10.1556/2006.2025.00486` ([Source](https://doi.org/10.1556/2006.2025.00486))
+- **`P-D369C44CED`** Golbasi NC, Lipner SR (2026). *Skin-picking disorder and trichotillomania in Down syndrome: A TriNetX-based cohort study*. JAAD international · 0 cites · `10.1016/j.jdin.2026.09.012` ([Source](https://doi.org/10.1016/j.jdin.2026.09.012))
 
-### `P-76212D3CB9` Skin picking disorder
-*Jon E Grant, Brian L Odlaug, Samuel R Chamberlain, Nancy J Keuthen et al.* (2012). **The American journal of psychiatry**. Abstract · 0 citations · DOI: `10.1176/appi.ajp.2012.12040508` — [Source](https://doi.org/10.1176/appi.ajp.2012.12040508)
+## Lived Experience & Critical Psychiatry (2) {#lived_experience_critical}
 
-## Clinical Psychology (11) {#clinical_psychology}
-
-### `P-5BCFBBD074` Mental health in elite athletes: International Olympic Committee consensus statement (2019)
-*Claudia L. Reardon, Vincent Gouttebarge, Emily Kroshus, David A. Baron et al.* (2019). **British Journal of Sports Medicine**. Abstract · 1828 citations · DOI: `10.1136/bjsports-2025-111514` — [Source](https://doi.org/10.1136/bjsports-2025-111514)
-
-### `P-99BF9D57F1` Biological markers for anxiety disorders, OCD and PTSD: A consensus statement. Part II: Neurochemistry, neurophysiology and neurocognition
-*Borwin Bandelow, David S. Baldwin, Marianna Abelli, Blanca Miriam Bolea-Alamanac et al.* (2016). **The World Journal of Biological Psychiatry**. OA Full Text · 438 citations · DOI: `10.1080/15622975.2016.1190867` — [Source](https://doi.org/10.1080/15622975.2016.1190867)
-
-### `P-583E9FBD9D` Should an obsessive-compulsive spectrum grouping of disorders be included in DSM-V?
-*Katharine A. Phillips, Dan Joseph Stein, Scott L. Rauch, Eric Hollander et al.* (2010). **Depression and Anxiety**. OA Full Text · 397 citations · DOI: `10.1002/da.20705` — [Source](https://doi.org/10.1002/da.20705)
-
-### `P-4AE9ABEF18` Epidemiology of anxiety disorders: from surveys to nosology and back
-*Dan Joseph Stein, Kate Margaret Scott, Peter de Jonge, Ronald C. Kessler* (2017). **Dialogues in Clinical Neuroscience**. OA Full Text · 394 citations · DOI: `10.31887/dcns.2017.19.2/dstein` — [Source](https://doi.org/10.31887/dcns.2017.19.2/dstein)
-
-### `P-28695478A4` Obsessive-Compulsive and Related Disorders in the Middle East and North Africa Region: A Scoping Review
-*Manal Abdalla, Salma E Elgamal, Rayyan Mukhtar, Noora Alkorbi et al.* (2026). **Clinical psychology & psychotherapy**. Abstract · 0 citations · DOI: `10.1002/cpp.70352` — [Source](https://doi.org/10.1002/cpp.70352)
-
-### `P-3EF30A8AB1` Excoriation Disorder and Autism Spectrum Disorder: Clinical Challenges at the Intersection of Sensory Dysregulation and Repetitive Behaviors
-*Kayla K Leiber, Priya Pohani, Michelle Tashjian, Emily Garelick et al.* (2026). **Cureus**. OA Full Text · 0 citations · DOI: `10.7759/cureus.117554` — [Source](https://doi.org/10.7759/cureus.117554)
-
-### `P-5936DC220E` The problem with picking: Permittance, escape and shame in problematic skin picking
-*Suzy Anderson, Victoria Clarke, Zoe Thomas* (2023). **Psychology and psychotherapy**. Abstract · 0 citations · DOI: `10.1111/papt.12427` — [Source](https://doi.org/10.1111/papt.12427)
-
-### `P-0223D1DD01` Excoriation (skin-picking) disorder among adolescents and young adults with acne-induced postinflammatory hyperpigmentation and scars
-*Rabi I Ekore, John O Ekore* (2021). **International journal of dermatology**. Abstract · 0 citations · DOI: `10.1111/ijd.15587` — [Source](https://doi.org/10.1111/ijd.15587)
-
-### `P-953243412E` Alternative Therapies for Excoriation (Skin Picking) Disorder: A Brief Update
-*Julio Torales, Iván Barrios, Jorge Villalba* (2017). **Advances in mind-body medicine**. Abstract · 0 citations — [Source](https://pubmed.ncbi.nlm.nih.gov/28183072/)
-
-### `P-12B43D9049` Obsessive-compulsive disorder in dermatology
-*Paraskevi Mavrogiorgou, Armin Bader, Eggert Stockfleth, Georg Juckel* (2015). **Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG**. Abstract · 0 citations · DOI: `10.1111/ddg.12781` — [Source](https://doi.org/10.1111/ddg.12781)
-
-### `P-D08E3676ED` The Other Itch That Rashes: a Clinical and Therapeutic Approach to Pruritus and Skin Picking Disorders
-*Sören A Craig-Müller, Jason S Reichenberg* (2015). **Current allergy and asthma reports**. Abstract · 0 citations · DOI: `10.1007/s11882-015-0532-2` — [Source](https://doi.org/10.1007/s11882-015-0532-2)
-
-## Neuroscience & Genetics (3) {#neuroscience_genetics}
-
-### `P-BBA39BA800` New developments in human neurocognition: clinical, genetic, and brain imaging correlates of impulsivity and compulsivity
-*Naomi Anne Fineberg, Samuel Robin Chamberlain, Anna Emma Goudriaan, Dan Joseph Stein et al.* (2014). **CNS Spectrums**. OA Full Text · 576 citations · DOI: `10.1017/s1092852913000801` — [Source](https://doi.org/10.1017/s1092852913000801)
-
-### `P-765DCE11B4` Misophonia: Phenomenology, comorbidity and demographics in a large sample
-*Inge Jager, Pelle P. de Koning, Tim J. M. Bost, Damiaan A J P Denys et al.* (2020). **PLoS ONE**. OA Full Text · 339 citations · DOI: `10.1371/journal.pone.0231390` — [Source](https://doi.org/10.1371/journal.pone.0231390)
-
-### `P-800917B447` Skin picking disorder in 97 Italian and Spanish Cri du chat patients
-*Marianna Spunton, Andrea Guala, Maria E Liverani, Luisa Medolago et al.* (2019). **American journal of medical genetics. Part A**. Abstract · 0 citations · DOI: `10.1002/ajmg.a.61259` — [Source](https://doi.org/10.1002/ajmg.a.61259)
-
-## Sociology & Anthropology (5) {#sociology_anthropology}
-
-### `P-8BDFB08391` Measuring Subjective Sleep Quality: A Review
-*Marco Fabbri, Alessia Beracci, Monica Martoni, Debora Meneo et al.* (2021). **International Journal of Environmental Research and Public Health**. OA Full Text · 916 citations · DOI: `10.3390/ijerph18031082` — [Source](https://doi.org/10.3390/ijerph18031082)
-
-### `P-0980236453` Manifesto for a European research network into Problematic Usage of the Internet
-*Naomi Anne Fineberg, Zsolt Demetrovics, Dan Joseph Stein, Konstantinos Ioannidis et al.* (2018). **European Neuropsychopharmacology**. OA Full Text · 441 citations · DOI: `10.1016/j.euroneuro.2018.08.004` — [Source](https://doi.org/10.1016/j.euroneuro.2018.08.004)
-
-### `P-7D2CF285C8` Epidemiologic and clinical updates on impulse control disorders: a critical review
-*Bernardo Maria Dell’Osso, A. Carlo Altamura, Andrea Allen, Donatella Marazziti et al.* (2006). **European Archives of Psychiatry and Clinical Neuroscience**. OA Full Text · 344 citations · DOI: `10.1007/s00406-006-0668-0` — [Source](https://doi.org/10.1007/s00406-006-0668-0)
-
-### `P-C3420326AE` Trichotillomania
-*Jon Edgar Grant, Samuel Robin Chamberlain* (2016). **American Journal of Psychiatry**. OA Full Text · 316 citations · DOI: `10.1176/appi.ajp.2016.15111432` — [Source](https://doi.org/10.1176/appi.ajp.2016.15111432)
-
-### `P-1032C19E8D` Characteristics of 262 adults with skin picking disorder
-*Jon Edgar Grant, Samuel Robin Chamberlain* (2022). **Comprehensive Psychiatry**. Abstract · 64 citations · DOI: `10.1016/j.comppsych.2022.152338` — [Source](https://doi.org/10.1016/j.comppsych.2022.152338)
-
-## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
-
-### `P-A6FADA13C4` The DSM‐5: Classification and criteria changes
-*Darrel A. Regier, Emily A. Kuhl, David J. Kupfer* (2013). **World Psychiatry**. Abstract · 1587 citations · DOI: `10.1002/wps.20050` — [Source](https://doi.org/10.1002/wps.20050)
-
-### `P-6EB4B5918E` Innovations and changes in the ICD‐11 classification of mental, behavioural and neurodevelopmental disorders
-*Geoffrey M. Reed, Michael B. First, Cary S. Kogan, Steven E. Hyman et al.* (2019). **World Psychiatry**. Abstract · 1028 citations · DOI: `10.1002/wps.20611` — [Source](https://doi.org/10.1002/wps.20611)
-
-### `P-43A187B044` An organization‐ and category‐level comparison of diagnostic requirements for mental disorders in ICD ‐11 and DSM ‐5
-*Michael B. First, Wolfgang Gäebel, Mario Maj, Dan Joseph Stein et al.* (2021). **World Psychiatry**. Abstract · 351 citations · DOI: `10.1002/wps.20825` — [Source](https://doi.org/10.1002/wps.20825)
-
-### `P-37D237C824` European S2k Guideline on Chronic Pruritus
-*Elke Weißhaar, Jacek Cezary Szepietowski, Florence J. Dalgard, Simone Garcovich et al.* (2019). **Acta Dermato-Venereologica**. Abstract · 343 citations · DOI: `10.2340/00015555-3164` — [Source](https://doi.org/10.2340/00015555-3164)
-
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-
-### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
-*Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/agency/)
-
-### `P-F3AD1CDB0A` Patterns of Skin Picking in Skin Picking Disorder: Ecological Momentary Assessment Study
-*Christina Gallinat, Markus Moessner, Maximilian Wilhelm, Nancy Keuthen et al.* (2024). **Interactive journal of medical research**. Abstract · 0 citations · DOI: `10.2196/53831` — [Source](https://doi.org/10.2196/53831)
-
-### `P-C17C7B614A` Pathological Skin Picking: Phenomenology and Associations With Emotions, Self-Esteem, Body Image, and Subjective Physical Well-Being
-*Christina Gallinat, Linda Luisa Stürmlinger, Sandra Schaber, Stephanie Bauer* (2021). **Frontiers in psychiatry**. Abstract · 0 citations · DOI: `10.3389/fpsyt.2021.732717` — [Source](https://doi.org/10.3389/fpsyt.2021.732717)
-
-## Epidemiology & Public Health (2) {#epidemiology_public_health}
-
-### `P-7A5D854237` Global Prevalence of Obsessive-Compulsive and Related Disorders: A Systematic Review and Modeling Study
-*Yi Deun Jeong, Yejun Son, Sangeon Jeon, Hanseul Cho et al.* (2026). **The American journal of psychiatry**. Abstract · 0 citations · DOI: `10.1176/appi.ajp.20250944` — [Source](https://doi.org/10.1176/appi.ajp.20250944)
-
-### `P-1D94006828` [EXCORIATION (SKIN-PICKING) DISORDER]
-*Tomer Mevorach, Boaz Stern, Silvana Fennig, Alan Apter et al.* (2019). **Harefuah**. Abstract · 0 citations — [Source](https://pubmed.ncbi.nlm.nih.gov/31507114/)
-
-## Lived Experience & Critical Psychiatry (1) {#lived_experience_critical}
-
-### `P-9660DCF2F5` Skin Picking Disorder: A Canadian Retrospective Study of 83 Patients
-*Louis Deschênes, Hélène Veillette* (2025). **Journal of cutaneous medicine and surgery**. Abstract · 0 citations · DOI: `10.1177/12034754241303119` — [Source](https://doi.org/10.1177/12034754241303119)
+- **`P-9660DCF2F5`** Louis Deschênes, Hélène Veillette (2025). *Skin Picking Disorder: A Canadian Retrospective Study of 83 Patients*. Journal of cutaneous medicine and surgery · 2 cites · `10.1177/12034754241303119` ([Source](https://doi.org/10.1177/12034754241303119))
+- **`P-CBC297407C`** Kolc KL, Dyason KM, Grisham JR et al. (2026). *Clinician competencies and training needs for obsessive-compulsive and related disorders: survey of Australian mental health clinicians*. Australian journal of psychology · 0 cites · `10.1080/00049530.2026.2757893` ([Source](https://doi.org/10.1080/00049530.2026.2757893))

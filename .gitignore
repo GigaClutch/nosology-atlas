@@ -13,8 +13,9 @@ build/
 .env
 .env.local
 
-# Runtime caches & generated databases (server auto-seeds atlas.db cleanly on first boot)
+# Runtime caches, local PDFs & generated databases (server auto-seeds atlas.db cleanly on first boot)
 data/cache/
+data/local_pdfs/
 data/*.db
 data/*.db-wal
 data/*.db-shm

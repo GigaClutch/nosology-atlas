@@ -6,8 +6,10 @@ run_id: "wave0_pyromania"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 63.7
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 84.2
-generated_from_sha256: "c2ea0b9408d0dd33fbbff285dd93992d095e1f2ebc912ef29a89cbf5c2cb7148"
+generated_from_sha256: "0dafc4820c580b897bb5b8cbfa6482adbf84a7f2f79db17f7e4c304f7da58034"
 computed_at: "2026-12-28T21:31:29.698185+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:31:29.698185+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 42 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 63.7 / 100 (300 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

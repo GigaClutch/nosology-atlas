@@ -5,10 +5,12 @@ name: "Panic Disorder"
 run_id: "wave0_panic_disord"
 validity_index: 66.7
 controversy_index: 92.1
-cross_discipline_index: 61.1
-weird_pct: 92.7
-generated_from_sha256: "db3aea9f6189a4702ea8814e21a5c9d7452e1ce27f08e3116fba2a2c4d8eac0a"
-computed_at: "2026-12-28T21:22:25.892384+00:00"
+cross_discipline_index: 62.5
+research_depth_score: 99.9
+research_depth_tier: "Comprehensive"
+weird_pct: 87.5
+generated_from_sha256: "0dad3e633b32933df496c72c2723771c9b0adadb3a298834d02f5550711455da"
+computed_at: "2026-12-29T14:04:47.461562+00:00"
 ---
 
 # Panic Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:22:25.892384+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 297 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 30 (10.1%) |
 | Median Empirical Sample N | 3021 |
+| Research Depth Score | 99.9 / 100 (Comprehensive) |
 | Corpus Validity Index | 66.7 / 100 |
 | Corpus Controversy Index | 92.1 / 100 |
-| Interdisciplinary Cohesion | 61.1 / 100 (368 resolved links) |
-| WEIRD Institutional Share | 92.7% WEIRD / 7.3% Non-WEIRD |
+| Interdisciplinary Cohesion | 62.5 / 100 (1260 resolved links) |
+| BPS Framing Divergence | 49.6 / 100 |
+| WEIRD Institutional Share | 87.5% WEIRD / 12.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,41 +47,42 @@ computed_at: "2026-12-28T21:22:25.892384+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 22 |
-| 1970s | 21 |
-| 1980s | 1,542 |
-| 1990s | 5,593 |
-| 2000s | 10,775 |
-| 2010s | 24,955 |
-| 2020s | 36,386 |
+| Pre-1970 | 3 |
+| 1970s | 9 |
+| 1980s | 1,024 |
+| 1990s | 3,563 |
+| 2000s | 4,120 |
+| 2010s | 4,137 |
+| 2020s | 2,839 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 19 |
-| Epidemiological Cohort | 8 |
-| Meta Analysis | 7 |
-| Philosophical Conceptual | 6 |
-| Qualitative | 2 |
-| Neuroimaging | 1 |
-| Systematic Review | 1 |
+| Review Or Commentary | 154 |
+| Meta Analysis | 41 |
+| Epidemiological Cohort | 41 |
+| Systematic Review | 20 |
+| Qualitative | 17 |
+| Philosophical Conceptual | 7 |
+| Neuroimaging | 6 |
+| Rct | 6 |
+| Historical | 4 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.5 | `baseline_nosology` |
-| Specific Phobia | `COMORBID_WITH` | OR 3.4 | `baseline_nosology` |
-| Depersonalization/Derealization Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |
-| Social Anxiety Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
-| Separation Anxiety Disorder | `COMORBID_WITH` | OR 3.9 | `baseline_nosology` |
 | Bipolar II Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Peripartum / Postpartum Depression | `COMORBID_WITH` | 56% | `literature_verified` |
+| Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.5 | `literature_verified` |
 | Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Persistent Depressive Disorder (Dysthymia) | `COMORBID_WITH` | 56% | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 32.2% | `literature_verified` |
 | Major Depressive Disorder | `COMORBID_WITH` | OR 4.8 | `literature_verified` |
 | Agoraphobia | `COMORBID_WITH` | OR 14.5 | `literature_verified` |

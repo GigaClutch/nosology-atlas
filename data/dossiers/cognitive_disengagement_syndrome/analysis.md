@@ -6,8 +6,10 @@ run_id: "wave0_cognitive_di"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 65.0
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 90.2
-generated_from_sha256: "57a2e68ef03869a9d7b7f54a711c60e7efce86e7c7dce303defb5fe1cce8db91"
+generated_from_sha256: "bc719c5efce379ee8d90b0cba4c52a433089b2dffec5bb0194c80390c7011fc9"
 computed_at: "2026-12-29T08:52:01.593839+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-29T08:52:01.593839+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 42 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 65.0 / 100 (532 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.2% WEIRD / 9.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

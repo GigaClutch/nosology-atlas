@@ -54,6 +54,9 @@ def export_static_site(
     else:
         dossier_store = DossierStore()
 
+    if dossier_store.root_dir.exists():
+        atlas_db.sync_dossiers_from_disk(dossier_store)
+
     target = Path(out_dir or (ROOT_DIR / "dist-static")).resolve()
     if target.exists():
         shutil.rmtree(target)
@@ -99,6 +102,13 @@ def export_static_site(
     }
     (static_data / "atlas.json").write_text(
         json.dumps(atlas_payload, ensure_ascii=False), encoding="utf-8"
+    )
+
+    from backend.agents.interdisciplinary import compute_interdisciplinary_atlas
+
+    interdisciplinary_payload = compute_interdisciplinary_atlas(atlas_db, dossier_store)
+    (static_data / "interdisciplinary.json").write_text(
+        json.dumps(interdisciplinary_payload, ensure_ascii=False), encoding="utf-8"
     )
 
     exported_dossiers = 0

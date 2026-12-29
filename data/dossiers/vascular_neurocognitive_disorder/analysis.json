@@ -11,8 +11,8 @@
       "full_text_count": 13,
       "abstract_only_count": 31,
       "full_text_pct": 29.5,
-      "total_citations": 157232,
-      "median_citations": 69.5,
+      "total_citations": 159603,
+      "median_citations": 184.0,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1984,
@@ -358,8 +358,26 @@
     "epistemic_distribution": {},
     "validity_index": 55.0,
     "controversy_index": 50.0,
+    "research_depth": null,
     "comorbidity_updates": [],
     "computed_at": "2026-12-28T21:28:39.192380+00:00"
   },
-  "verified_edges": []
+  "verified_edges": [
+    {
+      "id": "alzheimers_neurocognitive_disorder__comorbid_with__vascular_neurocognitive_disorder",
+      "source_id": "alzheimers_neurocognitive_disorder",
+      "target_id": "vascular_neurocognitive_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 6.0,
+      "co_occurrence_pct": 45.0,
+      "directionality": "bidirectional",
+      "description": "Identified as a major aging-related dementing condition requiring distinction from AD.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-49A9EE44B5"
+      ],
+      "updated_at": "2026-12-29T09:05:15.790447+00:00"
+    }
+  ]
 }

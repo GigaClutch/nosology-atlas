@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "paranoid_personality_disorder"
 name: "Paranoid Personality Disorder"
-run_id: "wave0_paranoid_per"
+run_id: "survey_paranoid_per"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 61.3
-weird_pct: 79.1
-generated_from_sha256: "49fbc5dcc313a3e459966a964e4982fa6d1a60e103ab3cf74ca7a5975d4ff91d"
-computed_at: "2026-12-28T21:17:07.661648+00:00"
+cross_discipline_index: 84.8
+research_depth_score: 67.5
+research_depth_tier: "Moderate"
+weird_pct: 79.8
+generated_from_sha256: "59c7dd74bb8a92e04ba4fbea58450d3ba06ee5205ec315b82d99d21491ab3e62"
+computed_at: "2026-12-29T14:26:24.060555+00:00"
 ---
 
 # Paranoid Personality Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:17:07.661648+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 131 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 19 (14.5%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 67.5 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 61.3 / 100 (253 resolved links) |
-| WEIRD Institutional Share | 79.1% WEIRD / 20.9% Non-WEIRD |
+| Interdisciplinary Cohesion | 84.8 / 100 (532 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 79.8% WEIRD / 20.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,26 +40,23 @@ computed_at: "2026-12-28T21:17:07.661648+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 11 |
-| 1970s | 12 |
-| 1980s | 50 |
-| 1990s | 184 |
-| 2000s | 441 |
-| 2010s | 863 |
-| 2020s | 1,017 |
+| 1980s | 5 |
+| 1990s | 24 |
+| 2000s | 29 |
+| 2010s | 45 |
+| 2020s | 34 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 15 |
-| Qualitative | 11 |
-| Epidemiological Cohort | 6 |
-| Historical | 3 |
-| Philosophical Conceptual | 3 |
-| Systematic Review | 2 |
+| Review Or Commentary | 82 |
+| Qualitative | 22 |
+| Epidemiological Cohort | 10 |
+| Historical | 8 |
+| Philosophical Conceptual | 6 |
 | Rct | 2 |
-| Meta Analysis | 2 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

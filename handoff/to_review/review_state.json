@@ -1,0 +1,14 @@
+{
+  "items": {
+    "hoarding_disorder": {
+      "slug": "hoarding_disorder",
+      "name": "Hoarding Disorder",
+      "review_status": "exported_stage1",
+      "papers_surveyed": 265,
+      "core_packet_size": 44,
+      "bundle_stage1": "handoff/outbox/hoarding_disorder/01_extraction_bundle.md",
+      "next_action": "Run 01_extraction_bundle.md in Gemini/Claude -> drop `hoarding_disorder.extractions.json` into `handoff/to_review/`"
+    }
+  },
+  "updated_at": "2026-12-29T14:44:22.229646+00:00"
+}

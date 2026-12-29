@@ -6,8 +6,10 @@ run_id: "wave0_kleptomania"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 64.5
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 68.3
-generated_from_sha256: "3f020fe03acb6ca7eb5070574adf9a927af4b283f5a5bc7f9d7971a63d8b9ec0"
+generated_from_sha256: "232e0ce3b15db5141b2ce891ec67c8ce2fbd90dae2f6fe0fd25309e41f08138c"
 computed_at: "2026-12-28T21:27:53.113844+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:27:53.113844+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 64.5 / 100 (301 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 68.3% WEIRD / 31.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

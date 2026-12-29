@@ -5,10 +5,12 @@ name: "Borderline Personality Disorder"
 run_id: "wave0_borderline_p"
 validity_index: 74.4
 controversy_index: 89.1
-cross_discipline_index: 57.1
-weird_pct: 97.7
-generated_from_sha256: "7cfb3a9953b86ef96a7dfe22540c58bae43477da4f276335ba2666d933560428"
-computed_at: "2026-12-29T08:50:16.190126+00:00"
+cross_discipline_index: 59.3
+research_depth_score: 96.1
+research_depth_tier: "Comprehensive"
+weird_pct: 97.2
+generated_from_sha256: "85b595e3f198e56cfc29d47d61303b4ba5803d68db5e259ccf24747467b95186"
+computed_at: "2026-12-29T14:06:48.907527+00:00"
 ---
 
 # Borderline Personality Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-29T08:50:16.190126+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 13 (29.5%) |
+| Total Cataloged Works | 187 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 28 (15.0%) |
 | Median Empirical Sample N | 174 |
+| Research Depth Score | 96.1 / 100 (Comprehensive) |
 | Corpus Validity Index | 74.4 / 100 |
 | Corpus Controversy Index | 89.1 / 100 |
-| Interdisciplinary Cohesion | 57.1 / 100 (333 resolved links) |
-| WEIRD Institutional Share | 97.7% WEIRD / 2.3% Non-WEIRD |
+| Interdisciplinary Cohesion | 59.3 / 100 (440 resolved links) |
+| BPS Framing Divergence | 43.4 / 100 |
+| WEIRD Institutional Share | 97.2% WEIRD / 2.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,45 +47,39 @@ computed_at: "2026-12-29T08:50:16.190126+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 97 |
-| 1970s | 274 |
-| 1980s | 1,317 |
-| 1990s | 2,293 |
-| 2000s | 6,562 |
-| 2010s | 20,417 |
-| 2020s | 37,042 |
+| 1970s | 3 |
+| 1980s | 288 |
+| 1990s | 654 |
+| 2000s | 1,637 |
+| 2010s | 3,584 |
+| 2020s | 3,518 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 19 |
-| Meta Analysis | 7 |
-| Epidemiological Cohort | 4 |
-| Philosophical Conceptual | 4 |
-| Qualitative | 4 |
-| Systematic Review | 3 |
-| Rct | 2 |
-| Neuroimaging | 1 |
+| Review Or Commentary | 96 |
+| Qualitative | 26 |
+| Meta Analysis | 15 |
+| Epidemiological Cohort | 13 |
+| Philosophical Conceptual | 11 |
+| Systematic Review | 10 |
+| Rct | 7 |
+| Neuroimaging | 5 |
+| Historical | 4 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Complex Post-Traumatic Stress Disorder | `DIFFERENTIAL_BOUNDARY` | OR 7.5 | `baseline_nosology` |
 | Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Non-Suicidal Self-Injury Disorder | `COMORBID_WITH` | OR 8.8 | `baseline_nosology` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 6.8 | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.4 | `literature_verified` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 5.2 | `baseline_nosology` |
-| Bulimia Nervosa | `COMORBID_WITH` | OR 4.1 | `baseline_nosology` |
-| Antisocial Personality Disorder | `COMORBID_WITH` | OR 5.0 | `baseline_nosology` |
-| Narcissistic Personality Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
-| Nightmare Disorder | `COMORBID_WITH` | OR 4.2 | `baseline_nosology` |
-| Histrionic Personality Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
 | Alcohol Use Disorder | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
 | Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Avoidant Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Major Depressive Disorder | `COMORBID_WITH` | OR 6.8 | `literature_verified` |
+| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.4 | `literature_verified` |
 | Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Somatic Symptom Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 56% | `literature_verified` |
 | Bipolar II Disorder | `COMORBID_WITH` | OR 5.6 | `literature_verified` |

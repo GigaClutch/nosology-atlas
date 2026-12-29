@@ -256,6 +256,7 @@ class OpenAlexClient:
         if settings.openalex_api_key.strip():
             headers["Authorization"] = f"Bearer {settings.openalex_api_key.strip()}"
         self._headers = headers
+        self._budget_exhausted = False
 
     def _cache_file(self, endpoint: str, params: dict[str, Any]) -> Path:
         digest = hashlib.sha256(
@@ -272,6 +273,9 @@ class OpenAlexClient:
         if cache_path.exists():
             return json.loads(cache_path.read_text(encoding="utf-8"))
 
+        if self._budget_exhausted:
+            raise _OpenAlexBudgetExhausted("OpenAlex daily budget exhausted; using Europe PMC + PubMed + SEP.")
+
         url = f"{OPENALEX_BASE}/{endpoint.lstrip('/')}"
         last_err: Exception | None = None
         async with httpx.AsyncClient(timeout=30.0, headers=self._headers) as client:
@@ -279,9 +283,10 @@ class OpenAlexClient:
                 try:
                     resp = await client.get(url, params=req_params)
                     if resp.status_code == 429:
-                        if "Insufficient budget" in resp.text:
+                        if "Insufficient budget" in resp.text or "daily_budget" in resp.text:
+                            self._budget_exhausted = True
                             raise _OpenAlexBudgetExhausted(
-                                "OpenAlex unkeyed IP budget exhausted; falling back to NCBI PubMed/PMC."
+                                "OpenAlex daily budget exhausted; falling back cleanly to Europe PMC / PubMed."
                             )
                         await asyncio.sleep(1.5 * (attempt + 1))
                         continue
@@ -304,6 +309,7 @@ class OpenAlexClient:
         query: str,
         *,
         per_page: int = 15,
+        page: int = 1,
         sort: str = "relevance_score:desc",
         from_year: int | None = None,
         extra_filter: str = "",
@@ -313,28 +319,78 @@ class OpenAlexClient:
             filters.append(f"from_publication_date:{from_year}-01-01")
         if extra_filter:
             filters.append(extra_filter)
-        params = {
+        params: dict[str, Any] = {
             "search": query,
             "filter": ",".join(filters),
             "sort": sort,
-            "per-page": min(per_page, 50),
+            "per-page": min(per_page, 100),
             "select": (
                 "id,doi,ids,title,publication_year,cited_by_count,open_access,"
                 "primary_location,authorships,primary_topic,topics,abstract_inverted_index,"
                 "referenced_works,type"
             ),
         }
+        if page > 1:
+            params["page"] = page
         try:
             data = await self._get("works", params)
             return list(data.get("results") or [])
         except Exception:
             return []
 
+    async def search_works_precise(
+        self,
+        title_abs_query: str,
+        *,
+        per_page: int = 50,
+        pages: int = 1,
+        sort: str = "cited_by_count:desc",
+        from_year: int | None = None,
+        extra_filter: str = "",
+    ) -> list[dict[str, Any]]:
+        """High-precision OpenAlex search scoped strictly to `title_and_abstract.search`.
+
+        Eliminates off-topic full-text citation noise while supporting up to 100 works/page.
+        """
+        # Strip commas inside the query clause because OpenAlex uses commas to separate filter terms
+        safe_clause = re.sub(r",+", " ", title_abs_query).strip()
+        filters = [f"title_and_abstract.search:{safe_clause}", "type:article|review|book-chapter"]
+        if from_year:
+            filters.append(f"from_publication_date:{from_year}-01-01")
+        if extra_filter:
+            filters.append(extra_filter)
+
+        filter_str = ",".join(filters)
+        all_works: list[dict[str, Any]] = []
+        capped_per_page = min(per_page, 100)
+        for p_num in range(1, max(1, pages) + 1):
+            params: dict[str, Any] = {
+                "filter": filter_str,
+                "sort": sort,
+                "per-page": capped_per_page,
+                "select": (
+                    "id,doi,ids,title,publication_year,cited_by_count,open_access,"
+                    "primary_location,authorships,primary_topic,topics,abstract_inverted_index,"
+                    "referenced_works,type"
+                ),
+            }
+            if p_num > 1:
+                params["page"] = p_num
+            try:
+                data = await self._get("works", params)
+                batch = list(data.get("results") or [])
+                all_works.extend(batch)
+                if len(batch) < capped_per_page:
+                    break
+            except Exception:
+                break
+        return all_works
+
     async def fetch_publication_years_histogram(self, term: str) -> dict[int, int]:
         """Fetch real global OpenAlex publication counts by year for a diagnosis term."""
+        safe_term = re.sub(r",+", " ", term).strip()
         params = {
-            "search": f'"{term}"',
-            "filter": "type:article|review,from_publication_date:1950-01-01",
+            "filter": f'title_and_abstract.search:"{safe_term}",type:article|review,from_publication_date:1950-01-01',
             "group_by": "publication_year",
         }
         try:
@@ -352,7 +408,7 @@ class OpenAlexClient:
                 continue
         return out
 
-    async def resolve_work_disciplines(self, openalex_ids: list[str], max_ids: int = 250) -> dict[str, str]:
+    async def resolve_work_disciplines(self, openalex_ids: list[str], max_ids: int = 650) -> dict[str, str]:
         """Batch-resolve OpenAlex IDs (from referenced_works) into primary disciplines.
 
         Used by Agent 5 to compute the empirical cross-discipline citation matrix.
@@ -363,6 +419,7 @@ class OpenAlexClient:
 
         resolved: dict[str, str] = {}
         batch_size = 50
+        delay = 0.05 if settings.openalex_api_key.strip() else 0.12
         for start in range(0, len(unique_ids), batch_size):
             batch = unique_ids[start : start + batch_size]
             filter_val = "openalex:" + "|".join(batch)
@@ -382,5 +439,5 @@ class OpenAlexClient:
                 if wid:
                     primary, _ = classify_openalex_discipline(work)
                     resolved[wid] = primary
-            await asyncio.sleep(0.12)
+            await asyncio.sleep(delay)
         return resolved

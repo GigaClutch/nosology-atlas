@@ -187,6 +187,12 @@ class PipelineOrchestrator:
             bps_bio=manifest.bps_overall.bio if manifest.bps_overall else None,
             bps_psycho=manifest.bps_overall.psycho if manifest.bps_overall else None,
             bps_social=manifest.bps_overall.social if manifest.bps_overall else None,
+            interdisciplinary_cohesion=manifest.interdisciplinary_cohesion,
+            weird_pct=manifest.weird_pct,
+            paper_count=manifest.paper_count,
+            extracted_count=manifest.extracted_count,
+            research_depth_score=manifest.research_depth_score,
+            research_depth_tier=manifest.research_depth_tier,
         )
 
     # ------------------------------------------------------------------

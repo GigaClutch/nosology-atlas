@@ -5,10 +5,12 @@ name: "Social Anxiety Disorder"
 run_id: "wave0_social_anxie"
 validity_index: 69.0
 controversy_index: 95.0
-cross_discipline_index: 69.6
-weird_pct: 87.8
-generated_from_sha256: "00a2a8200799a9ff59bde4f260bd9ce5eef55abef20d2d2aa1677d787874a227"
-computed_at: "2026-12-28T21:15:44.230055+00:00"
+cross_discipline_index: 57.6
+research_depth_score: 98.7
+research_depth_tier: "Comprehensive"
+weird_pct: 84.4
+generated_from_sha256: "61a09534a7a9d2ae9accd52ba5d5d10fb25d11b96bf26fff43e14894643f679b"
+computed_at: "2026-12-29T14:03:01.442796+00:00"
 ---
 
 # Social Anxiety Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:15:44.230055+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 297 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 31 (10.4%) |
 | Median Empirical Sample N | 316 |
+| Research Depth Score | 98.7 / 100 (Comprehensive) |
 | Corpus Validity Index | 69.0 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 69.6 / 100 (375 resolved links) |
-| WEIRD Institutional Share | 87.8% WEIRD / 12.2% Non-WEIRD |
+| Interdisciplinary Cohesion | 57.6 / 100 (1463 resolved links) |
+| BPS Framing Divergence | 59.5 / 100 |
+| WEIRD Institutional Share | 84.4% WEIRD / 15.6% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,42 +47,43 @@ computed_at: "2026-12-28T21:15:44.230055+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 41 |
-| 1970s | 57 |
-| 1980s | 242 |
-| 1990s | 1,170 |
-| 2000s | 4,137 |
-| 2010s | 15,430 |
-| 2020s | 31,783 |
+| Pre-1970 | 30 |
+| 1980s | 5 |
+| 1990s | 39 |
+| 2000s | 911 |
+| 2010s | 2,837 |
+| 2020s | 2,709 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 12 |
-| Meta Analysis | 10 |
-| Epidemiological Cohort | 9 |
-| Qualitative | 5 |
-| Philosophical Conceptual | 4 |
-| Neuroimaging | 2 |
-| Systematic Review | 2 |
+| Review Or Commentary | 143 |
+| Epidemiological Cohort | 46 |
+| Meta Analysis | 40 |
+| Qualitative | 19 |
+| Systematic Review | 18 |
+| Neuroimaging | 15 |
+| Rct | 7 |
+| Philosophical Conceptual | 6 |
+| Historical | 2 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Avoidant Personality Disorder | `SPECTRUM_OF` | OR 18.0 | `baseline_nosology` |
-| Selective Mutism | `SPECTRUM_OF` | OR 16.0 | `baseline_nosology` |
+| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 92.5% | `literature_verified` |
+| Gaming Disorder (Internet Gaming Disorder) | `COMORBID_WITH` | 85% | `literature_verified` |
 | Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 80% | `literature_verified` |
-| Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
 | Specific Phobia | `COMORBID_WITH` | 72% | `literature_verified` |
-| Body Dysmorphic Disorder | `COMORBID_WITH` | OR 4.4 | `baseline_nosology` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 2.8 | `baseline_nosology` |
 | Major Depressive Disorder | `COMORBID_WITH` | OR 4.5 | `literature_verified` |
 | Bipolar II Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.2 | `literature_verified` |
+| Somatic Symptom Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Avoidant Personality Disorder | `COMORBID_WITH` | 41.5% | `literature_verified` |
 | Selective Mutism | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 6.5% | `literature_verified` |

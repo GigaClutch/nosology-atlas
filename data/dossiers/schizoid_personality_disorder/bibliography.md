@@ -2,155 +2,136 @@
 doc_type: "bibliography"
 diagnosis_id: "schizoid_personality_disorder"
 name: "Schizoid Personality Disorder"
-paper_count: 43
+paper_count: 103
 extracted_count: 0
-full_text_count: 10
-generated_from_sha256: "247d7ebfbb17f07ab5cf01e7127a7b8e1155e001c750f90584640cee081a6238"
+full_text_count: 12
+generated_from_sha256: "152d0d25c170c7512f586aabb08fb76234bab73a416b489c0e6be3888e14c5a6"
 ---
 
 # Schizoid Personality Disorder — Verified Bibliography & Source Catalog
 
-Total verified works: **43** · Extracted: **0** · Open-access full texts: **10**
+Total verified works: **103** · Extracted: **0** · Open-access full texts: **12**
 
-## Psychiatry & Clinical Medicine (3) {#psychiatry}
+## Psychiatry & Clinical Medicine (63) {#psychiatry}
 
-### `P-4649AF50A3` The current conceptualization of negative symptoms in schizophrenia
-*Stephen R. Marder, Silvana Galderisi* (2017). **World Psychiatry**. Abstract · 696 citations · DOI: `10.1002/wps.20385` — [Source](https://doi.org/10.1002/wps.20385)
+- **`P-A4B22BB473`** Arciniegas DB (2015). *Psychosis*. Continuum (Minneapolis, Minn.) · 146 cites · `10.1212/01.con.0000466662.89908.e7` ([Source](https://doi.org/10.1212/01.con.0000466662.89908.e7))
+- **`P-0778C05AF5`** Corruble E, Ginestet D, Guelfi JD (1996). *Comorbidity of personality disorders and unipolar major depression: a review*. Journal of affective disorders · 106 cites · `10.1016/0165-0327(95)00091-7` ([Source](https://doi.org/10.1016/0165-0327(95)00091-7))
+- **`P-67C0786EAF`** Colli A, Tanzilli A, Dimaggio G et al. (2014). *Patient personality and therapist response: an empirical investigation*. The American journal of psychiatry · 95 cites · `10.1176/appi.ajp.2013.13020224` ([Source](https://doi.org/10.1176/appi.ajp.2013.13020224))
+- **`P-1002895907`** Ross SR, Lutz CJ, Bailley SE (2002). *Positive and negative symptoms of schizotypy and the Five-factor model: a domain and facet level analysis*. Journal of personality assessment · 93 cites · `10.1207/s15327752jpa7901_04` ([Source](https://doi.org/10.1207/s15327752jpa7901_04))
+- **`P-6019C838BC`** Mulder RT, Joyce PR, Frampton CM et al. (2006). *Six months of treatment for depression: outcome and predictors of the course of illness*. The American journal of psychiatry · 80 cites · `10.1176/appi.ajp.163.1.95` ([Source](https://doi.org/10.1176/appi.ajp.163.1.95))
+- **`P-EF448E7771`** H W Hoek, E Susser, K A Buck et al. (1996). *Schizoid personality disorder after prenatal exposure to famine*. The American journal of psychiatry · 78 cites · `10.1176/ajp.153.12.1637` ([Source](https://doi.org/10.1176/ajp.153.12.1637))
+- **`P-B9CD266717`** Chavira DA, Shipon-Blum E, Hitchcock C et al. (2007). *Selective mutism and social anxiety disorder: all in the family?*. Journal of the American Academy of Child and Adolescent Psychiatry · 51 cites · `10.1097/chi.0b013e318149366a` ([Source](https://doi.org/10.1097/chi.0b013e318149366a))
+- **`P-05CE21AFC1`** Ayerbe L, Forgnone I, Foguet-Boreu Q et al. (2018). *Disparities in the management of cardiovascular risk factors in patients with psychiatric disorders: a systematic review and meta-analysis*. Psychological medicine · 49 cites · `10.1017/s0033291718000302` ([Source](https://doi.org/10.1017/s0033291718000302))
+- **`P-B3FF5830FF`** Chang CJ, Chen WJ, Liu SK et al. (2002). *Morbidity risk of psychiatric disorders among the first degree relatives of schizophrenia patients in Taiwan*. Schizophrenia bulletin · 47 cites · `10.1093/oxfordjournals.schbul.a006947` ([Source](https://doi.org/10.1093/oxfordjournals.schbul.a006947))
+- **`P-790D8C90EF`** Lampe L, Malhi GS (2018). *Avoidant personality disorder: current insights*. Psychology research and behavior management · 44 cites · `10.2147/prbm.s121073` ([Source](https://doi.org/10.2147/prbm.s121073))
+- **`P-FE9C44DB8D`** Battaglia M, Bernardeschi L, Franchini L et al. (1995). *A family study of schizotypal disorder*. Schizophrenia bulletin · 44 cites · `10.1093/schbul/21.1.33` ([Source](https://doi.org/10.1093/schbul/21.1.33))
+- **`P-D3BBDA2240`** Tantam D (1988). *Lifelong eccentricity and social isolation. II: Asperger's syndrome or schizoid personality disorder?*. The British journal of psychiatry : the journal of mental science · 44 cites · `10.1192/bjp.153.6.783` ([Source](https://doi.org/10.1192/bjp.153.6.783))
+- **`P-D4FAE0F836`** Hadar-Shoval D, Elyoseph Z, Lvovsky M (2023). *The plasticity of ChatGPT's mentalizing abilities: personalization for personality structures*. Frontiers in psychiatry · 37 cites · `10.3389/fpsyt.2023.1234397` ([Source](https://doi.org/10.3389/fpsyt.2023.1234397))
+- **`P-A35CB3C463`** Maier W, Lichtermann D, Minges J et al. (1994). *Personality disorders among the relatives of schizophrenia patients*. Schizophrenia bulletin · 37 cites · `10.1093/schbul/20.3.481` ([Source](https://doi.org/10.1093/schbul/20.3.481))
+- **`P-426ADA2185`** Ford TC, Crewther DP (2014). *Factor Analysis Demonstrates a Common Schizoidal Phenotype within Autistic and Schizotypal Tendency: Implications for Neuroscientific Studies*. Frontiers in psychiatry · 34 cites · `10.3389/fpsyt.2014.00117` ([Source](https://doi.org/10.3389/fpsyt.2014.00117))
+- **`P-E129DD9369`** Simoni-Wastila L, Ross-Degnan D, Mah C et al. (2004). *A retrospective data analysis of the impact of the New York triplicate prescription program on benzodiazepine use in medicaid patients with chronic psychiatric and neurologic disorders*. Clinical therapeutics · 34 cites · `10.1016/s0149-2918(04)90030-6` ([Source](https://doi.org/10.1016/s0149-2918(04)90030-6))
+- **`P-5C51819F30`** J Hebebrand, K Henninghausen, S Nau et al. (1997). *Low body weight in male children and adolescents with schizoid personality disorder or Asperger's disorder*. Acta psychiatrica Scandinavica · 23 cites · `10.1111/j.1600-0447.1997.tb09906.x` ([Source](https://doi.org/10.1111/j.1600-0447.1997.tb09906.x))
+- **`P-4C2AFABC78`** Fischer-Kern M, Tmej A, Kapusta ND et al. (2008). *[The capacity for mentalization in depressive patients: a pilot study]*. Zeitschrift fur Psychosomatische Medizin und Psychotherapie · 22 cites · `10.13109/zptm.2008.54.4.368` ([Source](https://doi.org/10.13109/zptm.2008.54.4.368))
+- **`P-487B8AABD6`** Bailey B, West KY, Widiger TA et al. (1993). *The convergent and discriminant validity of the Chapman Scales*. Journal of personality assessment · 21 cites · `10.1207/s15327752jpa6101_9` ([Source](https://doi.org/10.1207/s15327752jpa6101_9))
+- **`P-03045FA436`** Koch J, Berner W, Hill A et al. (2011). *Sociodemographic and diagnostic characteristics of homicidal and nonhomicidal sexual offenders*. Journal of forensic sciences · 20 cites · `10.1111/j.1556-4029.2011.01933.x` ([Source](https://doi.org/10.1111/j.1556-4029.2011.01933.x))
+- **`P-046D7F655A`** Brieger P, Sommer S, Blöink F et al. (2000). *The relationship between five-factor personality measurements and ICD-10 personality disorder dimensions: results from a sample of 229 subjects*. Journal of personality disorders · 20 cites · `10.1521/pedi.2000.14.3.282` ([Source](https://doi.org/10.1521/pedi.2000.14.3.282))
+- **`P-4A5C5AA358`** Rausch JL, Sirota EL, Londino DL et al. (2005). *Open-label risperidone for Asperger's disorder: negative symptom spectrum response*. The Journal of clinical psychiatry · 18 cites · `10.4088/jcp.v66n1216` ([Source](https://doi.org/10.4088/jcp.v66n1216))
+- **`P-4A2AD57DFC`** Pfohl B, Winokur G (1983). *The micropsychopathology of hebephrenic/catatonic schizophrenia*. The Journal of nervous and mental disease · 16 cites · `10.1097/00005053-198305000-00006` ([Source](https://doi.org/10.1097/00005053-198305000-00006))
+- **`P-0124F12497`** Scheeringa MS (2001). *The differential diagnosis of impaired reciprocal social interaction in children: a review of disorders*. Child psychiatry and human development · 14 cites · `10.1023/a:1017511714145` ([Source](https://doi.org/10.1023/a:1017511714145))
+- **`P-54056143BC`** Carbone JT, Holzer KJ, Vaughn MG et al. (2020). *Homicidal Ideation and Forensic Psychopathology: Evidence From the 2016 Nationwide Emergency Department Sample (NEDS)*. Journal of forensic sciences · 13 cites · `10.1111/1556-4029.14156` ([Source](https://doi.org/10.1111/1556-4029.14156))
+- **`P-F1D179A576`** Booules-Katri TM, Pedreño C, Navarro JB et al. (2019). *Theory of Mind (ToM) Performance in High Functioning Autism (HFA) and Schizotypal-Schizoid Personality Disorders (SSPD) Patients*. Journal of autism and developmental disorders · 12 cites · `10.1007/s10803-019-04058-1` ([Source](https://doi.org/10.1007/s10803-019-04058-1))
+- **`P-FF4F77B7CD`** Jansson I, Hesse M, Fridell M (2008). *Personality disorder features as predictors of symptoms five years post-treatment*. The American journal on addictions · 12 cites · `10.1080/10550490802019725` ([Source](https://doi.org/10.1080/10550490802019725))
+- **`P-1951CEC051`** Hicklin J, Widiger TA (2000). *Convergent validity of alternative MMPI-2 personality disorder scales*. Journal of personality assessment · 12 cites · `10.1207/s15327752jpa7503_10` ([Source](https://doi.org/10.1207/s15327752jpa7503_10))
+- **`P-BE54C6FE1E`** Coolidge FL, Estey AJ, Segal DL et al. (2013). *Are alexithymia and schizoid personality disorder synonymous diagnoses?*. Comprehensive psychiatry · 11 cites · `10.1016/j.comppsych.2012.07.005` ([Source](https://doi.org/10.1016/j.comppsych.2012.07.005))
+- **`P-F494CBF103`** Rosenthal M, Stelian J, Wagner J et al. (1999). *Diogenes syndrome and hoarding in the elderly: case reports*. The Israel journal of psychiatry and related sciences · 11 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/10389361/))
+- **`P-A330A8B43B`** Lyon N, Satz P (1991). *Left turning (swivel) in medicated chronic schizophrenic patients*. Schizophrenia research · 11 cites · `10.1016/0920-9964(91)90010-o` ([Source](https://doi.org/10.1016/0920-9964(91)90010-o))
+- **`P-B3C526EB19`** Lyon N, Gerlach J (1988). *Perseverative structuring of responses by schizophrenic and affective disorder patients*. Journal of psychiatric research · 11 cites · `10.1016/0022-3956(88)90035-0` ([Source](https://doi.org/10.1016/0022-3956(88)90035-0))
+- **`P-FC09913917`** Y Levi-Belz, Y Gvion, U Levi et al. (2019). *Beyond the mental pain: A case-control study on the contribution of schizoid personality disorder symptoms to medically serious suicide attempts*. Comprehensive psychiatry · 10 cites · `10.1016/j.comppsych.2019.02.005` ([Source](https://doi.org/10.1016/j.comppsych.2019.02.005))
+- **`P-A9C4CC3576`** Collazzoni A, Ciocca G, Limoncin E et al. (2017). *Mating Strategies and Sexual Functioning in Personality Disorders: A Comprehensive Review of Literature*. Sexual medicine reviews · 10 cites · `10.1016/j.sxmr.2017.03.009` ([Source](https://doi.org/10.1016/j.sxmr.2017.03.009))
+- **`P-5BD9250AE1`** Mété D, Dafreville C, Paitel V et al. (2016). *[Aripiprazole, gambling disorder and compulsive sexuality]*. L'Encephale · 9 cites · `10.1016/j.encep.2016.01.003` ([Source](https://doi.org/10.1016/j.encep.2016.01.003))
+- **`P-6EADA043FB`** Unknown (1990). *Treatment outlines for paranoid, schizotypal and schizoid personality disorders. The Quality Assurance Project*. The Australian and New Zealand journal of psychiatry · 9 cites · `10.3109/00048679009077701` ([Source](https://doi.org/10.3109/00048679009077701))
+- **`P-4F9ADF4459`** Cook ML, Zhang Y, Constantino JN (2020). *On the Continuity Between Autistic and Schizoid Personality Disorder Trait Burden: A Prospective Study in Adolescence*. The Journal of nervous and mental disease · 8 cites · `10.1097/nmd.0000000000001105` ([Source](https://doi.org/10.1097/nmd.0000000000001105))
+- **`P-1F8EFBC55A`** Gharraee B, Shabani A, Masoumian S et al. (2022). *Psychometric Properties of Persian Version of Structured Clinical Interview for DSM-5 for Personality Disorders*. East Asian archives of psychiatry : official journal of the Hong Kong College of Psychiatrists = Dong Ya jing shen ke xue zhi : Xianggang jing shen ke yi xue yuan qi kan · 6 cites · `10.12809/eaap2208` ([Source](https://doi.org/10.12809/eaap2208))
+- **`P-AAB55B2B96`** Blanchard JJ, Aghevli M, Wilson A et al. (2010). *Developmental instability in social anhedonia: an examination of minor physical anomalies and clinical characteristics*. Schizophrenia research · 6 cites · `10.1016/j.schres.2009.10.028` ([Source](https://doi.org/10.1016/j.schres.2009.10.028))
+- **`P-CE2E359C06`** Moshe K, Iulian I, Seth K et al. (1994). *Clomipramine-induced tourettism in obsessive-compulsive disorder: clinical and theoretical implications*. Clinical neuropharmacology · 6 cites · `10.1097/00002826-199408000-00005` ([Source](https://doi.org/10.1097/00002826-199408000-00005))
+- **`P-C065B95338`** Hummelen B, Pedersen G, Wilberg T et al. (2015). *Poor Validity of the DSM-IV Schizoid Personality Disorder Construct as a Diagnostic Category*. Journal of personality disorders · 5 cites · `10.1521/pedi_2014_28_159` ([Source](https://doi.org/10.1521/pedi_2014_28_159))
+- **`P-DD7F34D2EC`** Leach G, Meloy JR (1999). *Serial murder of six victims by an African-American male*. Journal of forensic sciences · 5 cites · `10.1520/jfs12046j` ([Source](https://doi.org/10.1520/jfs12046j))
+- **`P-6788E76F5E`** Borroni S, Masci E, Franzoni C et al. (2021). *The Co-Occurrence of Trauma Related Disorder and Borderline Personality Disorder: AQ Study on a Clinical Sample of Patients Seeking Psychotherapy Treatment*. Psychiatry research · 4 cites · `10.1016/j.psychres.2020.113587` ([Source](https://doi.org/10.1016/j.psychres.2020.113587))
+- **`P-DE6C2FC2CB`** Kumbier E, Haack K, Herpertz SC (2008). *[Autism: exploring historical psychiatric and psychological concepts]*. Fortschritte der Neurologie-Psychiatrie · 3 cites · `10.1055/s-2008-1038229` ([Source](https://doi.org/10.1055/s-2008-1038229))
+- **`P-2F496EC042`** Kelly BD, Casey P, Dunn G et al. (2007). *The role of personality disorder in 'difficult to reach' patients with depression: findings from the ODIN study*. European psychiatry : the journal of the Association of European Psychiatrists · 3 cites · `10.1016/j.eurpsy.2006.07.003` ([Source](https://doi.org/10.1016/j.eurpsy.2006.07.003))
+- **`P-D5084F36C0`** Bogaerts S, Vanheule S, Desmet M (2006). *Personality disorders and romantic adult attachment: a comparison of secure and insecure attached child molesters*. International journal of offender therapy and comparative criminology · 3 cites · `10.1177/0306624x05278515` ([Source](https://doi.org/10.1177/0306624x05278515))
+- **`P-17D49C3E88`** Adamson TA (1993). *Psychiatric illness in first degree relatives of Nigerian schizophrenic and surgical control patients*. Tropical and geographical medicine · 3 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/8511815/))
+- **`P-78DA8990F1`** Kapfhammer HP (2017). *[The concept of schizoidia in psychiatry : From schizoidia to schizotypy and cluster A personality disorders]*. Neuropsychiatrie : Klinik, Diagnostik, Therapie und Rehabilitation : Organ der Gesellschaft Osterreichischer Nervenarzte und Psychiater · 2 cites · `10.1007/s40211-017-0237-y` ([Source](https://doi.org/10.1007/s40211-017-0237-y))
+- **`P-4387449A27`** Koch J, Modesitt T, Palmer M et al. (2016). *Review of pharmacologic treatment in cluster A personality disorders*. The mental health clinician · 2 cites · `10.9740/mhc.2016.03.75` ([Source](https://doi.org/10.9740/mhc.2016.03.75))
+- **`P-0B24703F5D`** Kavaler-Adler S (2004). *Anatomy of regret: a developmental view of the depressive position and a critical turn toward love and creativity in the transforming schizoid personality*. American journal of psychoanalysis · 2 cites · `10.1023/b:tajp.0000017991.56175.ea` ([Source](https://doi.org/10.1023/b:tajp.0000017991.56175.ea))
+- **`P-7F0954653E`** Torrico TJ, Madhanagopal N (2024). *Schizoid Personality Disorder*. Scholarly source · 1 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32644660/))
+- **`P-514EE3FE71`** Gharraee B, Shabani A, Masoumian S et al. (2021). *Psychometric Properties of the Persian Structured Clinical Interview for Personality Disorders of DSM-5-Personality Version (SCID-5-PD)*. Scholarly source · 1 cites · `10.21203/rs.3.rs-670472/v1` ([Source](https://doi.org/10.21203/rs.3.rs-670472/v1))
+- **`P-3E1ECEB0CB`** Clarke G (2012). *Failures of the 'moral defence' in the films Shutter Island, Inception and Memento: narcissism or schizoid personality disorder?*. The International journal of psycho-analysis · 1 cites · `10.1111/j.1745-8315.2011.00521.x` ([Source](https://doi.org/10.1111/j.1745-8315.2011.00521.x))
+- **`P-00AE825A49`** Pliska G (2010). *[Gottfried Benn and schizoidism]*. Der Nervenarzt · 1 cites · `10.1007/s00115-009-2859-1` ([Source](https://doi.org/10.1007/s00115-009-2859-1))
+- **`P-08048107AB`** Geiser F, Lieberz K (2000). *Schizoid and narcissistic features in personality structure diagnosis*. Psychopathology · 1 cites · `10.1159/000029114` ([Source](https://doi.org/10.1159/000029114))
+- **`P-A10A3A9D5A`** Yang W, Yang Z, Xi J et al. (2026). *Personality disorders and cardiometabolic diseases: A Mendelian randomization study*. Medicine · 0 cites · `10.1097/md.0000000000046702` ([Source](https://doi.org/10.1097/md.0000000000046702))
+- **`P-E738A0CDCD`** Torrico TJ, Jamil RT, Fleisher C et al. (2026). *Borderline Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28613633/))
+- **`P-17D823FBBA`** Jain L, Torrico TJ (2024). *Paranoid Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/39163470/))
+- **`P-576C7318B5`** Mitra P, Torrico TJ, Fluyau D (2024). *Narcissistic Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32310461/))
+- **`P-7F3652C467`** Hansen BJ, Thomas J, Torrico TJ (2024). *Dependent Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/39163425/))
+- **`P-BCA55DED1C`** Torrico TJ, Sapra A (2024). *Avoidant Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32644751/))
+- **`P-C13219976A`** Francois Z, Torrico TJ (2024). *Schizotypal Personality Disorder*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/38753930/))
+- **`P-3B0BE7B276`** Akella A, Moe K (2022). *Case Study on an Ethical Dilemma*. BJPsych open · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC9378250/))
 
-### `P-56982B58E4` Axis I and II Psychiatric Disorders After Traumatic Brain Injury: A 30-Year Follow-Up Study
-*Salla Koponen, Tero J. Taiminen, Raija I. Portin, Leena Himanen et al.* (2002). **American Journal of Psychiatry**. Abstract · 648 citations · DOI: `10.1176/appi.ajp.159.8.1315` — [Source](https://doi.org/10.1176/appi.ajp.159.8.1315)
+## Clinical Psychology (19) {#clinical_psychology}
 
-### `P-80D67B013E` The relationship between anxiety disorders and suicide attempts: findings from the National Epidemiologic Survey on Alcohol and Related Conditions
-*Josh Nepon, Shay‐Lee Belik, James M. Bolton, Jitender Sareen* (2010). **Depression and Anxiety**. OA Full Text · 494 citations · DOI: `10.1002/da.20674` — [Source](https://doi.org/10.1002/da.20674)
+- **`P-974A475ADC`** Brotto LA, Knudson G, Inskip J et al. (2010). *Asexuality: a mixed-methods approach*. Archives of sexual behavior · 98 cites · `10.1007/s10508-008-9434-x` ([Source](https://doi.org/10.1007/s10508-008-9434-x))
+- **`P-91FD54E111`** Jane JS, Oltmanns TF, South SC et al. (2007). *Gender bias in diagnostic criteria for personality disorders: an item response theory analysis*. Journal of abnormal psychology · 37 cites · `10.1037/0021-843x.116.1.166` ([Source](https://doi.org/10.1037/0021-843x.116.1.166))
+- **`P-3D7AE2310A`** Tantam D, Holmes D, Cordess C (1993). *Nonverbal expression in autism of Asperger type*. Journal of autism and developmental disorders · 25 cites · `10.1007/bf01066422` ([Source](https://doi.org/10.1007/bf01066422))
+- **`P-CBCF88C423`** Wolff S, Cull A (1986). *'Schizoid' personality and antisocial conduct: a retrospective case not study*. Psychological medicine · 18 cites · `10.1017/s0033291700010424` ([Source](https://doi.org/10.1017/s0033291700010424))
+- **`P-5279E2927C`** Akhtar S (1987). *Schizoid personality disorder: a synthesis of developmental, dynamic, and descriptive features*. American journal of psychotherapy · 15 cites · `10.1176/appi.psychotherapy.1987.41.4.499` ([Source](https://doi.org/10.1176/appi.psychotherapy.1987.41.4.499))
+- **`P-D54423EB05`** Simon AE, Keller P, Cattapan K (2021). *Commentary about social avoidance and its significance in adolescents and young adults*. Psychiatry research · 14 cites · `10.1016/j.psychres.2021.113718` ([Source](https://doi.org/10.1016/j.psychres.2021.113718))
+- **`P-A7AA79C89D`** Raine A, Allbutt J (1989). *Factors of schizoid personality*. The British journal of clinical psychology · 10 cites · `10.1111/j.2044-8260.1989.tb00809.x` ([Source](https://doi.org/10.1111/j.2044-8260.1989.tb00809.x))
+- **`P-8A3191710D`** Dierickx S, Dierckx E, Claes L et al. (2022). *Measuring Behavioral Inhibition and Behavioral Activation in Older Adults: Construct Validity of the Dutch BIS/BAS Scales*. Assessment · 8 cites · `10.1177/10731911211000123` ([Source](https://doi.org/10.1177/10731911211000123))
+- **`P-EF180E8AFC`** Declercq F, Meganck R, Audenaert K (2017). *A Case Study of Paternal Filicide-Suicide: Personality Disorder, Motives, and Victim Choice*. The Journal of psychology · 8 cites · `10.1080/00223980.2016.1211983` ([Source](https://doi.org/10.1080/00223980.2016.1211983))
+- **`P-CB32D76027`** Piñeiro B, Fernández Del Río E, López-Durán A et al. (2013). *The association between probable personality disorders and smoking cessation and maintenance*. Addictive behaviors · 8 cites · `10.1016/j.addbeh.2013.03.017` ([Source](https://doi.org/10.1016/j.addbeh.2013.03.017))
+- **`P-66284C555C`** Kosson DS, Blackburn R, Byrnes KA et al. (2008). *Assessing interpersonal aspects of schizoid personality disorder: preliminary validation studies*. Journal of personality assessment · 8 cites · `10.1080/00223890701845427` ([Source](https://doi.org/10.1080/00223890701845427))
+- **`P-E8A6782EC7`** Lenzenweger MF (2010). *A source, a cascade, a schizoid: a heuristic proposal from the Longitudinal Study of Personality Disorders*. Development and psychopathology · 7 cites · `10.1017/s0954579410000519` ([Source](https://doi.org/10.1017/s0954579410000519))
+- **`P-6412024C3A`** Lenzenweger MF, Willett JB (2009). *Does change in temperament predict change in schizoid personality disorder? A methodological framework and illustration from the Longitudinal Study of Personality Disorders*. Development and psychopathology · 7 cites · `10.1017/s0954579409990125` ([Source](https://doi.org/10.1017/s0954579409990125))
+- **`P-F58E0D7151`** Rienzi BM, Scrams DJ (1991). *Gender stereotypes for paranoid, antisocial, compulsive, dependent, and histrionic personality disorders*. Psychological reports · 7 cites · `10.2466/pr0.1991.69.3.976` ([Source](https://doi.org/10.2466/pr0.1991.69.3.976))
+- **`P-268AA23E6B`** Thylstrup B, Hesse M (2009). *"I am not complaining"--ambivalence construct in schizoid personality disorder*. American journal of psychotherapy · 1 cites · `10.1176/appi.psychotherapy.2009.63.2.147` ([Source](https://doi.org/10.1176/appi.psychotherapy.2009.63.2.147))
+- **`P-B3312D2996`** Stone SN, Newcomb KM, Yalch MM (2025). *Influence of Childhood Maltreatment on Schizoid Personality Pathology*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 0 cites · `10.1080/15299732.2025.2481034` ([Source](https://doi.org/10.1080/15299732.2025.2481034))
+- **`P-04F0BC97B9`** Meyer NA, Hein KE, Lynam DR et al. (2024). *The Development of the Five-Factor Schizoid Inventory*. Assessment · 0 cites · `10.1177/10731911231209289` ([Source](https://doi.org/10.1177/10731911231209289))
+- **`P-6030B310EE`** Suarez Luna JC, Bazan Marquez MA (2023). *Cognitive clinical intervention in a patient with schizoid personality disorder: Case report*. Medwave · 0 cites · `10.5867/medwave.2023.11.2757` ([Source](https://doi.org/10.5867/medwave.2023.11.2757))
+- **`P-C6D3303C60`** Belsher G, Wilkes TC, Rush AJ (1995). *An open, multisite pilot study of cognitive therapy for depressed adolescents*. The Journal of psychotherapy practice and research · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/22700213/))
 
-## Clinical Psychology (16) {#clinical_psychology}
+## Neuroscience & Genetics (5) {#neuroscience_genetics}
 
-### `P-61CC823C70` Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation
-*Nicholas T. Van Dam, Marieke K. van Vugt, David R. Vago, Laura Schmalzl et al.* (2017). **Perspectives on Psychological Science**. OA Full Text · 2018 citations · DOI: `10.1177/1745691617709589` — [Source](https://doi.org/10.1177/1745691617709589)
+- **`P-39BC5735B8`** Kendler KS, Myers J, Torgersen S et al. (2007). *The heritability of cluster A personality disorders assessed by both personal interview and questionnaire*. Psychological medicine · 54 cites · `10.1017/s0033291706009755` ([Source](https://doi.org/10.1017/s0033291706009755))
+- **`P-EE4F9B1CAB`** Sumpf M, Jentschke S, Koelsch S (2015). *Effects of Aesthetic Chills on a Cardiac Signature of Emotionality*. PloS one · 31 cites · `10.1371/journal.pone.0130117` ([Source](https://doi.org/10.1371/journal.pone.0130117))
+- **`P-28C2DBE1C6`** Esther Via, Carles Orfila, Carla Pedreño et al. (2016). *Structural alterations of the pyramidal pathway in schizoid and schizotypal cluster A personality disorders*. International journal of psychophysiology : official journal of the International Organization of Psychophysiology · 5 cites · `10.1016/j.ijpsycho.2016.08.006` ([Source](https://doi.org/10.1016/j.ijpsycho.2016.08.006))
+- **`P-929F86682B`** Hayakawa K, Watabe M, Horikawa H et al. (2022). *Low-Density Lipoprotein Cholesterol Is a Possible Blood Biomarker of Schizoid Personality Traits among Females*. Journal of personalized medicine · 3 cites · `10.3390/jpm12020131` ([Source](https://doi.org/10.3390/jpm12020131))
+- **`P-E0FAE2AD23`** Subotnik K, Asarnow R, Fogelson D et al. (2017). *SA96. Schizophrenia and Schizophrenia-Spectrum Disorders in the First-Degree Relatives of Children and Adults With Schizophrenia: The UCLA Family Study*. Schizophrenia bulletin · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5475992/))
 
-### `P-675BCCBBE8` A comparison of Cohen’s Kappa and Gwet’s AC1 when calculating inter-rater reliability coefficients: a study conducted with personality disorder samples
-*Nahathai Wongpakaran, Tinakon Wongpakaran, Danny Wedding, Kilem Li Gwet* (2013). **BMC Medical Research Methodology**. OA Full Text · 1279 citations · DOI: `10.1186/1471-2288-13-61` — [Source](https://doi.org/10.1186/1471-2288-13-61)
+## Sociology & Anthropology (6) {#sociology_anthropology}
 
-### `P-E22BEEFDD2` Putatively psychosis-prone subjects 10 years later.
-*Loren J. Chapman, Jean P. Chapman, Thomas Richard Kwapil, Mark Eckblad et al.* (1994). **Journal of Abnormal Psychology**. Abstract · 1093 citations · DOI: `10.1037/0021-843x.103.2.171` — [Source](https://doi.org/10.1037/0021-843x.103.2.171)
+- **`P-D2689F2820`** Wagdy Loza, Samia Hanna (2006). *Is schizoid personality a forerunner of homicidal or suicidal behavior?: a case study*. International journal of offender therapy and comparative criminology · 6 cites · `10.1177/0306624x05285093` ([Source](https://doi.org/10.1177/0306624x05285093))
+- **`P-D1F21BB5B6`** Filbey FM, Holcomb J, Nair TR et al. (1999). *Negative symptoms of familial schizophrenia breed true in unstable (vs. stable) cerebral-ventricle pedigrees*. Schizophrenia research · 4 cites · `10.1016/s0920-9964(98)00107-8` ([Source](https://doi.org/10.1016/s0920-9964(98)00107-8))
+- **`P-F21D8151CE`** Luigi Attademo, Francesco Bernardini, Roberta Spatuzzi (2021). *Suicidality in Individuals with Schizoid Personality Disorder or Traits: A Clinical Mini-Review of a Probably Underestimated Issue*. Psychiatria Danubina · 3 cites · `10.24869/psyd.2021.261` ([Source](https://doi.org/10.24869/psyd.2021.261))
+- **`P-5631571A0F`** Del Bello V, Verdolini N, Pauselli L et al. (2015). *Personality and psychotic symptoms as predictors of self-harm and attempted suicide*. Psychiatria Danubina · 2 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/26417781/))
+- **`P-7AAE84E9C6`** Francis K (2012). *[The projection of autism spectrum disorders in adult life]*. Psychiatrike = Psychiatriki · 2 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/22796975/))
+- **`P-8157924393`** Kállai J, Simon M, Hartung I et al. (2017). *[Schizotypy: detachment or magical fusion]*. Psychiatria Hungarica : A Magyar Pszichiatriai Tarsasag tudomanyos folyoirata · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28424380/))
 
-### `P-F9F1EE4029` Social anxiety disorder: questions and answers for the DSM-V
-*Susan Maria Bögels, Lynn E. Alden, Deborah Casamassa Beidel, Lee Anna Clark et al.* (2010). **Depression and Anxiety**. Abstract · 694 citations · DOI: `10.1002/da.20670` — [Source](https://doi.org/10.1002/da.20670)
+## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 
-### `P-8F60062189` Overweight and Obesity Are Associated With Psychiatric Disorders: Results From the National Epidemiologic Survey on Alcohol and Related Conditions
-*Nancy M. Petry, Danielle Barry, Robert H. Pietrzak, Julie Ann Wagner* (2008). **Psychosomatic Medicine**. Abstract · 628 citations · DOI: `10.1097/psy.0b013e3181651651` — [Source](https://doi.org/10.1097/psy.0b013e3181651651)
+- **`P-9ACA0F51E7`** Radden, Jennifer (2019). *Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/mental-disorder/))
+- **`P-FD6D7E8316`** Olson, Eric T. (2002). *Personal Identity (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/identity-personal/))
 
-### `P-848842772F` Social anhedonia as a predictor of the development of schizophrenia-spectrum disorders.
-*Thomas Richard Kwapil* (1998). **Journal of Abnormal Psychology**. Abstract · 589 citations · DOI: `10.1037/0021-843x.107.4.558` — [Source](https://doi.org/10.1037/0021-843x.107.4.558)
+## Epidemiology & Public Health (6) {#epidemiology_public_health}
 
-### `P-D5C0D84D69` Is Exposure Necessary? A Randomized Clinical Trial of Interpersonal Psychotherapy for PTSD
-*John C. Markowitz, Eva Petkova, Yuval Neria, Page E. Van Meter et al.* (2015). **American Journal of Psychiatry**. OA Full Text · 423 citations · DOI: `10.1176/appi.ajp.2014.14070908` — [Source](https://doi.org/10.1176/appi.ajp.2014.14070908)
+- **`P-101F4EFAED`** Grant BF, Hasin DS, Stinson FS et al. (2004). *Prevalence, correlates, and disability of personality disorders in the United States: results from the national epidemiologic survey on alcohol and related conditions*. The Journal of clinical psychiatry · 401 cites · `10.4088/jcp.v65n0711` ([Source](https://doi.org/10.4088/jcp.v65n0711))
+- **`P-705D4E7A75`** Bernstein DP, Stein JA, Handelsman L (1998). *Predicting personality pathology among adult patients with substance use disorders: effects of childhood maltreatment*. Addictive behaviors · 95 cites · `10.1016/s0306-4603(98)00072-0` ([Source](https://doi.org/10.1016/s0306-4603(98)00072-0))
+- **`P-01CD88DB1D`** Morgan PT, Desai RA, Potenza MN (2010). *Gender-related influences of parental alcoholism on the prevalence of psychiatric illnesses: analysis of the National Epidemiologic Survey on Alcohol and Related Conditions*. Alcoholism, clinical and experimental research · 30 cites · `10.1111/j.1530-0277.2010.01263.x` ([Source](https://doi.org/10.1111/j.1530-0277.2010.01263.x))
+- **`P-E322ADE520`** Hoertel N, Le Strat Y, Schuster JP et al. (2011). *Gender differences in firesetting: results from the national epidemiologic survey on alcohol and related conditions (NESARC)*. Psychiatry research · 23 cites · `10.1016/j.psychres.2011.05.045` ([Source](https://doi.org/10.1016/j.psychres.2011.05.045))
+- **`P-CD8FDC1268`** Pera SB, Dailliet A (2005). *[Homicide by mentally ill: clinical and criminological analysis]*. L'Encephale · 8 cites · `10.1016/s0013-7006(05)82413-3` ([Source](https://doi.org/10.1016/s0013-7006(05)82413-3))
+- **`P-9CE5FFE23F`** Fulton M, Winokur G (1993). *A comparative study of paranoid and schizoid personality disorders*. The American journal of psychiatry · 8 cites · `10.1176/ajp.150.9.1363` ([Source](https://doi.org/10.1176/ajp.150.9.1363))
 
-### `P-2E55CE5D82` Development and Preliminary Psychometric Evaluation of the Dimensional Clinical Personality Inventory - Schizoid Personality Disorder Scale
-*Lucas de Francisco Carvalho, Ana Paula Salvador, André Pereira Gonçalves* (2020). **Revista Avaliação Psicológica**. Abstract · 3 citations · DOI: `10.15689/ap.2020.1903.16758.07` — [Source](https://doi.org/10.15689/ap.2020.1903.16758.07)
+## Lived Experience & Critical Psychiatry (2) {#lived_experience_critical}
 
-### `P-F4EADC4314` Cognitive Abilities in Schizoid Personality Disorder with and without Borderline Intellectual Functioning: The Burden in Psychopathology
-*Diana Galletta, Carmen Santoriello, A.I. Califano, Ilaria Lauria et al.* (2024). **Journal of Intellectual Disability - Diagnosis and Treatment**. Abstract · 2 citations · DOI: `10.6000/2292-2598.2023.11.05.1` — [Source](https://doi.org/10.6000/2292-2598.2023.11.05.1)
-
-### `P-C93A214FC8` Borderline, Narcissistic, Obsessive-Compulsive and Schizoid Personality Disorder Beliefs and Their Effects on Anxiety and Depression Levels in Inpatients with Covid-19
-*Esat Fahri Aydın, Handan Alay, Sinan Yılmaz, Fatma Kesmez Can et al.* (2022). **Psychiatry and Behavioral Sciences**. Abstract · 2 citations · DOI: `10.5455/pbs.20211223064116` — [Source](https://doi.org/10.5455/pbs.20211223064116)
-
-### `P-CCE4419620` Unfulfilled Art Enthusiast With Schizoid Personality Disorder: a case report
-*Kamil Juruś, Karolina Zofia Kamińska, Magdalena Kiełbowicz, Krzysztof Krysta* (2024). **Archives of Psychiatry and Psychotherapy**. Abstract · 1 citations · DOI: `10.12740/app/174737` — [Source](http://dx.doi.org/10.12740/app/174737)
-
-### `P-C59C9EFE21` Turkish adaptation of the Dimensional Clinical Personality Inventory-Schizoid Personality Disorder: Validity and reliability study
-*Yıldız Bilge* (2023). **Dusunen Adam: The Journal of Psychiatry and Neurological Sciences**. Abstract · 1 citations · DOI: `10.14744/dajpns.2023.00215` — [Source](http://doi.org/10.14744/dajpns.2023.00215)
-
-### `P-59CCF55430` Effectiveness of Psychodynamic Therapy on Psychological Hardiness and Shame in Individuals with Schizoid Personality Disorder
-*Mahbobeh Hojjati, Solaleh Kalantari, Maryam Hasan Monfared, Zakiyeh Ghorbani et al.* (2024). **Quarterly of Experimental and Cognitive Psychology**. Abstract · 0 citations · DOI: `10.61838/qecp.139` — [Source](https://doi.org/10.61838/qecp.139)
-
-### `P-8A3191710D` Measuring Behavioral Inhibition and Behavioral Activation in Older Adults: Construct Validity of the Dutch BIS/BAS Scales
-*Serafine Dierickx, Eva Dierckx, Laurence Claes, Gina Rossi* (2022). **Assessment**. Abstract · 0 citations · DOI: `10.1177/10731911211000123` — [Source](https://doi.org/10.1177/10731911211000123)
-
-### `P-D54423EB05` Commentary about social avoidance and its significance in adolescents and young adults
-*Andor E Simon, Petra Keller, Katja Cattapan* (2021). **Psychiatry research**. Abstract · 0 citations · DOI: `10.1016/j.psychres.2021.113718` — [Source](https://doi.org/10.1016/j.psychres.2021.113718)
-
-### `P-790D8C90EF` Avoidant personality disorder: current insights
-*Lisa Lampe, Gin S Malhi* (2018). **Psychology research and behavior management**. OA Full Text · 0 citations · DOI: `10.2147/prbm.s121073` — [Source](https://doi.org/10.2147/prbm.s121073)
-
-## Neuroscience & Genetics (3) {#neuroscience_genetics}
-
-### `P-5D2AC94A8D` Depression in Persons with Autism: Implications for Research and Clinical Care
-*Mohammad Ghaziuddin, Neera Ghaziuddin, John F. Greden* (2002). **Journal of Autism and Developmental Disorders**. Abstract · 749 citations · DOI: `10.1023/a:1016330802348` — [Source](https://doi.org/10.1023/a:1016330802348)
-
-### `P-5A25D62F6F` The neuropsychology of autism
-*Francesca G. E. Happe, Uta Frith* (1996). **Brain**. Abstract · 616 citations · DOI: `10.1093/brain/119.4.1377` — [Source](https://doi.org/10.1093/brain/119.4.1377)
-
-### `P-8324398993` Schizoid Personality Disorder (SPD) in the gifted: Behavioral traits, depression and healthy habits
-*Fabiano de Abreu Agrela Rodrigues, Flávio Henrique Dos Santos Nascimento* (2025). **International Journal of Health Science**. Abstract · 0 citations · DOI: `10.22533/at.ed.1595122524024` — [Source](https://doi.org/10.22533/at.ed.1595122524024)
-
-## Sociology & Anthropology (5) {#sociology_anthropology}
-
-### `P-52E268DB5E` The Collaborative Longitudinal Personality Disorders Study: Reliability of Axis I and II Diagnoses
-*Mary C. Zanarini, Andrew E. Skodol, Donna S. Bender, Regina T. Dolan et al.* (2000). **Journal of Personality Disorders**. Abstract · 914 citations · DOI: `10.1521/pedi.2000.14.4.291` — [Source](https://doi.org/10.1521/pedi.2000.14.4.291)
-
-### `P-DE4EA7D625` Childhood Maltreatment and Mental Health Problems: A Systematic Review and Meta-Analysis of Quasi-Experimental Studies
-*Jessie R. Baldwin, Biyao Wang, Lucy Karwatowska, Tabea Schoeler et al.* (2023). **American Journal of Psychiatry**. OA Full Text · 443 citations · DOI: `10.1176/appi.ajp.20220174` — [Source](https://doi.org/10.1176/appi.ajp.20220174)
-
-### `P-D4FAE0F836` The plasticity of ChatGPT’s mentalizing abilities: personalization for personality structures
-*Dorit Hadar Shoval, Zohar Elyoseph, Maya Lvovsky* (2023). **Frontiers in Psychiatry**. OA Full Text · 70 citations · DOI: `10.3389/fpsyt.2023.1234397` — [Source](https://doi.org/10.3389/fpsyt.2023.1234397)
-
-### `P-F21D8151CE` SUICIDALITY IN INDIVIDUALS WITH SCHIZOID PERSONALITY DISORDER OR TRAITS: A CLINICAL MINI-REVIEW OF A PROBABLY UNDERESTIMATED ISSUE
-*Luigi Attademo, Francesco Bernardini, Roberta Spatuzzi* (2021). **Psychiatria Danubina**. Abstract · 8 citations · DOI: `10.24869/psyd.2021.261` — [Source](https://doi.org/10.24869/psyd.2021.261)
-
-### `P-E4037F3AA8` Development and validation of an indigenous Urdu measure for Schizoid personality disorder in adults
-*Samia Rashid, Zaqia Bano* (2025). **Khyber Medical University Journal**. Abstract · 0 citations · DOI: `10.35845/kmuj.2025.23317` — [Source](https://doi.org/10.35845/kmuj.2025.23317)
-
-## Philosophy of Psychiatry (8) {#philosophy_of_psychiatry}
-
-### `P-B6641D9581` Heterogeneity in Incidence Rates of Schizophrenia and Other Psychotic Syndromes: Findings From the 3-Center ÆSOP Study
-*James Bowes Kirkbride, Paul Fearon, Craig Morgan, Paola Dazzan et al.* (2006). **Archives of General Psychiatry**. Abstract · 673 citations · DOI: `10.1001/archpsyc.63.3.250` — [Source](https://doi.org/10.1001/archpsyc.63.3.250)
-
-### `P-A4B22BB473` Psychosis
-*David B. Arciniegas* (2015). **CONTINUUM Lifelong Learning in Neurology**. Abstract · 424 citations · DOI: `10.1212/01.con.0000466662.89908.e7` — [Source](https://doi.org/10.1212/01.con.0000466662.89908.e7)
-
-### `P-F821805F23` Clinical Phenotypes of Psychosis in the Bipolar-Schizophrenia Network on Intermediate Phenotypes (B-SNIP)
-*Carol A. Tamminga, Elena I. Ivleva, Matcheri S. Keshavan, Godfrey D. Pearlson et al.* (2013). **American Journal of Psychiatry**. OA Full Text · 415 citations · DOI: `10.1176/appi.ajp.2013.12101339` — [Source](https://doi.org/10.1176/appi.ajp.2013.12101339)
-
-### `P-495DF8CCE6` Validity and utility of Hierarchical Taxonomy of Psychopathology (HiTOP): I. Psychosis superspectrum
-*Roman Kotov, Katherine Grace Jonas, William T. Carpenter, Michael N. Dretsch et al.* (2020). **World Psychiatry**. Abstract · 350 citations · DOI: `10.1002/wps.20730` — [Source](https://doi.org/10.1002/wps.20730)
-
-### `P-9ACA0F51E7` Mental Disorder (Illness) (Stanford Encyclopedia of Philosophy)
-*Radden, Jennifer* (2019). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/mental-disorder/)
-
-### `P-FD6D7E8316` Personal Identity (Stanford Encyclopedia of Philosophy)
-*Olson, Eric T.* (2002). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/identity-personal/)
-
-### `P-AA7537AF47` Schizotypal Personality Disorder
-*Zachariah Francois, Tyler J. Torrico* (2024). **PubMed**. Abstract · 1 citations — [Source](https://pubmed.ncbi.nlm.nih.gov/38753930)
-
-### `P-BFBB2FAB49` Schizoid personality disorder: a rare type
-*Nafisa Tabaasum, Faijul Islam* (2022). **Bangladesh Journal of Psychiatry**. Abstract · 1 citations · DOI: `10.3329/bjpsy.v36i2.72753` — [Source](http://dx.doi.org/10.3329/bjpsy.v36i2.72753)
-
-## Epidemiology & Public Health (7) {#epidemiology_public_health}
-
-### `P-F35EA8D113` The Prevalence of Personality Disorders in a Community Sample
-*Svenn Omar Torgersen, Einar Kringlen, Victoria Cramer* (2001). **Archives of General Psychiatry**. Abstract · 1678 citations · DOI: `10.1001/archpsyc.58.6.590` — [Source](https://doi.org/10.1001/archpsyc.58.6.590)
-
-### `P-6A52FF8736` Genetic Variation in the 6p22.3 Gene DTNBP1, the Human Ortholog of the Mouse Dysbindin Gene, Is Associated with Schizophrenia
-*Richard E. Straub, Yuxin Jiang, C J MacLean, Yunlong Ma et al.* (2002). **The American Journal of Human Genetics**. Abstract · 974 citations · DOI: `10.1086/341750` — [Source](https://doi.org/10.1086/341750)
-
-### `P-101F4EFAED` Prevalence, Correlates, and Disability of Personality Disorders in the United States: Results From the National Epidemiologic Survey on Alcohol and Related Conditions
-*Bridget F. Grant, Deborah S. Hasin, Frederick S. Stinson, Deborah A. Dawson et al.* (2004). **The Journal of Clinical Psychiatry**. Abstract · 862 citations · DOI: `10.4088/jcp.v65n0711` — [Source](https://doi.org/10.4088/jcp.v65n0711)
-
-### `P-6BE9520E6B` The prevalence of personality disorders in the community: a global systematic review and meta-analysis
-*Catherine Winsper, Ayten Bilgin, Andrew David Thompson, Steven Marwaha et al.* (2019). **The British Journal of Psychiatry**. Abstract · 521 citations · DOI: `10.1192/bjp.2019.166` — [Source](https://doi.org/10.1192/bjp.2019.166)
-
-### `P-6E8E6B58A3` Genotype–environment interaction in schizophrenia-spectrum disorder: Long-term follow-up study of Finnish adoptees
-*Pekka Tienari, Lyman C. Wynne, Anneli Sorri, Ilpo Lahti et al.* (2004). **The British Journal of Psychiatry**. Abstract · 499 citations · DOI: `10.1192/bjp.184.3.216` — [Source](https://doi.org/10.1192/bjp.184.3.216)
-
-### `P-6EBED75789` Cohort Profile: The Dutch Hunger Winter Families Study
-*Lambert H. Lumey, Aryeh D. Stein, Henry S. Kahn, K.M. van der Pal‐de Bruin et al.* (2007). **International Journal of Epidemiology**. Abstract · 454 citations · DOI: `10.1093/ije/dym126` — [Source](https://doi.org/10.1093/ije/dym126)
-
-### `P-C37AC1C60C` Prevalence of personality disorders in the general adult population in Western countries: systematic review and meta-analysis
-*Jana Volkert, Thorsten‐Christian Gablonski, Sven Rabung* (2018). **The British Journal of Psychiatry**. Abstract · 453 citations · DOI: `10.1192/bjp.2018.202` — [Source](https://doi.org/10.1192/bjp.2018.202)
-
-## Lived Experience & Critical Psychiatry (1) {#lived_experience_critical}
-
-### `P-755CFBEC30` Dermatoglyphics in schizophrenia: qualitative aspects
-*S Sivkov, V Akabaliev* (1998). **Folia medica**. Abstract · 0 citations — [Source](https://pubmed.ncbi.nlm.nih.gov/10658354/)
+- **`P-755CFBEC30`** Sivkov S, Akabaliev V (1998). *Dermatoglyphics in schizophrenia: qualitative aspects*. Folia medica · 2 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/10658354/))
+- **`P-F248EBBED0`** Garrah K, Rudd S, Gambrell SM et al. (2026). *Schizoid Personality Disorder and Human-Pet Attachment: A Thematic Analysis*. Scholarly source · 0 cites · `10.31234/osf.io/vwrzd_v1` ([Source](https://doi.org/10.31234/osf.io/vwrzd_v1))

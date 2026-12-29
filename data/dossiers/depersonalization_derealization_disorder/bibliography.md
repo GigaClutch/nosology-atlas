@@ -2,152 +2,210 @@
 doc_type: "bibliography"
 diagnosis_id: "depersonalization_derealization_disorder"
 name: "Depersonalization/Derealization Disorder"
-paper_count: 42
+paper_count: 177
 extracted_count: 0
-full_text_count: 14
-generated_from_sha256: "357a027ead27bb9a4c98e16e28e78f69df62759817cc032763beabf88694174b"
+full_text_count: 20
+generated_from_sha256: "7bee9a3833667e4927744d4c893e6ccf097b6aba49e3336c2fbaaf4b3f017614"
 ---
 
 # Depersonalization/Derealization Disorder — Verified Bibliography & Source Catalog
 
-Total verified works: **42** · Extracted: **0** · Open-access full texts: **14**
+Total verified works: **177** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (11) {#psychiatry}
+## Psychiatry & Clinical Medicine (82) {#psychiatry}
 
-### `P-21D9E94A3E` Depersonalization-Derealization Disorder: Etiological Mechanism, Diagnosis and Management
-*Harsahaj Singh Wilkhoo, Afra Wasama Islam, Felcia Reji, Labdhi Sanghvi et al.* (2024). **Discoveries (Craiova, Romania)**. OA Full Text · 0 citations · DOI: `10.15190/d.2024.09` — [Source](https://doi.org/10.15190/d.2024.09)
+- **`P-468E0E4703`** Sierra M, Berrios GE (2000). *The Cambridge Depersonalization Scale: a new instrument for the measurement of depersonalization*. Psychiatry research · 278 cites · `10.1016/s0165-1781(00)00100-1` ([Source](https://doi.org/10.1016/s0165-1781(00)00100-1))
+- **`P-0ED1E36230`** Simeon D, Guralnik O, Hazlett EA et al. (2000). *Feeling unreal: a PET study of depersonalization disorder*. The American journal of psychiatry · 153 cites · `10.1176/appi.ajp.157.11.1782` ([Source](https://doi.org/10.1176/appi.ajp.157.11.1782))
+- **`P-51216203EB`** Sierra M, Senior C, Dalton J et al. (2002). *Autonomic response in depersonalization disorder*. Archives of general psychiatry · 131 cites · `10.1001/archpsyc.59.9.833` ([Source](https://doi.org/10.1001/archpsyc.59.9.833))
+- **`P-DB231BFCBF`** Spiegel D, Loewenstein RJ, Lewis-Fernández R et al. (2011). *Dissociative disorders in DSM-5*. Depression and anxiety · 122 cites · `10.1002/da.20874` ([Source](https://doi.org/10.1002/da.20874))
+- **`P-FF9204C314`** Phillips ML, Medford N, Senior C et al. (2001). *Depersonalization disorder: thinking without feeling*. Psychiatry research · 114 cites · `10.1016/s0925-4927(01)00119-6` ([Source](https://doi.org/10.1016/s0925-4927(01)00119-6))
+- **`P-EF6FF8C9EE`** Sass L, Borda JP, Madeira L et al. (2018). *Varieties of Self Disorder: A Bio-Pheno-Social Model of Schizophrenia*. Schizophrenia bulletin · 100 cites · `10.1093/schbul/sby001` ([Source](https://doi.org/10.1093/schbul/sby001))
+- **`P-3F10040F3E`** Sedeño L, Couto B, Melloni M et al. (2014). *How do you feel when you can't feel your body? Interoception, functional connectivity and emotional processing in depersonalization-derealization disorder*. PloS one · 95 cites · `10.1371/journal.pone.0098769` ([Source](https://doi.org/10.1371/journal.pone.0098769))
+- **`P-B9493C09D5`** Simeon D, Knutelska M, Nelson D et al. (2003). *Feeling unreal: a depersonalization disorder update of 117 cases*. The Journal of clinical psychiatry · 95 cites · `10.4088/jcp.v64n0903` ([Source](https://doi.org/10.4088/jcp.v64n0903))
+- **`P-AE9C66A8F4`** Krause-Utz A, Frost R, Winter D et al. (2017). *Dissociation and Alterations in Brain Function and Structure: Implications for Borderline Personality Disorder*. Current psychiatry reports · 70 cites · `10.1007/s11920-017-0757-y` ([Source](https://doi.org/10.1007/s11920-017-0757-y))
+- **`P-A1F1EC932C`** Guralnik O, Schmeidler J, Simeon D (2000). *Feeling unreal: cognitive processes in depersonalization*. The American journal of psychiatry · 70 cites · `10.1176/ajp.157.1.103` ([Source](https://doi.org/10.1176/ajp.157.1.103))
+- **`P-D51C4194A7`** Şar V (2014). *The many faces of dissociation: opportunities for innovative research in psychiatry*. Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology · 67 cites · `10.9758/cpn.2014.12.3.171` ([Source](https://doi.org/10.9758/cpn.2014.12.3.171))
+- **`P-97940DAF1B`** Simeon D, Kozin DS, Segal K et al. (2008). *De-constructing depersonalization: further evidence for symptom clusters*. Psychiatry research · 67 cites · `10.1016/j.psychres.2007.07.007` ([Source](https://doi.org/10.1016/j.psychres.2007.07.007))
+- **`P-EB71D16A05`** Simeon D, Gross S, Guralnik O et al. (1997). *Feeling unreal: 30 cases of DSM-III-R depersonalization disorder*. The American journal of psychiatry · 54 cites · `10.1176/ajp.154.8.1107` ([Source](https://doi.org/10.1176/ajp.154.8.1107))
+- **`P-2366F6F2C0`** Medford N, Brierley B, Brammer M et al. (2006). *Emotional memory in depersonalization disorder: a functional MRI study*. Psychiatry research · 51 cites · `10.1016/j.pscychresns.2006.05.007` ([Source](https://doi.org/10.1016/j.pscychresns.2006.05.007))
+- **`P-3265DA9F1D`** Medford N, Sierra M, Stringaris A et al. (2016). *Emotional Experience and Awareness of Self: Functional MRI Studies of Depersonalization Disorder*. Frontiers in psychology · 47 cites · `10.3389/fpsyg.2016.00432` ([Source](https://doi.org/10.3389/fpsyg.2016.00432))
+- **`P-6A1926243D`** Simeon D, Guralnik O, Gross S et al. (1998). *The detection and measurement of depersonalization disorder*. The Journal of nervous and mental disease · 45 cites · `10.1097/00005053-199809000-00004` ([Source](https://doi.org/10.1097/00005053-199809000-00004))
+- **`P-067830DCD9`** Simeon D, Guralnik O, Knutelska M et al. (2003). *Basal norepinephrine in depersonalization disorder*. Psychiatry research · 43 cites · `10.1016/s0165-1781(03)00205-1` ([Source](https://doi.org/10.1016/s0165-1781(03)00205-1))
+- **`P-5C0C1BA04F`** Sierra M, Senior C, Phillips ML et al. (2006). *Autonomic response in the perception of disgust and happiness in depersonalization disorder*. Psychiatry research · 42 cites · `10.1016/j.psychres.2005.05.022` ([Source](https://doi.org/10.1016/j.psychres.2005.05.022))
+- **`P-2F79B95184`** Mueller-Pfeiffer C, Rufibach K, Perron N et al. (2012). *Global functioning and disability in dissociative disorders*. Psychiatry research · 39 cites · `10.1016/j.psychres.2012.04.028` ([Source](https://doi.org/10.1016/j.psychres.2012.04.028))
+- **`P-565BEC9C0B`** Lotfinia S, Soorgi Z, Mertens Y et al. (2020). *Structural and functional brain alterations in psychiatric patients with dissociative experiences: A systematic review of magnetic resonance imaging studies*. Journal of psychiatric research · 38 cites · `10.1016/j.jpsychires.2020.05.006` ([Source](https://doi.org/10.1016/j.jpsychires.2020.05.006))
+- **`P-80D1DC4BC7`** Mantovani A, Simeon D, Urban N et al. (2011). *Temporo-parietal junction stimulation in the treatment of depersonalization disorder*. Psychiatry research · 38 cites · `10.1016/j.psychres.2010.08.022` ([Source](https://doi.org/10.1016/j.psychres.2010.08.022))
+- **`P-DB120322D8`** Lemche E, Brammer MJ, David AS et al. (2013). *Interoceptive-reflective regions differentiate alexithymia traits in depersonalization disorder*. Psychiatry research · 37 cites · `10.1016/j.pscychresns.2013.05.006` ([Source](https://doi.org/10.1016/j.pscychresns.2013.05.006))
+- **`P-6A48A16ECC`** Guralnik O, Giesbrecht T, Knutelska M et al. (2007). *Cognitive functioning in depersonalization disorder*. The Journal of nervous and mental disease · 37 cites · `10.1097/nmd.0b013e31815c19cd` ([Source](https://doi.org/10.1097/nmd.0b013e31815c19cd))
+- **`P-896770E35D`** Sierra M, Phillips ML, Ivin G et al. (2003). *A placebo-controlled, cross-over trial of lamotrigine in depersonalization disorder*. Journal of psychopharmacology (Oxford, England) · 37 cites · `10.1177/0269881103017001712` ([Source](https://doi.org/10.1177/0269881103017001712))
+- **`P-2AD5624359`** Coons PM (1998). *The dissociative disorders. Rarely considered and underdiagnosed*. The Psychiatric clinics of North America · 37 cites · `10.1016/s0193-953x(05)70028-9` ([Source](https://doi.org/10.1016/s0193-953x(05)70028-9))
+- **`P-3EA4FE1A62`** Yargiç LI, Sar V, Tutkun H et al. (1998). *Comparison of dissociative identity disorder with other diagnostic groups using a structured interview in Turkey*. Comprehensive psychiatry · 37 cites · `10.1016/s0010-440x(98)90046-3` ([Source](https://doi.org/10.1016/s0010-440x(98)90046-3))
+- **`P-A2B498428C`** Simeon D, Guralnik O, Knutelska M et al. (2001). *Hypothalamic-pituitary-adrenal axis dysregulation in depersonalization disorder*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 35 cites · `10.1016/s0893-133x(01)00288-3` ([Source](https://doi.org/10.1016/s0893-133x(01)00288-3))
+- **`P-219DE4F292`** Sierra M (2008). *Depersonalization disorder: pharmacological approaches*. Expert review of neurotherapeutics · 33 cites · `10.1586/14737175.8.1.19` ([Source](https://doi.org/10.1586/14737175.8.1.19))
+- **`P-1A684D5F49`** Sierra M, Medford N, Wyatt G et al. (2012). *Depersonalization disorder and anxiety: a special relationship?*. Psychiatry research · 32 cites · `10.1016/j.psychres.2011.12.017` ([Source](https://doi.org/10.1016/j.psychres.2011.12.017))
+- **`P-BE07D895FC`** Simeon D, Knutelska M (2005). *An open trial of naltrexone in the treatment of depersonalization disorder*. Journal of clinical psychopharmacology · 32 cites · `10.1097/01.jcp.0000162803.61700.4f` ([Source](https://doi.org/10.1097/01.jcp.0000162803.61700.4f))
+- **`P-86AF099BB7`** Jay EL, Sierra M, Van den Eynde F et al. (2014). *Testing a neurobiological model of depersonalization disorder using repetitive transcranial magnetic stimulation*. Brain stimulation · 30 cites · `10.1016/j.brs.2013.12.002` ([Source](https://doi.org/10.1016/j.brs.2013.12.002))
+- **`P-520D60CC8E`** Dell PF (2017). *Is high hypnotizability a necessary diathesis for pathological dissociation?*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 26 cites · `10.1080/15299732.2016.1191579` ([Source](https://doi.org/10.1080/15299732.2016.1191579))
+- **`P-B8F582D29A`** Schulz A, Matthey JH, Vögele C et al. (2016). *Cardiac modulation of startle is altered in depersonalization-/derealization disorder: Evidence for impaired brainstem representation of baro-afferent neural traffic*. Psychiatry research · 26 cites · `10.1016/j.psychres.2016.03.051` ([Source](https://doi.org/10.1016/j.psychres.2016.03.051))
+- **`P-017C1ECEBA`** Michal M, Koechel A, Canterino M et al. (2013). *Depersonalization disorder: disconnection of cognitive evaluation from autonomic responses to emotional stimuli*. PloS one · 26 cites · `10.1371/journal.pone.0074331` ([Source](https://doi.org/10.1371/journal.pone.0074331))
+- **`P-30F60E22BC`** Giesbrecht T, Merckelbach H, van Oorsouw K et al. (2010). *Skin conductance and memory fragmentation after exposure to an emotional film clip in depersonalization disorder*. Psychiatry research · 25 cites · `10.1016/j.psychres.2010.03.010` ([Source](https://doi.org/10.1016/j.psychres.2010.03.010))
+- **`P-8DCD1E6697`** Simeon D, Stein DJ, Hollander E (1998). *Treatment of depersonalization disorder with clomipramine*. Biological psychiatry · 24 cites · `10.1016/s0006-3223(98)00023-7` ([Source](https://doi.org/10.1016/s0006-3223(98)00023-7))
+- **`P-75CFAC9236`** Simeon D, Guralnik O, Knutelska M et al. (2002). *Personality factors associated with dissociation: temperament, defenses, and cognitive schemata*. The American journal of psychiatry · 23 cites · `10.1176/appi.ajp.159.3.489` ([Source](https://doi.org/10.1176/appi.ajp.159.3.489))
+- **`P-799749D971`** Sierra M, Phillips ML, Lambert MV et al. (2001). *Lamotrigine in the treatment of depersonalization disorder*. The Journal of clinical psychiatry · 23 cites · `10.4088/jcp.v62n1012b` ([Source](https://doi.org/10.4088/jcp.v62n1012b))
+- **`P-A1F7A8194B`** Jay EL, Nestler S, Sierra M et al. (2016). *Ventrolateral prefrontal cortex repetitive transcranial magnetic stimulation in the treatment of depersonalization disorder: A consecutive case series*. Psychiatry research · 18 cites · `10.1016/j.psychres.2016.04.027` ([Source](https://doi.org/10.1016/j.psychres.2016.04.027))
+- **`P-9032636C55`** Naguy A, Al-Enezi N (2019). *Lamotrigine Uses in Psychiatric Practice*. American journal of therapeutics · 17 cites · `10.1097/mjt.0000000000000535` ([Source](https://doi.org/10.1097/mjt.0000000000000535))
+- **`P-16751A3570`** Christopeit M, Simeon D, Urban N et al. (2014). *Effects of repetitive transcranial magnetic stimulation (rTMS) on specific symptom clusters in depersonalization disorder (DPD)*. Brain stimulation · 17 cites · `10.1016/j.brs.2013.07.006` ([Source](https://doi.org/10.1016/j.brs.2013.07.006))
+- **`P-2321544022`** Jiménez-Genchi AM (2004). *Repetitive transcranial magnetic stimulation improves depersonalization: a case report*. CNS spectrums · 15 cites · `10.1017/s1092852900009366` ([Source](https://doi.org/10.1017/s1092852900009366))
+- **`P-9CFBFFAE24`** Stanton BR, David AS, Cleare AJ et al. (2001). *Basal activity of the hypothalamic-pituitary-adrenal axis in patients with depersonalization disorder*. Psychiatry research · 15 cites · `10.1016/s0165-1781(01)00291-8` ([Source](https://doi.org/10.1016/s0165-1781(01)00291-8))
+- **`P-B750F1D4C4`** Ciaunica A, Roepstorff A, Fotopoulou AK et al. (2021). *Whatever Next and Close to My Self-The Transparent Senses and the "Second Skin": Implications for the Case of Depersonalization*. Frontiers in psychology · 14 cites · `10.3389/fpsyg.2021.613587` ([Source](https://doi.org/10.3389/fpsyg.2021.613587))
+- **`P-D2FF9CF421`** Simeon D, Kozin DS, Segal K et al. (2009). *Is depersonalization disorder initiated by illicit drug use any different? A survey of 394 adults*. The Journal of clinical psychiatry · 14 cites · `10.4088/jcp.08m04370` ([Source](https://doi.org/10.4088/jcp.08m04370))
+- **`P-5CB29A7A21`** Simeon D, Hwu R, Knutelska M (2007). *Temporal disintegration in depersonalization disorder*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 14 cites · `10.1300/j229v08n01_02` ([Source](https://doi.org/10.1300/j229v08n01_02))
+- **`P-3AC68756CD`** Sugiura M, Hirosawa M, Tanaka S et al. (2009). *Reliability and validity of a Japanese version of the Cambridge depersonalization scale as a screening instrument for depersonalization disorder*. Psychiatry and clinical neurosciences · 13 cites · `10.1111/j.1440-1819.2009.01939.x` ([Source](https://doi.org/10.1111/j.1440-1819.2009.01939.x))
+- **`P-EECD1D3F1F`** Fichtner CG, Horevitz RP, Braun BG (1992). *Fluoxetine in depersonalization disorder*. The American journal of psychiatry · 13 cites · `10.1176/ajp.149.12.1750b` ([Source](https://doi.org/10.1176/ajp.149.12.1750b))
+- **`P-347C641F7B`** Adler J, Beutel ME, Knebel A et al. (2014). *Altered orientation of spatial attention in depersonalization disorder*. Psychiatry research · 11 cites · `10.1016/j.psychres.2014.02.021` ([Source](https://doi.org/10.1016/j.psychres.2014.02.021))
+- **`P-5F6594CFF9`** Mula M, Pini S, Calugi S et al. (2008). *Validity and reliability of the Structured Clinical Interview for Depersonalization-Derealization Spectrum (SCI-DER)*. Neuropsychiatric disease and treatment · 11 cites · `10.2147/ndt.s3622` ([Source](https://doi.org/10.2147/ndt.s3622))
+- **`P-00368DDA48`** Liu S, Jia Y, Zheng S et al. (2022). *An Experimental Study of Subliminal Self-Face Processing in Depersonalization-Derealization Disorder*. Brain sciences · 9 cites · `10.3390/brainsci12121598` ([Source](https://doi.org/10.3390/brainsci12121598))
+- **`P-82B5BBA7EA`** Monde KM, Ketay S, Giesbrecht T et al. (2013). *Preliminary physiological evidence for impaired emotion regulation in depersonalization disorder*. Psychiatry research · 9 cites · `10.1016/j.psychres.2013.02.020` ([Source](https://doi.org/10.1016/j.psychres.2013.02.020))
+- **`P-E78CA40B9B`** Simeon D, Knutelska M, Putnam FW et al. (2023). *Attention and Memory in Depersonalization-Spectrum Dissociative Disorders: Impact of Selective-Divided Attentional Condition, Stimulus Emotionality, and Stress*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 8 cites · `10.1080/15299732.2022.2079798` ([Source](https://doi.org/10.1080/15299732.2022.2079798))
+- **`P-7CAEA7D0DE`** Karris BC, Capobianco M, Wei X et al. (2017). *Treatment of Depersonalization Disorder With Repetitive Transcranial Magnetic Stimulation*. Journal of psychiatric practice · 8 cites · `10.1097/pra.0000000000000215` ([Source](https://doi.org/10.1097/pra.0000000000000215))
+- **`P-4F5B629E02`** Flores-Gutierrez CA, Torres-Sanchez ED, Reyes-Uribe E et al. (2023). *The Association between Pesticide Exposure and the Development of Fronto-Temporal Dementia-Cum-Dissociative Disorders: A Review*. Brain sciences · 7 cites · `10.3390/brainsci13081194` ([Source](https://doi.org/10.3390/brainsci13081194))
+- **`P-3ABA16F335`** Millman LSM, Hunter ECM, David AS et al. (2022). *Assessing responsiveness to direct verbal suggestions in depersonalization-derealization disorder*. Psychiatry research · 7 cites · `10.1016/j.psychres.2022.114730` ([Source](https://doi.org/10.1016/j.psychres.2022.114730))
+- **`P-0D1196C8C9`** Dell PF (2013). *Three dimensions of dissociative amnesia*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 7 cites · `10.1080/15299732.2012.724762` ([Source](https://doi.org/10.1080/15299732.2012.724762))
+- **`P-256B721C01`** Gillmeister H, Šmate I, Savva D et al. (2024). *Confrontation with others' emotions changes bodily resonance differently in those with low and high levels of depersonalization*. Philosophical transactions of the Royal Society of London. Series B, Biological sciences · 5 cites · `10.1098/rstb.2023.0248` ([Source](https://doi.org/10.1098/rstb.2023.0248))
+- **`P-E031CB0F1B`** Zheng S, Zhang FX, Shum HPH et al. (2024). *Unraveling the brain dynamics of Depersonalization-Derealization Disorder: a dynamic functional network connectivity analysis*. BMC psychiatry · 5 cites · `10.1186/s12888-024-06096-1` ([Source](https://doi.org/10.1186/s12888-024-06096-1))
+- **`P-486DA1E742`** Rachid F (2017). *Treatment of a Patient With Depersonalization Disorder With Low Frequency Repetitive Transcranial Magnetic Stimulation of the Right Temporo-Parietal Junction in a Private Practice Setting*. Journal of psychiatric practice · 5 cites · `10.1097/pra.0000000000000214` ([Source](https://doi.org/10.1097/pra.0000000000000214))
+- **`P-0D71EC0E30`** Jia Y, Song N, Ning Y et al. (2025). *Altered Self-Referential-Related Brain Regions in Depersonalization-Derealization Disorder*. Brain and behavior · 4 cites · `10.1002/brb3.70314` ([Source](https://doi.org/10.1002/brb3.70314))
+- **`P-80F1B06D02`** Zheng S, Song N, Wang S et al. (2022). *Potential Targets for Noninvasive Brain Stimulation on Depersonalization-Derealization Disorder*. Brain sciences · 4 cites · `10.3390/brainsci12081112` ([Source](https://doi.org/10.3390/brainsci12081112))
+- **`P-21D9E94A3E`** Wilkhoo HS, Islam AW, Reji F et al. (2024). *Depersonalization-Derealization Disorder: Etiological Mechanism, Diagnosis and Management*. Discoveries (Craiova, Romania) · 3 cites · `10.15190/d.2024.09` ([Source](https://doi.org/10.15190/d.2024.09))
+- **`P-8E0912CB6B`** Büetiger JR, Hubl D, Kupferschmid S et al. (2020). *Trapped in a Glass Bell Jar: Neural Correlates of Depersonalization and Derealization in Subjects at Clinical High-Risk of Psychosis and Depersonalization-Derealization Disorder*. Frontiers in psychiatry · 3 cites · `10.3389/fpsyt.2020.535652` ([Source](https://doi.org/10.3389/fpsyt.2020.535652))
+- **`P-6C12769D8E`** Zheng S, Song M, Song N et al. (2025). *Dysfunctional large-scale brain networks in drug-naïve depersonalization-derealization disorder patients*. BMC psychiatry · 2 cites · `10.1186/s12888-025-06497-w` ([Source](https://doi.org/10.1186/s12888-025-06497-w))
+- **`P-5894EAC7E5`** Yu G, Chang KF, Shih IT (2022). *An exploration of the antecedents and mechanisms causing athletes' stress and twisties symptom*. Heliyon · 2 cites · `10.1016/j.heliyon.2022.e11040` ([Source](https://doi.org/10.1016/j.heliyon.2022.e11040))
+- **`P-5EBC2326B7`** Sutar R, Chaturvedi SK (2020). *Symptom profile and diagnostic utility of depersonalization-derealization disorder: A retrospective critical review from India*. Indian journal of psychiatry · 2 cites · `10.4103/psychiatry.indianjpsychiatry_347_19` ([Source](https://doi.org/10.4103/psychiatry.indianjpsychiatry_347_19))
+- **`P-C302C9CE9E`** Simeon D, Stein DJ, Hollander E (1995). *Depersonalization disorder and self-injurious behavior*. The Journal of clinical psychiatry · 2 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/7713864/))
+- **`P-6E8767EFDA`** Song M, Zheng S, Song N et al. (2024). *Clinical characteristics of 217 Chinese cases with depersonalization/derealization disorder*. BMC psychiatry · 1 cites · `10.1186/s12888-024-06028-z` ([Source](https://doi.org/10.1186/s12888-024-06028-z))
+- **`P-DE4CC8A4FC`** Zhao Y, Zheng S, Zhu H et al. (2024). *Safety and effectiveness of transcutaneous auricular vagus nerve stimulation on patients with depersonalization-derealization disorder: study protocol for a randomized controlled trial*. Trials · 1 cites · `10.1186/s13063-024-08658-w` ([Source](https://doi.org/10.1186/s13063-024-08658-w))
+- **`P-90DE7DF9AD`** Simeon D, Knutelska M (2023). *The Multidimensional Inventory of Dissociation (MID) in Depersonalization Disorder: General Findings with a Clinical Emphasis on Memory and Identity Disturbances*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 1 cites · `10.1080/15299732.2022.2119634` ([Source](https://doi.org/10.1080/15299732.2022.2119634))
+- **`P-FF9383158D`** Simeon D, Knutelska M (2023). *Depersonalization Disorder: Directed Forgetting as a Function of Emotionality*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 1 cites · `10.1080/15299732.2022.2136328` ([Source](https://doi.org/10.1080/15299732.2022.2136328))
+- **`P-88F94C7227`** Seddigh R (2021). *Dissociative Disorder in the Iranian Culture: The Lawless Utopia*. Iranian journal of psychiatry · 1 cites · `10.18502/ijps.v16i4.7234` ([Source](https://doi.org/10.18502/ijps.v16i4.7234))
+- **`P-1FF5AA389D`** Jubair H (2026). *Electroencephalography-Based Machine and Deep Learning Approaches for the Diagnosis of Dissociative Disorders: A Comprehensive Review*. Biological psychiatry global open science · 0 cites · `10.1016/j.bpsgos.2025.100654` ([Source](https://doi.org/10.1016/j.bpsgos.2025.100654))
+- **`P-6B42ABA9FF`** Zheng Q, Zhao Y, Zheng S et al. (2026). *Clinical Improvement Following Multimodal Treatment in Depersonalization-Derealization Disorder: A Case Report*. Journal of visualized experiments : JoVE · 0 cites · `10.3791/73632` ([Source](https://doi.org/10.3791/73632))
+- **`P-85D8DDE5AA`** Ricci V, Martinotti G, Chiappini S (2026). *Body-technology interfaces: digital corporeality and emerging psychopathology*. Frontiers in psychiatry · 0 cites · `10.3389/fpsyt.2026.1740203` ([Source](https://doi.org/10.3389/fpsyt.2026.1740203))
+- **`P-1001A4F3CB`** Bahrami Z, Naghsh A, Saghebi A (2025). *The Frequency of Dissociative Disorders Among Women Who Experienced Physical Domestic Violence and Were Referred to the Mashhad Department of Forensic Medicine In 2024*. Journal of family & reproductive health · 0 cites · `10.18502/jfrh.v19i4.21076` ([Source](https://doi.org/10.18502/jfrh.v19i4.21076))
+- **`P-300D03383C`** Okano K (2025). *A Report of Three Cases With Dissociative Disorder: Some Positive Response to Methylphenidate Extended Release Used for Their Concurrent Attention Deficit Hyperactivity Disorder*. Neuropsychopharmacology reports · 0 cites · `10.1002/npr2.70004` ([Source](https://doi.org/10.1002/npr2.70004))
+- **`P-5EB1100D69`** Heekerens JB, Gross J, Kreibig SD et al. (2025). *Does Dissociation Have an Emotion Regulation Function? Evidence from Daily Life and the Laboratory*. Scholarly source · 0 cites · `10.31234/osf.io/su25h_v1` ([Source](https://doi.org/10.31234/osf.io/su25h_v1))
+- **`P-2E1869DCD1`** Damiani CJ, Meyer JP, Warren-Faricy L (2024). *Post COVID-19 Major Depressive Disorder and Depersonalization-Derealization Disorder Treated With ECT*. The journal of ECT · 0 cites · `10.1097/yct.0000000000001008` ([Source](https://doi.org/10.1097/yct.0000000000001008))
+- **`P-3A3A665F2F`** Dindinger RA, Manzo LL, Manupule SE et al. (2024). *Perinatal Care for Persons with Dissociative Disorders*. MCN. The American journal of maternal child nursing · 0 cites · `10.1097/nmc.0000000000001037` ([Source](https://doi.org/10.1097/nmc.0000000000001037))
+- **`P-A651AFBE04`** Alphy KHA, Zambare N, Aedma A et al. (2024). *Depersonalization-derealization disorder: Letter to editor*. Industrial psychiatry journal · 0 cites · `10.4103/ipj.ipj_266_24` ([Source](https://doi.org/10.4103/ipj.ipj_266_24))
 
-### `P-E031CB0F1B` Unraveling the brain dynamics of Depersonalization-Derealization Disorder: a dynamic functional network connectivity analysis
-*Sisi Zheng, Francis Xiatian Zhang, Hubert P H Shum, Haozheng Zhang et al.* (2024). **BMC psychiatry**. OA Full Text · 0 citations · DOI: `10.1186/s12888-024-06096-1` — [Source](https://doi.org/10.1186/s12888-024-06096-1)
+## Clinical Psychology (30) {#clinical_psychology}
 
-### `P-3ABA16F335` Assessing responsiveness to direct verbal suggestions in depersonalization-derealization disorder
-*L S Merritt Millman, Elaine C M Hunter, Anthony S David, Guido Orgs et al.* (2022). **Psychiatry research**. Abstract · 0 citations · DOI: `10.1016/j.psychres.2022.114730` — [Source](https://doi.org/10.1016/j.psychres.2022.114730)
+- **`P-B165E6B04E`** Holmes EA, Brown RJ, Mansell W et al. (2005). *Are there two qualitatively distinct forms of dissociation? A review and some clinical implications*. Clinical psychology review · 317 cites · `10.1016/j.cpr.2004.08.006` ([Source](https://doi.org/10.1016/j.cpr.2004.08.006))
+- **`P-69E83DC95C`** Sass LA (2014). *Self-disturbance and schizophrenia: structure, specificity, pathogenesis (Current issues, New directions)*. Schizophrenia research · 122 cites · `10.1016/j.schres.2013.05.017` ([Source](https://doi.org/10.1016/j.schres.2013.05.017))
+- **`P-55CB04DC6C`** Simeon D, Guralnik O, Schmeidler J et al. (2001). *The role of childhood interpersonal trauma in depersonalization disorder*. The American journal of psychiatry · 114 cites · `10.1176/appi.ajp.158.7.1027` ([Source](https://doi.org/10.1176/appi.ajp.158.7.1027))
+- **`P-71871527A1`** Sierra M, Baker D, Medford N et al. (2005). *Unpacking the depersonalization syndrome: an exploratory factor analysis on the Cambridge Depersonalization Scale*. Psychological medicine · 113 cites · `10.1017/s0033291705005325` ([Source](https://doi.org/10.1017/s0033291705005325))
+- **`P-80F0660FFE`** Schulz A, Köster S, Beutel ME et al. (2015). *Altered patterns of heartbeat-evoked potentials in depersonalization/derealization disorder: neurophysiological evidence for impaired cortical representation of bodily signals*. Psychosomatic medicine · 92 cites · `10.1097/psy.0000000000000195` ([Source](https://doi.org/10.1097/psy.0000000000000195))
+- **`P-D37FB0256D`** Korzekwa MI, Dell PF, Links PS et al. (2009). *Dissociation in borderline personality disorder: a detailed look*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 71 cites · `10.1080/15299730902956838` ([Source](https://doi.org/10.1080/15299730902956838))
+- **`P-DFB0540338`** Kihlstrom JF (2005). *Dissociative disorders*. Annual review of clinical psychology · 71 cites · `10.1146/annurev.clinpsy.1.102803.143925` ([Source](https://doi.org/10.1146/annurev.clinpsy.1.102803.143925))
+- **`P-8B95D8107C`** Michal M, Reuchlein B, Adler J et al. (2014). *Striking discrepancy of anomalous body experiences with normal interoceptive accuracy in depersonalization-derealization disorder*. PloS one · 67 cites · `10.1371/journal.pone.0089823` ([Source](https://doi.org/10.1371/journal.pone.0089823))
+- **`P-C2890EE8BE`** Lambert MV, Sierra M, Phillips ML et al. (2002). *The spectrum of organic depersonalization: a review plus four new cases*. The Journal of neuropsychiatry and clinical neurosciences · 65 cites · `10.1176/jnp.14.2.141` ([Source](https://doi.org/10.1176/jnp.14.2.141))
+- **`P-6F63437164`** Lynn SJ, Polizzi C, Merckelbach H et al. (2022). *Dissociation and Dissociative Disorders Reconsidered: Beyond Sociocognitive and Trauma Models Toward a Transtheoretical Framework*. Annual review of clinical psychology · 48 cites · `10.1146/annurev-clinpsy-081219-102424` ([Source](https://doi.org/10.1146/annurev-clinpsy-081219-102424))
+- **`P-30A2D58869`** Simeon D, Knutelska M, Nelson D et al. (2003). *Examination of the pathological dissociation taxon in depersonalization disorder*. The Journal of nervous and mental disease · 29 cites · `10.1097/01.nmd.0000095126.21206.3e` ([Source](https://doi.org/10.1097/01.nmd.0000095126.21206.3e))
+- **`P-BF20435B67`** Castillo RJ (1990). *Depersonalization and meditation*. Psychiatry · 28 cites · `10.1080/00332747.1990.11024497` ([Source](https://doi.org/10.1080/00332747.1990.11024497))
+- **`P-79550AC109`** Zwerenz R, Becker J, Johansson R et al. (2017). *Transdiagnostic, Psychodynamic Web-Based Self-Help Intervention Following Inpatient Psychotherapy: Results of a Feasibility Study and Randomized Controlled Trial*. JMIR mental health · 27 cites · `10.2196/mental.7889` ([Source](https://doi.org/10.2196/mental.7889))
+- **`P-C0656075BC`** Hollander E, Carrasco JL, Mullen LS et al. (1992). *Left hemispheric activation in depersonalization disorder: a case report*. Biological psychiatry · 27 cites · `10.1016/0006-3223(92)90161-r` ([Source](https://doi.org/10.1016/0006-3223(92)90161-r))
+- **`P-714F84A729`** Simeon D, Giesbrecht T, Knutelska M et al. (2009). *Alexithymia, absorption, and cognitive failures in depersonalization disorder: a comparison to posttraumatic stress disorder and healthy volunteers*. The Journal of nervous and mental disease · 25 cites · `10.1097/nmd.0b013e3181aaef6b` ([Source](https://doi.org/10.1097/nmd.0b013e3181aaef6b))
+- **`P-DD92816E58`** Schoenberg PL, Sierra M, David AS (2012). *Psychophysiological investigations in depersonalization disorder and effects of electrodermal biofeedback*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 22 cites · `10.1080/15299732.2011.606742` ([Source](https://doi.org/10.1080/15299732.2011.606742))
+- **`P-7FF60D994C`** Saini F, Ponzo S, Silvestrin F et al. (2022). *Depersonalization disorder as a systematic downregulation of interoceptive signals*. Scientific reports · 21 cites · `10.1038/s41598-022-22277-y` ([Source](https://doi.org/10.1038/s41598-022-22277-y))
+- **`P-548A2192D8`** Belli H, Ural C, Vardar MK et al. (2012). *Dissociative symptoms and dissociative disorder comorbidity in patients with obsessive-compulsive disorder*. Comprehensive psychiatry · 21 cites · `10.1016/j.comppsych.2012.02.004` ([Source](https://doi.org/10.1016/j.comppsych.2012.02.004))
+- **`P-15ABBDC485`** Sierra M, Baker D, Medford N et al. (2006). *Lamotrigine as an add-on treatment for depersonalization disorder: a retrospective study of 32 cases*. Clinical neuropharmacology · 21 cites · `10.1097/01.wnf.0000228368.17970.da` ([Source](https://doi.org/10.1097/01.wnf.0000228368.17970.da))
+- **`P-90EF7E9CCD`** Simeon D, Guralnik O, Schmeidler J (2001). *Development of a depersonalization severity scale*. Journal of traumatic stress · 18 cites · `10.1023/a:1011169019614` ([Source](https://doi.org/10.1023/a:1011169019614))
+- **`P-895FE6B8E2`** Millman LSM, Hunter ECM, Orgs G et al. (2022). *Symptom variability in depersonalization-derealization disorder: A latent profile analysis*. Journal of clinical psychology · 15 cites · `10.1002/jclp.23241` ([Source](https://doi.org/10.1002/jclp.23241))
+- **`P-4AEC631FC0`** Millman LSM, Hunter ECM, Terhune DB et al. (2023). *Online structured dance/movement therapy reduces bodily detachment in depersonalization-derealization disorder*. Complementary therapies in clinical practice · 12 cites · `10.1016/j.ctcp.2023.101749` ([Source](https://doi.org/10.1016/j.ctcp.2023.101749))
+- **`P-5453B49C57`** Horn M, Fovet T, Vaiva G et al. (2020). *Emotional response in depersonalization: A systematic review of electrodermal activity studies*. Journal of affective disorders · 11 cites · `10.1016/j.jad.2020.07.064` ([Source](https://doi.org/10.1016/j.jad.2020.07.064))
+- **`P-C4114E8164`** Wang S, Zheng S, Zhang X et al. (2024). *The Treatment of Depersonalization-Derealization Disorder: A Systematic Review*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 9 cites · `10.1080/15299732.2023.2231920` ([Source](https://doi.org/10.1080/15299732.2023.2231920))
+- **`P-59DBE0C544`** Hunter ECM, Wong CLM, Gafoor R et al. (2023). *Cognitive Behaviour Therapy (CBT) for Depersonalization Derealization Disorder (DDD): a self-controlled cross-over study of waiting list vs. active treatment*. Cognitive behaviour therapy · 8 cites · `10.1080/16506073.2023.2255744` ([Source](https://doi.org/10.1080/16506073.2023.2255744))
+- **`P-9DFBF4B94D`** Mishra S, Das N, Mohapatra D et al. (2022). *Mindfulness-Based Cognitive Therapy in Depersonalization-Derealization disorder: A Case Report*. Indian journal of psychological medicine · 3 cites · `10.1177/02537176211040259` ([Source](https://doi.org/10.1177/02537176211040259))
+- **`P-A7E84D4A39`** Hunter ECM, Ring L, Gafoor R et al. (2025). *Cognitive Behavior Therapy for Depersonalization-Derealization Disorder (CBT-f-DDD): a feasibility randomized trial*. Pilot and feasibility studies · 2 cites · `10.1186/s40814-025-01742-1` ([Source](https://doi.org/10.1186/s40814-025-01742-1))
+- **`P-D87B53487B`** Patrikelis P, Konstantakopoulos G, Messinis L et al. (2021). *Adaptive immersive Virtual Environments as a treatment for depersonalization disorder*. Psychiatrike = Psychiatriki · 2 cites · `10.22365/jpsych.2021.032` ([Source](https://doi.org/10.22365/jpsych.2021.032))
+- **`P-130CD371E7`** Nestler S, Jay EL, Sierra M et al. (2015). *Symptom profiles in depersonalization and anxiety disorders: an analysis of the Beck Anxiety Inventory*. Psychopathology · 2 cites · `10.1159/000367600` ([Source](https://doi.org/10.1159/000367600))
+- **`P-6AB4527F2A`** Jöbstl LM, Lubahn B, Kaya E et al. (2026). *Persisting psychological complications following the use of classic psychedelics: A qualitative study of help-seeking experiences*. Journal of psychopharmacology (Oxford, England) · 0 cites · `10.1177/02698811261493120` ([Source](https://doi.org/10.1177/02698811261493120))
 
-### `P-565BEC9C0B` Structural and functional brain alterations in psychiatric patients with dissociative experiences: A systematic review of magnetic resonance imaging studies
-*Shahab Lotfinia, Zohre Soorgi, Yoki Mertens, Judith Daniels* (2020). **Journal of psychiatric research**. Abstract · 0 citations · DOI: `10.1016/j.jpsychires.2020.05.006` — [Source](https://doi.org/10.1016/j.jpsychires.2020.05.006)
+## Neuroscience & Genetics (30) {#neuroscience_genetics}
 
-### `P-5EBC2326B7` Symptom profile and diagnostic utility of depersonalization-derealization disorder: A retrospective critical review from India
-*Roshan Sutar, Santosh K Chaturvedi* (2020). **Indian journal of psychiatry**. OA Full Text · 0 citations · DOI: `10.4103/psychiatry.indianjpsychiatry_347_19` — [Source](https://doi.org/10.4103/psychiatry.indianjpsychiatry_347_19)
+- **`P-514540FA78`** Seth AK, Suzuki K, Critchley HD (2011). *An interoceptive predictive coding model of conscious presence*. Frontiers in psychology · 469 cites · `10.3389/fpsyg.2011.00395` ([Source](https://doi.org/10.3389/fpsyg.2011.00395))
+- **`P-37EDA7E6AC`** Abel KM, Allin MP, Kucharska-Pietura K et al. (2003). *Ketamine alters neural processing of facial emotion recognition in healthy men: an fMRI study*. Neuroreport · 68 cites · `10.1097/00001756-200303030-00018` ([Source](https://doi.org/10.1097/00001756-200303030-00018))
+- **`P-30CD9CA83B`** Lemche E, Surguladze SA, Giampietro VP et al. (2007). *Limbic and prefrontal responses to facial emotion expressions in depersonalization*. Neuroreport · 56 cites · `10.1097/wnr.0b013e328057deb3` ([Source](https://doi.org/10.1097/wnr.0b013e328057deb3))
+- **`P-8C12D559B4`** Phillips ML, Sierra M (2003). *Depersonalization disorder: a functional neuroanatomical perspective*. Stress (Amsterdam, Netherlands) · 30 cites · `10.1080/1025389031000138538` ([Source](https://doi.org/10.1080/1025389031000138538))
+- **`P-C74F5D707E`** Lemche E, Surguladze SA, Brammer MJ et al. (2016). *Dissociable brain correlates for depression, anxiety, dissociation, and somatization in depersonalization-derealization disorder*. CNS spectrums · 24 cites · `10.1017/s1092852913000588` ([Source](https://doi.org/10.1017/s1092852913000588))
+- **`P-CFFC9FE065`** Ketay S, Hamilton HK, Haas BW et al. (2014). *Face processing in depersonalization: an fMRI study of the unfamiliar self*. Psychiatry research · 24 cites · `10.1016/j.pscychresns.2014.02.003` ([Source](https://doi.org/10.1016/j.pscychresns.2014.02.003))
+- **`P-EBE9DBEB99`** Stein DJ, Simeon D (2009). *Cognitive-affective neuroscience of depersonalization*. CNS spectrums · 24 cites · `10.1017/s109285290002352x` ([Source](https://doi.org/10.1017/s109285290002352x))
+- **`P-8750DDB0D9`** Sierk A, Daniels JK, Manthey A et al. (2018). *White matter network alterations in patients with depersonalization/derealization disorder*. Journal of psychiatry & neuroscience : JPN · 23 cites · `10.1503/jpn.170110` ([Source](https://doi.org/10.1503/jpn.170110))
+- **`P-7F479F5781`** Daniels JK, Gaebler M, Lamke JP et al. (2015). *Grey matter alterations in patients with depersonalization disorder: a voxel-based morphometry study*. Journal of psychiatry & neuroscience : JPN · 21 cites · `10.1503/jpn.130284` ([Source](https://doi.org/10.1503/jpn.130284))
+- **`P-E07F7F0F3F`** Gentile JP, Dillon KS, Gillig PM (2013). *Psychotherapy and pharmacotherapy for patients with dissociative identity disorder*. Innovations in clinical neuroscience · 19 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/23556139/))
+- **`P-FF20F23B73`** Lemche E, Sierra-Siegert M, David AS et al. (2016). *Cognitive load and autonomic response patterns under negative priming demand in depersonalization-derealization disorder*. The European journal of neuroscience · 17 cites · `10.1111/ejn.13183` ([Source](https://doi.org/10.1111/ejn.13183))
+- **`P-9D8CCB8B1C`** Paul ER, Farmer M, Kämpe R et al. (2019). *Functional Connectivity Between Extrastriate Body Area and Default Mode Network Predicts Depersonalization Symptoms in Major Depression: Findings From an A Priori Specified Multinetwork Comparison*. Biological psychiatry. Cognitive neuroscience and neuroimaging · 16 cites · `10.1016/j.bpsc.2019.03.007` ([Source](https://doi.org/10.1016/j.bpsc.2019.03.007))
+- **`P-89E66B3E1A`** Lawrence EJ, Shaw P, Baker D et al. (2007). *Empathy and enduring depersonalization: the role of self-related processes*. Social neuroscience · 16 cites · `10.1080/17470910701391794` ([Source](https://doi.org/10.1080/17470910701391794))
+- **`P-223BA7006A`** Owens AP, David AS, Low DA et al. (2015). *Abnormal cardiovascular sympathetic and parasympathetic responses to physical and emotional stimuli in depersonalization disorder*. Frontiers in neuroscience · 15 cites · `10.3389/fnins.2015.00089` ([Source](https://doi.org/10.3389/fnins.2015.00089))
+- **`P-4CD95B0418`** Murphy RJ (2023). *Depersonalization/Derealization Disorder and Neural Correlates of Trauma-related Pathology: A Critical Review*. Innovations in clinical neuroscience · 12 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/37122581/))
+- **`P-DBE239856D`** Modesti MN, Rapisarda L, Capriotti G et al. (2022). *Functional Neuroimaging in Dissociative Disorders: A Systematic Review*. Journal of personalized medicine · 11 cites · `10.3390/jpm12091405` ([Source](https://doi.org/10.3390/jpm12091405))
+- **`P-E1255998AD`** Hedrick AN, Berlin HA (2012). *Implicit self-esteem in borderline personality and depersonalization disorder*. Frontiers in psychology · 9 cites · `10.3389/fpsyg.2012.00091` ([Source](https://doi.org/10.3389/fpsyg.2012.00091))
+- **`P-E93F0818C9`** Pikwer A (2011). *Depersonalization disorder may be related to glutamate receptor activation imbalance*. Medical hypotheses · 7 cites · `10.1016/j.mehy.2011.06.041` ([Source](https://doi.org/10.1016/j.mehy.2011.06.041))
+- **`P-3B491BF72B`** Ning Y, Song N, Zhu H et al. (2022). *White matter abnormalities in first-episode patients with depersonalization/derealization disorder: A tract-based spatial statistics study*. Journal of affective disorders · 6 cites · `10.1016/j.jad.2022.04.127` ([Source](https://doi.org/10.1016/j.jad.2022.04.127))
+- **`P-7897AF362A`** Arora T, Alhelali E, Grey I (2020). *Poor sleep efficiency and daytime napping are risk factors of depersonalization disorder in female university students*. Neurobiology of sleep and circadian rhythms · 5 cites · `10.1016/j.nbscr.2020.100059` ([Source](https://doi.org/10.1016/j.nbscr.2020.100059))
+- **`P-505964DC0E`** Gentile JP, Snyder M, Marie Gillig P (2014). *STRESS AND TRAUMA: Psychotherapy and Pharmacotherapy for Depersonalization/Derealization Disorder*. Innovations in clinical neuroscience · 5 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/25337444/))
+- **`P-42CA23D6FC`** Michal M (2026). *Psychedelic-Associated Depersonalization-Derealization Disorder*. Current topics in behavioral neurosciences · 3 cites · `10.1007/7854_2025_599` ([Source](https://doi.org/10.1007/7854_2025_599))
+- **`P-A8D0E62347`** Mancini-Marïe A, Fahim C, Potvin S et al. (2006). *Quetiapine: focus on emotional numbing in depersonalization disorder: an fMRI case report*. European psychiatry : the journal of the Association of European Psychiatrists · 3 cites · `10.1016/j.eurpsy.2005.05.014` ([Source](https://doi.org/10.1016/j.eurpsy.2005.05.014))
+- **`P-23A1C71628`** Weber SR (2020). *Use of Mixed Amphetamine Salts in a Patient with Depersonalization/Derealization Disorder*. Innovations in clinical neuroscience · 2 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/32547847/))
+- **`P-0B4D565B89`** Alekseeva V, Ciaunica A (2025). *It Is Movement All the Way Down: Broken Rhythms and Embodied Selfhood in Depersonalization*. Behavioral sciences (Basel, Switzerland) · 1 cites · `10.3390/bs15081090` ([Source](https://doi.org/10.3390/bs15081090))
+- **`P-688A620F6F`** Kandilas A, Samolis A, Kalamatianos T et al. (2026). *Network Neuroanatomy of Self-Awareness: A Narrative Review of Self-Referential Processing, Metacognition, and Embodiment*. Cureus · 0 cites · `10.7759/cureus.116848` ([Source](https://doi.org/10.7759/cureus.116848))
+- **`P-890F4F76D6`** Jerath R, Malani V (2025). *The fading self in space-disruption of default spatial representation across neurological disorders*. Frontiers in systems neuroscience · 0 cites · `10.3389/fnsys.2025.1655500` ([Source](https://doi.org/10.3389/fnsys.2025.1655500))
+- **`P-AEF217D76D`** Frau C, Corrigan FM (2025). *Verbal Abuse, Depersonalization, and the Innate Alarm and Defensive Systems: A Single Case Illustration of Treatment with Deep Brain Reorienting*. Journal of child & adolescent trauma · 0 cites · `10.1007/s40653-024-00672-z` ([Source](https://doi.org/10.1007/s40653-024-00672-z))
+- **`P-F486EBEBE4`** Onochie E, Verghese J (2025). *A Case of Depersonalization-Derealization Disorder*. BJPsych open · 0 cites ([Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC12260700/))
+- **`P-C34AB54D28`** Bistas K, Grewal R (2024). *Unraveling the Layers: Dissociative Identity Disorder as a Response to Trauma*. Cureus · 0 cites · `10.7759/cureus.60676` ([Source](https://doi.org/10.7759/cureus.60676))
 
-### `P-8E0912CB6B` Trapped in a Glass Bell Jar: Neural Correlates of Depersonalization and Derealization in Subjects at Clinical High-Risk of Psychosis and Depersonalization-Derealization Disorder
-*Jessica R Büetiger, Daniela Hubl, Stephan Kupferschmid, Frauke Schultze-Lutter et al.* (2020). **Frontiers in psychiatry**. OA Full Text · 0 citations · DOI: `10.3389/fpsyt.2020.535652` — [Source](https://doi.org/10.3389/fpsyt.2020.535652)
+## Sociology & Anthropology (8) {#sociology_anthropology}
 
-### `P-9032636C55` Lamotrigine Uses in Psychiatric Practice
-*Ahmed Naguy, Najah Al-Enezi* (2019). **American journal of therapeutics**. Abstract · 0 citations · DOI: `10.1097/mjt.0000000000000535` — [Source](https://doi.org/10.1097/mjt.0000000000000535)
+- **`P-F5030B002E`** Spiegel JS (2018). *The Ethics of Virtual Reality Technology: Social Hazards and Public Policy Recommendations*. Science and engineering ethics · 31 cites · `10.1007/s11948-017-9979-y` ([Source](https://doi.org/10.1007/s11948-017-9979-y))
+- **`P-0A8BA9F407`** Poerio GL, Kellett S, Totterdell P (2016). *Tracking Potentiating States of Dissociation: An Intensive Clinical Case Study of Sleep, Daydreaming, Mood, and Depersonalization/Derealization*. Frontiers in psychology · 13 cites · `10.3389/fpsyg.2016.01231` ([Source](https://doi.org/10.3389/fpsyg.2016.01231))
+- **`P-DC9A905614`** Malinick C, Flaherty JA, Jobe T (1985). *Koro: how culturally specific?*. The International journal of social psychiatry · 7 cites · `10.1177/002076408503100109` ([Source](https://doi.org/10.1177/002076408503100109))
+- **`P-3714DC5763`** Duran E (2021). *Diagnostic slippage: Medical uncertainty and engaged patienthood in the case of atypical disorders*. Social science & medicine (1982) · 2 cites · `10.1016/j.socscimed.2021.114054` ([Source](https://doi.org/10.1016/j.socscimed.2021.114054))
+- **`P-668F0AB8DA`** Prasad S, Sharma A, Sharma A et al. (2027). *New-onset depersonalization-derealization syndrome following semaglutide therapy*. JCEM case reports · 0 cites · `10.1210/jcemcr/luag367` ([Source](https://doi.org/10.1210/jcemcr/luag367))
+- **`P-11960D6C54`** Foglia G, Ross W (2026). *Factors Influencing Attitudes Towards Help-Seeking Behavior In Individuals Identifying As Affected By Depersonalization/Derealization Disorder*. Scholarly source · 0 cites · `10.31234/osf.io/34ra8_v3` ([Source](https://doi.org/10.31234/osf.io/34ra8_v3))
+- **`P-36713D1606`** Magfur I, Haque E (2026). *Living as an Observer: A Case Report of Persistent Depersonalization-Derealization Disorder*. Clinical case reports · 0 cites · `10.1002/ccr3.74090` ([Source](https://doi.org/10.1002/ccr3.74090))
+- **`P-82FDBDA426`** Scotti-Muzzi E, Cunha D, Cheniaux E (2026). *Meta-Analysis of Comorbidities Among Hysteriform Disorders: Is Borderline Personality Disorder a 'Hysterical Disorder'?*. Personality and mental health · 0 cites · `10.1002/pmh.70112` ([Source](https://doi.org/10.1002/pmh.70112))
 
-### `P-AE9C66A8F4` Dissociation and Alterations in Brain Function and Structure: Implications for Borderline Personality Disorder
-*Annegret Krause-Utz, Rachel Frost, Dorina Winter, Bernet M Elzinga* (2017). **Current psychiatry reports**. Abstract · 0 citations · DOI: `10.1007/s11920-017-0757-y` — [Source](https://doi.org/10.1007/s11920-017-0757-y)
+## Philosophy of Psychiatry (11) {#philosophy_of_psychiatry}
 
-### `P-99CD955808` Dissociative disorders in DSM-5
-*David Spiegel, Roberto Lewis-Fernández, Ruth Lanius, Eric Vermetten et al.* (2013). **Annual review of clinical psychology**. Abstract · 0 citations · DOI: `10.1146/annurev-clinpsy-050212-185531` — [Source](https://doi.org/10.1146/annurev-clinpsy-050212-185531)
+- **`P-85F0168656`** Van Gulick, Robert (2004). *Consciousness (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/consciousness/))
+- **`P-55F1B27AEC`** Gertler, Brie (2003). *Self-Knowledge (Stanford Encyclopedia of Philosophy)*. Stanford Encyclopedia of Philosophy · 250 cites ([Source](https://plato.stanford.edu/entries/self-knowledge/))
+- **`P-BD7257D6FB`** Sierra M, Berrios GE (2001). *The phenomenological stability of depersonalization: comparing the old with the new*. The Journal of nervous and mental disease · 39 cites · `10.1097/00005053-200109000-00010` ([Source](https://doi.org/10.1097/00005053-200109000-00010))
+- **`P-060DA61F61`** Michal M, Beutel ME (2009). *[Depersonalisation/derealization - clinical picture, diagnostics and therapy]*. Zeitschrift fur Psychosomatische Medizin und Psychotherapie · 13 cites · `10.13109/zptm.2009.55.2.113` ([Source](https://doi.org/10.13109/zptm.2009.55.2.113))
+- **`P-99C0E788FA`** Værnes TG, Røssberg JI, Møller P (2018). *Anomalous Self-Experiences: Markers of Schizophrenia Vulnerability or Symptoms of Depersonalization Disorder? A Phenomenological Investigation of Two Cases*. Psychopathology · 12 cites · `10.1159/000488462` ([Source](https://doi.org/10.1159/000488462))
+- **`P-1FB54890D2`** Moschopoulos NP, Kaprinis S, Nimatoudis J (2016). *[Cotard's syndrome: Case report and a brief review of literature]*. Psychiatrike = Psychiatriki · 12 cites · `10.22365/jpsych.2016.274.296` ([Source](https://doi.org/10.22365/jpsych.2016.274.296))
+- **`P-512A4C2567`** Montant J, Adida M, Belzeaux R et al. (2014). *[Dissociative disorders and affective disorders]*. L'Encephale · 2 cites · `10.1016/s0013-7006(14)70133-2` ([Source](https://doi.org/10.1016/s0013-7006(14)70133-2))
+- **`P-DDF9E1205F`** Maister L, Ciaunica A (2025). *Self-portrait of a stranger: Self-face representation and interoception in depersonalization experiences*. Cognition · 1 cites · `10.1016/j.cognition.2025.106261` ([Source](https://doi.org/10.1016/j.cognition.2025.106261))
+- **`P-4064DB677E`** Evkoski B, Letina S, Kralj Novak P (2026). *The Structure of Psychopathology on Reddit: Network Analysis of Mental Health Communities in Relation to the ICD Diagnostic System*. Journal of medical Internet research · 0 cites · `10.2196/80958` ([Source](https://doi.org/10.2196/80958))
+- **`P-5D9914981A`** Lebovitz JG, Park S (2026). *Depersonalization, Emotion Embodiment, and Alexithymia in the General Population*. Psychopathology · 0 cites · `10.1159/000553161` ([Source](https://doi.org/10.1159/000553161))
+- **`P-F364220B80`** Mirjat MH, Kamran M, Ashraf H et al. (2024). *A Case Report of Primary Derealization Disorder: Diagnostic and Treatment Challenges in a Pakistani Healthcare Setting*. Cureus · 0 cites · `10.7759/cureus.55419` ([Source](https://doi.org/10.7759/cureus.55419))
 
-### `P-0E0EB26DFD` Depersonalization disorder
-*Sharon Reutens, Olav Nielsen, Perminder Sachdev* (2010). **Current opinion in psychiatry**. Abstract · 0 citations · DOI: `10.1097/yco.0b013e3283387ab4` — [Source](https://doi.org/10.1097/yco.0b013e3283387ab4)
+## Epidemiology & Public Health (13) {#epidemiology_public_health}
 
-### `P-468E0E4703` The Cambridge Depersonalization Scale: a new instrument for the measurement of depersonalization
-*M Sierra, G E Berrios* (2000). **Psychiatry research**. Abstract · 0 citations · DOI: `10.1016/s0165-1781(00)00100-1` — [Source](https://doi.org/10.1016/s0165-1781(00)00100-1)
+- **`P-EC6A0A14DC`** Johnson JG, Cohen P, Kasen S et al. (2006). *Dissociative disorders among adults in the community, impaired functioning, and axis I and II comorbidity*. Journal of psychiatric research · 76 cites · `10.1016/j.jpsychires.2005.03.003` ([Source](https://doi.org/10.1016/j.jpsychires.2005.03.003))
+- **`P-792F538C73`** Jaisoorya TS, Reddy YC, Srinath S (2003). *The relationship of obsessive-compulsive disorder to putative spectrum disorders: results from an Indian study*. Comprehensive psychiatry · 57 cites · `10.1016/s0010-440x(03)00084-1` ([Source](https://doi.org/10.1016/s0010-440x(03)00084-1))
+- **`P-583974CFB6`** Gast U, Rodewald F, Nickel V et al. (2001). *Prevalence of dissociative disorders among psychiatric inpatients in a German university clinic*. The Journal of nervous and mental disease · 49 cites · `10.1097/00005053-200104000-00007` ([Source](https://doi.org/10.1097/00005053-200104000-00007))
+- **`P-488F0970C9`** Yang J, Millman LSM, David AS et al. (2023). *The Prevalence of Depersonalization-Derealization Disorder: A Systematic Review*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 48 cites · `10.1080/15299732.2022.2079796` ([Source](https://doi.org/10.1080/15299732.2022.2079796))
+- **`P-5D611B3CDD`** Michal M, Wiltink J, Till Y et al. (2011). *Distinctiveness and overlap of depersonalization with anxiety and depression in a community sample: results from the Gutenberg Heart Study*. Psychiatry research · 22 cites · `10.1016/j.psychres.2010.11.004` ([Source](https://doi.org/10.1016/j.psychres.2010.11.004))
+- **`P-0E0EB26DFD`** Reutens S, Nielsen O, Sachdev P (2010). *Depersonalization disorder*. Current opinion in psychiatry · 21 cites · `10.1097/yco.0b013e3283387ab4` ([Source](https://doi.org/10.1097/yco.0b013e3283387ab4))
+- **`P-757E4142FE`** Evren C, Sar V, Karadag F et al. (2007). *Dissociative disorders among alcohol-dependent inpatients*. Psychiatry research · 18 cites · `10.1016/j.psychres.2005.08.004` ([Source](https://doi.org/10.1016/j.psychres.2005.08.004))
+- **`P-D0B58FED36`** Michal M, Duven E, Giralt S et al. (2015). *Prevalence and correlates of depersonalization in students aged 12-18 years in Germany*. Social psychiatry and psychiatric epidemiology · 16 cites · `10.1007/s00127-014-0957-2` ([Source](https://doi.org/10.1007/s00127-014-0957-2))
+- **`P-21A105111E`** Michal M, Beutel ME, Grobe TG (2010). *[How often is the Depersonalization-Derealization Disorder (ICD-10: F48.1) diagnosed in the outpatient health-care service?]*. Zeitschrift fur Psychosomatische Medizin und Psychotherapie · 15 cites · `10.13109/zptm.2010.56.1.74` ([Source](https://doi.org/10.13109/zptm.2010.56.1.74))
+- **`P-86516C6D7E`** Simeon D, Putnam F (2022). *Pathological Dissociation in The National Comorbidity Survey Replication (NCS-R): Prevalence, Morbidity, Comorbidity, and Childhood Maltreatment*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 14 cites · `10.1080/15299732.2022.2064580` ([Source](https://doi.org/10.1080/15299732.2022.2064580))
+- **`P-497F064A96`** Yayla S, Bakım B, Tankaya O et al. (2015). *Psychiatric comorbidity in patients with conversion disorder and prevalence of dissociative symptoms*. Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD) · 14 cites · `10.1080/15299732.2014.938214` ([Source](https://doi.org/10.1080/15299732.2014.938214))
+- **`P-7ECD316C33`** Mendoza L, Navinés R, Crippa JA et al. (2011). *Depersonalization and personality in panic disorder*. Comprehensive psychiatry · 11 cites · `10.1016/j.comppsych.2010.09.002` ([Source](https://doi.org/10.1016/j.comppsych.2010.09.002))
+- **`P-341BCA17A2`** Barzega G, Maina G, Venturello S et al. (2001). *Gender-related differences in the onset of panic disorder*. Acta psychiatrica Scandinavica · 10 cites · `10.1034/j.1600-0447.2001.00194.x` ([Source](https://doi.org/10.1034/j.1600-0447.2001.00194.x))
 
-## Clinical Psychology (9) {#clinical_psychology}
+## Lived Experience & Critical Psychiatry (3) {#lived_experience_critical}
 
-### `P-61CC823C70` Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation
-*Nicholas T. Van Dam, Marieke K. van Vugt, David R. Vago, Laura Schmalzl et al.* (2017). **Perspectives on Psychological Science**. OA Full Text · 2018 citations · DOI: `10.1177/1745691617709589` — [Source](https://doi.org/10.1177/1745691617709589)
-
-### `P-6AB4527F2A` Persisting psychological complications following the use of classic psychedelics: A qualitative study of help-seeking experiences
-*Lisa Maria Jöbstl, Bente Lubahn, Ebru Kaya, Georg Leistenschneider et al.* (2026). **Journal of psychopharmacology (Oxford, England)**. Abstract · 0 citations · DOI: `10.1177/02698811261493120` — [Source](https://doi.org/10.1177/02698811261493120)
-
-### `P-A7E84D4A39` Cognitive Behavior Therapy for Depersonalization-Derealization Disorder (CBT-f-DDD): a feasibility randomized trial
-*Elaine C M Hunter, Lucy Ring, Rafael Gafoor, Nicola Morant et al.* (2025). **Pilot and feasibility studies**. Abstract · 0 citations · DOI: `10.1186/s40814-025-01742-1` — [Source](https://doi.org/10.1186/s40814-025-01742-1)
-
-### `P-C4114E8164` The Treatment of Depersonalization-Derealization Disorder: A Systematic Review
-*Sici Wang, Sisi Zheng, Xiatian Zhang, Rui Ma et al.* (2024). **Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)**. Abstract · 0 citations · DOI: `10.1080/15299732.2023.2231920` — [Source](https://doi.org/10.1080/15299732.2023.2231920)
-
-### `P-5453B49C57` Emotional response in depersonalization: A systematic review of electrodermal activity studies
-*Mathilde Horn, Thomas Fovet, Guillaume Vaiva, Pierre Thomas et al.* (2020). **Journal of affective disorders**. Abstract · 0 citations · DOI: `10.1016/j.jad.2020.07.064` — [Source](https://doi.org/10.1016/j.jad.2020.07.064)
-
-### `P-69E83DC95C` Self-disturbance and schizophrenia: structure, specificity, pathogenesis (Current issues, New directions)
-*Louis A Sass* (2014). **Schizophrenia research**. Abstract · 0 citations · DOI: `10.1016/j.schres.2013.05.017` — [Source](https://doi.org/10.1016/j.schres.2013.05.017)
-
-### `P-D815CAB3F4` Cannabis-induced depersonalization disorder in adolescence
-*Franziska Hürlimann, Stephan Kupferschmid, Andor E Simon* (2012). **Neuropsychobiology**. Abstract · 0 citations · DOI: `10.1159/000334605` — [Source](https://doi.org/10.1159/000334605)
-
-### `P-B165E6B04E` Are there two qualitatively distinct forms of dissociation? A review and some clinical implications
-*Emily A Holmes, Richard J Brown, Warren Mansell, R Pasco Fearon et al.* (2005). **Clinical psychology review**. Abstract · 0 citations · DOI: `10.1016/j.cpr.2004.08.006` — [Source](https://doi.org/10.1016/j.cpr.2004.08.006)
-
-### `P-DFB0540338` Dissociative disorders
-*John F Kihlstrom* (2005). **Annual review of clinical psychology**. Abstract · 0 citations · DOI: `10.1146/annurev.clinpsy.1.102803.143925` — [Source](https://doi.org/10.1146/annurev.clinpsy.1.102803.143925)
-
-## Neuroscience & Genetics (9) {#neuroscience_genetics}
-
-### `P-F51F89546C` Interoception and Mental Health: A Roadmap
-*Sahib S. Khalsa, Ralph Adolphs, Oliver G. Cameron, Hugo D. Critchley et al.* (2017). **Biological Psychiatry: Cognitive Neuroscience and Neuroimaging**. OA Full Text · 2063 citations · DOI: `10.1016/j.bpsc.2017.12.004` — [Source](https://doi.org/10.1016/j.bpsc.2017.12.004)
-
-### `P-AE0CE4D04D` Active interoceptive inference and the emotional brain
-*Anil Kumar Seth, Karl John Friston* (2016). **Philosophical Transactions of the Royal Society B: Biological Sciences**. OA Full Text · 1316 citations · DOI: `10.1098/rstb.2016.0007` — [Source](https://doi.org/10.1098/rstb.2016.0007)
-
-### `P-514540FA78` An Interoceptive Predictive Coding Model of Conscious Presence
-*Anil Kumar Seth, Keisuke Suzuki, Hugo D. Critchley* (2012). **Frontiers in Psychology**. OA Full Text · 1207 citations · DOI: `10.3389/fpsyg.2011.00395` — [Source](https://doi.org/10.3389/fpsyg.2011.00395)
-
-### `P-628C153FEC` Interoception, contemplative practice, and health
-*Norman A. S. Farb, Jennifer J. Daubenmier, Cynthia J Price, Tim Gard et al.* (2015). **Frontiers in Psychology**. OA Full Text · 860 citations · DOI: `10.3389/fpsyg.2015.00763` — [Source](https://doi.org/10.3389/fpsyg.2015.00763)
-
-### `P-42CA23D6FC` Psychedelic-Associated Depersonalization-Derealization Disorder
-*Matthias Michal* (2026). **Current topics in behavioral neurosciences**. Abstract · 0 citations · DOI: `10.1007/7854_2025_599` — [Source](https://doi.org/10.1007/7854_2025_599)
-
-### `P-3B491BF72B` White matter abnormalities in first-episode patients with depersonalization/derealization disorder: A tract-based spatial statistics study
-*Yanzhe Ning, Nan Song, Hong Zhu, Sisi Zheng et al.* (2022). **Journal of affective disorders**. Abstract · 0 citations · DOI: `10.1016/j.jad.2022.04.127` — [Source](https://doi.org/10.1016/j.jad.2022.04.127)
-
-### `P-DBE239856D` Functional Neuroimaging in Dissociative Disorders: A Systematic Review
-*Martina Nicole Modesti, Ludovica Rapisarda, Gabriela Capriotti, Antonio Del Casale* (2022). **Journal of personalized medicine**. OA Full Text · 0 citations · DOI: `10.3390/jpm12091405` — [Source](https://doi.org/10.3390/jpm12091405)
-
-### `P-FF20F23B73` Cognitive load and autonomic response patterns under negative priming demand in depersonalization-derealization disorder
-*Erwin Lemche, Mauricio Sierra-Siegert, Anthony S David, Mary L Phillips et al.* (2016). **The European journal of neuroscience**. Abstract · 0 citations · DOI: `10.1111/ejn.13183` — [Source](https://doi.org/10.1111/ejn.13183)
-
-### `P-D51C4194A7` The many faces of dissociation: opportunities for innovative research in psychiatry
-*Vedat Şar* (2014). **Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology**. Abstract · 0 citations · DOI: `10.9758/cpn.2014.12.3.171` — [Source](https://doi.org/10.9758/cpn.2014.12.3.171)
-
-## Sociology & Anthropology (2) {#sociology_anthropology}
-
-### `P-5E119E4AD5` Mental Health Benefits of Long-Term Exposure to Residential Green and Blue Spaces: A Systematic Review
-*Mireia Gascón, Margarita Triguero Mas, David R. Martinez, Payam Dadvand et al.* (2015). **International Journal of Environmental Research and Public Health**. OA Full Text · 1491 citations · DOI: `10.3390/ijerph120404354` — [Source](http://dx.doi.org/10.3390/ijerph120404354)
-
-### `P-7DFF16E6EA` The varieties of contemplative experience: A mixed-methods study of meditation-related challenges in Western Buddhists
-*Jared R. Lindahl, Nathan E. Fisher, David J. Cooper, Rochelle K. Rosen et al.* (2017). **PLoS ONE**. OA Full Text · 716 citations · DOI: `10.1371/journal.pone.0176239` — [Source](https://doi.org/10.1371/journal.pone.0176239)
-
-## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
-
-### `P-85F0168656` Consciousness (Stanford Encyclopedia of Philosophy)
-*Van Gulick, Robert* (2004). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/consciousness/)
-
-### `P-55F1B27AEC` Self-Knowledge (Stanford Encyclopedia of Philosophy)
-*Gertler, Brie* (2003). **Stanford Encyclopedia of Philosophy**. OA Full Text · 250 citations — [Source](https://plato.stanford.edu/entries/self-knowledge/)
-
-### `P-520D60CC8E` Is high hypnotizability a necessary diathesis for pathological dissociation?
-*Paul F Dell* (2017). **Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)**. Abstract · 0 citations · DOI: `10.1080/15299732.2016.1191579` — [Source](https://doi.org/10.1080/15299732.2016.1191579)
-
-### `P-130CD371E7` Symptom profiles in depersonalization and anxiety disorders: an analysis of the Beck Anxiety Inventory
-*Steffen Nestler, Emma-Louise Jay, Mauricio Sierra, Anthony S David* (2015). **Psychopathology**. Abstract · 0 citations · DOI: `10.1159/000367600` — [Source](https://doi.org/10.1159/000367600)
-
-### `P-3F10040F3E` How do you feel when you can't feel your body? Interoception, functional connectivity and emotional processing in depersonalization-derealization disorder
-*Lucas Sedeño, Blas Couto, Margherita Melloni, Andrés Canales-Johnson et al.* (2014). **PloS one**. Abstract · 0 citations · DOI: `10.1371/journal.pone.0098769` — [Source](https://doi.org/10.1371/journal.pone.0098769)
-
-### `P-0D1196C8C9` Three dimensions of dissociative amnesia
-*Paul F Dell* (2013). **Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)**. Abstract · 0 citations · DOI: `10.1080/15299732.2012.724762` — [Source](https://doi.org/10.1080/15299732.2012.724762)
-
-## Epidemiology & Public Health (3) {#epidemiology_public_health}
-
-### `P-488F0970C9` The Prevalence of Depersonalization-Derealization Disorder: A Systematic Review
-*Jinyan Yang, L S Merritt Millman, Anthony S David, Elaine C M Hunter* (2023). **Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)**. Abstract · 0 citations · DOI: `10.1080/15299732.2022.2079796` — [Source](https://doi.org/10.1080/15299732.2022.2079796)
-
-### `P-497F064A96` Psychiatric comorbidity in patients with conversion disorder and prevalence of dissociative symptoms
-*Sinan Yayla, Bahadır Bakım, Onur Tankaya, Omer Akil Ozer et al.* (2015). **Journal of trauma & dissociation : the official journal of the International Society for the Study of Dissociation (ISSD)**. Abstract · 0 citations · DOI: `10.1080/15299732.2014.938214` — [Source](https://doi.org/10.1080/15299732.2014.938214)
-
-### `P-D0B58FED36` Prevalence and correlates of depersonalization in students aged 12-18 years in Germany
-*Matthias Michal, Eva Duven, Sebastian Giralt, Michael Dreier et al.* (2015). **Social psychiatry and psychiatric epidemiology**. Abstract · 0 citations · DOI: `10.1007/s00127-014-0957-2` — [Source](https://doi.org/10.1007/s00127-014-0957-2)
-
-## Lived Experience & Critical Psychiatry (2) {#lived_experience_critical}
-
-### `P-4064DB677E` The Structure of Psychopathology on Reddit: Network Analysis of Mental Health Communities in Relation to the ICD Diagnostic System
-*Bojan Evkoski, Srebrenka Letina, Petra Kralj Novak* (2026). **Journal of medical Internet research**. Abstract · 0 citations · DOI: `10.2196/80958` — [Source](https://doi.org/10.2196/80958)
-
-### `P-5D9914981A` Depersonalization, Emotion Embodiment, and Alexithymia in the General Population
-*Julia G Lebovitz, Sohee Park* (2026). **Psychopathology**. Abstract · 0 citations · DOI: `10.1159/000553161` — [Source](https://doi.org/10.1159/000553161)
+- **`P-8A899206F6`** Hall HM (2026). *Who Owns Anomalous Self-Experience? Dissociation, Schizophrenia-Spectrum Disorders, and the Distribution of Interpretive Authority*. Scholarly source · 0 cites · `10.31234/osf.io/u8k23_v1` ([Source](https://doi.org/10.31234/osf.io/u8k23_v1))
+- **`P-F48FFA04AD`** Cooper J (2026). *Using Spinoza to Address Experiences of Selfhood within Existential Anxiety and Self-Referential Processing in Depersonalization-Derealization*. Scholarly source · 0 cites · `10.31234/osf.io/usb5m_v1` ([Source](https://doi.org/10.31234/osf.io/usb5m_v1))
+- **`P-1E05BDDA94`** Watson O (2022). *Embodying the (Dis)embodiment: Narrating Depersonalization-Derealization Disorder*. Qualitative health research · 0 cites · `10.1177/10497323221123763` ([Source](https://doi.org/10.1177/10497323221123763))

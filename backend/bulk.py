@@ -30,7 +30,11 @@ from backend.agents.audit import (
     run_mechanical_audit_core_hub,
     run_mechanical_audit_tier,
 )
-from backend.agents.discovery import discover_literature
+from backend.agents.discovery import (
+    _normalize_title_key,
+    discover_literature,
+    select_stratified_core_papers,
+)
 from backend.agents.extraction import RawExtractionPayload, verify_verbatim_quote
 from backend.agents.nosology import seed_atlas_if_empty
 from backend.agents.synthesis import build_evidence_packet
@@ -88,6 +92,87 @@ WAVE1_FLAGSHIP_SLUGS: list[str] = [
     "homosexuality_dsm_historical",
 ]
 
+WAVE2_SLUGS: list[str] = [
+    "specific_learning_disorder",
+    "developmental_coordination_disorder",
+    "oppositional_defiant_disorder",
+    "adjustment_disorder",
+    "circadian_rhythm_sleep_wake",
+    "cannabis_use_disorder",
+    "conduct_disorder",
+    "obsessive_compulsive_personality_disorder",
+    "nightmare_disorder",
+    "hoarding_disorder",
+    "avoidant_personality_disorder",
+    "premenstrual_dysphoric_disorder",
+    "paranoid_personality_disorder",
+    "body_dysmorphic_disorder",
+    "intermittent_explosive_disorder",
+    "antisocial_personality_disorder",
+    "seasonal_affective_disorder",
+    "agoraphobia",
+    "separation_anxiety_disorder",
+    "excoriation_disorder",
+    "illness_anxiety_disorder",
+    "peripartum_postpartum_depression",
+    "narcissistic_personality_disorder",
+    "acute_stress_disorder",
+]
+
+WAVE3_SLUGS: list[str] = [
+    "trichotillomania",
+    "depersonalization_derealization_disorder",
+    "disruptive_mood_dysregulation_disorder",
+    "schizotypal_personality_disorder",
+    "dissociative_identity_disorder",
+    "intellectual_developmental_disorder",
+    "prolonged_grief_disorder",
+    "opioid_use_disorder",
+    "schizoid_personality_disorder",
+    "dissociative_amnesia",
+    "gambling_disorder",
+    "arfid",
+    "histrionic_personality_disorder",
+    "stimulant_use_disorder",
+    "cyclothymic_disorder",
+    "dependent_personality_disorder",
+    "delirium",
+    "tourette_disorder",
+    "sedative_hypnotic_use_disorder",
+    "kleptomania",
+    "gender_dysphoria",
+    "vascular_neurocognitive_disorder",
+    "selective_mutism",
+    "schizoaffective_disorder",
+]
+
+WAVE4_SLUGS: list[str] = [
+    "functional_neurological_disorder",
+    "delusional_disorder",
+    "reactive_attachment_disorder",
+    "schizophreniform_disorder",
+    "brief_psychotic_disorder",
+    "catatonia",
+    "pyromania",
+    "hallucinogen_persisting_perception_disorder",
+    "narcolepsy",
+    "frontotemporal_neurocognitive_disorder",
+    "misophonia",
+    "internet_addiction_problematic_use",
+    "cognitive_disengagement_syndrome",
+    "maladaptive_daydreaming",
+    "nonsuicidal_self_injury_disorder",
+    "orthorexia_nervosa",
+    "attenuated_psychosis_syndrome",
+    "moral_injury",
+    "sensory_processing_disorder",
+    "dementia_praecox_historical",
+    "melancholia_historical",
+    "monomania_historical",
+    "neurasthenia_historical",
+    "shell_shock_historical",
+]
+
 
 def bulk_root() -> Path:
     root = settings.cache_dir / "bulk"
@@ -112,15 +197,61 @@ def _save_checkpoint(data: dict[str, Any]) -> None:
     atomic_write_json(bulk_root() / "checkpoint.json", data)
 
 
-def _write_extraction_chunks(slug: str, papers: list[PaperRecord], chunk_size: int = 11) -> list[str]:
-    """Emit compact chunk JSON files (~10–12 papers each) for extraction workers."""
+def _merge_papers_preserving_existing(
+    existing_papers: list[PaperRecord],
+    new_papers: list[PaperRecord],
+    run_id: str,
+) -> list[PaperRecord]:
+    """Non-destructively append newly discovered papers while preserving 100% of existing paper IDs & citations."""
+    merged: list[PaperRecord] = list(existing_papers)
+    seen_ids = {p.id for p in existing_papers}
+    seen_dois = {p.doi.lower() for p in existing_papers if p.doi}
+    seen_oa = {p.openalex_id for p in existing_papers if p.openalex_id}
+    seen_pmids = {p.pmid for p in existing_papers if p.pmid}
+    seen_titles = {_normalize_title_key(p.title) for p in existing_papers if p.title}
+
+    for np in new_papers:
+        tkey = _normalize_title_key(np.title)
+        if not tkey or np.id in seen_ids or tkey in seen_titles:
+            continue
+        if np.doi and np.doi.lower() in seen_dois:
+            continue
+        if np.openalex_id and np.openalex_id in seen_oa:
+            continue
+        if np.pmid and np.pmid in seen_pmids:
+            continue
+        seen_ids.add(np.id)
+        seen_titles.add(tkey)
+        if np.doi:
+            seen_dois.add(np.doi.lower())
+        if np.openalex_id:
+            seen_oa.add(np.openalex_id)
+        if np.pmid:
+            seen_pmids.add(np.pmid)
+        merged.append(np.model_copy(update={"run_id": run_id}))
+    return merged
+
+
+def _write_extraction_chunks(
+    slug: str,
+    papers: list[PaperRecord],
+    *,
+    chunk_size: int = 11,
+    max_core_papers: int = 44,
+) -> list[str]:
+    """Emit compact chunk JSON files (~11 papers each) covering the top stratified core papers across all 7 disciplines."""
     chunks_dir = slug_work_dir(slug) / "chunks"
     chunks_dir.mkdir(parents=True, exist_ok=True)
+    # Remove stale chunks from earlier runs before writing fresh stratified chunks
+    for old_f in chunks_dir.glob("chunk_*.json"):
+        old_f.unlink()
+
+    core_papers = select_stratified_core_papers(papers, target=max_core_papers)
     texts_dir = settings.cache_dir / "texts" / slug
     written: list[str] = []
 
-    for idx in range(0, len(papers), chunk_size):
-        batch = papers[idx : idx + chunk_size]
+    for idx in range(0, len(core_papers), chunk_size):
+        batch = core_papers[idx : idx + chunk_size]
         items: list[dict[str, Any]] = []
         for p in batch:
             txt = ""
@@ -157,9 +288,20 @@ async def cmd_discover(
     store: DossierStore,
     slugs: list[str],
     force: bool = False,
-    concurrency: int = 2,
+    deep_survey: bool = False,
+    min_survey_papers: int = 120,
+    concurrency: int = 3,
 ) -> dict[str, Any]:
-    """Run $0 deterministic literature discovery + preliminary Agent 5 analytics across target slugs."""
+    """Run $0 deterministic literature discovery + Agent 5 analytics across target slugs.
+
+    In `deep_survey=True` mode:
+    - Surveys ~200-340 verified works via high-precision OpenAlex `title_and_abstract.search` + PubMed/PMC + SEP.
+    - For already-audited hubs (`core_hub` / `complete_with_tiers`), performs a NON-DESTRUCTIVE MERGE
+      preserving 100% of existing papers, citations, extractions, `main.md`, `audit.json`, and tiers,
+      while expanding the bibliography, citation matrix, and Research Depth Score!
+    - For preliminary/unresearched conditions, writes the deep survey catalog and selects the top 44
+      stratified cross-disciplinary core works into `chunks/chunk_{1..4}.json`.
+    """
     oa = OpenAlexClient()
     pm = EuropePMCClient()
     diag_names = {d.id: d.name for d in db.list_diagnoses()}
@@ -175,57 +317,104 @@ async def cmd_discover(
             errors.append({"slug": slug, "error": "not_found"})
             return
         manifest = store.read_manifest(slug)
-        if not force and manifest and manifest.research_level in ("core_hub", "complete_with_tiers"):
-            # Ensure chunks exist even if already migrated/researched
-            bib = store.read_bibliography(slug)
-            if bib and not (slug_work_dir(slug) / "chunks" / "chunk_1.json").exists():
-                _write_extraction_chunks(slug, bib[0])
-            results.append({"slug": slug, "status": "skipped_researched", "papers": manifest.paper_count})
-            return
-        if not force and manifest and manifest.documents.get("bibliography") and manifest.documents["bibliography"].status in ("preliminary", "ready"):
-            bib = store.read_bibliography(slug)
-            if bib and not (slug_work_dir(slug) / "chunks" / "chunk_1.json").exists():
-                _write_extraction_chunks(slug, bib[0])
-            results.append({"slug": slug, "status": "skipped_preliminary", "papers": manifest.paper_count})
-            return
+        is_audited = bool(
+            manifest and manifest.research_level in ("core_hub", "complete_with_tiers")
+        )
+
+        if deep_survey:
+            if not force and manifest and manifest.paper_count >= min_survey_papers and manifest.research_depth_score is not None:
+                bib = store.read_bibliography(slug)
+                if bib and not is_audited and not (slug_work_dir(slug) / "chunks" / "chunk_1.json").exists():
+                    _write_extraction_chunks(slug, bib[0])
+                results.append(
+                    {
+                        "slug": slug,
+                        "status": "skipped_deep_surveyed",
+                        "papers": manifest.paper_count,
+                        "depth": manifest.research_depth_score,
+                    }
+                )
+                return
+        else:
+            if not force and is_audited:
+                bib = store.read_bibliography(slug)
+                if bib and not (slug_work_dir(slug) / "chunks" / "chunk_1.json").exists():
+                    _write_extraction_chunks(slug, bib[0])
+                results.append({"slug": slug, "status": "skipped_researched", "papers": manifest.paper_count if manifest else 0})
+                return
+            if not force and manifest and manifest.documents.get("bibliography") and manifest.documents["bibliography"].status in ("preliminary", "ready"):
+                bib = store.read_bibliography(slug)
+                if bib and not (slug_work_dir(slug) / "chunks" / "chunk_1.json").exists():
+                    _write_extraction_chunks(slug, bib[0])
+                results.append({"slug": slug, "status": "skipped_preliminary", "papers": manifest.paper_count})
+                return
 
         async with sem:
             try:
-                run_id = f"wave0_{slug[:12]}"
-                papers, year_hist = await discover_literature(
+                existing_bib = store.read_bibliography(slug) if is_audited else None
+                existing_run_id = (manifest.run_id if (manifest and is_audited and manifest.run_id) else "")
+                run_id = existing_run_id or (f"survey_{slug[:12]}" if deep_survey else f"wave0_{slug[:12]}")
+
+                new_papers, year_hist = await discover_literature(
                     node=node,
                     run_id=run_id,
-                    depth=ResearchDepth.STANDARD,
+                    depth=ResearchDepth.SURVEY if deep_survey else ResearchDepth.STANDARD,
+                    deep_survey=deep_survey,
                     openalex=oa,
                     epmc=pm,
                     llm=None,  # $0 external LLM API spend!
                     include_sep=True,
                 )
+
+                if is_audited and existing_bib:
+                    # NON-DESTRUCTIVE MERGE: preserve all existing papers, IDs, extractions, main.md, audit.json & tiers!
+                    existing_papers, existing_exts, _ = existing_bib
+                    papers = _merge_papers_preserving_existing(existing_papers, new_papers, run_id)
+                    extractions = existing_exts
+                    preliminary_flag = False
+                else:
+                    papers = new_papers
+                    extractions = []
+                    preliminary_flag = True
+
                 analysis = await compute_bibliometric_analysis(
                     node=node,
                     run_id=run_id,
                     papers=papers,
-                    extractions=[],
+                    extractions=extractions,
                     global_year_histogram=year_hist,
                     db=None,
                     openalex=oa,
                     epmc=pm,
+                    is_audited=is_audited,
                 )
                 edges = db.list_edges_for_diagnosis(slug)
                 store.write_bibliography(
-                    node=node, run_id=run_id, papers=papers, extractions=[], preliminary=True
+                    node=node,
+                    run_id=run_id,
+                    papers=papers,
+                    extractions=extractions,
+                    preliminary=preliminary_flag,
                 )
                 store.write_analysis(
-                    node=node, analysis=analysis, edges=edges, diag_names=diag_names, preliminary=True
+                    node=node,
+                    analysis=analysis,
+                    edges=edges,
+                    diag_names=diag_names,
+                    preliminary=preliminary_flag,
                 )
-                chunks = _write_extraction_chunks(slug, papers)
+                chunks = _write_extraction_chunks(slug, papers) if not is_audited else []
                 atomic_write_json(
                     slug_work_dir(slug) / "discovery_meta.json",
                     {
                         "diagnosis_id": slug,
                         "run_id": run_id,
+                        "deep_survey": deep_survey,
+                        "merged_onto_audited": is_audited,
                         "paper_count": len(papers),
+                        "extracted_count": len(extractions),
                         "full_text_count": sum(1 for p in papers if p.text_depth == "full_text"),
+                        "research_depth_score": analysis.research_depth.score if analysis.research_depth else None,
                         "global_year_histogram": year_hist,
                         "chunks": chunks,
                         "discovered_at": utc_now_iso(),
@@ -233,23 +422,31 @@ async def cmd_discover(
                 )
                 checkpoint.setdefault("discovered", {})[slug] = {
                     "papers": len(papers),
+                    "extracted": len(extractions),
                     "full_text": sum(1 for p in papers if p.text_depth == "full_text"),
                     "cohesion": analysis.citation_matrix.cross_discipline_index,
+                    "resolved_edges": analysis.citation_matrix.resolved_reference_edges,
+                    "depth_score": analysis.research_depth.score if analysis.research_depth else None,
                     "weird_pct": analysis.weird_analysis.get("weird_pct"),
+                    "deep_survey": deep_survey,
                     "at": utc_now_iso(),
                 }
                 _save_checkpoint(checkpoint)
+                rd_val = analysis.research_depth.score if analysis.research_depth else 0.0
                 rec = {
                     "slug": slug,
-                    "status": "discovered",
+                    "status": "merged_audited" if is_audited else "discovered",
                     "papers": len(papers),
                     "full_text": sum(1 for p in papers if p.text_depth == "full_text"),
                     "cohesion": analysis.citation_matrix.cross_discipline_index,
+                    "resolved_edges": analysis.citation_matrix.resolved_reference_edges,
+                    "depth_score": rd_val,
                 }
                 results.append(rec)
                 print(
-                    f"[discover] {len(results)}/{len(slugs)} {slug}: "
-                    f"{rec['papers']} papers ({rec['full_text']} OA full-text), cohesion={rec['cohesion']}",
+                    f"[discover] {len(results)}/{len(slugs)} {slug} ({rec['status']}): "
+                    f"{rec['papers']} papers ({rec['full_text']} OA FT), edges={rec['resolved_edges']}, "
+                    f"cohesion={rec['cohesion']}, depth={rd_val}",
                     flush=True,
                 )
             except Exception as exc:
@@ -472,17 +669,27 @@ def cmd_mech_audit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any
 
     passed = (len(mech.invalid_citation_ids) == 0) and mech.all_modules_present and len(hub.overview_md) >= 160
     # Emit compact audit_bundle.md for independent fresh-context Auditor subagent
+    # Include all deep-extracted papers plus any additional papers cited in hub_draft.json
+    import re as _re
+
+    cited_in_hub: set[str] = set(_re.findall(r"P-[A-F0-9]{6,12}", json.dumps(draft_data)))
     ext_by_id = {e.paper_id: e for e in extractions}
+    rd_str = (
+        f"{analysis.research_depth.score}/100 ({analysis.research_depth.tier})"
+        if analysis.research_depth
+        else "N/A"
+    )
     digest_lines = [
         f"# Independent Audit Bundle: {node.name} (`{slug}`)",
-        f"- Status: `{node.status.value}` | Papers: {len(papers)} | Extracted: {len(extractions)}",
+        f"- Status: `{node.status.value}` | Papers Surveyed: {len(papers)} | Deep Extracted: {len(extractions)} | Research Depth: {rd_str}",
         f"- Mechanical Gate: citations {mech.citations_valid}/{mech.citations_total} "
         f"({round(mech.citation_pass_rate * 100, 1)}%), verbatim quotes {mech.quotes_verified}/{mech.quotes_total} "
         f"({round(mech.quote_pass_rate * 100, 1)}%), missing_modules={mech.missing_modules}",
         f"- Analytics: Validity={analysis.validity_index}, Controversy={analysis.controversy_index}, "
-        f"Cohesion={analysis.citation_matrix.cross_discipline_index}, WEIRD={analysis.weird_analysis.get('weird_pct')}%",
+        f"Cohesion={analysis.citation_matrix.cross_discipline_index} ({analysis.citation_matrix.resolved_reference_edges} links), "
+        f"WEIRD={analysis.weird_analysis.get('weird_pct')}%",
         "",
-        "## Source Paper Digest",
+        "## Source Paper Digest (Deep-Extracted + Cited Surveyed Works)",
     ]
     for p in papers:
         ext = ext_by_id.get(p.id)
@@ -493,8 +700,8 @@ def cmd_mech_audit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any
                 f"- [{p.id}] ({p.year}) {p.title[:110]} | disc={p.primary_discipline} | tier={ext.epistemic_tier.value} "
                 f"| findings: {f_txt}" + (f" | quotes: {q_txt}" if q_txt else "")
             )
-        else:
-            digest_lines.append(f"- [{p.id}] ({p.year}) {p.title[:110]} | abstract: {p.abstract[:180]}")
+        elif p.id in cited_in_hub:
+            digest_lines.append(f"- [{p.id}] ({p.year}) {p.title[:110]} | abstract: {p.abstract[:220]}")
 
     digest_lines.extend(
         [
@@ -619,6 +826,7 @@ def cmd_commit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
     cp.setdefault("committed", {})[slug] = {
         "score": scorecard.overall_score,
         "grade": scorecard.grade,
+        "depth_score": manifest.research_depth_score,
         "tiers": tiers_committed,
         "at": utc_now_iso(),
     }
@@ -629,6 +837,7 @@ def cmd_commit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
         "research_level": manifest.research_level,
         "audit_score": scorecard.overall_score,
         "audit_grade": scorecard.grade,
+        "research_depth_score": manifest.research_depth_score,
         "citations": f"{mech.citations_valid}/{mech.citations_total}",
         "quotes": f"{mech.quotes_verified}/{mech.quotes_total}",
         "tiers_committed": tiers_committed,
@@ -637,20 +846,282 @@ def cmd_commit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any]:
 
 
 def cmd_status(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
+    import statistics as _stats
+
     counts = {"complete_with_tiers": 0, "core_hub": 0, "preliminary": 0, "unresearched": 0}
-    wave1_status: dict[str, str] = {}
+    level_by_slug: dict[str, str] = {}
+    paper_counts: list[int] = []
+    depth_scores: list[float] = []
+    deep_surveyed_count = 0
+
     for node in db.list_diagnoses():
         m = store.read_manifest(node.id)
         lvl = m.research_level if m else "unresearched"
         counts[lvl] = counts.get(lvl, 0) + 1
-        if node.id in WAVE1_FLAGSHIP_SLUGS:
-            wave1_status[node.id] = lvl
+        level_by_slug[node.id] = lvl
+        if m:
+            paper_counts.append(m.paper_count)
+            if m.paper_count >= 120:
+                deep_surveyed_count += 1
+            if m.research_depth_score is not None:
+                depth_scores.append(m.research_depth_score)
+
+    def wave_summary(slugs: list[str]) -> dict[str, Any]:
+        ready = [s for s in slugs if level_by_slug.get(s) in ("core_hub", "complete_with_tiers")]
+        pending = [s for s in slugs if s not in ready]
+        return {"ready": len(ready), "total": len(slugs), "pending": pending}
+
     return {
         "total_diagnoses": db.count_diagnoses(),
         "counts": counts,
-        "wave1_ready_count": sum(1 for v in wave1_status.values() if v in ("core_hub", "complete_with_tiers")),
-        "wave1_total": len(WAVE1_FLAGSHIP_SLUGS),
-        "wave1_pending": [s for s in WAVE1_FLAGSHIP_SLUGS if wave1_status.get(s) not in ("core_hub", "complete_with_tiers")],
+        "total_papers_scanned": sum(paper_counts),
+        "median_papers_per_condition": round(_stats.median(paper_counts), 1) if paper_counts else 0.0,
+        "deep_surveyed_conditions": deep_surveyed_count,
+        "median_research_depth": round(_stats.median(depth_scores), 1) if depth_scores else None,
+        "waves": {
+            "wave1": wave_summary(WAVE1_FLAGSHIP_SLUGS),
+            "wave2": wave_summary(WAVE2_SLUGS),
+            "wave3": wave_summary(WAVE3_SLUGS),
+            "wave4": wave_summary(WAVE4_SLUGS),
+        },
+    }
+
+
+def _normalize_paper_urls(p: PaperRecord) -> bool:
+    """Normalize legacy http:// links, clean DOI strings, and ensure reliable PubMed/PMC/DOI URLs."""
+    changed = False
+
+    def _clean_url(raw: str) -> str:
+        s = (raw or "").strip()
+        if not s:
+            return ""
+        for old, new in (
+            ("http://dx.doi.org/", "https://doi.org/"),
+            ("https://dx.doi.org/", "https://doi.org/"),
+            ("http://doi.org/", "https://doi.org/"),
+            ("http://europepmc.org/", "https://europepmc.org/"),
+            ("http://pubmed.ncbi.nlm.nih.gov/", "https://pubmed.ncbi.nlm.nih.gov/"),
+            ("http://pmc.ncbi.nlm.nih.gov/", "https://pmc.ncbi.nlm.nih.gov/"),
+            ("http://www.ncbi.nlm.nih.gov/pmc/articles/", "https://pmc.ncbi.nlm.nih.gov/articles/"),
+            ("https://www.ncbi.nlm.nih.gov/pmc/articles/", "https://pmc.ncbi.nlm.nih.gov/articles/"),
+            ("http://plato.stanford.edu/", "https://plato.stanford.edu/"),
+        ):
+            if s.startswith(old):
+                return new + s[len(old):]
+        return s
+
+    # Clean DOI prefix if stored as URL
+    if p.doi:
+        clean_doi = p.doi.strip()
+        for pref in ("https://doi.org/", "http://doi.org/", "https://dx.doi.org/", "http://dx.doi.org/"):
+            if clean_doi.lower().startswith(pref):
+                clean_doi = clean_doi[len(pref):]
+        if clean_doi != p.doi:
+            p.doi = clean_doi
+            changed = True
+
+    if p.pmcid:
+        norm_pmc = p.pmcid.strip().upper()
+        if not norm_pmc.startswith("PMC"):
+            norm_pmc = f"PMC{norm_pmc}"
+        if norm_pmc != p.pmcid:
+            p.pmcid = norm_pmc
+            changed = True
+        pmc_url = f"https://pmc.ncbi.nlm.nih.gov/articles/{norm_pmc}/"
+        if not p.open_access_url or p.open_access_url.startswith("http://") or "europepmc.org" in p.open_access_url:
+            if p.open_access_url != pmc_url:
+                p.open_access_url = pmc_url
+                p.is_open_access = True
+                changed = True
+
+    if p.open_access_url:
+        norm_oa = _clean_url(p.open_access_url)
+        if norm_oa != p.open_access_url:
+            p.open_access_url = norm_oa
+            changed = True
+
+    # Ensure primary URL is reliable HTTPS (prefer PubMed when PMID is present if URL was missing/broken)
+    norm_u = _clean_url(p.url)
+    if not norm_u:
+        if p.pmid:
+            norm_u = f"https://pubmed.ncbi.nlm.nih.gov/{p.pmid}/"
+        elif p.doi:
+            norm_u = f"https://doi.org/{p.doi}"
+        elif p.open_access_url:
+            norm_u = p.open_access_url
+    if norm_u != p.url:
+        p.url = norm_u
+        changed = True
+
+    return changed
+
+
+async def cmd_repair_citations(db: AtlasDB, store: DossierStore) -> dict[str, Any]:
+    """Backfill real citation counts & PMCIDs via zero-cap Europe PMC batch lookups and normalize URLs across all dossiers."""
+    import statistics as _stats
+    import httpx
+
+    nodes = {d.id: d for d in db.list_diagnoses()}
+    diag_names = {d.id: d.name for d in nodes.values()}
+
+    # 1. Scan all dossiers on disk and collect zero-citation PMIDs and DOIs
+    loaded: dict[str, tuple[list[PaperRecord], list[PaperExtraction], str, bool]] = {}
+    pre_url_fixes: dict[str, int] = {}
+    need_pmids: set[str] = set()
+    need_dois: set[str] = set()
+
+    for slug, node in nodes.items():
+        ddir = store.diag_dir(slug)
+        bib_jf = ddir / "bibliography.json"
+        if not bib_jf.exists():
+            continue
+        raw = json.loads(bib_jf.read_text(encoding="utf-8"))
+        papers = [PaperRecord.model_validate(p) for p in raw.get("papers", [])]
+        exts = [PaperExtraction.model_validate(e) for e in raw.get("extractions", [])]
+        run_id = str(raw.get("run_id") or f"repair_{slug[:12]}")
+        prelim = bool(raw.get("preliminary", False))
+        loaded[slug] = (papers, exts, run_id, prelim)
+        fixed_here = 0
+        for p in papers:
+            if _normalize_paper_urls(p):
+                fixed_here += 1
+            if p.citation_count == 0:
+                if p.pmid and p.pmid.isdigit():
+                    need_pmids.add(p.pmid)
+                elif p.doi:
+                    need_dois.add(p.doi.lower())
+        pre_url_fixes[slug] = fixed_here
+
+    pmid_meta: dict[str, dict[str, Any]] = {}
+    doi_meta: dict[str, dict[str, Any]] = {}
+
+    async with httpx.AsyncClient(
+        timeout=httpx.Timeout(30.0, connect=10.0),
+        headers={"User-Agent": "NosologyAtlas/1.0 (https://github.com/GigaClutch/nosology-atlas)"},
+    ) as client:
+        sem = asyncio.Semaphore(4)
+
+        async def fetch_epmc_query(q: str) -> list[dict[str, Any]]:
+            async with sem:
+                for attempt in range(3):
+                    try:
+                        resp = await client.get(
+                            "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+                            params={"query": q, "resultType": "lite", "pageSize": 100, "format": "json"},
+                        )
+                        if resp.status_code == 200:
+                            return resp.json().get("resultList", {}).get("result", []) or []
+                        if resp.status_code in (429, 500, 502, 503):
+                            await asyncio.sleep(0.8 * (attempt + 1))
+                            continue
+                        return []
+                    except Exception:
+                        await asyncio.sleep(0.6 * (attempt + 1))
+                return []
+
+        # Batch PMIDs (50 per query)
+        pmid_list = sorted(need_pmids)
+        pmid_batches = [pmid_list[i : i + 50] for i in range(0, len(pmid_list), 50)]
+        pmid_results = await asyncio.gather(
+            *(fetch_epmc_query("EXT_ID:(" + " OR ".join(b) + ")") for b in pmid_batches)
+        )
+        for batch_res in pmid_results:
+            for item in batch_res:
+                pid = str(item.get("pmid") or item.get("id") or "").strip()
+                if pid:
+                    pmid_meta[pid] = {
+                        "citedByCount": int(item.get("citedByCount") or 0),
+                        "pmcid": str(item.get("pmcid") or "").strip(),
+                        "doi": str(item.get("doi") or "").strip(),
+                    }
+
+        # Batch DOIs (20 per query)
+        doi_list = sorted(need_dois)
+        doi_batches = [doi_list[i : i + 20] for i in range(0, len(doi_list), 20)]
+        doi_results = await asyncio.gather(
+            *(fetch_epmc_query("DOI:(" + " OR ".join(f'"{d}"' for d in b) + ")") for b in doi_batches)
+        )
+        for batch_res in doi_results:
+            for item in batch_res:
+                d = str(item.get("doi") or "").strip().lower()
+                if d:
+                    doi_meta[d] = {
+                        "citedByCount": int(item.get("citedByCount") or 0),
+                        "pmid": str(item.get("pmid") or "").strip(),
+                        "pmcid": str(item.get("pmcid") or "").strip(),
+                    }
+
+    # 2. Apply repairs and rewrite modified dossiers
+    dossiers_updated = 0
+    citations_backfilled = 0
+    urls_normalized = sum(pre_url_fixes.values())
+    pmcids_added = 0
+
+    for slug, (papers, exts, run_id, prelim) in loaded.items():
+        dossier_changed = pre_url_fixes.get(slug, 0) > 0
+        for p in papers:
+            if p.citation_count == 0:
+                info = pmid_meta.get(p.pmid) if p.pmid else None
+                if not info and p.doi:
+                    info = doi_meta.get(p.doi.lower())
+                if info:
+                    cites = int(info.get("citedByCount") or 0)
+                    if cites > 0:
+                        p.citation_count = cites
+                        citations_backfilled += 1
+                        dossier_changed = True
+                    if not p.pmcid and info.get("pmcid"):
+                        p.pmcid = info["pmcid"]
+                        pmcids_added += 1
+                        if _normalize_paper_urls(p):
+                            urls_normalized += 1
+                        dossier_changed = True
+                    if not p.pmid and info.get("pmid"):
+                        p.pmid = info["pmid"]
+                        dossier_changed = True
+                    if not p.doi and info.get("doi"):
+                        p.doi = info["doi"]
+                        dossier_changed = True
+
+        if not dossier_changed:
+            continue
+
+        dossiers_updated += 1
+        node = nodes[slug]
+        store.write_bibliography(
+            node=node,
+            run_id=run_id,
+            papers=papers,
+            extractions=exts,
+            preliminary=prelim,
+        )
+
+        # Keep analysis.json corpus_stats citation totals synchronized
+        an = store.read_analysis(slug)
+        if an:
+            analysis, verified_edges, _, an_prelim = an
+            cites_list = [p.citation_count for p in papers]
+            analysis.corpus_stats["total_citations"] = int(sum(cites_list))
+            analysis.corpus_stats["median_citations"] = round(float(_stats.median(cites_list)), 1) if cites_list else 0.0
+            edges = verified_edges or db.list_edges_for_diagnosis(slug)
+            store.write_analysis(
+                node=node,
+                analysis=analysis,
+                edges=edges,
+                diag_names=diag_names,
+                preliminary=an_prelim,
+            )
+
+    synced = db.sync_dossiers_from_disk(store)
+    return {
+        "dossiers_scanned": len(loaded),
+        "dossiers_updated": dossiers_updated,
+        "unique_pmids_queried": len(need_pmids),
+        "unique_dois_queried": len(need_dois),
+        "citations_backfilled": citations_backfilled,
+        "pmcids_added": pmcids_added,
+        "urls_normalized": urls_normalized,
+        "synced_to_db": synced,
     }
 
 
@@ -659,13 +1130,21 @@ def main() -> None:
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("status", help="Show catalog-wide dossier coverage status")
+    sub.add_parser(
+        "repair-citations",
+        help="Backfill zero citation counts via Europe PMC and normalize broken http/DOI links across all dossiers",
+    )
 
     disc = sub.add_parser("discover", help="Run $0 discovery + preliminary analysis + extraction chunks")
-    disc.add_argument("--all", action="store_true", help="Discover all remaining conditions in catalog")
+    disc.add_argument("--all", action="store_true", help="Discover all conditions in catalog")
     disc.add_argument("--wave1", action="store_true", help="Discover the 25 Wave 1 flagship conditions")
+    disc.add_argument("--wave2", action="store_true", help="Discover the 24 Wave 2 conditions")
+    disc.add_argument("--wave3", action="store_true", help="Discover the 24 Wave 3 conditions")
+    disc.add_argument("--wave4", action="store_true", help="Discover the 24 Wave 4 conditions")
     disc.add_argument("--slugs", nargs="+", default=[], help="Specific diagnosis slugs to discover")
     disc.add_argument("--limit", type=int, default=0, help="Optional cap on number of diagnoses")
-    disc.add_argument("--concurrency", type=int, default=2, help="Concurrent diagnoses (default: 2 polite)")
+    disc.add_argument("--concurrency", type=int, default=3, help="Concurrent diagnoses (default: 3 polite)")
+    disc.add_argument("--deep-survey", action="store_true", help="Run high-precision 200-340 paper deep survey")
     disc.add_argument("--force", action="store_true", help="Re-discover even if preliminary/ready exists")
 
     an = sub.add_parser("analyze", help="Validate extractions, verify quotes, compute Agent 5 analytics & evidence packet")
@@ -686,20 +1165,35 @@ def main() -> None:
         print(json.dumps(cmd_status(db, store), indent=2))
         return
 
+    if args.cmd == "repair-citations":
+        print(json.dumps(asyncio.run(cmd_repair_citations(db, store)), indent=2))
+        return
+
     if args.cmd == "discover":
         if args.all:
             targets = [d.id for d in db.list_diagnoses()]
         elif args.wave1:
             targets = list(WAVE1_FLAGSHIP_SLUGS)
+        elif args.wave2:
+            targets = list(WAVE2_SLUGS)
+        elif args.wave3:
+            targets = list(WAVE3_SLUGS)
+        elif args.wave4:
+            targets = list(WAVE4_SLUGS)
         elif args.slugs:
             targets = list(args.slugs)
         else:
-            parser.error("Provide --all, --wave1, or --slugs ...")
+            parser.error("Provide --all, --wave1, --wave2, --wave3, --wave4, or --slugs ...")
         if args.limit and args.limit > 0:
             targets = targets[: args.limit]
         res = asyncio.run(
             cmd_discover(
-                db=db, store=store, slugs=targets, force=args.force, concurrency=args.concurrency
+                db=db,
+                store=store,
+                slugs=targets,
+                force=args.force,
+                deep_survey=args.deep_survey,
+                concurrency=args.concurrency,
             )
         )
         print(json.dumps(res, indent=2))

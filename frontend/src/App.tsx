@@ -37,6 +37,7 @@ const VALID_PAGES = new Set<DocType>([
 
 interface ParsedRoute {
   view: 'atlas' | 'dossier';
+  atlasSurface: 'graph' | 'directory' | 'interdisciplinary';
   diagnosisId: string | null;
   page: DocType;
   citePaperId: string | null;
@@ -55,10 +56,16 @@ function parseHashRoute(): ParsedRoute {
     const rawPage = segments[1] ? (decodeURIComponent(segments[1]) as DocType) : 'main';
     const page: DocType = VALID_PAGES.has(rawPage) ? rawPage : 'main';
     if (id) {
-      return { view: 'dossier', diagnosisId: id, page, citePaperId };
+      return { view: 'dossier', atlasSurface: 'graph', diagnosisId: id, page, citePaperId };
     }
   }
-  return { view: 'atlas', diagnosisId: null, page: 'main', citePaperId: null };
+  if (pathPart === 'interdisciplinary' || pathPart.startsWith('interdisciplinary/')) {
+    return { view: 'atlas', atlasSurface: 'interdisciplinary', diagnosisId: null, page: 'main', citePaperId: null };
+  }
+  if (pathPart === 'directory') {
+    return { view: 'atlas', atlasSurface: 'directory', diagnosisId: null, page: 'main', citePaperId: null };
+  }
+  return { view: 'atlas', atlasSurface: 'graph', diagnosisId: null, page: 'main', citePaperId: null };
 }
 
 function buildDossierHash(id: string, page: DocType = 'main', cite?: string | null): string {
@@ -119,15 +126,20 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
-  const openAtlas = useCallback(() => {
-    window.location.hash = '#/atlas';
-    setRoute({ view: 'atlas', diagnosisId: null, page: 'main', citePaperId: null });
+  const openAtlas = useCallback((surface: 'graph' | 'directory' | 'interdisciplinary' = 'graph') => {
+    window.location.hash =
+      surface === 'interdisciplinary'
+        ? '#/interdisciplinary'
+        : surface === 'directory'
+          ? '#/directory'
+          : '#/atlas';
+    setRoute({ view: 'atlas', atlasSurface: surface, diagnosisId: null, page: 'main', citePaperId: null });
   }, []);
 
   const openDossier = useCallback((id: string, page: DocType = 'main', cite?: string | null) => {
     setSelectedId(id);
     window.location.hash = buildDossierHash(id, page, cite);
-    setRoute({ view: 'dossier', diagnosisId: id, page, citePaperId: cite || null });
+    setRoute({ view: 'dossier', atlasSurface: 'graph', diagnosisId: id, page, citePaperId: cite || null });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
@@ -168,7 +180,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <header className="topbar no-print">
-        <button type="button" className="brand" onClick={openAtlas}>
+        <button type="button" className="brand" onClick={() => openAtlas('graph')}>
           <span className="brand-title">Nosology Atlas</span>
           <span className="brand-sub">Psychiatric Comorbidity &amp; Meta-Research</span>
         </button>
@@ -176,10 +188,18 @@ export default function App() {
         <nav className="topbar-nav" aria-label="Primary navigation">
           <button
             type="button"
-            className={`nav-tab ${route.view === 'atlas' ? 'active' : ''}`}
-            onClick={openAtlas}
+            className={`nav-tab ${route.view === 'atlas' && route.atlasSurface !== 'interdisciplinary' ? 'active' : ''}`}
+            onClick={() => openAtlas('graph')}
           >
             Atlas &amp; Prevalence
+          </button>
+          <button
+            type="button"
+            id="nav-interdisciplinary"
+            className={`nav-tab ${route.view === 'atlas' && route.atlasSurface === 'interdisciplinary' ? 'active' : ''}`}
+            onClick={() => openAtlas('interdisciplinary')}
+          >
+            Interdisciplinary
           </button>
           {selectedId && (
             <button
@@ -290,6 +310,8 @@ export default function App() {
             edges={atlas.edges}
             selectedId={selectedId}
             theme={theme}
+            initialSurface={route.atlasSurface}
+            onSurfaceChange={(s) => openAtlas(s)}
             onSelect={(id) => setSelectedId(id)}
             onOpenDossier={(id) => openDossier(id, 'main')}
             onRequestResearch={(node) =>
@@ -307,7 +329,7 @@ export default function App() {
           allDiagnoses={atlas.diagnoses}
           health={health}
           activeRun={activeRun}
-          onBack={openAtlas}
+          onBack={() => openAtlas('graph')}
           onNavigatePage={handleNavigatePage}
           onOpenDiagnosis={(id) => openDossier(id, 'main')}
           onRequestResearch={(node, hasExisting) => setResearchTarget({ node, hasExisting })}

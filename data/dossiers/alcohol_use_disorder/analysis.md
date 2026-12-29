@@ -5,10 +5,12 @@ name: "Alcohol Use Disorder"
 run_id: "wave0_alcohol_use_"
 validity_index: 73.6
 controversy_index: 95.0
-cross_discipline_index: 55.5
-weird_pct: 90.9
-generated_from_sha256: "42ab30c713fa21d28828e72686ca5a9eb9e7c02d612b94371382c72f654193bc"
-computed_at: "2026-12-28T21:09:33.027428+00:00"
+cross_discipline_index: 60.6
+research_depth_score: 99.9
+research_depth_tier: "Comprehensive"
+weird_pct: 94.1
+generated_from_sha256: "ff937a1bdcb6a7ff9230d88b65703c02db10276e0a6a6f3a8cf63146ca7fcee1"
+computed_at: "2026-12-29T14:00:36.734280+00:00"
 ---
 
 # Alcohol Use Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:09:33.027428+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 292 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 30 (10.3%) |
 | Median Empirical Sample N | 668 |
+| Research Depth Score | 99.9 / 100 (Comprehensive) |
 | Corpus Validity Index | 73.6 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 55.5 / 100 (290 resolved links) |
-| WEIRD Institutional Share | 90.9% WEIRD / 9.1% Non-WEIRD |
+| Interdisciplinary Cohesion | 60.6 / 100 (1412 resolved links) |
+| BPS Framing Divergence | 48.6 / 100 |
+| WEIRD Institutional Share | 94.1% WEIRD / 5.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,43 +47,41 @@ computed_at: "2026-12-28T21:09:33.027428+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 5,792 |
-| 1970s | 6,444 |
-| 1980s | 9,506 |
-| 1990s | 11,200 |
-| 2000s | 19,104 |
-| 2010s | 46,876 |
-| 2020s | 75,541 |
+| Pre-1970 | 3 |
+| 1970s | 4 |
+| 1980s | 16 |
+| 1990s | 329 |
+| 2000s | 2,034 |
+| 2010s | 8,621 |
+| 2020s | 13,314 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 19 |
-| Epidemiological Cohort | 11 |
-| Systematic Review | 3 |
-| Qualitative | 3 |
-| Philosophical Conceptual | 3 |
-| Meta Analysis | 2 |
-| Genetics Gwas | 1 |
-| Historical | 1 |
+| Review Or Commentary | 146 |
+| Epidemiological Cohort | 60 |
+| Meta Analysis | 23 |
+| Qualitative | 23 |
+| Systematic Review | 17 |
+| Genetics Gwas | 9 |
+| Historical | 5 |
+| Philosophical Conceptual | 4 |
+| Rct | 4 |
 | Neuroimaging | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Antisocial Personality Disorder | `COMORBID_WITH` | OR 6.2 | `baseline_nosology` |
-| Bipolar I Disorder | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
-| Insomnia Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |
-| Borderline Personality Disorder | `COMORBID_WITH` | OR 4.4 | `baseline_nosology` |
-| Stimulant Use Disorder | `COMORBID_WITH` | OR 4.8 | `baseline_nosology` |
-| Gambling Disorder | `COMORBID_WITH` | OR 4.3 | `baseline_nosology` |
-| Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | OR 2.9 | `baseline_nosology` |
-| Social Anxiety Disorder | `COMORBID_WITH` | OR 2.8 | `baseline_nosology` |
+| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
 | Cannabis Use Disorder | `COMORBID_WITH` | OR 4.5 | `literature_verified` |
 | Major Depressive Disorder | `COMORBID_WITH` | OR 1.8 | `literature_verified` |
-| Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
 | Opioid Use Disorder | `COMORBID_WITH` | OR 4.2 | `literature_verified` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 4.1 | `literature_verified` |
 | Schizophrenia | `COMORBID_WITH` | OR 3.3 | `literature_verified` |
+| Borderline Personality Disorder | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
+| Specific Phobia | `COMORBID_WITH` | OR 1.3 | `literature_verified` |
+| Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Binge-Eating Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |

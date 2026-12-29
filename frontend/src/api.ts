@@ -8,6 +8,7 @@ import type {
   DiagnosisNode,
   DocType,
   HealthPayload,
+  InterdisciplinaryAtlasPayload,
   MainPagePayload,
   ManifestBundle,
   ReaderLevel,
@@ -53,6 +54,7 @@ function apiBase(): string {
 }
 
 let cachedStaticAtlas: AtlasPayload | null = null;
+let cachedStaticInterdisciplinary: InterdisciplinaryAtlasPayload | null = null;
 
 async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(url, init);
@@ -98,6 +100,18 @@ export async function fetchAtlas(): Promise<AtlasPayload> {
     return cachedStaticAtlas;
   }
   return fetchJson<AtlasPayload>(`${apiBase()}/api/atlas`);
+}
+
+export async function fetchInterdisciplinaryAtlas(): Promise<InterdisciplinaryAtlasPayload> {
+  if (isStaticMode()) {
+    if (!cachedStaticInterdisciplinary) {
+      cachedStaticInterdisciplinary = await fetchJson<InterdisciplinaryAtlasPayload>(
+        './static-data/interdisciplinary.json'
+      );
+    }
+    return cachedStaticInterdisciplinary;
+  }
+  return fetchJson<InterdisciplinaryAtlasPayload>(`${apiBase()}/api/interdisciplinary`);
 }
 
 export async function fetchDiagnosisManifest(diagnosisId: string): Promise<ManifestBundle> {

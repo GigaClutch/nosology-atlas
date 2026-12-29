@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "opioid_use_disorder"
 name: "Opioid Use Disorder"
-run_id: "wave0_opioid_use_d"
+run_id: "survey_opioid_use_d"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 54.3
-weird_pct: 100.0
-generated_from_sha256: "b127604593d9557dc48b9bdcf5a40f1249220544524a5451a284acbab9a7034c"
-computed_at: "2026-12-28T21:24:05.170240+00:00"
+cross_discipline_index: 82.0
+research_depth_score: 74.1
+research_depth_tier: "Substantial"
+weird_pct: 98.7
+generated_from_sha256: "20a185e89cb3ec738af6b9a05c8541f9fc1c522af86f66f2e87b707ff8c4077e"
+computed_at: "2026-12-29T14:38:01.739077+00:00"
 ---
 
 # Opioid Use Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:24:05.170240+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 257 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (7.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 74.1 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 54.3 / 100 (372 resolved links) |
-| WEIRD Institutional Share | 100.0% WEIRD / 0.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 82.0 / 100 (1121 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 98.7% WEIRD / 1.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,25 +40,26 @@ computed_at: "2026-12-28T21:24:05.170240+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 332 |
-| 1970s | 1,219 |
-| 1980s | 1,355 |
-| 1990s | 2,423 |
-| 2000s | 5,746 |
-| 2010s | 15,182 |
-| 2020s | 39,978 |
+| 1980s | 1 |
+| 1990s | 3 |
+| 2000s | 19 |
+| 2010s | 1,823 |
+| 2020s | 10,517 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 28 |
-| Qualitative | 7 |
+| Review Or Commentary | 142 |
+| Rct | 32 |
+| Meta Analysis | 20 |
+| Systematic Review | 17 |
+| Epidemiological Cohort | 14 |
+| Qualitative | 13 |
+| Historical | 8 |
+| Genetics Gwas | 7 |
 | Philosophical Conceptual | 3 |
-| Historical | 2 |
-| Epidemiological Cohort | 2 |
-| Meta Analysis | 1 |
-| Systematic Review | 1 |
+| Neuroimaging | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

@@ -11,8 +11,8 @@
       "full_text_count": 14,
       "abstract_only_count": 29,
       "full_text_pct": 31.8,
-      "total_citations": 23272,
-      "median_citations": 21.0,
+      "total_citations": 23740,
+      "median_citations": 54.5,
       "median_sample_size": null,
       "empirical_with_sample_n": 0,
       "year_min": 1994,
@@ -369,8 +369,26 @@
     "epistemic_distribution": {},
     "validity_index": 55.0,
     "controversy_index": 50.0,
+    "research_depth": null,
     "comorbidity_updates": [],
     "computed_at": "2026-12-28T21:29:54.788073+00:00"
   },
-  "verified_edges": []
+  "verified_edges": [
+    {
+      "id": "functional_neurological_disorder__comorbid_with__somatic_symptom_disorder",
+      "source_id": "somatic_symptom_disorder",
+      "target_id": "functional_neurological_disorder",
+      "relationship_type": "COMORBID_WITH",
+      "likelihood_score": 0.56,
+      "odds_ratio": 5.0,
+      "co_occurrence_pct": 32.0,
+      "directionality": "bidirectional",
+      "description": "Complex conversion disorders share elevated hypnotizability and dissociative features with somatization disorder.",
+      "evidence_source": "literature_verified",
+      "supporting_paper_ids": [
+        "P-520D60CC8E"
+      ],
+      "updated_at": "2026-12-29T09:01:26.412394+00:00"
+    }
+  ]
 }

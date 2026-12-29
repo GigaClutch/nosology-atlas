@@ -5,10 +5,12 @@ name: "Tobacco / Nicotine Use Disorder"
 run_id: "wave0_tobacco_nico"
 validity_index: 76.8
 controversy_index: 95.0
-cross_discipline_index: 61.4
-weird_pct: 97.3
-generated_from_sha256: "9a789bd83a46173cc147629a37bc3bde0bfb31cd4b859da093c4de0578207b85"
-computed_at: "2026-12-28T21:10:40.990568+00:00"
+cross_discipline_index: 52.6
+research_depth_score: 98.8
+research_depth_tier: "Comprehensive"
+weird_pct: 89.2
+generated_from_sha256: "14ed51f930ff6ecf6f610d6ddc72721f484a5d28ccdd635fbe709c9632387d1e"
+computed_at: "2026-12-29T14:01:08.011842+00:00"
 ---
 
 # Tobacco / Nicotine Use Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:10:40.990568+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 12 (27.3%) |
+| Total Cataloged Works | 302 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 22 (7.3%) |
 | Median Empirical Sample N | 416 |
+| Research Depth Score | 98.8 / 100 (Comprehensive) |
 | Corpus Validity Index | 76.8 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 61.4 / 100 (386 resolved links) |
-| WEIRD Institutional Share | 97.3% WEIRD / 2.7% Non-WEIRD |
+| Interdisciplinary Cohesion | 52.6 / 100 (1300 resolved links) |
+| BPS Framing Divergence | 72.8 / 100 |
+| WEIRD Institutional Share | 89.2% WEIRD / 10.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,21 +47,26 @@ computed_at: "2026-12-28T21:10:40.990568+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
+| 1970s | 1 |
+| 1980s | 2 |
 | 1990s | 1 |
-| 2000s | 26 |
-| 2010s | 330 |
-| 2020s | 1,158 |
+| 2000s | 9 |
+| 2010s | 80 |
+| 2020s | 154 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 22 |
-| Epidemiological Cohort | 12 |
-| Qualitative | 4 |
-| Genetics Gwas | 2 |
-| Neuroimaging | 2 |
-| Philosophical Conceptual | 2 |
+| Review Or Commentary | 171 |
+| Epidemiological Cohort | 63 |
+| Qualitative | 24 |
+| Systematic Review | 11 |
+| Meta Analysis | 11 |
+| Genetics Gwas | 7 |
+| Neuroimaging | 6 |
+| Rct | 6 |
+| Philosophical Conceptual | 3 |
 
 ## Linked Comorbidities & Nosology Edges
 
@@ -66,6 +75,5 @@ computed_at: "2026-12-28T21:10:40.990568+00:00"
 | Schizophrenia | `COMORBID_WITH` | OR 6.5 | `literature_verified` |
 | Bipolar I Disorder | `COMORBID_WITH` | 72.6% | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | OR 5.8 | `literature_verified` |
-| Major Depressive Disorder | `COMORBID_WITH` | OR 2.4 | `baseline_nosology` |
 | Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Bipolar II Disorder | `COMORBID_WITH` | 32.0% | `literature_verified` |

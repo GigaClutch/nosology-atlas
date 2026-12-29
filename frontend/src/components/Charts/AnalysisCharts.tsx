@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { AnalysisArtifact, ComorbidityEdge, DiagnosisNode, EpistemicTier } from '../../types';
 import { DISCIPLINE_META, EPISTEMIC_TIER_META, formatStudyDesign } from '../../utils/format';
+import { MetricInfo } from '../MetricInfo';
 
 interface AnalysisChartsProps {
   analysis: AnalysisArtifact;
@@ -25,6 +26,7 @@ export function AnalysisCharts({
   } | null>(null);
 
   const cm = analysis.citation_matrix;
+  const rd = analysis.research_depth;
   const maxTimeline = Math.max(1, ...analysis.publication_timeline.map((d) => d.total));
   const evidenceEntries = Object.entries(analysis.evidence_pyramid).sort((a, b) => b[1] - a[1]);
   const maxEvidence = Math.max(1, ...evidenceEntries.map(([, c]) => c));
@@ -33,6 +35,7 @@ export function AnalysisCharts({
   const eraEntries = Object.entries(analysis.bps_by_era || {});
   const epistemicEntries = Object.entries(analysis.epistemic_distribution || {}).filter(([, c]) => c > 0);
   const maxEpistemic = Math.max(1, ...epistemicEntries.map(([, c]) => c));
+  const framingDiv = analysis.corpus_stats.bps_framing_divergence ?? 0;
 
   const comorbEdges = edges
     .filter((e) => e.relationship_type === 'COMORBID_WITH' || e.odds_ratio != null || e.co_occurrence_pct != null)
@@ -42,25 +45,102 @@ export function AnalysisCharts({
     <div className="charts-grid">
       {preliminary && (
         <div className="alert-banner warn full-span" style={{ margin: 0 }}>
-          <strong>Preliminary Bibliometric Analysis (Wave 0):</strong> Computed directly from OpenAlex, NCBI PubMed/PMC,
-          and Stanford Encyclopedia of Philosophy metadata ({analysis.corpus_stats.total_papers} cataloged papers).
+          <strong>Preliminary Bibliometric Analysis:</strong> Computed directly from OpenAlex, NCBI PubMed/PMC,
+          and Stanford Encyclopedia of Philosophy metadata ({analysis.corpus_stats.total_papers} surveyed papers).
           Biopsychosocial weights, epistemic tier classifications, and full narrative synthesis become available once
           deep paper extraction and Executive Hub synthesis run for this condition.
         </div>
+      )}
+
+      {/* 0. Research Depth Score 6-Component Transparency Panel */}
+      {rd && (
+        <section className="chart-panel full-span">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 16, flexWrap: 'wrap', marginBottom: 12 }}>
+            <div>
+              <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+                Research Depth Score Breakdown
+                <MetricInfo
+                  metricId="research_depth_score"
+                  liveContextTitle="Component Score Calculation (This Condition)"
+                  liveRows={[
+                    { label: 'Corpus Scale (/30)', value: `${rd.corpus_scale_pts.toFixed(1)} / 30`, detail: `${rd.papers_scanned} verified articles surveyed` },
+                    { label: 'Deep Evidence Extraction (/20)', value: `${rd.deep_extraction_pts.toFixed(1)} / 20`, detail: `${rd.papers_deep_extracted} core papers deeply extracted` },
+                    { label: 'OA Full-Text Depth (/15)', value: `${rd.full_text_pts.toFixed(1)} / 15`, detail: `${rd.full_text_count} open-access full texts cached` },
+                    { label: 'Disciplinary Breadth (/15)', value: `${rd.disciplinary_breadth_pts.toFixed(1)} / 15`, detail: `${rd.disciplines_well_covered}/7 with ≥5 works (${rd.disciplines_covered}/7 total)` },
+                    { label: 'Citation Graph Density (/10)', value: `${rd.citation_graph_pts.toFixed(1)} / 10`, detail: `${rd.resolved_reference_edges.toLocaleString()} resolved citation edges` },
+                    { label: 'Longitudinal & Audit Rigor (/10)', value: `${rd.context_audit_pts.toFixed(1)} / 10`, detail: `${rd.has_global_timeline ? 'Timeline ✓' : 'Timeline —'} · ${rd.is_audited ? 'Audited ✓' : 'Audit pending'}` },
+                  ]}
+                />
+              </h3>
+              <p className="chart-subtitle" style={{ marginBottom: 0 }}>
+                Quantifies how thoroughly this condition has been surveyed across literature volume, deep extraction,
+                full-text OA access, 7-discipline coverage, empirical citation links, and independent auditing.
+              </p>
+            </div>
+            <div style={{ textAlign: 'right', display: 'flex', alignItems: 'center', gap: 12 }}>
+              <span className={`depth-pill depth-${rd.tier.toLowerCase()}`} style={{ fontSize: 12.5, padding: '4px 10px' }}>
+                {rd.tier}
+              </span>
+              <div style={{ fontFamily: 'var(--serif)', fontSize: 28, fontWeight: 600 }}>
+                {rd.score.toFixed(1)}
+                <span style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'var(--sans)' }}> / 100</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="depth-components-grid">
+            {[
+              { label: 'Corpus Scale', pts: rd.corpus_scale_pts, max: 30, note: `${rd.papers_scanned} surveyed works` },
+              { label: 'Deep Extraction', pts: rd.deep_extraction_pts, max: 20, note: `${rd.papers_deep_extracted} core extracted` },
+              { label: 'OA Full-Text Depth', pts: rd.full_text_pts, max: 15, note: `${rd.full_text_count} full-text articles` },
+              { label: '7-Discipline Breadth', pts: rd.disciplinary_breadth_pts, max: 15, note: `${rd.disciplines_well_covered}/7 fields ≥5 works` },
+              { label: 'Citation Graph Density', pts: rd.citation_graph_pts, max: 10, note: `${rd.resolved_reference_edges.toLocaleString()} resolved links` },
+              { label: 'Timeline & Audit', pts: rd.context_audit_pts, max: 10, note: `${rd.has_global_timeline ? 'Timeline' : 'No timeline'} · ${rd.is_audited ? 'Audited' : 'Unaudited'}` },
+            ].map((c) => (
+              <div key={c.label} className="depth-comp-card">
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, marginBottom: 4 }}>
+                  <span style={{ fontWeight: 600 }}>{c.label}</span>
+                  <span style={{ fontFamily: 'var(--mono)', fontSize: 11.5, color: 'var(--accent)' }}>
+                    {c.pts.toFixed(1)} / {c.max}
+                  </span>
+                </div>
+                <div className="meter-track" style={{ height: 6, marginBottom: 4 }}>
+                  <div className="meter-fill" style={{ width: `${Math.min(100, (c.pts / c.max) * 100)}%` }} />
+                </div>
+                <div style={{ fontSize: 11, color: 'var(--muted)' }}>{c.note}</div>
+              </div>
+            ))}
+          </div>
+        </section>
       )}
 
       {/* 1. Interdisciplinary Citation Matrix */}
       <section className="chart-panel full-span">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 16, flexWrap: 'wrap' }}>
           <div>
-            <h3 className="chart-title">Interdisciplinary Citation &amp; Communication Matrix</h3>
+            <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+              Interdisciplinary Citation &amp; Communication Matrix
+              <MetricInfo
+                metricId="citation_matrix"
+                liveContextTitle="Citation Matrix Summary"
+                liveRows={[
+                  { label: 'Resolved Reference Links', value: cm.resolved_reference_edges.toLocaleString() },
+                  { label: 'Interdisciplinary Cohesion', value: `${cm.cross_discipline_index.toFixed(1)} / 100` },
+                  { label: 'Disciplinary Silo Index', value: `${(100 - cm.cross_discipline_index).toFixed(1)}%` },
+                  { label: 'Isolated Disciplines (≥72% self-cite)', value: cm.isolated_disciplines.length > 0 ? cm.isolated_disciplines.map((d) => DISCIPLINE_META[d]?.short || d).join(', ') : 'None' },
+                ]}
+              />
+            </h3>
             <p className="chart-subtitle">
               Row = citing discipline; Column = cited discipline. Diagonal cells reveal disciplinary silos (self-citation);
-              off-diagonal heat reveals active cross-disciplinary dialogue. ({cm.resolved_reference_edges} resolved citation links)
+              off-diagonal heat reveals active cross-disciplinary dialogue. ({cm.resolved_reference_edges.toLocaleString()} resolved citation links)
             </p>
           </div>
           <div style={{ textAlign: 'right' }}>
-            <div className="kv-label">Interdisciplinary Cohesion</div>
+            <div className="kv-label" style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+              Interdisciplinary Cohesion
+              <MetricInfo metricId="interdisciplinary_cohesion" size={13} />
+            </div>
             <div style={{ fontFamily: 'var(--serif)', fontSize: 28, fontWeight: 600 }}>
               {cm.cross_discipline_index.toFixed(1)}
               <span style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'var(--sans)' }}> / 100</span>
@@ -172,7 +252,10 @@ export function AnalysisCharts({
 
       {/* 2. Publication Trajectory by Decade */}
       <section className="chart-panel">
-        <h3 className="chart-title">Historical Research Volume by Decade</h3>
+        <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+          Historical Research Volume by Decade
+          <MetricInfo metricId="publication_timeline" />
+        </h3>
         <p className="chart-subtitle">
           Global OpenAlex &amp; PubMed indexed publication output across decades, illustrating paradigm expansion over time.
         </p>
@@ -215,10 +298,35 @@ export function AnalysisCharts({
 
       {/* 3. Biopsychosocial Divergence by Discipline */}
       <section className="chart-panel">
-        <h3 className="chart-title">Biopsychosocial Framing by Discipline</h3>
-        <p className="chart-subtitle">
-          How heavily each discipline emphasizes biological, psychological, vs. social/structural causal accounts.
-        </p>
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10 }}>
+          <div>
+            <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+              Biopsychosocial Framing by Discipline
+              <MetricInfo metricId="bps_by_discipline" />
+            </h3>
+            <p className="chart-subtitle">
+              How heavily each discipline emphasizes biological, psychological, vs. social/structural causal accounts.
+            </p>
+          </div>
+          {framingDiv > 0 && (
+            <div style={{ textAlign: 'right', flexShrink: 0 }}>
+              <div className="kv-label" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                Divergence
+                <MetricInfo
+                  metricId="bps_framing_divergence"
+                  size={12}
+                  liveRows={[
+                    { label: 'BPS Framing Divergence', value: `${framingDiv.toFixed(1)} / 100` },
+                    { label: 'Disciplines Compared', value: `${Object.keys(analysis.bps_by_discipline).length}` },
+                  ]}
+                />
+              </div>
+              <div style={{ fontFamily: 'var(--mono)', fontSize: 14, fontWeight: 700, color: 'var(--social)' }}>
+                {framingDiv.toFixed(1)}/100
+              </div>
+            </div>
+          )}
+        </div>
         <div style={{ display: 'flex', gap: 14, fontSize: 11.5, marginBottom: 12 }}>
           <span><span className="legend-dot" style={{ background: 'var(--bio)', marginRight: 5 }} />Biological</span>
           <span><span className="legend-dot" style={{ background: 'var(--psycho)', marginRight: 5 }} />Psychological</span>
@@ -249,10 +357,13 @@ export function AnalysisCharts({
         )}
       </section>
 
-      {/* 4. Historical Biopsychosocial Framing Shift by Era (NEW Phase 2 Chart) */}
+      {/* 4. Historical Biopsychosocial Framing Shift by Era */}
       {eraEntries.length > 0 && (
         <section className="chart-panel">
-          <h3 className="chart-title">Historical Framing Shift by Era</h3>
+          <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+            Historical Framing Shift by Era
+            <MetricInfo metricId="bps_by_era" />
+          </h3>
           <p className="chart-subtitle">
             Evolution of biological, psychological, and social emphasis across publication eras in the corpus.
           </p>
@@ -276,12 +387,15 @@ export function AnalysisCharts({
         </section>
       )}
 
-      {/* 5. Epistemic Consensus vs. Heterodox/Fringe Distribution (NEW Phase 2 Chart) */}
+      {/* 5. Epistemic Consensus vs. Heterodox/Fringe Distribution */}
       {epistemicEntries.length > 0 && (
         <section className="chart-panel">
-          <h3 className="chart-title">Epistemic Spectrum of Cataloged Literature</h3>
+          <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+            Epistemic Spectrum of Cataloged Literature
+            <MetricInfo metricId="epistemic_spectrum" />
+          </h3>
           <p className="chart-subtitle">
-            Classification of extracted papers across mainstream consensus, active debate, heterodox minority, and fringe/historical work.
+            Classification of deeply extracted papers across mainstream consensus, active debate, heterodox minority, and fringe/historical work.
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             {epistemicEntries.map(([tierKey, count]) => {
@@ -311,17 +425,20 @@ export function AnalysisCharts({
 
       {/* 6. Evidence Design Pyramid */}
       <section className="chart-panel">
-        <h3 className="chart-title">Evidence Quality &amp; Study Design Mix</h3>
+        <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+          Evidence Quality &amp; Study Design Mix
+          <MetricInfo metricId="evidence_pyramid" />
+        </h3>
         <p className="chart-subtitle">
-          Distribution of cataloged papers by methodology · Median empirical sample N ={' '}
+          Distribution across all {analysis.corpus_stats.total_papers} surveyed papers · Median empirical sample N ={' '}
           {analysis.corpus_stats.median_sample_size != null
             ? analysis.corpus_stats.median_sample_size.toLocaleString()
             : 'N/A'}
-          {' '}· Full-text OA coverage: {analysis.corpus_stats.full_text_pct}%.
+          {' '}· Full-text OA: {analysis.corpus_stats.full_text_count} ({analysis.corpus_stats.full_text_pct}%).
         </p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 9 }}>
           {evidenceEntries.map(([design, count]) => (
-            <div key={design} style={{ display: 'grid', gridTemplateColumns: '165px 1fr 34px', alignItems: 'center', gap: 10 }}>
+            <div key={design} style={{ display: 'grid', gridTemplateColumns: '165px 1fr 40px', alignItems: 'center', gap: 10 }}>
               <span style={{ fontSize: 12, color: 'var(--ink-secondary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                 {formatStudyDesign(design)}
               </span>
@@ -338,7 +455,19 @@ export function AnalysisCharts({
 
       {/* 7. WEIRD Research Bias & Geographic Coverage */}
       <section className="chart-panel">
-        <h3 className="chart-title">WEIRD Geographic Research Bias</h3>
+        <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+          WEIRD Geographic Research Bias
+          <MetricInfo
+            metricId="weird_bias"
+            liveContextTitle="Institutional Origin Breakdown"
+            liveRows={[
+              { label: 'WEIRD-Led Works', value: `${analysis.weird_analysis.weird_pct}%` },
+              { label: 'Non-WEIRD-Led Works', value: `${analysis.weird_analysis.non_weird_pct}%` },
+              { label: 'Geolocated Works', value: `${analysis.weird_analysis.known_geo_count}` },
+              { label: 'Unlocated Works', value: `${analysis.weird_analysis.unknown_geo_count}` },
+            ]}
+          />
+        </h3>
         <p className="chart-subtitle">
           First-author institutional regions across {analysis.weird_analysis.known_geo_count} geolocated works
           ({analysis.weird_analysis.unknown_geo_count} unlocated).
@@ -355,7 +484,7 @@ export function AnalysisCharts({
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           {regionEntries.map(([region, count]) => (
-            <div key={region} style={{ display: 'grid', gridTemplateColumns: '170px 1fr 34px', alignItems: 'center', gap: 10 }}>
+            <div key={region} style={{ display: 'grid', gridTemplateColumns: '170px 1fr 38px', alignItems: 'center', gap: 10 }}>
               <span style={{ fontSize: 12, color: 'var(--ink-secondary)' }}>{region}</span>
               <div className="meter-track" style={{ height: 8 }}>
                 <div style={{ width: `${(count / maxRegion) * 100}%`, background: 'var(--bio)' }} />
@@ -370,7 +499,10 @@ export function AnalysisCharts({
 
       {/* 8. Comorbidity Likelihood Bar Chart */}
       <section className="chart-panel full-span">
-        <h3 className="chart-title">Linked Comorbidity &amp; Overlap Profile</h3>
+        <h3 className="chart-title" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
+          Linked Comorbidity &amp; Overlap Profile
+          <MetricInfo metricId="comorbidity_likelihood" />
+        </h3>
         <p className="chart-subtitle">
           Normalized comorbidity likelihood across connected conditions (green badge indicates directly updated from cataloged literature).
         </p>

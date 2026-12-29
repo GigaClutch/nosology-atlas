@@ -160,6 +160,7 @@ class DossierStore:
         if run_id:
             manifest.run_id = run_id
         manifest.paper_count = len(clean_papers)
+        manifest.extracted_count = len(extractions)
         manifest.full_text_count = sum(1 for p in clean_papers if p.text_depth == "full_text")
         manifest.documents["bibliography"] = DocumentEntry(
             doc_type="bibliography",
@@ -200,6 +201,11 @@ class DossierStore:
         manifest.controversy_index = analysis.controversy_index
         manifest.bps_overall = analysis.bps_overall
         manifest.interdisciplinary_cohesion = analysis.citation_matrix.cross_discipline_index
+        if analysis.weird_analysis:
+            manifest.weird_pct = analysis.weird_analysis.get("weird_pct")
+        if analysis.research_depth is not None:
+            manifest.research_depth_score = analysis.research_depth.score
+            manifest.research_depth_tier = analysis.research_depth.tier
         manifest.documents["analysis"] = DocumentEntry(
             doc_type="analysis",
             status="preliminary" if preliminary else "ready",
@@ -294,6 +300,35 @@ class DossierStore:
             if manifest.documents.get("main"):
                 manifest.documents["main"].audit_score = scorecard.overall_score
                 manifest.documents["main"].audit_grade = scorecard.grade
+            # Refresh Research Depth Score in analysis.json to credit the +5.0 independent audit bonus
+            an_res = self.read_analysis(diagnosis_id)
+            if an_res:
+                from backend.agents.analysis import compute_research_depth
+
+                analysis, verified_edges, _an_md, prelim = an_res
+                cs = analysis.corpus_stats
+                rd = compute_research_depth(
+                    papers_scanned=int(cs.get("total_papers") or manifest.paper_count),
+                    papers_deep_extracted=int(cs.get("extracted_papers") or manifest.extracted_count),
+                    full_text_count=int(cs.get("full_text_count") or manifest.full_text_count),
+                    discipline_counts=analysis.discipline_counts,
+                    resolved_reference_edges=analysis.citation_matrix.resolved_reference_edges,
+                    has_global_timeline=len(analysis.publication_timeline) >= 4,
+                    is_audited=True,
+                )
+                analysis = analysis.model_copy(update={"research_depth": rd})
+                payload = {
+                    "diagnosis_id": diagnosis_id,
+                    "run_id": analysis.run_id,
+                    "preliminary": prelim,
+                    "analysis": analysis.model_dump(),
+                    "verified_edges": [e.model_dump() for e in verified_edges],
+                }
+                an_sha = atomic_write_json(ddir / "analysis.json", payload)
+                if manifest.documents.get("analysis"):
+                    manifest.documents["analysis"].sha256 = an_sha
+                manifest.research_depth_score = rd.score
+                manifest.research_depth_tier = rd.tier
         elif scope in manifest.documents:
             manifest.documents[scope].audit_score = scorecard.overall_score
             manifest.documents[scope].audit_grade = scorecard.grade

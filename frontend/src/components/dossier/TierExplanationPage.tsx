@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, Loader2, Sparkles, Terminal } from 'lucide-react';
 import { isStaticMode } from '../../api';
 import type { DocType, HealthPayload, ReaderLevel, ResearchRun, TierPagePayload } from '../../types';
-import { RichMarkdown } from '../../utils/format';
+import { CiteChip, RichMarkdown } from '../../utils/format';
 
 interface TierExplanationPageProps {
   payload: TierPagePayload;
@@ -242,14 +242,7 @@ export function TierExplanationPage({
                 >
                   <span style={{ fontSize: 11.5, color: 'var(--muted)', marginRight: 4 }}>Key sources:</span>
                   {mod.key_citations.map((cid) => (
-                    <button
-                      key={cid}
-                      type="button"
-                      className="cite-btn"
-                      onClick={() => onCiteClick(cid)}
-                    >
-                      {cid}
-                    </button>
+                    <CiteChip key={cid} paperId={cid} onCiteClick={onCiteClick} />
                   ))}
                 </div>
               )}

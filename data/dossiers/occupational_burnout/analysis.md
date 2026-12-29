@@ -5,10 +5,12 @@ name: "Occupational Burnout"
 run_id: "wave0_occupational"
 validity_index: 69.2
 controversy_index: 94.0
-cross_discipline_index: 66.3
-weird_pct: 78.0
-generated_from_sha256: "8c8c3a975f18fdcb6aa58ee8ce02c59988a43677c574f15f56d66caa0c3f79b2"
-computed_at: "2026-12-29T09:12:55.253617+00:00"
+cross_discipline_index: 81.4
+research_depth_score: 99.0
+research_depth_tier: "Comprehensive"
+weird_pct: 77.1
+generated_from_sha256: "cb5ae9eed84b44ba78bc007a9c856cc08e453a676a93f24520e5c7c35775b8f7"
+computed_at: "2026-12-29T14:16:51.887470+00:00"
 ---
 
 # Occupational Burnout — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-29T09:12:55.253617+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 249 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 31 (12.4%) |
 | Median Empirical Sample N | 805 |
+| Research Depth Score | 99.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 69.2 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion | 66.3 / 100 (463 resolved links) |
-| WEIRD Institutional Share | 78.0% WEIRD / 22.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 81.4 / 100 (1402 resolved links) |
+| BPS Framing Divergence | 42.4 / 100 |
+| WEIRD Institutional Share | 77.1% WEIRD / 22.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,33 +47,30 @@ computed_at: "2026-12-29T09:12:55.253617+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 2 |
-| 1970s | 4 |
-| 1980s | 25 |
-| 1990s | 56 |
-| 2000s | 592 |
-| 2010s | 3,471 |
-| 2020s | 14,346 |
+| 1980s | 2 |
+| 1990s | 8 |
+| 2000s | 22 |
+| 2010s | 133 |
+| 2020s | 685 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 11 |
-| Epidemiological Cohort | 9 |
-| Systematic Review | 8 |
-| Meta Analysis | 7 |
-| Qualitative | 4 |
-| Philosophical Conceptual | 2 |
+| Review Or Commentary | 154 |
+| Meta Analysis | 29 |
+| Systematic Review | 23 |
+| Epidemiological Cohort | 15 |
+| Rct | 10 |
+| Qualitative | 9 |
+| Philosophical Conceptual | 5 |
+| Historical | 2 |
 | Genetics Gwas | 1 |
-| Historical | 1 |
-| Rct | 1 |
+| Neuroimaging | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Major Depressive Disorder | `SYMPTOM_OVERLAP` | 55.0% | `baseline_nosology` |
-| Adjustment Disorder | `SYMPTOM_OVERLAP` | 73% | `baseline_nosology` |
 | Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Major Depressive Disorder | `COMORBID_WITH` | 20.0% | `literature_verified` |

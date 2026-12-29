@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "obsessive_compulsive_personality_disorder"
 name: "Obsessive-Compulsive Personality Disorder"
-run_id: "wave0_obsessive_co"
+run_id: "survey_obsessive_co"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 55.1
-weird_pct: 84.6
-generated_from_sha256: "c0c3df08764440706636c020c3ef53c5a85cf24ea0364d33110baaabc800536f"
-computed_at: "2026-12-28T21:15:23.581177+00:00"
+cross_discipline_index: 81.7
+research_depth_score: 73.7
+research_depth_tier: "Substantial"
+weird_pct: 81.4
+generated_from_sha256: "dac6a5f8404e32f658dd29eeba459bc5420e3dd9fd03239d107d91d3a56f02d6"
+computed_at: "2026-12-29T14:24:45.324206+00:00"
 ---
 
 # Obsessive-Compulsive Personality Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:15:23.581177+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 12 (28.6%) |
+| Total Cataloged Works | 243 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (8.2%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 73.7 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 55.1 / 100 (363 resolved links) |
-| WEIRD Institutional Share | 84.6% WEIRD / 15.4% Non-WEIRD |
+| Interdisciplinary Cohesion | 81.7 / 100 (1025 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 81.4% WEIRD / 18.6% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,27 +40,26 @@ computed_at: "2026-12-28T21:15:23.581177+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 12 |
-| 1970s | 5 |
-| 1980s | 14 |
-| 1990s | 175 |
-| 2000s | 644 |
-| 2010s | 1,656 |
-| 2020s | 2,228 |
+| 1980s | 1 |
+| 1990s | 38 |
+| 2000s | 108 |
+| 2010s | 164 |
+| 2020s | 123 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 24 |
-| Epidemiological Cohort | 6 |
-| Systematic Review | 3 |
-| Philosophical Conceptual | 3 |
-| Qualitative | 2 |
-| Genetics Gwas | 1 |
-| Neuroimaging | 1 |
-| Historical | 1 |
-| Meta Analysis | 1 |
+| Review Or Commentary | 151 |
+| Epidemiological Cohort | 27 |
+| Qualitative | 24 |
+| Philosophical Conceptual | 10 |
+| Meta Analysis | 6 |
+| Rct | 6 |
+| Systematic Review | 6 |
+| Historical | 6 |
+| Genetics Gwas | 4 |
+| Neuroimaging | 3 |
 
 ## Linked Comorbidities & Nosology Edges
 

@@ -5,10 +5,12 @@ name: "Insomnia Disorder"
 run_id: "wave0_insomnia_dis"
 validity_index: 75.0
 controversy_index: 95.0
-cross_discipline_index: 69.9
-weird_pct: 72.1
-generated_from_sha256: "851ba195aedb488a3b9e3152117a5859330fc40d5e2c453c68e927b03d148252"
-computed_at: "2026-12-28T21:15:33.641609+00:00"
+cross_discipline_index: 66.5
+research_depth_score: 99.7
+research_depth_tier: "Comprehensive"
+weird_pct: 83.0
+generated_from_sha256: "dc2ac68be2455a4f2b3ccc6459b98de823cbbda943e1b990d282c179a0643a6e"
+computed_at: "2026-12-29T14:01:44.247276+00:00"
 ---
 
 # Insomnia Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:15:33.641609+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 281 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 30 (10.7%) |
 | Median Empirical Sample N | 602 |
+| Research Depth Score | 99.7 / 100 (Comprehensive) |
 | Corpus Validity Index | 75.0 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 69.9 / 100 (408 resolved links) |
-| WEIRD Institutional Share | 72.1% WEIRD / 27.9% Non-WEIRD |
+| Interdisciplinary Cohesion | 66.5 / 100 (2283 resolved links) |
+| BPS Framing Divergence | 50.7 / 100 |
+| WEIRD Institutional Share | 83.0% WEIRD / 17.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,39 +47,36 @@ computed_at: "2026-12-28T21:15:33.641609+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 409 |
-| 1970s | 664 |
-| 1980s | 1,127 |
-| 1990s | 2,193 |
-| 2000s | 6,942 |
-| 2010s | 16,929 |
-| 2020s | 32,301 |
+| 1970s | 3 |
+| 1980s | 2 |
+| 1990s | 6 |
+| 2000s | 22 |
+| 2010s | 509 |
+| 2020s | 1,423 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Epidemiological Cohort | 14 |
-| Review Or Commentary | 10 |
-| Systematic Review | 6 |
-| Qualitative | 4 |
-| Meta Analysis | 3 |
-| Rct | 3 |
+| Review Or Commentary | 157 |
+| Epidemiological Cohort | 33 |
+| Meta Analysis | 32 |
+| Rct | 21 |
+| Systematic Review | 13 |
+| Historical | 11 |
+| Qualitative | 9 |
 | Philosophical Conceptual | 3 |
-| Historical | 1 |
+| Neuroimaging | 1 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
 | Major Depressive Disorder | `COMORBID_WITH` | OR 39.8 | `literature_verified` |
-| Post-Traumatic Stress Disorder | `COMORBID_WITH` | OR 6.5 | `baseline_nosology` |
-| Circadian Rhythm Sleep-Wake Disorders | `DIFFERENTIAL_BOUNDARY` | OR 4.4 | `baseline_nosology` |
-| Autism Spectrum Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
-| Alcohol Use Disorder | `COMORBID_WITH` | OR 3.8 | `baseline_nosology` |
-| Nightmare Disorder | `COMORBID_WITH` | OR 4.6 | `baseline_nosology` |
 | Social Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Major Neurocognitive Disorder (Alzheimer's Disease) | `COMORBID_WITH` | 56% | `literature_verified` |
 | Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Generalized Anxiety Disorder | `COMORBID_WITH` | OR 5.0 | `literature_verified` |
+| Occupational Burnout | `COMORBID_WITH` | 56% | `literature_verified` |

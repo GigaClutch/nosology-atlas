@@ -6,8 +6,10 @@ run_id: "wave0_delirium"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 62.5
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 90.2
-generated_from_sha256: "22be9c38bad9122c29e0200fb43a90394b8eb637ecfbf8fba4d24c97c13a7a68"
+generated_from_sha256: "970bfb474e3ef89a89f3597f6bc5ed84160e8f14fb0c7895bba5b9cfe1679277"
 computed_at: "2026-12-28T21:27:28.420330+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:27:28.420330+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 62.5 / 100 (400 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.2% WEIRD / 9.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

@@ -6,8 +6,10 @@ run_id: "wave0_dependent_pe"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 51.0
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 78.6
-generated_from_sha256: "1454bf1417bcb9c68abd2d925a6ba175f3917001b95e51c1c9b44e3bbf9f5516"
+generated_from_sha256: "278ec5ab39c11fbeb14dea97fc0f3ca7b78b2111c196d65b7992b01ec677d4e9"
 computed_at: "2026-12-28T21:26:41.014977+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:26:41.014977+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 51.0 / 100 (298 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 78.6% WEIRD / 21.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

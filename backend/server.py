@@ -187,6 +187,13 @@ def get_atlas() -> dict[str, Any]:
     }
 
 
+@app.get("/api/interdisciplinary")
+def get_interdisciplinary_atlas() -> dict[str, Any]:
+    from backend.agents.interdisciplinary import compute_interdisciplinary_atlas
+
+    return compute_interdisciplinary_atlas(db, store)
+
+
 @app.get("/api/path")
 def get_shortest_path(
     source: str = Query(..., min_length=1),

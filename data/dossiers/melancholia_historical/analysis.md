@@ -6,8 +6,10 @@ run_id: "wave0_melancholia_"
 validity_index: 35.0
 controversy_index: 50.0
 cross_discipline_index: 49.0
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 92.1
-generated_from_sha256: "6a6c27dc2b6b875332b947f103e1d20f8cf1025ddf87f50d0ec580c366cb846e"
+generated_from_sha256: "0b1afcefd586190cb84d608981b23dd32925ce49d5bc7c4de6557d1433b3e84a"
 computed_at: "2026-12-29T08:54:46.081818+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-29T08:54:46.081818+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 35.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 49.0 / 100 (339 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.1% WEIRD / 7.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

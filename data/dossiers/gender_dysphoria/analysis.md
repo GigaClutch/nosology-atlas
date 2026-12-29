@@ -6,8 +6,10 @@ run_id: "wave0_gender_dysph"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 65.1
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 90.9
-generated_from_sha256: "55c0848e3cd219c5a2fffc60e6a4d7d2933f07d9dc4a257b3a3ad1ea40602077"
+generated_from_sha256: "0baa32942d9a1bbf71e6fb618feeb7cf2747f2c9a08fd8825de0eb15c4cc7289"
 computed_at: "2026-12-28T21:28:46.525962+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:28:46.525962+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 65.1 / 100 (355 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.9% WEIRD / 9.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

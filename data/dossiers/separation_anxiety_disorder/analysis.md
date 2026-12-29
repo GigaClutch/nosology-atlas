@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "separation_anxiety_disorder"
 name: "Separation Anxiety Disorder"
-run_id: "wave0_separation_a"
+run_id: "survey_separation_a"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 62.0
-weird_pct: 92.5
-generated_from_sha256: "9047e430b5362c96a124ab9a824ff399ee232cf51895e4e086fa57252f458225"
-computed_at: "2026-12-28T21:19:22.514249+00:00"
+cross_discipline_index: 81.8
+research_depth_score: 74.6
+research_depth_tier: "Substantial"
+weird_pct: 83.7
+generated_from_sha256: "1b2f56b55c1189024850e98c6efd2834a751e7c87202bcd122f89a41f5e765a0"
+computed_at: "2026-12-29T14:30:42.608388+00:00"
 ---
 
 # Separation Anxiety Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:19:22.514249+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 280 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 74.6 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 62.0 / 100 (429 resolved links) |
-| WEIRD Institutional Share | 92.5% WEIRD / 7.5% Non-WEIRD |
+| Interdisciplinary Cohesion | 81.8 / 100 (1160 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 83.7% WEIRD / 16.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,25 +40,25 @@ computed_at: "2026-12-28T21:19:22.514249+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 4 |
-| 1970s | 3 |
-| 1980s | 54 |
-| 1990s | 226 |
-| 2000s | 816 |
-| 2010s | 2,557 |
-| 2020s | 3,943 |
+| 1980s | 17 |
+| 1990s | 61 |
+| 2000s | 188 |
+| 2010s | 335 |
+| 2020s | 165 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 23 |
-| Epidemiological Cohort | 7 |
-| Qualitative | 7 |
-| Philosophical Conceptual | 3 |
-| Meta Analysis | 2 |
-| Rct | 1 |
-| Historical | 1 |
+| Review Or Commentary | 160 |
+| Epidemiological Cohort | 42 |
+| Qualitative | 33 |
+| Rct | 18 |
+| Meta Analysis | 7 |
+| Historical | 7 |
+| Philosophical Conceptual | 5 |
+| Neuroimaging | 5 |
+| Systematic Review | 3 |
 
 ## Linked Comorbidities & Nosology Edges
 

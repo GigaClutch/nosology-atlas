@@ -84,6 +84,7 @@ class ReaderLevel(str, Enum):
 class ResearchDepth(str, Enum):
     STANDARD = "standard"
     DEEP = "deep"
+    SURVEY = "survey"
 
 
 REPORT_MODULES: list[tuple[str, str]] = [
@@ -139,6 +140,12 @@ class DiagnosisNode(BaseModel):
     bps_bio: float | None = None
     bps_psycho: float | None = None
     bps_social: float | None = None
+    interdisciplinary_cohesion: float | None = None
+    weird_pct: float | None = None
+    paper_count: int = 0
+    extracted_count: int = 0
+    research_depth_score: float | None = None
+    research_depth_tier: str = ""
     available_docs: dict[str, str] = Field(default_factory=dict)
     manifest_sha256: str = ""
     metrics: NodeMetrics = Field(default_factory=NodeMetrics)
@@ -278,6 +285,27 @@ class BPSBreakdown(BaseModel):
     social: float
 
 
+class ResearchDepthBreakdown(BaseModel):
+    """Transparent 0-100 multi-dimensional research depth score & component audit."""
+
+    score: float = Field(ge=0.0, le=100.0)
+    tier: Literal["Comprehensive", "Substantial", "Moderate", "Foundational", "Preliminary"]
+    corpus_scale_pts: float = 0.0  # /30 (log-scaled saturation reaching 30 at ~300+ papers)
+    deep_extraction_pts: float = 0.0  # /20 (up to 40+ deeply extracted papers)
+    full_text_pts: float = 0.0  # /15 (up to 15+ OA full-text works)
+    disciplinary_breadth_pts: float = 0.0  # /15 (7 disciplines: 1.0 for >=5 works, 0.45 for 1-4)
+    citation_graph_pts: float = 0.0  # /10 (log-scaled resolved cross-discipline reference edges)
+    context_audit_pts: float = 0.0  # /10 (5 pts global timeline + 5 pts independent audit)
+    papers_scanned: int = 0
+    papers_deep_extracted: int = 0
+    full_text_count: int = 0
+    disciplines_covered: int = 0
+    disciplines_well_covered: int = 0
+    resolved_reference_edges: int = 0
+    has_global_timeline: bool = False
+    is_audited: bool = False
+
+
 class AnalysisArtifact(BaseModel):
     diagnosis_id: str
     run_id: str
@@ -293,6 +321,7 @@ class AnalysisArtifact(BaseModel):
     epistemic_distribution: dict[str, int] = Field(default_factory=dict)
     validity_index: float = 50.0  # 0..100
     controversy_index: float = 50.0  # 0..100
+    research_depth: ResearchDepthBreakdown | None = None
     comorbidity_updates: list[dict[str, Any]] = Field(default_factory=list)
     computed_at: str = Field(default_factory=utc_now_iso)
 
@@ -480,11 +509,15 @@ class DossierManifest(BaseModel):
     manifest_sha256: str = ""
     research_level: Literal["unresearched", "preliminary", "core_hub", "complete_with_tiers"] = "unresearched"
     paper_count: int = 0
+    extracted_count: int = 0
     full_text_count: int = 0
     validity_index: float | None = None
     controversy_index: float | None = None
     bps_overall: BPSBreakdown | None = None
     interdisciplinary_cohesion: float | None = None
+    weird_pct: float | None = None
+    research_depth_score: float | None = None
+    research_depth_tier: str = ""
     audit_score: float | None = None
     audit_grade: Literal["A", "B", "C", "D"] | None = None
     documents: dict[str, DocumentEntry] = Field(default_factory=dict)

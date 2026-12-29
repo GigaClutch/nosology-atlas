@@ -6,8 +6,10 @@ run_id: "wave0_hallucinogen"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 66.1
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 97.5
-generated_from_sha256: "1a7db22fda04c4f28d438e817c7678654246a6d6b7c986612b9d207e17f1c590"
+generated_from_sha256: "fac142ffc1e4d1064dcf4c055e8498114bfd3097bdcd8a555dea5ab079bfe4cc"
 computed_at: "2026-12-28T21:31:30.531319+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:31:30.531319+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 42 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 66.1 / 100 (437 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 97.5% WEIRD / 2.5% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

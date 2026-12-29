@@ -6,8 +6,10 @@ run_id: "wave0_histrionic_p"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 72.9
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 85.0
-generated_from_sha256: "1cbbca729cae72a63210e521558dd829e43eacbc9ce921c1dadb50c2556124f4"
+generated_from_sha256: "7df7d33a7e6ca3a707ff054f9e7ecdc3eedb3a8f182ec4f8509fa7b6d59c81fd"
 computed_at: "2026-12-28T21:26:08.131161+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:26:08.131161+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 72.9 / 100 (284 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 85.0% WEIRD / 15.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

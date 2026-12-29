@@ -5,10 +5,12 @@ name: "Persistent Depressive Disorder (Dysthymia)"
 run_id: "wave0_persistent_d"
 validity_index: 63.3
 controversy_index: 95.0
-cross_discipline_index: 54.0
-weird_pct: 100.0
-generated_from_sha256: "b6660c000be0b0ce4c7099b579167d04a08cce4a885ac6dadd020b3f5f5bb96a"
-computed_at: "2026-12-29T09:08:59.401417+00:00"
+cross_discipline_index: 63.9
+research_depth_score: 99.2
+research_depth_tier: "Comprehensive"
+weird_pct: 86.1
+generated_from_sha256: "8d7e9e0b3687e75fcd5e13e1898b839dfdbc543623e1e47054f53805d33655c9"
+computed_at: "2026-12-29T14:05:16.715289+00:00"
 ---
 
 # Persistent Depressive Disorder (Dysthymia) — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-29T09:08:59.401417+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 299 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 29 (9.7%) |
 | Median Empirical Sample N | 147 |
+| Research Depth Score | 99.2 / 100 (Comprehensive) |
 | Corpus Validity Index | 63.3 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 54.0 / 100 (339 resolved links) |
-| WEIRD Institutional Share | 100.0% WEIRD / 0.0% Non-WEIRD |
+| Interdisciplinary Cohesion | 63.9 / 100 (689 resolved links) |
+| BPS Framing Divergence | 48.7 / 100 |
+| WEIRD Institutional Share | 86.1% WEIRD / 13.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,32 +47,31 @@ computed_at: "2026-12-29T09:08:59.401417+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 65 |
-| 1970s | 24 |
-| 1980s | 289 |
-| 1990s | 1,053 |
-| 2000s | 1,308 |
-| 2010s | 1,796 |
-| 2020s | 3,644 |
+| 1980s | 10 |
+| 1990s | 28 |
+| 2000s | 5 |
+| 2010s | 104 |
+| 2020s | 259 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Epidemiological Cohort | 17 |
-| Review Or Commentary | 9 |
-| Qualitative | 6 |
-| Meta Analysis | 4 |
-| Philosophical Conceptual | 4 |
-| Systematic Review | 2 |
-| Rct | 1 |
-| Historical | 1 |
+| Review Or Commentary | 132 |
+| Epidemiological Cohort | 74 |
+| Meta Analysis | 24 |
+| Qualitative | 18 |
+| Systematic Review | 14 |
+| Rct | 14 |
+| Historical | 9 |
+| Philosophical Conceptual | 7 |
+| Neuroimaging | 5 |
+| Genetics Gwas | 2 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Major Depressive Disorder | `SPECTRUM_OF` | OR 9.5 | `baseline_nosology` |
 | Antisocial Personality Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Generalized Anxiety Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

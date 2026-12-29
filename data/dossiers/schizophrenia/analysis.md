@@ -5,10 +5,12 @@ name: "Schizophrenia"
 run_id: "wave0_schizophreni"
 validity_index: 63.5
 controversy_index: 95.0
-cross_discipline_index: 59.8
-weird_pct: 87.5
-generated_from_sha256: "ca644daa2ccca6afdb5dac19a690e0cd11114e21013c7c37b6f2f7ac7ae84706"
-computed_at: "2026-12-28T21:19:18.837067+00:00"
+cross_discipline_index: 64.1
+research_depth_score: 100.0
+research_depth_tier: "Comprehensive"
+weird_pct: 87.2
+generated_from_sha256: "27e1ac05c3a8135974513d9ab3f7a35b23c8a5bcb94ea1d242a77f40f9b57d37"
+computed_at: "2026-12-29T10:04:42.528773+00:00"
 ---
 
 # Schizophrenia — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:19:18.837067+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 13 (29.5%) |
+| Total Cataloged Works | 305 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 29 (9.5%) |
 | Median Empirical Sample N | 180 |
+| Research Depth Score | 100.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 63.5 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 59.8 / 100 (366 resolved links) |
-| WEIRD Institutional Share | 87.5% WEIRD / 12.5% Non-WEIRD |
+| Interdisciplinary Cohesion | 64.1 / 100 (1184 resolved links) |
+| BPS Framing Divergence | 57.6 / 100 |
+| WEIRD Institutional Share | 87.2% WEIRD / 12.8% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,41 +47,34 @@ computed_at: "2026-12-28T21:19:18.837067+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 11,770 |
-| 1970s | 10,652 |
-| 1980s | 16,807 |
-| 1990s | 32,532 |
-| 2000s | 81,674 |
-| 2010s | 212,007 |
-| 2020s | 300,592 |
+| Pre-1970 | 5,365 |
+| 1970s | 4,979 |
+| 1980s | 8,146 |
+| 1990s | 18,206 |
+| 2000s | 41,845 |
+| 2010s | 66,794 |
+| 2020s | 53,572 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 14 |
-| Epidemiological Cohort | 9 |
-| Philosophical Conceptual | 5 |
-| Qualitative | 5 |
-| Meta Analysis | 4 |
-| Systematic Review | 3 |
-| Genetics Gwas | 3 |
-| Neuroimaging | 1 |
+| Review Or Commentary | 150 |
+| Meta Analysis | 50 |
+| Epidemiological Cohort | 33 |
+| Systematic Review | 17 |
+| Qualitative | 17 |
+| Genetics Gwas | 12 |
+| Philosophical Conceptual | 11 |
+| Neuroimaging | 9 |
+| Historical | 6 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Dementia Praecox (Historical Construct) | `HISTORICAL_PREDECESSOR` | 95% | `baseline_nosology` |
-| Schizoaffective Disorder | `SPECTRUM_OF` | 88% | `baseline_nosology` |
-| Schizophreniform Disorder | `SPECTRUM_OF` | 86% | `baseline_nosology` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Schizotypal Personality Disorder | `SPECTRUM_OF` | OR 7.2 | `baseline_nosology` |
 | Tobacco / Nicotine Use Disorder | `COMORBID_WITH` | OR 6.5 | `literature_verified` |
-| Attenuated Psychosis Syndrome | `SPECTRUM_OF` | 22.0% | `baseline_nosology` |
-| Bipolar I Disorder | `SPECTRUM_OF` | OR 5.8 | `baseline_nosology` |
-| Delusional Disorder | `SPECTRUM_OF` | 74% | `baseline_nosology` |
-| Brief Psychotic Disorder | `DIFFERENTIAL_BOUNDARY` | 72% | `baseline_nosology` |
 | Bipolar II Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
 | Cannabis Use Disorder | `COMORBID_WITH` | OR 4.2 | `literature_verified` |
@@ -87,4 +84,7 @@ computed_at: "2026-12-28T21:19:18.837067+00:00"
 | Catatonia | `COMORBID_WITH` | OR 6.0 | `literature_verified` |
 | Schizoaffective Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Autism Spectrum Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
-| Narcolepsy | `DIFFERENTIAL_BOUNDARY` | 56% | `baseline_nosology` |
+| Insomnia Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bipolar I Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Bulimia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |
+| Pathological Demand Avoidance (Extreme Demand Avoidance) | `COMORBID_WITH` | 56% | `literature_verified` |

@@ -5,10 +5,12 @@ name: "Complex Post-Traumatic Stress Disorder"
 run_id: "run_df45364a375a"
 validity_index: 75.9
 controversy_index: 95.0
-cross_discipline_index: 68.9
-weird_pct: 92.5
-generated_from_sha256: "d65f8f46c1ee3945d1d718e6a7a04fc0ee554f1fe20b3c123e59e38f9bb89130"
-computed_at: "2026-12-28T14:57:39.993187+00:00"
+cross_discipline_index: 78.6
+research_depth_score: 94.3
+research_depth_tier: "Comprehensive"
+weird_pct: 87.0
+generated_from_sha256: "534dee5416ae820a93b272b0d625054f976e0830012322822881df2e52558dc5"
+computed_at: "2026-12-29T14:17:13.436410+00:00"
 ---
 
 # Complex Post-Traumatic Stress Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T14:57:39.993187+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 43 |
-| Extracted Works | 43 |
-| Open-Access Full Text | 14 (32.6%) |
+| Total Cataloged Works | 159 |
+| Deeply Extracted Works | 43 |
+| Open-Access Full Text | 30 (18.9%) |
 | Median Empirical Sample N | 193 |
+| Research Depth Score | 94.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 75.9 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion | 68.9 / 100 (196 resolved links) |
-| WEIRD Institutional Share | 92.5% WEIRD / 7.5% Non-WEIRD |
+| Interdisciplinary Cohesion | 78.6 / 100 (1386 resolved links) |
+| BPS Framing Divergence | 42.5 / 100 |
+| WEIRD Institutional Share | 87.0% WEIRD / 13.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -49,13 +53,15 @@ computed_at: "2026-12-28T14:57:39.993187+00:00"
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 17 |
-| Epidemiological Cohort | 10 |
-| Meta Analysis | 4 |
+| Review Or Commentary | 94 |
+| Systematic Review | 12 |
+| Epidemiological Cohort | 11 |
+| Qualitative | 11 |
+| Meta Analysis | 10 |
+| Rct | 7 |
+| Historical | 5 |
 | Neuroimaging | 4 |
-| Philosophical Conceptual | 3 |
-| Systematic Review | 2 |
-| Qualitative | 2 |
+| Philosophical Conceptual | 4 |
 | Clinical Guideline | 1 |
 
 ## Linked Comorbidities & Nosology Edges

@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "intellectual_developmental_disorder"
 name: "Intellectual Developmental Disorder"
-run_id: "wave0_intellectual"
+run_id: "survey_intellectual"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 54.6
-weird_pct: 92.3
-generated_from_sha256: "e562e0c9464782d6ec5d5631b21bcee1f34b753f5f084bede31f3624dfde5561"
-computed_at: "2026-12-28T21:22:59.399468+00:00"
+cross_discipline_index: 72.5
+research_depth_score: 73.6
+research_depth_tier: "Substantial"
+weird_pct: 96.3
+generated_from_sha256: "e19cd21a6024123b83429242e825c4e22e8a64b75d68d0e5aded1a47939cb437"
+computed_at: "2026-12-29T14:36:24.799541+00:00"
 ---
 
 # Intellectual Developmental Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:22:59.399468+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 12 (28.6%) |
+| Total Cataloged Works | 229 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (8.7%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 73.6 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 54.6 / 100 (306 resolved links) |
-| WEIRD Institutional Share | 92.3% WEIRD / 7.7% Non-WEIRD |
+| Interdisciplinary Cohesion | 72.5 / 100 (1220 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 96.3% WEIRD / 3.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,29 +40,28 @@ computed_at: "2026-12-28T21:22:59.399468+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 10,293 |
-| 1970s | 10,908 |
-| 1980s | 12,182 |
-| 1990s | 13,485 |
-| 2000s | 22,570 |
-| 2010s | 45,325 |
-| 2020s | 44,137 |
+| 1990s | 5 |
+| 2000s | 9 |
+| 2010s | 45 |
+| 2020s | 356 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 24 |
-| Systematic Review | 4 |
+| Review Or Commentary | 157 |
+| Epidemiological Cohort | 19 |
+| Meta Analysis | 16 |
+| Systematic Review | 14 |
+| Qualitative | 8 |
+| Historical | 5 |
+| Genetics Gwas | 5 |
 | Philosophical Conceptual | 4 |
-| Historical | 3 |
-| Epidemiological Cohort | 3 |
-| Meta Analysis | 2 |
-| Qualitative | 2 |
+| Rct | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Autism Spectrum Disorder | `COMORBID_WITH` | OR 7.5 | `baseline_nosology` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 64% | `literature_verified` |
+| Autism Spectrum Disorder | `COMORBID_WITH` | OR 7.5 | `literature_verified` |

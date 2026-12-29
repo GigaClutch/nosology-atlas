@@ -5,10 +5,12 @@ name: "Bulimia Nervosa"
 run_id: "wave0_bulimia_nerv"
 validity_index: 78.2
 controversy_index: 91.0
-cross_discipline_index: 69.1
-weird_pct: 95.3
-generated_from_sha256: "0ecb909ebf2132db51357fa9db2307fb549aa6e163d415283b2db9b0ae679fb9"
-computed_at: "2026-12-29T08:56:09.090815+00:00"
+cross_discipline_index: 81.5
+research_depth_score: 100.0
+research_depth_tier: "Comprehensive"
+weird_pct: 94.4
+generated_from_sha256: "39a1bf46c899a496847f92d04e116f2ddbe285715f04d92f03181deedb2b8069"
+computed_at: "2026-12-29T14:14:45.328733+00:00"
 ---
 
 # Bulimia Nervosa — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-29T08:56:09.090815+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 306 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 31 (10.1%) |
 | Median Empirical Sample N | 346 |
+| Research Depth Score | 100.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 78.2 / 100 |
 | Corpus Controversy Index | 91.0 / 100 |
-| Interdisciplinary Cohesion | 69.1 / 100 (362 resolved links) |
-| WEIRD Institutional Share | 95.3% WEIRD / 4.7% Non-WEIRD |
+| Interdisciplinary Cohesion | 81.5 / 100 (1376 resolved links) |
+| BPS Framing Divergence | 51.6 / 100 |
+| WEIRD Institutional Share | 94.4% WEIRD / 5.6% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,25 +47,27 @@ computed_at: "2026-12-29T08:56:09.090815+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 34 |
-| 1970s | 40 |
-| 1980s | 1,891 |
-| 1990s | 3,509 |
-| 2000s | 6,572 |
-| 2010s | 13,461 |
-| 2020s | 19,768 |
+| 1970s | 1 |
+| 1980s | 235 |
+| 1990s | 1,202 |
+| 2000s | 1,705 |
+| 2010s | 2,300 |
+| 2020s | 2,074 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 15 |
-| Systematic Review | 12 |
-| Meta Analysis | 6 |
-| Epidemiological Cohort | 5 |
-| Philosophical Conceptual | 3 |
-| Qualitative | 2 |
-| Genetics Gwas | 1 |
+| Review Or Commentary | 140 |
+| Epidemiological Cohort | 50 |
+| Meta Analysis | 36 |
+| Systematic Review | 34 |
+| Qualitative | 21 |
+| Philosophical Conceptual | 6 |
+| Rct | 6 |
+| Neuroimaging | 5 |
+| Historical | 5 |
+| Genetics Gwas | 3 |
 
 ## Linked Comorbidities & Nosology Edges
 
@@ -70,9 +76,6 @@ computed_at: "2026-12-29T08:56:09.090815+00:00"
 | Major Depressive Disorder | `COMORBID_WITH` | OR 4.4 | `literature_verified` |
 | Anorexia Nervosa | `COMORBID_WITH` | 85% | `literature_verified` |
 | Binge-Eating Disorder | `COMORBID_WITH` | 85% | `literature_verified` |
-| Anorexia Nervosa | `SPECTRUM_OF` | 35.0% | `baseline_nosology` |
-| Binge-Eating Disorder | `SPECTRUM_OF` | 30.0% | `baseline_nosology` |
-| Borderline Personality Disorder | `COMORBID_WITH` | OR 4.1 | `baseline_nosology` |
 | Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Alcohol Use Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

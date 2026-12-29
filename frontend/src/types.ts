@@ -16,7 +16,7 @@ export type EpistemicTier =
   | 'historical';
 
 export type ReaderLevel = 'novice' | 'intermediate' | 'expert';
-export type ResearchDepth = 'standard' | 'deep';
+export type ResearchDepth = 'standard' | 'deep' | 'survey';
 export type DocType = 'main' | 'bibliography' | 'analysis' | 'novice' | 'intermediate' | 'expert' | 'audit';
 export type DocStatus = 'not_generated' | 'preliminary' | 'generating' | 'ready' | 'stale' | 'failed';
 
@@ -51,6 +51,12 @@ export interface DiagnosisNode {
   bps_bio: number | null;
   bps_psycho: number | null;
   bps_social: number | null;
+  interdisciplinary_cohesion?: number | null;
+  weird_pct?: number | null;
+  paper_count?: number;
+  extracted_count?: number;
+  research_depth_score?: number | null;
+  research_depth_tier?: string;
   metrics: NodeMetrics;
   available_docs?: Record<string, string>;
   manifest_sha256?: string;
@@ -187,6 +193,25 @@ export interface DecadePoint {
   by_discipline: Record<string, number>;
 }
 
+export interface ResearchDepthBreakdown {
+  score: number;
+  tier: 'Comprehensive' | 'Substantial' | 'Moderate' | 'Foundational' | 'Preliminary';
+  corpus_scale_pts: number;
+  deep_extraction_pts: number;
+  full_text_pts: number;
+  disciplinary_breadth_pts: number;
+  citation_graph_pts: number;
+  context_audit_pts: number;
+  papers_scanned: number;
+  papers_deep_extracted: number;
+  full_text_count: number;
+  disciplines_covered: number;
+  disciplines_well_covered: number;
+  resolved_reference_edges: number;
+  has_global_timeline: boolean;
+  is_audited: boolean;
+}
+
 export interface AnalysisArtifact {
   diagnosis_id: string;
   run_id: string;
@@ -202,6 +227,7 @@ export interface AnalysisArtifact {
     empirical_with_sample_n: number;
     year_min: number | null;
     year_max: number | null;
+    bps_framing_divergence?: number;
   };
   publication_timeline: DecadePoint[];
   discipline_counts: Record<string, number>;
@@ -221,6 +247,7 @@ export interface AnalysisArtifact {
   epistemic_distribution: Record<string, number>;
   validity_index: number;
   controversy_index: number;
+  research_depth?: ResearchDepthBreakdown | null;
   comorbidity_updates: {
     target_id: string;
     target_name: string;
@@ -380,11 +407,15 @@ export interface DossierManifest {
   manifest_sha256: string;
   research_level: 'unresearched' | 'preliminary' | 'core_hub' | 'complete_with_tiers';
   paper_count: number;
+  extracted_count?: number;
   full_text_count: number;
   validity_index: number | null;
   controversy_index: number | null;
   bps_overall: BPSBreakdown | null;
   interdisciplinary_cohesion: number | null;
+  weird_pct?: number | null;
+  research_depth_score?: number | null;
+  research_depth_tier?: string;
   audit_score: number | null;
   audit_grade: 'A' | 'B' | 'C' | 'D' | null;
   documents: Record<string, DocumentEntry>;
@@ -448,6 +479,8 @@ export interface CitationIndexEntry {
   year: number | null;
   venue: string;
   doi: string;
+  pmid?: string;
+  pmcid?: string;
   url: string;
   open_access_url: string;
   primary_discipline: string;
@@ -527,3 +560,122 @@ export type AnyPagePayload =
   | AnalysisPagePayload
   | TierPagePayload
   | AuditPagePayload;
+
+// ---------------------------------------------------------------------------
+// Phase 3 Atlas-Wide Interdisciplinary Observatory Types
+// ---------------------------------------------------------------------------
+
+export interface AggregatedMatrixBlock {
+  disciplines: string[];
+  matrix: number[][];
+  raw_counts: number[][];
+  row_totals: Record<string, number>;
+  col_totals: Record<string, number>;
+  self_citation_rates: Record<string, number>;
+  cohesion: number;
+  silo_index: number;
+  total_edges: number;
+}
+
+export interface AsymmetricBoundaryItem {
+  citing_discipline: string;
+  cited_discipline: string;
+  citing_to_cited_pct: number;
+  cited_to_citing_pct: number;
+  asymmetry_gap_pp: number;
+  asymmetry_ratio: number;
+  citing_to_cited_count: number;
+  cited_to_citing_count: number;
+  top_conditions: {
+    id: string;
+    name: string;
+    a_to_b_pct: number;
+    b_to_a_pct: number;
+    gap_pp: number;
+    a_to_b_count: number;
+    b_to_a_count: number;
+  }[];
+}
+
+export interface DisciplineProfileItem {
+  discipline: string;
+  label: string;
+  total_papers: number;
+  share_of_atlas_pct: number;
+  self_citation_pct: number;
+  outgoing_refs: number;
+  incoming_refs: number;
+  avg_bps: { bio: number; psycho: number; social: number };
+  top_outgoing: { discipline: string; share_pct: number; count: number }[];
+  top_incoming: { discipline: string; share_pct: number; count: number }[];
+  top_conditions: { id: string; name: string; count: number }[];
+  conditions_absent: number;
+  conditions_sparse: number;
+}
+
+export interface ConditionEpistemicRow {
+  id: string;
+  name: string;
+  short_name: string;
+  cluster: string;
+  status: DiagnosisStatus;
+  prevalence_rank: number;
+  prevalence_display: string;
+  research_level: string;
+  is_audited: boolean;
+  paper_count: number;
+  extracted_count: number;
+  full_text_count: number;
+  research_depth_score: number | null;
+  research_depth_tier: string;
+  cohesion: number | null;
+  silo_index: number | null;
+  resolved_reference_edges: number;
+  validity_index: number | null;
+  controversy_index: number | null;
+  bps_bio: number | null;
+  bps_psycho: number | null;
+  bps_social: number | null;
+  framing_divergence: number;
+  weird_pct: number | null;
+  audit_score: number | null;
+  audit_grade: string | null;
+  discipline_counts: Record<string, number>;
+  missing_outside_views: string[];
+  perspectives: Record<string, { framing: string; methods: string; blind_spots: string }>;
+}
+
+export interface InterdisciplinaryAtlasPayload {
+  generated_at: string;
+  disciplines: string[];
+  discipline_labels: Record<string, string>;
+  summary: {
+    total_conditions: number;
+    audited_hubs: number;
+    total_papers_scanned: number;
+    total_papers_extracted: number;
+    total_full_texts: number;
+    total_resolved_citation_edges: number;
+    global_cohesion: number;
+    global_silo_index: number;
+    mean_weird_pct: number;
+    median_research_depth: number;
+    mean_framing_divergence: number;
+    widest_asymmetric_wall: AsymmetricBoundaryItem | null;
+  };
+  global_matrix: AggregatedMatrixBlock;
+  cluster_matrices: Record<string, AggregatedMatrixBlock>;
+  status_matrices: Record<string, AggregatedMatrixBlock>;
+  asymmetric_boundaries: AsymmetricBoundaryItem[];
+  discipline_profiles: DisciplineProfileItem[];
+  cluster_summaries: {
+    cluster: string;
+    condition_count: number;
+    audited_count: number;
+    papers_scanned: number;
+    mean_cohesion: number | null;
+    mean_weird_pct: number | null;
+    mean_depth: number | null;
+  }[];
+  conditions: ConditionEpistemicRow[];
+}

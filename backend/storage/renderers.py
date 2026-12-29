@@ -355,10 +355,12 @@ def render_bibliography_markdown(
         items = grouped.get(disc_key) or []
         if not items:
             continue
+        extracted_items = [p for p in items if p.id in ext_map]
+        scanned_items = [p for p in items if p.id not in ext_map]
         lines.append(f"## {label} ({len(items)}) {{#{disc_key}}}")
         lines.append("")
-        for p in items:
-            ext = ext_map.get(p.id)
+        for p in extracted_items:
+            ext = ext_map[p.id]
             authors = ", ".join(p.authors[:4]) + (" et al." if len(p.authors) > 4 else "")
             yr = p.year or "n.d."
             link = f" — [Source]({p.url})" if p.url else ""
@@ -369,16 +371,29 @@ def render_bibliography_markdown(
                 f"*{authors or 'Unknown authors'}* ({yr}). **{p.venue or 'Scholarly source'}**. "
                 f"{depth_s} · {p.citation_count} citations{doi_s}{link}"
             )
-            if ext:
+            lines.append(
+                f"- **Design:** `{ext.study_design}` · **Epistemic Tier:** `{ext.epistemic_tier.value}` · "
+                f"**BPS:** {round(ext.bps_bio * 100)}% Bio / {round(ext.bps_psycho * 100)}% Psy / {round(ext.bps_social * 100)}% Soc"
+            )
+            for f in ext.key_findings[:3]:
+                lines.append(f"- *{f.dimension.replace('_', ' ')}:* {f.claim}")
+            for q in ext.verbatim_excerpts:
+                if q.verified:
+                    lines.append(f'> “{q.quote}” *(verified verbatim)*')
+            lines.append("")
+        if scanned_items:
+            if extracted_items:
+                lines.append(f"### Additional Surveyed Works ({len(scanned_items)})")
+                lines.append("")
+            for p in scanned_items:
+                authors = ", ".join(p.authors[:3]) + (" et al." if len(p.authors) > 3 else "")
+                yr = p.year or "n.d."
+                link = f" ([Source]({p.url}))" if p.url else ""
+                doi_s = f" · `{p.doi}`" if p.doi else ""
                 lines.append(
-                    f"- **Design:** `{ext.study_design}` · **Epistemic Tier:** `{ext.epistemic_tier.value}` · "
-                    f"**BPS:** {round(ext.bps_bio * 100)}% Bio / {round(ext.bps_psycho * 100)}% Psy / {round(ext.bps_social * 100)}% Soc"
+                    f"- **`{p.id}`** {authors or 'Unknown'} ({yr}). *{p.title}*. "
+                    f"{p.venue or 'Scholarly source'} · {p.citation_count} cites{doi_s}{link}"
                 )
-                for f in ext.key_findings[:3]:
-                    lines.append(f"- *{f.dimension.replace('_', ' ')}:* {f.claim}")
-                for q in ext.verbatim_excerpts:
-                    if q.verified:
-                        lines.append(f'> “{q.quote}” *(verified verbatim)*')
             lines.append("")
 
     return "\n".join(lines).rstrip() + "\n"
@@ -388,7 +403,7 @@ def build_citations_index(
     papers: list[PaperRecord],
     extractions: list[PaperExtraction],
 ) -> dict[str, dict[str, Any]]:
-    """Compact per-paper lookup (~6-8 KB) so prose pages can preview [P-...] citations without loading bibliography.json."""
+    """Compact per-paper lookup so prose pages can preview [P-...] citations without loading bibliography.json."""
     ext_map = {e.paper_id: e for e in extractions}
     index: dict[str, dict[str, Any]] = {}
     for p in papers:
@@ -401,14 +416,17 @@ def build_citations_index(
             "year": p.year,
             "venue": p.venue,
             "doi": p.doi,
+            "pmid": p.pmid,
+            "pmcid": p.pmcid,
             "url": p.url,
+            "open_access_url": p.open_access_url,
             "primary_discipline": p.primary_discipline,
             "text_depth": p.text_depth,
             "citation_count": p.citation_count,
             "epistemic_tier": ext.epistemic_tier.value if ext else None,
             "study_design": ext.study_design if ext else p.study_type_hint,
             "quotes": verified_quotes,
-            "abstract_snippet": (p.abstract[:360] + "…") if len(p.abstract) > 360 else p.abstract,
+            "abstract_snippet": (p.abstract[:280] + "…") if len(p.abstract) > 280 else p.abstract,
         }
     return index
 
@@ -428,6 +446,7 @@ def render_analysis_markdown(
     cs = analysis.corpus_stats
     cm = analysis.citation_matrix
     wa = analysis.weird_analysis
+    rd = analysis.research_depth
     fm = _format_frontmatter(
         {
             "doc_type": "analysis",
@@ -437,6 +456,8 @@ def render_analysis_markdown(
             "validity_index": analysis.validity_index,
             "controversy_index": analysis.controversy_index,
             "cross_discipline_index": cm.cross_discipline_index,
+            "research_depth_score": rd.score if rd else None,
+            "research_depth_tier": rd.tier if rd else "",
             "weird_pct": wa.get("weird_pct", 0.0),
             "generated_from_sha256": generated_from_sha256,
             "computed_at": analysis.computed_at,
@@ -453,12 +474,14 @@ def render_analysis_markdown(
         "| Metric | Value |",
         "|---|---|",
         f"| Total Cataloged Works | {cs.get('total_papers', 0)} |",
-        f"| Extracted Works | {cs.get('extracted_papers', 0)} |",
+        f"| Deeply Extracted Works | {cs.get('extracted_papers', 0)} |",
         f"| Open-Access Full Text | {cs.get('full_text_count', 0)} ({cs.get('full_text_pct', 0)}%) |",
         f"| Median Empirical Sample N | {cs.get('median_sample_size') or 'N/A'} |",
+        f"| Research Depth Score | {f'{rd.score:.1f} / 100 ({rd.tier})' if rd else 'N/A'} |",
         f"| Corpus Validity Index | {analysis.validity_index:.1f} / 100 |",
         f"| Corpus Controversy Index | {analysis.controversy_index:.1f} / 100 |",
         f"| Interdisciplinary Cohesion | {cm.cross_discipline_index:.1f} / 100 ({cm.resolved_reference_edges} resolved links) |",
+        f"| BPS Framing Divergence | {cs.get('bps_framing_divergence', 0.0)} / 100 |",
         f"| WEIRD Institutional Share | {wa.get('weird_pct', 0.0)}% WEIRD / {wa.get('non_weird_pct', 0.0)}% Non-WEIRD |",
         "",
         "## Biopsychosocial Framing by Discipline",

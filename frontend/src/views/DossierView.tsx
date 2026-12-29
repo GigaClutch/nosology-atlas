@@ -17,7 +17,14 @@ import type {
   ReaderLevel,
   ResearchRun,
 } from '../types';
-import { CLUSTER_META, DISCIPLINE_META, EPISTEMIC_TIER_META, STATUS_LABELS } from '../utils/format';
+import {
+  CLUSTER_META,
+  CitationDisplayContext,
+  DISCIPLINE_META,
+  EPISTEMIC_TIER_META,
+  STATUS_LABELS,
+  resolvePaperLinks,
+} from '../utils/format';
 
 interface DossierViewProps {
   diagnosisId: string;
@@ -55,6 +62,26 @@ export function DossierView({
   const [error, setError] = useState('');
   const [showRawMd, setShowRawMd] = useState(false);
   const [inspectedCite, setInspectedCite] = useState<CitationIndexEntry | null>(null);
+  const [citeMode, setCiteMode] = useState<'superscript' | 'id'>(() => {
+    try {
+      const saved = window.localStorage.getItem('nosology_cite_mode');
+      return saved === 'id' ? 'id' : 'superscript';
+    } catch {
+      return 'superscript';
+    }
+  });
+
+  const handleToggleCiteMode = useCallback(() => {
+    setCiteMode((prev) => {
+      const next = prev === 'superscript' ? 'id' : 'superscript';
+      try {
+        window.localStorage.setItem('nosology_cite_mode', next);
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  }, []);
 
   const diagnosisLookup = useMemo(() => new Map(allDiagnoses.map((d) => [d.id, d])), [allDiagnoses]);
 
@@ -99,6 +126,74 @@ export function DossierView({
     },
     [diagnosisId, onGenerateTier]
   );
+
+  const citationDisplayValue = useMemo(() => {
+    const idx =
+      payload && 'citations_index' in payload && payload.citations_index
+        ? payload.citations_index
+        : {};
+    const numberMap = new Map<string, number>();
+    let nextNum = 1;
+    const registerText = (txt: string | undefined) => {
+      if (!txt) return;
+      const matches = txt.match(/P-[A-Z0-9]{6,16}/g);
+      if (!matches) return;
+      for (const pid of matches) {
+        if (!numberMap.has(pid)) {
+          numberMap.set(pid, nextNum++);
+        }
+      }
+    };
+    const registerIds = (ids: string[] | undefined) => {
+      if (!ids) return;
+      for (const pid of ids) {
+        if (pid && !numberMap.has(pid)) {
+          numberMap.set(pid, nextNum++);
+        }
+      }
+    };
+
+    if (payload?.page_type === 'main' && payload.hub) {
+      registerText(payload.hub.overview_md);
+      for (const kt of payload.hub.key_takeaways) {
+        registerText(kt.takeaway);
+        registerIds(kt.citations);
+      }
+      for (const dp of payload.hub.discipline_perspectives) {
+        registerText(dp.framing);
+        registerText(dp.blind_spots);
+        registerIds(dp.key_citations);
+      }
+    } else if (
+      payload &&
+      (payload.page_type === 'novice' ||
+        payload.page_type === 'intermediate' ||
+        payload.page_type === 'expert') &&
+      payload.report
+    ) {
+      registerText(payload.report.executive_summary_md);
+      for (const mod of payload.report.modules) {
+        registerText(mod.summary_takeaway);
+        registerText(mod.body_md);
+        registerIds(mod.key_citations);
+      }
+    } else if (payload && 'raw_md' in payload) {
+      registerText(payload.raw_md);
+    }
+
+    // Fallback order for any remaining indexed citations
+    for (const pid of Object.keys(idx)) {
+      if (!numberMap.has(pid)) {
+        numberMap.set(pid, nextNum++);
+      }
+    }
+
+    return {
+      mode: citeMode,
+      citationsIndex: idx,
+      numberMap,
+    };
+  }, [payload, citeMode]);
 
   if (loading && !payload) {
     return (
@@ -210,6 +305,8 @@ export function DossierView({
         papers={bibPapers}
         showRawMd={showRawMd}
         onToggleRawMd={() => setShowRawMd((v) => !v)}
+        citeMode={citeMode}
+        onToggleCiteMode={handleToggleCiteMode}
         onNavigatePage={(next) => onNavigatePage(next)}
       />
 
@@ -235,7 +332,7 @@ export function DossierView({
           <pre className="raw-markdown-view">{rawMd}</pre>
         </section>
       ) : (
-        <>
+        <CitationDisplayContext.Provider value={citationDisplayValue}>
           {/* Page 1: Main Diagnosis Page (Executive Hub) */}
           {payload.page_type === 'main' && (
             <MainHubPage
@@ -336,7 +433,7 @@ export function DossierView({
               </section>
             )
           )}
-        </>
+        </CitationDisplayContext.Provider>
       )}
 
       {/* Fast Citation Inspector Popover (powered by compact citations_index!) */}
@@ -350,6 +447,11 @@ export function DossierView({
           <div className="modal-card" onClick={(e) => e.stopPropagation()}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 10 }}>
               <div className="meta-row">
+                {citationDisplayValue.numberMap.get(inspectedCite.id) != null && (
+                  <span className="tag tag-core">
+                    Ref. #{citationDisplayValue.numberMap.get(inspectedCite.id)}
+                  </span>
+                )}
                 <span className="tag tag-mono">{inspectedCite.id}</span>
                 {DISCIPLINE_META[inspectedCite.primary_discipline] && (
                   <span className="tag">{DISCIPLINE_META[inspectedCite.primary_discipline].label}</span>
@@ -386,17 +488,18 @@ export function DossierView({
             )}
 
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginTop: 14 }}>
-              <div style={{ display: 'flex', gap: 8 }}>
-                {inspectedCite.url && (
-                  <a href={inspectedCite.url} target="_blank" rel="noreferrer" className="btn btn-sm">
-                    Publisher / DOI <ExternalLink size={12} />
+              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                {resolvePaperLinks(inspectedCite).map((lnk) => (
+                  <a
+                    key={lnk.href}
+                    href={lnk.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn btn-sm"
+                  >
+                    {lnk.label} <ExternalLink size={12} />
                   </a>
-                )}
-                {inspectedCite.open_access_url && (
-                  <a href={inspectedCite.open_access_url} target="_blank" rel="noreferrer" className="btn btn-sm">
-                    Open Access <ExternalLink size={12} />
-                  </a>
-                )}
+                ))}
               </div>
               <button
                 type="button"

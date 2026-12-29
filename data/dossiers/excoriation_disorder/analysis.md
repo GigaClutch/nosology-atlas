@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "excoriation_disorder"
 name: "Excoriation (Skin-Picking) Disorder"
-run_id: "wave0_excoriation_"
+run_id: "survey_excoriation_"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 68.4
-weird_pct: 92.3
-generated_from_sha256: "88aef3e09ce39bb8935a1698b429175acb50d72de16b1ed50079edc38b40e370"
-computed_at: "2026-12-28T21:19:28.165784+00:00"
+cross_discipline_index: 79.6
+research_depth_score: 66.0
+research_depth_tier: "Moderate"
+weird_pct: 83.7
+generated_from_sha256: "a2d8fb68758a01cb42983b8d4eba51bd917ae751d19ea9286ba4048d66724950"
+computed_at: "2026-12-29T14:30:10.777810+00:00"
 ---
 
 # Excoriation (Skin-Picking) Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:19:28.165784+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (33.3%) |
+| Total Cataloged Works | 178 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 19 (10.7%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 66.0 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 68.4 / 100 (399 resolved links) |
-| WEIRD Institutional Share | 92.3% WEIRD / 7.7% Non-WEIRD |
+| Interdisciplinary Cohesion | 79.6 / 100 (1120 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 83.7% WEIRD / 16.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,25 +40,23 @@ computed_at: "2026-12-28T21:19:28.165784+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 4 |
-| 1970s | 4 |
-| 1980s | 7 |
-| 1990s | 5 |
-| 2000s | 9 |
-| 2010s | 246 |
-| 2020s | 652 |
+| 2010s | 36 |
+| 2020s | 93 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 30 |
-| Systematic Review | 3 |
-| Philosophical Conceptual | 3 |
-| Epidemiological Cohort | 3 |
-| Historical | 1 |
-| Qualitative | 1 |
-| Meta Analysis | 1 |
+| Review Or Commentary | 118 |
+| Systematic Review | 10 |
+| Qualitative | 9 |
+| Meta Analysis | 8 |
+| Neuroimaging | 8 |
+| Rct | 8 |
+| Philosophical Conceptual | 7 |
+| Epidemiological Cohort | 6 |
+| Historical | 3 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

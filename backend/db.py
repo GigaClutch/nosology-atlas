@@ -188,12 +188,24 @@ class AtlasDB:
     def _init_schema(self) -> None:
         with self.transaction() as conn:
             conn.executescript(SCHEMA_SQL)
-            # Idempotent additive column migrations for existing Phase 1 databases
+            # Idempotent additive column migrations for existing Phase 1 / Phase 2 databases
             diag_cols = {r["name"] for r in conn.execute("PRAGMA table_info(diagnoses)").fetchall()}
             if "available_docs_json" not in diag_cols:
                 conn.execute("ALTER TABLE diagnoses ADD COLUMN available_docs_json TEXT NOT NULL DEFAULT '{}'")
             if "manifest_sha256" not in diag_cols:
                 conn.execute("ALTER TABLE diagnoses ADD COLUMN manifest_sha256 TEXT NOT NULL DEFAULT ''")
+            if "interdisciplinary_cohesion" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN interdisciplinary_cohesion REAL")
+            if "weird_pct" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN weird_pct REAL")
+            if "paper_count" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN paper_count INTEGER NOT NULL DEFAULT 0")
+            if "extracted_count" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN extracted_count INTEGER NOT NULL DEFAULT 0")
+            if "research_depth_score" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN research_depth_score REAL")
+            if "research_depth_tier" not in diag_cols:
+                conn.execute("ALTER TABLE diagnoses ADD COLUMN research_depth_tier TEXT NOT NULL DEFAULT ''")
             run_cols = {r["name"] for r in conn.execute("PRAGMA table_info(research_runs)").fetchall()}
             if "job_type" not in run_cols:
                 conn.execute("ALTER TABLE research_runs ADD COLUMN job_type TEXT NOT NULL DEFAULT 'core'")
@@ -236,6 +248,12 @@ class AtlasDB:
             bps_bio=row["bps_bio"],
             bps_psycho=row["bps_psycho"],
             bps_social=row["bps_social"],
+            interdisciplinary_cohesion=row["interdisciplinary_cohesion"] if "interdisciplinary_cohesion" in keys else None,
+            weird_pct=row["weird_pct"] if "weird_pct" in keys else None,
+            paper_count=int(row["paper_count"] or 0) if "paper_count" in keys else 0,
+            extracted_count=int(row["extracted_count"] or 0) if "extracted_count" in keys else 0,
+            research_depth_score=row["research_depth_score"] if "research_depth_score" in keys else None,
+            research_depth_tier=str(row["research_depth_tier"] or "") if "research_depth_tier" in keys else "",
             available_docs=json.loads(avail_raw or "{}"),
             manifest_sha256=m_sha or "",
             metrics=NodeMetrics(**metrics_raw) if metrics_raw else NodeMetrics(),
@@ -820,6 +838,12 @@ class AtlasDB:
         bps_bio: float | None = None,
         bps_psycho: float | None = None,
         bps_social: float | None = None,
+        interdisciplinary_cohesion: float | None = None,
+        weird_pct: float | None = None,
+        paper_count: int | None = None,
+        extracted_count: int | None = None,
+        research_depth_score: float | None = None,
+        research_depth_tier: str | None = None,
     ) -> None:
         now = utc_now_iso()
         with self.transaction() as conn:
@@ -836,6 +860,12 @@ class AtlasDB:
                     bps_bio = COALESCE(?, bps_bio),
                     bps_psycho = COALESCE(?, bps_psycho),
                     bps_social = COALESCE(?, bps_social),
+                    interdisciplinary_cohesion = COALESCE(?, interdisciplinary_cohesion),
+                    weird_pct = COALESCE(?, weird_pct),
+                    paper_count = COALESCE(?, paper_count),
+                    extracted_count = COALESCE(?, extracted_count),
+                    research_depth_score = COALESCE(?, research_depth_score),
+                    research_depth_tier = COALESCE(?, research_depth_tier),
                     updated_at = ?
                 WHERE id = ?
                 """,
@@ -850,6 +880,12 @@ class AtlasDB:
                     bps_bio,
                     bps_psycho,
                     bps_social,
+                    interdisciplinary_cohesion,
+                    weird_pct,
+                    paper_count,
+                    extracted_count,
+                    research_depth_score,
+                    research_depth_tier,
                     now,
                     diagnosis_id,
                 ),
@@ -868,7 +904,15 @@ class AtlasDB:
             manifest = store.read_manifest(slug)
             if not manifest:
                 continue
-            if node.manifest_sha256 and node.manifest_sha256 == manifest.manifest_sha256:
+            # Also re-sync if Phase 3 columns (paper_count/cohesion) haven't been backfilled yet
+            needs_phase3_backfill = (manifest.paper_count > 0 and node.paper_count == 0) or (
+                manifest.research_depth_score is not None and node.research_depth_score is None
+            )
+            if (
+                node.manifest_sha256
+                and node.manifest_sha256 == manifest.manifest_sha256
+                and not needs_phase3_backfill
+            ):
                 continue
 
             run_id = manifest.run_id or f"disk_{slug[:12]}"
@@ -889,8 +933,12 @@ class AtlasDB:
 
             # Bibliography
             bib = store.read_bibliography(slug)
+            bib_paper_count = manifest.paper_count
+            bib_extracted_count = manifest.extracted_count
             if bib:
                 papers, exts, bib_md = bib
+                bib_paper_count = len(papers)
+                bib_extracted_count = len(exts)
                 self.save_papers(run_id, papers)
                 self.save_extractions(run_id, exts)
                 entry = manifest.documents.get("bibliography")
@@ -913,8 +961,19 @@ class AtlasDB:
 
             # Analysis
             an = store.read_analysis(slug)
+            an_weird_pct = manifest.weird_pct
+            an_cohesion = manifest.interdisciplinary_cohesion
+            an_depth_score = manifest.research_depth_score
+            an_depth_tier = manifest.research_depth_tier
             if an:
                 analysis, verified_edges, an_md, prelim = an
+                if an_weird_pct is None and analysis.weird_analysis:
+                    an_weird_pct = analysis.weird_analysis.get("weird_pct")
+                if an_cohesion is None:
+                    an_cohesion = analysis.citation_matrix.cross_discipline_index
+                if an_depth_score is None and analysis.research_depth is not None:
+                    an_depth_score = analysis.research_depth.score
+                    an_depth_tier = analysis.research_depth.tier
                 self.save_analysis(analysis.model_copy(update={"run_id": run_id}))
                 if verified_edges:
                     self.upsert_edges_bulk(verified_edges)
@@ -990,6 +1049,12 @@ class AtlasDB:
                 bps_bio=manifest.bps_overall.bio if manifest.bps_overall else None,
                 bps_psycho=manifest.bps_overall.psycho if manifest.bps_overall else None,
                 bps_social=manifest.bps_overall.social if manifest.bps_overall else None,
+                interdisciplinary_cohesion=an_cohesion,
+                weird_pct=an_weird_pct,
+                paper_count=bib_paper_count,
+                extracted_count=bib_extracted_count,
+                research_depth_score=an_depth_score,
+                research_depth_tier=an_depth_tier,
             )
             synced += 1
 

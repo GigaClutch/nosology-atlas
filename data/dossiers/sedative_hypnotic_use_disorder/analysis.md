@@ -6,8 +6,10 @@ run_id: "wave0_sedative_hyp"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 61.0
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 90.0
-generated_from_sha256: "819a97a789915af3888f4e16d97bcc4363bc6f25050cb279c9f05340bebb4327"
+generated_from_sha256: "447fffe579e9061765dfd20ec7cd9e0d3e4c5b03a4fc81d442da8381e4b6f6ab"
 computed_at: "2026-12-28T21:27:47.485303+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-28T21:27:47.485303+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 42 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (33.3%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 61.0 / 100 (333 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

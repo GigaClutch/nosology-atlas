@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "arfid"
 name: "Avoidant/Restrictive Food Intake Disorder"
-run_id: "wave0_arfid"
+run_id: "survey_arfid"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 68.2
-weird_pct: 86.4
-generated_from_sha256: "960b4066b4e412ca4ff18aec5af07ca1c914e020e3aab3862bbb18083d1ad59a"
-computed_at: "2026-12-28T21:25:28.846282+00:00"
+cross_discipline_index: 85.0
+research_depth_score: 67.7
+research_depth_tier: "Moderate"
+weird_pct: 92.9
+generated_from_sha256: "c122daf155015695db9cb80f9dc8bed7ae7b6b556e7c8664a0c161d0070ac4a7"
+computed_at: "2026-12-29T14:38:14.570840+00:00"
 ---
 
 # Avoidant/Restrictive Food Intake Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:25:28.846282+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 12 (27.3%) |
+| Total Cataloged Works | 192 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (10.4%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 67.7 / 100 (Moderate) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 68.2 / 100 (437 resolved links) |
-| WEIRD Institutional Share | 86.4% WEIRD / 13.6% Non-WEIRD |
+| Interdisciplinary Cohesion | 85.0 / 100 (1211 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,21 +40,23 @@ computed_at: "2026-12-28T21:25:28.846282+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| 1980s | 1 |
 | 2000s | 1 |
-| 2010s | 507 |
-| 2020s | 3,900 |
+| 2010s | 153 |
+| 2020s | 757 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 27 |
-| Qualitative | 7 |
-| Philosophical Conceptual | 4 |
-| Epidemiological Cohort | 3 |
+| Review Or Commentary | 135 |
+| Epidemiological Cohort | 19 |
+| Qualitative | 12 |
+| Systematic Review | 8 |
+| Philosophical Conceptual | 6 |
+| Rct | 5 |
+| Historical | 4 |
 | Meta Analysis | 2 |
-| Systematic Review | 1 |
+| Neuroimaging | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

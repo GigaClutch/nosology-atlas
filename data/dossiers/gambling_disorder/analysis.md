@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "gambling_disorder"
 name: "Gambling Disorder"
-run_id: "wave0_gambling_dis"
+run_id: "survey_gambling_dis"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 60.9
-weird_pct: 92.3
-generated_from_sha256: "dd8d54c699af7d9d94d2476484b5ae7c5a1cc57c89b5a59ce1449935d7a1a7bc"
-computed_at: "2026-12-28T21:25:04.528562+00:00"
+cross_discipline_index: 85.4
+research_depth_score: 74.3
+research_depth_tier: "Substantial"
+weird_pct: 94.7
+generated_from_sha256: "9d308dfec1fe506da06184d5f277777ccc542e4ffbc424433040c4d7e11d8882"
+computed_at: "2026-12-29T14:38:04.535441+00:00"
 ---
 
 # Gambling Disorder — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:25:04.528562+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 280 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 74.3 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 60.9 / 100 (368 resolved links) |
-| WEIRD Institutional Share | 92.3% WEIRD / 7.7% Non-WEIRD |
+| Interdisciplinary Cohesion | 85.4 / 100 (947 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 94.7% WEIRD / 5.3% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,24 +40,26 @@ computed_at: "2026-12-28T21:25:04.528562+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 50 |
-| 1970s | 40 |
-| 1980s | 219 |
-| 1990s | 530 |
-| 2000s | 2,234 |
-| 2010s | 5,660 |
-| 2020s | 9,422 |
+| 1980s | 2 |
+| 1990s | 5 |
+| 2000s | 33 |
+| 2010s | 574 |
+| 2020s | 1,025 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 24 |
-| Philosophical Conceptual | 6 |
-| Qualitative | 6 |
-| Systematic Review | 4 |
-| Meta Analysis | 3 |
-| Historical | 1 |
+| Review Or Commentary | 172 |
+| Systematic Review | 23 |
+| Meta Analysis | 22 |
+| Epidemiological Cohort | 20 |
+| Qualitative | 17 |
+| Rct | 9 |
+| Philosophical Conceptual | 7 |
+| Neuroimaging | 7 |
+| Historical | 2 |
+| Genetics Gwas | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 

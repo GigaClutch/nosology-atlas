@@ -5,10 +5,12 @@ name: "Pathological Demand Avoidance (Extreme Demand Avoidance)"
 run_id: "wave0_pathological"
 validity_index: 56.6
 controversy_index: 91.0
-cross_discipline_index: 70.3
+cross_discipline_index: 66.1
+research_depth_score: 91.2
+research_depth_tier: "Comprehensive"
 weird_pct: 100.0
-generated_from_sha256: "a8bf832dce57bebd465877adf89d443d9fccf0ec6f5f6f5d41ed6b7613f4c18a"
-computed_at: "2026-12-29T09:18:59.423857+00:00"
+generated_from_sha256: "751fe5ab182f10c37f494fa806147d72933e75ed7a93a00943027a5bc90d2112"
+computed_at: "2026-12-29T14:17:41.855395+00:00"
 ---
 
 # Pathological Demand Avoidance (Extreme Demand Avoidance) — Quantitative Data Analysis & Bibliometrics
@@ -17,13 +19,15 @@ computed_at: "2026-12-29T09:18:59.423857+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 42 |
-| Extracted Works | 42 |
-| Open-Access Full Text | 13 (31.0%) |
+| Total Cataloged Works | 73 |
+| Deeply Extracted Works | 42 |
+| Open-Access Full Text | 18 (24.7%) |
 | Median Empirical Sample N | 139 |
+| Research Depth Score | 91.2 / 100 (Comprehensive) |
 | Corpus Validity Index | 56.6 / 100 |
 | Corpus Controversy Index | 91.0 / 100 |
-| Interdisciplinary Cohesion | 70.3 / 100 (418 resolved links) |
+| Interdisciplinary Cohesion | 66.1 / 100 (1038 resolved links) |
+| BPS Framing Divergence | 47.4 / 100 |
 | WEIRD Institutional Share | 100.0% WEIRD / 0.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
@@ -43,22 +47,21 @@ computed_at: "2026-12-29T09:18:59.423857+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| 1990s | 1 |
-| 2000s | 8 |
-| 2010s | 43 |
-| 2020s | 243 |
+| 2000s | 1 |
+| 2010s | 14 |
+| 2020s | 26 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
+| Review Or Commentary | 34 |
+| Qualitative | 12 |
 | Epidemiological Cohort | 11 |
-| Qualitative | 10 |
-| Review Or Commentary | 9 |
+| Philosophical Conceptual | 7 |
 | Systematic Review | 5 |
-| Philosophical Conceptual | 4 |
+| Meta Analysis | 2 |
 | Historical | 1 |
-| Meta Analysis | 1 |
 | Rct | 1 |
 
 ## Linked Comorbidities & Nosology Edges
@@ -68,7 +71,6 @@ computed_at: "2026-12-29T09:18:59.423857+00:00"
 | Autism Spectrum Disorder | `COMORBID_WITH` | OR 46.61 | `literature_verified` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 100.0% | `literature_verified` |
 | Social Anxiety Disorder | `COMORBID_WITH` | 92.5% | `literature_verified` |
-| Autism Spectrum Disorder | `SPECTRUM_OF` | 88% | `baseline_nosology` |
 | Oppositional Defiant Disorder | `COMORBID_WITH` | 50.0% | `literature_verified` |
 | Schizophrenia | `COMORBID_WITH` | 56% | `literature_verified` |
 | Conduct Disorder | `COMORBID_WITH` | 56% | `literature_verified` |

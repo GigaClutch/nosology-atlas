@@ -6,8 +6,10 @@ run_id: "wave0_misophonia"
 validity_index: 55.0
 controversy_index: 50.0
 cross_discipline_index: 63.2
+research_depth_score: null
+research_depth_tier: ""
 weird_pct: 78.6
-generated_from_sha256: "78c010132a425ac0a6c179e0715048c4f211cb70d300a41eb3f1a14282cf8477"
+generated_from_sha256: "c83cd7a6a9dd4d3bbe0cddd1eefed92d0e99ced5f584c4394da38cf58c4218a1"
 computed_at: "2026-12-29T08:50:41.497628+00:00"
 ---
 
@@ -18,12 +20,14 @@ computed_at: "2026-12-29T08:50:41.497628+00:00"
 | Metric | Value |
 |---|---|
 | Total Cataloged Works | 44 |
-| Extracted Works | 0 |
+| Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | N/A |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
 | Interdisciplinary Cohesion | 63.2 / 100 (631 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 78.6% WEIRD / 21.4% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline

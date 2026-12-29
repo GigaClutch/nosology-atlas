@@ -91,9 +91,159 @@ export function buildBibTeX(papers: PaperRecord[]): string {
     .join('\n\n');
 }
 
+export interface ResolvedPaperLink {
+  label: string;
+  href: string;
+  kind: 'oa' | 'pubmed' | 'doi' | 'source';
+}
+
+export function normalizeExternalUrl(raw: string): string {
+  const s = (raw || '').trim();
+  if (!s) return '';
+  if (s.startsWith('http://dx.doi.org/')) return 'https://doi.org/' + s.slice('http://dx.doi.org/'.length);
+  if (s.startsWith('https://dx.doi.org/')) return 'https://doi.org/' + s.slice('https://dx.doi.org/'.length);
+  if (s.startsWith('http://doi.org/')) return 'https://doi.org/' + s.slice('http://doi.org/'.length);
+  if (s.startsWith('http://europepmc.org/')) return 'https://europepmc.org/' + s.slice('http://europepmc.org/'.length);
+  if (s.startsWith('http://pubmed.ncbi.nlm.nih.gov/')) {
+    return 'https://pubmed.ncbi.nlm.nih.gov/' + s.slice('http://pubmed.ncbi.nlm.nih.gov/'.length);
+  }
+  if (s.startsWith('http://pmc.ncbi.nlm.nih.gov/') || s.startsWith('http://www.ncbi.nlm.nih.gov/pmc/')) {
+    return s.replace(/^http:\/\//, 'https://');
+  }
+  if (s.startsWith('http://plato.stanford.edu/')) return 'https://plato.stanford.edu/' + s.slice('http://plato.stanford.edu/'.length);
+  return s;
+}
+
+export function resolvePaperLinks(paper: {
+  doi?: string;
+  pmid?: string;
+  pmcid?: string;
+  url?: string;
+  open_access_url?: string;
+}): ResolvedPaperLink[] {
+  const links: ResolvedPaperLink[] = [];
+  const seen = new Set<string>();
+  const pushLink = (label: string, href: string, kind: ResolvedPaperLink['kind']) => {
+    const clean = normalizeExternalUrl(href);
+    if (!clean || (!clean.startsWith('https://') && !clean.startsWith('http://'))) return;
+    if (seen.has(clean)) return;
+    seen.add(clean);
+    links.push({ label, href: clean, kind });
+  };
+
+  const pmcid = (paper.pmcid || '').trim();
+  const pmid = (paper.pmid || '').trim();
+  const doiRaw = (paper.doi || '').trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i, '');
+
+  if (pmcid) {
+    const normPmc = pmcid.toUpperCase().startsWith('PMC') ? pmcid.toUpperCase() : `PMC${pmcid}`;
+    pushLink('PMC Full Text', `https://pmc.ncbi.nlm.nih.gov/articles/${normPmc}/`, 'oa');
+  } else if (paper.open_access_url) {
+    pushLink('Open Access', paper.open_access_url, 'oa');
+  }
+
+  if (pmid) {
+    pushLink('PubMed', `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`, 'pubmed');
+  }
+
+  if (doiRaw) {
+    pushLink('DOI', `https://doi.org/${doiRaw}`, 'doi');
+  }
+
+  if (links.length === 0 && paper.url) {
+    const norm = normalizeExternalUrl(paper.url);
+    let label = 'Source';
+    if (norm.includes('plato.stanford.edu')) label = 'SEP Entry';
+    else if (norm.includes('pubmed.ncbi.nlm.nih.gov')) label = 'PubMed';
+    else if (norm.includes('europepmc.org')) label = 'Europe PMC';
+    else if (norm.includes('doi.org/')) label = 'DOI';
+    pushLink(label, norm, 'source');
+  }
+
+  return links;
+}
+
+export interface CitationDisplayContextValue {
+  mode: 'superscript' | 'id';
+  citationsIndex: Record<string, { title?: string; authors?: string[]; year?: number | null; venue?: string }>;
+  numberMap: Map<string, number>;
+}
+
+export const CitationDisplayContext = React.createContext<CitationDisplayContextValue>({
+  mode: 'id',
+  citationsIndex: {},
+  numberMap: new Map(),
+});
+
+function shortAuthorLabel(authors?: string[]): string {
+  if (!authors || authors.length === 0) return '';
+  const first = authors[0].trim();
+  if (!first) return '';
+  // Handle "Last, First" or "First Last" or "Last AB"
+  let surname = first;
+  if (first.includes(',')) {
+    surname = first.split(',')[0].trim();
+  } else {
+    const parts = first.split(/\s+/);
+    // PubMed often formats "Kendler KS" (last token is 1-3 uppercase initials)
+    if (parts.length >= 2 && /^[A-Z]{1,3}$/.test(parts[parts.length - 1])) {
+      surname = parts.slice(0, -1).join(' ');
+    } else {
+      surname = parts[parts.length - 1];
+    }
+  }
+  return authors.length > 1 ? `${surname} et al.` : surname;
+}
+
+export function CiteChip({
+  paperId,
+  onCiteClick,
+}: {
+  paperId: string;
+  onCiteClick?: (paperId: string) => void;
+}) {
+  const citeCtx = React.useContext(CitationDisplayContext);
+  const info = citeCtx.citationsIndex[paperId];
+  const num = citeCtx.numberMap.get(paperId);
+  const author = shortAuthorLabel(info?.authors);
+  const tip = info
+    ? `${author ? `${author} ` : ''}${info.year ? `(${info.year}) ` : ''}— ${info.title || paperId} [${paperId}]`
+    : `Inspect verified source ${paperId}`;
+
+  if (citeCtx.mode === 'superscript') {
+    const compact = author
+      ? `${num != null ? `[${num}] ` : ''}${author}${info?.year ? ` (${info.year})` : ''}`
+      : num != null
+        ? `[${num}]`
+        : paperId;
+    return (
+      <button
+        type="button"
+        className="cite-btn cite-chip-readable"
+        title={tip}
+        onClick={() => onCiteClick?.(paperId)}
+      >
+        {compact}
+      </button>
+    );
+  }
+
+  return (
+    <button
+      type="button"
+      className="cite-btn"
+      title={tip}
+      onClick={() => onCiteClick?.(paperId)}
+    >
+      {paperId}
+    </button>
+  );
+}
+
 /**
  * Lightweight, safe Markdown-to-React renderer supporting paragraphs, headings, bold/italic/code,
- * bullet lists, blockquotes, GFM tables, and interactive clickable `[P-XXXXXXXXXX]` citations.
+ * bullet lists, blockquotes, GFM tables, and interactive clickable `[P-XXXXXXXXXX]` citations
+ * (rendered either as clean academic superscripts `¹` `²` or raw `[P-...]` tags via CitationDisplayContext).
  */
 export function RichMarkdown({
   text,
@@ -102,6 +252,7 @@ export function RichMarkdown({
   text: string;
   onCiteClick?: (paperId: string) => void;
 }) {
+  const citeCtx = React.useContext(CitationDisplayContext);
   if (!text) return null;
 
   const renderInline = (line: string, keyPrefix: string): React.ReactNode[] => {
@@ -114,19 +265,48 @@ export function RichMarkdown({
           .slice(1, -1)
           .split(/\s*[;,]\s*/)
           .filter(Boolean);
+        if (citeCtx.mode === 'superscript') {
+          return (
+            <span key={k} className="cite-sup-group">
+              {pids.map((pid, pi) => {
+                const num = citeCtx.numberMap.get(pid);
+                const info = citeCtx.citationsIndex[pid];
+                const author = info?.authors?.[0] ? `${info.authors[0]}${info.authors.length > 1 ? ' et al.' : ''}` : '';
+                const tip = info
+                  ? `${author ? `${author} ` : ''}${info.year ? `(${info.year}) ` : ''}— ${info.title || pid} [${pid}]`
+                  : `Inspect verified source ${pid}`;
+                return (
+                  <button
+                    key={`${k}-c-${pi}`}
+                    type="button"
+                    className="cite-sup-btn"
+                    title={tip}
+                    onClick={() => onCiteClick?.(pid)}
+                  >
+                    <sup>{num ?? pid.slice(2, 5)}</sup>
+                  </button>
+                );
+              })}
+            </span>
+          );
+        }
         return (
           <React.Fragment key={k}>
-            {pids.map((pid, pi) => (
-              <button
-                key={`${k}-c-${pi}`}
-                type="button"
-                className="cite-btn"
-                title={`Inspect verified source ${pid}`}
-                onClick={() => onCiteClick?.(pid)}
-              >
-                {pid}
-              </button>
-            ))}
+            {pids.map((pid, pi) => {
+              const info = citeCtx.citationsIndex[pid];
+              const tip = info?.title ? `${info.title} (${info.year || 'n.d.'})` : `Inspect verified source ${pid}`;
+              return (
+                <button
+                  key={`${k}-c-${pi}`}
+                  type="button"
+                  className="cite-btn"
+                  title={tip}
+                  onClick={() => onCiteClick?.(pid)}
+                >
+                  {pid}
+                </button>
+              );
+            })}
           </React.Fragment>
         );
       }

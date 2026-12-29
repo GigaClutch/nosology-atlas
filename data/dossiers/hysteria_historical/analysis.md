@@ -5,10 +5,12 @@ name: "Hysteria (Historical Construct)"
 run_id: "wave0_hysteria_his"
 validity_index: 31.6
 controversy_index: 93.6
-cross_discipline_index: 61.6
-weird_pct: 78.9
-generated_from_sha256: "cb54d539faf23ecc8db62003126daf2b98977fec95828dfed904baf29a0ed751"
-computed_at: "2026-12-29T09:22:53.443688+00:00"
+cross_discipline_index: 86.4
+research_depth_score: 99.3
+research_depth_tier: "Comprehensive"
+weird_pct: 76.3
+generated_from_sha256: "a419b3c2802a084a1c9627a13badd7817079728260e9915e4ddb8ab68aef18b5"
+computed_at: "2026-12-29T14:19:19.912375+00:00"
 ---
 
 # Hysteria (Historical Construct) — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-29T09:22:53.443688+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 44 |
-| Open-Access Full Text | 13 (29.5%) |
+| Total Cataloged Works | 314 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 28 (8.9%) |
 | Median Empirical Sample N | 97 |
+| Research Depth Score | 99.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 31.6 / 100 |
 | Corpus Controversy Index | 93.6 / 100 |
-| Interdisciplinary Cohesion | 61.6 / 100 (305 resolved links) |
-| WEIRD Institutional Share | 78.9% WEIRD / 21.1% Non-WEIRD |
+| Interdisciplinary Cohesion | 86.4 / 100 (727 resolved links) |
+| BPS Framing Divergence | 53.2 / 100 |
+| WEIRD Institutional Share | 76.3% WEIRD / 23.7% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -43,26 +47,27 @@ computed_at: "2026-12-29T09:22:53.443688+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 2,350 |
-| 1970s | 1,735 |
-| 1980s | 2,647 |
-| 1990s | 3,749 |
-| 2000s | 7,416 |
-| 2010s | 15,644 |
-| 2020s | 19,177 |
+| Pre-1970 | 759 |
+| 1970s | 300 |
+| 1980s | 457 |
+| 1990s | 435 |
+| 2000s | 394 |
+| 2010s | 410 |
+| 2020s | 266 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 17 |
-| Philosophical Conceptual | 9 |
-| Historical | 7 |
-| Systematic Review | 4 |
-| Epidemiological Cohort | 4 |
-| Neuroimaging | 1 |
-| Meta Analysis | 1 |
-| Qualitative | 1 |
+| Review Or Commentary | 186 |
+| Historical | 66 |
+| Qualitative | 15 |
+| Epidemiological Cohort | 14 |
+| Philosophical Conceptual | 13 |
+| Systematic Review | 11 |
+| Meta Analysis | 5 |
+| Neuroimaging | 2 |
+| Rct | 2 |
 
 ## Linked Comorbidities & Nosology Edges
 

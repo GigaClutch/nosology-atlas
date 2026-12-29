@@ -2,13 +2,15 @@
 doc_type: "analysis"
 diagnosis_id: "peripartum_postpartum_depression"
 name: "Peripartum / Postpartum Depression"
-run_id: "wave0_peripartum_p"
+run_id: "survey_peripartum_p"
 validity_index: 55.0
 controversy_index: 50.0
-cross_discipline_index: 62.0
-weird_pct: 88.6
-generated_from_sha256: "a339898c9eaa870d923ef3e23223ca3ee5e67e3639a2c4e254a1a194bdde6661"
-computed_at: "2026-12-28T21:20:23.313343+00:00"
+cross_discipline_index: 81.7
+research_depth_score: 74.5
+research_depth_tier: "Substantial"
+weird_pct: 87.0
+generated_from_sha256: "0bd5f749b883160cbf5afd907f92dca13a777330b1f1080a5c3af199131e0d93"
+computed_at: "2026-12-29T14:32:10.748861+00:00"
 ---
 
 # Peripartum / Postpartum Depression — Quantitative Data Analysis & Bibliometrics
@@ -17,14 +19,16 @@ computed_at: "2026-12-28T21:20:23.313343+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 44 |
-| Extracted Works | 0 |
-| Open-Access Full Text | 14 (31.8%) |
+| Total Cataloged Works | 279 |
+| Deeply Extracted Works | 0 |
+| Open-Access Full Text | 20 (7.2%) |
 | Median Empirical Sample N | N/A |
+| Research Depth Score | 74.5 / 100 (Substantial) |
 | Corpus Validity Index | 55.0 / 100 |
 | Corpus Controversy Index | 50.0 / 100 |
-| Interdisciplinary Cohesion | 62.0 / 100 (387 resolved links) |
-| WEIRD Institutional Share | 88.6% WEIRD / 11.4% Non-WEIRD |
+| Interdisciplinary Cohesion | 81.7 / 100 (1111 resolved links) |
+| BPS Framing Divergence | 0.0 / 100 |
+| WEIRD Institutional Share | 87.0% WEIRD / 13.0% Non-WEIRD |
 
 ## Biopsychosocial Framing by Discipline
 
@@ -36,26 +40,28 @@ computed_at: "2026-12-28T21:20:23.313343+00:00"
 
 | Decade | Indexed Works |
 |---|---:|
-| Pre-1970 | 279 |
-| 1970s | 238 |
-| 1980s | 519 |
-| 1990s | 1,283 |
-| 2000s | 5,234 |
-| 2010s | 17,777 |
-| 2020s | 45,276 |
+| Pre-1970 | 4 |
+| 1970s | 7 |
+| 1980s | 48 |
+| 1990s | 198 |
+| 2000s | 829 |
+| 2010s | 2,431 |
+| 2020s | 4,811 |
 
 ## Study Design / Evidence Mix
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 26 |
-| Systematic Review | 4 |
-| Meta Analysis | 4 |
-| Qualitative | 4 |
-| Historical | 2 |
-| Philosophical Conceptual | 2 |
+| Review Or Commentary | 126 |
+| Meta Analysis | 57 |
+| Systematic Review | 31 |
+| Epidemiological Cohort | 28 |
+| Rct | 16 |
+| Qualitative | 8 |
+| Historical | 6 |
+| Neuroimaging | 3 |
+| Philosophical Conceptual | 3 |
 | Genetics Gwas | 1 |
-| Epidemiological Cohort | 1 |
 
 ## Linked Comorbidities & Nosology Edges
 
@@ -65,3 +71,4 @@ computed_at: "2026-12-28T21:20:23.313343+00:00"
 | Bipolar I Disorder | `COMORBID_WITH` | OR 4.5 | `baseline_nosology` |
 | Attention-Deficit/Hyperactivity Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
 | Complex Post-Traumatic Stress Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
+| Panic Disorder | `COMORBID_WITH` | 56% | `literature_verified` |
