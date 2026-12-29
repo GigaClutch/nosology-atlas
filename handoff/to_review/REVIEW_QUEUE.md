@@ -1,6 +1,6 @@
 # External Handoff Review Queue (`to_review`)
 
-Updated: `2026-12-29T15:54:42.858629+00:00` · Total tracked handoffs: **1**
+Updated: `2026-12-29T21:03:11.428205+00:00` · Total tracked handoffs: **1**
 
 | Diagnosis | Review Status | Stage 1 (Extractions) | Stage 2 (Hub Gate) | Stage 3 (Audit) | Next Action |
 |---|---|---|---|---|---|

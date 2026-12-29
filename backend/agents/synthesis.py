@@ -96,12 +96,26 @@ def build_evidence_packet(
         "=== VERIFIED PAPER CATALOG & AGENT 3 EXTRACTIONS (CITE ONLY THESE EXACT [P-...] IDs) ===",
     ]
 
-    for p in ordered_papers[:44]:
+    extracted_papers = [p for p in ordered_papers if p.id in ext_map]
+    scout_papers = [
+        p for p in ordered_papers
+        if p.id not in ext_map and p.retrieval_track == "external_research_scout"
+    ]
+    other_papers = [
+        p for p in ordered_papers
+        if p.id not in ext_map and p.retrieval_track != "external_research_scout"
+    ]
+    packet_papers = extracted_papers[:48] + scout_papers[:25]
+    if len(packet_papers) < 44:
+        packet_papers.extend(other_papers[: 44 - len(packet_papers)])
+
+    for p in packet_papers:
         ext = ext_map.get(p.id)
         authors_str = ", ".join(p.authors[:2]) + (" et al." if len(p.authors) > 2 else "")
+        scout_tag = " | [SCOUT_LANDMARK]" if p.retrieval_track == "external_research_scout" else ""
         lines.append(
             f"[{p.id}] {authors_str} ({p.year or 'n.d.'}). \"{p.title[:130]}\" — {p.venue[:60]} "
-            f"| disc={p.primary_discipline} ({get_discipline_approach(p.primary_discipline)}) | depth={p.text_depth}"
+            f"| disc={p.primary_discipline} ({get_discipline_approach(p.primary_discipline)}) | depth={p.text_depth}{scout_tag}"
         )
         if ext:
             findings_txt = "; ".join(
@@ -125,7 +139,8 @@ def build_evidence_packet(
             if quotes_txt:
                 lines.append(f"  quotes: {quotes_txt}")
         elif p.abstract:
-            lines.append(f"  abstract: {p.abstract[:220]}")
+            limit = 420 if p.retrieval_track == "external_research_scout" else 220
+            lines.append(f"  abstract: {p.abstract[:limit]}")
 
     return "\n".join(lines)
 

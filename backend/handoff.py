@@ -371,8 +371,10 @@ async def _verify_and_merge_scout_sources(
                 skipped_dupes += 1
                 continue
 
-            # Attempt live metadata verification via Europe PMC (DOI/PMID/Title) or CrossRef (DOI)
+            # Attempt live metadata verification via Europe PMC -> OpenAlex (DOI) -> CrossRef (DOI)
             epmc_hit: dict[str, Any] | None = None
+            oa_hit: dict[str, Any] | None = None
+            cr_hit: dict[str, Any] | None = None
             try:
                 q = f'DOI:"{raw_doi}"' if raw_doi else (f"EXT_ID:{raw_pmid}" if raw_pmid else f'TITLE:"{title[:120]}"')
                 resp = await client.get(
@@ -386,21 +388,47 @@ async def _verify_and_merge_scout_sources(
             except Exception:
                 epmc_hit = None
 
+            # Always enrich via OpenAlex when a DOI is present (verifies books/humanities AND adds citation graph!)
+            if raw_doi:
+                try:
+                    oa_resp = await client.get(f"https://api.openalex.org/works/https://doi.org/{raw_doi}")
+                    if oa_resp.status_code == 200:
+                        cand = oa_resp.json()
+                        if cand.get("id"):
+                            oa_hit = cand
+                except Exception:
+                    oa_hit = None
+
+                if not epmc_hit and not oa_hit:
+                    try:
+                        cr_resp = await client.get(f"https://api.crossref.org/works/{raw_doi}")
+                        if cr_resp.status_code == 200:
+                            cr_hit = (cr_resp.json() or {}).get("message")
+                    except Exception:
+                        cr_hit = None
+
             authors = list(item.get("authors") or [])
             year = item.get("year")
             venue = str(item.get("venue") or "").strip()
             abstract = str(item.get("key_thesis") or item.get("why_primary") or "").strip()
             citation_count = 0
             pmcid = ""
+            openalex_id = ""
+            author_countries: list[str] = []
+            referenced_work_ids: list[str] = []
+            is_oa = False
+            oa_url = ""
             url = str(item.get("url") or "").strip()
 
-            if epmc_hit:
+            if epmc_hit or oa_hit or cr_hit:
                 verified_api += 1
+
+            if epmc_hit:
                 title = str(epmc_hit.get("title") or title).strip().rstrip(".")
                 raw_doi = str(epmc_hit.get("doi") or raw_doi).strip()
                 raw_pmid = str(epmc_hit.get("pmid") or raw_pmid).strip()
                 pmcid = str(epmc_hit.get("pmcid") or "").strip()
-                citation_count = int(epmc_hit.get("citedByCount") or 0)
+                citation_count = max(citation_count, int(epmc_hit.get("citedByCount") or 0))
                 if epmc_hit.get("pubYear"):
                     try:
                         year = int(epmc_hit["pubYear"])
@@ -409,16 +437,67 @@ async def _verify_and_merge_scout_sources(
                 if epmc_hit.get("journalInfo", {}).get("journal", {}).get("title"):
                     venue = str(epmc_hit["journalInfo"]["journal"]["title"])
                 if epmc_hit.get("abstractText"):
-                    abstract = re.sub(r"<[^>]+>", " ", str(epmc_hit["abstractText"]))[:1200].strip()
+                    abstract = re.sub(r"<[^>]+>", " ", str(epmc_hit["abstractText"]))[:1400].strip()
                 al = epmc_hit.get("authorList", {}).get("author", []) or []
                 if al:
                     authors = [str(a.get("fullName") or a.get("lastName") or "").strip() for a in al[:6] if a.get("fullName") or a.get("lastName")]
+
+            if oa_hit:
+                from backend.sources.openalex import extract_author_countries, short_openalex_id
+
+                openalex_id = short_openalex_id(oa_hit.get("id"))
+                citation_count = max(citation_count, int(oa_hit.get("cited_by_count") or 0))
+                author_countries = extract_author_countries(oa_hit)
+                referenced_work_ids = [
+                    short_openalex_id(r) for r in (oa_hit.get("referenced_works") or [])[:45] if short_openalex_id(r)
+                ]
+                oa_info = oa_hit.get("open_access") or {}
+                if oa_info.get("is_oa"):
+                    is_oa = True
+                    oa_url = str(oa_info.get("oa_url") or "")
+                if not epmc_hit:
+                    if oa_hit.get("title"):
+                        title = str(oa_hit["title"]).strip().rstrip(".")
+                    if oa_hit.get("publication_year"):
+                        year = int(oa_hit["publication_year"])
+                    src_name = ((oa_hit.get("primary_location") or {}).get("source") or {}).get("display_name")
+                    if src_name:
+                        venue = str(src_name)
+                    oa_authors = [
+                        str((a.get("author") or {}).get("display_name") or "").strip()
+                        for a in (oa_hit.get("authorships") or [])[:6]
+                    ]
+                    if any(oa_authors):
+                        authors = [a for a in oa_authors if a]
+
+            if cr_hit and not epmc_hit and not oa_hit:
+                cr_titles = cr_hit.get("title") or []
+                if cr_titles and isinstance(cr_titles, list):
+                    title = str(cr_titles[0]).strip().rstrip(".")
+                citation_count = max(citation_count, int(cr_hit.get("is-referenced-by-count") or 0))
+                cr_cont = cr_hit.get("container-title") or []
+                if cr_cont and isinstance(cr_cont, list) and not venue:
+                    venue = str(cr_cont[0]).strip()
+                elif cr_hit.get("publisher") and not venue:
+                    venue = str(cr_hit["publisher"]).strip()
 
             if not url:
                 if raw_pmid:
                     url = f"https://pubmed.ncbi.nlm.nih.gov/{raw_pmid}/"
                 elif raw_doi:
                     url = f"https://doi.org/{raw_doi}"
+
+            from backend.agents.analysis import canonical_study_design
+            from backend.models import DISCIPLINE_LABELS, LEGACY_DISCIPLINE_MAP
+
+            raw_disc = str(item.get("primary_discipline") or "philosophy_of_psychiatry").strip().lower()
+            clean_disc = raw_disc if raw_disc in DISCIPLINE_LABELS else LEGACY_DISCIPLINE_MAP.get(raw_disc, "philosophy_of_psychiatry")
+            clean_sec = [
+                (d if d in DISCIPLINE_LABELS else LEGACY_DISCIPLINE_MAP.get(d, ""))
+                for d in (item.get("secondary_disciplines") or [])
+            ]
+            clean_sec = [d for d in clean_sec if d and d != clean_disc]
+            study_hint = str(item.get("study_type_hint") or "review_or_commentary").strip()
 
             seed_key = raw_doi or raw_pmid or tkey
             pid = f"P-{hashlib.sha256(seed_key.encode('utf-8')).hexdigest()[:10].upper()}"
@@ -433,14 +512,22 @@ async def _verify_and_merge_scout_sources(
                 doi=raw_doi,
                 pmid=raw_pmid,
                 pmcid=pmcid,
+                openalex_id=openalex_id,
                 url=url,
-                open_access_url=(f"https://pmc.ncbi.nlm.nih.gov/articles/{pmcid}/" if pmcid else (url if "philarchive" in url or "plato.stanford" in url else "")),
-                is_open_access=bool(pmcid or "philarchive" in url or "plato.stanford" in url),
+                open_access_url=(
+                    f"https://pmc.ncbi.nlm.nih.gov/articles/{pmcid}/"
+                    if pmcid
+                    else (oa_url or (url if "philarchive" in url or "plato.stanford" in url else ""))
+                ),
+                is_open_access=bool(pmcid or is_oa or "philarchive" in url or "plato.stanford" in url),
                 citation_count=citation_count,
-                primary_discipline=str(item.get("primary_discipline") or "philosophy_of_psychiatry"),
-                secondary_disciplines=list(item.get("secondary_disciplines") or []),
+                primary_discipline=clean_disc,
+                secondary_disciplines=clean_sec[:3],
                 retrieval_track="external_research_scout",
-                study_type_hint=str(item.get("study_type_hint") or "review_or_commentary"),
+                study_type_hint=study_hint,
+                canonical_design=canonical_study_design(study_hint),
+                author_countries=author_countries,
+                referenced_work_ids=referenced_work_ids,
                 abstract=abstract,
                 text_depth="abstract_only" if abstract else "metadata_only",
             )
@@ -468,6 +555,7 @@ async def _verify_and_merge_scout_sources(
         "slug": slug,
         "recommended": len(scout_items),
         "added": len(added),
+        "verified_via_api": verified_api,
         "verified_via_epmc": verified_api,
         "skipped_duplicates": skipped_dupes,
         "new_total_papers": len(existing_papers) + len(added),
