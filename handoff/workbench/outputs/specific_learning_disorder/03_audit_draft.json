@@ -1,0 +1,85 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "Dyslexia prevalence pools at 7.10% (95% CI 6.27–7.97%) in primary school children [P-FCABD43310]",
+      "cited_paper_id": "P-FCABD43310",
+      "verdict": "supported",
+      "note": "Estimate, interval and population match the digest finding and its verbatim quote. The overview also carries the paper's warning about small samples and diverse operational definitions."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "People with dyslexia describe disclosure, stigma and discrimination as central to the condition [P-F5E15A6689].",
+      "cited_paper_id": "P-F5E15A6689",
+      "verdict": "unsupported",
+      "note": "The digest reports only what the analysis focused on (labelling, disclosure, discrimination, stigma), not any result or that participants called these themes central. The draft also omits that 22 of the 29 participants were selected for current or past depressive disorder, which limits generalisation about stigma."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "ADHD is the clearest clinical interface: ADHD with executive function deficits was associated with more grade retention and lower achievement in a sample of 259 children with and 222 without ADHD [P-53B18EDA06].",
+      "cited_paper_id": "P-53B18EDA06",
+      "verdict": "overstated",
+      "note": "Sample sizes are right, but the comparator (ADHD alone) is dropped. The association held after accounting for learning disabilities, so it describes an ADHD effect separate from SLD and does not measure an SLD-ADHD interface; the analytics give no co-occurrence rate or odds ratio."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "This is the mainstream position; a 50-year review adopts it while describing the disabilities as spectrum disorders [P-58C73A4460].",
+      "cited_paper_id": "P-58C73A4460",
+      "verdict": "overstated",
+      "note": "The digest supports the spectrum framing, the 5-15% range and the DSM history. It does not say the review adopts the 'unexpected impairment despite adequate intelligence, motivation and schooling' model, which comes from the 1998 dyslexia paper P-550F506EC2."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Across 42 randomised and quasi-experimental mathematics interventions, explicit instruction and teaching heuristics gave important gains, whereas student feedback with goal-setting and within-class peer-assisted learning did not yield significant mean effects [P-C87D04E6B5].",
+      "cited_paper_id": "P-C87D04E6B5",
+      "verdict": "supported",
+      "note": "Study count, designs, the two strongest components and the two non-significant ones all match. The draft leaves out the reported range of significant effects (0.21 to 1.56), and the evidence covers mathematics only."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Shifrer and colleagues found that socioeconomic differences entirely accounted for African American and Hispanic disproportionality in identification, while males and language minorities remained more likely to be identified [P-012CDF17F7].",
+      "cited_paper_id": "P-012CDF17F7",
+      "verdict": "supported",
+      "note": "Both halves match the digest. The supporting text is a scout-written summary, not the authors' wording, so the strong word 'entirely' should be checked against the paper."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "British recognition also depended on an organised campaign beginning in 1962 [P-758EB091C0].",
+      "cited_paper_id": "P-758EB091C0",
+      "verdict": "partially_supported",
+      "note": "The digest says the paper charts a campaign from 1962 and the organisations that established dyslexia in public life. 'Depended on' is a stronger causal claim than that, and the contrast 'as well as a scientific one' in the history perspective is not in the digest."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "number-sense precision separated mathematical learning disability from low achievement in one small study [P-57A549598D]",
+      "cited_paper_id": "P-57A549598D",
+      "verdict": "supported",
+      "note": "Matches the finding that the learning-disability group had poorer precision than low achievers. The draft states elsewhere that only ten of 71 students met criteria and that high-poverty schools were excluded, and it sets the result against the working-memory account in P-F8B939BB51."
+    }
+  ],
+  "disciplinary_balance_score": 80,
+  "disciplinary_balance_note": "All four approaches are heard, the per-discipline counts match the analytics, and gaps in law, anthropology, public health and psychopharmacology are disclosed. The draft is weaker on its own evidence base: phenomenology (4 surveyed, 2 extracted) has no perspective and no gap notice, and about ten of the 44 extracted papers carry no finding on SLD yet feed every biopsychosocial percentage.",
+  "fringe_fairness_score": 87,
+  "fringe_fairness_note": "Critiques of dyslexia are stated charitably, labelled heterodox and separated from the promotional virtual-reality review, with no false equivalence. The mainstream side is slightly inflated where reviews are said to adopt or keep a position that the digest does not report.",
+  "tier_consistency_score": 78,
+  "tier_consistency_note": "Figures, tiers and denominators agree across overview, takeaways and perspectives, and I found no metric that departs from the analytics. Consistency slips where prose goes beyond the digest (P-F5E15A6689, P-53B18EDA06, P-58C73A4460) and where conflicting evidence on sex ratios and on race is placed side by side without saying that it conflicts.",
+  "flagged_caveats": [
+    "Unsupported claim, lived_experience perspective. Replace 'People with dyslexia describe disclosure, stigma and discrimination as central to the condition [P-F5E15A6689].' with 'One interpretative phenomenological study examined labelling, disclosure, discrimination and stigma in 29 dyslexic adults, 22 of whom had current or past depressive disorder; the text available does not report its results [P-F5E15A6689].'",
+    "Overstated claim, interdisciplinary_interfaces. Replace 'ADHD is the clearest clinical interface: ADHD with executive function deficits was associated with more grade retention and lower achievement in a sample of 259 children with and 222 without ADHD [P-53B18EDA06].' with 'ADHD is a recognised comorbidity, but no co-occurrence rate was extracted. In a study of 259 children with and 222 without ADHD, those with ADHD plus executive function deficits had more grade retention and lower achievement than those with ADHD alone, even after accounting for learning disabilities and IQ, so this is an ADHD finding and not a measure of SLD [P-53B18EDA06].'",
+    "Overstated claim, Neurodevelopmental medical model theory. Replace 'This is the mainstream position; a 50-year review adopts it while describing the disabilities as spectrum disorders [P-58C73A4460].' with 'A medical framing is mainstream in this corpus, but a 50-year review describes these disabilities as spectrum disorders, and the text available does not show that it adopts the unexpected-impairment definition [P-58C73A4460].' The same theory's core claim should say that P-550F506EC2 defines dyslexia only, not writing or mathematics disorders.",
+    "Partially supported claim, historical_trajectory. Replace 'British recognition also depended on an organised campaign beginning in 1962 [P-758EB091C0].' with 'Historical work charts an organised British campaign for recognition from 1962 [P-758EB091C0].' In the history perspective, drop 'as well as a scientific one'.",
+    "Evidence base: about ten of the 44 extracted papers do not report on SLD (P-F999483550, P-4FAEACB043, P-F29BC803D5, P-EBD43F35EC, P-BA48F36D04, P-42BB3BACE1, P-7C40EB746B, P-5BCD9B1972, P-A38231CA4D, and title-only P-582D1D27E8). They are included in the 25.7/34.1/40.2 split and in the median sample size of 71; add this beside the BPS figures and in evidence_quality_replication. The overview's 'several' understates it.",
+    "Unreconciled sex differences: P-FCABD43310 reports higher dyslexia prevalence in boys (9.22% v 4.66%), while P-DC14132EC7 found no gender difference in isolated reading problems. The draft never states the second result; add it to cross_cultural_demographic or the epidemiology perspective.",
+    "Treatment evidence covers mathematics instruction and classroom placement only. The draft should say that no reading or writing intervention study was extracted, since dyslexia dominates the rest of the hub.",
+    "Cognitive psychology is called citation-isolated, but the analytics also show it as the target of the strongest bridges from developmental psychology, epidemiology and psychiatry. It is heavily cited by others while citing mostly itself (0.778); the draft gives only the first half.",
+    "The last sentence of the Lexism comparison (reviews 'continuing to treat SLD as a genuine learning difficulty') is not a finding reported for P-B1E390C7CD, and one review does not support the plural 'Mainstream reviews'."
+  ],
+  "limitations": [
+    "Digest entries for the scouted papers rest on scout-written summaries, not the authors' abstracts, so claims citing them were checked only against a second-hand description.",
+    "Only 5 of the 44 extracted papers were read in full text, and P-EE61767C5A and P-AB3BA814A7 are citation-level only.",
+    "P-4C783FB505 was not deep-extracted; the neural-difference-by-script claims rest on one two-sentence summary.",
+    "88.3% of papers with known geography are from WEIRD institutions, and no bioethics or law paper is present.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

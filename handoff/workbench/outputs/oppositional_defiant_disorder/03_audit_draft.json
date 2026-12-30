@@ -1,0 +1,86 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "ODD predicted later secondary disorders after controlling for conduct disorder in 3,199 adults reporting retrospectively [P-5A70FAA51E]",
+      "cited_paper_id": "P-5A70FAA51E",
+      "verdict": "supported",
+      "note": "Sample size, control for conduct disorder and retrospective reporting all match the digest and its verbatim quote. The 10.2% lifetime prevalence and the 92.4% comorbidity figure used elsewhere also match."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "The strongest nosological finding is that ODD is not one thing.",
+      "cited_paper_id": "P-0EA2B5A527",
+      "verdict": "overstated",
+      "note": "The twin study cited in the same paragraph tested a bifactor model and found a general ODD factor associated with all five external dimensions, beside the specific irritability and defiance factors. The evidence supports partly separable dimensions within a shared construct, and the draft never mentions the general factor."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Treatment evidence favours family-based approaches: parenting interventions are reported to have large effects in early childhood [P-B419F7DDF1], and a cluster randomised trial of 636 children supported multiple family groups [P-B998D40C44].",
+      "cited_paper_id": "P-B998D40C44",
+      "verdict": "overstated",
+      "note": "Each half matches its paper, but the first is one sentence in a primer and the second enrolled children who screened positive, rated by caregivers. The draft omits contrary data it holds: in P-E3B99861FE behavioural treatment reached 34% success against 56% for medication and 68% for combined treatment, in children with ADHD, and only the two higher figures are quoted."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Informants also disagree: measurement was consistent for parent report but not for youth report [P-9F8DBC9466].",
+      "cited_paper_id": "P-9F8DBC9466",
+      "verdict": "overstated",
+      "note": "The paper found that measurement invariance and scale consistency failed for youth report. That is a reliability problem within one informant, not disagreement between informants; the two-factor model fitted both reports, and P-0033D18F23 found parent and teacher symptom networks highly comparable."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "persistent maternal depressive symptoms showed a strong but observational association (AOR 3.59, 95% CI 1.98–6.52) [P-4A39C9EAE4]",
+      "cited_paper_id": "P-4A39C9EAE4",
+      "verdict": "supported",
+      "note": "Odds ratio, interval and non-causal framing match. The draft could add that the outcome was parent-reported and the cohort fell from about 8,000 to 4,000 pairs."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Other findings suggest some cross-cultural recognisability: Latino mothers' understanding of ODD symptoms was largely consistent with the clinical disorder [P-7ED2AD7DDE], and anger was the most central symptom in a Malaysian community sample [P-0033D18F23].",
+      "cited_paper_id": "P-0033D18F23",
+      "verdict": "partially_supported",
+      "note": "Both findings are reported accurately. The Malaysian network study compared parent and teacher ratings, not cultures, so it is not evidence of cross-cultural recognisability; only the Latino mothers study bears on that point."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "ODD was its most common comorbid disorder, at 34.7% across a meta-analysis of 39,894 young people [P-C656DA404E]",
+      "cited_paper_id": "P-C656DA404E",
+      "verdict": "supported",
+      "note": "Matches the digest and the analytics co-occurrence figure. The denominator is young people with ADHD, so the reverse rate (ADHD among those with ODD) is not known from this paper; saying so would prevent misreading."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "The comparison with drapetomania is a conceptual argument made in a preprint, and disparity alone does not show that the category is invalid.",
+      "cited_paper_id": "P-134C5CA07B",
+      "verdict": "supported",
+      "note": "The digest records a comparison with a discredited diagnosis and a claim of disproportionate labelling, with no empirical test. The draft states the critique in its own terms, backs the disparity with P-F62B2E8D26 and marks the inferential limit."
+    }
+  ],
+  "disciplinary_balance_score": 82,
+  "disciplinary_balance_note": "The draft gives real space to critical, philosophical, anthropological and family perspectives and openly reports that history, phenomenology, sociology and children's own accounts are missing or nearly so. It does not say that roughly eight of the 44 extracted papers are primarily about ADHD or autism, which shapes the framing percentages, and its demographic section reports nothing on sex or gender although several papers do.",
+  "fringe_fairness_score": 89,
+  "fringe_fairness_note": "The antiracist critique is presented charitably, tied to independent evidence of disparity and answered with the defenders' actual arguments, and the cannabis protocol is kept clearly apart from it. The draft avoids both ridicule and false equivalence.",
+  "tier_consistency_score": 79,
+  "tier_consistency_note": "Every metric I checked matches the analytics and the sections agree with one another. The interpretation is less steady: the 'not one thing' headline ignores the general factor, the treatment headline ignores an unfavourable result, and 'low and developmentally stable prevalence' is not squared with the 10.2% lifetime figure or with rule-dependent age trends.",
+  "flagged_caveats": [
+    "Overstated claim, overview. Replace 'The strongest nosological finding is that ODD is not one thing.' with 'The best-supported nosological finding is that ODD has partly separable dimensions within a shared construct: a twin study found a general factor linked to all five external dimensions alongside specific irritability and defiance factors [P-0EA2B5A527].'",
+    "Overstated claim, overview and treatment_landscape. Replace 'Treatment evidence favours family-based approaches: parenting interventions are reported to have large effects in early childhood [P-B419F7DDF1], and a cluster randomised trial of 636 children supported multiple family groups [P-B998D40C44].' with 'Family-based approaches have support but the evidence extracted here is thin: a primer reports large effects of parenting interventions in early childhood [P-B419F7DDF1], and a cluster randomised trial of 636 children who screened positive found caregiver-rated gains from multiple family groups [P-B998D40C44]. In children with ADHD, success on combined ADHD and ODD symptoms was 68% for combined treatment, 56% for medication, 34% for behavioural treatment and 25% for community comparison [P-E3B99861FE].'",
+    "Overstated claim, evidence_quality_replication. Replace 'Informants also disagree: measurement was consistent for parent report but not for youth report [P-9F8DBC9466].' with 'Youth self-report is less dependable: measurement invariance and scale consistency held for parent report but not consistently for youth report [P-9F8DBC9466].' If informant disagreement is wanted, cite P-43EB33E4C4, where gender differences varied by reporter.",
+    "Selective reporting, psychopharmacology perspective: give all four MTA success rates (68%, 56%, 34%, 25%), not only the two highest [P-E3B99861FE].",
+    "Partially supported claim, cross_cultural_demographic: present the Malaysian finding as a symptom-network result from one community sample, not as evidence of cross-cultural recognisability [P-0033D18F23].",
+    "Missing sex and gender evidence in cross_cultural_demographic: lifetime prevalence was 11.2% in males and 9.2% in females [P-5A70FAA51E], gender differences varied by reporter [P-43EB33E4C4], and higher prevalence is reported in males particularly before adolescence [P-B419F7DDF1].",
+    "The theory 'ODD as a valid, distinct disorder' repeats the defenders' claim of low, developmentally stable prevalence without noting that age trends depended on the ODD-CD exclusion rule [P-43EB33E4C4] or that lifetime prevalence was estimated at 10.2% [P-5A70FAA51E]. Add both to its evidence line.",
+    "The two-dimension account leaves out the third, 'hurtful' dimension, which was associated with callousness and aggressive conduct symptoms [P-2375E79096]. P-FBB6EDC6AF linked headstrong/hurtful symptoms to later substance use, not to antisocial outcomes generally, so it only partly supports the theory line that cites it.",
+    "The genetics perspective should state that no genetic polymorphism has been identified with confidence despite high heritability [P-5A9C07C04B], and that the available text of P-A4AA3B0C89 reports no result.",
+    "About eight extracted papers are primarily about ADHD or autism (P-C41A18861C, P-1763D9C369, P-9C9896CFE0, P-C656DA404E, P-E3B99861FE, P-FF52894C6F, P-A4AA3B0C89, P-5583E8CBCE). Note this beside the 32.6/37.8/29.6 split."
+  ],
+  "limitations": [
+    "Digest entries for scouted papers, including all the philosophical and critical ones, rest on scout-written summaries, so the critique was checked only against second-hand descriptions.",
+    "P-971C295D7C and P-EBC8F1F3F7 are citation-level only, and P-F62B2E8D26 and P-C5008A3729 were not deep-extracted.",
+    "Only 5 of the 44 extracted papers were read in full text, and many findings pool ODD with conduct disorder.",
+    "90.3% of papers with known geography are from WEIRD institutions; there is no history or phenomenology paper.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

@@ -1,0 +1,86 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "Yet 43% of 182 clinically diagnosed DSPD patients showed no circadian delay by melatonin onset [P-CBF07692C0], so the diagnosis and the mechanism do not fully coincide.",
+      "cited_paper_id": "P-CBF07692C0",
+      "verdict": "supported",
+      "note": "Sample, percentages and method match, and the inference is close to the paper's own statement that clock timing is unlikely to explain these patients' difficulty. The draft uses this result consistently against the misalignment model."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "Young people with DSPD describe a delay relative to conventional norms that causes difficulty at school and work [P-37F39A7452].",
+      "cited_paper_id": "P-37F39A7452",
+      "verdict": "overstated",
+      "note": "In the digest it is the paper that 'situates the disorder as delay relative to conventional norms'; the finding from the nine participants is that they cope with varied challenges. An authors' framing is presented as patient testimony, repeated in the lived-experience perspective, then used as evidence for the social-norms theory."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Guidelines endorse timed melatonin for several groups at second-tier confidence, but recommend against it in elderly people with dementia [P-626875F6A1].",
+      "cited_paper_id": "P-626875F6A1",
+      "verdict": "partially_supported",
+      "note": "What is stated is right, but the same guideline also endorses light therapy for advanced sleep-wake phase disorder, delayed phase disorder in youth and elderly people with dementia, and advises against sleep-promoting medication in the last group. Leaving out light therapy misdescribes the recommended care."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "among nurses shift work disorder was 54.2% with scales and questionnaires but 32.9% with ICSD-2 criteria [P-578C99409E]",
+      "cited_paper_id": "P-578C99409E",
+      "verdict": "supported",
+      "note": "Both figures match. The ICSD-3 figure of 40.2% is left out, and it matters: it is higher than ICSD-2 here, whereas P-FF709E34AA associated ICSD-3 with lower prevalence, a conflict the draft does not mention."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "Whether a rhythm counts as disordered depends partly on social schedules, and ableism and stigma shape how delayed sleepers are seen [P-7BD40D1131].",
+      "cited_paper_id": "P-7BD40D1131",
+      "verdict": "overstated",
+      "note": "The digest supports the ableism and stigma half only. The paper argues that medicine has neglected these disorders and calls for accommodation in care, which is a plea for recognition; listing it as the lead source of a 'medicalisation critique' blurs or reverses its position."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "a PER3 association rested on 23 patients [P-795A231AF6], and a PER2 variant reached P = 0.026 after six variants were tested [P-42FED2F8BE]",
+      "cited_paper_id": "P-42FED2F8BE",
+      "verdict": "supported",
+      "note": "Patient count, P value and number of variants tested match both digests. The conclusion that candidate-gene evidence is fragile is fair, and the lack of specificity is reported elsewhere in the draft."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "In New Zealand, self-identified DSPD did not differ in prevalence between Māori and non-Māori adults but was higher in more deprived areas [P-D147C5A808].",
+      "cited_paper_id": "P-D147C5A808",
+      "verdict": "supported",
+      "note": "Both results match, and 'self-identified' is kept. The 54% response rate, a source of possible bias, is not mentioned."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "Trials rarely capture this: a systematic review found that reporting of light therapy users' experiences, expectations and adverse effects was poor [P-E2A49AB74C].",
+      "cited_paper_id": "P-E2A49AB74C",
+      "verdict": "partially_supported",
+      "note": "The poor-reporting finding is accurate. The same review found low attrition and largely positive reported experiences, which the draft leaves out, so the reader gets only the unfavourable half."
+    }
+  ],
+  "disciplinary_balance_score": 80,
+  "disciplinary_balance_note": "The biological tilt is stated openly (59.1% over 44 papers), and sociology, law and lived experience are given space with honest notes on how little they rest on. Balance across the disorders themselves is poor: the draft is almost wholly about delayed sleep and shift work, and the lack of a history or philosophy perspective is not explained.",
+  "fringe_fairness_score": 84,
+  "fringe_fairness_note": "The mouse study of a traditional formula is correctly kept away from any claim about people, and debate over the clock model is shown as a mainstream scientific dispute. The social critique is treated respectfully, but its theory entry merges a call for more recognition with a critique of medicalisation.",
+  "tier_consistency_score": 80,
+  "tier_consistency_note": "All metrics I checked match the analytics, and the weak basis of the 80.0 cohesion score (80 links) and the ban on era trends are handled well. Consistency suffers from the light-therapy omission, from two shift-work meta-analyses left unreconciled, and from reuse of one authors' framing as independent patient evidence.",
+  "flagged_caveats": [
+    "Overstated claim, overview. Replace 'Young people with DSPD describe a delay relative to conventional norms that causes difficulty at school and work [P-37F39A7452].' with 'An interview study of nine young people with DSPD found coping with varied challenges to be the core theme, and its authors frame the disorder as a delay relative to conventional norms that brings school, work and emotional difficulties [P-37F39A7452].'",
+    "Same fix in the lived_experience perspective. Replace 'People with delayed sleep describe being out of step with conventional norms, with consequences for school, work and emotions [P-37F39A7452].' with 'Nine young people with delayed sleep described coping with varied challenges, which the authors interpret as a delay relative to conventional norms [P-37F39A7452].' In the social-norms theory, do not call this independent interview support.",
+    "Overstated claim, social norms theory. Replace 'Whether a rhythm counts as disordered depends partly on social schedules, and ableism and stigma shape how delayed sleepers are seen [P-7BD40D1131].' with 'Ableism and stigma shape how delayed sleepers are seen, and medicine has neglected these disorders, so justice and accommodation belong in care [P-7BD40D1131]; separately, sociological work examines chronobiology's entanglement with medicine and finds a picture that extends beyond medicalisation alone [P-9A650A3D53].'",
+    "Partially supported claim, treatment_landscape. Replace 'Guidelines endorse timed melatonin for several groups at second-tier confidence, but recommend against it in elderly people with dementia [P-626875F6A1].' with 'The 2015 guideline endorses, at second-tier confidence, timed melatonin for several groups and light therapy for advanced phase disorder, for delayed phase disorder in youth and for elderly people with dementia; in that last group it recommends against melatonin and sleep-promoting medication [P-626875F6A1].' The Traditional formula entry should likewise name light therapy.",
+    "Partially supported claim, lived_experience_epistemic: add that attrition from light therapy was low and reported experiences were largely positive [P-E2A49AB74C].",
+    "Unreconciled evidence on shift work disorder: P-FF709E34AA links ICSD-3 criteria to lower prevalence than ICSD-2, while P-578C99409E reports 40.2% with ICSD-3 and 32.9% with ICSD-2. State the conflict, and note beside each other that the pooled figures are 26.5% across 29 studies and 45.5% among nurses.",
+    "Coverage gap: the hub presents itself as covering all circadian disorders but reports nothing on advanced phase disorder, although P-D147C5A808 gives 0.25% to 7.13%, and very little on irregular or non-24-hour types. Add one sentence saying that the evidence mostly concerns delayed sleep and shift work.",
+    "Historical_trajectory: 'has since neglected' adds a time sequence that is not in the digest for P-7BD40D1131; drop 'since'. No history or philosophy perspective is given (1 and 2 papers surveyed) and the reason should be stated.",
+    "Controversy_fault_lines: frequent relapse should be paired with the same paper's statement that circadian treatments are efficacious at least in the short term [P-C529CD0446].",
+    "The CBT plus bright light trial's follow-up covered only 15 treated adolescents with no control group, so its durability is unknown [P-8403B3E722]."
+  ],
+  "limitations": [
+    "Several cited works are citation-level only (P-3C7D42C330, P-E5584ADD41, P-8D69E2DCF5, P-270D3DE67A, P-AD83796AA9, P-03FE18D19A); both cognitive psychology papers are in this group.",
+    "Digest entries for scouted papers, including the sociological, legal, historical and lived-experience ones, rest on scout-written summaries and not on the authors' wording.",
+    "Only 4 of the 44 extracted papers were read in full text, and 15 report a usable sample size.",
+    "83.8% of papers with known geography are from WEIRD institutions; there is no anthropology, phenomenology or critical psychiatry paper.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

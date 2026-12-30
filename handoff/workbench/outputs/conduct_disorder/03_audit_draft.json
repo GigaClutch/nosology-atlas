@@ -1,0 +1,86 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "A meta-analysis of 50 studies pooled prevalence at 8% (CI 7–9%), yet two diagnostic interviews gave 0.4% and 0.7% while a screening questionnaire gave 10% to 16% [P-E11EF16867].",
+      "cited_paper_id": "P-E11EF16867",
+      "verdict": "supported",
+      "note": "All figures match the digest, and the measurement effect is the paper's main lesson. The draft rightly refuses to treat the pooled 8% as a stable estimate."
+    },
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "Conceptual validity is weaker, since an analysis using harmful dysfunction criteria judged the basis for assuming disorder to be pragmatic rather than scientific [P-1AC4FF266F], and a 2008 review found little evidence precise enough to justify changing the diagnosis [P-2E14128756].",
+      "cited_paper_id": "P-2E14128756",
+      "verdict": "overstated",
+      "note": "The first half is supported. The second is reported accurately but used wrongly: the 2008 review judged the evidence for proposed revisions too thin, which argues for caution about altering the criteria and does not show that the diagnosis is conceptually weak."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "Direct testimony is scarce. In one thesis, participants often portrayed bad behaviour as adaptive and purposive [P-AD11AF4AB1].",
+      "cited_paper_id": "P-AD11AF4AB1",
+      "verdict": "overstated",
+      "note": "The digest does not say who the participants were (young people, parents or professionals), nor how many. Placing the line under 'direct testimony' implies that young people with the diagnosis were speaking, which cannot be verified."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "In British Columbia, diagnosed CD at age 6–12 was 2.72% in first-generation immigrants and 7.03% in nonimmigrants, a gap that may partly reflect cultural differences and barriers to services [P-4F7EDF02CA].",
+      "cited_paper_id": "P-4F7EDF02CA",
+      "verdict": "supported",
+      "note": "Figures, age band and the cautious explanation match. The draft correctly calls these diagnosed rates and not true prevalence."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Group parent-child therapy was reported as not inferior to the individual format in 81 families, without an untreated comparison [P-5D3BA1AEF2].",
+      "cited_paper_id": "P-5D3BA1AEF2",
+      "verdict": "partially_supported",
+      "note": "The result and the missing untreated comparison match. The draft does not say that the children were aged 3 to 6 and diagnosed with ODD or CD, so the trial cannot be read as evidence for CD specifically or for older children."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "in British twins, maltreatment raised the risk of conduct problems most among children at high genetic risk [P-66549501EA]",
+      "cited_paper_id": "P-66549501EA",
+      "verdict": "supported",
+      "note": "Matches the reported interaction: a 24% increase in the probability of diagnosis at high genetic risk against 2% at low risk, in 1,116 twin pairs aged 5. Giving those figures would make the claim more useful."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "97.88% accuracy came from 123 children validated on the same dataset, and its authors say larger data are needed before clinical use [P-393010D40D]",
+      "cited_paper_id": "P-393010D40D",
+      "verdict": "supported",
+      "note": "Accuracy, sample size, same-dataset validation and the authors' caution all match. This is appropriate scepticism towards a biomedical claim."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "Mainstream research cites heritability and brain differences in support of the diagnosis, while psychiatrists interviewed still regarded the construct as controversial [P-475F43D6E0].",
+      "cited_paper_id": "P-475F43D6E0",
+      "verdict": "partially_supported",
+      "note": "The second half is supported. The first half has no citation, and no digest entry says that heritability or imaging findings are offered as proof that CD is a valid disorder; it attributes an argument to mainstream researchers that the packet does not show them making."
+    }
+  ],
+  "disciplinary_balance_score": 78,
+  "disciplinary_balance_note": "History, philosophy, sociology and diagnostic bias are used in substance, and the thin humanities coverage is partly disclosed. However, the extracted phenomenology, anthropology and lived-experience papers get no perspective and no explanation, the demographic section omits the large sex difference, and juvenile justice is named in the first sentence and then dropped.",
+  "fringe_fairness_score": 86,
+  "fringe_fairness_note": "The harmful-dysfunction and adaptation critiques are stated fairly, with their limits, and the adaptation theory is properly marked as a minority view resting on one thesis. The mainstream reply to the philosophical critique is asserted without a source.",
+  "tier_consistency_score": 81,
+  "tier_consistency_note": "All metrics I checked match the analytics, and prevalence figures from different sources are kept distinct and attributed. The weak points are inferential: a 2008 review is used for a conclusion it does not reach, and unidentified thesis participants are treated as direct testimony.",
+  "flagged_caveats": [
+    "Overstated claim, validity_state_of_research. Replace 'Conceptual validity is weaker, since an analysis using harmful dysfunction criteria judged the basis for assuming disorder to be pragmatic rather than scientific [P-1AC4FF266F], and a 2008 review found little evidence precise enough to justify changing the diagnosis [P-2E14128756].' with 'Conceptual validity is disputed: an analysis using harmful dysfunction criteria judged the basis for assuming disorder to be pragmatic rather than scientific [P-1AC4FF266F]. Separately, a 2008 review judged that the evidence for proposed changes to the diagnosis was too thin to justify altering it [P-2E14128756].'",
+    "Overstated claim, lived_experience_epistemic. Replace 'Direct testimony is scarce. In one thesis, participants often portrayed bad behaviour as adaptive and purposive [P-AD11AF4AB1].' with 'Testimony from young people with the diagnosis could not be confirmed in this corpus. In one thesis, participants, whose identity and number are not given in the available text, often portrayed bad behaviour as adaptive and purposive [P-AD11AF4AB1].'",
+    "Partially supported claim, harmful dysfunction theory. Replace 'Mainstream research cites heritability and brain differences in support of the diagnosis, while psychiatrists interviewed still regarded the construct as controversial [P-475F43D6E0].' with 'Clinical reviews continue to treat CD as a disorder with genetic and environmental causes [P-F49DDC1F57], while psychiatrists interviewed regarded the construct as controversial [P-475F43D6E0].'",
+    "Partially supported claim, treatment_landscape. Replace 'Group parent-child therapy was reported as not inferior to the individual format in 81 families, without an untreated comparison [P-5D3BA1AEF2].' with 'Group parent-child therapy was reported as not inferior to the individual format in 81 families of children aged 3 to 6 with ODD or CD, without an untreated comparison [P-5D3BA1AEF2].'",
+    "Missing sex difference in cross_cultural_demographic. The digest gives lifetime prevalence of 12.0% in males and 7.1% in females [P-8F1F934B73], pooled child prevalence of 11% and 7% [P-E11EF16867], and twice the prevalence in males [P-F49DDC1F57]. The draft reports only that emotional impairments are similar in boys and girls, which could mislead.",
+    "Juvenile justice: the overview says CD sits where psychiatry, schooling and juvenile justice meet, but nothing follows. Add that worse mental health and juvenile justice outcomes after diagnosis have been described [P-CD38AA2B03], or drop the framing.",
+    "Predictive validity: CD criteria include antisocial behaviour, so prediction of later antisocial outcomes [P-59C7AF1D67] is partly built in. The draft calls this the main strength without saying so, and the sample was boys only.",
+    "Risperidone: the evidence concerns disruptive behaviour disorders broadly, and the moderate-to-large effect applies to youth with subaverage IQ [P-138C5A9515]. The overview and treatment_landscape should not present it as evidence for CD in general.",
+    "No perspective is given for phenomenology, anthropology or lived experience although one paper from each was extracted; state this and the reason. The parent interviews [P-4F75EF0283] are not first-person accounts of having the diagnosis.",
+    "Several extracted papers say little or nothing about CD itself: P-89B6E43034 is a depression trial with no CD result, P-847D72D786 gives no CD prevalence, and P-26B3E82395 and P-5610FE8BD8 are primarily about ADHD. Note this beside the BPS split and the median sample size."
+  ],
+  "limitations": [
+    "The sociological, historical, philosophical, anthropological and phenomenological entries rest on scout-written summaries, so the critical positions were checked only against second-hand descriptions.",
+    "P-8230FA88FD and P-E0861C907D are citation-level only, and P-8CE046FB97 was cited but not deep-extracted.",
+    "Only 4 of the 44 extracted papers were read in full text.",
+    "92.6% of papers with known geography are from WEIRD institutions; there is no critical psychiatry paper, and the single bioethics and law paper was not extracted.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}
