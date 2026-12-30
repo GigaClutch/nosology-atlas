@@ -54,10 +54,21 @@ Staggering Claude, Gemini, and the Backend Advance job keeps every diagnosis mov
 
 ## How to Run & Sync (Two Easy Options)
 
-### Option A — 100% Hands-Off Google Drive Bridge (Recommended — Zero Terminal Commands)
-If you want Claude, Gemini, and Antigravity to sync automatically without touching git or a terminal:
-1. Ask Antigravity in chat to **enable the Google Drive Workbench Bridge** — Antigravity mirrors `handoff/workbench/` to a dedicated Google Drive folder (`Nosology_Atlas_Workbench/`) and sets up a recurring 5-hour `/schedule` job that pulls new `outputs/`, runs `backend.workbench advance --auto-publish`, pushes new `packets/` + `QUEUE.json` back to Drive, and deploys newly published Grade A/B hubs live to GitHub Pages!
-2. Connect Claude and Gemini's scheduled runs to that single `Nosology_Atlas_Workbench/` folder (or a synced local copy via Google Drive Desktop).
+### Option A — Google Drive Workbench Bridge (`Nosology_Atlas_Workbench/`)
+`handoff/workbench/` is mirrored to a private **`Nosology_Atlas_Workbench`** folder in your Google Drive (keeping the rolling next **24 active diagnoses** — 12 Claude + 12 Gemini — plus all in-progress stages ready on Drive, automatically topped up as conditions advance):
+1. Point Claude and Gemini's 5-hour scheduled runs strictly to the **`Nosology_Atlas_Workbench`** folder (via Google Drive connector or Google Drive Desktop local mirror).
+2. Paste the Copy-Paste Standing Prompt from `CLAUDE_INSTRUCTIONS.md` into Claude's schedule and `GEMINI_INSTRUCTIONS.md` into Gemini's schedule.
+3. Run the sync cycle every 5 hours (via Antigravity `/schedule`, or simply say **"sync drive"** in chat) — this pulls new `outputs/` & `logs/` from Drive (handling `.json`, `.json.txt`, flat drops, and native Google Docs exports), runs `advance_workbench --auto-publish`, pushes fresh `QUEUE.json`/`QUEUE.md`/next-stage packets back to Drive, and deploys newly published Grade A/B diagnoses live to GitHub Pages:
+
+```bash
+# One-command 5-hour sync cycle (Drive pull -> verify/advance/publish -> Drive push)
+.venv/bin/python -m backend.drive_sync sync
+
+# Individual Drive bridge commands
+.venv/bin/python -m backend.drive_sync status
+.venv/bin/python -m backend.drive_sync pull
+.venv/bin/python -m backend.drive_sync push
+```
 
 ### Option B — Local Repo / GitHub Sync (Manual or Scripted)
 If you sync `handoff/workbench/` locally via GitHub Desktop or git:

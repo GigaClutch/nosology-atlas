@@ -270,20 +270,29 @@ def test_committed_workbench_structure_and_ownership() -> None:
     assert abs(claude_n - gemini_n) <= 1
     assert claude_n == 36 and gemini_n == 35
 
+    from backend.workbench import AUDITOR_STAGES, AUTHOR_STAGES, TERMINAL_STAGES
+
+    valid_stages = AUTHOR_STAGES | AUDITOR_STAGES | TERMINAL_STAGES
     for it in items:
         assert it["author_model"] in ("claude", "gemini")
         assert it["auditor_model"] in ("claude", "gemini")
         assert it["author_model"] != it["auditor_model"]
-        assert it["stage"] == "scout"
-        assert it["assigned_to"] == it["author_model"]
-        pkt = WORKBENCH_DIR / it["packet_file"]
-        assert pkt.exists(), f"Missing scout packet for {it['slug']}"
-        assert "to_review" not in pkt.read_text(encoding="utf-8")
+        st_name = it["stage"]
+        assert st_name in valid_stages
+        if st_name in AUTHOR_STAGES:
+            assert it["assigned_to"] == it["author_model"]
+        elif st_name in AUDITOR_STAGES:
+            assert it["assigned_to"] == it["auditor_model"]
+        else:
+            assert it["assigned_to"] == "none"
+        if it.get("packet_file"):
+            pkt = WORKBENCH_DIR / it["packet_file"]
+            assert pkt.exists(), f"Missing packet for {it['slug']}: {it['packet_file']}"
+            assert "to_review" not in pkt.read_text(encoding="utf-8")
 
     st = workbench_status(WORKBENCH_DIR)
     assert st["summary"]["total_items"] == 71
-    assert st["summary"]["ready_for_claude"] == 36
-    assert st["summary"]["ready_for_gemini"] == 35
+    assert sum(st["summary"]["by_stage"].values()) == 71
 
 
 # ---------------------------------------------------------------------------
