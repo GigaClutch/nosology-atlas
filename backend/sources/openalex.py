@@ -57,7 +57,7 @@ def classify_openalex_discipline(
     primary_topic = work.get("primary_topic") or {}
     if primary_topic.get("display_name"):
         texts.append(str(primary_topic["display_name"]).lower())
-    for nested in ("subfield", "field", "domain"):
+    for nested in ("subfield", "field"):
         sub = primary_topic.get(nested) or {}
         if sub.get("display_name"):
             texts.append(str(sub["display_name"]).lower())
@@ -336,9 +336,16 @@ def classify_openalex_discipline(
             "behaviour therapy",
             "counseling psychology",
             "j consult clin psychol",
+            "journal of consulting and clinical psychology",
             "j abnorm psychol",
+            "journal of abnormal psychology",
             "behav res ther",
+            "behaviour research and therapy",
+            "behavior research and therapy",
             "clin psychol rev",
+            "clinical psychology review",
+            "journal of anxiety disorders",
+            "journal of obsessive-compulsive",
             "psychol med",
             "psychol bull",
             "psychological",
@@ -472,7 +479,7 @@ def classify_openalex_discipline(
             "social theory",
             "sociol health illn",
             "soc sci med",
-            "social sciences",
+            "social science & medicine",
             "neoliberal",
             "workplace culture",
         ),

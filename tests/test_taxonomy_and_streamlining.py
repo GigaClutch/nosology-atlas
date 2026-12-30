@@ -239,6 +239,23 @@ def test_classifier_hardening_avoids_five_false_positive_traps() -> None:
     )
     assert d5 == Discipline.CLINICAL_PSYCHOLOGY.value
 
+    # 6. OpenAlex top-level domain 'Social Sciences' must NOT route clinical psychology journals into sociology
+    d6, _ = classify_openalex_discipline(
+        {
+            "title": "The hoarding of possessions",
+            "primary_location": {"source": {"display_name": "Behaviour Research and Therapy"}},
+            "primary_topic": {
+                "display_name": "Obsessive-Compulsive Spectrum Disorders",
+                "subfield": {"display_name": "Clinical Psychology"},
+                "field": {"display_name": "Psychology"},
+                "domain": {"display_name": "Social Sciences"},
+            },
+        },
+        allow_unclassified=True,
+        use_track_hint=False,
+    )
+    assert d6 == Discipline.CLINICAL_PSYCHOLOGY.value
+
 
 @pytest.mark.asyncio
 async def test_two_tier_approach_matrix_and_canonical_design_rollup(tmp_path: Path) -> None:

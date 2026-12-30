@@ -1,0 +1,72 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "Mainstream consensus treats HD as an autonomous OCRD [P-19ABC0A6CD] [P-D826CB5544]",
+      "cited_paper_id": "P-D826CB5544",
+      "verdict": "unsupported",
+      "note": "This paper is a meta-analysis of CBT outcomes (large effect size; clinically significant change in 24-43%). Nothing in its digest findings or quotes addresses whether HD is autonomous or belongs among the OCRDs. The claim itself is defensible, but this citation does not carry it; P-CD95CC1546 (DSM-5 'recognizes hoarding disorder as distinct') and the currently uncited P-858495B352 ('appears to be a distinct disorder') do."
+    },
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "construct evidence is tempered by ... low SNP-heritability (11%) with no genome-wide significant loci [P-3E4806943E]",
+      "cited_paper_id": "P-3E4806943E",
+      "verdict": "partially_supported",
+      "note": "Both figures match the digest, but this module omits two qualifiers from the same paper: twin-cohort heritability of 26-48%, and the authors' statement that they 'had limited power to detect any genome-wide significant loci'. Treating an underpowered null as evidence against construct validity is the draft's inference, not the paper's finding. Other modules do report both qualifiers."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "developmental and sociological work emphasizes early trauma, insecure interpersonal attachment, and consumer culture [P-0C7D28FA2E] [P-E146709078] [P-127791685F]",
+      "cited_paper_id": "P-0C7D28FA2E",
+      "verdict": "partially_supported",
+      "note": "The 39-study review does link insecure attachment, cold and controlling family experiences, and adverse life events to hoarding severity. However, the catalog classes both this paper and P-E146709078 as clinical_psychology, so the 'developmental' label overstates disciplinary breadth. The module also omits the review's caveat that specificity to HD over other clinical groups 'remains unclear'."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Peer-led group therapy matched psychologist-led group CBT in one randomized non-inferiority trial (n = 323; effect sizes 1.20 vs. 1.21) [P-527C61D79F]",
+      "cited_paper_id": "P-527C61D79F",
+      "verdict": "supported",
+      "note": "Sample size, design and both effect sizes match the digest exactly. The draft limits the claim to 'one' trial, and the lived_experience perspective adds that replication is needed."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "CBT produces large within-group reductions (g = 1.11 post-treatment; g = 1.25 follow-up) [P-79DC844B68]",
+      "cited_paper_id": "P-79DC844B68",
+      "verdict": "supported",
+      "note": "Both effect sizes match and 'within-group' is stated. The causal verb 'produces' is slightly strong because the source calculated only within-group effects 'due to a lack of controlled trials'; that limit is explained in evidence_quality_replication but not in this module."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "transcultural studies across the UK, Spain, Japan, Brazil [P-70FCDC4525], and a 12-person qualitative study in Singapore [P-5A78B18A3D] report shared core themes alongside culturally shaped presentations",
+      "cited_paper_id": "P-5A78B18A3D",
+      "verdict": "partially_supported",
+      "note": "The Singapore study (n = 12) supports only the first half: its themes were 'consistent with the literature' from other populations. The digest reports no culturally shaped differences from it; that finding belongs to P-70FCDC4525 alone. Also, P-70FCDC4525 is one study, not plural 'transcultural studies'."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "heterodox accounts frame hoarding as 'material deviance' [P-1383633744]",
+      "cited_paper_id": "P-1383633744",
+      "verdict": "partially_supported",
+      "note": "The content is accurate: the abstract does frame hoarding as 'material deviance' defined against ideals of organization and decluttering. The 'heterodox' tier is not a catalog finding, however. This work was never deep-extracted and has no tier, and the two counted heterodox papers are P-FCEAAC9B8E and P-A45D303328, so the draft lists three heterodox accounts beside a count of two. The module does say the census excludes unextracted critical-psychiatry works, but not that this account's tier was assigned editorially."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "Among 203 adults with clinically significant hoarding, only 3 of 11 treatments/services met acceptability thresholds, led by individual CBT (6.2/10), a professional organizing service (6.1/10), and a self-help book (6.0/10) [P-48C642537C]",
+      "cited_paper_id": "P-48C642537C",
+      "verdict": "supported",
+      "note": "The subgroup size (203 of n = 272), the 3-of-11 result and all three ratings match the digest. The draft correctly uses the clinically significant subgroup rather than the full sample."
+    }
+  ],
+  "disciplinary_balance_score": 84.0,
+  "disciplinary_balance_note": "The draft discloses psychological weighting, sparse social and philosophical coverage, zero-extraction disciplines and the 92.9% WEIRD share, and it gives critical, legal and service-user work real argumentative space. It nevertheless miscounts the unextracted disciplines (ten stated, eight actual), relabels clinical-psychology papers as developmental, and presents the psychiatry-to-sociology citation bridge without questioning how two surveyed sociology works receive 30 links.",
+  "fringe_fairness_score": 83.0,
+  "fringe_fairness_note": "Heterodox positions are described charitably and proportionately, with the n = 13 and single-case evidence bases stated and polygenic overlap explicitly separated from phenomenological self-disturbance. The main weaknesses are a 'heterodox' tier assigned to 'material deviance' without catalog support, and mainstream nosological autonomy resting partly on a CBT outcome paper that does not address it.",
+  "tier_consistency_score": 77.0,
+  "tier_consistency_note": "Nearly all figures checked match the Analytics block, and BPS splits, tier counts, median sample size and era counts were reproduced from the digest. Coherence is weakened by the 'ten of 17' error, which contradicts the draft's own discipline perspectives, by two apparently misplaced citations supporting mainstream claims, and by three heterodox theories set beside a census of two.",
+  "flagged_caveats": [
+    "Archived v3 audit (rev 2); led to OpenAlex 'Social Sciences' domain classifier fix plus rev 3 fixes for all 4 must-fix and 8 should-fix items."
+  ],
+  "limitations": [
+    "Audited rev 2 hub draft against digest entries."
+  ]
+}
