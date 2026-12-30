@@ -50,19 +50,39 @@ export function ScopedAuditPanel({
           ))}
         </div>
       )}
-      <AuditPanel audit={active.audit} onInspectPaper={onInspectPaper} />
+      <AuditPanel
+        audit={active.audit}
+        scopeKey={active.key}
+        generatedTierCount={Object.keys(scoped.tiers || {}).length}
+        onInspectPaper={onInspectPaper}
+      />
     </div>
   );
 }
 
 interface AuditPanelProps {
   audit: AuditScorecard;
+  scopeKey?: string;
+  generatedTierCount?: number;
   onInspectPaper?: (paperId: string) => void;
 }
 
-export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
+export function AuditPanel({
+  audit,
+  scopeKey = 'base',
+  generatedTierCount = 0,
+  onInspectPaper,
+}: AuditPanelProps) {
   const m = audit.mechanical;
   const e = audit.epistemic;
+  const tierStatusLabel =
+    scopeKey !== 'base'
+      ? m.all_tiers_present
+        ? 'Tier Depth Gate Passed'
+        : 'Tier depth gap detected'
+      : generatedTierCount >= 3 && m.all_tiers_present
+        ? 'All 3 Reader Tiers Audited'
+        : `Reader Tiers On-Demand (${generatedTierCount}/3 audited)`;
 
   const verdictColor = (v: string) => {
     if (v === 'supported') return 'var(--grade-a)';
@@ -178,7 +198,7 @@ export function AuditPanel({ audit, onInspectPaper }: AuditPanelProps) {
             </div>
             <div className="meta-row" style={{ marginTop: 4 }}>
               <span className="tag">{m.all_modules_present ? '11/11 Modules Complete' : `Missing: ${m.missing_modules.join(', ')}`}</span>
-              <span className="tag">{m.all_tiers_present ? 'All 3 Reader Tiers Populated' : 'Tier depth gap detected'}</span>
+              <span className="tag">{tierStatusLabel}</span>
             </div>
           </div>
         </section>

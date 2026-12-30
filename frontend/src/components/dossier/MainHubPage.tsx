@@ -303,7 +303,7 @@ export function MainHubPage({
                     </div>
                     {kt.citations.length > 0 && (
                       <div className="meta-row" style={{ marginTop: 8 }}>
-                        {kt.citations.slice(0, 4).map((cid) => (
+                        {kt.citations.map((cid) => (
                           <CiteChip key={cid} paperId={cid} onCiteClick={onCiteClick} />
                         ))}
                       </div>
@@ -400,9 +400,15 @@ export function MainHubPage({
                               {tier?.label || tc.tier}
                             </span>
                           </td>
-                          <td style={{ fontSize: 12.5 }}>{tc.core_claim}</td>
-                          <td style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>{tc.evidence_status}</td>
-                          <td style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>{tc.mainstream_response}</td>
+                          <td style={{ fontSize: 12.5 }}>
+                            <RichMarkdown text={tc.core_claim} onCiteClick={onCiteClick} />
+                          </td>
+                          <td style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>
+                            <RichMarkdown text={tc.evidence_status} onCiteClick={onCiteClick} />
+                          </td>
+                          <td style={{ fontSize: 12.5, color: 'var(--ink-secondary)' }}>
+                            <RichMarkdown text={tc.mainstream_response} onCiteClick={onCiteClick} />
+                          </td>
                         </tr>
                       );
                     })}
