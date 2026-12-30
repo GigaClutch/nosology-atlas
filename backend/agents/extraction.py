@@ -181,11 +181,19 @@ class RawExtractionPayload(BaseModel):
         out["epistemic_tier"] = _coerce_epistemic_tier(out.get("epistemic_tier"))
         out["validity_stance"] = _coerce_validity_stance(out.get("validity_stance"))
 
-        # Coerce sample_size cleanly
+        # Coerce sample_size, population_region, and study_design cleanly
         ss = out.get("sample_size")
         if ss is not None and not isinstance(ss, int):
             f_ss = _to_float_or_none(ss)
             out["sample_size"] = int(f_ss) if f_ss and f_ss > 0 else None
+        if out.get("population_region") is None:
+            out["population_region"] = "unknown"
+        else:
+            out["population_region"] = str(out["population_region"]).strip() or "unknown"
+        if out.get("study_design") is None:
+            out["study_design"] = "review"
+        else:
+            out["study_design"] = str(out["study_design"]).strip() or "review"
 
         # Normalize key_findings aliases (finding/summary -> claim)
         norm_findings = []

@@ -73,7 +73,7 @@ class GDriveCLI:
 
     _ID_RE = re.compile(r"\(ID:\s*([A-Za-z0-9_-]+)\)")
 
-    def __init__(self, binary: str = "gdrive", timeout_sec: float = 90.0, max_retries: int = 5) -> None:
+    def __init__(self, binary: str = "gdrive", timeout_sec: float = 90.0, max_retries: int = 7) -> None:
         self.binary = binary
         self.timeout_sec = timeout_sec
         self.max_retries = max_retries
@@ -232,12 +232,16 @@ def _ensure_root_and_top_folders(
         state["folder_name"] = folder_name
 
     folders: dict[str, str] = state.setdefault("folders", {})
+    top_names = ("prompts", "packets", "outputs", "logs")
+    if all(sub in folders for sub in top_names):
+        return root_id, folders
+
     existing_children = {
         c["name"]: c["id"]
         for c in client.list_children(root_id)
         if c.get("mimeType") == FOLDER_MIME
     }
-    for sub in ("prompts", "packets", "outputs", "logs"):
+    for sub in top_names:
         if sub in existing_children:
             folders[sub] = existing_children[sub]
         elif sub not in folders:
@@ -341,19 +345,20 @@ def push_workbench_to_drive(
         else []
     )
     packets_parent_id = folders["packets"]
-    existing_packet_folders = {
-        name: row["id"]
-        for name, row in _children_by_name(packets_parent_id).items()
-        if row.get("mimeType") == FOLDER_MIME
-    }
-
+    uncached_slug_dirs = [d for d in packet_slug_dirs if f"packets/{d.name}" not in folders]
     missing_slugs: list[str] = []
-    for d in packet_slug_dirs:
-        key = f"packets/{d.name}"
-        if d.name in existing_packet_folders:
-            folders[key] = existing_packet_folders[d.name]
-        elif key not in folders:
-            missing_slugs.append(d.name)
+    if uncached_slug_dirs:
+        existing_packet_folders = {
+            name: row["id"]
+            for name, row in _children_by_name(packets_parent_id).items()
+            if row.get("mimeType") == FOLDER_MIME
+        }
+        for d in uncached_slug_dirs:
+            key = f"packets/{d.name}"
+            if d.name in existing_packet_folders:
+                folders[key] = existing_packet_folders[d.name]
+            else:
+                missing_slugs.append(d.name)
 
     def _create_slug_folder(slug: str) -> tuple[str, str]:
         created = cli.mkdir(slug, parent_id=packets_parent_id)
@@ -383,6 +388,8 @@ def push_workbench_to_drive(
             prev = file_map.get(rel_path)
 
         if only_if_missing:
+            if prev and prev.get("id"):
+                return "skipped"
             siblings = _children_by_name(parent_id)
             if lp.name in siblings:
                 with lock:
