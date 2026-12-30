@@ -490,6 +490,7 @@ def _write_extract_packet(
         if p.retrieval_track == "external_research_scout"
         and p.relevance_tier != "peripheral_off_topic"
         and len((p.abstract or "").strip()) >= 40
+        and "citation seen only" not in (p.abstract or "").lower()
     ]
     scout_candidates.sort(
         key=lambda p: (
