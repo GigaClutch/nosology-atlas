@@ -1,6 +1,6 @@
 {
   "schema_version": "workbench-v1",
-  "updated_at": "2026-12-30T16:50:47.904252+00:00",
+  "updated_at": "2026-12-30T18:05:04.529747+00:00",
   "quota_budget_per_run": 4.0,
   "quota_points": {
     "re_audit": 2.0,
@@ -66,16 +66,25 @@
           "controversy_index": 83.7,
           "cohesion": 64.5,
           "ingested_at": "2026-12-30T16:45:44.292885+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 176,
+          "citations_total": 176,
+          "quotes_verified": 54,
+          "quotes_total": 54,
+          "ingested_at": "2026-12-30T18:02:04.297881+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/specific_learning_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/specific_learning_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:45:44.292917+00:00"
+      "packet_file": "packets/specific_learning_disorder/03_audit_packet.md",
+      "expected_output": "outputs/specific_learning_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.301500+00:00"
     },
     {
       "slug": "developmental_coordination_disorder",
@@ -107,16 +116,25 @@
           "controversy_index": 53.2,
           "cohesion": 74.3,
           "ingested_at": "2026-12-30T16:50:26.599498+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 223,
+          "citations_total": 223,
+          "quotes_verified": 45,
+          "quotes_total": 45,
+          "ingested_at": "2026-12-30T18:02:04.333523+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/developmental_coordination_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/developmental_coordination_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:50:26.599534+00:00"
+      "packet_file": "packets/developmental_coordination_disorder/03_audit_packet.md",
+      "expected_output": "outputs/developmental_coordination_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.335719+00:00"
     },
     {
       "slug": "oppositional_defiant_disorder",
@@ -148,16 +166,25 @@
           "controversy_index": 85.6,
           "cohesion": 66.9,
           "ingested_at": "2026-12-30T16:45:49.909581+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 174,
+          "citations_total": 174,
+          "quotes_verified": 59,
+          "quotes_total": 59,
+          "ingested_at": "2026-12-30T18:02:04.364386+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/oppositional_defiant_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/oppositional_defiant_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:45:49.909610+00:00"
+      "packet_file": "packets/oppositional_defiant_disorder/03_audit_packet.md",
+      "expected_output": "outputs/oppositional_defiant_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.366534+00:00"
     },
     {
       "slug": "adjustment_disorder",
@@ -189,16 +216,25 @@
           "controversy_index": 65.2,
           "cohesion": 67.8,
           "ingested_at": "2026-12-30T16:50:32.483274+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 223,
+          "citations_total": 223,
+          "quotes_verified": 42,
+          "quotes_total": 42,
+          "ingested_at": "2026-12-30T18:02:04.407273+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/adjustment_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/adjustment_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:50:32.483318+00:00"
+      "packet_file": "packets/adjustment_disorder/03_audit_packet.md",
+      "expected_output": "outputs/adjustment_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.409543+00:00"
     },
     {
       "slug": "circadian_rhythm_sleep_wake",
@@ -230,16 +266,25 @@
           "controversy_index": 78.8,
           "cohesion": 80.0,
           "ingested_at": "2026-12-30T16:45:55.551007+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 167,
+          "citations_total": 167,
+          "quotes_verified": 56,
+          "quotes_total": 56,
+          "ingested_at": "2026-12-30T18:02:04.437780+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/circadian_rhythm_sleep_wake/02_synthesis_packet.md",
-      "expected_output": "outputs/circadian_rhythm_sleep_wake/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:45:55.551032+00:00"
+      "packet_file": "packets/circadian_rhythm_sleep_wake/03_audit_packet.md",
+      "expected_output": "outputs/circadian_rhythm_sleep_wake/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.440005+00:00"
     },
     {
       "slug": "cannabis_use_disorder",
@@ -271,16 +316,25 @@
           "controversy_index": 73.4,
           "cohesion": 63.7,
           "ingested_at": "2026-12-30T16:50:40.075419+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 214,
+          "citations_total": 214,
+          "quotes_verified": 42,
+          "quotes_total": 42,
+          "ingested_at": "2026-12-30T18:02:04.469322+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/cannabis_use_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/cannabis_use_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:50:40.075475+00:00"
+      "packet_file": "packets/cannabis_use_disorder/03_audit_packet.md",
+      "expected_output": "outputs/cannabis_use_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.472014+00:00"
     },
     {
       "slug": "conduct_disorder",
@@ -312,16 +366,25 @@
           "controversy_index": 82.6,
           "cohesion": 70.0,
           "ingested_at": "2026-12-30T16:46:01.520406+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 175,
+          "citations_total": 175,
+          "quotes_verified": 54,
+          "quotes_total": 54,
+          "ingested_at": "2026-12-30T18:02:04.502698+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/conduct_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/conduct_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:46:01.520431+00:00"
+      "packet_file": "packets/conduct_disorder/03_audit_packet.md",
+      "expected_output": "outputs/conduct_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.505572+00:00"
     },
     {
       "slug": "obsessive_compulsive_personality_disorder",
@@ -353,16 +416,25 @@
           "controversy_index": 79.2,
           "cohesion": 61.7,
           "ingested_at": "2026-12-30T16:50:47.883687+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 215,
+          "citations_total": 215,
+          "quotes_verified": 42,
+          "quotes_total": 42,
+          "ingested_at": "2026-12-30T18:02:04.536953+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/obsessive_compulsive_personality_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/obsessive_compulsive_personality_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:50:47.883713+00:00"
+      "packet_file": "packets/obsessive_compulsive_personality_disorder/03_audit_packet.md",
+      "expected_output": "outputs/obsessive_compulsive_personality_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.540066+00:00"
     },
     {
       "slug": "nightmare_disorder",
@@ -394,16 +466,25 @@
           "controversy_index": 89.5,
           "cohesion": 68.7,
           "ingested_at": "2026-12-30T16:46:07.278233+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 172,
+          "citations_total": 172,
+          "quotes_verified": 69,
+          "quotes_total": 69,
+          "ingested_at": "2026-12-30T18:02:04.571409+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/nightmare_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/nightmare_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:46:07.278258+00:00"
+      "packet_file": "packets/nightmare_disorder/03_audit_packet.md",
+      "expected_output": "outputs/nightmare_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:04.574315+00:00"
     },
     {
       "slug": "avoidant_personality_disorder",
@@ -425,16 +506,26 @@
           "disciplines_in_packet": 12,
           "scout_landmarks_included": 6,
           "ingested_at": "2026-12-30T16:46:09.581312+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 66,
+          "quotes_total": 66,
+          "quote_pass_rate": 1.0,
+          "validity_index": 67.9,
+          "controversy_index": 84.1,
+          "cohesion": 77.2,
+          "ingested_at": "2026-12-30T18:02:18.980793+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "gemini",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/avoidant_personality_disorder/01_extract_packet.md",
-      "expected_output": "outputs/avoidant_personality_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:46:09.581343+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/avoidant_personality_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/avoidant_personality_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:02:18.980822+00:00"
     },
     {
       "slug": "premenstrual_dysphoric_disorder",
@@ -466,16 +557,25 @@
           "controversy_index": 89.5,
           "cohesion": 70.9,
           "ingested_at": "2026-12-30T16:46:15.293589+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 185,
+          "citations_total": 185,
+          "quotes_verified": 76,
+          "quotes_total": 76,
+          "ingested_at": "2026-12-30T18:02:19.028983+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/premenstrual_dysphoric_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/premenstrual_dysphoric_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:46:15.293626+00:00"
+      "packet_file": "packets/premenstrual_dysphoric_disorder/03_audit_packet.md",
+      "expected_output": "outputs/premenstrual_dysphoric_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:19.031870+00:00"
     },
     {
       "slug": "paranoid_personality_disorder",
@@ -497,16 +597,26 @@
           "disciplines_in_packet": 12,
           "scout_landmarks_included": 9,
           "ingested_at": "2026-12-30T16:46:18.864628+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 48,
+          "quotes_total": 48,
+          "quote_pass_rate": 1.0,
+          "validity_index": 61.9,
+          "controversy_index": 81.1,
+          "cohesion": 68.5,
+          "ingested_at": "2026-12-30T18:02:33.699882+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "gemini",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/paranoid_personality_disorder/01_extract_packet.md",
-      "expected_output": "outputs/paranoid_personality_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:46:18.864659+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/paranoid_personality_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/paranoid_personality_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:02:33.699910+00:00"
     },
     {
       "slug": "body_dysmorphic_disorder",
@@ -538,16 +648,25 @@
           "controversy_index": 92.5,
           "cohesion": 75.4,
           "ingested_at": "2026-12-30T16:46:23.842696+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 167,
+          "citations_total": 167,
+          "quotes_verified": 60,
+          "quotes_total": 60,
+          "ingested_at": "2026-12-30T18:02:33.732551+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/body_dysmorphic_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/body_dysmorphic_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:46:23.842725+00:00"
+      "packet_file": "packets/body_dysmorphic_disorder/03_audit_packet.md",
+      "expected_output": "outputs/body_dysmorphic_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:33.735183+00:00"
     },
     {
       "slug": "intermittent_explosive_disorder",
@@ -569,16 +688,26 @@
           "disciplines_in_packet": 12,
           "scout_landmarks_included": 4,
           "ingested_at": "2026-12-30T16:46:25.361584+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 56,
+          "quotes_total": 56,
+          "quote_pass_rate": 1.0,
+          "validity_index": 69.2,
+          "controversy_index": 83.7,
+          "cohesion": 66.4,
+          "ingested_at": "2026-12-30T18:02:47.415375+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "gemini",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/intermittent_explosive_disorder/01_extract_packet.md",
-      "expected_output": "outputs/intermittent_explosive_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:46:25.361617+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/intermittent_explosive_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/intermittent_explosive_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:02:47.415423+00:00"
     },
     {
       "slug": "antisocial_personality_disorder",
@@ -610,16 +739,25 @@
           "controversy_index": 95.0,
           "cohesion": 66.7,
           "ingested_at": "2026-12-30T16:46:30.601128+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 172,
+          "citations_total": 172,
+          "quotes_verified": 55,
+          "quotes_total": 55,
+          "ingested_at": "2026-12-30T18:02:47.450495+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "claude",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "gemini",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/antisocial_personality_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/antisocial_personality_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T16:46:30.601153+00:00"
+      "packet_file": "packets/antisocial_personality_disorder/03_audit_packet.md",
+      "expected_output": "outputs/antisocial_personality_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-30T18:02:47.452952+00:00"
     },
     {
       "slug": "seasonal_affective_disorder",
@@ -641,16 +779,26 @@
           "disciplines_in_packet": 17,
           "scout_landmarks_included": 10,
           "ingested_at": "2026-12-30T16:46:34.446761+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 50,
+          "quotes_total": 50,
+          "quote_pass_rate": 1.0,
+          "validity_index": 72.4,
+          "controversy_index": 86.5,
+          "cohesion": 66.2,
+          "ingested_at": "2026-12-30T18:03:03.022169+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "gemini",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/seasonal_affective_disorder/01_extract_packet.md",
-      "expected_output": "outputs/seasonal_affective_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:46:34.446792+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/seasonal_affective_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/seasonal_affective_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:03.022205+00:00"
     },
     {
       "slug": "agoraphobia",
@@ -672,16 +820,26 @@
           "disciplines_in_packet": 13,
           "scout_landmarks_included": 11,
           "ingested_at": "2026-12-30T15:38:22.656008+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 64,
+          "quotes_total": 64,
+          "quote_pass_rate": 1.0,
+          "validity_index": 59.0,
+          "controversy_index": 87.6,
+          "cohesion": 68.4,
+          "ingested_at": "2026-12-30T18:03:15.876421+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "claude",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/agoraphobia/01_extract_packet.md",
-      "expected_output": "outputs/agoraphobia/01_extractions.json",
-      "updated_at": "2026-12-30T15:38:22.656039+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/agoraphobia/02_synthesis_packet.md",
+      "expected_output": "outputs/agoraphobia/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:15.876447+00:00"
     },
     {
       "slug": "separation_anxiety_disorder",
@@ -703,16 +861,26 @@
           "disciplines_in_packet": 16,
           "scout_landmarks_included": 17,
           "ingested_at": "2026-12-30T16:46:39.371534+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 47,
+          "quotes_total": 47,
+          "quote_pass_rate": 1.0,
+          "validity_index": 76.7,
+          "controversy_index": 89.5,
+          "cohesion": 76.5,
+          "ingested_at": "2026-12-30T18:03:22.044113+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "gemini",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/separation_anxiety_disorder/01_extract_packet.md",
-      "expected_output": "outputs/separation_anxiety_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:46:39.371592+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/separation_anxiety_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/separation_anxiety_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:22.044138+00:00"
     },
     {
       "slug": "excoriation_disorder",
@@ -734,16 +902,26 @@
           "disciplines_in_packet": 14,
           "scout_landmarks_included": 9,
           "ingested_at": "2026-12-30T15:38:25.983151+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 69,
+          "quotes_total": 69,
+          "quote_pass_rate": 1.0,
+          "validity_index": 71.1,
+          "controversy_index": 89.5,
+          "cohesion": 70.6,
+          "ingested_at": "2026-12-30T18:03:27.880420+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "claude",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/excoriation_disorder/01_extract_packet.md",
-      "expected_output": "outputs/excoriation_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T15:38:25.983182+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/excoriation_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/excoriation_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:27.880484+00:00"
     },
     {
       "slug": "illness_anxiety_disorder",
@@ -765,16 +943,26 @@
           "disciplines_in_packet": 16,
           "scout_landmarks_included": 14,
           "ingested_at": "2026-12-30T16:46:51.941691+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 53,
+          "quotes_total": 53,
+          "quote_pass_rate": 1.0,
+          "validity_index": 73.3,
+          "controversy_index": 82.2,
+          "cohesion": 65.4,
+          "ingested_at": "2026-12-30T18:03:35.215362+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "gemini",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/illness_anxiety_disorder/01_extract_packet.md",
-      "expected_output": "outputs/illness_anxiety_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:46:51.941723+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/illness_anxiety_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/illness_anxiety_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:35.215390+00:00"
     },
     {
       "slug": "peripartum_postpartum_depression",
@@ -796,16 +984,26 @@
           "disciplines_in_packet": 16,
           "scout_landmarks_included": 9,
           "ingested_at": "2026-12-30T15:38:29.560415+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 79,
+          "quotes_total": 79,
+          "quote_pass_rate": 1.0,
+          "validity_index": 74.9,
+          "controversy_index": 89.1,
+          "cohesion": 65.7,
+          "ingested_at": "2026-12-30T18:03:42.060036+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "claude",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/peripartum_postpartum_depression/01_extract_packet.md",
-      "expected_output": "outputs/peripartum_postpartum_depression/01_extractions.json",
-      "updated_at": "2026-12-30T15:38:29.560447+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/peripartum_postpartum_depression/02_synthesis_packet.md",
+      "expected_output": "outputs/peripartum_postpartum_depression/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:42.060063+00:00"
     },
     {
       "slug": "narcissistic_personality_disorder",
@@ -858,16 +1056,26 @@
           "disciplines_in_packet": 10,
           "scout_landmarks_included": 7,
           "ingested_at": "2026-12-30T15:38:32.796702+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 79,
+          "quotes_total": 79,
+          "quote_pass_rate": 1.0,
+          "validity_index": 73.3,
+          "controversy_index": 86.5,
+          "cohesion": 59.6,
+          "ingested_at": "2026-12-30T18:03:49.099172+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "claude",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/acute_stress_disorder/01_extract_packet.md",
-      "expected_output": "outputs/acute_stress_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T15:38:32.796735+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/acute_stress_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/acute_stress_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:49.099274+00:00"
     },
     {
       "slug": "trichotillomania",
@@ -920,16 +1128,26 @@
           "disciplines_in_packet": 15,
           "scout_landmarks_included": 12,
           "ingested_at": "2026-12-30T16:47:03.816037+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 73,
+          "quotes_total": 73,
+          "quote_pass_rate": 1.0,
+          "validity_index": 77.7,
+          "controversy_index": 91.0,
+          "cohesion": 68.3,
+          "ingested_at": "2026-12-30T18:03:57.800251+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "claude",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/depersonalization_derealization_disorder/01_extract_packet.md",
-      "expected_output": "outputs/depersonalization_derealization_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:47:03.816068+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/depersonalization_derealization_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/depersonalization_derealization_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:03:57.800275+00:00"
     },
     {
       "slug": "disruptive_mood_dysregulation_disorder",
@@ -982,16 +1200,26 @@
           "disciplines_in_packet": 13,
           "scout_landmarks_included": 7,
           "ingested_at": "2026-12-30T16:47:10.129550+00:00"
+        },
+        "extract": {
+          "extractions": 44,
+          "quotes_verified": 80,
+          "quotes_total": 80,
+          "quote_pass_rate": 1.0,
+          "validity_index": 73.7,
+          "controversy_index": 88.0,
+          "cohesion": 69.3,
+          "ingested_at": "2026-12-30T18:04:05.199922+00:00"
         }
       },
       "last_error": null,
-      "stage": "extract",
+      "stage": "synthesize",
       "assigned_to": "claude",
-      "priority_rank": 5,
-      "quota_points": 3.0,
-      "packet_file": "packets/schizotypal_personality_disorder/01_extract_packet.md",
-      "expected_output": "outputs/schizotypal_personality_disorder/01_extractions.json",
-      "updated_at": "2026-12-30T16:47:10.129582+00:00"
+      "priority_rank": 4,
+      "quota_points": 2.0,
+      "packet_file": "packets/schizotypal_personality_disorder/02_synthesis_packet.md",
+      "expected_output": "outputs/schizotypal_personality_disorder/02_hub_draft.json",
+      "updated_at": "2026-12-30T18:04:05.199959+00:00"
     },
     {
       "slug": "dissociative_identity_disorder",
@@ -1123,16 +1351,30 @@
       "wave": "wave3",
       "author_model": "gemini",
       "auditor_model": "claude",
-      "papers_surveyed": 103,
-      "metrics": {},
+      "papers_surveyed": 121,
+      "metrics": {
+        "scout": {
+          "slug": "schizoid_personality_disorder",
+          "recommended": 19,
+          "added": 18,
+          "verified_via_api": 9,
+          "verified_via_epmc": 9,
+          "skipped_duplicates": 1,
+          "new_total_papers": 121,
+          "core_packet_size": 44,
+          "disciplines_in_packet": 11,
+          "scout_landmarks_included": 14,
+          "ingested_at": "2026-12-30T18:04:09.481468+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "gemini",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/schizoid_personality_disorder/00_scout_packet.md",
-      "expected_output": "outputs/schizoid_personality_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.024797+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/schizoid_personality_disorder/01_extract_packet.md",
+      "expected_output": "outputs/schizoid_personality_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:09.481497+00:00"
     },
     {
       "slug": "dissociative_amnesia",
@@ -1171,16 +1413,30 @@
       "wave": "wave3",
       "author_model": "gemini",
       "auditor_model": "claude",
-      "papers_surveyed": 280,
-      "metrics": {},
+      "papers_surveyed": 297,
+      "metrics": {
+        "scout": {
+          "slug": "gambling_disorder",
+          "recommended": 17,
+          "added": 17,
+          "verified_via_api": 14,
+          "verified_via_epmc": 14,
+          "skipped_duplicates": 0,
+          "new_total_papers": 297,
+          "core_packet_size": 44,
+          "disciplines_in_packet": 17,
+          "scout_landmarks_included": 16,
+          "ingested_at": "2026-12-30T18:04:15.615767+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "gemini",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/gambling_disorder/00_scout_packet.md",
-      "expected_output": "outputs/gambling_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.039214+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/gambling_disorder/01_extract_packet.md",
+      "expected_output": "outputs/gambling_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:15.615810+00:00"
     },
     {
       "slug": "arfid",
@@ -1219,16 +1475,30 @@
       "wave": "wave3",
       "author_model": "gemini",
       "auditor_model": "claude",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 59,
+      "metrics": {
+        "scout": {
+          "slug": "histrionic_personality_disorder",
+          "recommended": 16,
+          "added": 15,
+          "verified_via_api": 11,
+          "verified_via_epmc": 11,
+          "skipped_duplicates": 1,
+          "new_total_papers": 59,
+          "core_packet_size": 28,
+          "disciplines_in_packet": 9,
+          "scout_landmarks_included": 10,
+          "ingested_at": "2026-12-30T18:04:20.291615+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "gemini",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/histrionic_personality_disorder/00_scout_packet.md",
-      "expected_output": "outputs/histrionic_personality_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.060529+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/histrionic_personality_disorder/01_extract_packet.md",
+      "expected_output": "outputs/histrionic_personality_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:20.291653+00:00"
     },
     {
       "slug": "stimulant_use_disorder",
@@ -1267,16 +1537,30 @@
       "wave": "wave3",
       "author_model": "gemini",
       "auditor_model": "claude",
-      "papers_surveyed": 42,
-      "metrics": {},
+      "papers_surveyed": 62,
+      "metrics": {
+        "scout": {
+          "slug": "cyclothymic_disorder",
+          "recommended": 20,
+          "added": 20,
+          "verified_via_api": 20,
+          "verified_via_epmc": 20,
+          "skipped_duplicates": 0,
+          "new_total_papers": 62,
+          "core_packet_size": 27,
+          "disciplines_in_packet": 11,
+          "scout_landmarks_included": 18,
+          "ingested_at": "2026-12-30T18:04:28.099160+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "gemini",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/cyclothymic_disorder/00_scout_packet.md",
-      "expected_output": "outputs/cyclothymic_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.068015+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/cyclothymic_disorder/01_extract_packet.md",
+      "expected_output": "outputs/cyclothymic_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:28.099188+00:00"
     },
     {
       "slug": "dependent_personality_disorder",
@@ -1315,16 +1599,30 @@
       "wave": "wave3",
       "author_model": "gemini",
       "auditor_model": "claude",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 64,
+      "metrics": {
+        "scout": {
+          "slug": "delirium",
+          "recommended": 20,
+          "added": 20,
+          "verified_via_api": 19,
+          "verified_via_epmc": 19,
+          "skipped_duplicates": 0,
+          "new_total_papers": 64,
+          "core_packet_size": 41,
+          "disciplines_in_packet": 16,
+          "scout_landmarks_included": 20,
+          "ingested_at": "2026-12-30T18:04:34.361891+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "gemini",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/delirium/00_scout_packet.md",
-      "expected_output": "outputs/delirium/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.076355+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/delirium/01_extract_packet.md",
+      "expected_output": "outputs/delirium/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:34.361920+00:00"
     },
     {
       "slug": "tourette_disorder",
@@ -1332,16 +1630,30 @@
       "wave": "wave3",
       "author_model": "claude",
       "auditor_model": "gemini",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 64,
+      "metrics": {
+        "scout": {
+          "slug": "tourette_disorder",
+          "recommended": 20,
+          "added": 20,
+          "verified_via_api": 16,
+          "verified_via_epmc": 16,
+          "skipped_duplicates": 0,
+          "new_total_papers": 64,
+          "core_packet_size": 43,
+          "disciplines_in_packet": 16,
+          "scout_landmarks_included": 20,
+          "ingested_at": "2026-12-30T18:04:39.391573+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "claude",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/tourette_disorder/00_scout_packet.md",
-      "expected_output": "outputs/tourette_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.080055+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/tourette_disorder/01_extract_packet.md",
+      "expected_output": "outputs/tourette_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:39.391604+00:00"
     },
     {
       "slug": "sedative_hypnotic_use_disorder",
@@ -1349,16 +1661,30 @@
       "wave": "wave3",
       "author_model": "gemini",
       "auditor_model": "claude",
-      "papers_surveyed": 42,
-      "metrics": {},
+      "papers_surveyed": 62,
+      "metrics": {
+        "scout": {
+          "slug": "sedative_hypnotic_use_disorder",
+          "recommended": 20,
+          "added": 20,
+          "verified_via_api": 18,
+          "verified_via_epmc": 18,
+          "skipped_duplicates": 0,
+          "new_total_papers": 62,
+          "core_packet_size": 44,
+          "disciplines_in_packet": 15,
+          "scout_landmarks_included": 16,
+          "ingested_at": "2026-12-30T18:04:45.107170+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "gemini",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/sedative_hypnotic_use_disorder/00_scout_packet.md",
-      "expected_output": "outputs/sedative_hypnotic_use_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.084825+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/sedative_hypnotic_use_disorder/01_extract_packet.md",
+      "expected_output": "outputs/sedative_hypnotic_use_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:45.107199+00:00"
     },
     {
       "slug": "kleptomania",
@@ -1366,16 +1692,30 @@
       "wave": "wave3",
       "author_model": "claude",
       "auditor_model": "gemini",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 64,
+      "metrics": {
+        "scout": {
+          "slug": "kleptomania",
+          "recommended": 20,
+          "added": 20,
+          "verified_via_api": 14,
+          "verified_via_epmc": 14,
+          "skipped_duplicates": 0,
+          "new_total_papers": 64,
+          "core_packet_size": 35,
+          "disciplines_in_packet": 13,
+          "scout_landmarks_included": 16,
+          "ingested_at": "2026-12-30T18:04:49.341356+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "claude",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/kleptomania/00_scout_packet.md",
-      "expected_output": "outputs/kleptomania/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.088472+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/kleptomania/01_extract_packet.md",
+      "expected_output": "outputs/kleptomania/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:49.341396+00:00"
     },
     {
       "slug": "gender_dysphoria",
@@ -1400,16 +1740,30 @@
       "wave": "wave3",
       "author_model": "claude",
       "auditor_model": "gemini",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 60,
+      "metrics": {
+        "scout": {
+          "slug": "vascular_neurocognitive_disorder",
+          "recommended": 16,
+          "added": 16,
+          "verified_via_api": 14,
+          "verified_via_epmc": 14,
+          "skipped_duplicates": 0,
+          "new_total_papers": 60,
+          "core_packet_size": 44,
+          "disciplines_in_packet": 14,
+          "scout_landmarks_included": 16,
+          "ingested_at": "2026-12-30T18:04:54.354975+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "claude",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/vascular_neurocognitive_disorder/00_scout_packet.md",
-      "expected_output": "outputs/vascular_neurocognitive_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.095691+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/vascular_neurocognitive_disorder/01_extract_packet.md",
+      "expected_output": "outputs/vascular_neurocognitive_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:54.355004+00:00"
     },
     {
       "slug": "selective_mutism",
@@ -1434,16 +1788,30 @@
       "wave": "wave3",
       "author_model": "claude",
       "auditor_model": "gemini",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 60,
+      "metrics": {
+        "scout": {
+          "slug": "schizoaffective_disorder",
+          "recommended": 16,
+          "added": 16,
+          "verified_via_api": 13,
+          "verified_via_epmc": 13,
+          "skipped_duplicates": 0,
+          "new_total_papers": 60,
+          "core_packet_size": 28,
+          "disciplines_in_packet": 11,
+          "scout_landmarks_included": 16,
+          "ingested_at": "2026-12-30T18:04:58.559626+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "claude",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/schizoaffective_disorder/00_scout_packet.md",
-      "expected_output": "outputs/schizoaffective_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.103345+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/schizoaffective_disorder/01_extract_packet.md",
+      "expected_output": "outputs/schizoaffective_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:04:58.559657+00:00"
     },
     {
       "slug": "functional_neurological_disorder",
@@ -1468,16 +1836,30 @@
       "wave": "wave4",
       "author_model": "claude",
       "auditor_model": "gemini",
-      "papers_surveyed": 44,
-      "metrics": {},
+      "papers_surveyed": 64,
+      "metrics": {
+        "scout": {
+          "slug": "delusional_disorder",
+          "recommended": 20,
+          "added": 20,
+          "verified_via_api": 18,
+          "verified_via_epmc": 18,
+          "skipped_duplicates": 0,
+          "new_total_papers": 64,
+          "core_packet_size": 30,
+          "disciplines_in_packet": 15,
+          "scout_landmarks_included": 17,
+          "ingested_at": "2026-12-30T18:05:04.507106+00:00"
+        }
+      },
       "last_error": null,
-      "stage": "scout",
+      "stage": "extract",
       "assigned_to": "claude",
-      "priority_rank": 6,
-      "quota_points": 1.0,
-      "packet_file": "packets/delusional_disorder/00_scout_packet.md",
-      "expected_output": "outputs/delusional_disorder/00_scout.json",
-      "updated_at": "2026-12-30T10:15:54.110614+00:00"
+      "priority_rank": 5,
+      "quota_points": 3.0,
+      "packet_file": "packets/delusional_disorder/01_extract_packet.md",
+      "expected_output": "outputs/delusional_disorder/01_extractions.json",
+      "updated_at": "2026-12-30T18:05:04.507140+00:00"
     },
     {
       "slug": "reactive_attachment_disorder",
@@ -1857,12 +2239,13 @@
   "summary": {
     "total_items": 71,
     "by_stage": {
+      "audit": 12,
       "synthesize": 12,
-      "extract": 23,
-      "scout": 36
+      "extract": 22,
+      "scout": 25
     },
-    "ready_for_claude": 36,
-    "ready_for_gemini": 35,
+    "ready_for_claude": 32,
+    "ready_for_gemini": 39,
     "awaiting_backend_advance": 0,
     "ready_to_publish": 0,
     "published": 0,

@@ -1,0 +1,321 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 0,
+  "overview_md": "Developmental coordination disorder (DCD) has a well-replicated behavioural signature and an unsettled explanation. A meta-analysis of 129 studies found a moderate to large generalized performance deficit and proposed disrupted predictive control of action as a possible core [P-0DE0A6B52D]; a later synthesis of 100 papers still describes the neurocognitive basis as a matter of continued debate [P-2B1F1456F3]. This hub surveys 288 papers, of which 44 were deep-extracted. The corpus-derived Validity Index is 76.8 and the Controversy Index 53.2; both describe this literature, not the biological truth of the category.\n\nGroup differences do not settle where the boundary lies. Around half of children initially diagnosed with DCD kept the diagnosis at two-year follow-up in one cohort [P-DAF4B34839]. A UK study applying DSM-IV criteria, including impact on daily living, found a prevalence of 1.7% [P-30BAFC5741], whereas a meta-analysis pooled 5% [P-ECDB382404]. Swedish twin data attributed 70% (95% CI 35-83) of variation in DCD liability to genetic effects but also found genetic overlap with autism, prompting caution about diagnostic entities [P-14E00247C7]. The first genome-wide study of motor coordination (N = 4542) found no genome-wide significant variant [P-587DC76DD6]. That null does not show that common variants are unimportant.\n\nAcross the 44 deep-extracted papers, framing averages 45.7% biological, 31.3% psychological and 23.0% social. The split depends on who is asking: the 11 biological-approach papers average 68.7% biological content, and the 6 philosophical-approach papers average 20.5%. Risk evidence itself crosses these lines, since DCD is more common after extremely preterm birth [P-958AB6634D] and in families of lower socioeconomic background [P-30BAFC5741]. Discipline-level citation cohesion is 74.3 and approach-level cohesion 50.3. No history of psychiatry, bioethics or law, or critical psychiatry paper was surveyed, and the single psychopharmacology paper was not deep-extracted. Among 275 papers with known geography, 89.8% come from WEIRD settings, although studies from Hong Kong [P-90B089F56E] and Uzbekistan [P-9432F0AC3C] begin to widen the base.\n\nThe mainstream view, a neurodevelopmental motor disorder treatable with motor-based practice, has real support: 32 randomised trials gave a pooled gain in motor skills (g = 1.00; 95% CI 0.48 to 1.52), but no improvement in participation [P-66D8DF00EB]. That gap is where qualitative work presses hardest. Children describe a mismatch between their abilities and performance norms [P-E0B3A3AE26], and young adults describe activities that demand constant effort and bring stress and shame [P-7DFF9A642D]. Three UK doctors with dyspraxia went further, treating it as a positive part of identity [P-7F7790A63C]. This \"difference view\" rests on very small samples, but it asks a question the motor trials do not: whether better movement scores are the outcome that matters most.",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "The group-level motor deficit is well replicated: 129 studies showed a moderate to large generalized performance deficit [P-0DE0A6B52D], and balance scores were significantly worse than in typically developing peers (mean SMD 1.63; 95% CI 1.30 to 1.97) [P-09946C900C]. Mechanism is less secure, because deficits were often moderated by task type and difficulty [P-36ABBDC5BD] and the neurocognitive basis remains debated [P-2B1F1456F3]. The Validity Index of 76.8 is a corpus-derived indicator, not a measure of biological truth.",
+      "citations": [
+        "P-0DE0A6B52D",
+        "P-09946C900C",
+        "P-36ABBDC5BD",
+        "P-2B1F1456F3"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "One dispute is about the label: a 1995 paper asked whether DCD, clumsiness, developmental dyspraxia and sensory integrative dysfunction are equivalent [P-7C30615EAA], and Australian respondents in 2021 were still more familiar with 'dyspraxia' than with DCD [P-BD5CE36208]. A second concerns whether process-oriented therapy works, with one review recommending against it for motor performance [P-CAEAED9C85] and a later one calling the evidence inconclusive because few studies were included [P-66D8DF00EB]. The corpus-derived Controversy Index is 53.2.",
+      "citations": [
+        "P-7C30615EAA",
+        "P-BD5CE36208",
+        "P-CAEAED9C85",
+        "P-66D8DF00EB"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "Over the 44 deep-extracted papers, content averages 45.7% biological, 31.3% psychological and 23.0% social; this describes how the papers frame DCD, not what causes it. Twin data support substantial heritability [P-14E00247C7], and extremely preterm birth carries a markedly higher rate (37.1% versus 5.5% in term-born controls) [P-958AB6634D], while lower socioeconomic background also raises risk [P-30BAFC5741]. A review holds that environmental risks probably interplay with genetic factors that are not yet sufficiently identified [P-FBFF9B56AE].",
+      "citations": [
+        "P-14E00247C7",
+        "P-958AB6634D",
+        "P-30BAFC5741",
+        "P-FBFF9B56AE"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "A 2007 review presents DCD as a long-recognised condition under a newer name [P-DE0AA6E355]. No history-of-psychiatry paper was surveyed, and only 1 deep-extracted paper predates 2000, so this corpus cannot support a claim about how biological or social framing has shifted. On individual trajectories, a small study found that adults with DCD still performed worse than matched controls across all motor tasks [P-35C4276D32], although about half of diagnosed children in another cohort no longer had the same diagnosis after two years [P-DAF4B34839].",
+      "citations": [
+        "P-DE0AA6E355",
+        "P-35C4276D32",
+        "P-DAF4B34839"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "DCD meets mental health at a consistent point: all six studies in one review found more anxiety and depression symptoms than in typically developing peers [P-2FDCDCE5BD]. Its interface with schools and clinics is weaker, since little is known about it among child healthcare and education professionals [P-6701E400C8]. Discipline-level citation cohesion is 74.3, but approach-level cohesion is 50.3, which suggests that ties between the broad approaches are looser than ties between individual disciplines.",
+      "citations": [
+        "P-2FDCDCE5BD",
+        "P-6701E400C8"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 28 were coded as mainstream consensus and 16 as active debate; none was coded as fringe. The main alternatives are a transdiagnostic account in which neurodivergent traits share one general factor plus condition-specific factors [P-525C9584B5] and a 'difference view' of dyspraxia as a positive aspect of identity [P-7F7790A63C]. Neither disputes that motor difficulty exists, so neither should be grouped with discredited ideas.",
+      "citations": [
+        "P-525C9584B5",
+        "P-7F7790A63C"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "Diagnostic boundaries move with criteria and time: prevalence was 1.7% when DSM-IV criteria including daily-life impact were applied [P-30BAFC5741], and about half of initial diagnoses persisted at two years [P-DAF4B34839]. Genetic variance for autism spectrum disorders was partly shared with DCD, ADHD and tic disorder [P-14E00247C7]. Comorbid disorders also seem to contribute to verbal working memory findings attributed to DCD [P-A533F37BB1].",
+      "citations": [
+        "P-30BAFC5741",
+        "P-DAF4B34839",
+        "P-14E00247C7",
+        "P-A533F37BB1"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "The corpus is broad but shallowly read: 6.9% of the 288 surveyed papers are held in full text, and only 4 of the 44 deep extractions used full text. Reviewers advise caution about pooled motor effects because of varied methodological quality and large confidence intervals in some studies [P-23946AECC6]. The motor-coordination GWAS (N = 4542) had no genome-wide significant result and its candidate genes need validation [P-587DC76DD6], so it neither identifies nor excludes a common-variant contribution.",
+      "citations": [
+        "P-23946AECC6",
+        "P-587DC76DD6"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Motor-based interventions improve motor skills, with pooled estimates ranging from moderate (g = .63; 95% CI .31-.94) [P-55DDD2022C] to large (g = 1.00; 95% CI 0.48 to 1.52) [P-66D8DF00EB]. The latter review found no improvement in participation and no statistically significant psychosocial effect [P-66D8DF00EB], which is not proof that such benefits are impossible. Evidence on video games is mixed [P-B57EBF6107], and methylphenidate was examined in only three studies in one review, which judged evidence on chemical supplements insufficient for a recommendation [P-CAEAED9C85].",
+      "citations": [
+        "P-55DDD2022C",
+        "P-66D8DF00EB",
+        "P-B57EBF6107",
+        "P-CAEAED9C85"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "A meta-analysis pooled prevalence at 5%, with 7% in boys (95% CI 4%-10%) and 4% in girls (95% CI 3%-7%), and subgroup figures of 4% in Asia, 2% in Europe and 6% in North America [P-ECDB382404]; overlapping sex intervals and differing methods argue against a cultural or biological reading of these gaps. Of 275 surveyed papers with known geography, 89.8% are WEIRD and only 3 come from Sub-Saharan Africa. An Uzbek adaptation of an adult checklist still needs confirmed cut-off scores [P-9432F0AC3C].",
+      "citations": [
+        "P-ECDB382404",
+        "P-9432F0AC3C"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "Ten young adults described the social environment as both a source of criticism and a source of support [P-7DFF9A642D], and a synthesis of 15 studies with children linked negative self-appraisal to a mismatch with performance norms [P-E0B3A3AE26]. Caregivers also doubt clinical recognition: only 16% were confident that a physician would diagnose accurately and in time [P-BD5CE36208]. The parent perspective has been described as often overlooked in research and practice [P-6F6B40F68F], and these qualitative samples are small.",
+      "citations": [
+        "P-7DFF9A642D",
+        "P-E0B3A3AE26",
+        "P-BD5CE36208",
+        "P-6F6B40F68F"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats DCD as a neurodevelopmental disorder defined by impaired motor skill with functional consequences, and studies its co-occurring anxiety and depression symptoms [P-2FDCDCE5BD]. The 78 surveyed papers include 5 deep-extracted ones, averaging 56.0% biological, 30.6% psychological and 13.4% social content.",
+      "primary_methods": "Systematic reviews and meta-analyses of clinical samples, standardized motor tests and intervention trials [P-66D8DF00EB] [P-09946C900C].",
+      "blind_spots": "Pooled motor scores can look like recovery while participation is unchanged [P-66D8DF00EB]. A category-first approach also tends to hide how far the environment sets the threshold for impairment.",
+      "key_citations": [
+        "P-2FDCDCE5BD",
+        "P-66D8DF00EB",
+        "P-09946C900C",
+        "P-DE0AA6E355",
+        "P-23946AECC6"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience frames DCD as a disturbance of anticipatory or predictive control, motor learning and cognitive control [P-36ABBDC5BD]. The 67 surveyed papers include 3 deep-extracted ones, averaging 70.0% biological, 27.3% psychological and 2.7% social content.",
+      "primary_methods": "Case-control performance tasks and neuroimaging, combined through systematic review and meta-analysis [P-0DE0A6B52D] [P-2B1F1456F3].",
+      "blind_spots": "Only fifteen neuroimaging studies appeared in one review of 106 [P-36ABBDC5BD]. Group-average brain differences do not say whether a given child is impaired in daily life, and social context is almost absent from this framing.",
+      "key_citations": [
+        "P-36ABBDC5BD",
+        "P-0DE0A6B52D",
+        "P-2B1F1456F3"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics places DCD within a shared neurodevelopmental liability, with 70% (95% CI 35-83) of liability variation attributed to genetic effects in Swedish twins [P-14E00247C7]. The 6 surveyed papers include 3 deep-extracted ones, averaging 88.7% biological content, and one of those concerns an EEG trait in rolandic epilepsy, not DCD [P-16CA829EAB].",
+      "primary_methods": "Twin modelling, linkage analysis and genome-wide association [P-587DC76DD6].",
+      "blind_spots": "Heritability describes variation in a studied population and does not name mechanisms or rule out environmental effects. The available GWAS measured motor coordination, not diagnosed DCD, and was modest in size [P-587DC76DD6].",
+      "key_citations": [
+        "P-14E00247C7",
+        "P-16CA829EAB",
+        "P-587DC76DD6"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology focuses on what can be changed, especially task-oriented and cognitive strategies for learning everyday skills [P-CAEAED9C85] [P-FAF18FF9B2]. The 17 surveyed papers include 7 deep-extracted ones, averaging 42.1% biological, 43.6% psychological and 14.3% social content.",
+      "primary_methods": "Intervention trials, meta-analyses and questionnaire validation [P-55DDD2022C] [P-9432F0AC3C].",
+      "blind_spots": "Quality of life was measured as an outcome in only one of 41 reviewed articles [P-3A18716C65], so the field knows more about skill than about whether life improves.",
+      "key_citations": [
+        "P-CAEAED9C85",
+        "P-FAF18FF9B2",
+        "P-55DDD2022C",
+        "P-9432F0AC3C",
+        "P-3A18716C65",
+        "P-525C9584B5"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology asks whether executive functions form part of DCD, and one review of 41 studies reports weaknesses in inhibitory control, working memory and planning [P-A533F37BB1]. The 17 surveyed papers include 4 deep-extracted ones, averaging 56.2% biological, 38.8% psychological and 5.0% social content.",
+      "primary_methods": "Laboratory tasks, matched controls and systematic review [P-35C4276D32] [P-86E70E5A55].",
+      "blind_spots": "Laboratory scores may absorb the effects of comorbid conditions [P-A533F37BB1], and evidence linking motor skill to executive function in DCD is limited [P-86E70E5A55].",
+      "key_citations": [
+        "P-A533F37BB1",
+        "P-35C4276D32",
+        "P-86E70E5A55",
+        "P-FBFF9B56AE"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental psychology reads DCD as a pathway in which early motor and play concerns can give way to academic, peer and self-esteem problems [P-DD6826B917]. The 34 surveyed papers include 4 deep-extracted ones, averaging 51.3% biological, 31.2% psychological and 17.5% social content.",
+      "primary_methods": "Follow-up of diagnosed children, parent interviews and reviews of preterm cohorts [P-DAF4B34839] [P-DED390B36F].",
+      "blind_spots": "Two-year follow-up [P-DAF4B34839] cannot describe adult life, and parents' retrospective accounts may differ from what children themselves would report.",
+      "key_citations": [
+        "P-DD6826B917",
+        "P-DAF4B34839",
+        "P-DED390B36F"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology treats DCD as a countable condition whose rate depends on criteria and population, from 1.7% under strict UK criteria [P-30BAFC5741] to a pooled 5% [P-ECDB382404]. The 49 surveyed papers include 4 deep-extracted ones, averaging 55.0% biological, 20.0% psychological and 25.0% social content.",
+      "primary_methods": "Population cohorts, controlled follow-up and prevalence meta-analysis [P-958AB6634D] [P-BAD222A1D8].",
+      "blind_spots": "Counting cases assumes the threshold is already settled. Poor adult outcomes in a combined ADHD/DCD group (58% versus 13%) [P-BAD222A1D8] cannot be assigned to DCD alone.",
+      "key_citations": [
+        "P-30BAFC5741",
+        "P-ECDB382404",
+        "P-958AB6634D",
+        "P-BAD222A1D8"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health frames DCD as a recognition and service problem: about half of 494 surveyed Australians knew the term [P-BD5CE36208]. The 5 surveyed papers include 4 deep-extracted ones, averaging 28.8% biological, 30.0% psychological and 41.2% social content.",
+      "primary_methods": "Awareness surveys of families, teachers and clinicians, plus trial protocols [P-4D509656E9] [P-868175B4C7].",
+      "blind_spots": "Awareness campaigns tend to assume that more diagnosis is beneficial, and do not test whether labelling helps the child. Surveys may also over-represent people already interested in the condition.",
+      "key_citations": [
+        "P-BD5CE36208",
+        "P-4D509656E9",
+        "P-868175B4C7",
+        "P-6701E400C8",
+        "P-DB7DCF2FA6"
+      ]
+    },
+    {
+      "discipline": "sociology",
+      "framing": "Sociology locates much of the difficulty in stigma and institutions, as when parents saw impairments restricting children's participation in society [P-E5AADDA953]. Both surveyed papers were deep-extracted (n = 2), averaging 12.5% biological, 25.0% psychological and 62.5% social content.",
+      "primary_methods": "Small interview studies with families, adults with dyspraxia and professionals [P-E5AADDA953] [P-A35FC49F7E].",
+      "blind_spots": "Interviews cannot show how common stigma is or how much of the impairment it explains. With two studies, one of them a doctoral thesis, coverage is sparse.",
+      "key_citations": [
+        "P-E5AADDA953",
+        "P-A35FC49F7E"
+      ]
+    },
+    {
+      "discipline": "phenomenology",
+      "framing": "Phenomenological work describes DCD from within, as effort, stress, shame and also pleasure in daily activity [P-7DFF9A642D]. All 3 surveyed papers were deep-extracted, averaging 15.0% biological, 41.7% psychological and 43.3% social content.",
+      "primary_methods": "In-depth interviews with small samples of parents, young adults and doctors [P-6F6B40F68F] [P-7F7790A63C].",
+      "blind_spots": "Samples of 3 to 13 people give depth, not prevalence. Articulate adults and professionals may not speak for people with greater impairment or less access to diagnosis.",
+      "key_citations": [
+        "P-7DFF9A642D",
+        "P-6F6B40F68F",
+        "P-7F7790A63C"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Philosophy of psychiatry asks what the label picks out, including whether DCD, clumsiness and dyspraxia are the same thing [P-7C30615EAA], and whether mental differences should count as disorders at all [P-9ACA0F51E7]. The 4 surveyed papers include 2 deep-extracted ones, averaging 34.0% biological, 33.0% psychological and 33.0% social content.",
+      "primary_methods": "Conceptual analysis and comparison of terminology [P-7C30615EAA].",
+      "blind_spots": "The general argument about mental disorder is not specific to DCD [P-9ACA0F51E7]. Conceptual work can also understate practical needs that a contested label still helps to meet.",
+      "key_citations": [
+        "P-7C30615EAA",
+        "P-9ACA0F51E7"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "Adults with DCD describe effects on care, education, employment and relationships, and often feel isolated and misunderstood [P-384E52A012]. The 2 surveyed papers include 1 deep-extracted one, so its 10.0% biological, 35.0% psychological and 55.0% social split describes a single study.",
+      "primary_methods": "Qualitative interviews about adult life [P-384E52A012].",
+      "blind_spots": "Ten participants cannot represent all adults with DCD [P-384E52A012]. No history of psychiatry, bioethics and law, or critical psychiatry paper was surveyed, so rights, consent and critiques of diagnosis are almost unheard here.",
+      "key_citations": [
+        "P-384E52A012"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Predictive-control (internal modelling) deficit",
+      "tier": "mainstream_consensus",
+      "core_claim": "DCD reflects impaired anticipatory control of movement, so that actions are planned and corrected less efficiently [P-0DE0A6B52D].",
+      "evidence_status": "Meta-analysis of 129 studies supports the pattern and calls it a possible fundamental disruption [P-0DE0A6B52D], and a later review also reports anticipatory-control deficits [P-36ABBDC5BD]. Task type and difficulty often moderate performance, and most evidence compares groups and does not test causation.",
+      "mainstream_response": "It is widely used as a leading hypothesis but not as a complete explanation; one review describes the deficits as probably multifactorial [P-FBFF9B56AE], and debate over the neurocognitive basis continues [P-2B1F1456F3].",
+      "citations": [
+        "P-0DE0A6B52D",
+        "P-36ABBDC5BD",
+        "P-FBFF9B56AE",
+        "P-2B1F1456F3"
+      ]
+    },
+    {
+      "theory_name": "Task-oriented motor learning model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Children with DCD improve when they practise the specific skills they need, more than when therapy targets presumed underlying processes [P-CAEAED9C85].",
+      "evidence_status": "Task-oriented intervention had a strong pooled effect (dw = 0.89) [P-CAEAED9C85], and motor-based trials improved motor skills overall [P-66D8DF00EB]. Study quality varies [P-23946AECC6], and gains did not extend to participation [P-66D8DF00EB].",
+      "mainstream_response": "One review recommends against process-oriented approaches for motor performance [P-CAEAED9C85]; a later one treats the comparison as inconclusive because few process-oriented studies were included [P-66D8DF00EB].",
+      "citations": [
+        "P-CAEAED9C85",
+        "P-66D8DF00EB",
+        "P-23946AECC6"
+      ]
+    },
+    {
+      "theory_name": "Shared neurodevelopmental liability and the N+4 model",
+      "tier": "active_debate",
+      "core_claim": "Neurodevelopmental conditions share a common underlying liability, with DCD traits represented alongside a general factor and condition-specific factors [P-525C9584B5].",
+      "evidence_status": "A sample of 995 UK adults was best described by one general factor and four specific factors [P-525C9584B5], and twin data point to genetic overlap among childhood conditions [P-14E00247C7]. A bifactor fit describes trait covariance and does not by itself establish a single cause.",
+      "mainstream_response": "Researchers in this line urge caution about diagnostic entities [P-14E00247C7], but DCD remains a separate category, and condition-specific factors are part of the model itself [P-525C9584B5].",
+      "citations": [
+        "P-525C9584B5",
+        "P-14E00247C7"
+      ]
+    },
+    {
+      "theory_name": "Difference view of dyspraxia",
+      "tier": "heterodox_minority",
+      "core_claim": "Dyspraxia is a difference and can be a positive part of identity, not simply a medical deficit [P-7F7790A63C].",
+      "evidence_status": "The view was reported by three UK foundation doctors [P-7F7790A63C], and a thesis sets lived experience against dominant biomedical conceptions [P-A35FC49F7E]. This is strong testimony about meaning, but far too narrow to show how widely the view is held.",
+      "mainstream_response": "Mainstream accounts continue to stress functional impairment, such as adults being excluded from important daily activities [P-35C4276D32]. The two positions can coexist where support does not depend on describing the person as defective.",
+      "citations": [
+        "P-7F7790A63C",
+        "P-A35FC49F7E",
+        "P-35C4276D32"
+      ]
+    },
+    {
+      "theory_name": "Stigma and participation model",
+      "tier": "active_debate",
+      "core_claim": "Much of the burden arises where motor difficulty meets performance norms, stigma and unaccommodating settings [P-E5AADDA953] [P-E0B3A3AE26].",
+      "evidence_status": "A meta-ethnography of 15 studies [P-E0B3A3AE26] and a pilot study of 8 parents [P-E5AADDA953] support the account. Qualitative designs cannot measure how much disability is social in origin.",
+      "mainstream_response": "Clinical research records poorer social functioning in most studies [P-3A18716C65] but reports it as an effect of the disorder; the authors of the meta-ethnography want services to address social and attitudinal environments [P-E0B3A3AE26].",
+      "citations": [
+        "P-E5AADDA953",
+        "P-E0B3A3AE26",
+        "P-3A18716C65"
+      ]
+    },
+    {
+      "theory_name": "'Clumsy child' and pre-DCD labels",
+      "tier": "historical",
+      "core_claim": "Earlier terms such as clumsiness, developmental dyspraxia and sensory integrative dysfunction described overlapping groups of children, and may or may not be equivalent to DCD [P-7C30615EAA].",
+      "evidence_status": "A conceptual paper questioned their equivalence and linked confusion across fields to the introduction of the DCD category [P-7C30615EAA]. The corpus contains no dedicated historical study, so the older concepts are seen only second-hand.",
+      "mainstream_response": "A clinical review presents DCD as a newer name for a long-recognised condition and notes continuing variation in terms [P-DE0AA6E355]; every stakeholder group in an Australian survey was more familiar with 'dyspraxia' [P-BD5CE36208].",
+      "citations": [
+        "P-7C30615EAA",
+        "P-DE0AA6E355",
+        "P-BD5CE36208"
+      ]
+    }
+  ]
+}

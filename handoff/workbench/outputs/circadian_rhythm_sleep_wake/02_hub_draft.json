@@ -1,0 +1,304 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 0,
+  "overview_md": "Circadian Rhythm Sleep-Wake Disorders (CRSWD) look, at first, like the clearest biological category in the sleep field. This review surveyed 223 papers and deep-extracted 44. The corpus-derived Validity Index is 76.8 and the corpus-derived Controversy Index is 78.8; both describe this literature and are not measures of biological truth. The standard model defines the disorders as misalignment between the body's internal clock and the external light-dark cycle [P-AC5C69B7CF]. One striking support is a CRY1 gene variant that lengthens the molecular clock's period and is linked to a hereditary form of delayed sleep phase disorder (DSPD) [P-9FC77C1D32].\n\nThe central challenge comes from measurement. Of 182 patients clinically diagnosed with DSPD, 57% had a circadian delay by melatonin onset and 43% did not [P-CBF07692C0]. Frequent relapse after circadian treatment has led researchers to suspect causes beyond clock delay [P-C529CD0446]. Prevalence is similarly unstable: in a New Zealand survey, DSPD ranged from 1.51% to 8.90% depending on the definition used [P-D147C5A808]. Shift work disorder pooled at 26.5% (95% CI 21.0–32.8%) across 29 studies, but with very high heterogeneity (I2 98.5%) [P-FF709E34AA].\n\nAcross the 44 deep-extracted papers, framing averages 59.1% biological, 20.3% psychological and 20.6% social. The 22 biological-approach papers average 81.3% biological, while the 10 social-approach papers average 44.0% social. Interdisciplinary Cohesion is high at 80.0, but it rests on only 80 resolved links, and cohesion between the four broad approaches is much lower at 46.2. This matters because the social environment helps to define the problem. Quick shift changes carried the largest reported risk for shift work disorder in a meta-analysis of nurses [P-578C99409E], and DSPD was more prevalent in deprived areas [P-D147C5A808].\n\nCritical and first-person work asks whose schedule counts as normal. Young people with DSPD describe a delay relative to conventional norms that causes difficulty at school and work [P-37F39A7452]. Skolnik and Abbott argue that ableism shapes how circadian disorders are understood and that delayed types attract greater stigma [P-7BD40D1131]. Sociologists describe a picture that extends within and beyond medicalisation [P-9A650A3D53].\n\nTreatment evidence is real but narrow. Melatonin advanced sleep onset in DSPD without significantly changing wake-up or total sleep time [P-3935231BE7], and the 2015 American guideline left the remaining treatments and populations without a recommendation because data were insufficient or absent [P-626875F6A1]. Among the 197 papers with known geography, 83.8% come from WEIRD institutions, and only two extracted papers come from lived-experience research.",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "The corpus-derived Validity Index is 76.8, reflecting a well-supported clock mechanism but weaker clinical diagnosis. A CRY1 variant with an allele frequency of up to 0.6% lengthens the circadian period and is linked to familial DSPD [P-9FC77C1D32]. Yet 43% of 182 clinically diagnosed DSPD patients showed no circadian delay by melatonin onset [P-CBF07692C0], so the diagnosis and the mechanism do not fully coincide.",
+      "citations": [
+        "P-9FC77C1D32",
+        "P-CBF07692C0"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "The corpus-derived Controversy Index is 78.8. The main scientific dispute is whether delayed sleep is chiefly a clock problem, since relapse after circadian treatment is frequent and other causes have been proposed [P-C529CD0446]. The main social dispute concerns norms: sociologists examine chronobiology's entanglement with medicine [P-9A650A3D53], and others argue that stigma, justice and accommodation belong in care [P-7BD40D1131].",
+      "citations": [
+        "P-C529CD0446",
+        "P-9A650A3D53",
+        "P-7BD40D1131"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "The 44 deep-extracted papers average 59.1% biological, 20.3% psychological and 20.6% social framing, a clear biological tilt in the literature selected. Evidence still points to several levels: CRSWD in visually impaired people was associated with absent light perception but also with unemployment and living alone [P-0B82E75E76]. Evening and night light can alter human rhythms, though its exact relationship to these disorders remains to be established [P-21A8ABC4FA].",
+      "citations": [
+        "P-0B82E75E76",
+        "P-21A8ABC4FA"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "An early clinical description in 1988 covered 22 adolescents who struggled to fall asleep at a socially acceptable time [P-A07C151A2D], followed by a psychiatric journal review in 1995, known here only at citation level [P-03FE18D19A]. A 2024 ethics article argues that medicine has since neglected these disorders [P-7BD40D1131]. With only 2 extracted papers from before 2000, no trend in framing can be drawn.",
+      "citations": [
+        "P-A07C151A2D",
+        "P-03FE18D19A",
+        "P-7BD40D1131"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "Interdisciplinary Cohesion is 80.0, though based on just 80 resolved links, and cohesion between the four broad approaches is 46.2. Clinically, delayed sleep-wake phase disorder is often associated with ADHD, autism, substance use, anxiety and depression, with no rates given [P-597054843D]. Among 202 nurses, those at high risk of shift work disorder had higher depression scores, an association that does not establish cause [P-9FD274A506]. Legal work extends the topic to liability, workplace regulation and disability law [P-93096BE123].",
+      "citations": [
+        "P-597054843D",
+        "P-9FD274A506",
+        "P-93096BE123"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 24 were coded mainstream consensus, 17 active debate, 2 historical and 1 heterodox minority; none was coded fringe. The heterodox paper tests a traditional Chinese formula in a mouse model of Alzheimer's disease, so it offers no evidence of benefit in people [P-0A99D6D163]. The more consequential debate is within the mainstream, over whether insomnia-like cognitive processes help maintain delayed sleep [P-3C7D42C330].",
+      "citations": [
+        "P-0A99D6D163",
+        "P-3C7D42C330"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "The disorders divide into intrinsic types, with an altered internal rhythm, and extrinsic types driven by environment, such as shift work or jet lag [P-E522380E7C]. Boundaries are unstable: DSPD prevalence ranged from 1.51% to 8.90% by definition [P-D147C5A808], and among nurses shift work disorder was 54.2% with scales and questionnaires but 32.9% with ICSD-2 criteria [P-578C99409E]. One field study notes that the criteria for shift work disorder are not particularly specific [P-BDBF314205].",
+      "citations": [
+        "P-E522380E7C",
+        "P-D147C5A808",
+        "P-578C99409E",
+        "P-BDBF314205"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "Only 4 of the 44 deep-extracted papers were read in full text, and 15 report a usable sample size (median 182). Candidate-gene evidence is fragile: a PER3 association rested on 23 patients [P-795A231AF6], and a PER2 variant reached P = 0.026 after six variants were tested [P-42FED2F8BE]. Objective tools are improving, with a two-sample blood test predicting melatonin phase at R2 0.90, but no testing in patients is reported in the text available [P-11F87417F2].",
+      "citations": [
+        "P-795A231AF6",
+        "P-42FED2F8BE",
+        "P-11F87417F2"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Melatonin shortened sleep-onset latency in DSPD by 23.27 minutes (95% CI 4.83–41.72), without significant change in wake-up or total sleep time [P-3935231BE7]. In 49 adolescents, CBT plus bright light left 13% still meeting DSPD criteria against 82% on the waitlist, though dropout was 18% and component effects were not separated [P-8403B3E722]. Guidelines endorse timed melatonin for several groups at second-tier confidence, but recommend against it in elderly people with dementia [P-626875F6A1].",
+      "citations": [
+        "P-3935231BE7",
+        "P-8403B3E722",
+        "P-626875F6A1"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "Among the 197 papers with known geography, 83.8% are from WEIRD institutions. In New Zealand, self-identified DSPD did not differ in prevalence between Māori and non-Māori adults but was higher in more deprived areas [P-D147C5A808]. Occupation and disability also shape risk: pooled shift work disorder prevalence among nurses was 45.5% (95% CI 39.2–51.8%) [P-578C99409E], and CRSWD affected 33.1% of 157 visually impaired Japanese participants [P-0B82E75E76].",
+      "citations": [
+        "P-D147C5A808",
+        "P-578C99409E",
+        "P-0B82E75E76"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "Nine young people with DSPD described coping with varied challenges as their central experience [P-37F39A7452]. Eleven treated with light and melatonin reported an advanced sleep phase and better self-evaluation, but also costs and losses from following the protocol [P-2AC7491620]. Trials rarely capture this: a systematic review found that reporting of light therapy users' experiences, expectations and adverse effects was poor [P-E2A49AB74C].",
+      "citations": [
+        "P-37F39A7452",
+        "P-2AC7491620",
+        "P-E2A49AB74C"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry and sleep medicine treat these conditions as diagnosable disorders with guideline-based care [P-626875F6A1]. The same field also questions whether clock delay alone explains delayed sleep [P-C529CD0446]. (86 surveyed; 5 deep-extracted: 59.0% bio, 26.4% psycho, 14.6% social.)",
+      "primary_methods": "Clinical guidelines, evidence reviews, sleep logs and actigraphy.",
+      "blind_spots": "A diagnosis based on reported sleep timing may not reveal whether the clock is delayed. Actigraphy often differs from patients' logs, and neither shows why a schedule is required [P-21701D33A7].",
+      "key_citations": [
+        "P-626875F6A1",
+        "P-C529CD0446",
+        "P-21701D33A7"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience explains sleep timing through the interaction of circadian and homeostatic regulation, understood conceptually but only in part mechanistically [P-4B1DEB802C]. Evening and night light can shift the system [P-21A8ABC4FA]. (35 surveyed; 5 deep-extracted: 80.4% bio, 11.0% psycho, 8.6% social.)",
+      "primary_methods": "Melatonin timing, polysomnography or actigraphy, light studies and blood biomarkers.",
+      "blind_spots": "Laboratory conditions remove the jobs, homes and school timetables that produce much misalignment. A phase marker measures timing, not distress.",
+      "key_citations": [
+        "P-4B1DEB802C",
+        "P-21A8ABC4FA"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics seeks clock-gene variants behind extreme sleep timing, with a CRY1 variant in familial DSPD as the clearest example here [P-9FC77C1D32]. Common-variant findings, such as PER2 in a Japanese sample, are statistically weaker and not specific to the disorder [P-42FED2F8BE]. (13 surveyed; 6 deep-extracted: 91.8% bio, 3.3% psycho, 4.9% social.)",
+      "primary_methods": "Family studies, candidate-gene association and DNA methylation analysis.",
+      "blind_spots": "Rare familial cases may not represent most patients. Case groups are small, and genes cannot explain why a late rhythm becomes a problem in a given society.",
+      "key_citations": [
+        "P-9FC77C1D32",
+        "P-42FED2F8BE"
+      ]
+    },
+    {
+      "discipline": "psychopharmacology",
+      "framing": "Psychopharmacology aims to resynchronise the clock, chiefly through melatonin and related receptor agonists [P-3935231BE7]. Tasimelteon was the only melatonin agonist approved for a circadian disorder at the time of a 2016 review [P-7B546ED9CD]. (12 surveyed; 6 deep-extracted: 90.2% bio, 5.0% psycho, 4.8% social.)",
+      "primary_methods": "Placebo-controlled trials, meta-analysis and drug reviews.",
+      "blind_spots": "Shifting a biological marker is not the same as improving daily life. The packet gives no numerical results for the tasimelteon trials in totally blind people, so their effect size cannot be stated here [P-06C55BFA98].",
+      "key_citations": [
+        "P-3935231BE7",
+        "P-7B546ED9CD",
+        "P-06C55BFA98"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology adds behaviour, beliefs and mood to the clock model, testing CBT with bright light in adolescents [P-8403B3E722]. It also studies who is vulnerable among shift workers [P-BB6295ED58]. (16 surveyed; 4 deep-extracted: 35.0% bio, 46.3% psycho, 18.7% social.)",
+      "primary_methods": "Randomised trials, questionnaires and systematic review.",
+      "blind_spots": "Focusing on individual vulnerability can draw attention away from rosters and employers. Combined treatments leave it unclear which component works.",
+      "key_citations": [
+        "P-8403B3E722",
+        "P-BB6295ED58"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive work asks whether processes linked with insomnia help to cause or maintain delayed sleep [P-3C7D42C330]. It also reports difficult waking from REM sleep and impaired cognitive function in patients [P-E5584ADD41]. (2 surveyed; 2 deep-extracted: 47.5% bio, 45.0% psycho, 7.5% social.)",
+      "primary_methods": "Cognitive testing, sleep recording and theoretical review.",
+      "blind_spots": "This perspective is very sparse, and both papers are available only at citation level without effect sizes. It can treat late sleep as faulty processing while ignoring schedule demands.",
+      "key_citations": [
+        "P-3C7D42C330",
+        "P-E5584ADD41"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental work presents delayed sleep as a problem that emerges in adolescence and affects school and behaviour [P-A07C151A2D]. Recent studies put adolescent prevalence anywhere from 1% to 16% [P-597054843D]. (5 surveyed; 3 deep-extracted: 46.7% bio, 31.7% psycho, 21.6% social.)",
+      "primary_methods": "Clinical series and paediatric reviews.",
+      "blind_spots": "The broad prevalence range suggests that normal adolescent lateness and disorder are not reliably separated. School start times are rarely questioned in the extracted papers.",
+      "key_citations": [
+        "P-A07C151A2D",
+        "P-597054843D"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology shows how strongly frequency depends on definition, with DSPD ranging from 1.51% to 8.90% in one survey [P-D147C5A808]. For shift work disorder, criteria and sample size partly explain the large differences between studies [P-FF709E34AA]. (43 surveyed; 5 deep-extracted: 38.0% bio, 25.0% psycho, 37.0% social.)",
+      "primary_methods": "Population surveys, occupational cohorts and meta-analysis.",
+      "blind_spots": "Questionnaires rarely measure circadian phase, so they may count tiredness from work as a clock disorder. Three of the five extracted papers concern shift work disorder, leaving rarer types less visible.",
+      "key_citations": [
+        "P-D147C5A808",
+        "P-FF709E34AA"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health treats these disorders as under-recognised conditions tied to work and disability, offering a four-item screening tool for shift workers [P-31826D9675]. In visually impaired people it finds both light perception and social cues relevant [P-0B82E75E76]. (4 surveyed; 3 deep-extracted: 45.0% bio, 20.0% psycho, 35.0% social.)",
+      "primary_methods": "Screening validation and population surveys.",
+      "blind_spots": "Screening identifies affected workers without changing the shifts that affect them. The tool's 62% negative predictive value means that some cases will be missed.",
+      "key_citations": [
+        "P-31826D9675",
+        "P-0B82E75E76"
+      ]
+    },
+    {
+      "discipline": "sociology",
+      "framing": "Sociology asks how chronobiology and medicine together shape ideas of a proper daily rhythm, finding a picture that is wider than medicalisation alone [P-9A650A3D53]. (1 surveyed; 1 deep-extracted: 15.0% bio, 5.0% psycho, 80.0% social.)",
+      "primary_methods": "Theoretical and critical analysis.",
+      "blind_spots": "One paper cannot represent the field, and it does not test how often lateness is wrongly treated as illness. No anthropology paper was found, so cultures with different sleep schedules are absent.",
+      "key_citations": [
+        "P-9A650A3D53"
+      ]
+    },
+    {
+      "discipline": "bioethics_law",
+      "framing": "Legal scholarship examines who is responsible when impaired performance causes harm, covering liability, workers' compensation and disability law [P-93096BE123]. (1 surveyed; 1 deep-extracted: 25.0% bio, 10.0% psycho, 65.0% social.)",
+      "primary_methods": "Doctrinal legal analysis, illustrated with road transport in common law countries.",
+      "blind_spots": "It rests on one undated chapter. Law can treat sleepiness as individual fault or risk without examining how schedules are set.",
+      "key_citations": [
+        "P-93096BE123"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "People with delayed sleep describe being out of step with conventional norms, with consequences for school, work and emotions [P-37F39A7452]. They value treatment gains but also report losses from shifting their rhythm [P-2AC7491620]. (2 surveyed; 2 deep-extracted: 25.0% bio, 37.5% psycho, 37.5% social.)",
+      "primary_methods": "Interview studies with small samples.",
+      "blind_spots": "The two studies involve 9 and 11 young people with delayed sleep and share a lead author. Shift workers and blind people with non-24-hour rhythms are not heard here, and the corpus has no phenomenology or critical psychiatry paper.",
+      "key_citations": [
+        "P-37F39A7452",
+        "P-2AC7491620"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Circadian misalignment model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Symptoms arise when the internal clock is out of step with the external light-dark cycle, so treatment should resynchronise them [P-AC5C69B7CF].",
+      "evidence_status": "Supported by melatonin's effect on circadian phase [P-3935231BE7] and by familial genetic evidence [P-9FC77C1D32]. It fits poorly with the 43% of clinically diagnosed DSPD patients who had no measured delay [P-CBF07692C0].",
+      "mainstream_response": "This is the organising model of the field and of its treatment guideline [P-626875F6A1].",
+      "citations": [
+        "P-AC5C69B7CF",
+        "P-3935231BE7",
+        "P-9FC77C1D32",
+        "P-CBF07692C0",
+        "P-626875F6A1"
+      ]
+    },
+    {
+      "theory_name": "Clock-gene account of delayed sleep",
+      "tier": "active_debate",
+      "core_claim": "Inherited variation in clock genes, such as a CRY1 variant that lengthens the circadian period, causes or predisposes to delayed sleep [P-9FC77C1D32].",
+      "evidence_status": "Strongest for a familial form. Evidence for PER3 rests on 23 patients [P-795A231AF6], and a PER2 variant was present in only 2.5% of patients and also associated with idiopathic hypersomnia [P-42FED2F8BE].",
+      "mainstream_response": "Accepted as part of the explanation; the genetic findings are not presented as a clinical test for most patients.",
+      "citations": [
+        "P-9FC77C1D32",
+        "P-795A231AF6",
+        "P-42FED2F8BE"
+      ]
+    },
+    {
+      "theory_name": "Cognitive-behavioural and insomnia-process model of delayed sleep",
+      "tier": "active_debate",
+      "core_claim": "Processes associated with insomnia may help to cause or maintain delayed sleep, not only a late clock [P-3C7D42C330].",
+      "evidence_status": "Consistent with absent circadian delay in many patients [P-CBF07692C0] and frequent relapse [P-C529CD0446]. The review itself is available only at citation level, and the trial of CBT with bright light did not separate their effects [P-8403B3E722].",
+      "mainstream_response": "Discussed alongside circadian treatment; mainstream reviews recommend multimodal care [P-597054843D].",
+      "citations": [
+        "P-3C7D42C330",
+        "P-CBF07692C0",
+        "P-C529CD0446",
+        "P-8403B3E722",
+        "P-597054843D"
+      ]
+    },
+    {
+      "theory_name": "Work-schedule model of shift work disorder",
+      "tier": "mainstream_consensus",
+      "core_claim": "Shift work disorder is an extrinsic condition produced when work requires sleep and waking at odds with internal rhythms [P-E522380E7C].",
+      "evidence_status": "Prevalence among 1,968 nurses varied from 4.8% to 44.3% by work schedule [P-22FC6B929E], and quick shifts had the largest reported risk association (OR 2.593, 95% CI 1.979–3.397) [P-578C99409E]. Criteria remain unspecific.",
+      "mainstream_response": "Widely accepted, though research also looks at individual factors such as age and morningness, and calls for longitudinal studies [P-BB6295ED58].",
+      "citations": [
+        "P-E522380E7C",
+        "P-22FC6B929E",
+        "P-578C99409E",
+        "P-BB6295ED58"
+      ]
+    },
+    {
+      "theory_name": "Social norms and medicalisation critique",
+      "tier": "active_debate",
+      "core_claim": "Whether a rhythm counts as disordered depends partly on social schedules, and ableism and stigma shape how delayed sleepers are seen [P-7BD40D1131].",
+      "evidence_status": "Conceptual, with support from interviews in which young people describe delay relative to conventional norms [P-37F39A7452]. It does not explain non-24-hour rhythms in totally blind people, where loss of light perception is central.",
+      "mainstream_response": "Partly acknowledged: a sleep physiology review notes that some demand for treatment comes from societal demands to sleep and wake out of step with natural light [P-4B1DEB802C].",
+      "citations": [
+        "P-7BD40D1131",
+        "P-37F39A7452",
+        "P-4B1DEB802C"
+      ]
+    },
+    {
+      "theory_name": "Traditional formula for circadian disruption",
+      "tier": "heterodox_minority",
+      "core_claim": "A traditional Chinese formula, Guben-Jiannao Ye, is proposed to ease circadian and cognitive dysfunction through a cell-signalling pathway [P-0A99D6D163].",
+      "evidence_status": "Evidence consists of a study in genetically modified mice used to model Alzheimer's disease. No human data are presented.",
+      "mainstream_response": "Not part of the guideline-endorsed treatments, which centre on timed melatonin and related circadian therapies [P-626875F6A1].",
+      "citations": [
+        "P-0A99D6D163",
+        "P-626875F6A1"
+      ]
+    }
+  ]
+}

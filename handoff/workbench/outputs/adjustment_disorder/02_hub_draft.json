@@ -1,0 +1,316 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 0,
+  "overview_md": "Adjustment disorder is widely diagnosed and thinly understood. Reviewers describe it as a very common diagnosis for which data about its \"rightful clinical entity\" are lacking [P-CA39C87CD6], and as one that has drawn little academic attention but substantial criticism [P-7E327201C3]. This hub surveys 294 papers, of which 44 were deep-extracted. The corpus-derived Validity Index is 72.2 and the Controversy Index 65.2. Both summarise this literature and are not measures of whether the disorder is real.\n\nThe central problem is a boundary on two sides. On one side lies ordinary distress: critics warn that neglecting context may pathologise normal adaptive processes [P-BAB3039A94], and that excluding \"normal\" stress responses by definition is tautological [P-2ABC51C905]. On the other lies depression. ICD-11 was presented as defining the disorder by explicit symptom groups for the first time, unlike DSM-5 [P-7E327201C3], and a questionnaire built on that definition shows construct validity [P-27A6EF7F54]. Yet rates still depend on exclusion rules: probable adjustment disorder among Taiwanese students fell to 1.96% once probable depression was excluded [P-E74E4E09C4]. Clinicians interviewed about the category nonetheless defended it as a possible safeguard against overdiagnosing depression [P-1FB8333CFE].\n\nAcross the 44 deep-extracted papers, framing averages 30.7% biological, 39.6% psychological and 29.7% social. The balance shifts by approach: the 20 biological-approach papers average 50.4% biological content, and the 9 social-approach papers average 11.7%. Social exposure is prominent in the surveys, which link the disorder to job-related and health-related stressors [P-F02857D25E]. Brain findings are preliminary, with a grey-matter difference in 25 patients [P-223A675A5A] and no significant hippocampal subfield differences between stress-related disorders in soldiers [P-5C3E7BE103]. Discipline-level citation cohesion is 67.8 and approach-level cohesion 50.0.\n\nTreatment evidence has not caught up with clinical use: a review of 29 studies rated the evidence for positive effects as low to very low [P-7EF895085C]. Prognosis is also less benign than the idea of a passing reaction suggests, because many patients keep the diagnosis or receive another one months to years later [P-A2FCB5A524]. Of 250 papers with known geography, 83.6% are WEIRD. No history of psychiatry, bioethics or law, or critical psychiatry paper was surveyed, so the strongest objections to the category appear mostly through psychiatry's own critics. First-person evidence is equally narrow. In one study, four patients who had been diagnosed with both conditions distinguished adjustment disorder, with hope preserved, from the shutdown of major depression [P-BFAC08DE48].",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "ICD-11's explicit symptom groups gave researchers something testable [P-7E327201C3], and factor analysis supported the construct validity of the resulting questionnaire, though its authors advise against clinical use before validation with interviews [P-27A6EF7F54]. In a German sample, a six-factor model fitted best but the factors were highly correlated and not distinguishable [P-1AC77FB57A]. The Validity Index of 72.2 is a corpus-derived indicator, not proof of a distinct entity.",
+      "citations": [
+        "P-7E327201C3",
+        "P-27A6EF7F54",
+        "P-1AC77FB57A"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "The main dispute is where adaptation ends and disorder begins: one author finds little to guide the distinction [P-2ABC51C905], and others warn of pathologising normal adaptive processes [P-BAB3039A94]. Interviewed psychiatrists and psychologists saw the same risk but argued that the label could also protect against overdiagnosis of depression and overuse of antidepressants [P-1FB8333CFE]. The corpus-derived Controversy Index is 65.2.",
+      "citations": [
+        "P-2ABC51C905",
+        "P-BAB3039A94",
+        "P-1FB8333CFE"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "Over the 44 deep-extracted papers, framing averages 30.7% biological, 39.6% psychological and 29.7% social, which describes emphasis in the papers and not causal shares. In a UK survey, cumulative COVID-19-related stressful events were associated with probable ICD-11 adjustment disorder (OR 2.45) [P-8CA8021477]; among adolescents, socioeconomic status, loneliness and resilience were also associated [P-796A7E71D8]. Biological signals come from small comparisons, such as lower grey-matter volume in 25 patients [P-223A675A5A].",
+      "citations": [
+        "P-8CA8021477",
+        "P-796A7E71D8",
+        "P-223A675A5A"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "The condition was formerly called transient situational disturbance and has been presented as a maladaptive but temporary reaction [P-BF89007B5C]. Follow-up complicates the word 'temporary': across 31 studies, many patients kept the diagnosis or received another months to years later [P-A2FCB5A524]. No history-of-psychiatry paper was surveyed and no deep-extracted paper predates 2000, so this corpus cannot trace the older shift in framing.",
+      "citations": [
+        "P-BF89007B5C",
+        "P-A2FCB5A524"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "General medicine is the clearest interface: interview-based prevalence was 19.4% (95% CI 14.5-24.8) in oncology and haematology [P-4A593DC2EB] and 6.9% (95% CI 4.6 to 9.7%) after stroke [P-99070AC00B]. A review reports a strong association with suicidal behaviours in medical settings, but most of its studies were retrospective chart reviews [P-26B4D3E1D8]. The diagnosis also enters legal damage claims, where assessors must separate exaggeration from fabrication [P-4254253AD2].",
+      "citations": [
+        "P-4A593DC2EB",
+        "P-99070AC00B",
+        "P-26B4D3E1D8",
+        "P-4254253AD2"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 23 were coded as mainstream consensus and 21 as active debate, with none coded as fringe. Doubt about the category therefore sits inside the main literature, where authors both call it a diagnosis whose time has come [P-7E327201C3] and fault the way DSM-IV and ICD-10 defined it [P-BAB3039A94]. One paper that uses the phrase 'adjustment disorder' for monoaminergic neurons is a model of depression and is not evidence about this diagnosis [P-79DC91584B].",
+      "citations": [
+        "P-7E327201C3",
+        "P-BAB3039A94",
+        "P-79DC91584B"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "Exclusion rules change who counts: in a Polish pandemic survey 49% reported increased symptoms, but 14% met criteria after co-occurring symptoms were excluded [P-6D7CD28E87]. The ICD-11 questionnaire correlated strongly with depression, anxiety and posttraumatic stress [P-27A6EF7F54]. Subtypes have been criticised for lacking operational clarity [P-BAB3039A94], and Swedish exhaustion disorder shows more severe symptoms than adjustment disorder in every domain measured [P-6AB6BF8468].",
+      "citations": [
+        "P-6D7CD28E87",
+        "P-27A6EF7F54",
+        "P-BAB3039A94",
+        "P-6AB6BF8468"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "Much of the prevalence work rests on self-report and probable cases, as in the 18.2% figure from eleven European countries [P-31C080E74E]. Only three studies in a review of suicidal behaviour used structured diagnostic instruments [P-26B4D3E1D8], and most studies in a large prognosis review had a moderate risk of bias [P-A2FCB5A524]. Just 2 of the 44 deep extractions used full text, so methodological detail is limited here too.",
+      "citations": [
+        "P-31C080E74E",
+        "P-26B4D3E1D8",
+        "P-A2FCB5A524"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Most tested psychological therapies include CBT components, but evidence for all treatments was ranked low to very low by GRADE [P-7EF895085C]. Problem solving therapy shortened time to partial return to work versus non-guideline care (MD -17.00 days; 95% CI -26.48 to -7.52), while CBT did not significantly do so versus no treatment (MD -8.78 days; 95% CI -23.26 to 5.71) in a low-powered analysis [P-BC3A83FB33]. One review says antidepressants are not properly supported and should be avoided [P-CA39C87CD6]; a trial favoured etifoxine over alprazolam but had no placebo group [P-A181C99A0D].",
+      "citations": [
+        "P-7EF895085C",
+        "P-BC3A83FB33",
+        "P-CA39C87CD6",
+        "P-A181C99A0D"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "Probable adjustment disorder was more common in Lithuanian (11.7%) than Japanese (6.9%) adolescents [P-796A7E71D8], and the ICD-11 symptom structure was coherent across three African countries, though replication elsewhere is called for [P-131C834C0A]. Among Lithuanian adults with recent stressors, 16.5% met ICD-11 criteria [P-F02857D25E]. Of 250 surveyed papers with known geography, 83.6% are WEIRD and only 3 come from Sub-Saharan Africa.",
+      "citations": [
+        "P-796A7E71D8",
+        "P-131C834C0A",
+        "P-F02857D25E"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "Four patients who had been diagnosed with both conditions described adjustment disorder as a dynamic reaction with hope preserved, in contrast with the generalized shutdown of major depression [P-BFAC08DE48]. In another study, 16 patients described preoccupations that seemed to overlap with rumination and worry [P-2D3FDAE94D], which supports the ICD-11 focus on preoccupation while questioning how specific it is. These samples are small and clinical, so they say little about people who recover without care.",
+      "citations": [
+        "P-BFAC08DE48",
+        "P-2D3FDAE94D"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats adjustment disorder as a stress-related diagnosis that needs clearer criteria and better separation from depression and normal distress [P-7E327201C3]. The 131 surveyed papers include 11 deep-extracted ones, averaging 24.0% biological, 45.3% psychological and 30.7% social content.",
+      "primary_methods": "Population surveys using ICD-11 criteria, factor analysis and systematic review [P-1AC77FB57A] [P-27A6EF7F54] [P-A2FCB5A524].",
+      "blind_spots": "Refining symptom criteria does not settle whether a proportionate reaction to a bad situation is a disorder. Because the diagnosis often gives way to others, its own course is easily lost from follow-up.",
+      "key_citations": [
+        "P-7E327201C3",
+        "P-1AC77FB57A",
+        "P-27A6EF7F54",
+        "P-A2FCB5A524",
+        "P-CA39C87CD6",
+        "P-26B4D3E1D8"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience looks for biological markers separating adjustment disorder from health or from other stress-related conditions [P-223A675A5A] [P-5C3E7BE103]. The 17 surveyed papers include 5 deep-extracted ones, averaging 84.0% biological, 11.8% psychological and 4.2% social content.",
+      "primary_methods": "Cross-sectional structural and resting-state MRI, and cerebrospinal fluid assays [P-026CB2638B] [P-DC72952845].",
+      "blind_spots": "The stressor that defines the condition is nearly invisible in a scan. Groups are small, two studies sampled soldiers or new recruits [P-5C3E7BE103] [P-026CB2638B], and in some papers adjustment disorder is only a comparison group.",
+      "key_citations": [
+        "P-223A675A5A",
+        "P-5C3E7BE103",
+        "P-026CB2638B",
+        "P-DC72952845",
+        "P-3D887D50A5"
+      ]
+    },
+    {
+      "discipline": "psychopharmacology",
+      "framing": "Psychopharmacology asks whether short-term drug treatment relieves adjustment disorder with anxiety, with etifoxine compared against benzodiazepines [P-A181C99A0D] [P-518FE2AF0A]. The 16 surveyed papers include 4 deep-extracted ones, averaging 81.2% biological, 13.5% psychological and 5.3% social content, and one of those models depression instead [P-79DC91584B].",
+      "primary_methods": "Active-comparator trials and narrative review [P-540321F886].",
+      "blind_spots": "Without placebo arms, drug benefit cannot be separated from natural recovery [P-A181C99A0D]. The frame rarely asks whether the stressor itself could be changed.",
+      "key_citations": [
+        "P-A181C99A0D",
+        "P-518FE2AF0A",
+        "P-79DC91584B",
+        "P-540321F886"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology sees a failure to adapt that can be helped by structured therapy, and studies how it responds to events such as pandemics and job loss [P-39F277658B] [P-F71A996494]. The 40 surveyed papers include 7 deep-extracted ones, averaging 15.7% biological, 50.7% psychological and 33.6% social content.",
+      "primary_methods": "Treatment reviews, symptom surveys and psychometric assessment [P-7EF895085C] [P-4254253AD2].",
+      "blind_spots": "Focusing on coping can leave the cause of distress, such as unemployment, untouched. Reviews that pool several disorders may report no separate result for adjustment disorder [P-4E2D010383].",
+      "key_citations": [
+        "P-39F277658B",
+        "P-F71A996494",
+        "P-7EF895085C",
+        "P-4254253AD2",
+        "P-4E2D010383",
+        "P-6D7CD28E87"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental work studies adjustment disorder in adolescents and links it to cumulative stressors, loneliness and social support [P-796A7E71D8]. The 8 surveyed papers include 2 deep-extracted ones, averaging 12.5% biological, 45.0% psychological and 42.5% social content.",
+      "primary_methods": "Cross-national school-age surveys and clinical samples of adolescents [P-796A7E71D8] [P-E27F424A7A].",
+      "blind_spots": "Cross-sectional questionnaires cannot show whether distress resolves as young people mature. With two extracted papers, one known only at citation level, coverage is sparse.",
+      "key_citations": [
+        "P-796A7E71D8",
+        "P-E27F424A7A"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology measures how often distress follows named stressors, with self-reported probable adjustment disorder at 18.2% across eleven European countries during the pandemic [P-31C080E74E]. The 57 surveyed papers include 6 deep-extracted ones, averaging 11.7% biological, 39.2% psychological and 49.1% social content.",
+      "primary_methods": "Large online or representative surveys, brief screening scales and meta-analysis [P-6F6EE08E10] [P-4A593DC2EB].",
+      "blind_spots": "Screening scales count probable cases and may absorb normal reactions to abnormal events. Cross-sectional surveys [P-8CA8021477] cannot establish that a stressor caused the symptoms.",
+      "key_citations": [
+        "P-31C080E74E",
+        "P-6F6EE08E10",
+        "P-4A593DC2EB",
+        "P-8CA8021477",
+        "P-F69396B524",
+        "P-F02857D25E"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health treats adjustment disorder as a matter of managing stress in organised settings such as military deployment [P-5552647A5F]. The 9 surveyed papers include 1 deep-extracted one, so its split of 20.0% biological, 40.0% psychological and 40.0% social describes a single review.",
+      "primary_methods": "Service-oriented review of management in deployed personnel [P-5552647A5F].",
+      "blind_spots": "An institutional focus on fitness and return to duty may leave the person's own goals in the background. The one extracted review was available only as a citation, so its findings are unknown here.",
+      "key_citations": [
+        "P-5552647A5F"
+      ]
+    },
+    {
+      "discipline": "anthropology",
+      "framing": "The two papers classed here test whether the ICD-11 concept holds across cultures, in three African countries [P-131C834C0A] and among Taiwanese students [P-E74E4E09C4]. Both surveyed papers were deep-extracted (n = 2), averaging 7.5% biological, 55.0% psychological and 37.5% social content.",
+      "primary_methods": "Translated questionnaires and network analysis of symptoms, not ethnography [P-131C834C0A] [P-E74E4E09C4].",
+      "blind_spots": "Testing an imported scale can confirm that its items hang together while missing local idioms of distress. No ethnographic study appears in this corpus.",
+      "key_citations": [
+        "P-131C834C0A",
+        "P-E74E4E09C4"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Philosophical work asks what makes a stress reaction disordered when the usual exclusion of normal responses is described as tautological [P-2ABC51C905]. The 4 surveyed papers include 3 deep-extracted ones, averaging 27.7% biological, 35.3% psychological and 37.0% social content.",
+      "primary_methods": "Conceptual analysis of definitions, clinical significance and context [P-BAB3039A94] [P-9ACA0F51E7].",
+      "blind_spots": "Showing that a definition is weak does not show what should replace it or how people in distress should reach care. The most general source is not about adjustment disorder specifically [P-9ACA0F51E7].",
+      "key_citations": [
+        "P-2ABC51C905",
+        "P-BAB3039A94",
+        "P-9ACA0F51E7"
+      ]
+    },
+    {
+      "discipline": "phenomenology",
+      "framing": "Phenomenological work compares how adjustment disorder and major depression feel from inside, and how clinicians recognise the difference [P-BFAC08DE48] [P-1FB8333CFE]. Both surveyed papers were deep-extracted (n = 2), averaging 7.5% biological, 60.0% psychological and 32.5% social content.",
+      "primary_methods": "In-depth interviews and grounded theory [P-BFAC08DE48] [P-1FB8333CFE].",
+      "blind_spots": "Four patients [P-BFAC08DE48] cannot establish a reliable diagnostic boundary. Participants who already hold both labels may describe the difference in terms learned from clinicians.",
+      "key_citations": [
+        "P-BFAC08DE48",
+        "P-1FB8333CFE"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "Patients' accounts describe preoccupation as tied to negative emotion and hard to separate from worry and rumination [P-2D3FDAE94D]. The single surveyed paper was deep-extracted, so its split of 5.0% biological, 75.0% psychological and 20.0% social describes one study.",
+      "primary_methods": "Qualitative interviews with 16 patients [P-2D3FDAE94D].",
+      "blind_spots": "The study was organised around ICD-11 core symptoms, so it is not a patient-led account of the diagnosis. One surveyed sociology paper on sick leave was not deep-extracted and was not limited to adjustment disorder [P-0E91D41338].",
+      "key_citations": [
+        "P-2D3FDAE94D",
+        "P-0E91D41338"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "ICD-11 stress-response model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Adjustment disorder is a distinct reaction to an identifiable stressor, marked by preoccupation and failure to adapt [P-2D3FDAE94D].",
+      "evidence_status": "The definition offers explicit symptom groups [P-7E327201C3] and a questionnaire with support for construct validity [P-27A6EF7F54]. Its symptom factors were highly correlated in a German sample [P-1AC77FB57A], and preoccupation appears to overlap with worry and rumination [P-2D3FDAE94D].",
+      "mainstream_response": "Many researchers have adopted it, but they ask for validation against clinical interviews [P-27A6EF7F54] and for study of how well ICD-11 and DSM-5 concepts agree [P-7E327201C3].",
+      "citations": [
+        "P-2D3FDAE94D",
+        "P-7E327201C3",
+        "P-27A6EF7F54",
+        "P-1AC77FB57A"
+      ]
+    },
+    {
+      "theory_name": "Pathologised-adaptation critique",
+      "tier": "active_debate",
+      "core_claim": "The diagnosis risks turning ordinary human adaptation into illness, because its definition gives too little weight to context [P-BAB3039A94].",
+      "evidence_status": "The critique is conceptual, resting on an inadequate clinical significance criterion [P-BAB3039A94] and on the claim that excluding normal responses is tautological [P-2ABC51C905]. It does not show how often misdiagnosis occurs.",
+      "mainstream_response": "Clinicians acknowledge the risk but argue that the label may also prevent overdiagnosis of depression and unnecessary antidepressants [P-1FB8333CFE]. The critics cited here seek better criteria.",
+      "citations": [
+        "P-BAB3039A94",
+        "P-2ABC51C905",
+        "P-1FB8333CFE"
+      ]
+    },
+    {
+      "theory_name": "Milder point on a continuum with other disorders",
+      "tier": "active_debate",
+      "core_claim": "Adjustment disorder may be a milder or earlier form of distress that shades into depression and other conditions, not a separate kind [P-A2FCB5A524].",
+      "evidence_status": "Transitions to more severe states are not uncommon [P-A2FCB5A524], and latent classes in one survey reflected low, mild and moderate-to-severe symptoms [P-1AC77FB57A]. Against this, four patients described qualitative differences from depression [P-BFAC08DE48], and suicidal patients with major depression had lower CSF orexin-A than those with adjustment disorder or dysthymia [P-DC72952845].",
+      "mainstream_response": "Clinicians in one study rejected the 'wastebasket' reading and argued for rank equal to major depressive episode [P-1FB8333CFE]. Longitudinal data with structured interviews would be needed to decide.",
+      "citations": [
+        "P-A2FCB5A524",
+        "P-1AC77FB57A",
+        "P-BFAC08DE48",
+        "P-DC72952845",
+        "P-1FB8333CFE"
+      ]
+    },
+    {
+      "theory_name": "Social-stressor and resources model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Adjustment disorder arises where stressors outrun a person's material and social resources [P-31C080E74E] [P-796A7E71D8].",
+      "evidence_status": "Surveys associate symptoms with job and health stressors [P-F02857D25E], housing difficulties [P-31C080E74E], and cumulative stress and loneliness [P-796A7E71D8]. These are cross-sectional associations, mostly from self-report.",
+      "mainstream_response": "The role of stressors is built into the diagnosis, yet treatment research mostly tests therapies and drugs for individuals [P-7EF895085C]. Return-to-work trials are a partial exception [P-BC3A83FB33].",
+      "citations": [
+        "P-31C080E74E",
+        "P-796A7E71D8",
+        "P-F02857D25E",
+        "P-7EF895085C",
+        "P-BC3A83FB33"
+      ]
+    },
+    {
+      "theory_name": "Neurobiological distinctness hypothesis",
+      "tier": "heterodox_minority",
+      "core_claim": "Adjustment disorder has its own brain signature, which would count against the view that it is a non-specific or residual label [P-223A675A5A].",
+      "evidence_status": "Support comes from structural differences in 25 patients [P-223A675A5A] and resting-state differences in 31 new recruits [P-026CB2638B]. Another study found no significant hippocampal subfield differences between stress-related disorders [P-5C3E7BE103]; the measures differ, so it neither refutes nor confirms the first two.",
+      "mainstream_response": "Reviewers list biological underpinnings as a question for future research [P-7E327201C3], and no biomarker is supported for clinical use in this corpus.",
+      "citations": [
+        "P-223A675A5A",
+        "P-026CB2638B",
+        "P-5C3E7BE103",
+        "P-7E327201C3"
+      ]
+    },
+    {
+      "theory_name": "Transient situational disturbance",
+      "tier": "historical",
+      "core_claim": "The older concept described a maladaptive but temporary reaction to circumstances, expected to pass [P-BF89007B5C].",
+      "evidence_status": "The label is reported in a later clinical work, not in a dedicated historical study [P-BF89007B5C]. Evidence that many patients keep the diagnosis or receive another one weakens the assumption of brief duration [P-A2FCB5A524].",
+      "mainstream_response": "The current category keeps the link to a stressor but has moved toward explicit symptoms in ICD-11 [P-7E327201C3].",
+      "citations": [
+        "P-BF89007B5C",
+        "P-A2FCB5A524",
+        "P-7E327201C3"
+      ]
+    }
+  ]
+}
