@@ -40,12 +40,16 @@ MODULE_TITLE_MAP = dict(REPORT_MODULES)
 
 
 def _bundle_source_texts(slug: str) -> dict[str, str]:
-    """Extract embedded SOURCE_TEXT blocks from a committed handoff bundle for fresh-clone quote checks (Finding #13)."""
-    bundle = ROOT_DIR / "handoff" / "outbox" / slug / "01_extraction_bundle.md"
-    if not bundle.exists():
-        return {}
+    """Extract embedded SOURCE_TEXT blocks from committed handoff or workbench packets for fresh-clone quote checks (Finding #13)."""
     pattern = r"- \*\*paper_id:\*\* `(P-[A-F0-9]+)`[\s\S]*?```text\n([\s\S]*?)\n```"
-    return dict(re.findall(pattern, bundle.read_text(encoding="utf-8")))
+    merged: dict[str, str] = {}
+    for bundle in (
+        ROOT_DIR / "handoff" / "outbox" / slug / "01_extraction_bundle.md",
+        ROOT_DIR / "handoff" / "workbench" / "packets" / slug / "01_extract_packet.md",
+    ):
+        if bundle.exists():
+            merged.update(dict(re.findall(pattern, bundle.read_text(encoding="utf-8"))))
+    return merged
 
 
 async def cmd_analyze(
