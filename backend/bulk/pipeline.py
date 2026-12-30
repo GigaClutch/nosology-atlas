@@ -294,7 +294,7 @@ def cmd_mech_audit(db: AtlasDB, store: DossierStore, slug: str) -> dict[str, Any
     )
     digest_lines = [
         f"# Independent Audit Bundle: {node.name} (`{slug}`)",
-        f"- Status: `{node.status.value}` | Papers Surveyed: {len(papers)} | Deep Extracted: {len(extractions)} | Research Depth: {rd_str}",
+        f"- Status: `{node.status.value}` | Drafter Model: `{hub.model_used}` | Revision: `{hub.revision_count}` | Papers Surveyed: {len(papers)} | Deep Extracted: {len(extractions)} | Research Depth: {rd_str}",
         f"- Mechanical Gate: citations {mech.citations_valid}/{mech.citations_total} "
         f"({round(mech.citation_pass_rate * 100, 1)}%), verbatim quotes {mech.quotes_verified}/{mech.quotes_total} "
         f"({round(mech.quote_pass_rate * 100, 1)}%), missing_modules={mech.missing_modules}",

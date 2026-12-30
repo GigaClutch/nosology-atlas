@@ -5,12 +5,12 @@ name: "Schizoaffective Disorder"
 run_id: "wave0_schizoaffect"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 51.2
-approach_cohesion_index: 27.8
+cross_discipline_index: 50.2
+approach_cohesion_index: 28.3
 research_depth_score: 56.8
 research_depth_tier: "Moderate"
 weird_pct: 83.3
-generated_from_sha256: "f40cbb7f21c525be0dc006ea516b7a41f81a1c499402ec6cb42ed67133c52715"
+generated_from_sha256: "eb47f0a7c4f08521f0b18f7bb144a33dbf726c21598393063ecd178a85b44482"
 computed_at: "2026-12-28T21:29:08.252956+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:29:08.252956+00:00"
 | Research Depth Score | 56.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 51.2 / 100 (492 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 27.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 50.2 / 100 (488 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 28.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 

@@ -5,12 +5,12 @@ name: "Borderline Personality Disorder"
 run_id: "wave0_borderline_p"
 validity_index: 74.4
 controversy_index: 89.1
-cross_discipline_index: 58.8
-approach_cohesion_index: 47.4
+cross_discipline_index: 56.9
+approach_cohesion_index: 45.5
 research_depth_score: 97.1
 research_depth_tier: "Comprehensive"
 weird_pct: 97.2
-generated_from_sha256: "fec0e5a354721c04de0995ad39537e10415c88618bec99ce6611345ace8e5819"
+generated_from_sha256: "54c5b2d504cc22658aa81f87ba73c089e3c38ac5a163a4acb019396b0aa06bd3"
 computed_at: "2026-12-29T14:06:48.907527+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:06:48.907527+00:00"
 | Research Depth Score | 97.1 / 100 (Comprehensive) |
 | Corpus Validity Index | 74.4 / 100 |
 | Corpus Controversy Index | 89.1 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 58.8 / 100 (1061 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 56.9 / 100 (1053 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.5 / 100 |
 | BPS Framing Divergence | 48.1 / 100 |
 | WEIRD Institutional Share | 97.2% WEIRD / 2.8% Non-WEIRD |
 

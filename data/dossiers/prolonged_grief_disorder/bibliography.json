@@ -22,9 +22,9 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5060093/",
       "is_open_access": true,
       "citation_count": 1342,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "philosophy_of_psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "philosophical_conceptual",
@@ -3467,7 +3467,7 @@
       "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
         "philosophy_of_psychiatry",
-        "sociology"
+        "clinical_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
@@ -9895,8 +9895,10 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 111,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -10203,7 +10205,24 @@
         "US",
         "CA"
       ],
-      "referenced_work_ids": [],
+      "referenced_work_ids": [
+        "PMID:25250737",
+        "PMID:33524263",
+        "PMID:38001019",
+        "PMID:35717969",
+        "PMID:25906168",
+        "PMID:37474009",
+        "PMID:34370599",
+        "PMID:35446077",
+        "PMID:19652695",
+        "PMID:21284063",
+        "PMID:24096776",
+        "PMID:32000105",
+        "PMID:39389040",
+        "PMID:29902711",
+        "PMID:35248806",
+        "PMID:27717273"
+      ],
       "abstract": "Prolonged grief disorder is a mental health disorder recently included in diagnostic manuals worldwide. This Review presents published research evidence in strong support for the current conceptualisation of prolonged grief disorder: a diagnosable mental health condition with core symptoms of yearning, preoccupation, or both, which is associated with symptoms of emotional pain, identity disturbances, loss of meaning and purpose, and functional impairment. The public and academic discourse surrounding prolonged grief disorder has catalysed researchers to produce methodologically rigorous research evidence in support of this much-needed diagnosis. A coherent syndrome of prolonged grief disorder has a typical onset of 6 to 12 months after the death of a close person. Prolonged grief disorder is associated with various poor outcomes, including negative health outcomes (eg, high blood pressure), increased rates of suicidality, low life satisfaction, and increased service use. Psychotherapy is the main treatment for prolonged grief disorder. Theoretical models of the cause and maintenance of prolonged grief disorder are presently being refined through the rapidly increasing empirical…",
       "text_depth": "abstract_only",
       "cached_text_path": "",
@@ -11433,7 +11452,6 @@
       "citation_count": 17,
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "sociology",
         "clinical_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",

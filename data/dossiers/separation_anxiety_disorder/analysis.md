@@ -5,12 +5,12 @@ name: "Separation Anxiety Disorder"
 run_id: "survey_separation_a"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 70.9
-approach_cohesion_index: 47.7
+cross_discipline_index: 71.6
+approach_cohesion_index: 47.1
 research_depth_score: 73.9
 research_depth_tier: "Substantial"
 weird_pct: 83.5
-generated_from_sha256: "6e28a74793edd46525d9a1122bc34d95358c41223a98a1945dcf4fde3db1e724"
+generated_from_sha256: "e499146e468a6ca20d730cfc6661ee1d50a1dd9a8b057f16363403d20dbb27e8"
 computed_at: "2026-12-29T14:30:42.608388+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:30:42.608388+00:00"
 | Research Depth Score | 73.9 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.9 / 100 (759 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 71.6 / 100 (792 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.5% WEIRD / 16.5% Non-WEIRD |
 

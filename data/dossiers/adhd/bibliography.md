@@ -5,14 +5,14 @@ name: "Attention-Deficit/Hyperactivity Disorder"
 paper_count: 290
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "8bbe26f518cfb017741811abf32328cf479410452b36538d16920e1919a84a71"
+generated_from_sha256: "af8ad3e6b84e8605fe858f132e069c3a3282666a4bb122492ef169b7e55c69e3"
 ---
 
 # Attention-Deficit/Hyperactivity Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **290** · Extracted: **44** · Open-access full texts: **30**
 
-## Psychiatry & Clinical Medicine (109) {#psychiatry}
+## Psychiatry & Clinical Medicine (108) {#psychiatry}
 
 ### `P-FB418F9502` Annual research review: A meta-analysis of the worldwide prevalence of mental disorders in children and adolescents
 *Guilherme V Polanczyk, Giovanni A Salum, Luisa S Sugaya, Arthur Caye et al.* (2015). **Journal of child psychology and psychiatry, and allied disciplines**. Abstract · 2589 citations · DOI: `10.1111/jcpp.12381` — [Source](https://doi.org/10.1111/jcpp.12381)
@@ -158,7 +158,7 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 > “ADHD is a neurodevelopmental dysfunction arising from a complex interplay between genetics and environmental factors, impairing executive functions essential for planning and cognitive flexibility” *(verified verbatim)*
 > “long-term pharmacological treatment for ADHD may be associated with reduced growth in weight and height among young patients. However, no clear link was found between ADHD and increased risk of overweight or obesity” *(verified verbatim)*
 
-### Additional Surveyed Works (93)
+### Additional Surveyed Works (92)
 
 - **`P-1A70B782DC`** Joan Kaufman, Boris B. Birmaher, David A. Brent et al. (1997). *Schedule for Affective Disorders and Schizophrenia for School-Age Children-Present and Lifetime Version (K-SADS-PL): Initial Reliability and Validity Data*. Journal of the American Academy of Child & Adolescent Psychiatry · 10835 cites · `10.1097/00004583-199707000-00021` ([Source](https://doi.org/10.1097/00004583-199707000-00021))
 - **`P-C9ED242B2E`** David J. Newman, Gordon M. L. Cragg (2020). *Natural Products as Sources of New Drugs over the Nearly Four Decades from 01/1981 to 09/2019*. Journal of Natural Products · 9405 cites · `10.1021/acs.jnatprod.9b01285` ([Source](https://doi.org/10.1021/acs.jnatprod.9b01285))
@@ -240,7 +240,6 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 - **`P-F1C13324CD`** Ellen Doernberg, Eric Hollander (2016). *Neurodevelopmental Disorders (ASD and ADHD): DSM-5, ICD-10, and ICD-11*. CNS spectrums · 164 cites · `10.1017/s1092852916000262` ([Source](https://doi.org/10.1017/s1092852916000262))
 - **`P-29AEFE8B7F`** Muhammad Faheem, Waqas Akram, Hadiqa Akram et al. (2022). *Gender-based differences in prevalence and effects of ADHD in adults: A systematic review*. Asian journal of psychiatry · 97 cites · `10.1016/j.ajp.2022.103205` ([Source](https://doi.org/10.1016/j.ajp.2022.103205))
 - **`P-3A70D9A580`** Sophie Leitch, Emma Sciberras, Brittany Post et al. (2019). *Experience of stress in parents of children with ADHD: A qualitative study*. International journal of qualitative studies on health and well-being · 84 cites · `10.1080/17482631.2019.1690091` ([Source](https://doi.org/10.1080/17482631.2019.1690091))
-- **`P-C656DA404E`** Urdur Njardvik, Gro Janne Wergeland, Eili N Riise et al. (2025). *Psychiatric comorbidity in children and adolescents with ADHD: A systematic review and meta-analysis*. Clinical psychology review · 61 cites · `10.1016/j.cpr.2025.102571` ([Source](https://doi.org/10.1016/j.cpr.2025.102571))
 - **`P-E586534E1E`** Ashmita Chaulagain, Ingvild Lyhmann, Anne Halmøy et al. (2023). *A systematic meta-review of systematic reviews on attention deficit hyperactivity disorder*. European psychiatry : the journal of the Association of European Psychiatrists · 59 cites · `10.1192/j.eurpsy.2023.2451` ([Source](https://doi.org/10.1192/j.eurpsy.2023.2451))
 - **`P-45B5F61E56`** Soheil Mahdi, Marisa Viljoen, Rafael Massuti et al. (2017). *An international qualitative study of ability and disability in ADHD using the WHO-ICF framework*. European child & adolescent psychiatry · 45 cites · `10.1007/s00787-017-0983-1` ([Source](https://doi.org/10.1007/s00787-017-0983-1))
 - **`P-28AA2F9BB1`** Ashling Courtney, John C Su (2024). *The Psychology of Atopic Dermatitis*. Journal of clinical medicine · 41 cites · `10.3390/jcm13061602` ([Source](https://doi.org/10.3390/jcm13061602))
@@ -433,7 +432,7 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 - **`P-600A3C3B0E`** Marco Solmi, Michele Fornaro, Edoardo Giuseppe Ostinelli et al. (2020). *Safety of 80 antidepressants, antipsychotics, anti‐attention‐deficit/hyperactivity medications and mood stabilizers in children and adolescents with psychiatric disorders: a large scale systematic meta‐review of 78 adverse effects*. World Psychiatry · 369 cites · `10.1002/wps.20765` ([Source](https://doi.org/10.1002/wps.20765))
 - **`P-3C0347F5FC`** James J Gattuso, Daniel Perkins, Simon G. D. Ruffell et al. (2022). *Default Mode Network Modulation by Psychedelics: A Systematic Review*. The International Journal of Neuropsychopharmacology · 358 cites · `10.1093/ijnp/pyac074` ([Source](https://doi.org/10.1093/ijnp/pyac074))
 
-## Clinical Psychology (15) {#clinical_psychology}
+## Clinical Psychology (17) {#clinical_psychology}
 
 ### `P-AFAD5C6BB5` Maladaptive Daydreaming and Psychopathology: A Meta-Analysis
 *Eli Somer, Oren Herscu, Muthanna Samara, Hisham M Abu-Rayya* (2025). **International journal of psychology : Journal international de psychologie**. Abstract · 12 citations · DOI: `10.1002/ijop.70027` — [Source](https://doi.org/10.1002/ijop.70027)
@@ -462,7 +461,7 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 > “Beliefs have been found to have an effect on how people deal with illness. Therefore, knowing healthcare practitioners' beliefs about specific high frequency illnesses are vital when caring for vulnerable populations such as school-age children with chronic illnesses or disorders.” *(verified verbatim)*
 > “the Iceland Health Care Practitioner Illness Beliefs Questionnaire was found to have a one-factor solution with good construct validity (Cronbach's α = 0.91)” *(verified verbatim)*
 
-### Additional Surveyed Works (12)
+### Additional Surveyed Works (14)
 
 - **`P-3FB21D6FAA`** Stephen V. Faraone, Joseph Biederman, Eric O. Mick (2005). *The age-dependent decline of attention deficit hyperactivity disorder: a meta-analysis of follow-up studies*. Psychological Medicine · 2984 cites · `10.1017/s003329170500471x` ([Source](https://doi.org/10.1017/s003329170500471x))
 - **`P-1F17AF5269`** William Timothy Garvey, Jeffrey Ian Mechanick, Elise M. Brett et al. (2016). *American Association of Clinical Endocrinologists and American College of Endocrinology Comprehensive Clinical Practice Guidelines For Medical Care of Patients with Obesity*. Endocrine Practice · 2305 cites · `10.4158/ep161365.gl` ([Source](https://doi.org/10.4158/ep161365.gl))
@@ -471,13 +470,15 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 - **`P-8927B90710`** Russell A. Barkley, Mariellen Fischer, Lori Smallish et al. (2002). *The persistence of attention-deficit/hyperactivity disorder into young adulthood as a function of reporting source and definition of disorder.*. Journal of Abnormal Psychology · 1460 cites · `10.1037/0021-843x.111.2.279` ([Source](https://doi.org/10.1037/0021-843x.111.2.279))
 - **`P-39FD6D9104`** Chiara Baglioni, Svetoslava Nanovska, Wolfram Regen et al. (2016). *Sleep and mental disorders: A meta-analysis of polysomnographic research.*. Psychological Bulletin · 1326 cites · `10.1037/bul0000053` ([Source](https://doi.org/10.1037/bul0000053))
 - **`P-FE24B0178D`** Terje Sagvolden, Espen Borgå Johansen, Heidi Aase et al. (2005). *a dynamic developmental theory of attention-deficit/hyperactivity disorder (adhd) predominantly hyperactive/impulsive and combined subtypes*. Behavioral and Brain Sciences · 1319 cites · `10.1017/s0140525x05000075` ([Source](https://doi.org/10.1017/s0140525x05000075))
+- **`P-53B18EDA06`** Joseph Biederman, Michael Carl Monuteaux, Alysa E. Doyle et al. (2004). *Impact of Executive Function Deficits and Attention-Deficit/Hyperactivity Disorder (ADHD) on Academic Outcomes in Children.*. Journal of Consulting and Clinical Psychology · 1209 cites · `10.1037/0022-006x.72.5.757` ([Source](https://doi.org/10.1037/0022-006x.72.5.757))
 - **`P-85BE4770C2`** Elizabeth R. Pulgarón (2013). *Childhood Obesity: A Review of Increased Risk for Physical and Psychological Comorbidities*. Clinical Therapeutics · 1006 cites · `10.1016/j.clinthera.2012.12.014` ([Source](https://doi.org/10.1016/j.clinthera.2012.12.014))
 - **`P-44A88272E3`** Vladimir Carli, Tony Durkee, Danuta Wasserman et al. (2012). *The Association between Pathological Internet Use and Comorbid Psychopathology: A Systematic Review*. Psychopathology · 800 cites · `10.1159/000337971` ([Source](https://doi.org/10.1159/000337971))
 - **`P-375F1A3198`** Paul M.G. Emmelkamp, Katharina Meyerbröker (2021). *Virtual Reality Therapy in Mental Health*. Annual Review of Clinical Psychology · 549 cites · `10.1146/annurev-clinpsy-081219-115923` ([Source](https://doi.org/10.1146/annurev-clinpsy-081219-115923))
 - **`P-086BB15B0C`** Cindy Chang, Margot Putukian, Giselle A. Aerni et al. (2019). *Mental health issues and psychological factors in athletes: detection, management, effect on performance and prevention: American Medical Society for Sports Medicine Position Statement—Executive Summary*. British Journal of Sports Medicine · 377 cites · `10.1136/bjsports-2019-101583` ([Source](https://doi.org/10.1136/bjsports-2019-101583))
 - **`P-59099C0361`** Stephen P Hinshaw (2018). *Attention Deficit Hyperactivity Disorder (ADHD): Controversy, Developmental Mechanisms, and Multiple Levels of Analysis*. Annual review of clinical psychology · 145 cites · `10.1146/annurev-clinpsy-050817-084917` ([Source](https://doi.org/10.1146/annurev-clinpsy-050817-084917))
+- **`P-C656DA404E`** Urdur Njardvik, Gro Janne Wergeland, Eili N Riise et al. (2025). *Psychiatric comorbidity in children and adolescents with ADHD: A systematic review and meta-analysis*. Clinical psychology review · 61 cites · `10.1016/j.cpr.2025.102571` ([Source](https://doi.org/10.1016/j.cpr.2025.102571))
 
-## Cognitive Psychology & Science (23) {#cognitive_psychology}
+## Cognitive Psychology & Science (22) {#cognitive_psychology}
 
 ### `P-317DFF4643` Executive function deficits in attention-deficit/hyperactivity disorder and autism spectrum disorder
 *Michael J Kofler, Elia F Soto, Leah J Singh, Sherelle L Harmon et al.* (2024). **Nature reviews. Psychology**. Abstract · 38 citations · DOI: `10.1038/s44159-024-00350-9` — [Source](https://doi.org/10.1038/s44159-024-00350-9)
@@ -497,7 +498,7 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 > “Hormonal transitions exacerbate ADHD symptoms and mood disturbances, yet pharmacological research and tailored treatments are lacking.” *(verified verbatim)*
 > “ADHD in girls and women is under-recognised and under-researched, despite increasing awareness of clinical challenges and unmet needs.” *(verified verbatim)*
 
-### Additional Surveyed Works (21)
+### Additional Surveyed Works (20)
 
 - **`P-D25B6246AA`** Russell A. Barkley (1997). *Behavioral inhibition, sustained attention, and executive functions: Constructing a unifying theory of ADHD.*. Psychological Bulletin · 10083 cites · `10.1037/0033-2909.121.1.65` ([Source](https://doi.org/10.1037/0033-2909.121.1.65))
 - **`P-B91AE29CE3`** Adnan T Bhutta, Mario Alberto Cleves, Patrick H. Casey et al. (2002). *Cognitive and Behavioral Outcomes of School-Aged Children Who Were Born Preterm: A Meta-analysis*. JAMA · 2989 cites · `10.1001/jama.288.6.728` ([Source](https://doi.org/10.1001/jama.288.6.728))
@@ -509,7 +510,6 @@ Total verified works: **290** · Extracted: **44** · Open-access full texts: **
 - **`P-FE81CBC0E0`** Bruce F. Pennington (2006). *From single to multiple deficit models of developmental disorders*. Cognition · 1557 cites · `10.1016/j.cognition.2006.04.008` ([Source](https://doi.org/10.1016/j.cognition.2006.04.008))
 - **`P-6123191CFF`** Torkel Klingberg, Hans Forssberg, Helena Westerberg (2002). *Training of Working Memory in Children With ADHD*. Journal of Clinical and Experimental Neuropsychology · 1546 cites · `10.1076/jcen.24.6.781.8395` ([Source](https://doi.org/10.1076/jcen.24.6.781.8395))
 - **`P-9035CD0F18`** Zach Shipstead, Thomas S. Redick, Randall W Engle (2012). *Is working memory training effective?*. Psychological Bulletin · 1329 cites · `10.1037/a0027473` ([Source](https://doi.org/10.1037/a0027473))
-- **`P-53B18EDA06`** Joseph Biederman, Michael Carl Monuteaux, Alysa E. Doyle et al. (2004). *Impact of Executive Function Deficits and Attention-Deficit/Hyperactivity Disorder (ADHD) on Academic Outcomes in Children.*. Journal of Consulting and Clinical Psychology · 1209 cites · `10.1037/0022-006x.72.5.757` ([Source](https://doi.org/10.1037/0022-006x.72.5.757))
 - **`P-CB61EAB9FE`** Rebecca H. Bitsko, Angelika Hartl Claussen, Jesse C. Lichstein et al. (2022). *Mental Health Surveillance Among Children — United States, 2013–2019*. MMWR Supplements · 1141 cites · `10.15585/mmwr.su7102a1` ([Source](https://doi.org/10.15585/mmwr.su7102a1))
 - **`P-E86EDF8F4B`** Philip David Zelazo, Alice S. Carter, J. Steven Reznick et al. (1997). *Early Development of Executive Function: A Problem-Solving Framework*. Review of General Psychology · 1058 cites · `10.1037/1089-2680.1.2.198` ([Source](https://doi.org/10.1037/1089-2680.1.2.198))
 - **`P-184A0E63BC`** Samuel Robin Chamberlain, Andrew D. Blackwell, Naomi Anne Fineberg et al. (2005). *The neuropsychology of obsessive compulsive disorder: the importance of failures in cognitive and behavioural inhibition as candidate endophenotypic markers*. Neuroscience & Biobehavioral Reviews · 1019 cites · `10.1016/j.neubiorev.2004.11.006` ([Source](https://doi.org/10.1016/j.neubiorev.2004.11.006))

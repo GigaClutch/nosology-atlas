@@ -5,12 +5,12 @@ name: "Misophonia"
 run_id: "wave0_misophonia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 81.5
-approach_cohesion_index: 55.7
+cross_discipline_index: 81.4
+approach_cohesion_index: 57.0
 research_depth_score: 59.1
 research_depth_tier: "Moderate"
 weird_pct: 77.5
-generated_from_sha256: "3b48bf59f6febb0027fd161e98705a0d07ba55d9b8a67c0d07af73f38a236095"
+generated_from_sha256: "bf90215f26ea2c1c14be3c6cb8f621921a115df69fa8e6d55bd97abede028cd7"
 computed_at: "2026-12-29T08:50:41.497628+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:50:41.497628+00:00"
 | Research Depth Score | 59.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 81.5 / 100 (531 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 55.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 81.4 / 100 (532 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 57.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 

@@ -5,12 +5,12 @@ name: "Kleptomania"
 run_id: "wave0_kleptomania"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 56.1
-approach_cohesion_index: 37.9
-research_depth_score: 57.8
+cross_discipline_index: 55.2
+approach_cohesion_index: 37.1
+research_depth_score: 58.2
 research_depth_tier: "Moderate"
 weird_pct: 66.7
-generated_from_sha256: "6f396a288282296bf802b2afcf853590b69c8b9f0a234bd725fa035b77ba8a2c"
+generated_from_sha256: "081ffbb77eaee57c7b40d7054e37cd6f4580e503a2b785a1b209de8eb7e38633"
 computed_at: "2026-12-28T21:27:53.113844+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-28T21:27:53.113844+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 13 (29.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 57.8 / 100 (Moderate) |
+| Research Depth Score | 58.2 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 56.1 / 100 (572 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 37.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 55.2 / 100 (572 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 37.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 66.7% WEIRD / 33.3% Non-WEIRD |
 

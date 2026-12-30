@@ -5,14 +5,14 @@ name: "Borderline Personality Disorder"
 paper_count: 187
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "9482c0f01d0a32d7cfbf92d6f88646c8defa523eccbd0b3977ab51b8c24de481"
+generated_from_sha256: "cc042ff8a7f1ed1732b0235fec5f83f9637b07bc78961f920787e41d441dcdda"
 ---
 
 # Borderline Personality Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **187** · Extracted: **44** · Open-access full texts: **28**
 
-## Psychiatry & Clinical Medicine (83) {#psychiatry}
+## Psychiatry & Clinical Medicine (82) {#psychiatry}
 
 ### `P-2AA377EA5D` The Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS): A dynamic, multimodal set of facial and vocal expressions in North American English
 *Steven Robert Livingstone, Frank Russo* (2018). **PLoS ONE**. OA Full Text · 2922 citations · DOI: `10.1371/journal.pone.0196391` — [Source](https://doi.org/10.1371/journal.pone.0196391)
@@ -91,7 +91,7 @@ Total verified works: **187** · Extracted: **44** · Open-access full texts: **
 > “This diagnosis is rarely given despite the benefits of its disclosure.” *(verified verbatim)*
 > “Of the 11 cases included, none met all 16 quality criteria.” *(verified verbatim)*
 
-### Additional Surveyed Works (71)
+### Additional Surveyed Works (70)
 
 - **`P-E5DE4EA5A1`** Edward J. Chesney Jr., Guy M. Goodwin, Seena Fazel (2014). *Risks of all-cause and suicide mortality in mental disorders: a meta-review*. World Psychiatry · 2662 cites · `10.1002/wps.20128` ([Source](https://doi.org/10.1002/wps.20128))
 - **`P-1E97539F5D`** Marsha Marie Linehan, H E Armstrong, A Suarez et al. (1991). *Cognitive-Behavioral Treatment of Chronically Parasuicidal Borderline Patients*. Archives of General Psychiatry · 2616 cites · `10.1001/archpsyc.1991.01810360024003` ([Source](https://doi.org/10.1001/archpsyc.1991.01810360024003))
@@ -100,7 +100,6 @@ Total verified works: **187** · Extracted: **44** · Open-access full texts: **
 - **`P-B3C92D6B13`** Joseph H. Beitchman, Kenneth J. Zucker, Jane E. Hood et al. (1992). *A review of the long-term effects of child sexual abuse*. Child Abuse & Neglect · 1752 cites · `10.1016/0145-2134(92)90011-f` ([Source](https://doi.org/10.1016/0145-2134(92)90011-f))
 - **`P-88F4C7BD6D`** Anthony W. Bateman, Peter Fonagy (1999). *Effectiveness of Partial Hospitalization in the Treatment of Borderline Personality Disorder: A Randomized Controlled Trial*. American Journal of Psychiatry · 1678 cites · `10.1176/ajp.156.10.1563` ([Source](https://doi.org/10.1176/ajp.156.10.1563))
 - **`P-CFF7121343`** Josephine H. Giesen-Bloo, Richard van Dyck, Philip Spinhoven et al. (2006). *Outpatient Psychotherapy for Borderline Personality Disorder: Randomized Trial of Schema-Focused Therapy vs Transference-Focused Psychotherapy*. Archives of General Psychiatry · 1536 cites · `10.1001/archpsyc.63.6.649` ([Source](https://doi.org/10.1001/archpsyc.63.6.649))
-- **`P-7F2158D181`** Peter Fonagy, Tom Leigh, Miriam Steele et al. (1996). *The relation of attachment status, psychiatric classification, and response to psychotherapy.*. Journal of Consulting and Clinical Psychology · 1442 cites · `10.1037/0022-006x.64.1.22` ([Source](https://doi.org/10.1037/0022-006x.64.1.22))
 - **`P-120B43E62B`** Judith Lewis Herman, John Christopher Perry, Bessel A. van der Kolk (1989). *Childhood trauma in borderline personality disorder*. American Journal of Psychiatry · 1412 cites · `10.1176/ajp.146.4.490` ([Source](https://doi.org/10.1176/ajp.146.4.490))
 - **`P-5A09A8FED5`** Matthias Berking, Peggilee Wupperman (2012). *Emotion regulation and mental health: recent findings, current challenges, and future directions*. Current Opinion in Psychiatry · 1257 cites · `10.1097/yco.0b013e3283503669` ([Source](https://doi.org/10.1097/yco.0b013e3283503669))
 - **`P-016FDFA52A`** John F. Clarkin, Kenneth N. Levy, Mark F. Lenzenweger et al. (2007). *Evaluating Three Treatments for Borderline Personality Disorder: A Multiwave Study*. American Journal of Psychiatry · 1247 cites · `10.1176/ajp.2007.164.6.922` ([Source](https://doi.org/10.1176/ajp.2007.164.6.922))
@@ -243,7 +242,7 @@ Total verified works: **187** · Extracted: **44** · Open-access full texts: **
 - **`P-95A803C7F1`** Hagop Souren Akiskal (1996). *The Prevalent Clinical Spectrum of Bipolar Disorders: Beyond DSM-IV*. Journal of Clinical Psychopharmacology · 599 cites · `10.1097/00004714-199604001-00002` ([Source](https://doi.org/10.1097/00004714-199604001-00002))
 - **`P-C8D534F453`** Juan C Pascual, Laia Arias, Joaquim Soler (2023). *Pharmacological Management of Borderline Personality Disorder and Common Comorbidities*. CNS drugs · 29 cites · `10.1007/s40263-023-01015-6` ([Source](https://doi.org/10.1007/s40263-023-01015-6))
 
-## Clinical Psychology (37) {#clinical_psychology}
+## Clinical Psychology (38) {#clinical_psychology}
 
 ### `P-A29B77ED04` Rethinking Rumination
 *Susan Nolen–Hoeksema, Blair E. Wisco, Sonja Lyubomirsky* (2008). **Perspectives on Psychological Science**. Abstract · 7250 citations · DOI: `10.1111/j.1745-6924.2008.00088.x` — [Source](https://doi.org/10.1111/j.1745-6924.2008.00088.x)
@@ -317,9 +316,10 @@ Total verified works: **187** · Extracted: **44** · Open-access full texts: **
 - *biopsychosocial balance:* Emotionally unstable personality disorder (BPD), alongside anxiety, depression, PTSD, schizophrenia, and autism, shows distinct alterations in interoceptive sensing and appraisal of internal bodily signals that shape emotional experience.
 > “Clinical and neurodevelopmental conditions characterized by altered emotional profiles, such as anxiety, depression, schizophrenia, posttraumatic stress disorder, emotionally unstable personality disorder, and autism, exhibit distinct changes in interoception.” *(verified verbatim)*
 
-### Additional Surveyed Works (27)
+### Additional Surveyed Works (28)
 
 - **`P-207F396F26`** Ruth A. Baer, Gregory T. Smith, Kristin B. Allen (2004). *Assessment of Mindfulness by Self-Report: The Kentucky Inventory of Mindfulness Skills*. Assessment · 3292 cites · `10.1177/1073191104268029` ([Source](https://doi.org/10.1177/1073191104268029))
+- **`P-7F2158D181`** Peter Fonagy, Tom Leigh, Miriam Steele et al. (1996). *The relation of attachment status, psychiatric classification, and response to psychotherapy.*. Journal of Consulting and Clinical Psychology · 1442 cites · `10.1037/0022-006x.64.1.22` ([Source](https://doi.org/10.1037/0022-006x.64.1.22))
 - **`P-773D2EE1AE`** Elise Sloan, Kate Hall, Richard Moulding et al. (2017). *Emotion regulation as a transdiagnostic treatment construct across anxiety, depression, substance, eating and borderline personality disorders: A systematic review*. Clinical Psychology Review · 1381 cites · `10.1016/j.cpr.2017.09.002` ([Source](https://doi.org/10.1016/j.cpr.2017.09.002))
 - **`P-028D300343`** Marsha Marie Linehan, Henry Schmidt III, Linda A. Dimeff et al. (1999). *Dialectical Behavior Therapy for Patients with Borderline Personality Disorder and Drug‐Dependence*. American Journal on Addictions · 1311 cites · `10.1080/105504999305686` ([Source](https://doi.org/10.1080/105504999305686))
 - **`P-20DFE4A7CF`** Elisha David Klonsky, Catherine Rose Glenn (2008). *Assessing the Functions of Non-suicidal Self-injury: Psychometric Properties of the Inventory of Statements About Self-injury (ISAS)*. Journal of Psychopathology and Behavioral Assessment · 1264 cites · `10.1007/s10862-008-9107-z` ([Source](https://doi.org/10.1007/s10862-008-9107-z))

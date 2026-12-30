@@ -5,14 +5,14 @@ name: "Premenstrual Dysphoric Disorder"
 paper_count: 259
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "542b39e394c0bfcef082ef8953dd5cfeb10caede517b50396e58a9e8fb055bf1"
+generated_from_sha256: "b09e651fc5aec31b164f1335ad2c40683c6e90d37610d8e15901e5e05f5ec68c"
 ---
 
 # Premenstrual Dysphoric Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **259** · Extracted: **0** · Open-access full texts: **19**
 
-## Psychiatry & Clinical Medicine (108) {#psychiatry}
+## Psychiatry & Clinical Medicine (107) {#psychiatry}
 
 - **`P-9A2080F9D3`** Steiner M, Macdougall M, Brown E (2003). *The premenstrual symptoms screening tool (PSST) for clinicians*. Archives of women's mental health · 396 cites · `10.1007/s00737-003-0018-4` ([Source](https://doi.org/10.1007/s00737-003-0018-4))
 - **`P-0158D1F0BA`** Yonkers KA, O'Brien PM, Eriksson E (2008). *Premenstrual syndrome*. Lancet (London, England) · 382 cites · `10.1016/s0140-6736(08)60527-9` ([Source](https://doi.org/10.1016/s0140-6736(08)60527-9))
@@ -77,7 +77,6 @@ Total verified works: **259** · Extracted: **0** · Open-access full texts: **1
 - **`P-F4F0E8E342`** Groenman AP, Torenvliet C, Radhoe TA et al. (2022). *Menstruation and menopause in autistic adults: Periods of importance?*. Autism : the international journal of research and practice · 45 cites · `10.1177/13623613211059721` ([Source](https://doi.org/10.1177/13623613211059721))
 - **`P-4E83C54641`** Raval CM, Panchal BN, Tiwari DS et al. (2016). *Prevalence of premenstrual syndrome and premenstrual dysphoric disorder among college students of Bhavnagar, Gujarat*. Indian journal of psychiatry · 45 cites · `10.4103/0019-5545.183796` ([Source](https://doi.org/10.4103/0019-5545.183796))
 - **`P-7F5606FDBD`** Joyce KM, Good KP, Tibbo P et al. (2021). *Addictive behaviors across the menstrual cycle: a systematic review*. Archives of women's mental health · 44 cites · `10.1007/s00737-020-01094-0` ([Source](https://doi.org/10.1007/s00737-020-01094-0))
-- **`P-74E85677F2`** Ebeling M (2011). *'Get with the Program!': pharmaceutical marketing, symptom checklists and self-diagnosis*. Social science & medicine (1982) · 44 cites · `10.1016/j.socscimed.2011.05.054` ([Source](https://doi.org/10.1016/j.socscimed.2011.05.054))
 - **`P-1F35C96E7D`** Siminiuc R, Ţurcanu D (2023). *Impact of nutritional diet therapy on premenstrual syndrome*. Frontiers in nutrition · 43 cites · `10.3389/fnut.2023.1079417` ([Source](https://doi.org/10.3389/fnut.2023.1079417))
 - **`P-555D0377F4`** Eisenlohr-Moul TA, Bowers SM, Prinstein MJ et al. (2022). *Effects of acute estradiol and progesterone on perimenstrual exacerbation of suicidal ideation and related symptoms: a crossover randomized controlled trial*. Translational psychiatry · 43 cites · `10.1038/s41398-022-02294-1` ([Source](https://doi.org/10.1038/s41398-022-02294-1))
 - **`P-3C1EC5DAD5`** Westberg L, Eriksson E (2008). *Sex steroid-related candidate genes in psychiatric disorders*. Journal of psychiatry & neuroscience : JPN · 42 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/18592033/))
@@ -292,8 +291,9 @@ Total verified works: **259** · Extracted: **0** · Open-access full texts: **1
 - **`P-56D6D584E1`** Yen JY, Lin PC, Huang MF et al. (2020). *Association between Generalized Anxiety Disorder and Premenstrual Dysphoric Disorder in a Diagnostic Interviewing Study*. International journal of environmental research and public health · 21 cites · `10.3390/ijerph17030988` ([Source](https://doi.org/10.3390/ijerph17030988))
 - **`P-4B34AAB8E4`** Czajkowska M, Plinta R, Rutkowska M et al. (2019). *Menstrual Cycle Disorders in Professional Female Rhythmic Gymnasts*. International journal of environmental research and public health · 20 cites · `10.3390/ijerph16081470` ([Source](https://doi.org/10.3390/ijerph16081470))
 
-## Sociology (1) {#sociology}
+## Sociology (2) {#sociology}
 
+- **`P-74E85677F2`** Ebeling M (2011). *'Get with the Program!': pharmaceutical marketing, symptom checklists and self-diagnosis*. Social science & medicine (1982) · 44 cites · `10.1016/j.socscimed.2011.05.054` ([Source](https://doi.org/10.1016/j.socscimed.2011.05.054))
 - **`P-62637CD20E`** Weisz G, Knaapen L (2009). *Diagnosing and treating premenstrual syndrome in five western nations*. Social science & medicine (1982) · 25 cites · `10.1016/j.socscimed.2009.01.036` ([Source](https://doi.org/10.1016/j.socscimed.2009.01.036))
 
 ## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}

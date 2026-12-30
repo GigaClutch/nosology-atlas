@@ -5,12 +5,12 @@ name: "Nightmare Disorder"
 run_id: "survey_nightmare_di"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 54.8
-approach_cohesion_index: 43.7
-research_depth_score: 64.5
+cross_discipline_index: 53.2
+approach_cohesion_index: 42.4
+research_depth_score: 64.6
 research_depth_tier: "Moderate"
 weird_pct: 84.8
-generated_from_sha256: "7c43a986075853fbad4c1354b8c589bd0c4eb3ef1a8de9aa5c47d44e93c5d288"
+generated_from_sha256: "adee4964084a5a0251dfa91f963c2ff8a29240289968bdd73a1919c1d15d7e49"
 computed_at: "2026-12-29T14:24:30.566334+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:24:30.566334+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (15.6%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 64.5 / 100 (Moderate) |
+| Research Depth Score | 64.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 54.8 / 100 (135 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 53.2 / 100 (139 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 42.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.8% WEIRD / 15.2% Non-WEIRD |
 

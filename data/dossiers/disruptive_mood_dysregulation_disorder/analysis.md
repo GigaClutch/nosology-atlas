@@ -5,12 +5,12 @@ name: "Disruptive Mood Dysregulation Disorder"
 run_id: "survey_disruptive_m"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 74.9
-approach_cohesion_index: 47.7
-research_depth_score: 65.8
+cross_discipline_index: 74.8
+approach_cohesion_index: 47.8
+research_depth_score: 65.9
 research_depth_tier: "Moderate"
 weird_pct: 81.1
-generated_from_sha256: "506e77cbb99ef230df812be34cb8fc7f579899b5aa0e64997dc114fb2630ef7c"
+generated_from_sha256: "9be59cbdee13938c3d7116b433a58722815889531270a5ef00c31439a76fe517"
 computed_at: "2026-12-29T14:34:42.076813+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:34:42.076813+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (10.4%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 65.8 / 100 (Moderate) |
+| Research Depth Score | 65.9 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 74.9 / 100 (597 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 74.8 / 100 (626 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 81.1% WEIRD / 18.9% Non-WEIRD |
 

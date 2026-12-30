@@ -5,12 +5,12 @@ name: "Brief Psychotic Disorder"
 run_id: "wave0_brief_psycho"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 51.4
+cross_discipline_index: 51.1
 approach_cohesion_index: 31.6
 research_depth_score: 56.0
 research_depth_tier: "Moderate"
 weird_pct: 86.8
-generated_from_sha256: "a938435574cefcdb981e0893173ad2d2ccbd8377294f21a0c4518cc22b2eb555"
+generated_from_sha256: "f57d3f272ddd8b4cb631bddcb07b0d451b2d97e767a5c7fff12795884795fe15"
 computed_at: "2026-12-28T21:31:23.781892+00:00"
 ---
 
@@ -27,7 +27,7 @@ computed_at: "2026-12-28T21:31:23.781892+00:00"
 | Research Depth Score | 56.0 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 51.4 / 100 (673 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.1 / 100 (673 resolved links) |
 | Cross-Approach Cohesion (4 Epistemic Approaches) | 31.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 86.8% WEIRD / 13.2% Non-WEIRD |

@@ -5,12 +5,12 @@ name: "Cognitive Disengagement Syndrome (Sluggish Cognitive Tempo)"
 run_id: "wave0_cognitive_di"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 70.7
-approach_cohesion_index: 51.8
+cross_discipline_index: 70.3
+approach_cohesion_index: 50.9
 research_depth_score: 53.3
 research_depth_tier: "Moderate"
 weird_pct: 89.7
-generated_from_sha256: "625e54afb868569818e416d96a53261a3e0b604e151fd1130bdea9b08b0eb073"
+generated_from_sha256: "30f7bd816d520d668e77e80d6c9f66d383800362c014e906e39232764871da2a"
 computed_at: "2026-12-29T08:52:01.593839+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:52:01.593839+00:00"
 | Research Depth Score | 53.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.7 / 100 (492 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 70.3 / 100 (489 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 50.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 

@@ -5,7 +5,7 @@ name: "Paranoid Personality Disorder"
 paper_count: 131
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "9558b9e644b75db683be4e413e4cdc191429349843e7bcedbbb6ea34fa9e568b"
+generated_from_sha256: "f2e8ebd74b261d4c32fd141f5d492523431f6548e9fe45b8ae97ab5a7e978b0f"
 ---
 
 # Paranoid Personality Disorder — Verified Bibliography & Source Catalog
@@ -116,11 +116,13 @@ Total verified works: **131** · Extracted: **0** · Open-access full texts: **1
 - **`P-5A90F8E6C7`** Potměšil P, Kostýlková L, Kopeček M (2022). *Increased amisulpride serum concentration in a patient treated with concomitant pregabalin and trazodone: a case report*. Therapeutic advances in psychopharmacology · 1 cites · `10.1177/20451253221136754` ([Source](https://doi.org/10.1177/20451253221136754))
 - **`P-56514E6540`** Birkeland SF (2013). *Psychopharmacological treatment and course in paranoid personality disorder: a case series*. International clinical psychopharmacology · 1 cites · `10.1097/yic.0b013e328363f676` ([Source](https://doi.org/10.1097/yic.0b013e328363f676))
 
-## Clinical Psychology (11) {#clinical_psychology}
+## Clinical Psychology (13) {#clinical_psychology}
 
+- **`P-92528A6EA3`** Morgenstern J, Langenbucher J, Labouvie E et al. (1997). *The comorbidity of alcoholism and personality disorders in a clinical population: prevalence rates and relation to alcohol typology variables*. Journal of abnormal psychology · 57 cites · `10.1037//0021-843x.106.1.74` ([Source](https://doi.org/10.1037//0021-843x.106.1.74))
 - **`P-2938C8265B`** Lynch TR, Cheavens JS (2008). *Dialectical behavior therapy for comorbid personality disorders*. Journal of clinical psychology · 26 cites · `10.1002/jclp.20449` ([Source](https://doi.org/10.1002/jclp.20449))
 - **`P-EFC8088DB5`** Edens JF, Marcus DK, Morey LC (2009). *Paranoid personality has a dimensional latent structure: taxometric analyses of community and clinical samples*. Journal of abnormal psychology · 20 cites · `10.1037/a0016313` ([Source](https://doi.org/10.1037/a0016313))
 - **`P-8054AC3A90`** Kellett S, Hardy G (2014). *Treatment of paranoid personality disorder with cognitive analytic therapy: a mixed methods single case experimental design*. Clinical psychology & psychotherapy · 17 cites · `10.1002/cpp.1845` ([Source](https://doi.org/10.1002/cpp.1845))
+- **`P-864C54B874`** Iacovino JM, Jackson JJ, Oltmanns TF (2014). *The relative impact of socioeconomic status and childhood trauma on Black-White differences in paranoid personality disorder symptoms*. Journal of abnormal psychology · 10 cites · `10.1037/a0035258` ([Source](https://doi.org/10.1037/a0035258))
 - **`P-AA8545EB46`** Scheffers F, van Vugt E, Lanctôt N et al. (2019). *Experiences of (young) women after out of home placement: An examination of personality disorder symptoms through the lens of child maltreatment*. Child abuse & neglect · 8 cites · `10.1016/j.chiabu.2019.03.022` ([Source](https://doi.org/10.1016/j.chiabu.2019.03.022))
 - **`P-361C60775E`** Cheli S, Cavalletti V, Popolo R et al. (2021). *A case study on a severe paranoid personality disorder client treated with metacognitive interpersonal therapy*. Journal of clinical psychology · 7 cites · `10.1002/jclp.23201` ([Source](https://doi.org/10.1002/jclp.23201))
 - **`P-AE507FFBE5`** Salvatore G, Nicolò G, Dimaggio G (2005). *Impoverished dialogical relationship patterns in paranoid personality disorder*. American journal of psychotherapy · 5 cites · `10.1176/appi.psychotherapy.2005.59.3.247` ([Source](https://doi.org/10.1176/appi.psychotherapy.2005.59.3.247))
@@ -134,18 +136,16 @@ Total verified works: **131** · Extracted: **0** · Open-access full texts: **1
 
 - **`P-1580C42319`** Weertman A, Arntz A, Schouten E et al. (2006). *Dependent personality traits and information processing: assessing the interpretation of ambiguous information using the Thematic Apperception Test*. The British journal of clinical psychology · 6 cites · `10.1348/014466505x85853` ([Source](https://doi.org/10.1348/014466505x85853))
 
-## Developmental Psychology (2) {#developmental_psychology}
+## Developmental Psychology (1) {#developmental_psychology}
 
 - **`P-92839BADD5`** Høivik MS, Lydersen S, Drugli MB et al. (2015). *Video feedback compared to treatment as usual in families with parent-child interactions problems: a randomized controlled trial*. Child and adolescent psychiatry and mental health · 30 cites · `10.1186/s13034-015-0036-9` ([Source](https://doi.org/10.1186/s13034-015-0036-9))
-- **`P-864C54B874`** Iacovino JM, Jackson JJ, Oltmanns TF (2014). *The relative impact of socioeconomic status and childhood trauma on Black-White differences in paranoid personality disorder symptoms*. Journal of abnormal psychology · 10 cites · `10.1037/a0035258` ([Source](https://doi.org/10.1037/a0035258))
 
-## Epidemiology (18) {#epidemiology}
+## Epidemiology (17) {#epidemiology}
 
 - **`P-52E268DB5E`** Zanarini MC, Skodol AE, Bender D et al. (2000). *The Collaborative Longitudinal Personality Disorders Study: reliability of axis I and II diagnoses*. Journal of personality disorders · 486 cites · `10.1521/pedi.2000.14.4.291` ([Source](https://doi.org/10.1521/pedi.2000.14.4.291))
 - **`P-101F4EFAED`** Grant BF, Hasin DS, Stinson FS et al. (2004). *Prevalence, correlates, and disability of personality disorders in the United States: results from the national epidemiologic survey on alcohol and related conditions*. The Journal of clinical psychiatry · 401 cites · `10.4088/jcp.v65n0711` ([Source](https://doi.org/10.4088/jcp.v65n0711))
 - **`P-9B18BB3C2C`** Kendler KS, Neale MC, Walsh D (1995). *Evaluating the spectrum concept of schizophrenia in the Roscommon Family Study*. The American journal of psychiatry · 111 cites · `10.1176/ajp.152.5.749` ([Source](https://doi.org/10.1176/ajp.152.5.749))
 - **`P-0778C05AF5`** Corruble E, Ginestet D, Guelfi JD (1996). *Comorbidity of personality disorders and unipolar major depression: a review*. Journal of affective disorders · 106 cites · `10.1016/0165-0327(95)00091-7` ([Source](https://doi.org/10.1016/0165-0327(95)00091-7))
-- **`P-92528A6EA3`** Morgenstern J, Langenbucher J, Labouvie E et al. (1997). *The comorbidity of alcoholism and personality disorders in a clinical population: prevalence rates and relation to alcohol typology variables*. Journal of abnormal psychology · 57 cites · `10.1037//0021-843x.106.1.74` ([Source](https://doi.org/10.1037//0021-843x.106.1.74))
 - **`P-003EC06EF6`** Vaughn MG, Fu Q, DeLisi M et al. (2010). *Criminal victimization and comorbid substance use and psychiatric disorders in the United States: results from the NESARC*. Annals of epidemiology · 37 cites · `10.1016/j.annepidem.2009.11.011` ([Source](https://doi.org/10.1016/j.annepidem.2009.11.011))
 - **`P-3AF573BA11`** Vaughn MG, Define RS, Delisi M et al. (2011). *Sociodemographic, behavioral, and substance use correlates of reckless driving in the United States: findings from a national Sample*. Journal of psychiatric research · 15 cites · `10.1016/j.jpsychires.2010.06.016` ([Source](https://doi.org/10.1016/j.jpsychires.2010.06.016))
 - **`P-54056143BC`** Carbone JT, Holzer KJ, Vaughn MG et al. (2020). *Homicidal Ideation and Forensic Psychopathology: Evidence From the 2016 Nationwide Emergency Department Sample (NEDS)*. Journal of forensic sciences · 13 cites · `10.1111/1556-4029.14156` ([Source](https://doi.org/10.1111/1556-4029.14156))

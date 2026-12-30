@@ -5,14 +5,14 @@ name: "Body Dysmorphic Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "9cd42e58eccd79fc5740843e78fcde9f543744594536ead7a2ec157e41cd7b12"
+generated_from_sha256: "082529bb2e48be9a05a4510ce3d8683124c01581231aea3c95a5ad0866d51c61"
 ---
 
 # Body Dysmorphic Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **280** · Extracted: **0** · Open-access full texts: **19**
 
-## Psychiatry & Clinical Medicine (133) {#psychiatry}
+## Psychiatry & Clinical Medicine (132) {#psychiatry}
 
 - **`P-3C45B1C6D2`** Eisen JL, Phillips KA, Baer L et al. (1998). *The Brown Assessment of Beliefs Scale: reliability and validity*. The American journal of psychiatry · 435 cites · `10.1176/ajp.155.1.102` ([Source](https://doi.org/10.1176/ajp.155.1.102))
 - **`P-95A4594B89`** Phillips KA, McElroy SL, Keck PE Jr et al. (1993). *Body dysmorphic disorder: 30 cases of imagined ugliness*. The American journal of psychiatry · 290 cites · `10.1176/ajp.150.2.302` ([Source](https://doi.org/10.1176/ajp.150.2.302))
@@ -50,7 +50,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-C7C323369A`** Veale D, De Haro L, Lambrou C (2003). *Cosmetic rhinoplasty in body dysmorphic disorder*. British journal of plastic surgery · 108 cites · `10.1016/s0007-1226(03)00209-1` ([Source](https://doi.org/10.1016/s0007-1226(03)00209-1))
 - **`P-D14E57FA96`** Arnold LM, McElroy SL, Mutasim DF et al. (1998). *Characteristics of 34 adults with psychogenic excoriation*. The Journal of clinical psychiatry · 104 cites · `10.4088/jcp.v59n1003` ([Source](https://doi.org/10.4088/jcp.v59n1003))
 - **`P-86695290E6`** Grant JE, Kim SW, Crow SJ (2001). *Prevalence and clinical features of body dysmorphic disorder in adolescent and adult psychiatric inpatients*. The Journal of clinical psychiatry · 103 cites · `10.4088/jcp.v62n07a03` ([Source](https://doi.org/10.4088/jcp.v62n07a03))
-- **`P-5768C44887`** Veale D, Riley S (2001). *Mirror, mirror on the wall, who is the ugliest of them all? The psychopathology of mirror gazing in body dysmorphic disorder*. Behaviour research and therapy · 101 cites · `10.1016/s0005-7967(00)00102-9` ([Source](https://doi.org/10.1016/s0005-7967(00)00102-9))
 - **`P-C06C95DAA1`** Phillips KA, Dwight MM, McElroy SL (1998). *Efficacy and safety of fluvoxamine in body dysmorphic disorder*. The Journal of clinical psychiatry · 100 cites · `10.4088/jcp.v59n0404` ([Source](https://doi.org/10.4088/jcp.v59n0404))
 - **`P-8EFCF06914`** Phillips KA (2000). *Quality of life for patients with body dysmorphic disorder*. The Journal of nervous and mental disease · 99 cites · `10.1097/00005053-200003000-00007` ([Source](https://doi.org/10.1097/00005053-200003000-00007))
 - **`P-24F9ED8174`** Phillips KA, Menard W, Fay C (2006). *Gender similarities and differences in 200 individuals with body dysmorphic disorder*. Comprehensive psychiatry · 94 cites · `10.1016/j.comppsych.2005.07.002` ([Source](https://doi.org/10.1016/j.comppsych.2005.07.002))
@@ -186,7 +185,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-050501B5E7`** Ledwos N, Rodas JD, Husain MI et al. (2023). *Therapeutic uses of psychedelics for eating disorders and body dysmorphic disorder*. Journal of psychopharmacology (Oxford, England) · 14 cites · `10.1177/02698811221140009` ([Source](https://doi.org/10.1177/02698811221140009))
 - **`P-C82D9F4C6F`** Curtiss JE, Bernstein EE, Wilhelm S et al. (2023). *Predictors of pharmacotherapy outcomes for body dysmorphic disorder: a machine learning approach*. Psychological medicine · 9 cites · `10.1017/s0033291721005390` ([Source](https://doi.org/10.1017/s0033291721005390))
 
-## Clinical Psychology (45) {#clinical_psychology}
+## Clinical Psychology (47) {#clinical_psychology}
 
 - **`P-36294DC6D1`** Honigman RJ, Phillips KA, Castle DJ (2004). *A review of psychosocial outcomes for patients seeking cosmetic surgery*. Plastic and reconstructive surgery · 265 cites · `10.1097/01.prs.0000110214.88868.ca` ([Source](https://doi.org/10.1097/01.prs.0000110214.88868.ca))
 - **`P-C3E993AB8B`** Gao S, Assink M, Cipriani A et al. (2017). *Associations between rejection sensitivity and mental health outcomes: A meta-analytic review*. Clinical psychology review · 172 cites · `10.1016/j.cpr.2017.08.007` ([Source](https://doi.org/10.1016/j.cpr.2017.08.007))
@@ -201,6 +200,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-94C7E1C04D`** Wylie KR, Eardley I (2007). *Penile size and the 'small penis syndrome'*. BJU international · 111 cites · `10.1111/j.1464-410x.2007.06806.x` ([Source](https://doi.org/10.1111/j.1464-410x.2007.06806.x))
 - **`P-684D515B95`** Wilhelm S, Phillips KA, Didie E et al. (2014). *Modular cognitive-behavioral therapy for body dysmorphic disorder: a randomized controlled trial*. Behavior therapy · 110 cites · `10.1016/j.beth.2013.12.007` ([Source](https://doi.org/10.1016/j.beth.2013.12.007))
 - **`P-0D29440E86`** Angelakis I, Gooding PA, Panagioti M (2016). *Suicidality in body dysmorphic disorder (BDD): A systematic review with meta-analysis*. Clinical psychology review · 106 cites · `10.1016/j.cpr.2016.08.002` ([Source](https://doi.org/10.1016/j.cpr.2016.08.002))
+- **`P-5768C44887`** Veale D, Riley S (2001). *Mirror, mirror on the wall, who is the ugliest of them all? The psychopathology of mirror gazing in body dysmorphic disorder*. Behaviour research and therapy · 101 cites · `10.1016/s0005-7967(00)00102-9` ([Source](https://doi.org/10.1016/s0005-7967(00)00102-9))
 - **`P-E2F9F0AD8C`** Osman S, Cooper M, Hackmann A et al. (2004). *Spontaneously occurring images and early memories in people with body dysmorphic disorder*. Memory (Hove, England) · 100 cites · `10.1080/09658210444000043` ([Source](https://doi.org/10.1080/09658210444000043))
 - **`P-19DF6512F7`** Veale D, Eshkevari E, Kanakam N et al. (2014). *The Appearance Anxiety Inventory: validation of a process measure in the treatment of body dysmorphic disorder*. Behavioural and cognitive psychotherapy · 95 cites · `10.1017/s1352465813000556` ([Source](https://doi.org/10.1017/s1352465813000556))
 - **`P-B46B364950`** Griffen TC, Naumann E, Hildebrandt T (2018). *Mirror exposure therapy for body image disturbances and eating disorders: A review*. Clinical psychology review · 83 cites · `10.1016/j.cpr.2018.08.006` ([Source](https://doi.org/10.1016/j.cpr.2018.08.006))
@@ -210,6 +210,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-A43FFCA269`** Sarwer DB (2019). *Body image, cosmetic surgery, and minimally invasive treatments*. Body image · 80 cites · `10.1016/j.bodyim.2019.01.009` ([Source](https://doi.org/10.1016/j.bodyim.2019.01.009))
 - **`P-75196E7522`** Feusner JD, Hembacher E, Moller H et al. (2011). *Abnormalities of object visual processing in body dysmorphic disorder*. Psychological medicine · 80 cites · `10.1017/s0033291711000572` ([Source](https://doi.org/10.1017/s0033291711000572))
 - **`P-0F55937411`** Castle DJ, Honigman RJ, Phillips KA (2002). *Does cosmetic surgery improve psychosocial wellbeing?*. The Medical journal of Australia · 78 cites · `10.5694/j.1326-5377.2002.tb04593.x` ([Source](https://doi.org/10.5694/j.1326-5377.2002.tb04593.x))
+- **`P-5A5D61A508`** Fang A, Hofmann SG (2010). *Relationship between social anxiety disorder and body dysmorphic disorder*. Clinical psychology review · 69 cites · `10.1016/j.cpr.2010.08.001` ([Source](https://doi.org/10.1016/j.cpr.2010.08.001))
 - **`P-F7F14C4498`** Quittkat HL, Düsing R, Holtmann FJ et al. (2020). *Perceived Impact of Covid-19 Across Different Mental Disorders: A Study on Disorder-Specific Symptoms, Psychosocial Stress and Behavior*. Frontiers in psychology · 63 cites · `10.3389/fpsyg.2020.586246` ([Source](https://doi.org/10.3389/fpsyg.2020.586246))
 - **`P-B1C3B4A0CF`** Wilhelm S, Weingarden H, Greenberg JL et al. (2022). *Efficacy of App-Based Cognitive Behavioral Therapy for Body Dysmorphic Disorder with Coach Support: Initial Randomized Controlled Clinical Trial*. Psychotherapy and psychosomatics · 47 cites · `10.1159/000524628` ([Source](https://doi.org/10.1159/000524628))
 - **`P-A16DF6EE0F`** Convertino AD, Brady JP, Albright CA et al. (2021). *The role of sexual minority stress and community involvement on disordered eating, dysmorphic concerns and appearance- and performance-enhancing drug misuse*. Body image · 42 cites · `10.1016/j.bodyim.2020.10.006` ([Source](https://doi.org/10.1016/j.bodyim.2020.10.006))
@@ -304,13 +305,12 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-72D80F1D93`** Bohne A, Keuthen NJ, Wilhelm S et al. (2002). *Prevalence of symptoms of body dysmorphic disorder and its correlates: a cross-cultural comparison*. Psychosomatics · 66 cites · `10.1176/appi.psy.43.6.486` ([Source](https://doi.org/10.1176/appi.psy.43.6.486))
 - **`P-C17F0B417E`** Pascual-Vera B, Akin B, Belloch A et al. (2019). *The cross-cultural and transdiagnostic nature of unwanted mental intrusions*. International journal of clinical and health psychology : IJCHP · 26 cites · `10.1016/j.ijchp.2019.02.005` ([Source](https://doi.org/10.1016/j.ijchp.2019.02.005))
 
-## Philosophy of Psychiatry (11) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (10) {#philosophy_of_psychiatry}
 
 - **`P-4773A8588D`** Veale D (2004). *Advances in a cognitive behavioural model of body dysmorphic disorder*. Body image · 192 cites · `10.1016/s1740-1445(03)00009-3` ([Source](https://doi.org/10.1016/s1740-1445(03)00009-3))
 - **`P-19ABC0A6CD`** Stein DJ, Kogan CS, Atmaca M et al. (2016). *The classification of Obsessive-Compulsive and Related Disorders in the ICD-11*. Journal of affective disorders · 114 cites · `10.1016/j.jad.2015.10.061` ([Source](https://doi.org/10.1016/j.jad.2015.10.061))
 - **`P-A7D6225646`** Weingarden H, Renshaw KD (2015). *Shame in the obsessive compulsive related disorders: a conceptual review*. Journal of affective disorders · 96 cites · `10.1016/j.jad.2014.09.010` ([Source](https://doi.org/10.1016/j.jad.2014.09.010))
 - **`P-235AFC0FBC`** Murray SB, Rieger E, Touyz SW et al. (2010). *Muscle dysmorphia and the DSM-V conundrum: where does it belong? A review paper*. The International journal of eating disorders · 95 cites · `10.1002/eat.20828` ([Source](https://doi.org/10.1002/eat.20828))
-- **`P-5A5D61A508`** Fang A, Hofmann SG (2010). *Relationship between social anxiety disorder and body dysmorphic disorder*. Clinical psychology review · 69 cites · `10.1016/j.cpr.2010.08.001` ([Source](https://doi.org/10.1016/j.cpr.2010.08.001))
 - **`P-D7E6D8ABD5`** Coles ME, Phillips KA, Menard W et al. (2006). *Body dysmorphic disorder and social phobia: cross-sectional and prospective data*. Depression and anxiety · 56 cites · `10.1002/da.20132` ([Source](https://doi.org/10.1002/da.20132))
 - **`P-2E6E1B467C`** Möllmann A, Heinrichs N, Herwig A (2023). *A conceptual framework on body representations and their relevance for mental disorders*. Frontiers in psychology · 24 cites · `10.3389/fpsyg.2023.1231640` ([Source](https://doi.org/10.3389/fpsyg.2023.1231640))
 - **`P-36E3F06EAF`** Summers BJ, Aalbers G, Jones PJ et al. (2020). *A network perspective on body dysmorphic disorder and major depressive disorder*. Journal of affective disorders · 20 cites · `10.1016/j.jad.2019.11.011` ([Source](https://doi.org/10.1016/j.jad.2019.11.011))

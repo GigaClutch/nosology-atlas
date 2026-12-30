@@ -5,12 +5,12 @@ name: "Major Depressive Disorder"
 run_id: "run_b938a6628189"
 validity_index: 78.9
 controversy_index: 95.0
-cross_discipline_index: 60.9
-approach_cohesion_index: 34.2
+cross_discipline_index: 59.4
+approach_cohesion_index: 33.6
 research_depth_score: 99.4
 research_depth_tier: "Comprehensive"
 weird_pct: 85.5
-generated_from_sha256: "72f1128fcf8570d94be4f1f048746c6ba6eb889cb463459eb847509f6d32bf1e"
+generated_from_sha256: "2afa6a2e02bc6830f462478d45b4aa198d0b5c6bc7fb5cd8c02e75a717e3029b"
 computed_at: "2026-12-29T14:03:13.005078+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:03:13.005078+00:00"
 | Research Depth Score | 99.4 / 100 (Comprehensive) |
 | Corpus Validity Index | 78.9 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 60.9 / 100 (1870 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 34.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 59.4 / 100 (1858 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 33.6 / 100 |
 | BPS Framing Divergence | 59.4 / 100 |
 | WEIRD Institutional Share | 85.5% WEIRD / 14.5% Non-WEIRD |
 

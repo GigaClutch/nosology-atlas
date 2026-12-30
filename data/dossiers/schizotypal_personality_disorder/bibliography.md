@@ -5,14 +5,14 @@ name: "Schizotypal Personality Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "93b14873abf181ebb844a7f9329cf51b44236a52d7f0b679818dc6acee9bd20a"
+generated_from_sha256: "0758e5108cf85744ee5c4f232fd77476113d94378fac95745401a11c51c842fa"
 ---
 
 # Schizotypal Personality Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **280** · Extracted: **0** · Open-access full texts: **19**
 
-## Psychiatry & Clinical Medicine (140) {#psychiatry}
+## Psychiatry & Clinical Medicine (139) {#psychiatry}
 
 - **`P-0DA27BEAF1`** Raine A (1991). *The SPQ: a scale for the assessment of schizotypal personality based on DSM-III-R criteria*. Schizophrenia bulletin · 1412 cites · `10.1093/schbul/17.4.555` ([Source](https://doi.org/10.1093/schbul/17.4.555))
 - **`P-7B8EF4C37C`** Yung AR, Phillips LJ, Yuen HP et al. (2003). *Psychosis prediction: 12-month follow up of a high-risk ("prodromal") group*. Schizophrenia research · 726 cites · `10.1016/s0920-9964(02)00167-6` ([Source](https://doi.org/10.1016/s0920-9964(02)00167-6))
@@ -29,7 +29,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-092F6395C5`** Soloff PH, Lis JA, Kelly T et al. (1994). *Risk factors for suicidal behavior in borderline personality disorder*. The American journal of psychiatry · 156 cites · `10.1176/ajp.151.9.1316` ([Source](https://doi.org/10.1176/ajp.151.9.1316))
 - **`P-5195D384F2`** Mikhailova ES, Vladimirova TV, Iznak AF et al. (1996). *Abnormal recognition of facial expression of emotions in depressed patients with major depression disorder and schizotypal personality disorder*. Biological psychiatry · 148 cites · `10.1016/0006-3223(96)00032-7` ([Source](https://doi.org/10.1016/0006-3223(96)00032-7))
 - **`P-4EB00892D1`** Hazlett EA, Buchsbaum MS, Byne W et al. (1999). *Three-dimensional analysis with MRI and PET of the size, shape, and function of the thalamus in the schizophrenia spectrum*. The American journal of psychiatry · 146 cites · `10.1176/ajp.156.8.1190` ([Source](https://doi.org/10.1176/ajp.156.8.1190))
-- **`P-EB7FFC5FD9`** Frost RO, Steketee G, Williams LF et al. (2000). *Mood, personality disorder symptoms and disability in obsessive compulsive hoarders: a comparison with clinical and nonclinical controls*. Behaviour research and therapy · 142 cites · `10.1016/s0005-7967(99)00137-0` ([Source](https://doi.org/10.1016/s0005-7967(99)00137-0))
 - **`P-9C8D8167A0`** Kendler KS, Gruenberg AM, Strauss JS (1981). *An independent analysis of the Copenhagen sample of the Danish adoption study of schizophrenia. II. The relationship between schizotypal personality disorder and schizophrenia*. Archives of general psychiatry · 137 cites · `10.1001/archpsyc.1981.01780340034003` ([Source](https://doi.org/10.1001/archpsyc.1981.01780340034003))
 - **`P-D46239E012`** Baron M, Gruen R, Rainer JD et al. (1985). *A family study of schizophrenic and normal control probands: implications for the spectrum concept of schizophrenia*. The American journal of psychiatry · 135 cites · `10.1176/ajp.142.4.447` ([Source](https://doi.org/10.1176/ajp.142.4.447))
 - **`P-9A7B533F6F`** Walker EF, Walder DJ, Reynolds F (2001). *Developmental changes in cortisol secretion in normal and at-risk youth*. Development and psychopathology · 132 cites · `10.1017/s0954579401003169` ([Source](https://doi.org/10.1017/s0954579401003169))
@@ -199,7 +198,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-5AF9C24744`** Zaytseva Y, Szymanski C, Gutyrchik E et al. (2015). *A disembodied man: A case of somatopsychic depersonalization in schizotypal disorder*. PsyCh journal · 3 cites · `10.1002/pchj.115` ([Source](https://doi.org/10.1002/pchj.115))
 - **`P-F8744B61B9`** Tagkouli E, Kouklari EC, Tonge BJ et al. (2025). *Schizotypal Traits in Children with Autism Spectrum Disorder and the Impact on Social, Emotional and Behavioral Functioning*. Brain sciences · 1 cites · `10.3390/brainsci15070668` ([Source](https://doi.org/10.3390/brainsci15070668))
 
-## Genetics & Genomics (12) {#genetics}
+## Genetics & Genomics (11) {#genetics}
 
 - **`P-6418AAB1B2`** Kendler KS, Lieberman JA, Walsh D (1989). *The Structured Interview for Schizotypy (SIS): a preliminary report*. Schizophrenia bulletin · 203 cites · `10.1093/schbul/15.4.559` ([Source](https://doi.org/10.1093/schbul/15.4.559))
 - **`P-7F75D35293`** Shaw SH, Kelly M, Smith AB et al. (1998). *A genome-wide search for schizophrenia susceptibility genes*. American journal of medical genetics · 198 cites · `10.1002/(sici)1096-8628(19980907)81:5<364::aid-ajmg4>3.0.co;2-t` ([Source](https://doi.org/10.1002/(sici)1096-8628(19980907)81:5<364::aid-ajmg4>3.0.co;2-t))
@@ -209,7 +208,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-4A88302C69`** Rass O, Forsyth JK, Krishnan GP et al. (2012). *Auditory steady state response in the schizophrenia, first-degree relatives, and schizotypal personality disorder*. Schizophrenia research · 80 cites · `10.1016/j.schres.2012.01.003` ([Source](https://doi.org/10.1016/j.schres.2012.01.003))
 - **`P-7940649427`** Risch N, Baron M (1984). *Segregation analysis of schizophrenia and related disorders*. American journal of human genetics · 56 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/6496472/))
 - **`P-39BC5735B8`** Kendler KS, Myers J, Torgersen S et al. (2007). *The heritability of cluster A personality disorders assessed by both personal interview and questionnaire*. Psychological medicine · 54 cites · `10.1017/s0033291706009755` ([Source](https://doi.org/10.1017/s0033291706009755))
-- **`P-E0B4A5D952`** Grove WM, Lebow BS, Clementz BA et al. (1991). *Familial prevalence and coaggregation of schizotypy indicators: a multitrait family study*. Journal of abnormal psychology · 52 cites · `10.1037//0021-843x.100.2.115` ([Source](https://doi.org/10.1037//0021-843x.100.2.115))
 - **`P-5A5B27AEE6`** Silverman JM, Greenberg DA, Altstiel LD et al. (1996). *Evidence of a locus for schizophrenia and related disorders on the short arm of chromosome 5 in a large pedigree*. American journal of medical genetics · 36 cites · `10.1002/(sici)1096-8628(19960409)67:2<162::aid-ajmg6>3.0.co;2-u` ([Source](https://doi.org/10.1002/(sici)1096-8628(19960409)67:2<162::aid-ajmg6>3.0.co;2-u))
 - **`P-6778C84491`** Straub KT, Kerns JG (2021). *Positive schizotypy, maladaptive openness, and openness facets*. Personality disorders · 5 cites · `10.1037/per0000407` ([Source](https://doi.org/10.1037/per0000407))
 - **`P-2B5BB71C00`** Wang Y, Li S (2025). *Albuminuria and Mental Illness Risk: Results From National Health and Nutrition Examination Survey 2005-2018 and Mendelian Randomization Analyses*. Brain and behavior · 2 cites · `10.1002/brb3.70545` ([Source](https://doi.org/10.1002/brb3.70545))
@@ -228,14 +226,16 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-8A4C4C181E`** Jones MT, Strassnig MT, Harvey PD (2020). *Emerging 5-HT receptor antagonists for the treatment of Schizophrenia*. Expert opinion on emerging drugs · 16 cites · `10.1080/14728214.2020.1773792` ([Source](https://doi.org/10.1080/14728214.2020.1773792))
 - **`P-CA83DBAD4C`** Thompson JL, Rosell DR, Slifstein M et al. (2020). *Amphetamine-induced striatal dopamine release in schizotypal personality disorder*. Psychopharmacology · 7 cites · `10.1007/s00213-020-05561-5` ([Source](https://doi.org/10.1007/s00213-020-05561-5))
 
-## Clinical Psychology (15) {#clinical_psychology}
+## Clinical Psychology (17) {#clinical_psychology}
 
+- **`P-EB7FFC5FD9`** Frost RO, Steketee G, Williams LF et al. (2000). *Mood, personality disorder symptoms and disability in obsessive compulsive hoarders: a comparison with clinical and nonclinical controls*. Behaviour research and therapy · 142 cites · `10.1016/s0005-7967(99)00137-0` ([Source](https://doi.org/10.1016/s0005-7967(99)00137-0))
 - **`P-6A50B8D627`** Nordentoft M, Thorup A, Petersen L et al. (2006). *Transition rates from schizotypal disorder to psychotic disorder for first-contact patients included in the OPUS trial. A randomized clinical trial of integrated treatment and standard treatment*. Schizophrenia research · 109 cites · `10.1016/j.schres.2006.01.002` ([Source](https://doi.org/10.1016/j.schres.2006.01.002))
 - **`P-FA4B060704`** Toulopoulou T, Rabe-Hesketh S, King H et al. (2003). *Episodic memory in schizophrenic patients and their relatives*. Schizophrenia research · 83 cites · `10.1016/s0920-9964(02)00324-9` ([Source](https://doi.org/10.1016/s0920-9964(02)00324-9))
 - **`P-65B8D47A61`** Raine A, Sheard C, Reynolds GP et al. (1992). *Pre-frontal structural and functional deficits associated with individual differences in schizotypal personality*. Schizophrenia research · 80 cites · `10.1016/0920-9964(92)90018-z` ([Source](https://doi.org/10.1016/0920-9964(92)90018-z))
 - **`P-B0D47BEDC2`** Rosenstein DS, Horowitz HA (1996). *Adolescent attachment and psychopathology*. Journal of consulting and clinical psychology · 75 cites · `10.1037//0022-006x.64.2.244` ([Source](https://doi.org/10.1037//0022-006x.64.2.244))
 - **`P-17F70423CD`** Tarbox SI, Pogue-Geile MF (2011). *A multivariate perspective on schizotypy and familial association with schizophrenia: a review*. Clinical psychology review · 66 cites · `10.1016/j.cpr.2011.07.002` ([Source](https://doi.org/10.1016/j.cpr.2011.07.002))
 - **`P-72A57C5401`** Mittal VA, Tessner KD, McMillan AL et al. (2006). *Gesture behavior in unmedicated schizotypal adolescents*. Journal of abnormal psychology · 55 cites · `10.1037/0021-843x.115.2.351` ([Source](https://doi.org/10.1037/0021-843x.115.2.351))
+- **`P-E0B4A5D952`** Grove WM, Lebow BS, Clementz BA et al. (1991). *Familial prevalence and coaggregation of schizotypy indicators: a multitrait family study*. Journal of abnormal psychology · 52 cites · `10.1037//0021-843x.100.2.115` ([Source](https://doi.org/10.1037//0021-843x.100.2.115))
 - **`P-625A348602`** DeRosse P, Nitzburg GC, Ikuta T et al. (2015). *Evidence from structural and diffusion tensor imaging for frontotemporal deficits in psychometric schizotypy*. Schizophrenia bulletin · 48 cites · `10.1093/schbul/sbu150` ([Source](https://doi.org/10.1093/schbul/sbu150))
 - **`P-8E730CD3EE`** Jeppesen UN, Due AS, Mariegaard L et al. (2022). *Face Your Fears: Virtual reality-based cognitive behavioral therapy (VR-CBT) versus standard CBT for paranoid ideations in patients with schizophrenia spectrum disorders: a randomized clinical trial*. Trials · 24 cites · `10.1186/s13063-022-06614-0` ([Source](https://doi.org/10.1186/s13063-022-06614-0))
 - **`P-297AB694CF`** Saunders TS, Mondelli V, Cullen AE (2019). *Pituitary volume in individuals at elevated risk for psychosis: A systematic review and meta-analysis*. Schizophrenia research · 19 cites · `10.1016/j.schres.2018.12.026` ([Source](https://doi.org/10.1016/j.schres.2018.12.026))

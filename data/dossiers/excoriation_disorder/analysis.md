@@ -5,12 +5,12 @@ name: "Excoriation (Skin-Picking) Disorder"
 run_id: "survey_excoriation_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 63.7
-approach_cohesion_index: 35.9
-research_depth_score: 66.0
+cross_discipline_index: 64.4
+approach_cohesion_index: 37.5
+research_depth_score: 66.1
 research_depth_tier: "Moderate"
 weird_pct: 83.5
-generated_from_sha256: "c1b6c18b8a56c25fd3b854fde4f4f5c98dc35c61a317a68edd2acfb2dd7c082a"
+generated_from_sha256: "e36dc164968227ef926b39417c2f9ed5547e0eb0d1d0948768641a1297dc00cb"
 computed_at: "2026-12-29T14:30:10.777810+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:30:10.777810+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (10.7%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 66.0 / 100 (Moderate) |
+| Research Depth Score | 66.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 63.7 / 100 (501 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 35.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 64.4 / 100 (536 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 37.5 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.5% WEIRD / 16.5% Non-WEIRD |
 

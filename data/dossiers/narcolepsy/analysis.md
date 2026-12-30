@@ -5,12 +5,12 @@ name: "Narcolepsy"
 run_id: "wave0_narcolepsy"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 61.5
-approach_cohesion_index: 46.2
+cross_discipline_index: 59.0
+approach_cohesion_index: 43.6
 research_depth_score: 55.3
 research_depth_tier: "Moderate"
 weird_pct: 94.7
-generated_from_sha256: "b97fdf78384676f3b174d59b616ea062d9085176256f2b4aab4bf5d4d2fdbfed"
+generated_from_sha256: "d11495d5f491ee723ed4ddbe632a08ee38eaa3c093ed0dfd200fe17b429814c6"
 computed_at: "2026-12-29T08:50:51.637193+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:50:51.637193+00:00"
 | Research Depth Score | 55.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 61.5 / 100 (39 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 46.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 59.0 / 100 (39 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.7% WEIRD / 5.3% Non-WEIRD |
 

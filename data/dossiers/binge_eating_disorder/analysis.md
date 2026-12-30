@@ -5,12 +5,12 @@ name: "Binge-Eating Disorder"
 run_id: "wave0_binge_eating"
 validity_index: 79.8
 controversy_index: 89.1
-cross_discipline_index: 70.2
-approach_cohesion_index: 50.0
+cross_discipline_index: 69.1
+approach_cohesion_index: 50.6
 research_depth_score: 99.0
 research_depth_tier: "Comprehensive"
 weird_pct: 95.1
-generated_from_sha256: "f3b4ea830853a8bf12228c245d3a28af569d51fc07a41ccd32a5127de42d8ede"
+generated_from_sha256: "048d9a7b5560be2184d965b4ad4894dc4980f802e7b4d1c60110c53e19373bee"
 computed_at: "2026-12-29T14:13:12.825781+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:13:12.825781+00:00"
 | Research Depth Score | 99.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 79.8 / 100 |
 | Corpus Controversy Index | 89.1 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.2 / 100 (590 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 50.0 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 69.1 / 100 (589 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 50.6 / 100 |
 | BPS Framing Divergence | 51.5 / 100 |
 | WEIRD Institutional Share | 95.1% WEIRD / 4.9% Non-WEIRD |
 

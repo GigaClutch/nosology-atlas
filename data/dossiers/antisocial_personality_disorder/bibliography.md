@@ -5,14 +5,14 @@ name: "Antisocial Personality Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "c7018ac5a5db3f1799b8aef1b935269268cbfcc0097442875c55d6caa502d576"
+generated_from_sha256: "d92d7efb09ca2f8ddd71f3abb4f1b483edf460dda8405e659306f0b9baced516"
 ---
 
 # Antisocial Personality Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **280** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (132) {#psychiatry}
+## Psychiatry & Clinical Medicine (130) {#psychiatry}
 
 - **`P-B4A9AAE79F`** Bucholz KK, Cadoret R, Cloninger CR et al. (1994). *A new, semi-structured psychiatric interview for use in genetic linkage studies: a report on the reliability of the SSAGA*. Journal of studies on alcohol · 1496 cites · `10.15288/jsa.1994.55.149` ([Source](https://doi.org/10.15288/jsa.1994.55.149))
 - **`P-56AF6AE460`** Fazel S, Danesh J (2002). *Serious mental disorder in 23000 prisoners: a systematic review of 62 surveys*. Lancet (London, England) · 859 cites · `10.1016/s0140-6736(02)07740-1` ([Source](https://doi.org/10.1016/s0140-6736(02)07740-1))
@@ -76,7 +76,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-F98564A834`** Irwin M, Schuckit M, Smith TL (1990). *Clinical importance of age at onset in type 1 and type 2 primary alcoholics*. Archives of general psychiatry · 110 cites · `10.1001/archpsyc.1990.01810160020003` ([Source](https://doi.org/10.1001/archpsyc.1990.01810160020003))
 - **`P-3830755B86`** Dick DM, Aliev F, Wang JC et al. (2008). *Using dimensional models of externalizing psychopathology to aid in gene identification*. Archives of general psychiatry · 109 cites · `10.1001/archpsyc.65.3.310` ([Source](https://doi.org/10.1001/archpsyc.65.3.310))
 - **`P-33DB60BAE5`** Hyde LW, Waller R, Trentacosta CJ et al. (2016). *Heritable and Nonheritable Pathways to Early Callous-Unemotional Behaviors*. The American journal of psychiatry · 102 cites · `10.1176/appi.ajp.2016.15111381` ([Source](https://doi.org/10.1176/appi.ajp.2016.15111381))
-- **`P-3178050ECC`** Røysamb E, Kendler KS, Tambs K et al. (2011). *The joint structure of DSM-IV Axis I and Axis II disorders*. Journal of abnormal psychology · 102 cites · `10.1037/a0021660` ([Source](https://doi.org/10.1037/a0021660))
 - **`P-9421007B68`** Markon KE, Krueger RF (2005). *Categorical and continuous models of liability to externalizing disorders: a direct comparison in NESARC*. Archives of general psychiatry · 98 cites · `10.1001/archpsyc.62.12.1352` ([Source](https://doi.org/10.1001/archpsyc.62.12.1352))
 - **`P-3260CFF93F`** Narayan VM, Narr KL, Kumari V et al. (2007). *Regional cortical thinning in subjects with violent antisocial personality disorder or schizophrenia*. The American journal of psychiatry · 88 cites · `10.1176/appi.ajp.2007.06101631` ([Source](https://doi.org/10.1176/appi.ajp.2007.06101631))
 - **`P-175FBB2F2D`** Krueger RF, South SC (2009). *Externalizing disorders: cluster 5 of the proposed meta-structure for DSM-V and ICD-11*. Psychological medicine · 87 cites · `10.1017/s0033291709990328` ([Source](https://doi.org/10.1017/s0033291709990328))
@@ -85,7 +84,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-60B04DCFF4`** Ehlers CL, Gizer IR, Gilder DA et al. (2013). *Measuring historical trauma in an American Indian community sample: contributions of substance dependence, affective disorder, conduct disorder and PTSD*. Drug and alcohol dependence · 81 cites · `10.1016/j.drugalcdep.2013.05.011` ([Source](https://doi.org/10.1016/j.drugalcdep.2013.05.011))
 - **`P-45DD436CDD`** Weibel S, Menard O, Ionita A et al. (2020). *Practical considerations for the evaluation and management of Attention Deficit Hyperactivity Disorder (ADHD) in adults*. L'Encephale · 78 cites · `10.1016/j.encep.2019.06.005` ([Source](https://doi.org/10.1016/j.encep.2019.06.005))
 - **`P-48B9F2B2AB`** Bateman A, O'Connell J, Lorenzini N et al. (2016). *A randomised controlled trial of mentalization-based treatment versus structured clinical management for patients with comorbid borderline personality disorder and antisocial personality disorder*. BMC psychiatry · 78 cites · `10.1186/s12888-016-1000-9` ([Source](https://doi.org/10.1186/s12888-016-1000-9))
-- **`P-9B39B82752`** Burke JD, Waldman I, Lahey BB (2010). *Predictive validity of childhood oppositional defiant disorder and conduct disorder: implications for the DSM-V*. Journal of abnormal psychology · 77 cites · `10.1037/a0019708` ([Source](https://doi.org/10.1037/a0019708))
 - **`P-913A27598C`** Afifi TO, Cox BJ, Enns MW (2006). *Mental health profiles among married, never-married, and separated/divorced mothers in a nationally representative sample*. Social psychiatry and psychiatric epidemiology · 77 cites · `10.1007/s00127-005-0005-3` ([Source](https://doi.org/10.1007/s00127-005-0005-3))
 - **`P-29143BBFEA`** González RA, Igoumenou A, Kallis C et al. (2016). *Borderline personality disorder and violence in the UK population: categorical and dimensional trait assessment*. BMC psychiatry · 60 cites · `10.1186/s12888-016-0885-7` ([Source](https://doi.org/10.1186/s12888-016-0885-7))
 - **`P-8D7354C18E`** Johanson M, Vaurio O, Tiihonen J et al. (2019). *A Systematic Literature Review of Neuroimaging of Psychopathic Traits*. Frontiers in psychiatry · 59 cites · `10.3389/fpsyt.2019.01027` ([Source](https://doi.org/10.3389/fpsyt.2019.01027))
@@ -200,7 +198,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-72AC77599A`** Herttua K, Crawford M, Paljarvi T et al. (2022). *Associations between antipsychotics and risk of violent crimes and suicidal behaviour in personality disorder*. Evidence-based mental health · 9 cites · `10.1136/ebmental-2022-300493` ([Source](https://doi.org/10.1136/ebmental-2022-300493))
 - **`P-F347CA435C`** Hicks MR, Zwickey H, Bradley R (2026). *Ketamine-Assisted Psychotherapy for Antisocial Personality Disorder: A Case Report*. Journal of psychoactive drugs · 3 cites · `10.1080/02791072.2025.2449911` ([Source](https://doi.org/10.1080/02791072.2025.2449911))
 
-## Clinical Psychology (20) {#clinical_psychology}
+## Clinical Psychology (22) {#clinical_psychology}
 
 - **`P-DD3094ADC7`** Cooke DJ, Michie C (2001). *Refining the construct of psychopathy: towards a hierarchical model*. Psychological assessment · 569 cites · `10.1037/1040-3590.13.2.171` ([Source](https://doi.org/10.1037/1040-3590.13.2.171))
 - **`P-C92F3794C6`** Sher KJ, Trull TJ (1994). *Personality and disinhibitory psychopathology: alcoholism and antisocial personality disorder*. Journal of abnormal psychology · 206 cites · `10.1037//0021-843x.103.1.92` ([Source](https://doi.org/10.1037//0021-843x.103.1.92))
@@ -210,7 +208,9 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-F74D8E7BCA`** Ross J, Teesson M, Darke S et al. (2005). *The characteristics of heroin users entering treatment: findings from the Australian treatment outcome study (ATOS)*. Drug and alcohol review · 161 cites · `10.1080/09595230500286039` ([Source](https://doi.org/10.1080/09595230500286039))
 - **`P-F965CCEE09`** Blaszczynski A, Steel Z, McConaghy N (1997). *Impulsivity in pathological gambling: the antisocial impulsivist*. Addiction (Abingdon, England) · 156 cites · `10.1111/j.1360-0443.1997.tb03639.x` ([Source](https://doi.org/10.1111/j.1360-0443.1997.tb03639.x))
 - **`P-0EC6E8C10F`** Zoccolillo M, Pickles A, Quinton D et al. (1992). *The outcome of childhood conduct disorder: implications for defining adult personality disorder and conduct disorder*. Psychological medicine · 156 cites · `10.1017/s003329170003854x` ([Source](https://doi.org/10.1017/s003329170003854x))
+- **`P-3178050ECC`** Røysamb E, Kendler KS, Tambs K et al. (2011). *The joint structure of DSM-IV Axis I and Axis II disorders*. Journal of abnormal psychology · 102 cites · `10.1037/a0021660` ([Source](https://doi.org/10.1037/a0021660))
 - **`P-076651DBB3`** Garb HN (2021). *Race bias and gender bias in the diagnosis of psychological disorders*. Clinical psychology review · 87 cites · `10.1016/j.cpr.2021.102087` ([Source](https://doi.org/10.1016/j.cpr.2021.102087))
+- **`P-9B39B82752`** Burke JD, Waldman I, Lahey BB (2010). *Predictive validity of childhood oppositional defiant disorder and conduct disorder: implications for the DSM-V*. Journal of abnormal psychology · 77 cites · `10.1037/a0019708` ([Source](https://doi.org/10.1037/a0019708))
 - **`P-B8D7AF6379`** Hyde LW, Burt SA, Shaw DS et al. (2015). *Early starting, aggressive, and/or callous-unemotional? Examining the overlap and predictive utility of antisocial behavior subtypes*. Journal of abnormal psychology · 44 cites · `10.1037/abn0000029` ([Source](https://doi.org/10.1037/abn0000029))
 - **`P-5B9B12AC4E`** Gibbon S, Khalifa NR, Cheung NH et al. (2020). *Psychological interventions for antisocial personality disorder*. The Cochrane database of systematic reviews · 39 cites · `10.1002/14651858.cd007668.pub3` ([Source](https://doi.org/10.1002/14651858.cd007668.pub3))
 - **`P-01CEA4FE8C`** Afifi TO, Fortier J, Sareen J et al. (2019). *Associations of Harsh Physical Punishment and Child Maltreatment in Childhood With Antisocial Behaviors in Adulthood*. JAMA network open · 27 cites · `10.1001/jamanetworkopen.2018.7374` ([Source](https://doi.org/10.1001/jamanetworkopen.2018.7374))

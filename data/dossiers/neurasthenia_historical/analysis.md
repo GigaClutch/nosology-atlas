@@ -5,12 +5,12 @@ name: "Neurasthenia (Historical / Culture-Linked)"
 run_id: "wave0_neurasthenia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.7
-approach_cohesion_index: 51.8
+cross_discipline_index: 63.4
+approach_cohesion_index: 50.8
 research_depth_score: 56.6
 research_depth_tier: "Moderate"
 weird_pct: 81.6
-generated_from_sha256: "7a2adfb22d9ceac9b4a5afb0587550caa86637fd9ae05896be988be732b3f969"
+generated_from_sha256: "35d9eee720fb45d473518e99481f610b87d9ca60b3e0aee2f3921ab9ce4f3b9e"
 computed_at: "2026-12-29T08:54:47.604267+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:54:47.604267+00:00"
 | Research Depth Score | 56.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 65.7 / 100 (309 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 63.4 / 100 (303 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 50.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 81.6% WEIRD / 18.4% Non-WEIRD |
 

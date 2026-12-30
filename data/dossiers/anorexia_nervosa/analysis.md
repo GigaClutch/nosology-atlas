@@ -5,12 +5,12 @@ name: "Anorexia Nervosa"
 run_id: "wave0_anorexia_ner"
 validity_index: 63.3
 controversy_index: 89.1
-cross_discipline_index: 59.3
-approach_cohesion_index: 41.7
+cross_discipline_index: 57.5
+approach_cohesion_index: 40.8
 research_depth_score: 98.5
 research_depth_tier: "Comprehensive"
 weird_pct: 94.3
-generated_from_sha256: "4c67d246b917dddf8e0445312197914b553a448855fe6da0d11af3654f9736d1"
+generated_from_sha256: "c7cde363308a9385ed0ce78b685757c7e3aaacf0a2f4e1367a4330e67a69d580"
 computed_at: "2026-12-29T14:16:03.712669+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:16:03.712669+00:00"
 | Research Depth Score | 98.5 / 100 (Comprehensive) |
 | Corpus Validity Index | 63.3 / 100 |
 | Corpus Controversy Index | 89.1 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 59.3 / 100 (410 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 57.5 / 100 (426 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.8 / 100 |
 | BPS Framing Divergence | 54.5 / 100 |
 | WEIRD Institutional Share | 94.3% WEIRD / 5.7% Non-WEIRD |
 

@@ -5,12 +5,12 @@ name: "Peripartum / Postpartum Depression"
 run_id: "survey_peripartum_p"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 67.4
-approach_cohesion_index: 49.4
-research_depth_score: 73.0
+cross_discipline_index: 68.0
+approach_cohesion_index: 49.3
+research_depth_score: 73.1
 research_depth_tier: "Substantial"
 weird_pct: 86.9
-generated_from_sha256: "158b1c089c918134742a712503ffc4397b5f7eb2cb4fb0e354fb50674c75d82b"
+generated_from_sha256: "142aa927098e208e78d6703cf3fe2d27c6daab303c68291015bb8cf8776af3f0"
 computed_at: "2026-12-29T14:32:10.748861+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:32:10.748861+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.2%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 73.0 / 100 (Substantial) |
+| Research Depth Score | 73.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 67.4 / 100 (399 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.0 / 100 (406 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 86.9% WEIRD / 13.1% Non-WEIRD |
 

@@ -5,7 +5,7 @@ name: "Anorexia Nervosa"
 paper_count: 304
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "cc3803cb0068eb5412d4c4413daae9a9cd1afbb31c61592fc4864183b9906dde"
+generated_from_sha256: "4a8af4886fb92fe3e5dd876ce6c81f50e2ee8afc30c39471c303ce32e9e2b7be"
 ---
 
 # Anorexia Nervosa — Verified Bibliography & Source Catalog
@@ -289,7 +289,7 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 - **`P-DF60574ECA`** Himmerich H, Kan C, Au K et al. (2021). *Pharmacological treatment of eating disorders, comorbid mental health problems, malnutrition and physical health consequences*. Pharmacology & therapeutics · 92 cites · `10.1016/j.pharmthera.2020.107667` ([Source](https://doi.org/10.1016/j.pharmthera.2020.107667))
 - **`P-A0F7FBC8E8`** Di Lodovico L, Mondot S, Doré J et al. (2021). *Anorexia nervosa and gut microbiota: A systematic review and quantitative synthesis of pooled microbiological data*. Progress in neuro-psychopharmacology & biological psychiatry · 68 cites · `10.1016/j.pnpbp.2020.110114` ([Source](https://doi.org/10.1016/j.pnpbp.2020.110114))
 
-## Clinical Psychology (32) {#clinical_psychology}
+## Clinical Psychology (33) {#clinical_psychology}
 
 ### `P-6F757E3E15` The REDCap consortium: Building an international community of software platform partners
 *Paul A. Harris, Robert Taylor, Brenda L. Minor, Veida Elliott et al.* (2019). **Journal of Biomedical Informatics**. OA Full Text · 25584 citations · DOI: `10.1016/j.jbi.2019.103208` — [Source](https://doi.org/10.1016/j.jbi.2019.103208)
@@ -309,7 +309,7 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 - *interdisciplinary interfaces:* The Interpersonal Theory of Suicidal Behavior distinguishes suicidal desire (thwarted belongingness and perceived burdensomeness) from acquired capability built through habituation to painful and fear-inducing bodily experiences.
 > “According to the theory, the capability for suicidal behavior emerges, via habituation and opponent processes, in response to repeated exposure to physically painful and/or fear-inducing experiences.” *(verified verbatim)*
 
-### Additional Surveyed Works (29)
+### Additional Surveyed Works (30)
 
 - **`P-CB9488D8B9`** Garner DM, Olmsted MP, Bohr Y et al. (1982). *The eating attitudes test: psychometric features and clinical correlates*. Psychological medicine · 2738 cites · `10.1017/s0033291700049163` ([Source](https://doi.org/10.1017/s0033291700049163))
 - **`P-A7511C0AE9`** Fairburn CG, Cooper Z, Shafran R (2003). *Cognitive behaviour therapy for eating disorders: a "transdiagnostic" theory and treatment*. Behaviour research and therapy · 1912 cites · `10.1016/s0005-7967(02)00088-8` ([Source](https://doi.org/10.1016/s0005-7967(02)00088-8))
@@ -320,6 +320,7 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 - **`P-F9F3B5015F`** Cassin SE, von Ranson KM (2005). *Personality and eating disorders: a decade in review*. Clinical psychology review · 424 cites · `10.1016/j.cpr.2005.04.012` ([Source](https://doi.org/10.1016/j.cpr.2005.04.012))
 - **`P-8683240D7F`** Stice E, Telch CF, Rizvi SL (2000). *Development and validation of the Eating Disorder Diagnostic Scale: a brief self-report measure of anorexia, bulimia, and binge-eating disorder*. Psychological assessment · 393 cites · `10.1037//1040-3590.12.2.123` ([Source](https://doi.org/10.1037//1040-3590.12.2.123))
 - **`P-A21E6C334D`** Stice E, Gau JM, Rohde P et al. (2017). *Risk factors that predict future onset of each DSM-5 eating disorder: Predictive specificity in high-risk adolescent females*. Journal of abnormal psychology · 384 cites · `10.1037/abn0000219` ([Source](https://doi.org/10.1037/abn0000219))
+- **`P-F40FDFD635`** Lavender JM, Wonderlich SA, Engel SG et al. (2015). *Dimensions of emotion dysregulation in anorexia nervosa and bulimia nervosa: A conceptual review of the empirical literature*. Clinical psychology review · 367 cites · `10.1016/j.cpr.2015.05.010` ([Source](https://doi.org/10.1016/j.cpr.2015.05.010))
 - **`P-A103CE64E7`** Shafran R, Cooper Z, Fairburn CG (2002). *Clinical perfectionism: a cognitive-behavioural analysis*. Behaviour research and therapy · 360 cites · `10.1016/s0005-7967(01)00059-6` ([Source](https://doi.org/10.1016/s0005-7967(01)00059-6))
 - **`P-8680ADCEE0`** Bredella MA, Fazeli PK, Miller KK et al. (2009). *Increased bone marrow fat in anorexia nervosa*. The Journal of clinical endocrinology and metabolism · 327 cites · `10.1210/jc.2008-2532` ([Source](https://doi.org/10.1210/jc.2008-2532))
 - **`P-2AAC9C75D5`** Wilson GT, Grilo CM, Vitousek KM (2007). *Psychological treatment of eating disorders*. The American psychologist · 321 cites · `10.1037/0003-066x.62.3.199` ([Source](https://doi.org/10.1037/0003-066x.62.3.199))
@@ -532,7 +533,7 @@ Total verified works: **304** · Extracted: **44** · Open-access full texts: **
 
 - **`P-4133747AA9`** Dell'Osso L, Abelli M, Carpita B et al. (2016). *Historical evolution of the concept of anorexia nervosa and relationships with orthorexia nervosa, autism, and obsessive-compulsive spectrum*. Neuropsychiatric disease and treatment · 108 cites · `10.2147/ndt.s108912` ([Source](https://doi.org/10.2147/ndt.s108912))
 
-## Philosophy of Psychiatry (7) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (6) {#philosophy_of_psychiatry}
 
 ### `P-D39AB6DEFF` A non-ideal authenticity-based conceptualization of personal autonomy
 *Jesper Ahlin Marceta* (2019). **Medicine, health care, and philosophy**. Abstract · 8 citations · DOI: `10.1007/s11019-018-9879-1` — [Source](https://doi.org/10.1007/s11019-018-9879-1)
@@ -558,9 +559,8 @@ producing them as objects for others’ appraisal, and the dangers
 which Wollstonecraft saw in this have been echoed in feminist work up
 to the present day.” *(verified verbatim)*
 
-### Additional Surveyed Works (4)
+### Additional Surveyed Works (3)
 
-- **`P-F40FDFD635`** Lavender JM, Wonderlich SA, Engel SG et al. (2015). *Dimensions of emotion dysregulation in anorexia nervosa and bulimia nervosa: A conceptual review of the empirical literature*. Clinical psychology review · 367 cites · `10.1016/j.cpr.2015.05.010` ([Source](https://doi.org/10.1016/j.cpr.2015.05.010))
 - **`P-CA28128160`** BRUCH H (1962). *Perceptual and conceptual disturbances in anorexia nervosa*. Psychosomatic medicine · 332 cites · `10.1097/00006842-196203000-00009` ([Source](https://doi.org/10.1097/00006842-196203000-00009))
 - **`P-ED196342FA`** Minuchin S, Baker L, Rosman BL et al. (1975). *A conceptual model of psychosomatic illness in children.  Family organization and family therapy*. Archives of general psychiatry · 323 cites · `10.1001/archpsyc.1975.01760260095008` ([Source](https://doi.org/10.1001/archpsyc.1975.01760260095008))
 - **`P-4D52A161F0`** Bardone-Cone AM, Hunt RA, Watson HJ (2018). *An Overview of Conceptualizations of Eating Disorder Recovery, Recent Findings, and Future Directions*. Current psychiatry reports · 129 cites · `10.1007/s11920-018-0932-9` ([Source](https://doi.org/10.1007/s11920-018-0932-9))

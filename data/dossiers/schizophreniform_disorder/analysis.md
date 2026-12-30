@@ -6,11 +6,11 @@ run_id: "wave0_schizophreni"
 validity_index: null
 controversy_index: null
 cross_discipline_index: 62.6
-approach_cohesion_index: 41.9
+approach_cohesion_index: 41.3
 research_depth_score: 56.1
 research_depth_tier: "Moderate"
 weird_pct: 90.0
-generated_from_sha256: "6625d3f31be8069843b81c5c3ecc41b4aa10321c84df11118552ee461b5219b8"
+generated_from_sha256: "9e8fc9904e7140780c942bfb4ad3586d34604d4f48c907d2711e741446e479af"
 computed_at: "2026-12-28T21:30:29.161031+00:00"
 ---
 
@@ -28,7 +28,7 @@ computed_at: "2026-12-28T21:30:29.161031+00:00"
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
 | Interdisciplinary Cohesion (17 Disciplines) | 62.6 / 100 (470 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.9 / 100 |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.0% WEIRD / 10.0% Non-WEIRD |
 

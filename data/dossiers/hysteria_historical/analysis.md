@@ -5,12 +5,12 @@ name: "Hysteria (Historical Construct)"
 run_id: "wave0_hysteria_his"
 validity_index: 31.6
 controversy_index: 93.5
-cross_discipline_index: 64.4
-approach_cohesion_index: 48.9
-research_depth_score: 98.3
+cross_discipline_index: 62.4
+approach_cohesion_index: 46.4
+research_depth_score: 98.4
 research_depth_tier: "Comprehensive"
 weird_pct: 76.1
-generated_from_sha256: "039fd362e588a5851a28b455bbba474a0bd46bf8f10d2a5053fceb6d9a7e1105"
+generated_from_sha256: "8dc1ff4870c9549a03d4cdbc678ddd4596aefeafca9e03dc8c2d6e83d5e3a5a8"
 computed_at: "2026-12-29T14:19:19.912375+00:00"
 ---
 
@@ -24,20 +24,20 @@ computed_at: "2026-12-29T14:19:19.912375+00:00"
 | Deeply Extracted Works | 43 |
 | Open-Access Full Text | 27 (8.6%) |
 | Median Empirical Sample N | 97 |
-| Research Depth Score | 98.3 / 100 (Comprehensive) |
+| Research Depth Score | 98.4 / 100 (Comprehensive) |
 | Corpus Validity Index | 31.6 / 100 |
 | Corpus Controversy Index | 93.5 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 64.4 / 100 (368 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.9 / 100 |
-| BPS Framing Divergence | 53.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.4 / 100 (388 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 46.4 / 100 |
+| BPS Framing Divergence | 53.9 / 100 |
 | WEIRD Institutional Share | 76.1% WEIRD / 23.9% Non-WEIRD |
 
 ## Biopsychosocial Framing by Broad Epistemic Approach
 
 | Broad Approach | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| Biological & Biomedical | 28% | 37% | 35% |
-| Psychological | 31% | 46% | 23% |
+| Biological & Biomedical | 29% | 35% | 36% |
+| Psychological | 29% | 50% | 21% |
 | Social & Population | 18% | 39% | 42% |
 | Philosophical & Critical | 17% | 35% | 48% |
 
@@ -48,11 +48,11 @@ computed_at: "2026-12-29T14:19:19.912375+00:00"
 | **Overall Corpus** | 25% | 39% | 36% |
 | Cognitive Psychology & Science | 45% | 40% | 15% |
 | Psychiatry & Clinical Medicine | 18% | 40% | 42% |
-| Clinical Psychology | 25% | 49% | 26% |
+| Clinical Psychology | 23% | 53% | 23% |
 | Epidemiology | 55% | 30% | 15% |
 | Psychopharmacology | 80% | 13% | 7% |
 | Philosophy of Psychiatry | 23% | 23% | 53% |
-| Neuroscience | 32% | 45% | 23% |
+| Neuroscience | 40% | 30% | 30% |
 | Public Health & Policy | 5% | 32% | 62% |
 | History of Psychiatry | 22% | 51% | 26% |
 | Sociology | 5% | 28% | 68% |

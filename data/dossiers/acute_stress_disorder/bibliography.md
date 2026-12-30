@@ -5,7 +5,7 @@ name: "Acute Stress Disorder"
 paper_count: 272
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "92df62df8cfc4dbabc1b1f216c71b869e874cbba4383f0b85b771c7b4ffc49d5"
+generated_from_sha256: "7f8beed1f3b01902fb4568c4c875113378623387c8ea435f4267f9de3f358edc"
 ---
 
 # Acute Stress Disorder — Verified Bibliography & Source Catalog
@@ -140,7 +140,7 @@ Total verified works: **272** · Extracted: **0** · Open-access full texts: **2
 - **`P-1A0E72F0D8`** Chong TWH, Kootar S, Wilding H et al. (2022). *Exercise interventions to reduce anxiety in mid-life and late-life anxiety disorders and subthreshold anxiety disorder: a systematic review*. Therapeutic advances in psychopharmacology · 19 cites · `10.1177/20451253221104958` ([Source](https://doi.org/10.1177/20451253221104958))
 - **`P-9CD4BBFF82`** von Känel R, Schmid JP, Meister-Langraf RE et al. (2021). *Pharmacotherapy in the Management of Anxiety and Pain During Acute Coronary Syndromes and the Risk of Developing Symptoms of Posttraumatic Stress Disorder*. Journal of the American Heart Association · 8 cites · `10.1161/jaha.120.018762` ([Source](https://doi.org/10.1161/jaha.120.018762))
 
-## Clinical Psychology (63) {#clinical_psychology}
+## Clinical Psychology (64) {#clinical_psychology}
 
 - **`P-E2C1E39533`** Davidson JE, Jones C, Bienvenu OJ (2012). *Family response to critical illness: postintensive care syndrome-family*. Critical care medicine · 654 cites · `10.1097/ccm.0b013e318236ebf9` ([Source](https://doi.org/10.1097/ccm.0b013e318236ebf9))
 - **`P-C6E9330442`** Carpenter JK, Andrews LA, Witcraft SM et al. (2018). *Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials*. Depression and anxiety · 499 cites · `10.1002/da.22728` ([Source](https://doi.org/10.1002/da.22728))
@@ -176,6 +176,7 @@ Total verified works: **272** · Extracted: **0** · Open-access full texts: **2
 - **`P-DCDC6FBECE`** Rodin G, Yuen D, Mischitelle A et al. (2013). *Traumatic stress in acute leukemia*. Psycho-oncology · 72 cites · `10.1002/pon.2092` ([Source](https://doi.org/10.1002/pon.2092))
 - **`P-0FCE39017D`** Harvey AG, Bryant RA (1999). *A qualitative investigation of the organization of traumatic memories*. The British journal of clinical psychology · 72 cites · `10.1348/014466599162999` ([Source](https://doi.org/10.1348/014466599162999))
 - **`P-A55B6C740B`** Shaw RJ, Shaw RJ, Bernard RS et al. (2013). *Parental coping in the neonatal intensive care unit*. Journal of clinical psychology in medical settings · 58 cites · `10.1007/s10880-012-9328-x` ([Source](https://doi.org/10.1007/s10880-012-9328-x))
+- **`P-77014A2E2D`** Nixon RD, Bryant RA (2003). *Peritraumatic and persistent panic attacks in acute stress disorder*. Behaviour research and therapy · 50 cites · `10.1016/s0005-7967(03)00150-5` ([Source](https://doi.org/10.1016/s0005-7967(03)00150-5))
 - **`P-9EE63345C3`** Sattler DN, Preston AJ, Kaiser CF et al. (2002). *Hurricane Georges: a cross-national study examining preparedness, resource loss, and psychological distress in the U.S. Virgin Islands, Puerto Rico, Dominican Republic, and the United States*. Journal of traumatic stress · 50 cites · `10.1023/a:1020138022300` ([Source](https://doi.org/10.1023/a:1020138022300))
 - **`P-5650EE51CF`** Bisson JI, Wright LA, Jones KA et al. (2021). *Preventing the onset of post traumatic stress disorder*. Clinical psychology review · 48 cites · `10.1016/j.cpr.2021.102004` ([Source](https://doi.org/10.1016/j.cpr.2021.102004))
 - **`P-2A8A17C974`** Kleim B, Ehring T, Ehlers A (2012). *Perceptual processing advantages for trauma-related visual cues in post-traumatic stress disorder*. Psychological medicine · 48 cites · `10.1017/s0033291711001048` ([Source](https://doi.org/10.1017/s0033291711001048))
@@ -230,7 +231,7 @@ Total verified works: **272** · Extracted: **0** · Open-access full texts: **2
 - **`P-C290ECCD7F`** Nelson LP, Lachman SE, Goodman K et al. (2021). *Admission Psychosocial Characteristics of Critically Ill Children and Acute Stress*. Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies · 16 cites · `10.1097/pcc.0000000000002605` ([Source](https://doi.org/10.1097/pcc.0000000000002605))
 - **`P-BA3E39B532`** Odenbach J, Newton A, Gokiert R et al. (2014). *Screening for post-traumatic stress disorder after injury in the pediatric emergency department--a systematic review protocol*. Systematic reviews · 7 cites · `10.1186/2046-4053-3-19` ([Source](https://doi.org/10.1186/2046-4053-3-19))
 
-## Epidemiology (61) {#epidemiology}
+## Epidemiology (60) {#epidemiology}
 
 - **`P-132CEF3C13`** Shi L, Lu ZA, Que JY et al. (2020). *Prevalence of and Risk Factors Associated With Mental Health Symptoms Among the General Population in China During the Coronavirus Disease 2019 Pandemic*. JAMA network open · 556 cites · `10.1001/jamanetworkopen.2020.14053` ([Source](https://doi.org/10.1001/jamanetworkopen.2020.14053))
 - **`P-FED3DA4DEA`** Serrano-Ripoll MJ, Meneses-Echavez JF, Ricci-Cabello I et al. (2020). *Impact of viral epidemic outbreaks on mental health of healthcare workers: a rapid systematic review and meta-analysis*. Journal of affective disorders · 343 cites · `10.1016/j.jad.2020.08.034` ([Source](https://doi.org/10.1016/j.jad.2020.08.034))
@@ -253,7 +254,6 @@ Total verified works: **272** · Extracted: **0** · Open-access full texts: **2
 - **`P-674B47689A`** Nelson LP, Lachman SE, Li SW et al. (2019). *The Effects of Family Functioning on the Development of Posttraumatic Stress in Children and Their Parents Following Admission to the PICU*. Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies · 53 cites · `10.1097/pcc.0000000000001894` ([Source](https://doi.org/10.1097/pcc.0000000000001894))
 - **`P-CF211AFB20`** Parker C, Shalev D, Hsu I et al. (2021). *Depression, Anxiety, and Acute Stress Disorder Among Patients Hospitalized With COVID-19: A Prospective Cohort Study*. Journal of the Academy of Consultation-Liaison Psychiatry · 51 cites · `10.1016/j.psym.2020.10.001` ([Source](https://doi.org/10.1016/j.psym.2020.10.001))
 - **`P-0D1C3F08CD`** Tiihonen Möller A, Bäckström T, Söndergaard HP et al. (2014). *Identifying risk factors for PTSD in women seeking medical help after rape*. PloS one · 50 cites · `10.1371/journal.pone.0111136` ([Source](https://doi.org/10.1371/journal.pone.0111136))
-- **`P-77014A2E2D`** Nixon RD, Bryant RA (2003). *Peritraumatic and persistent panic attacks in acute stress disorder*. Behaviour research and therapy · 50 cites · `10.1016/s0005-7967(03)00150-5` ([Source](https://doi.org/10.1016/s0005-7967(03)00150-5))
 - **`P-2CA65DF850`** Roberge MA, Dupuis G, Marchand A (2010). *Post-traumatic stress disorder following myocardial infarction: prevalence and risk factors*. The Canadian journal of cardiology · 46 cites · `10.1016/s0828-282x(10)70386-x` ([Source](https://doi.org/10.1016/s0828-282x(10)70386-x))
 - **`P-EF3A9DEFA3`** Logan GE, Sahrmann JM, Gu H et al. (2020). *Parental Mental Health Care After Their Child's Pediatric Intensive Care Hospitalization*. Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies · 42 cites · `10.1097/pcc.0000000000002559` ([Source](https://doi.org/10.1097/pcc.0000000000002559))
 - **`P-70A1A368AD`** Schobinger E, Stuijfzand S, Horsch A (2020). *Acute and Post-traumatic Stress Disorder Symptoms in Mothers and Fathers Following Childbirth: A Prospective Cohort Study*. Frontiers in psychiatry · 38 cites · `10.3389/fpsyt.2020.562054` ([Source](https://doi.org/10.3389/fpsyt.2020.562054))

@@ -5,12 +5,12 @@ name: "Delirium"
 run_id: "wave0_delirium"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 67.5
-approach_cohesion_index: 41.1
+cross_discipline_index: 67.3
+approach_cohesion_index: 40.7
 research_depth_score: 57.7
 research_depth_tier: "Moderate"
 weird_pct: 89.7
-generated_from_sha256: "f9fdf62998ea466865b2ea45fc602b990a8bb9c2232763273411f892e7ba1346"
+generated_from_sha256: "d6c706544ce3e7c23653910930cf289f5f130bfdda9badbfa9d74b8c24013bcf"
 computed_at: "2026-12-28T21:27:28.420330+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:27:28.420330+00:00"
 | Research Depth Score | 57.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 67.5 / 100 (151 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.1 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.3 / 100 (150 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 

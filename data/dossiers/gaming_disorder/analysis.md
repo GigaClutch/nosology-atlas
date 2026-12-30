@@ -5,12 +5,12 @@ name: "Gaming Disorder (Internet Gaming Disorder)"
 run_id: "wave0_gaming_disor"
 validity_index: 66.2
 controversy_index: 94.0
-cross_discipline_index: 77.5
-approach_cohesion_index: 52.9
-research_depth_score: 93.4
+cross_discipline_index: 76.5
+approach_cohesion_index: 52.7
+research_depth_score: 93.5
 research_depth_tier: "Comprehensive"
 weird_pct: 61.5
-generated_from_sha256: "17b6ed076450e4f288357f0cff5c7a09c22c3c0edd98c1164da233ef1ac77bdb"
+generated_from_sha256: "8f3a49a6696a1c18253917aba6981d32ca3b8f01de1cb9ca38120998479bdeff"
 computed_at: "2026-12-29T14:17:46.644661+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:17:46.644661+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 32 (12.4%) |
 | Median Empirical Sample N | 2052 |
-| Research Depth Score | 93.4 / 100 (Comprehensive) |
+| Research Depth Score | 93.5 / 100 (Comprehensive) |
 | Corpus Validity Index | 66.2 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 77.5 / 100 (694 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 52.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 76.5 / 100 (735 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 52.7 / 100 |
 | BPS Framing Divergence | 49.3 / 100 |
 | WEIRD Institutional Share | 61.5% WEIRD / 38.5% Non-WEIRD |
 

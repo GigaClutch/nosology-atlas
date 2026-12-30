@@ -5,12 +5,12 @@ name: "Bipolar I Disorder"
 run_id: "wave0_bipolar_i_di"
 validity_index: 66.3
 controversy_index: 95.0
-cross_discipline_index: 57.8
-approach_cohesion_index: 44.8
+cross_discipline_index: 56.7
+approach_cohesion_index: 43.1
 research_depth_score: 99.3
 research_depth_tier: "Comprehensive"
 weird_pct: 91.1
-generated_from_sha256: "d8d525676b840d4d9ee647617a34d1634baeaf3ea1d4067df76b40fbb294cb36"
+generated_from_sha256: "a6ae222d86da4bb58cc2325cd54dac2c6baf5873bb8936ac48378bcfe0ca6ae9"
 computed_at: "2026-12-29T14:15:23.257775+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:15:23.257775+00:00"
 | Research Depth Score | 99.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 66.3 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 57.8 / 100 (846 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 44.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 56.7 / 100 (846 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.1 / 100 |
 | BPS Framing Divergence | 54.0 / 100 |
 | WEIRD Institutional Share | 91.1% WEIRD / 8.9% Non-WEIRD |
 

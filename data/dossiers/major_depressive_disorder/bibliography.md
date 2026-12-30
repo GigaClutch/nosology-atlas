@@ -5,14 +5,14 @@ name: "Major Depressive Disorder"
 paper_count: 300
 extracted_count: 44
 full_text_count: 28
-generated_from_sha256: "90a384e957ea116bbd07b15f78e59e37c158dca8a4ca08242f28ca53e68e1060"
+generated_from_sha256: "c2c6cb9c589bdabbd2585dfaa38e924ca5d6a3eb97c482863d5c3334bbde5a09"
 ---
 
 # Major Depressive Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **300** · Extracted: **44** · Open-access full texts: **28**
 
-## Psychiatry & Clinical Medicine (114) {#psychiatry}
+## Psychiatry & Clinical Medicine (113) {#psychiatry}
 
 ### `P-67D6EF126E` Molecular pathways of major depressive disorder converge on the synapse
 *Gabriel R Fries, Valeria A Saldana, Johannes Finnstein, Theo Rein* (2023). **Molecular psychiatry**. OA Full Text · 412 citations · DOI: `10.1038/s41380-022-01806-1` — [Source](https://doi.org/10.1038/s41380-022-01806-1)
@@ -167,7 +167,7 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 > “Escitalopram (OR 1·62, 95% CI 1·21-2·18), duloxetine (OR 1·57, 1·08-2·26), and agomelatine (OR 1·40, 1·06-1·85) showed higher sustained response rates than fluoxetine.” *(verified verbatim)*
 > “No people with lived experience were involved in the design, conduct, or interpretation of this study.” *(verified verbatim)*
 
-### Additional Surveyed Works (97)
+### Additional Surveyed Works (96)
 
 - **`P-98993BF75C`** Madhukar H. Trivedi, Augustus John Rush, Stephen R. Wisniewski et al. (2006). *Evaluation of Outcomes With Citalopram for Depression Using Measurement-Based Care in STAR*D: Implications for Clinical Practice*. American Journal of Psychiatry · 4245 cites · `10.1176/appi.ajp.163.1.28` ([Source](https://doi.org/10.1176/appi.ajp.163.1.28))
 - **`P-DB0FF3701A`** Marc D. Binder, Christoph Ulrich Correll, Julio Bobes et al. (2011). *Physical illness in patients with severe mental disorders. I. Prevalence, impact of medications and disparities in health care*. World Psychiatry · 2961 cites · `10.1002/j.2051-5545.2011.tb00014.x` ([Source](https://doi.org/10.1002/j.2051-5545.2011.tb00014.x))
@@ -184,7 +184,6 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 - **`P-BA062AC89A`** Bernd Löwe, Kurt K. Kroenke, Kerstin Gräfe (2005). *Detecting and monitoring depression with a two-item questionnaire (PHQ-2)*. Journal of Psychosomatic Research · 1624 cites · `10.1016/j.jpsychores.2004.09.006` ([Source](https://doi.org/10.1016/j.jpsychores.2004.09.006))
 - **`P-A2372E381E`** Alexandra Martin, Winfried Rief, Antje Klaiberg et al. (2005). *Validity of the Brief Patient Health Questionnaire Mood Scale (PHQ-9) in the general population*. General Hospital Psychiatry · 1579 cites · `10.1016/j.genhosppsych.2005.07.003` ([Source](https://doi.org/10.1016/j.genhosppsych.2005.07.003))
 - **`P-697A885F09`** Davy Vancampfort, Brendon Stubbs, Alex J. Mitchell et al. (2015). *Risk of metabolic syndrome and its components in people with schizophrenia and related psychotic disorders, bipolar disorder and major depressive disorder: a systematic review and meta‐analysis*. World Psychiatry · 1497 cites · `10.1002/wps.20252` ([Source](https://doi.org/10.1002/wps.20252))
-- **`P-6D3BD5D270`** Gregory K. Brown, Aaron Tim Beck, Robert A. Steer et al. (2000). *Risk factors for suicide in psychiatric outpatients: A 20-year prospective study.*. Journal of Consulting and Clinical Psychology · 1492 cites · `10.1037/0022-006x.68.3.371` ([Source](https://doi.org/10.1037/0022-006x.68.3.371))
 - **`P-9D4F0E39FA`** for the ENIGMA-Major Depressive Disorder Working Group, Lianne Schmaal, Derrek P. Hibar et al. (2016). *Cortical abnormalities in adults and adolescents with major depression based on brain scans from 20 cohorts worldwide in the ENIGMA Major Depressive Disorder Working Group*. Molecular Psychiatry · 1466 cites · `10.1038/mp.2016.60` ([Source](https://doi.org/10.1038/mp.2016.60))
 - **`P-61D7D1BBA1`** Srijan Sen, Ronald S. Duman, Gerard Sanacora (2008). *Serum Brain-Derived Neurotrophic Factor, Depression, and Antidepressant Medications: Meta-Analyses and Implications*. Biological Psychiatry · 1442 cites · `10.1016/j.biopsych.2008.05.005` ([Source](https://doi.org/10.1016/j.biopsych.2008.05.005))
 - **`P-96463487DA`** Roger S. McIntyre, Michael Berk, Elisa Macedo Brietzke et al. (2020). *Bipolar disorders*. The Lancet · 1394 cites · `10.1016/s0140-6736(20)31544-0` ([Source](https://doi.org/10.1016/s0140-6736(20)31544-0))
@@ -389,7 +388,7 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 - **`P-4E8A157B4A`** Brent M Kious, Douglas G Kondo, Perry F Renshaw (2019). *Creatine for the Treatment of Depression*. Biomolecules · 51 cites · `10.3390/biom9090406` ([Source](https://doi.org/10.3390/biom9090406))
 - **`P-E7A505F57C`** Bradley S Jermy, Saskia P Hagenaars, Kylie P Glanville et al. (2022). *Using major depression polygenic risk scores to explore the depressive symptom continuum*. Psychological medicine · 11 cites · `10.1017/s0033291720001828` ([Source](https://doi.org/10.1017/s0033291720001828))
 
-## Psychopharmacology (21) {#psychopharmacology}
+## Psychopharmacology (20) {#psychopharmacology}
 
 ### `P-91BDBA4A25` Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis
 *Andrea Cipriani, Toshi A Furukawa, Georgia Salanti, Anna Chaimani et al.* (2018). **Lancet (London, England)**. Abstract · 2419 citations · DOI: `10.1016/s0140-6736(17)32802-7` — [Source](https://doi.org/10.1016/s0140-6736(17)32802-7)
@@ -427,10 +426,9 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 > “Controlled and uncontrolled clinical trials utilizing psilocybin with psychological support for major depressive disorder and treatment-resistant depression, as well as in patients with depression and cancer related anxiety have demonstrated immediate and sustained antidepressant and anxiolytic effects.” *(verified verbatim)*
 > “clinical research suggests the potential of psilocybin to produce rapid and lasting antidepressant effects up to 12 months post-treatment” *(verified verbatim)*
 
-### Additional Surveyed Works (17)
+### Additional Surveyed Works (16)
 
 - **`P-1D43F618F4`** Jay C.J. Fournier, Robert J. DeRubeis, Steven D. Hollon et al. (2010). *Antidepressant Drug Effects and Depression Severity: A Patient-Level Meta-analysis*. JAMA · 2359 cites · `10.1001/jama.2009.1943` ([Source](https://doi.org/10.1001/jama.2009.1943))
-- **`P-4B79CA7B71`** Sona Dimidjian, Steven D. Hollon, Keith Stephen Dobson et al. (2006). *Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression.*. Journal of Consulting and Clinical Psychology · 1879 cites · `10.1037/0022-006x.74.4.658` ([Source](https://doi.org/10.1037/0022-006x.74.4.658))
 - **`P-6EE5D689BE`** Robin Lester Carhart-Harris, Bruna Giribaldi, Rosalind Watts et al. (2021). *Trial of Psilocybin versus Escitalopram for Depression*. New England Journal of Medicine · 1678 cites · `10.1056/nejmoa2032994` ([Source](https://doi.org/10.1056/nejmoa2032994))
 - **`P-A9A54DB513`** Alan Kooi Davis, Frederick Streeter Barrett, Darrick G. May et al. (2020). *Effects of Psilocybin-Assisted Therapy on Major Depressive Disorder: A Randomized Clinical Trial*. JAMA Psychiatry · 1666 cites · `10.1001/jamapsychiatry.2020.3285` ([Source](https://doi.org/10.1001/jamapsychiatry.2020.3285))
 - **`P-EFE8B90940`** Alexander H. Glassman, Christopher M. O’Connor, Robert M. Califf et al. (2002). *Sertraline Treatment of Major Depression in Patients With Acute MI or Unstable Angina*. JAMA · 1533 cites · `10.1001/jama.288.6.701` ([Source](https://doi.org/10.1001/jama.288.6.701))
@@ -447,7 +445,7 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 - **`P-C3ADB39D38`** Jordan Sloshower, Jeffrey R. Guss, Robert Krause et al. (2019). *Psilocybin-assisted therapy of major depressive disorder using Acceptance and Commitment Therapy as a therapeutic frame*. Journal of Contextual Behavioral Science · 198 cites · `10.1016/j.jcbs.2019.11.002` ([Source](https://doi.org/10.1016/j.jcbs.2019.11.002))
 - **`P-98163DE613`** Elizabeth Richardson, Riah Patterson, Samantha Meltzer-Brody et al. (2025). *Transformative Therapies for Depression: Postpartum Depression, Major Depressive Disorder, and Treatment-Resistant Depression*. Annual review of medicine · 35 cites · `10.1146/annurev-med-050423-095712` ([Source](https://doi.org/10.1146/annurev-med-050423-095712))
 
-## Clinical Psychology (36) {#clinical_psychology}
+## Clinical Psychology (38) {#clinical_psychology}
 
 ### `P-C4AEA6C190` Global prevalence of depression and elevated depressive symptoms among adolescents: A systematic review and meta-analysis
 *Shefaly Shorey, Esperanza Debby Ng, Celine H J Wong* (2022). **The British journal of clinical psychology**. Abstract · 968 citations · DOI: `10.1111/bjc.12333` — [Source](https://doi.org/10.1111/bjc.12333)
@@ -476,7 +474,7 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 > “Traumatic grief refers to a clinical diagnosis of persistent complex bereavement disorder (PCBD) with comorbid (symptoms of) posttraumatic stress disorder (PTSD) and/or major depressive disorder (MDD) following confrontation with a traumatic loss” *(verified verbatim)*
 > “Processes contributing to traumatic grief include inadequately integrating the memory of the traumatic loss, negative appraisal of the traumatic loss, sensitivity to matching triggers and new stressors, and attempting to avoid distress” *(verified verbatim)*
 
-### Additional Surveyed Works (33)
+### Additional Surveyed Works (35)
 
 - **`P-EA0FFF9339`** Martin M. Antony, Peter J. Bieling, Brian J. Cox et al. (1998). *Psychometric properties of the 42-item and 21-item versions of the Depression Anxiety Stress Scales in clinical groups and a community sample.*. Psychological Assessment · 5913 cites · `10.1037/1040-3590.10.2.176` ([Source](https://doi.org/10.1037/1040-3590.10.2.176))
 - **`P-255233F9F8`** Sheldon Cohen, Denise Janicki‐Deverts, Gregory E. Miller (2007). *Psychological Stress and Disease*. JAMA · 4399 cites · `10.1001/jama.298.14.1685` ([Source](https://doi.org/10.1001/jama.298.14.1685))
@@ -490,12 +488,14 @@ Total verified works: **300** · Extracted: **44** · Open-access full texts: **
 - **`P-A71B40EA26`** Augustus John Rush, Christina M. Gullion, Monica Ramirez Basco et al. (1996). *The Inventory of Depressive Symptomatology (IDS): psychometric properties*. Psychological Medicine · 2356 cites · `10.1017/s0033291700035558` ([Source](https://doi.org/10.1017/s0033291700035558))
 - **`P-F625B9D98A`** Laura Manea, Simon M. Gilbody, Dean McMillan (2011). *Optimal cut-off score for diagnosing depression with the Patient Health Questionnaire (PHQ-9): a meta-analysis*. Canadian Medical Association Journal · 2266 cites · `10.1503/cmaj.110829` ([Source](https://doi.org/10.1503/cmaj.110829))
 - **`P-109501B5E7`** Martin E. P. Seligman, Tayyab Rashid, Acacia C. Parks (2006). *Positive psychotherapy.*. American Psychologist · 2202 cites · `10.1037/0003-066x.61.8.774` ([Source](https://doi.org/10.1037/0003-066x.61.8.774))
+- **`P-4B79CA7B71`** Sona Dimidjian, Steven D. Hollon, Keith Stephen Dobson et al. (2006). *Randomized trial of behavioral activation, cognitive therapy, and antidepressant medication in the acute treatment of adults with major depression.*. Journal of Consulting and Clinical Psychology · 1879 cites · `10.1037/0022-006x.74.4.658` ([Source](https://doi.org/10.1037/0022-006x.74.4.658))
 - **`P-F0D830DF96`** Treatment for Adolescents With Depression Study (TADS) Team (2004). *Fluoxetine, Cognitive-Behavioral Therapy, and Their Combination for Adolescents With Depression: Treatment for Adolescents With Depression Study (TADS) Randomized Controlled Trial*. JAMA · 1868 cites · `10.1001/jama.292.7.807` ([Source](https://doi.org/10.1001/jama.292.7.807))
 - **`P-EDDF6A7D5B`** Constance L. Hammen (1991). *Generation of stress in the course of unipolar depression.*. Journal of Abnormal Psychology · 1738 cites · `10.1037/0021-843x.100.4.555` ([Source](https://doi.org/10.1037/0021-843x.100.4.555))
 - **`P-D8C92552DF`** Andrew G. Billings, Rudolf H. Moos (1984). *Coping, stress, and social resources among adults with unipolar depression.*. Journal of Personality and Social Psychology · 1629 cites · `10.1037/0022-3514.46.4.877` ([Source](https://doi.org/10.1037/0022-3514.46.4.877))
 - **`P-F6FBB70DB6`** Jürgen Barth, Martina Schumacher, Christoph Herrmann‐Lingen (2004). *Depression as a Risk Factor for Mortality in Patients With Coronary Heart Disease: A Meta-analysis*. Psychosomatic Medicine · 1568 cites · `10.1097/01.psy.0000146332.53619.b2` ([Source](https://doi.org/10.1097/01.psy.0000146332.53619.b2))
 - **`P-C464B6114E`** Karen M. Devries, Joelle Mak, Loraine J. Bacchus et al. (2013). *Intimate Partner Violence and Incident Depressive Symptoms and Suicide Attempts: A Systematic Review of Longitudinal Studies*. PLoS Medicine · 1547 cites · `10.1371/journal.pmed.1001439` ([Source](https://doi.org/10.1371/journal.pmed.1001439))
 - **`P-E66F791E13`** Simon M. Gilbody, David A. Richards, Stephen D. Brealey et al. (2007). *Screening for Depression in Medical Settings with the Patient Health Questionnaire (PHQ): A Diagnostic Meta-Analysis*. Journal of General Internal Medicine · 1492 cites · `10.1007/s11606-007-0333-y` ([Source](https://doi.org/10.1007/s11606-007-0333-y))
+- **`P-6D3BD5D270`** Gregory K. Brown, Aaron Tim Beck, Robert A. Steer et al. (2000). *Risk factors for suicide in psychiatric outpatients: A 20-year prospective study.*. Journal of Consulting and Clinical Psychology · 1492 cites · `10.1037/0022-006x.68.3.371` ([Source](https://doi.org/10.1037/0022-006x.68.3.371))
 - **`P-544AE61AA7`** Martin B Keller, James P. McCullough, Daniel N. Klein et al. (2000). *A Comparison of Nefazodone, the Cognitive Behavioral-Analysis System of Psychotherapy, and Their Combination for the Treatment of Chronic Depression*. New England Journal of Medicine · 1484 cites · `10.1056/nejm200005183422001` ([Source](https://doi.org/10.1056/nejm200005183422001))
 - **`P-B072A44D6F`** Rita Haapakoski, J. P. Mathieu, Klaus P. Ebmeier et al. (2015). *Cumulative meta-analysis of interleukins 6 and 1β, tumour necrosis factor α and C-reactive protein in patients with major depressive disorder*. Brain, Behavior, and Immunity · 1374 cites · `10.1016/j.bbi.2015.06.001` ([Source](https://doi.org/10.1016/j.bbi.2015.06.001))
 - **`P-3072FEA4AD`** Eiko I. Fried, Randolph M. Nesse (2014). *Depression is not a consistent syndrome: An investigation of unique symptom patterns in the STAR*D study*. Journal of Affective Disorders · 1298 cites · `10.1016/j.jad.2014.10.010` ([Source](https://doi.org/10.1016/j.jad.2014.10.010))

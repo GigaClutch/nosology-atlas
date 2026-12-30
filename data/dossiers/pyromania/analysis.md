@@ -5,12 +5,12 @@ name: "Pyromania"
 run_id: "wave0_pyromania"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 55.3
-approach_cohesion_index: 39.6
+cross_discipline_index: 54.7
+approach_cohesion_index: 38.7
 research_depth_score: 56.2
 research_depth_tier: "Moderate"
 weird_pct: 83.3
-generated_from_sha256: "89e984cbcfd372cffb14496fdb19c47c39dfb09b3bfed71e9d74a4847db44067"
+generated_from_sha256: "a51140330ba681624a5c9b8bb23ab711e408e6478f61095c87f3e63a8b5aa9a3"
 computed_at: "2026-12-28T21:31:29.698185+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:31:29.698185+00:00"
 | Research Depth Score | 56.2 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 55.3 / 100 (671 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 39.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 54.7 / 100 (671 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.3% WEIRD / 16.7% Non-WEIRD |
 

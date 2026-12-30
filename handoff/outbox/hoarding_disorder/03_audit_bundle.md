@@ -56,7 +56,7 @@ Save your JSON object output to: `handoff/to_review/hoarding_disorder.audit_draf
 ---
 
 # Independent Audit Bundle: Hoarding Disorder (`hoarding_disorder`)
-- Status: `core_dsm_icd` | Papers Surveyed: 284 | Deep Extracted: 44 | Research Depth: 94.1/100 (Comprehensive)
+- Status: `core_dsm_icd` | Drafter Model: `gemini-4-neon-external+audit-patched-v3` | Revision: `3` | Papers Surveyed: 284 | Deep Extracted: 44 | Research Depth: 94.1/100 (Comprehensive)
 - Mechanical Gate: citations 381/381 (100.0%), verbatim quotes 76/76 (100.0%), missing_modules=[]
 
 ## Agent 5 Computed Analytics (Exact Ground Truth — Check All Draft Figures Against This)

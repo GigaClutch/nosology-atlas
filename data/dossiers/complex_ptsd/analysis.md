@@ -5,12 +5,12 @@ name: "Complex Post-Traumatic Stress Disorder"
 run_id: "run_df45364a375a"
 validity_index: 75.9
 controversy_index: 95.0
-cross_discipline_index: 61.8
-approach_cohesion_index: 51.8
-research_depth_score: 89.9
+cross_discipline_index: 61.4
+approach_cohesion_index: 51.1
+research_depth_score: 89.6
 research_depth_tier: "Comprehensive"
 weird_pct: 86.8
-generated_from_sha256: "47a9b8e31baea5ef36487b534b104a37ee7a3bb5e198660dbc35ec0e8bd1947a"
+generated_from_sha256: "f30c6e8225a4878f64f9831aa5e13f8f9ca443f24573bb5023452c26d59269fa"
 computed_at: "2026-12-29T14:17:13.436410+00:00"
 ---
 
@@ -24,12 +24,12 @@ computed_at: "2026-12-29T14:17:13.436410+00:00"
 | Deeply Extracted Works | 43 |
 | Open-Access Full Text | 30 (18.9%) |
 | Median Empirical Sample N | 193 |
-| Research Depth Score | 89.9 / 100 (Comprehensive) |
+| Research Depth Score | 89.6 / 100 (Comprehensive) |
 | Corpus Validity Index | 75.9 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 61.8 / 100 (330 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.8 / 100 |
-| BPS Framing Divergence | 42.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 61.4 / 100 (319 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.1 / 100 |
+| BPS Framing Divergence | 42.4 / 100 |
 | WEIRD Institutional Share | 86.8% WEIRD / 13.2% Non-WEIRD |
 
 ## Biopsychosocial Framing by Broad Epistemic Approach
@@ -37,8 +37,8 @@ computed_at: "2026-12-29T14:17:13.436410+00:00"
 | Broad Approach | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
 | Biological & Biomedical | 32% | 48% | 19% |
-| Psychological | 19% | 63% | 18% |
-| Social & Population | 16% | 60% | 24% |
+| Psychological | 18% | 62% | 20% |
+| Social & Population | 17% | 63% | 20% |
 | Philosophical & Critical | 28% | 44% | 28% |
 
 ## Biopsychosocial Framing by Granular Discipline
@@ -51,11 +51,10 @@ computed_at: "2026-12-29T14:17:13.436410+00:00"
 | Epidemiology | 18% | 65% | 18% |
 | Neuroscience | 68% | 22% | 10% |
 | Genetics & Genomics | 35% | 40% | 25% |
-| Clinical Psychology | 20% | 64% | 16% |
+| Clinical Psychology | 19% | 62% | 19% |
 | Developmental Psychology | 15% | 62% | 22% |
 | Philosophy of Psychiatry | 20% | 48% | 32% |
 | Phenomenology | 70% | 20% | 10% |
-| Anthropology & Cross-Cultural | 15% | 50% | 35% |
 | Lived Experience & Mad Studies | 15% | 52% | 32% |
 | Public Health & Policy | 15% | 60% | 25% |
 

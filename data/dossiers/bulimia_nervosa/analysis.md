@@ -5,12 +5,12 @@ name: "Bulimia Nervosa"
 run_id: "wave0_bulimia_nerv"
 validity_index: 78.2
 controversy_index: 91.0
-cross_discipline_index: 58.0
-approach_cohesion_index: 44.8
-research_depth_score: 99.0
+cross_discipline_index: 56.6
+approach_cohesion_index: 43.8
+research_depth_score: 98.1
 research_depth_tier: "Comprehensive"
 weird_pct: 94.4
-generated_from_sha256: "fa43f8a451ff26d1b04cfd1a721585c5547b618f7325279b4e65ffd94a595263"
+generated_from_sha256: "e47812b446935376fb25cd2de7388ccf2e5bf06f586b7354630784fb4e172572"
 computed_at: "2026-12-29T14:14:45.328733+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:14:45.328733+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 31 (10.1%) |
 | Median Empirical Sample N | 346 |
-| Research Depth Score | 99.0 / 100 (Comprehensive) |
+| Research Depth Score | 98.1 / 100 (Comprehensive) |
 | Corpus Validity Index | 78.2 / 100 |
 | Corpus Controversy Index | 91.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 58.0 / 100 (581 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 44.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 56.6 / 100 (578 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.8 / 100 |
 | BPS Framing Divergence | 55.9 / 100 |
 | WEIRD Institutional Share | 94.4% WEIRD / 5.6% Non-WEIRD |
 

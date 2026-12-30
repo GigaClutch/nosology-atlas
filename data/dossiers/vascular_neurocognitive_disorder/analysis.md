@@ -5,12 +5,12 @@ name: "Vascular Neurocognitive Disorder"
 run_id: "wave0_vascular_neu"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 47.5
-approach_cohesion_index: 28.2
+cross_discipline_index: 46.0
+approach_cohesion_index: 29.1
 research_depth_score: 56.7
 research_depth_tier: "Moderate"
 weird_pct: 85.3
-generated_from_sha256: "e47f371e6576f3c5184cb539967e1a5548f3444ca64369f2b369a65fca4f5d22"
+generated_from_sha256: "4863dd249fc8bf4154c4c2a97c13136321c8421636b00eb6f46f3cc0080c6f8e"
 computed_at: "2026-12-28T21:28:39.192380+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:28:39.192380+00:00"
 | Research Depth Score | 56.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 47.5 / 100 (408 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 28.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 46.0 / 100 (402 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 29.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 85.3% WEIRD / 14.7% Non-WEIRD |
 

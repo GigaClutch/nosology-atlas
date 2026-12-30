@@ -5,12 +5,12 @@ name: "Maladaptive Daydreaming"
 run_id: "wave0_maladaptive_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 75.3
-approach_cohesion_index: 58.8
+cross_discipline_index: 75.2
+approach_cohesion_index: 59.4
 research_depth_score: 54.7
 research_depth_tier: "Moderate"
 weird_pct: 71.1
-generated_from_sha256: "211c722174aea404bbd6447a4329f05f600487a2f0917aa32b0c7b17c3faf537"
+generated_from_sha256: "ae6aca8208791ce505dc0e41458a388b3663d59c756081b414dc1cf50ce496bf"
 computed_at: "2026-12-29T08:51:58.003238+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:51:58.003238+00:00"
 | Research Depth Score | 54.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 75.3 / 100 (486 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 58.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 75.2 / 100 (483 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 59.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 71.1% WEIRD / 28.9% Non-WEIRD |
 

@@ -5,7 +5,7 @@ name: "Intermittent Explosive Disorder"
 paper_count: 234
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "852ac4d280ba0369ee07a70536a7d8b5972f8a2e2b59cb1b73c6b2a97d13cc70"
+generated_from_sha256: "0a37609858afc9cc941b623c11779e139a4c2628b8fb8efa7f13f7857c18bc02"
 ---
 
 # Intermittent Explosive Disorder — Verified Bibliography & Source Catalog
@@ -202,10 +202,10 @@ Total verified works: **234** · Extracted: **0** · Open-access full texts: **2
 - **`P-2EC0D4636D`** Haslam N, McGrath MJ, Viechtbauer W et al. (2020). *Dimensions over categories: a meta-analysis of taxometric research*. Psychological medicine · 155 cites · `10.1017/s003329172000183x` ([Source](https://doi.org/10.1017/s003329172000183x))
 - **`P-CA55B3978A`** Fernandez E, Johnson SL (2016). *Anger in psychological disorders: Prevalence, presentation, etiology and prognostic implications*. Clinical psychology review · 61 cites · `10.1016/j.cpr.2016.04.012` ([Source](https://doi.org/10.1016/j.cpr.2016.04.012))
 - **`P-8BE51AC664`** McCloskey MS, Noblett KL, Deffenbacher JL et al. (2008). *Cognitive-behavioral therapy for intermittent explosive disorder: a pilot randomized clinical trial*. Journal of consulting and clinical psychology · 50 cites · `10.1037/0022-006x.76.5.876` ([Source](https://doi.org/10.1037/0022-006x.76.5.876))
-- **`P-F56CF541F7`** Rees S, Thorpe R, Tol W et al. (2015). *Testing a cycle of family violence model in conflict-affected, low-income countries: a qualitative study from Timor-Leste*. Social science & medicine (1982) · 33 cites · `10.1016/j.socscimed.2015.02.013` ([Source](https://doi.org/10.1016/j.socscimed.2015.02.013))
 - **`P-7C633802E1`** Agne NA, Tisott CG, Ballester P et al. (2022). *Predictors of suicide attempt in patients with obsessive-compulsive disorder: an exploratory study with machine learning analysis*. Psychological medicine · 27 cites · `10.1017/s0033291720002329` ([Source](https://doi.org/10.1017/s0033291720002329))
 - **`P-DA1E55EFD1`** McCloskey MS, Chen EY, Olino TM et al. (2022). *Cognitive-Behavioral Versus Supportive Psychotherapy for Intermittent Explosive Disorder: A Randomized Controlled Trial*. Behavior therapy · 9 cites · `10.1016/j.beth.2022.05.001` ([Source](https://doi.org/10.1016/j.beth.2022.05.001))
 - **`P-29C66BA944`** Liu F (2025). *Genetic and Environmental Risk Factors for Intermittent Explosive Disorder, ADHD and Conduct Disorder: Shared and Unique Influences*. Clinical psychology & psychotherapy · 4 cites · `10.1002/cpp.70195` ([Source](https://doi.org/10.1002/cpp.70195))
+- **`P-3D64C2B655`** Liu F, Yin X (2025). *Angry without Borders: Global prevalence and factors of intermittent explosive disorder: A systematic review and meta-analysis*. Clinical psychology review · 4 cites · `10.1016/j.cpr.2025.102643` ([Source](https://doi.org/10.1016/j.cpr.2025.102643))
 - **`P-D754E206F4`** Liu F, Yin X, Jiang W (2025). *Comprehensive Review and Meta-Analysis of Psychological and Pharmacological Treatment for Intermittent Explosive Disorder: Insights From Both Case Studies and Randomized Controlled Trials*. Clinical psychology & psychotherapy · 3 cites · `10.1002/cpp.70016` ([Source](https://doi.org/10.1002/cpp.70016))
 - **`P-2B907F7E87`** Ciesinski NK, McCloskey MS, Coccaro EF (2024). *A latent class analysis of cognitive-affective heterogeneity in current intermittent explosive disorder*. Journal of affective disorders · 2 cites · `10.1016/j.jad.2024.07.039` ([Source](https://doi.org/10.1016/j.jad.2024.07.039))
 - **`P-C43655EFAF`** Ciesinski NK, Zajac MK, McCloskey MS (2024). *Predictors of treatment outcome in cognitive behavioral therapy for intermittent explosive disorder: A preliminary analysis*. Journal of consulting and clinical psychology · 1 cites · `10.1037/ccp0000858` ([Source](https://doi.org/10.1037/ccp0000858))
@@ -220,7 +220,7 @@ Total verified works: **234** · Extracted: **0** · Open-access full texts: **2
 
 - **`P-904B42B006`** Shaughnessy S, Keeley JW, Roberts MC et al. (2026). *Effects of Patient Gender on Clinicians' Diagnostic Assessment of Youth Disruptive Mood and Behavior*. Journal of clinical child and adolescent psychology : the official journal for the Society of Clinical Child and Adolescent Psychology, American Psychological Association, Division 53 · 0 cites · `10.1080/15374416.2024.2432319` ([Source](https://doi.org/10.1080/15374416.2024.2432319))
 
-## Epidemiology (40) {#epidemiology}
+## Epidemiology (39) {#epidemiology}
 
 - **`P-9AFFBE9DE7`** McLaughlin KA, Green JG, Hwang I et al. (2012). *Intermittent explosive disorder in the National Comorbidity Survey Replication Adolescent Supplement*. Archives of general psychiatry · 242 cites · `10.1001/archgenpsychiatry.2012.592` ([Source](https://doi.org/10.1001/archgenpsychiatry.2012.592))
 - **`P-7964BF7C8D`** Ursano RJ, Colpe LJ, Heeringa SG et al. (2014). *The Army study to assess risk and resilience in servicemembers (Army STARRS)*. Psychiatry · 235 cites · `10.1521/psyc.2014.77.2.107` ([Source](https://doi.org/10.1521/psyc.2014.77.2.107))
@@ -257,7 +257,6 @@ Total verified works: **234** · Extracted: **0** · Open-access full texts: **2
 - **`P-3717673A22`** Pereira DCS, Coutinho ESF, Corassa RB et al. (2021). *Prevalence and psychiatric comorbidities of intermittent explosive disorders in Metropolitan São Paulo, Brazil*. Social psychiatry and psychiatric epidemiology · 6 cites · `10.1007/s00127-020-01869-x` ([Source](https://doi.org/10.1007/s00127-020-01869-x))
 - **`P-27C37AF814`** Campbell-Sills L, Sun X, Kessler RC et al. (2023). *Exposure to Bullying or Hazing During Deployment and Mental Health Outcomes Among US Army Soldiers*. JAMA network open · 5 cites · `10.1001/jamanetworkopen.2022.52109` ([Source](https://doi.org/10.1001/jamanetworkopen.2022.52109))
 - **`P-0101A557F0`** Tay AK, Mohsin M, Rees S et al. (2022). *Prevalence and correlates of DSM-IV and DSM-5 Intermittent Explosive Disorder amongst Myanmar refugees living in Malaysia: a population-based study*. Epidemiology and psychiatric sciences · 5 cites · `10.1017/s2045796022000257` ([Source](https://doi.org/10.1017/s2045796022000257))
-- **`P-3D64C2B655`** Liu F, Yin X (2025). *Angry without Borders: Global prevalence and factors of intermittent explosive disorder: A systematic review and meta-analysis*. Clinical psychology review · 4 cites · `10.1016/j.cpr.2025.102643` ([Source](https://doi.org/10.1016/j.cpr.2025.102643))
 - **`P-E43E474270`** Wong CSM, Leung CMC, Wu S et al. (2025). *Prevalence, persistence, and severity of 12-month and 30-day DSM-5 disorders in the World Mental Health Hong Kong Study*. The Lancet regional health. Western Pacific · 3 cites · `10.1016/j.lanwpc.2025.101757` ([Source](https://doi.org/10.1016/j.lanwpc.2025.101757))
 - **`P-D3E06DEE92`** Jaguga F, Mathai M, Ayuya C et al. (2023). *12-month substance use disorders among first-year university students in Kenya*. PloS one · 3 cites · `10.1371/journal.pone.0294143` ([Source](https://doi.org/10.1371/journal.pone.0294143))
 - **`P-514E891A7E`** Borges G, Orozco R, Gutierrez-Garcia R et al. (2025). *Mental health predictors of Internet Gaming Disorder: a longitudinal study*. Revista brasileira de psiquiatria (Sao Paulo, Brazil : 1999) · 1 cites · `10.47626/1516-4446-2024-3816` ([Source](https://doi.org/10.47626/1516-4446-2024-3816))
@@ -267,8 +266,9 @@ Total verified works: **234** · Extracted: **0** · Open-access full texts: **2
 
 - **`P-3CC7D628AC`** Bossarte RM, Ziobrowski HN, Benedek DM et al. (2021). *Mental Disorders, Gun Ownership, and Gun Carrying Among Soldiers After Leaving the Army, 2016-2019*. American journal of public health · 6 cites · `10.2105/ajph.2021.306420` ([Source](https://doi.org/10.2105/ajph.2021.306420))
 
-## Sociology (1) {#sociology}
+## Sociology (2) {#sociology}
 
+- **`P-F56CF541F7`** Rees S, Thorpe R, Tol W et al. (2015). *Testing a cycle of family violence model in conflict-affected, low-income countries: a qualitative study from Timor-Leste*. Social science & medicine (1982) · 33 cites · `10.1016/j.socscimed.2015.02.013` ([Source](https://doi.org/10.1016/j.socscimed.2015.02.013))
 - **`P-D76FB51C9B`** Burke JD, Butler EJ, Shaughnessy S et al. (2024). *Evidence-Based Assessment of <i>DSM</i>-5 Disruptive, Impulse Control, and Conduct Disorders*. Assessment · 8 cites · `10.1177/10731911231188739` ([Source](https://doi.org/10.1177/10731911231188739))
 
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}

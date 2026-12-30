@@ -5,12 +5,12 @@ name: "Intermittent Explosive Disorder"
 run_id: "survey_intermittent"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 66.4
-approach_cohesion_index: 31.8
-research_depth_score: 72.0
+cross_discipline_index: 67.7
+approach_cohesion_index: 34.6
+research_depth_score: 72.1
 research_depth_tier: "Substantial"
 weird_pct: 89.8
-generated_from_sha256: "a9aec72420f30b1417e4c94d27c1d8e8acc684094931ff17920b62c7ebc6b9c7"
+generated_from_sha256: "465065a1de3cda374a3b7c091a8ac5ab32624761b085352f96bc8c0fd7739836"
 computed_at: "2026-12-29T14:29:42.481315+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:29:42.481315+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (8.5%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 72.0 / 100 (Substantial) |
+| Research Depth Score | 72.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 66.4 / 100 (551 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 31.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.7 / 100 (598 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 34.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.8% WEIRD / 10.2% Non-WEIRD |
 

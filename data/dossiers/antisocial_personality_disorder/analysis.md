@@ -5,12 +5,12 @@ name: "Antisocial Personality Disorder"
 run_id: "survey_antisocial_p"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 46.2
-approach_cohesion_index: 38.5
-research_depth_score: 69.8
+cross_discipline_index: 46.3
+approach_cohesion_index: 39.0
+research_depth_score: 69.9
 research_depth_tier: "Moderate"
 weird_pct: 92.7
-generated_from_sha256: "e45add33722b5b0a88f0e184982f6190d14517974952521cd9eaa5e002e219f2"
+generated_from_sha256: "6a9de0c8cafb177e7d23916b7dd7c47140e825aa73efa28a06c1fad1fe351faf"
 computed_at: "2026-12-29T14:29:43.352023+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:29:43.352023+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 69.8 / 100 (Moderate) |
+| Research Depth Score | 69.9 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 46.2 / 100 (39 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.5 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 46.3 / 100 (41 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 39.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.7% WEIRD / 7.3% Non-WEIRD |
 

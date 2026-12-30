@@ -5,12 +5,12 @@ name: "Autism Spectrum Disorder"
 run_id: "wave0_autism_spect"
 validity_index: 67.4
 controversy_index: 94.0
-cross_discipline_index: 66.6
-approach_cohesion_index: 40.9
+cross_discipline_index: 66.2
+approach_cohesion_index: 41.1
 research_depth_score: 98.6
 research_depth_tier: "Comprehensive"
 weird_pct: 91.5
-generated_from_sha256: "3ab73903b7ece151794e186e4a9962f2e11f7a051ba593c6aa858248de86b06f"
+generated_from_sha256: "7e3ecc9c6dc8fa4bca227273384c826a4ef1309dfc889752e79f26113573c69c"
 computed_at: "2026-12-29T14:13:04.489744+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:13:04.489744+00:00"
 | Research Depth Score | 98.6 / 100 (Comprehensive) |
 | Corpus Validity Index | 67.4 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 66.6 / 100 (455 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 66.2 / 100 (455 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.1 / 100 |
 | BPS Framing Divergence | 52.7 / 100 |
 | WEIRD Institutional Share | 91.5% WEIRD / 8.5% Non-WEIRD |
 

@@ -5,12 +5,12 @@ name: "Problematic Internet / Social Media Use"
 run_id: "wave0_internet_add"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 73.9
-approach_cohesion_index: 47.5
+cross_discipline_index: 70.0
+approach_cohesion_index: 48.4
 research_depth_score: 58.1
 research_depth_tier: "Moderate"
 weird_pct: 70.0
-generated_from_sha256: "844d824cb7517d18b5d7f5847c46e7791846bd378051a9b86667390519e149b9"
+generated_from_sha256: "c80fba8fda03407bab5d3f3879830c6de7964466183acdfbf954ba85d6a1ed51"
 computed_at: "2026-12-29T08:50:42.457918+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:50:42.457918+00:00"
 | Research Depth Score | 58.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 73.9 / 100 (276 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.5 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 70.0 / 100 (277 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 70.0% WEIRD / 30.0% Non-WEIRD |
 

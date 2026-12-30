@@ -5,14 +5,14 @@ name: "Generalized Anxiety Disorder"
 paper_count: 299
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "36d8e47a23c23dddbf078e39eb63f7a80b8e7f8b910f8ee29fc05758e46476e2"
+generated_from_sha256: "a9927f54d90a237f98441ea93dea724ed033814634b9d4aa5cf51d731ced4681"
 ---
 
 # Generalized Anxiety Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **299** · Extracted: **44** · Open-access full texts: **30**
 
-## Psychiatry & Clinical Medicine (95) {#psychiatry}
+## Psychiatry & Clinical Medicine (94) {#psychiatry}
 
 ### `P-28FA2FFCF5` Development of a new resilience scale: The Connor-Davidson Resilience Scale (CD-RISC)
 *Kathryn M. Connor, Jonathan R. T. Davidson* (2003). **Depression and Anxiety**. Abstract · 17129 citations · DOI: `10.1002/da.10113` — [Source](https://doi.org/10.1002/da.10113)
@@ -110,7 +110,7 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - *nosology heterogeneity:* In 858 in-person assessed individuals with trichotillomania (89.9% female, 93.5% onset before age 20), GAD ranked among the principal psychiatric comorbidities alongside MDD and skin picking disorder, with stress acting as a primary trigger.
 > “Comorbidities included major depressive disorder, generalized anxiety disorder, and skin picking disorder.” *(verified verbatim)*
 
-### Additional Surveyed Works (80)
+### Additional Surveyed Works (79)
 
 - **`P-3A85E4AAB5`** Wenjun Cao, Ziwei Fang, Guoqiang Hou et al. (2020). *The psychological impact of the COVID-19 epidemic on college students in China*. Psychiatry Research · 7297 cites · `10.1016/j.psychres.2020.112934` ([Source](https://doi.org/10.1016/j.psychres.2020.112934))
 - **`P-159399C97F`** Kurt K. Kroenke, Robert L. Spitzer, Janet B. W. Williams et al. (2010). *The Patient Health Questionnaire Somatic, Anxiety, and Depressive Symptom Scales: a systematic review*. General Hospital Psychiatry · 4482 cites · `10.1016/j.genhosppsych.2010.03.006` ([Source](https://doi.org/10.1016/j.genhosppsych.2010.03.006))
@@ -121,7 +121,6 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-7DC13DCEBE`** Kenneth S. Kendler, Carol Arlene Prescott, John Myers et al. (2003). *The Structure of Genetic and Environmental Risk Factors for Common Psychiatric and Substance Use Disorders in Men and Women*. Archives of General Psychiatry · 2094 cites · `10.1001/archpsyc.60.9.929` ([Source](https://doi.org/10.1001/archpsyc.60.9.929))
 - **`P-E3ECC77BC0`** Stefan G. Hoffman, Jasper A. J. Smits (2008). *Cognitive-Behavioral Therapy for Adult Anxiety Disorders: A Meta-Analysis of Randomized Placebo-Controlled Trials*. The Journal of Clinical Psychiatry · 1925 cites · `10.4088/jcp.v69n0415` ([Source](https://doi.org/10.4088/jcp.v69n0415))
 - **`P-CE8A4683EF`** Shuang‐Jiang Zhou, Li-Gang Zhang, Lei-Lei Wang et al. (2020). *Prevalence and socio-demographic correlates of psychological health problems in Chinese adolescents during the outbreak of COVID-19*. European Child & Adolescent Psychiatry · 1727 cites · `10.1007/s00787-020-01541-4` ([Source](https://doi.org/10.1007/s00787-020-01541-4))
-- **`P-35AFC58512`** David Watson (2005). *Rethinking the mood and anxiety disorders: A quantitative hierarchical model for DSM-V.*. Journal of Abnormal Psychology · 1545 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-D9E69419B5`** Walter H. Kaye, Cynthia Marie Bulik, Laura Marie Thornton et al. (2004). *Comorbidity of Anxiety Disorders With Anorexia and Bulimia Nervosa*. American Journal of Psychiatry · 1525 cites · `10.1176/appi.ajp.161.12.2215` ([Source](https://doi.org/10.1176/appi.ajp.161.12.2215))
 - **`P-EAE6C6D788`** Nancy M. Petry, Frederick S. Stinson, Bridget F. Grant (2005). *Comorbidity of DSM-IV Pathological Gambling and Other Psychiatric Disorders: Results From the National Epidemiologic Survey on Alcohol and Related Conditions*. The Journal of Clinical Psychiatry · 1502 cites · `10.4088/jcp.v66n0504` ([Source](https://doi.org/10.4088/jcp.v66n0504))
 - **`P-F8796A1953`** Faye Plummer, Laura Manea, Dominic Trepel et al. (2016). *Screening for anxiety disorders with the GAD-7 and GAD-2: a systematic review and diagnostic metaanalysis*. General hospital psychiatry · 1476 cites · `10.1016/j.genhosppsych.2015.11.005` ([Source](https://doi.org/10.1016/j.genhosppsych.2015.11.005))
@@ -265,7 +264,7 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-36FFB7DE4E`** Hélder Fernandes, Catarina Novais, Bernardo Sousa-Pinto et al. (2025). *Comparative Efficacy and Safety of Benzodiazepines in the Treatment of Patients with Generalized Anxiety Disorder: A Systematic Review and Network Meta-Analysis*. Psychotherapy and psychosomatics · 1 cites · `10.1159/000546269` ([Source](https://doi.org/10.1159/000546269))
 - **`P-ECEA81EEE7`** P Zhao, X L Ma (2021). *Developing mental health nursing strategies for the inbound quarantined population in China during the COVID-19 global pandemic*. European review for medical and pharmacological sciences · 1 cites · `10.26355/eurrev_202112_27646` ([Source](https://doi.org/10.26355/eurrev_202112_27646))
 
-## Clinical Psychology (52) {#clinical_psychology}
+## Clinical Psychology (54) {#clinical_psychology}
 
 ### `P-FC17883B18` An inventory for measuring clinical anxiety: Psychometric properties.
 *Aaron Tim Beck, Norman Epstein, Gary P. Brown, Robert A. Steer* (1988). **Journal of Consulting and Clinical Psychology**. Abstract · 17626 citations · DOI: `10.1037/0022-006x.56.6.893` — [Source](https://doi.org/10.1037/0022-006x.56.6.893)
@@ -335,7 +334,7 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - *treatment landscape:* In a factorial smartphone-CBT RCT of 847 Japanese college students, the five-factor CBT Skills Scale (self-monitoring, behavioral activation, cognitive restructuring, assertiveness, problem-solving) demonstrated strong structural validity (alpha 0.75–0.81) and specific correlations with GAD-7, PHQ-9, and Big Five traits.
 > “The CBT Skills Scale has a stable structural validity and internal consistency with a five-factor solution and appropriate content validity concerning the relationship with depression, anxiety and personality.” *(verified verbatim)*
 
-### Additional Surveyed Works (42)
+### Additional Surveyed Works (44)
 
 - **`P-70EFD1EAFA`** Kathleen Kara Fitzpatrick, Alison M. Darcy, Molly Vierhile (2017). *Delivering Cognitive Behavior Therapy to Young Adults With Symptoms of Depression and Anxiety Using a Fully Automated Conversational Agent (Woebot): A Randomized Controlled Trial*. JMIR Mental Health · 4211 cites · `10.2196/mental.7785` ([Source](https://doi.org/10.2196/mental.7785))
 - **`P-20F48D2C42`** Betul Keles, Niall McCrae, Annmarie Grealish (2019). *A systematic review: the influence of social media on depression, anxiety and psychological distress in adolescents*. International Journal of Adolescence and Youth · 3717 cites · `10.1080/02673843.2019.1590851` ([Source](https://doi.org/10.1080/02673843.2019.1590851))
@@ -344,7 +343,9 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-79CEA9DFC1`** Susan D. Cochran, J. Greer Sullivan, Vickie M. Mays (2003). *Prevalence of mental disorders, psychological distress, and mental health services use among lesbian, gay, and bisexual adults in the United States.*. Journal of Consulting and Clinical Psychology · 1703 cites · `10.1037/0022-006x.71.1.53` ([Source](https://doi.org/10.1037/0022-006x.71.1.53))
 - **`P-5BF2FC52EC`** John T. Walkup, Anne Marie Albano, John C. Piacentini et al. (2008). *Cognitive Behavioral Therapy, Sertraline, or a Combination in Childhood Anxiety*. New England Journal of Medicine · 1635 cites · `10.1056/nejmoa0804633` ([Source](https://doi.org/10.1056/nejmoa0804633))
 - **`P-DC52019C07`** Timothy A. Brown, Bruce F. Chorpita, David Harrison Barlow (1998). *Structural relationships among dimensions of the DSM-IV anxiety and mood disorders and dimensions of negative affect, positive affect, and autonomic arousal.*. Journal of Abnormal Psychology · 1621 cites · `10.1037/0021-843x.107.2.179` ([Source](https://doi.org/10.1037/0021-843x.107.2.179))
+- **`P-35AFC58512`** David Watson (2005). *Rethinking the mood and anxiety disorders: A quantitative hierarchical model for DSM-V.*. Journal of Abnormal Psychology · 1545 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-43BCAC42FA`** Gavin Andrews, Pim J. Cuijpers, Michelle G. Craske et al. (2010). *Computer Therapy for the Anxiety and Depressive Disorders Is Effective, Acceptable and Practical Health Care: A Meta-Analysis*. PLoS ONE · 1544 cites · `10.1371/journal.pone.0013196` ([Source](https://doi.org/10.1371/journal.pone.0013196))
+- **`P-790A453B94`** Ian H. Gotlib, Elena N. Krasnoperova, Dana Neubauer Yue et al. (2004). *Attentional Biases for Negative Interpersonal Stimuli in Clinical Depression.*. Journal of Abnormal Psychology · 1124 cites · `10.1037/0021-843x.113.1.121` ([Source](https://doi.org/10.1037/0021-843x.113.1.121))
 - **`P-B81659BBA3`** Carra A. Simpson, Carmela Díaz‐Arteche, Djamila Eliby et al. (2020). *The gut microbiota in anxiety and depression – A systematic review*. Clinical Psychology Review · 1082 cites · `10.1016/j.cpr.2020.101943` ([Source](https://doi.org/10.1016/j.cpr.2020.101943))
 - **`P-B215F3CD26`** Gavin Andrews, Ashna Basu, Pim J. Cuijpers et al. (2018). *Computer therapy for the anxiety and depression disorders is effective, acceptable and practical health care: An updated meta-analysis*. Journal of Anxiety Disorders · 1079 cites · `10.1016/j.janxdis.2018.01.001` ([Source](https://doi.org/10.1016/j.janxdis.2018.01.001))
 - **`P-5212F6893E`** Russell Fulmer, Angela Joerin, Breanna Gentile et al. (2018). *Using Psychological Artificial Intelligence (Tess) to Relieve Symptoms of Depression and Anxiety: Randomized Controlled Trial*. JMIR Mental Health · 1037 cites · `10.2196/mental.9782` ([Source](https://doi.org/10.2196/mental.9782))
@@ -356,7 +357,6 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-A78FCA3875`** Philip C. Kendall, Jennifer L. Hudson, Elizabeth A. Gosch et al. (2008). *Cognitive-behavioral therapy for anxiety disordered youth: A randomized clinical trial evaluating child and family modalities.*. Journal of Consulting and Clinical Psychology · 718 cites · `10.1037/0022-006x.76.2.282` ([Source](https://doi.org/10.1037/0022-006x.76.2.282))
 - **`P-1514E501C6`** James F. Boswell, Johanna Thompson‐Hollands, Todd J. Farchione et al. (2013). *Intolerance of Uncertainty: A Common Factor in the Treatment of Emotional Disorders*. Journal of Clinical Psychology · 647 cites · `10.1002/jclp.21965` ([Source](https://doi.org/10.1002/jclp.21965))
 - **`P-C446453D1C`** Kurt K. Kroenke, Jingwei Wu, Zhangsheng Yu et al. (2016). *Patient Health Questionnaire Anxiety and Depression Scale: Initial Validation in Three Clinical Trials*. Psychosomatic Medicine · 608 cites · `10.1097/psy.0000000000000322` ([Source](https://doi.org/10.1097/psy.0000000000000322))
-- **`P-573BDF467A`** Liuyi Ran, Wo Wang, Ming Ai et al. (2020). *Psychological resilience, depression, anxiety, and somatization symptoms in response to COVID-19: A study of the general population in China at the peak of its epidemic*. Social Science & Medicine · 573 cites · `10.1016/j.socscimed.2020.113261` ([Source](https://doi.org/10.1016/j.socscimed.2020.113261))
 - **`P-375F1A3198`** Paul M.G. Emmelkamp, Katharina Meyerbröker (2021). *Virtual Reality Therapy in Mental Health*. Annual Review of Clinical Psychology · 549 cites · `10.1146/annurev-clinpsy-081219-115923` ([Source](https://doi.org/10.1146/annurev-clinpsy-081219-115923))
 - **`P-70F380E181`** Abdallah Y. Naser, Eman Zmaily Dahmash, Rabaa M. Al‐Rousan et al. (2020). *Mental health status of the general population, healthcare professionals, and university students during 2019 coronavirus disease outbreak in Jordan: A cross‐sectional study*. Brain and Behavior · 467 cites · `10.1002/brb3.1730` ([Source](https://doi.org/10.1002/brb3.1730))
 - **`P-89A26BBFCD`** Nathan Sakiris, David Berle (2019). *A systematic review and meta-analysis of the Unified Protocol as a transdiagnostic emotion regulation based intervention*. Clinical Psychology Review · 451 cites · `10.1016/j.cpr.2019.101751` ([Source](https://doi.org/10.1016/j.cpr.2019.101751))
@@ -368,6 +368,7 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-E7AD9ECFEA`** Jane R.W. Fisher, Thach Duc Tran, Karin Hammarberg et al. (2020). *Mental health of people in Australia in the first month of COVID ‐19 restrictions: a national survey*. The Medical Journal of Australia · 346 cites · `10.5694/mja2.50831` ([Source](https://doi.org/10.5694/mja2.50831))
 - **`P-4C9C4952BB`** Wenning Fu, Shijiao Yan, Qiao Zong et al. (2020). *Mental health of college students during the COVID-19 epidemic in China*. Journal of Affective Disorders · 342 cites · `10.1016/j.jad.2020.11.032` ([Source](https://doi.org/10.1016/j.jad.2020.11.032))
 - **`P-B9D458586D`** Peter M. McEvoy, Matthew P. Hyett, Sarah Shihata et al. (2019). *The impact of methodological and measurement factors on transdiagnostic associations with intolerance of uncertainty: A meta-analysis*. Clinical Psychology Review · 342 cites · `10.1016/j.cpr.2019.101778` ([Source](https://doi.org/10.1016/j.cpr.2019.101778))
+- **`P-1B74D38BAC`** Alan L. Stein, Michelle G. Craske, Annukka Lehtonen et al. (2012). *Maternal cognitions and mother–infant interaction in postnatal depression and generalized anxiety disorder.*. Journal of Abnormal Psychology · 320 cites · `10.1037/a0026847` ([Source](https://doi.org/10.1037/a0026847))
 - **`P-A1D82A6BE9`** Basema Ahmad Saddik, Amal Hussein, Fatemeh Saheb Sharif‐Askari et al. (2020). *Increased Levels of Anxiety Among Medical and Non-Medical University Students During the COVID-19 Pandemic in the United Arab Emirates*. Risk Management and Healthcare Policy · 314 cites · `10.2147/rmhp.s273333` ([Source](https://doi.org/10.2147/rmhp.s273333))
 - **`P-1E4E8BF87B`** Tali Manber Ball, Holly J. Ramsawh, Laura Campbell‐Sills et al. (2012). *Prefrontal dysfunction during emotion regulation in generalized anxiety and panic disorders*. Psychological Medicine · 255 cites · `10.1017/s0033291712002383` ([Source](https://doi.org/10.1017/s0033291712002383))
 - **`P-1687731D48`** Miquel Angel Fullana, Miquel Tortella‐Feliu, Lorena Fernández de la Cruz et al. (2019). *Risk and protective factors for anxiety and obsessive-compulsive disorders: an umbrella review of systematic reviews and meta-analyses*. Psychological Medicine · 94 cites · `10.1017/s0033291719001247` ([Source](https://doi.org/10.1017/s0033291719001247))
@@ -380,16 +381,14 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-E140EFC062`** Katherine Ramos, Heather A King, Micaela N Gladney et al. (2024). *Understanding veterans' experiences with lung cancer and psychological distress: A multimethod approach*. Psychological services · 3 cites · `10.1037/ser0000839` ([Source](https://doi.org/10.1037/ser0000839))
 - **`P-3D8925C923`** Falk Leichsenring, Christiane Steinert, Patrick Luyten et al. (2024). *[Not Available]*. Zeitschrift fur Psychosomatische Medizin und Psychotherapie · 0 cites · `10.13109/zptm.2024.70.2.106` ([Source](https://doi.org/10.13109/zptm.2024.70.2.106))
 
-## Cognitive Psychology & Science (2) {#cognitive_psychology}
+## Cognitive Psychology & Science (1) {#cognitive_psychology}
 
 - **`P-626D457ED2`** Adrian Wells (1995). *Meta-Cognition and Worry: A Cognitive Model of Generalized Anxiety Disorder*. Behavioural and Cognitive Psychotherapy · 1210 cites · `10.1017/s1352465800015897` ([Source](https://doi.org/10.1017/s1352465800015897))
-- **`P-790A453B94`** Ian H. Gotlib, Elena N. Krasnoperova, Dana Neubauer Yue et al. (2004). *Attentional Biases for Negative Interpersonal Stimuli in Clinical Depression.*. Journal of Abnormal Psychology · 1124 cites · `10.1037/0021-843x.113.1.121` ([Source](https://doi.org/10.1037/0021-843x.113.1.121))
 
-## Developmental Psychology (4) {#developmental_psychology}
+## Developmental Psychology (3) {#developmental_psychology}
 
 - **`P-54E0CD4ABE`** Nicole M. Racine, Brae Anne McArthur, Jessica E. Cooke et al. (2021). *Global Prevalence of Depressive and Anxiety Symptoms in Children and Adolescents During COVID-19: A Meta-analysis*. Archives of Pediatrics and Adolescent Medicine · 3614 cites · `10.1001/jamapediatrics.2021.2482` ([Source](https://doi.org/10.1001/jamapediatrics.2021.2482))
 - **`P-C04BE0426F`** Kathleen Ries Merikangas, Jianping He, Debra J. Brody et al. (2010). *Prevalence and Treatment of Mental Disorders Among US Children in the 2001–2004 NHANES*. PEDIATRICS · 1423 cites · `10.1542/peds.2008-2598` ([Source](https://doi.org/10.1542/peds.2008-2598))
-- **`P-1B74D38BAC`** Alan L. Stein, Michelle G. Craske, Annukka Lehtonen et al. (2012). *Maternal cognitions and mother–infant interaction in postnatal depression and generalized anxiety disorder.*. Journal of Abnormal Psychology · 320 cites · `10.1037/a0026847` ([Source](https://doi.org/10.1037/a0026847))
 - **`P-2303E4CEF9`** Anna M Georgiopoulos, Stephanie DiFiglia, Elizabeth K Seng et al. (2024). *Validation of the Integrated Palliative Care Outcome Scale (IPOS) in adults with cystic fibrosis*. Pediatric pulmonology · 3 cites · `10.1002/ppul.27143` ([Source](https://doi.org/10.1002/ppul.27143))
 
 ## Epidemiology (75) {#epidemiology}
@@ -553,9 +552,10 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-F7696BEB66`** Cliodhna O'Connor (2021). *Has the COVID-19 Pandemic Affected Lay Beliefs about the Cause and Course of Mental Illness?*. International journal of environmental research and public health · 4 cites · `10.3390/ijerph18094912` ([Source](https://doi.org/10.3390/ijerph18094912))
 - **`P-318EAE412E`** Marin G Olson, Karly M Pyles, Danielle Kristen Nadorff (2023). *Give until It Hurts: An Exploratory Analysis of Mental Health Workers' Wellness*. International journal of environmental research and public health · 0 cites · `10.3390/ijerph20206925` ([Source](https://doi.org/10.3390/ijerph20206925))
 
-## Sociology (1) {#sociology}
+## Sociology (2) {#sociology}
 
 - **`P-F4FDEC9551`** Diana M. Tordoff, Jonathon William Wanta, Arin Collin et al. (2022). *Mental Health Outcomes in Transgender and Nonbinary Youths Receiving Gender-Affirming Care*. JAMA Network Open · 884 cites · `10.1001/jamanetworkopen.2022.0978` ([Source](https://doi.org/10.1001/jamanetworkopen.2022.0978))
+- **`P-573BDF467A`** Liuyi Ran, Wo Wang, Ming Ai et al. (2020). *Psychological resilience, depression, anxiety, and somatization symptoms in response to COVID-19: A study of the general population in China at the peak of its epidemic*. Social Science & Medicine · 573 cites · `10.1016/j.socscimed.2020.113261` ([Source](https://doi.org/10.1016/j.socscimed.2020.113261))
 
 ## Anthropology & Cross-Cultural (1) {#anthropology}
 

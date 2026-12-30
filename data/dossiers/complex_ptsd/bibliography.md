@@ -5,7 +5,7 @@ name: "Complex Post-Traumatic Stress Disorder"
 paper_count: 159
 extracted_count: 43
 full_text_count: 30
-generated_from_sha256: "aea17d273cd523d2d18c4c81e8faaaa2d916e89fcee47e5649d0ad9895dc18ad"
+generated_from_sha256: "fda33ec39370af86a049b704ce4cd8cc7761df95e6317c687da7a4fc864795f7"
 ---
 
 # Complex Post-Traumatic Stress Disorder — Verified Bibliography & Source Catalog
@@ -318,7 +318,7 @@ Total verified works: **159** · Extracted: **43** · Open-access full texts: **
 - **`P-1781322BF0`** Sonne C, Carlsson J, Elklit A et al. (2013). *Treatment of traumatized refugees with sertraline versus venlafaxine in combination with psychotherapy - study protocol for a randomized clinical trial*. Trials · 9 cites · `10.1186/1745-6215-14-137` ([Source](https://doi.org/10.1186/1745-6215-14-137))
 - **`P-3DDD137DCF`** Gerrans P, Mcgovern H, Hohwy J et al. (2026). *A neurocognitive account of complex PTSD: self-modelling, affective dysregulation, and implications for MDMA-assisted and targeted psychotherapies*. European journal of psychotraumatology · 0 cites · `10.1080/20008066.2026.2631358` ([Source](https://doi.org/10.1080/20008066.2026.2631358))
 
-## Clinical Psychology (30) {#clinical_psychology}
+## Clinical Psychology (31) {#clinical_psychology}
 
 ### `P-603CC07D61` Psychological interventions for ICD-11 complex PTSD symptoms: systematic review and meta-analysis
 *Thanos Karatzias, Philip Murphy, Marylene Cloitre, Jonathan Bisson et al.* (2019). **Psychological medicine**. Abstract · 213 citations · DOI: `10.1017/s0033291719000436` — [Source](https://doi.org/10.1017/s0033291719000436)
@@ -328,6 +328,15 @@ Total verified works: **159** · Extracted: **43** · Open-access full texts: **
 - *intervention efficacy for disturbed relationships:* CBT, EA and EMDR each had moderate or moderate-large effects on disturbed relationships
 > “The 11th revision to the WHO International Classification of Diseases (ICD-11) identified complex post-traumatic stress disorder (CPTSD) as a new condition.” *(verified verbatim)*
 > “affect dysregulation, negative self-concept and/or disturbed relationships” *(verified verbatim)*
+
+### `P-829FFCC93F` Cultural concepts of distress and complex PTSD: Future directions for research and treatment
+*Eva Heim, Thanos Karatzias, Andreas Maercker* (2022). **Clinical psychology review**. Abstract · 37 citations · DOI: `10.1016/j.cpr.2022.102143` — [Source](https://doi.org/10.1016/j.cpr.2022.102143)
+- **Design:** `theoretical review` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 50% Psy / 35% Soc
+- *CPTSD validity across cultures:* Quantitative research supports the validity of CPTSD across different cultural groups
+- *Cultural variation in phenomenology:* Evidence reveals cultural variation in the phenomenology of PTSD, which most likely translates into cultural variation with regard to DSO
+- *DSO manifestation and etiological processes:* The way DSO symptoms manifest and the underlying etiological processes are closely intertwined with cultural notions of the self, emotions, and interpersonal relationships
+> “Complex post-traumatic stress disorder (CPTSD) was introduced as a new diagnostic category in ICD-11. It encompasses PTSD symptoms along with disturbances in self-organisation (DSO)” *(verified verbatim)*
+> “the way how DSO symptoms manifest, and the underlying etiological processes, are closely intertwined with cultural notions of the self, emotions, and interpersonal relationships” *(verified verbatim)*
 
 ### `P-E80C17C937` From child maltreatment to ICD-11 complex post-traumatic stress symptoms: The role of emotion regulation and re-victimisation
 *Matthias Knefel, Brigitte Lueger-Schuster, Thanos Karatzias, Mark Shevlin et al.* (2019). **Journal of clinical psychology**. OA Full Text · 26 citations · DOI: `10.1002/jclp.22655` — [Source](https://doi.org/10.1002/jclp.22655)
@@ -498,17 +507,6 @@ Total verified works: **159** · Extracted: **43** · Open-access full texts: **
 - **`P-3DBC165058`** Peraud Berthelot W, Fournier H, Hasdenteufel M et al. (2025). *Prevalence and associated factors of post-traumatic stress disorders among LGBTQI+ adults: a systematic literature review*. BMC public health · 3 cites · `10.1186/s12889-025-24843-1` ([Source](https://doi.org/10.1186/s12889-025-24843-1))
 - **`P-055024DD00`** Gal S, Hanley J (2020). *The Long-Term Impact of Political Activism on Mental Wellbeing in the Context of Adult Immigrants Who Experienced Childhood Political Trauma*. Journal of immigrant and minority health · 3 cites · `10.1007/s10903-019-00962-x` ([Source](https://doi.org/10.1007/s10903-019-00962-x))
 - **`P-FF6E2F65EC`** Salome G, Vignaud P, Galia P et al. (2023). *Determinants of Care Pathways for C-PTSD Patients in French Psychotrauma Centers: A Qualitative Study*. International journal of environmental research and public health · 2 cites · `10.3390/ijerph20136278` ([Source](https://doi.org/10.3390/ijerph20136278))
-
-## Anthropology & Cross-Cultural (1) {#anthropology}
-
-### `P-829FFCC93F` Cultural concepts of distress and complex PTSD: Future directions for research and treatment
-*Eva Heim, Thanos Karatzias, Andreas Maercker* (2022). **Clinical psychology review**. Abstract · 37 citations · DOI: `10.1016/j.cpr.2022.102143` — [Source](https://doi.org/10.1016/j.cpr.2022.102143)
-- **Design:** `theoretical review` · **Epistemic Tier:** `active_debate` · **BPS:** 15% Bio / 50% Psy / 35% Soc
-- *CPTSD validity across cultures:* Quantitative research supports the validity of CPTSD across different cultural groups
-- *Cultural variation in phenomenology:* Evidence reveals cultural variation in the phenomenology of PTSD, which most likely translates into cultural variation with regard to DSO
-- *DSO manifestation and etiological processes:* The way DSO symptoms manifest and the underlying etiological processes are closely intertwined with cultural notions of the self, emotions, and interpersonal relationships
-> “Complex post-traumatic stress disorder (CPTSD) was introduced as a new diagnostic category in ICD-11. It encompasses PTSD symptoms along with disturbances in self-organisation (DSO)” *(verified verbatim)*
-> “the way how DSO symptoms manifest, and the underlying etiological processes, are closely intertwined with cultural notions of the self, emotions, and interpersonal relationships” *(verified verbatim)*
 
 ## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 

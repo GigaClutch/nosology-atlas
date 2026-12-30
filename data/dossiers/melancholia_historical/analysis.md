@@ -5,12 +5,12 @@ name: "Melancholia (Historical Construct)"
 run_id: "wave0_melancholia_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 63.0
-approach_cohesion_index: 28.2
+cross_discipline_index: 62.9
+approach_cohesion_index: 27.8
 research_depth_score: 57.4
 research_depth_tier: "Moderate"
 weird_pct: 91.7
-generated_from_sha256: "f42e4f1dd314087143ac2bb0d82c95609a95fdbdd6ecc7b4e409403b5e08d8ec"
+generated_from_sha256: "755badeb036b3782feddd7d4e79ea75f65125eda1db7a87cbd95ce755063faa6"
 computed_at: "2026-12-29T08:54:46.081818+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:54:46.081818+00:00"
 | Research Depth Score | 57.4 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 63.0 / 100 (454 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 28.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.9 / 100 (453 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 27.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.7% WEIRD / 8.3% Non-WEIRD |
 

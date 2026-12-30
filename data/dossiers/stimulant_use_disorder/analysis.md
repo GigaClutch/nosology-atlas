@@ -5,12 +5,12 @@ name: "Stimulant Use Disorder"
 run_id: "wave0_stimulant_us"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 46.7
-approach_cohesion_index: 25.4
+cross_discipline_index: 45.8
+approach_cohesion_index: 25.2
 research_depth_score: 57.2
 research_depth_tier: "Moderate"
 weird_pct: 94.9
-generated_from_sha256: "aa020dcceba32ebd042620da4f9772c9c84f20508021920610091c5985dd7d08"
+generated_from_sha256: "47c4fc5a173fa58dec71c2d031797897aef5a4a7c401e6416db90985dcf57157"
 computed_at: "2026-12-28T21:26:00.959858+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:26:00.959858+00:00"
 | Research Depth Score | 57.2 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 46.7 / 100 (661 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 25.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 45.8 / 100 (660 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 25.2 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.9% WEIRD / 5.1% Non-WEIRD |
 

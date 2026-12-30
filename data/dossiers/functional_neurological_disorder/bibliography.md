@@ -5,7 +5,7 @@ name: "Functional Neurological Symptom Disorder (Conversion)"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "5d6534a4158233d8b9bc165180d546577a6cbb2773da5b94b60eb508e94ef3a2"
+generated_from_sha256: "818ef21994b4f59a4e193ac88d41282b1c4348d7a6de4fb12d79d6f58c758e00"
 ---
 
 # Functional Neurological Symptom Disorder (Conversion) — Verified Bibliography & Source Catalog
@@ -50,9 +50,8 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-2DE1C0941D`** Maria Kleinstäuber, Michael Witthöft, Andrés Steffanowski et al. (2014). *Pharmacological interventions for somatoform disorders in adults*. Cochrane Database of Systematic Reviews · 1185 cites · `10.1002/14651858.cd010628.pub2` ([Source](https://doi.org/10.1002/14651858.cd010628.pub2))
 - **`P-1FA609D017`** André R. Brunoni, Mariana P. Lopes, Felipe Fregni (2008). *A systematic review and meta-analysis of clinical studies on major depression and BDNF levels: implications for the role of neuroplasticity in depression*. The International Journal of Neuropsychopharmacology · 1142 cites · `10.1017/s1461145708009309` ([Source](https://doi.org/10.1017/s1461145708009309))
 
-## Clinical Psychology (2) {#clinical_psychology}
+## Clinical Psychology (1) {#clinical_psychology}
 
-- **`P-464110EFA1`** Crick Lund, Alison Breen, Alan J. Flisher et al. (2010). *Poverty and common mental disorders in low and middle income countries: A systematic review*. Social Science & Medicine · 1780 cites · `10.1016/j.socscimed.2010.04.027` ([Source](https://doi.org/10.1016/j.socscimed.2010.04.027))
 - **`P-7EF6ACA6BC`** M. V. Reddy, Ting Yu, Chorng Haur Sow et al. (2007). *α‐Fe2O3 Nanoflakes as an Anode Material for Li‐Ion Batteries*. Advanced Functional Materials · 1146 cites · `10.1002/adfm.200601186` ([Source](https://doi.org/10.1002/adfm.200601186))
 
 ## Developmental Psychology (3) {#developmental_psychology}
@@ -70,6 +69,10 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 ## Public Health & Policy (1) {#public_health}
 
 - **`P-28458570AB`** Stephen Alfred Stansfeld, Bridget Candy (2006). *Psychosocial work environment and mental health—a meta-analytic review*. Scandinavian Journal of Work, Environment & Health · 2640 cites · `10.5271/sjweh.1050` ([Source](https://doi.org/10.5271/sjweh.1050))
+
+## Sociology (1) {#sociology}
+
+- **`P-464110EFA1`** Crick Lund, Alison Breen, Alan J. Flisher et al. (2010). *Poverty and common mental disorders in low and middle income countries: A systematic review*. Social Science & Medicine · 1780 cites · `10.1016/j.socscimed.2010.04.027` ([Source](https://doi.org/10.1016/j.socscimed.2010.04.027))
 
 ## History of Psychiatry (1) {#history_of_psychiatry}
 

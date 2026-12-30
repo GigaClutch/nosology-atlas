@@ -5,12 +5,12 @@ name: "Narcissistic Personality Disorder"
 run_id: "survey_narcissistic"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 51.1
-approach_cohesion_index: 38.1
+cross_discipline_index: 51.4
+approach_cohesion_index: 38.4
 research_depth_score: 69.6
 research_depth_tier: "Moderate"
 weird_pct: 91.0
-generated_from_sha256: "b7470030f7d9db5eb809f6787a685111dc19372c7e3592a45e58bc85d21fb0f6"
+generated_from_sha256: "337ad5422e640bcf25f672344a7b4e7dce6f05b708bc1fa6535a488086a142c3"
 computed_at: "2026-12-29T14:31:57.794019+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:31:57.794019+00:00"
 | Research Depth Score | 69.6 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 51.1 / 100 (139 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.1 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.4 / 100 (138 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.0% WEIRD / 9.0% Non-WEIRD |
 

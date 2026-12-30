@@ -5,12 +5,12 @@ name: "Catatonia"
 run_id: "wave0_catatonia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 51.4
-approach_cohesion_index: 22.4
+cross_discipline_index: 51.1
+approach_cohesion_index: 22.2
 research_depth_score: 59.1
 research_depth_tier: "Moderate"
 weird_pct: 87.8
-generated_from_sha256: "b924269373bc2b26793d2542c6e85db5d64d52d78cbfcd7c89187719ef0de980"
+generated_from_sha256: "efff0bbff17af5137b0f70b7fb52496da8ee09e8540c0447b1ebca23d7e0432a"
 computed_at: "2026-12-28T21:31:26.325175+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:31:26.325175+00:00"
 | Research Depth Score | 59.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 51.4 / 100 (586 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 22.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 51.1 / 100 (585 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 22.2 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 87.8% WEIRD / 12.2% Non-WEIRD |
 

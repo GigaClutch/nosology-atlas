@@ -5,12 +5,12 @@ name: "Social Anxiety Disorder"
 run_id: "wave0_social_anxie"
 validity_index: 69.0
 controversy_index: 95.0
-cross_discipline_index: 68.9
-approach_cohesion_index: 51.7
+cross_discipline_index: 67.3
+approach_cohesion_index: 51.5
 research_depth_score: 99.3
 research_depth_tier: "Comprehensive"
 weird_pct: 84.3
-generated_from_sha256: "b1a258b81701c77fbdb0dc396d329b0e77766fdf8a337c6a3a29e33ba3c84a72"
+generated_from_sha256: "59faf2a29bbb7d8a141e68eb96552ec9bbc44a84c7c70699511b69268b95fdf4"
 computed_at: "2026-12-29T14:03:01.442796+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:03:01.442796+00:00"
 | Research Depth Score | 99.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 69.0 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 68.9 / 100 (2312 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.3 / 100 (2318 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 51.5 / 100 |
 | BPS Framing Divergence | 67.3 / 100 |
 | WEIRD Institutional Share | 84.3% WEIRD / 15.7% Non-WEIRD |
 

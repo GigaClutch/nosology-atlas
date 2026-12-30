@@ -5,7 +5,7 @@ name: "Hysteria (Historical Construct)"
 paper_count: 313
 extracted_count: 43
 full_text_count: 27
-generated_from_sha256: "8b7aaabf23f56baadba79f9f8a993912184d204f3d4f997fef099ef23cd1c510"
+generated_from_sha256: "9970a02ebce07afbf3b90960f47d2ac562b1d4edbc3dc767b78ece7722909f9e"
 ---
 
 # Hysteria (Historical Construct) — Verified Bibliography & Source Catalog
@@ -212,13 +212,7 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 - **`P-9AB5C4D065`** Thomas-Antérion C (2026). *[Functional cognitive disorders and dissociative amnesia: the contribution of double listening]*. Geriatrie et psychologie neuropsychiatrie du vieillissement · 0 cites · `10.1684/pnv.2026.1285` ([Source](https://doi.org/10.1684/pnv.2026.1285))
 - **`P-2D144454F0`** Williams GL, Ellis R, Axbey H et al. (2025). *Autistic, Hysteric: Inequity in Health Care for Autistic People Assigned Female at Birth in the United Kingdom*. Scholarly source · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/40638767/))
 
-## Neuroscience (60) {#neuroscience}
-
-### `P-59194FA6B3` Fear of the unknown: One fear to rule them all?
-*R. Nicholas Carleton* (2016). **Journal of Anxiety Disorders**. Abstract · 968 citations · DOI: `10.1016/j.janxdis.2016.03.011` — [Source](https://doi.org/10.1016/j.janxdis.2016.03.011)
-- **Design:** `review_or_commentary` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 15% Bio / 75% Psy / 10% Soc
-- *interdisciplinary interfaces:* Contemporary clinical psychology investigates transdiagnostic constructs like intolerance and fear of the unknown rather than broad 19th-century neurosis rubrics.
-> “Identifying fundamental transdiagnostic elements is a priority for clinical theory and practice.” *(verified verbatim)*
+## Neuroscience (58) {#neuroscience}
 
 ### `P-157172D2CE` Neuroimaging in Functional Neurological Disorder: State of the Field and Research Agenda
 *David L. Perez, Timothy R. Nicholson, Ali A. Asadi‐Pooya, Indrit Bègue et al.* (2021). **NeuroImage: Clinical**. OA Full Text · 273 citations · DOI: `10.1016/j.nicl.2021.102623` — [Source](https://doi.org/10.1016/j.nicl.2021.102623)
@@ -235,7 +229,7 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 > “Because there were no testable objective signs of disease, the diverse ideas relating hysteria to the uterus and to psychological and physiological causes generated persisting polemics.” *(verified verbatim)*
 > “Theories fluctuated chaotically, influenced by social changes of prosperity or deprivation, current attitudes, and issues of gender.” *(verified verbatim)*
 
-### Additional Surveyed Works (57)
+### Additional Surveyed Works (56)
 
 - **`P-D07B768E20`** Edwards MJ, Adams RA, Brown H et al. (2012). *A Bayesian account of 'hysteria'*. Brain : a journal of neurology · 620 cites · `10.1093/brain/aws129` ([Source](https://doi.org/10.1093/brain/aws129))
 - **`P-1F97EE26B7`** Williamson PD, Spencer DD, Spencer SS et al. (1985). *Complex partial seizures of frontal lobe origin*. Annals of neurology · 275 cites · `10.1002/ana.410180413` ([Source](https://doi.org/10.1002/ana.410180413))
@@ -291,7 +285,6 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 - **`P-A8F8A4B4FB`** Dhungel S, Mahat B, Limbu P et al. (2023). *Advantage of neuroeducation in managing mass psychogenic illness among rural school children in Nepal*. IBRO neuroscience reports · 2 cites · `10.1016/j.ibneur.2023.05.003` ([Source](https://doi.org/10.1016/j.ibneur.2023.05.003))
 - **`P-7468689D5B`** Arias M (2004). *[Psychogenic disorders: concepts, terminology and classification]*. Neurologia (Barcelona, Spain) · 1 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/15273885/))
 - **`P-2D17D063DE`** Barbero-Aguirre P (1999). *[Movement disorders: dystonias which are apparently psychosomatic. Torsion dystonias]*. Revista de neurologia · 1 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/10778513/))
-- **`P-28A19D2BC8`** Muhr P (2026). *Splitting FND: Differences in targeted therapies for functional movement disorders and functional seizures*. Social science & medicine (1982) · 0 cites · `10.1016/j.socscimed.2026.119108` ([Source](https://doi.org/10.1016/j.socscimed.2026.119108))
 - **`P-FB14D20C38`** Baumans J, Scantamburlo G (2023). *[From preconceived ideas on hysteria to functional neurological disorder]*. Revue medicale de Liege · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/37350199/))
 - **`P-2862BBD9DC`** Chertok L (1976). *[Hysteria, hypnosis and psychopathology. Unknowns and perspectives]*. Psychiatrie, Neurologie, und medizinische Psychologie · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/940892/))
 
@@ -344,6 +337,12 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 - *cross cultural demographic:* Early COVID-19 public health reporting in Singapore framed psychological containment around preventing collective panic and paranoia during infectious outbreaks.
 > “On 30 January 2020, the World Health Organization (WHO) declared the outbreak of coronavirus disease 2019 (COVID-19) an international public health emergency” *(verified verbatim)*
 
+### `P-59194FA6B3` Fear of the unknown: One fear to rule them all?
+*R. Nicholas Carleton* (2016). **Journal of Anxiety Disorders**. Abstract · 968 citations · DOI: `10.1016/j.janxdis.2016.03.011` — [Source](https://doi.org/10.1016/j.janxdis.2016.03.011)
+- **Design:** `review_or_commentary` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 15% Bio / 75% Psy / 10% Soc
+- *interdisciplinary interfaces:* Contemporary clinical psychology investigates transdiagnostic constructs like intolerance and fear of the unknown rather than broad 19th-century neurosis rubrics.
+> “Identifying fundamental transdiagnostic elements is a priority for clinical theory and practice.” *(verified verbatim)*
+
 ### `P-E6866798B1` Mental health conditions after snakebite: a scoping review
 *Soumyadeep Bhaumik, Sudha Kallakuri, Amanpreet Kaur, Siddhardha Devarapalli et al.* (2020). **BMJ global health**. OA Full Text · 37 citations · DOI: `10.1136/bmjgh-2020-004131` — [Source](https://doi.org/10.1136/bmjgh-2020-004131)
 - **Design:** `systematic_review` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 30% Bio / 35% Psy / 35% Soc
@@ -362,10 +361,9 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 - *historical trajectory:* Historical analysis of German otolaryngology (1948–2022) shows that from the 19th to mid-20th century, unexplained auditory symptoms like psychogenic deafness and tinnitus were lumped under 'hysteria' before giving way to scientific psychosomatic medicine after the 1950s.
 > “From the nineteenth to the mid-twentieth century, psychological abnormalities in ENT symptoms were assigned to the term hysteria. From the middle of the twentieth century, a paradigm shift in the assessment of psychosomatic disorders in otolaryngology became apparent.” *(verified verbatim)*
 
-### Additional Surveyed Works (45)
+### Additional Surveyed Works (44)
 
 - **`P-E56ECF925F`** Patterson CM, Newman JP (1993). *Reflectivity and learning from aversive events: toward a psychological mechanism for the syndromes of disinhibition*. Psychological review · 261 cites · `10.1037/0033-295x.100.4.716` ([Source](https://doi.org/10.1037/0033-295x.100.4.716))
-- **`P-23B2BE52A2`** Werner A, Isaksen LW, Malterud K (2004). *'I am not the kind of woman who complains of everything': illness stories on self and shame in women with chronic pain*. Social science & medicine (1982) · 190 cites · `10.1016/j.socscimed.2003.12.001` ([Source](https://doi.org/10.1016/j.socscimed.2003.12.001))
 - **`P-9970036B24`** Welgan P, Meshkinpour H, Beeler M (1988). *Effect of anger on colon motor and myoelectric activity in irritable bowel syndrome*. Gastroenterology · 131 cites · `10.1016/0016-5085(88)90006-6` ([Source](https://doi.org/10.1016/0016-5085(88)90006-6))
 - **`P-CD50B4A7D0`** Deuschl G, Köster B, Lücking CH et al. (1998). *Diagnostic and pathophysiological aspects of psychogenic tremors*. Movement disorders : official journal of the Movement Disorder Society · 111 cites · `10.1002/mds.870130216` ([Source](https://doi.org/10.1002/mds.870130216))
 - **`P-48D0B57371`** Liang MH, Rogers M, Larson M et al. (1984). *The psychosocial impact of systemic lupus erythematosus and rheumatoid arthritis*. Arthritis and rheumatism · 109 cites · `10.1002/art.1780270102` ([Source](https://doi.org/10.1002/art.1780270102))
@@ -492,7 +490,7 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 - **`P-CB20FB726C`** Mejia CR, Liendo-Venegas D, García-Gamboa F et al. (2022). *Factors associated with the perception of inadequate sanitary control in 12 Latin American countries during the COVID-19 pandemic*. Frontiers in public health · 2 cites · `10.3389/fpubh.2022.934087` ([Source](https://doi.org/10.3389/fpubh.2022.934087))
 - **`P-B09CEDD585`** Lin JL, Wang YK (2023). *Lessons from the stigma of COVID-19 survivors: A Marxist criticism appraisal*. Frontiers in public health · 1 cites · `10.3389/fpubh.2023.1156240` ([Source](https://doi.org/10.3389/fpubh.2023.1156240))
 
-## Sociology (4) {#sociology}
+## Sociology (6) {#sociology}
 
 ### `P-83F1DEF623` Rankings and Reactivity: How Public Measures Recreate Social Worlds
 *Wendy Nelson Espeland, Michael Sauder* (2007). **American Journal of Sociology**. Abstract · 3413 citations · DOI: `10.1086/517897` — [Source](https://doi.org/10.1086/517897)
@@ -506,10 +504,12 @@ Total verified works: **313** · Extracted: **43** · Open-access full texts: **
 - *lived experience epistemic:* Comparing 19th-century hysteria with 21st-century 'highly sensitive person' (HSP) and sensory processing sensitivity discourse shows how abandoning medicalized cause-to-cure narratives shifts focus toward destigmatization and social-emotional learning.
 > “This paper examines twenty-first-century research on sensory processing sensitivity (SPS) alongside mid-nineteenth-century research on hysteria.” *(verified verbatim)*
 
-### Additional Surveyed Works (2)
+### Additional Surveyed Works (4)
 
+- **`P-23B2BE52A2`** Werner A, Isaksen LW, Malterud K (2004). *'I am not the kind of woman who complains of everything': illness stories on self and shame in women with chronic pain*. Social science & medicine (1982) · 190 cites · `10.1016/j.socscimed.2003.12.001` ([Source](https://doi.org/10.1016/j.socscimed.2003.12.001))
 - **`P-1902A0199A`** Lindgren L, Holmlund S, Choudri T et al. (2025). *"Deprived of my autonomy." Women's experiences and self-concepts of Hyperemesis Gravidarum - A qualitative study*. Sexual & reproductive healthcare : official journal of the Swedish Association of Midwives · 2 cites · `10.1016/j.srhc.2025.101086` ([Source](https://doi.org/10.1016/j.srhc.2025.101086))
 - **`P-746D8D9C25`** Denby A (2021). *Toxicity and Femininity in Love Island: How Reality Dating Shows Perpetuate Sexist Attitudes Towards Women*. Frontiers in sociology · 1 cites · `10.3389/fsoc.2021.641216` ([Source](https://doi.org/10.3389/fsoc.2021.641216))
+- **`P-28A19D2BC8`** Muhr P (2026). *Splitting FND: Differences in targeted therapies for functional movement disorders and functional seizures*. Social science & medicine (1982) · 0 cites · `10.1016/j.socscimed.2026.119108` ([Source](https://doi.org/10.1016/j.socscimed.2026.119108))
 
 ## Anthropology & Cross-Cultural (3) {#anthropology}
 

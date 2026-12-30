@@ -18,7 +18,7 @@
       "year_min": 2008,
       "year_max": 2026,
       "bps_framing_divergence": 0.0,
-      "unclassified_reference_edges": 63
+      "unclassified_reference_edges": 67
     },
     "publication_timeline": [
       {
@@ -110,8 +110,8 @@
           0.018,
           0.0,
           0.027,
-          0.0,
           0.009,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -159,16 +159,16 @@
           0.0
         ],
         [
-          0.1,
-          0.131,
+          0.101,
+          0.132,
           0.018,
-          0.541,
-          0.082,
+          0.549,
+          0.104,
           0.028,
           0.0,
-          0.015,
+          0.016,
           0.01,
-          0.044,
+          0.01,
           0.003,
           0.0,
           0.023,
@@ -435,8 +435,8 @@
           2,
           0,
           3,
-          0,
           1,
+          0,
           0,
           0,
           0,
@@ -487,13 +487,13 @@
           39,
           51,
           7,
-          211,
-          32,
+          212,
+          40,
           11,
           0,
           6,
           4,
-          17,
+          4,
           1,
           0,
           9,
@@ -753,15 +753,15 @@
       "self_citation_rates": {
         "psychiatry": 0.355,
         "neuroscience": 0.412,
-        "psychopharmacology": 0.541
+        "psychopharmacology": 0.549
       },
-      "cross_discipline_index": 50.3,
+      "cross_discipline_index": 49.7,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
           "source_discipline": "psychopharmacology",
           "target_discipline": "neuroscience",
-          "citation_share": 0.131,
+          "citation_share": 0.132,
           "count": 51
         },
         {
@@ -772,21 +772,15 @@
         },
         {
           "source_discipline": "psychopharmacology",
-          "target_discipline": "psychiatry",
-          "citation_share": 0.1,
-          "count": 39
-        },
-        {
-          "source_discipline": "psychopharmacology",
           "target_discipline": "clinical_psychology",
-          "citation_share": 0.082,
-          "count": 32
+          "citation_share": 0.104,
+          "count": 40
         },
         {
           "source_discipline": "psychopharmacology",
-          "target_discipline": "sociology",
-          "citation_share": 0.044,
-          "count": 17
+          "target_discipline": "psychiatry",
+          "citation_share": 0.101,
+          "count": 39
         },
         {
           "source_discipline": "psychopharmacology",
@@ -805,10 +799,16 @@
           "target_discipline": "philosophy_of_psychiatry",
           "citation_share": 0.023,
           "count": 9
+        },
+        {
+          "source_discipline": "psychopharmacology",
+          "target_discipline": "genetics",
+          "citation_share": 0.018,
+          "count": 7
         }
       ],
-      "resolved_reference_edges": 517,
-      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 63 unclassified reference edges excluded."
+      "resolved_reference_edges": 513,
+      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 67 unclassified reference edges excluded."
     },
     "approach_matrix": {
       "disciplines": [
@@ -819,9 +819,9 @@
       ],
       "matrix": [
         [
-          0.814,
-          0.095,
-          0.064,
+          0.823,
+          0.111,
+          0.039,
           0.027
         ],
         [
@@ -845,9 +845,9 @@
       ],
       "raw_counts": [
         [
-          421,
-          49,
-          33,
+          422,
+          57,
+          20,
           14
         ],
         [
@@ -870,9 +870,9 @@
         ]
       ],
       "self_citation_rates": {
-        "biological": 0.814
+        "biological": 0.823
       },
-      "cross_discipline_index": 18.6,
+      "cross_discipline_index": 17.7,
       "isolated_disciplines": [
         "biological"
       ],
@@ -880,14 +880,14 @@
         {
           "source_discipline": "biological",
           "target_discipline": "psychological",
-          "citation_share": 0.095,
-          "count": 49
+          "citation_share": 0.111,
+          "count": 57
         },
         {
           "source_discipline": "biological",
           "target_discipline": "social",
-          "citation_share": 0.064,
-          "count": 33
+          "citation_share": 0.039,
+          "count": 20
         },
         {
           "source_discipline": "biological",
@@ -896,8 +896,8 @@
           "count": 14
         }
       ],
-      "resolved_reference_edges": 517,
-      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 63 unclassified reference edges excluded."
+      "resolved_reference_edges": 513,
+      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 67 unclassified reference edges excluded."
     },
     "bps_overall": null,
     "bps_by_discipline": {},
@@ -985,7 +985,7 @@
       "full_text_count": 14,
       "disciplines_covered": 6,
       "disciplines_well_covered": 2,
-      "resolved_reference_edges": 517,
+      "resolved_reference_edges": 513,
       "has_global_timeline": true,
       "is_audited": false
     },

@@ -5,14 +5,14 @@ name: "Insomnia Disorder"
 paper_count: 281
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "d2d29c3d200abc6f772384889a1595e71c7f5c3fd16143d84ee960592f29e7fb"
+generated_from_sha256: "d0763945936123a10c95d3aef247ff1a67df93615127aecace69a456a54c38b2"
 ---
 
 # Insomnia Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **281** · Extracted: **44** · Open-access full texts: **30**
 
-## Psychiatry & Clinical Medicine (103) {#psychiatry}
+## Psychiatry & Clinical Medicine (102) {#psychiatry}
 
 ### `P-FDE1D2FA6C` European guideline for the diagnosis and treatment of insomnia
 *Dieter Wilhelm Riemann, Chiara Baglioni, Claudio L. A. Bassetti, Bjørn Bjorvatn et al.* (2017). **Journal of Sleep Research**. Abstract · 2480 citations · DOI: `10.1111/jsr.12594` — [Source](https://doi.org/10.1111/jsr.12594)
@@ -71,7 +71,7 @@ Total verified works: **281** · Extracted: **44** · Open-access full texts: **
 > “Previous research indicates PI's potential in improving insomnia, although no study has been conducted in the last few decades during which the insomnia diagnostic criteria have changed.” *(verified verbatim)*
 > “Paradoxical intention (PI) is an insomnia treatment developed in the 1970s, which instructs patients to gently attempt to remain awake while in bed at night with the lights off.” *(verified verbatim)*
 
-### Additional Surveyed Works (95)
+### Additional Surveyed Works (94)
 
 - **`P-99F491D3FD`** Michael J. Sateia (2014). *International Classification of Sleep Disorders-Third Edition*. CHEST Journal · 5000 cites · `10.1378/chest.14-0970` ([Source](https://doi.org/10.1378/chest.14-0970))
 - **`P-D9BA761837`** Julio César Torales, Marcelo Gerardo O’Higgins, João Maurício Castaldelli-Maia et al. (2020). *The outbreak of COVID-19 coronavirus and its impact on global mental health*. International Journal of Social Psychiatry · 3466 cites · `10.1177/0020764020915212` ([Source](https://doi.org/10.1177/0020764020915212))
@@ -155,7 +155,6 @@ Total verified works: **281** · Extracted: **44** · Open-access full texts: **
 - **`P-5BFF7C9282`** Jing Zhou, Xiaoling Wu, Zhonglin Li et al. (2022). *Alterations in Gut Microbiota Are Correlated With Serum Metabolites in Patients With Insomnia Disorder*. Frontiers in Cellular and Infection Microbiology · 82 cites · `10.3389/fcimb.2022.722662` ([Source](https://doi.org/10.3389/fcimb.2022.722662))
 - **`P-3AF8DCD382`** D Ameratunga, J Goldin, M Hickey (2012). *Sleep disturbance in menopause*. Internal medicine journal · 70 cites · `10.1111/j.1445-5994.2012.02723.x` ([Source](https://doi.org/10.1111/j.1445-5994.2012.02723.x))
 - **`P-BC3724472C`** Tullaya Sitasuwan, Sontuss Bussaratid, Pimon Ruttanaumpawan et al. (2014). *Reliability and validity of the Thai version of the Pittsburgh Sleep Quality Index*. Journal of the Medical Association of Thailand = Chotmaihet thangphaet · 67 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/24772581/))
-- **`P-3D345A0E46`** Anne Germain, Robin Richardson, Ryan Stocker et al. (2014). *Treatment for insomnia in combat-exposed OEF/OIF/OND military veterans: preliminary randomized controlled trial*. Behaviour research and therapy · 62 cites · `10.1016/j.brat.2014.07.016` ([Source](https://doi.org/10.1016/j.brat.2014.07.016))
 - **`P-D1C719C87C`** Taro Kishi, Toshikazu Ikuta, Leslie Citrome et al. (2025). *Comparative efficacy and safety of daridorexant, lemborexant, and suvorexant for insomnia: a systematic review and network meta-analysis*. Translational psychiatry · 41 cites · `10.1038/s41398-025-03439-8` ([Source](https://doi.org/10.1038/s41398-025-03439-8))
 - **`P-80D519BC27`** Eva Libman, Catherine Fichten, Laura Creti et al. (2016). *Refreshing Sleep and Sleep Continuity Determine Perceived Sleep Quality*. Sleep disorders · 33 cites · `10.1155/2016/7170610` ([Source](https://doi.org/10.1155/2016/7170610))
 - **`P-CCC473490A`** Deepa Burman (2017). *Sleep Disorders: Insomnia*. FP essentials · 26 cites · `10.1891/9780826194985.0145` ([Source](https://pubmed.ncbi.nlm.nih.gov/28845958/))
@@ -291,7 +290,7 @@ Total verified works: **281** · Extracted: **44** · Open-access full texts: **
 - **`P-A5829556D8`** Christoph Boss, Catherine Roch (2017). *Orexin research: patent news from 2016*. Expert opinion on therapeutic patents · 14 cites · `10.1080/13543776.2017.1344221` ([Source](https://doi.org/10.1080/13543776.2017.1344221))
 - **`P-3590BF2587`** Marie Bruyneel, Serge Rozenberg, Christina Sanida et al. (2026). *Pharmacological and non-pharmacological treatments for chronic insomnia in perimenopausal and postmenopausal women: a systematic review and meta-analysis*. Sleep medicine · 1 cites · `10.1016/j.sleep.2026.109040` ([Source](https://doi.org/10.1016/j.sleep.2026.109040))
 
-## Clinical Psychology (46) {#clinical_psychology}
+## Clinical Psychology (47) {#clinical_psychology}
 
 ### `P-37D8EBFF5A` Factors Associated With Mental Health Outcomes Among Health Care Workers Exposed to Coronavirus Disease 2019
 *Jianbo Lai, Simeng Ma, Ying Wang, Zhongxiang Cai et al.* (2020). **JAMA Network Open**. OA Full Text · 9687 citations · DOI: `10.1001/jamanetworkopen.2020.3976` — [Source](https://doi.org/10.1001/jamanetworkopen.2020.3976)
@@ -393,7 +392,7 @@ Total verified works: **281** · Extracted: **44** · Open-access full texts: **
 > “Despite its frequent use in insomnia, no systematic psychometric validation of the SRBQ has been conducted; its factor structure has never been explored.” *(verified verbatim)*
 > “A total of 539 French-speaking community-dwelling participants from the general population completed a face-to-face clinical interview to determine insomnia disorder against DSM-5 criteria and several questionnaires including the French SRBQ.” *(verified verbatim)*
 
-### Additional Surveyed Works (32)
+### Additional Surveyed Works (33)
 
 - **`P-287E295569`** Wen-rui Zhang, Kun Wang, Lu Yin et al. (2020). *Mental Health and Psychosocial Problems of Medical Health Workers during the COVID-19 Epidemic in China*. Psychotherapy and Psychosomatics · 2000 cites · `10.1159/000507639` ([Source](https://doi.org/10.1159/000507639))
 - **`P-38BA00CE65`** Oliviero Bruni, Salvatore Ottaviano, Vincenzo Guidetti et al. (1996). *The Sleep Disturbance Scale for Children (SDSC) Construct ion and validation of an instrument to evaluate sleep disturbances in childhood and adolescence*. Journal of Sleep Research · 1641 cites · `10.1111/j.1365-2869.1996.00251.x` ([Source](https://doi.org/10.1111/j.1365-2869.1996.00251.x))
@@ -424,6 +423,7 @@ Total verified works: **281** · Extracted: **44** · Open-access full texts: **
 - **`P-193D8B53DE`** Alexander Sweetman, Leon Colburn Lack, R. Doug McEvoy et al. (2020). *Cognitive behavioural therapy for insomnia reduces sleep apnoea severity: a randomised controlled trial*. ERJ Open Research · 87 cites · `10.1183/23120541.00161-2020` ([Source](https://doi.org/10.1183/23120541.00161-2020))
 - **`P-ACA02BAD06`** Chiara Baglioni, Zarina Bostanova, Valeria Bacaro et al. (2020). *A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials Evaluating the Evidence Base of Melatonin, Light Exposure, Exercise, and Complementary and Alternative Medicine for Patients with Insomnia Disorder*. Journal of Clinical Medicine · 87 cites · `10.3390/jcm9061949` ([Source](https://doi.org/10.3390/jcm9061949))
 - **`P-F1A3F35EF1`** Karuna Datta, Manjari Tripathi, MANSI VERMA et al. (2021). *Yoga nidra practice shows improvement in sleep in patients with chronic insomnia: A randomized controlled trial*. The National Medical Journal of India · 86 cites · `10.25259/nmji_63_19` ([Source](https://doi.org/10.25259/nmji_63_19))
+- **`P-3D345A0E46`** Anne Germain, Robin Richardson, Ryan Stocker et al. (2014). *Treatment for insomnia in combat-exposed OEF/OIF/OND military veterans: preliminary randomized controlled trial*. Behaviour research and therapy · 62 cites · `10.1016/j.brat.2014.07.016` ([Source](https://doi.org/10.1016/j.brat.2014.07.016))
 - **`P-8F1EC9ECF9`** Valérie Tremblay, Josée Savard, Hans Ivers (2009). *Predictors of the effect of cognitive behavioral therapy for chronic insomnia comorbid with breast cancer*. Journal of consulting and clinical psychology · 48 cites · `10.1037/a0015492` ([Source](https://doi.org/10.1037/a0015492))
 - **`P-B1C0A42081`** Yoann Birling, Jian Wang, Guixia Li et al. (2018). *Culturally Adapted CBTI for Chinese Insomnia Patients: a One-Arm Pilot Trial*. International journal of behavioral medicine · 14 cites · `10.1007/s12529-017-9710-z` ([Source](https://doi.org/10.1007/s12529-017-9710-z))
 - **`P-A66137CBCF`** Daniela Dudysová, Ivana Malá, Karolína Mladá et al. (2017). *Structural and construct validity of the Czech version of the Pittsburgh Sleep Quality Index in chronic insomnia*. Neuro endocrinology letters · 10 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28456150/))

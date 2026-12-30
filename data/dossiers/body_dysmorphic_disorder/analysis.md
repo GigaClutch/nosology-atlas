@@ -5,12 +5,12 @@ name: "Body Dysmorphic Disorder"
 run_id: "survey_body_dysmorp"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 68.3
+cross_discipline_index: 68.0
 approach_cohesion_index: 38.1
 research_depth_score: 72.8
 research_depth_tier: "Substantial"
 weird_pct: 91.1
-generated_from_sha256: "b03627bf04486d0bae136f8e83b67548a3f2ebfc5097ae64418536fb68c02380"
+generated_from_sha256: "dc717f3189a700060453cbc6b8549f6b9af76a25d86f2e7e61f31bbe408e127b"
 computed_at: "2026-12-29T14:29:17.687383+00:00"
 ---
 
@@ -27,7 +27,7 @@ computed_at: "2026-12-29T14:29:17.687383+00:00"
 | Research Depth Score | 72.8 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 68.3 / 100 (341 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.0 / 100 (344 resolved links) |
 | Cross-Approach Cohesion (4 Epistemic Approaches) | 38.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 91.1% WEIRD / 8.9% Non-WEIRD |

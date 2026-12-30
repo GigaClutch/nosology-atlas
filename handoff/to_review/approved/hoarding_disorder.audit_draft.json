@@ -1,0 +1,88 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "the Saving Inventory-Revised correlated more weakly with non-hoarding measures including OCD symptoms",
+      "cited_paper_id": "P-EABF48ADDD",
+      "verdict": "supported",
+      "note": "Matches the digest finding directly, and the draft correctly labels this pre-DSM-5 compulsive-hoarding evidence. It omits that the 2021 psychometric review it cites as a counterweight [P-DC0A45C6C1] also found the SI-R had the strongest properties of the 17 measures."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "family-segregation evidence of some shared OCRD genetic risk [P-FB470EF970] [P-33F9A25320]",
+      "cited_paper_id": "P-33F9A25320",
+      "verdict": "partially_supported",
+      "note": "Located in the genetics perspective. P-33F9A25320 supports a significant genetic contribution to OCD and related disorders; its digest entry does not say that the risk is shared between them. Only P-FB470EF970 supports the shared-risk claim, and it calls the data scarce."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Serves as the dominant psychological treatment model for HD, increasingly paired with cognitive rehabilitation (CREST) in older adults",
+      "cited_paper_id": "P-4B10220AE6",
+      "verdict": "overstated",
+      "note": "Located in the Cognitive-Behavioral Model theory entry. The cited works are one late-life CREST study and one group pilot [P-2EC3143994]; neither digest entry documents a trend in uptake, and the pilot's entry does not specify an older-adult sample. They show that CREST has been tested, not that it is increasingly paired with CBT."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "clinically significant change occurs in only 24–43% of patients",
+      "cited_paper_id": "P-D826CB5544",
+      "verdict": "supported",
+      "note": "The range matches the 2015 meta-analysis, which also reports post-treatment scores remaining closer to the HD range than the normal range. The draft properly sets this against the large within-group effects reported in P-79DC844B68."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "Increasingly integrated into clinical psychology as a promising extension of CBT, prompting calls to target interpersonal functioning and trusted relationships in treatment",
+      "cited_paper_id": "P-E146709078",
+      "verdict": "overstated",
+      "note": "Located in the Interpersonal Attachment theory entry. The source says treatment may need to target interpersonal functioning, and P-4D2FD034E1 says patients may benefit from relationship-focused care. These support the 'calls' clause, but not increasing integration or status as an extension of CBT."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "all eleven low-bias studies in the 2019 prevalence meta-analysis (pooled 2.5%, 95% CI 1.7–3.6%, similar across sexes) came from developed countries",
+      "cited_paper_id": "P-26CF9512EA",
+      "verdict": "supported",
+      "note": "The study count, risk-of-bias description, estimate, interval, sex parity and developed-country restriction all match the digest. The draft appropriately pairs this with the 92.9% WEIRD share, which matches Analytics."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "the two cataloged heterodox extractions question DSM-5 omitting hoarding from schizophrenia's description (n = 13)",
+      "cited_paper_id": "P-FCEAAC9B8E",
+      "verdict": "supported",
+      "note": "The sample size and the authors' objection match the digest finding and quote. The theory entry also warns that polygenic overlap with schizophrenia does not test phenomenological self-disturbance, so the view is neither caricatured nor inflated."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "disability law can protect tenants by supporting claims to reasonable accommodation under U.S., Dutch, and South African frameworks",
+      "cited_paper_id": "P-DAF30E9992",
+      "verdict": "partially_supported",
+      "note": "P-5A97934A1E supports the U.S. claim from case law. P-DAF30E9992 argues that people with HD fall within the UN CRPD definition and should receive accommodation, then compares how Dutch and South African law balance interests; its abstract does not establish that those systems already support such claims."
+    }
+  ],
+  "disciplinary_balance_score": 86.0,
+  "disciplinary_balance_note": "All 4 approaches and 17 disciplines are represented with accurate counts, and the draft openly discloses the biomedical-psychological skew, the eight disciplines without deep extraction and the WEIRD concentration. Depth remains uneven: social extraction is entirely epidemiological, critical, historical and legal claims rest on abstracts, and the genetics section omits the 22% shared-environment component reported for girls at age 15.",
+  "fringe_fairness_score": 83.0,
+  "fringe_fairness_note": "Heterodox views are described charitably, with sample sizes (n = 13, n = 1) and an explicit editorial-tier disclosure that avoid both strawmanning and false equivalence. Fairness is weakened by the uncited assertion that the material-deviance critique is 'largely unengaged' by mainstream fields, and by unsupported adoption language favoring CREST and attachment models.",
+  "tier_consistency_score": 87.0,
+  "tier_consistency_note": "Checked corpus counts, BPS splits, tier totals, cohesion scores and geographic shares agree with Analytics across the overview, takeaways and perspectives. The main inconsistencies are adoption claims in the theory entries that outrun the cautious treatment takeaway, and an overview sentence tiering 'genetic architecture studies' as active debate without noting that P-33F9A25320 is tiered mainstream consensus.",
+  "flagged_caveats": [
+    "FIX (overstated, Cognitive-Behavioral Model, Mainstream field): replace 'increasingly paired with cognitive rehabilitation (CREST) in older adults [P-4B10220AE6] [P-2EC3143994]' with 'with cognitive rehabilitation plus exposure/sorting therapy (CREST) tested in late-life hoarding [P-4B10220AE6] and in a group pilot [P-2EC3143994]'. Cite P-D5A066020F or P-D826CB5544 for the CBT model, and soften 'the dominant' to 'a leading' unless a source for dominance is added.",
+    "FIX (overstated, Interpersonal Attachment Model, Mainstream field): replace 'Increasingly integrated into clinical psychology as a promising extension of CBT, prompting calls to target' with 'An active line of clinical-psychology research, with authors suggesting that treatment may need to target'.",
+    "FIX (uncited, Material Deviance, Mainstream field): 'Largely unengaged by mainstream psychiatry and clinical psychology' has no citation or supporting digest evidence. Delete it, or restrict it to 'No direct mainstream clinical response was identified among the deep-extracted papers' after checking the corpus.",
+    "FIX (partial support, genetics perspective): cite only P-FB470EF970 for shared OCRD genetic risk, and use P-33F9A25320 separately for the general genetic contribution to OCD and related disorders.",
+    "FIX (partial support, controversy takeaway and bioethics_law perspective): limit the statement that disability law supports tenants' claims to the U.S. evidence [P-5A97934A1E], and present P-DAF30E9992 as a CRPD-based argument with a Dutch-South African comparison.",
+    "FIX (method labels): 'experimental moderation' for P-E146709078 implies manipulation, but the digest reports only that anxious attachment moderated change over one week; use 'one-week moderation findings'. 'Media ethnography' and 'ethnographic media analysis' for P-9E017B1291 should read 'media-narrative analysis'.",
+    "FIX (missing sample size): claims about traumatic enforcement, unanimous multi-agency support and lack of a shared model rest on 17 stakeholders [P-019B8F8854], but the draft never states n = 17. Add it, as is done for other small qualitative studies.",
+    "FIX (authorship not in bundle, anthropology perspective): the digest names only 'Nordsletten and colleagues' for P-70FCDC4525. Verify Mataix-Cols's role and the 'led by psychiatric nosology researchers' description against the paper, or remove them.",
+    "The median sample size of 272 is accurate but mixes primary studies with pooled syntheses. Excluding the seven systematic reviews and meta-analyses with reported n (including the GWAS meta-analysis) lowers the median to 140.5 across 20 papers.",
+    "The philosophical BPS average includes a general entry on desire that does not discuss hoarding [P-AF7B58367E]. Without it, the split shifts from 12.5/57.5/30.0 to about 13.3/50.0/36.7 (bio/psycho/social, n = 3), so the headline figure overstates psychological framing in relevant works.",
+    "The draft mentions 'elevated suicidality' without giving the pooled HD estimates: 24.1% lifetime attempts (CI 12.8-37.6), 18.4% current ideation and 38.3% lifetime ideation [P-0624E2AD54]. Adding them with intervals would convey both clinical importance and uncertainty.",
+    "WEIRD institutions account for 92.9% of the 266 geolocated works, and all eleven low-bias prevalence studies come from developed countries; prevalence and treatment findings should not be assumed to generalize globally."
+  ],
+  "limitations": [
+    "This audit checked the draft against the supplied digest and analytics, not the original papers, so errors introduced during extraction or abstract summarization would not be detected.",
+    "The eight spot checks deliberately include higher-risk claims and are not a random sample; their verdict proportions should not be read as an error rate for the draft's 381 citations.",
+    "Only 44 of 284 surveyed works were deep-extracted, and 29 of those relied on abstracts alone, limiting scrutiny of methods, comparators and null findings.",
+    "Eight of 17 disciplines have no deep-extracted works, so conclusions about sociology, anthropology, history, bioethics/law, critical psychiatry, public health, developmental psychology and psychopharmacology rest mainly on abstract-level evidence or papers from other disciplines.",
+    "Epistemic tiers and BPS weights are catalog judgments about individual papers rather than direct measures of field-wide consensus; the 20 'mainstream consensus' papers include two animal-hoarding serology studies.",
+    "The bundle does not identify the model that drafted the hub, so cross-model independence between drafter and auditor could not be confirmed."
+  ]
+}

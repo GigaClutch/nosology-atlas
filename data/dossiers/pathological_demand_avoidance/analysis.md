@@ -5,12 +5,12 @@ name: "Pathological Demand Avoidance (Extreme Demand Avoidance)"
 run_id: "wave0_pathological"
 validity_index: 56.6
 controversy_index: 91.0
-cross_discipline_index: 70.6
-approach_cohesion_index: 53.0
+cross_discipline_index: 70.3
+approach_cohesion_index: 53.1
 research_depth_score: 84.5
 research_depth_tier: "Substantial"
 weird_pct: 100.0
-generated_from_sha256: "8340486e1855c5834e230041044d8fced609420fe41cc5391c225d34f6a01c61"
+generated_from_sha256: "47e4e4a7d0cf8314e17d81b69c2df590e83e5f1d5bb0dca2f2d033779e072c1e"
 computed_at: "2026-12-29T14:17:41.855395+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:17:41.855395+00:00"
 | Research Depth Score | 84.5 / 100 (Substantial) |
 | Corpus Validity Index | 56.6 / 100 |
 | Corpus Controversy Index | 91.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.6 / 100 (472 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.0 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 70.3 / 100 (471 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.1 / 100 |
 | BPS Framing Divergence | 51.7 / 100 |
 | WEIRD Institutional Share | 100.0% WEIRD / 0.0% Non-WEIRD |
 

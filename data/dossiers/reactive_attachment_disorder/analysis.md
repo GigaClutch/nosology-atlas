@@ -5,12 +5,12 @@ name: "Reactive Attachment Disorder"
 run_id: "wave0_reactive_att"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 58.8
-approach_cohesion_index: 47.8
+cross_discipline_index: 57.3
+approach_cohesion_index: 45.4
 research_depth_score: 57.1
 research_depth_tier: "Moderate"
 weird_pct: 94.9
-generated_from_sha256: "eaec4f47ee143c38dcf149ea0c4f426abf7e9439f9fff3f573882b45360f13cf"
+generated_from_sha256: "721964bc2c6a2bc7f727a11ed57b1e54699c848042fa181044bca7fba1fde1bf"
 computed_at: "2026-12-28T21:30:28.000700+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:30:28.000700+00:00"
 | Research Depth Score | 57.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 58.8 / 100 (765 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 57.3 / 100 (762 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.9% WEIRD / 5.1% Non-WEIRD |
 

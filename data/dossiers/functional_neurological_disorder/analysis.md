@@ -5,12 +5,12 @@ name: "Functional Neurological Symptom Disorder (Conversion)"
 run_id: "wave0_functional_n"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 57.1
-approach_cohesion_index: 37.6
-research_depth_score: 59.4
+cross_discipline_index: 59.1
+approach_cohesion_index: 38.9
+research_depth_score: 58.9
 research_depth_tier: "Moderate"
 weird_pct: 77.5
-generated_from_sha256: "4c1d09c5b0463e47e0467482d664f76df0515770e88b25dda9e7220213d6c112"
+generated_from_sha256: "8a017ace9731edf6214c1d93ed292d7aa32f91122b0d799f0f5455c19638cbb6"
 computed_at: "2026-12-28T21:29:54.788073+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-28T21:29:54.788073+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 59.4 / 100 (Moderate) |
+| Research Depth Score | 58.9 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 57.1 / 100 (473 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 37.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 59.1 / 100 (514 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 

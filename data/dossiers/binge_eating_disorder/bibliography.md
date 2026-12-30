@@ -5,14 +5,14 @@ name: "Binge-Eating Disorder"
 paper_count: 350
 extracted_count: 44
 full_text_count: 44
-generated_from_sha256: "0afcb567e627b298eb68168b690d491e11bc43bc711d340c1e49240a9ecbab7c"
+generated_from_sha256: "873621fa899348a92ee8112a7a1846f38a476c857091c0386c12ac1f99b55fbc"
 ---
 
 # Binge-Eating Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **350** · Extracted: **44** · Open-access full texts: **44**
 
-## Psychiatry & Clinical Medicine (117) {#psychiatry}
+## Psychiatry & Clinical Medicine (116) {#psychiatry}
 
 ### `P-FE08BD579D` Global, regional, and national burden of 12 mental disorders in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019
 *Unknown authors* (2022). **The Lancet Psychiatry**. OA Full Text · 8354 citations · DOI: `10.1016/s2215-0366(21)00395-3` — [Source](https://doi.org/10.1016/s2215-0366(21)00395-3)
@@ -113,7 +113,7 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 - *nosology heterogeneity:* Among 168 post-bariatric patients with loss-of-control eating, secretive eating occurred in 54% of those meeting 'bariatric BED' criteria (all DSM BED criteria except the large-amount size criterion) and independently tracked greater eating psychopathology and body dissatisfaction.
 > “Overall, 37% of patients reported secretive eating: 54% of patients who met criteria for binge-eating disorder except for the size criterion ("bariatric BED") and 25% of patients with subthreshold bariatric BED reported secretive eating.” *(verified verbatim)*
 
-### Additional Surveyed Works (103)
+### Additional Surveyed Works (102)
 
 - **`P-5D5987AC07`** Hay P, Chinn D, Forbes D et al. (2014). *Royal Australian and New Zealand College of Psychiatrists clinical practice guidelines for the treatment of eating disorders*. The Australian and New Zealand journal of psychiatry · 401 cites · `10.1177/0004867414555814` ([Source](https://doi.org/10.1177/0004867414555814))
 - **`P-B424B0B3BC`** Berkman ND, Lohr KN, Bulik CM (2007). *Outcomes of eating disorders: a systematic review of the literature*. The International journal of eating disorders · 352 cites · `10.1002/eat.20369` ([Source](https://doi.org/10.1002/eat.20369))
@@ -145,7 +145,6 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 - **`P-A05B3CD026`** Castellini G, Lo Sauro C, Mannucci E et al. (2011). *Diagnostic crossover and outcome predictors in eating disorders according to DSM-IV and DSM-V proposed criteria: a 6-year follow-up study*. Psychosomatic medicine · 194 cites · `10.1097/psy.0b013e31820a1838` ([Source](https://doi.org/10.1097/psy.0b013e31820a1838))
 - **`P-CCBBC96895`** Grilo CM, White MA, Masheb RM (2009). *DSM-IV psychiatric disorder comorbidity and its correlates in binge eating disorder*. The International journal of eating disorders · 193 cites · `10.1002/eat.20599` ([Source](https://doi.org/10.1002/eat.20599))
 - **`P-55D6D33F57`** Grilo CM, Masheb RM, Lozano-Blanco C et al. (2004). *Reliability of the Eating Disorder Examination in patients with binge eating disorder*. The International journal of eating disorders · 193 cites · `10.1002/eat.10238` ([Source](https://doi.org/10.1002/eat.10238))
-- **`P-D13EE83984`** Wilfley DE, Schwartz MB, Spurrell EB et al. (1997). *Assessing the specific psychopathology of binge eating disorder patients: interview or self-report?*. Behaviour research and therapy · 192 cites · `10.1016/s0005-7967(97)80010-1` ([Source](https://doi.org/10.1016/s0005-7967(97)80010-1))
 - **`P-6292791CA0`** Hilbert A, Pike KM, Goldschmidt AB et al. (2014). *Risk factors across the eating disorders*. Psychiatry research · 183 cites · `10.1016/j.psychres.2014.05.054` ([Source](https://doi.org/10.1016/j.psychres.2014.05.054))
 - **`P-A6A8D13DA1`** Solmi M, Monaco F, Højlund M et al. (2024). *Outcomes in people with eating disorders: a transdiagnostic and disorder-specific systematic review, meta-analysis and multivariable meta-regression analysis*. World psychiatry : official journal of the World Psychiatric Association (WPA) · 181 cites · `10.1002/wps.21182` ([Source](https://doi.org/10.1002/wps.21182))
 - **`P-33F86FDE1A`** Hazzard VM, Loth KA, Hooper L et al. (2020). *Food Insecurity and Eating Disorders: a Review of Emerging Evidence*. Current psychiatry reports · 179 cites · `10.1007/s11920-020-01200-0` ([Source](https://doi.org/10.1007/s11920-020-01200-0))
@@ -339,7 +338,7 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 - **`P-09CE6F7084`** Amanda Laque, Grant E Wagner, Alessandra Matzeu et al. (2022). *Linking drug and food addiction via compulsive appetite*. British journal of pharmacology · 7 cites · `10.1111/bph.15797` ([Source](https://doi.org/10.1111/bph.15797))
 - **`P-4775A33860`** Liam S Acheson, Nadine Ezard, Nicholas Lintzeris et al. (2022). *Trial protocol of an open label pilot study of lisdexamfetamine for the treatment of acute methamphetamine withdrawal*. PloS one · 4 cites · `10.1371/journal.pone.0275371` ([Source](https://doi.org/10.1371/journal.pone.0275371))
 
-## Clinical Psychology (60) {#clinical_psychology}
+## Clinical Psychology (62) {#clinical_psychology}
 
 ### `P-ED2D8662EA` The Hierarchical Taxonomy of Psychopathology (HiTOP): A dimensional alternative to traditional nosologies.
 *Roman Kotov, Robert Frank Krueger, David Watson, Thomas M. Achenbach et al.* (2017). **Journal of Abnormal Psychology**. Abstract · 4059 citations · DOI: `10.1037/abn0000258` — [Source](https://doi.org/10.1037/abn0000258)
@@ -375,7 +374,7 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 > “Effectiveness (regarding binge-eating episodes and abstinence, eating disorder and general psychopathology) up to 12 months following treatment was demonstrated for psychotherapy, structured self-help treatment, and combined treatment, while the results regarding body weight reduction were inconsistent.” *(verified verbatim)*
 > “Few follow-up data were available for pharmacotherapy, and behavioral and self-help weight loss treatment, while follow-up data were lacking for pharmacological and surgical weight loss treatment.” *(verified verbatim)*
 
-### Additional Surveyed Works (55)
+### Additional Surveyed Works (57)
 
 - **`P-1F17AF5269`** W Timothy Garvey, Jeffrey I Mechanick, Elise M Brett et al. (2016). *AMERICAN ASSOCIATION OF CLINICAL ENDOCRINOLOGISTS AND AMERICAN COLLEGE OF ENDOCRINOLOGY COMPREHENSIVE CLINICAL PRACTICE GUIDELINES FOR MEDICAL CARE OF PATIENTS WITH OBESITY*. Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists · 1410 cites · `10.4158/ep161365.gl` ([Source](https://doi.org/10.4158/ep161365.gl))
 - **`P-D5B7EA14D9`** Jacobi C, Hayward C, de Zwaan M et al. (2004). *Coming to terms with risk factors for eating disorders: application of risk terminology and suggestions for a general taxonomy*. Psychological bulletin · 772 cites · `10.1037/0033-2909.130.1.19` ([Source](https://doi.org/10.1037/0033-2909.130.1.19))
@@ -394,10 +393,12 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 - **`P-A6AF73836F`** de Zwaan M (2001). *Binge eating disorder and obesity*. International journal of obesity and related metabolic disorders : journal of the International Association for the Study of Obesity · 263 cites · `10.1038/sj.ijo.0801699` ([Source](https://doi.org/10.1038/sj.ijo.0801699))
 - **`P-FDAC1F7880`** Colles SL, Dixon JB, O'Brien PE (2008). *Grazing and loss of control related to eating: two high-risk factors following bariatric surgery*. Obesity (Silver Spring, Md.) · 259 cites · `10.1038/oby.2007.101` ([Source](https://doi.org/10.1038/oby.2007.101))
 - **`P-FADC9B4311`** Dingemans A, Danner U, Parks M (2017). *Emotion Regulation in Binge Eating Disorder: A Review*. Nutrients · 254 cites · `10.3390/nu9111274` ([Source](https://doi.org/10.3390/nu9111274))
+- **`P-CA51D07393`** Tanofsky-Kraff M, Shomaker LB, Olsen C et al. (2011). *A prospective study of pediatric loss of control eating and psychological outcomes*. Journal of abnormal psychology · 245 cites · `10.1037/a0021406` ([Source](https://doi.org/10.1037/a0021406))
 - **`P-E063B6B66F`** Linardon J, Wade TD, de la Piedad Garcia X et al. (2017). *The efficacy of cognitive-behavioral therapy for eating disorders: A systematic review and meta-analysis*. Journal of consulting and clinical psychology · 230 cites · `10.1037/ccp0000245` ([Source](https://doi.org/10.1037/ccp0000245))
 - **`P-A7CFBF8146`** Davis CA, Levitan RD, Reid C et al. (2009). *Dopamine for "wanting" and opioids for "liking": a comparison of obese adults with and without binge eating*. Obesity (Silver Spring, Md.) · 218 cites · `10.1038/oby.2009.52` ([Source](https://doi.org/10.1038/oby.2009.52))
 - **`P-5B1BDC8683`** Grilo CM, Masheb RM, Wilson GT et al. (2011). *Cognitive-behavioral therapy, behavioral weight loss, and sequential treatment for obese patients with binge-eating disorder: a randomized controlled trial*. Journal of consulting and clinical psychology · 211 cites · `10.1037/a0025049` ([Source](https://doi.org/10.1037/a0025049))
 - **`P-400873FA9A`** Colles SL, Dixon JB, O'Brien PE (2007). *Night eating syndrome and nocturnal snacking: association with obesity, binge eating and psychological distress*. International journal of obesity (2005) · 193 cites · `10.1038/sj.ijo.0803664` ([Source](https://doi.org/10.1038/sj.ijo.0803664))
+- **`P-D13EE83984`** Wilfley DE, Schwartz MB, Spurrell EB et al. (1997). *Assessing the specific psychopathology of binge eating disorder patients: interview or self-report?*. Behaviour research and therapy · 192 cites · `10.1016/s0005-7967(97)80010-1` ([Source](https://doi.org/10.1016/s0005-7967(97)80010-1))
 - **`P-B4E3E6AA1C`** Hilbert A, Petroff D, Herpertz S et al. (2019). *Meta-analysis of the efficacy of psychological and medical treatments for binge-eating disorder*. Journal of consulting and clinical psychology · 184 cites · `10.1037/ccp0000358` ([Source](https://doi.org/10.1037/ccp0000358))
 - **`P-E66065D712`** Schulte EM, Grilo CM, Gearhardt AN (2016). *Shared and unique mechanisms underlying binge eating disorder and addictive disorders*. Clinical psychology review · 183 cites · `10.1016/j.cpr.2016.02.001` ([Source](https://doi.org/10.1016/j.cpr.2016.02.001))
 - **`P-1C80E88F05`** Giromini L, Velotti P, de Campora G et al. (2012). *Cultural adaptation of the difficulties in emotion regulation scale: reliability and validity of an Italian version*. Journal of clinical psychology · 170 cites · `10.1002/jclp.21876` ([Source](https://doi.org/10.1002/jclp.21876))
@@ -477,7 +478,7 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 - **`P-69EF9AA05C`** Tanofsky-Kraff M, Schvey NA, Grilo CM (2020). *A developmental framework of binge-eating disorder based on pediatric loss of control eating*. The American psychologist · 88 cites · `10.1037/amp0000592` ([Source](https://doi.org/10.1037/amp0000592))
 - **`P-5147F2D454`** Kimberly K Chew, Heide S Temples (2022). *Adolescent Eating Disorders: Early Identification and Management in Primary Care*. Journal of pediatric health care : official publication of National Association of Pediatric Nurse Associates & Practitioners · 17 cites · `10.1016/j.pedhc.2022.06.004` ([Source](https://doi.org/10.1016/j.pedhc.2022.06.004))
 
-## Epidemiology (70) {#epidemiology}
+## Epidemiology (69) {#epidemiology}
 
 ### `P-2F79564127` The Prevalence and Correlates of Eating Disorders in the National Comorbidity Survey Replication
 *James I. Hudson, Eva Hiripi, Harrison Graham Pope, Ronald C. Kessler* (2006). **Biological Psychiatry**. Abstract · 6195 citations · DOI: `10.1016/j.biopsych.2006.03.040` — [Source](https://doi.org/10.1016/j.biopsych.2006.03.040)
@@ -535,7 +536,7 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 > “In a nationally representative US-based study, up to 23% of individuals with BED had attempted suicide, and virtually all (94%) reported lifetime mental health symptoms: 70% mood disorders, 68% substance use disorders, 59% anxiety disorders, 49% borderline personality disorder, and 32% posttraumatic stress disorder.” *(verified verbatim)*
 > “BED is often invisible and overlooked, perhaps due to societal biases. For this reason, prevention, detection, and management of BED are closely linked with social justice and equity.” *(verified verbatim)*
 
-### Additional Surveyed Works (62)
+### Additional Surveyed Works (61)
 
 - **`P-B3EE0C1617`** Marie Galmiche, Pierre Déchelotte, Grégory Lambert et al. (2019). *Prevalence of eating disorders over the 2000-2018 period: a systematic literature review*. The American journal of clinical nutrition · 1072 cites · `10.1093/ajcn/nqy342` ([Source](https://doi.org/10.1093/ajcn/nqy342))
 - **`P-8F61C6DEB6`** Kessler RC, Berglund PA, Chiu WT et al. (2013). *The prevalence and correlates of binge eating disorder in the World Health Organization World Mental Health Surveys*. Biological psychiatry · 866 cites · `10.1016/j.biopsych.2012.11.020` ([Source](https://doi.org/10.1016/j.biopsych.2012.11.020))
@@ -556,7 +557,6 @@ Total verified works: **350** · Extracted: **44** · Open-access full texts: **
 - **`P-0C44F58649`** Preti A, Girolamo Gd, Vilagut G et al. (2009). *The epidemiology of eating disorders in six European countries: results of the ESEMeD-WMH project*. Journal of psychiatric research · 266 cites · `10.1016/j.jpsychires.2009.04.003` ([Source](https://doi.org/10.1016/j.jpsychires.2009.04.003))
 - **`P-D0099FAD39`** Stice E, Marti CN, Shaw H et al. (2009). *An 8-year longitudinal study of the natural history of threshold, subthreshold, and partial eating disorders from a community sample of adolescents*. Journal of abnormal psychology · 266 cites · `10.1037/a0016481` ([Source](https://doi.org/10.1037/a0016481))
 - **`P-FA2AD8EF2B`** Khaodhiar L, McCowen KC, Blackburn GL (1999). *Obesity and its comorbid conditions*. Clinical cornerstone · 251 cites · `10.1016/s1098-3597(99)90002-9` ([Source](https://doi.org/10.1016/s1098-3597(99)90002-9))
-- **`P-CA51D07393`** Tanofsky-Kraff M, Shomaker LB, Olsen C et al. (2011). *A prospective study of pediatric loss of control eating and psychological outcomes*. Journal of abnormal psychology · 245 cites · `10.1037/a0021406` ([Source](https://doi.org/10.1037/a0021406))
 - **`P-DAEDC8F78B`** Smink FR, van Hoeken D, Oldehinkel AJ et al. (2014). *Prevalence and severity of DSM-5 eating disorders in a community cohort of adolescents*. The International journal of eating disorders · 244 cites · `10.1002/eat.22316` ([Source](https://doi.org/10.1002/eat.22316))
 - **`P-578B2552ED`** Grucza RA, Przybeck TR, Cloninger CR (2007). *Prevalence and correlates of binge eating disorder in a community sample*. Comprehensive psychiatry · 241 cites · `10.1016/j.comppsych.2006.08.002` ([Source](https://doi.org/10.1016/j.comppsych.2006.08.002))
 - **`P-E0D1E4E29A`** Caroline Davis, Karen Patte, Claire Curtis et al. (2010). *Immediate pleasures and future consequences. A neuropsychological study of binge eating and obesity*. Appetite · 238 cites · `10.1016/j.appet.2009.11.002` ([Source](https://doi.org/10.1016/j.appet.2009.11.002))

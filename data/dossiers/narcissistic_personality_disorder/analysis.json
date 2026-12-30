@@ -136,15 +136,15 @@
       ],
       "matrix": [
         [
-          0.673,
+          0.667,
           0.0,
           0.0,
-          0.02,
-          0.184,
+          0.021,
+          0.188,
           0.0,
-          0.041,
-          0.061,
-          0.02,
+          0.042,
+          0.062,
+          0.021,
           0.0,
           0.0,
           0.0,
@@ -461,7 +461,7 @@
       ],
       "raw_counts": [
         [
-          33,
+          32,
           0,
           0,
           1,
@@ -785,14 +785,14 @@
         ]
       ],
       "self_citation_rates": {
-        "psychiatry": 0.673,
+        "psychiatry": 0.667,
         "neuroscience": 0.486,
         "clinical_psychology": 0.452,
         "cognitive_psychology": 0.0,
         "developmental_psychology": 0.0,
         "epidemiology": 0.3
       },
-      "cross_discipline_index": 51.1,
+      "cross_discipline_index": 51.4,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
@@ -810,7 +810,7 @@
         {
           "source_discipline": "psychiatry",
           "target_discipline": "clinical_psychology",
-          "citation_share": 0.184,
+          "citation_share": 0.188,
           "count": 9
         },
         {
@@ -844,7 +844,7 @@
           "count": 3
         }
       ],
-      "resolved_reference_edges": 139,
+      "resolved_reference_edges": 138,
       "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 263 unclassified reference edges excluded."
     },
     "approach_matrix": {
@@ -856,8 +856,8 @@
       ],
       "matrix": [
         [
-          0.733,
-          0.221,
+          0.729,
+          0.224,
           0.047,
           0.0
         ],
@@ -882,7 +882,7 @@
       ],
       "raw_counts": [
         [
-          63,
+          62,
           19,
           4,
           0
@@ -907,11 +907,11 @@
         ]
       ],
       "self_citation_rates": {
-        "biological": 0.733,
+        "biological": 0.729,
         "psychological": 0.465,
         "social": 0.3
       },
-      "cross_discipline_index": 38.1,
+      "cross_discipline_index": 38.4,
       "isolated_disciplines": [
         "biological"
       ],
@@ -925,7 +925,7 @@
         {
           "source_discipline": "biological",
           "target_discipline": "psychological",
-          "citation_share": 0.221,
+          "citation_share": 0.224,
           "count": 19
         },
         {
@@ -953,7 +953,7 @@
           "count": 1
         }
       ],
-      "resolved_reference_edges": 139,
+      "resolved_reference_edges": 138,
       "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 263 unclassified reference edges excluded."
     },
     "bps_overall": null,
@@ -1044,7 +1044,7 @@
       "full_text_count": 20,
       "disciplines_covered": 12,
       "disciplines_well_covered": 5,
-      "resolved_reference_edges": 139,
+      "resolved_reference_edges": 138,
       "has_global_timeline": true,
       "is_audited": false
     },

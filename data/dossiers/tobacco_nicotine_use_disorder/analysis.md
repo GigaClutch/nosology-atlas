@@ -5,12 +5,12 @@ name: "Tobacco / Nicotine Use Disorder"
 run_id: "wave0_tobacco_nico"
 validity_index: 76.8
 controversy_index: 95.0
-cross_discipline_index: 68.9
-approach_cohesion_index: 45.8
+cross_discipline_index: 68.2
+approach_cohesion_index: 46.2
 research_depth_score: 98.6
 research_depth_tier: "Comprehensive"
 weird_pct: 89.1
-generated_from_sha256: "ffa817b2ed07c1ea09dd89c7abb2afd0d1a1ad6b133cf8bbdf309687945d57d0"
+generated_from_sha256: "1daad3f609fd7b4b981fdf770fee7ed12b412cfb95b2b72b3538255ef5ee932e"
 computed_at: "2026-12-29T14:01:08.011842+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:01:08.011842+00:00"
 | Research Depth Score | 98.6 / 100 (Comprehensive) |
 | Corpus Validity Index | 76.8 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 68.9 / 100 (1170 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.2 / 100 (1167 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 46.2 / 100 |
 | BPS Framing Divergence | 59.9 / 100 |
 | WEIRD Institutional Share | 89.1% WEIRD / 10.9% Non-WEIRD |
 

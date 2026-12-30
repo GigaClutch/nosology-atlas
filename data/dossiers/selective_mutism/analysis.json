@@ -18,7 +18,7 @@
       "year_min": 2000,
       "year_max": 2026,
       "bps_framing_divergence": 0.0,
-      "unclassified_reference_edges": 611
+      "unclassified_reference_edges": 612
     },
     "publication_timeline": [
       {
@@ -126,16 +126,16 @@
       ],
       "matrix": [
         [
-          0.406,
+          0.415,
           0.024,
           0.019,
           0.058,
-          0.164,
+          0.167,
           0.021,
-          0.22,
+          0.225,
           0.024,
           0.021,
-          0.021,
+          0.005,
           0.003,
           0.0,
           0.013,
@@ -145,19 +145,19 @@
           0.0
         ],
         [
-          0.25,
+          0.259,
           0.0,
           0.0,
-          0.357,
-          0.214,
-          0.036,
+          0.37,
+          0.222,
+          0.037,
           0.0,
-          0.071,
-          0.0,
-          0.036,
+          0.074,
           0.0,
           0.0,
-          0.036,
+          0.0,
+          0.0,
+          0.037,
           0.0,
           0.0,
           0.0,
@@ -225,12 +225,12 @@
           0.056,
           0.111,
           0.0,
-          0.194,
+          0.222,
           0.083,
           0.139,
           0.083,
           0.028,
-          0.111,
+          0.083,
           0.0,
           0.0,
           0.0,
@@ -247,9 +247,9 @@
           0.127,
           0.0,
           0.456,
-          0.051,
           0.063,
-          0.013,
+          0.063,
+          0.0,
           0.0,
           0.0,
           0.013,
@@ -451,16 +451,16 @@
       ],
       "raw_counts": [
         [
-          153,
+          157,
           9,
           7,
           22,
-          62,
+          63,
           8,
-          83,
+          85,
           9,
           8,
-          8,
+          2,
           1,
           0,
           5,
@@ -479,7 +479,7 @@
           0,
           2,
           0,
-          1,
+          0,
           0,
           0,
           1,
@@ -550,12 +550,12 @@
           2,
           4,
           0,
-          7,
+          8,
           3,
           5,
           3,
           1,
-          4,
+          3,
           0,
           0,
           0,
@@ -572,9 +572,9 @@
           10,
           0,
           36,
-          4,
           5,
-          1,
+          5,
+          0,
           0,
           0,
           1,
@@ -775,7 +775,7 @@
         ]
       ],
       "self_citation_rates": {
-        "psychiatry": 0.406,
+        "psychiatry": 0.415,
         "neuroscience": 0.0,
         "genetics": 0.581,
         "psychopharmacology": 0.187,
@@ -784,20 +784,20 @@
         "developmental_psychology": 0.456,
         "public_health": 0.0
       },
-      "cross_discipline_index": 65.5,
+      "cross_discipline_index": 64.9,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
           "source_discipline": "psychiatry",
           "target_discipline": "developmental_psychology",
-          "citation_share": 0.22,
-          "count": 83
+          "citation_share": 0.225,
+          "count": 85
         },
         {
           "source_discipline": "psychiatry",
           "target_discipline": "clinical_psychology",
-          "citation_share": 0.164,
-          "count": 62
+          "citation_share": 0.167,
+          "count": 63
         },
         {
           "source_discipline": "psychopharmacology",
@@ -837,7 +837,7 @@
         }
       ],
       "resolved_reference_edges": 704,
-      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 611 unclassified reference edges excluded."
+      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 612 unclassified reference edges excluded."
     },
     "approach_matrix": {
       "disciplines": [
@@ -848,15 +848,15 @@
       ],
       "matrix": [
         [
-          0.581,
-          0.34,
-          0.065,
+          0.588,
+          0.345,
+          0.051,
           0.015
         ],
         [
           0.283,
-          0.592,
-          0.118,
+          0.599,
+          0.112,
           0.007
         ],
         [
@@ -874,15 +874,15 @@
       ],
       "raw_counts": [
         [
-          306,
-          179,
-          34,
+          310,
+          182,
+          27,
           8
         ],
         [
           43,
-          90,
-          18,
+          91,
+          17,
           1
         ],
         [
@@ -899,18 +899,18 @@
         ]
       ],
       "self_citation_rates": {
-        "biological": 0.581,
-        "psychological": 0.592,
+        "biological": 0.588,
+        "psychological": 0.599,
         "social": 0.28
       },
-      "cross_discipline_index": 42.8,
+      "cross_discipline_index": 42.0,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
           "source_discipline": "biological",
           "target_discipline": "psychological",
-          "citation_share": 0.34,
-          "count": 179
+          "citation_share": 0.345,
+          "count": 182
         },
         {
           "source_discipline": "psychological",
@@ -921,14 +921,14 @@
         {
           "source_discipline": "biological",
           "target_discipline": "social",
-          "citation_share": 0.065,
-          "count": 34
+          "citation_share": 0.051,
+          "count": 27
         },
         {
           "source_discipline": "psychological",
           "target_discipline": "social",
-          "citation_share": 0.118,
-          "count": 18
+          "citation_share": 0.112,
+          "count": 17
         },
         {
           "source_discipline": "social",
@@ -956,7 +956,7 @@
         }
       ],
       "resolved_reference_edges": 704,
-      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 611 unclassified reference edges excluded."
+      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 612 unclassified reference edges excluded."
     },
     "bps_overall": null,
     "bps_by_discipline": {},

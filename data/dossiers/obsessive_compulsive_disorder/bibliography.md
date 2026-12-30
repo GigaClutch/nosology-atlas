@@ -5,14 +5,14 @@ name: "Obsessive-Compulsive Disorder"
 paper_count: 370
 extracted_count: 44
 full_text_count: 42
-generated_from_sha256: "a07bb2d6f6e02f226983aaec74348d0714af03aa59ad2bbc93f23cc3ce583e40"
+generated_from_sha256: "ee8aceab5404c49f16ef397191db01b7ecaf5c755d12ef260810e54b1a6427fb"
 ---
 
 # Obsessive-Compulsive Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **370** · Extracted: **44** · Open-access full texts: **42**
 
-## Psychiatry & Clinical Medicine (169) {#psychiatry}
+## Psychiatry & Clinical Medicine (166) {#psychiatry}
 
 ### `P-1A70B782DC` Schedule for Affective Disorders and Schizophrenia for School-Age Children-Present and Lifetime Version (K-SADS-PL): Initial Reliability and Validity Data
 *Joan Kaufman, Boris B. Birmaher, David A. Brent, Uma Rao et al.* (1997). **Journal of the American Academy of Child & Adolescent Psychiatry**. Abstract · 10829 citations · DOI: `10.1097/00004583-199707000-00021` — [Source](https://doi.org/10.1097/00004583-199707000-00021)
@@ -127,13 +127,6 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 > “CANMAT convened a core editorial group of interdisciplinary academic clinicians and persons with lived experience (PWLE), and 3 advisory panels of PWLE and perinatal health and perinatal mental health clinicians.” *(verified verbatim)*
 > “We searched for systematic reviews of prevention and treatment interventions for perinatal depressive, bipolar, anxiety, obsessive-compulsive and post-traumatic stress disorders” *(verified verbatim)*
 
-### `P-C656DA404E` Psychiatric comorbidity in children and adolescents with ADHD: A systematic review and meta-analysis
-*Urdur Njardvik, Gro Janne Wergeland, Eili N Riise, Dagmar Kr Hannesdottir et al.* (2025). **Clinical psychology review**. Abstract · 61 citations · DOI: `10.1016/j.cpr.2025.102571` — [Source](https://doi.org/10.1016/j.cpr.2025.102571)
-- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 45% Bio / 35% Psy / 20% Soc
-- *cross cultural demographic:* Across 121 studies of 39,894 youth with ADHD, psychiatric comorbidities exceeded general-population rates, with higher comorbid OCD prevalence among girls and higher conduct disorder among boys.
-> “In total 121 studies involving 39,894 children and adolescents with ADHD diagnosis were included.” *(verified verbatim)*
-> “Few gender differences were found; higher prevalence of CD among boys and higher of OCD in girls.” *(verified verbatim)*
-
 ### `P-E22B49B1DA` The global assessment of OCD
 *Ilenia Pampaloni, Sabina Marriott, Enrico Pessina, Claire Fisher et al.* (2022). **Comprehensive psychiatry**. Abstract · 49 citations · DOI: `10.1016/j.comppsych.2022.152342` — [Source](https://doi.org/10.1016/j.comppsych.2022.152342)
 - **Design:** `review_or_commentary` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 35% Bio / 40% Psy / 25% Soc
@@ -183,20 +176,18 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 > “The new 'spectrum' sub-scale measures the strength of the view that OCD is a trait that presents to varying extents within the general population.” *(verified verbatim)*
 > “In particular, emerging data showed that those who had not received medication for OCD endorsed stronger spectrum beliefs.” *(verified verbatim)*
 
-### Additional Surveyed Works (145)
+### Additional Surveyed Works (143)
 
 - **`P-F38998A135`** Goodman WK, Price LH, Rasmussen SA et al. (1989). *The Yale-Brown Obsessive Compulsive Scale. I. Development, use, and reliability*. Archives of general psychiatry · 5224 cites · `10.1001/archpsyc.1989.01810110048007` ([Source](https://doi.org/10.1001/archpsyc.1989.01810110048007))
 - **`P-9CCA0C9FBB`** Mundt JC, Marks IM, Shear MK et al. (2002). *The Work and Social Adjustment Scale: a simple measure of impairment in functioning*. The British journal of psychiatry : the journal of mental science · 1880 cites · `10.1192/bjp.180.5.461` ([Source](https://doi.org/10.1192/bjp.180.5.461))
 - **`P-0DA6ACF35C`** Mahler DA, Wells CK (1988). *Evaluation of clinical methods for rating dyspnea*. Chest · 1417 cites · `10.1378/chest.93.3.580` ([Source](https://doi.org/10.1378/chest.93.3.580))
 - **`P-E077E34827`** Scahill L, Riddle MA, McSwiggin-Hardin M et al. (1997). *Children's Yale-Brown Obsessive Compulsive Scale: reliability and validity*. Journal of the American Academy of Child and Adolescent Psychiatry · 1349 cites · `10.1097/00004583-199706000-00023` ([Source](https://doi.org/10.1097/00004583-199706000-00023))
 - **`P-6D0207FD98`** Goodkind M, Eickhoff SB, Oathes DJ et al. (2015). *Identification of a common neurobiological substrate for mental illness*. JAMA psychiatry · 1167 cites · `10.1001/jamapsychiatry.2014.2206` ([Source](https://doi.org/10.1001/jamapsychiatry.2014.2206))
-- **`P-FF149FF3EA`** Spence SH (1998). *A measure of anxiety symptoms among children*. Behaviour research and therapy · 1157 cites · `10.1016/s0005-7967(98)00034-5` ([Source](https://doi.org/10.1016/s0005-7967(98)00034-5))
 - **`P-913A6F6F3C`** Leyfer OT, Folstein SE, Bacalman S et al. (2006). *Comorbid psychiatric disorders in children with autism: interview development and rates of disorders*. Journal of autism and developmental disorders · 883 cites · `10.1007/s10803-006-0123-0` ([Source](https://doi.org/10.1007/s10803-006-0123-0))
 - **`P-FCA44A3D91`** Swedo SE, Leonard HL, Garvey M et al. (1998). *Pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections: clinical description of the first 50 cases*. The American journal of psychiatry · 882 cites · `10.1176/ajp.155.2.264` ([Source](https://doi.org/10.1176/ajp.155.2.264))
 - **`P-84F8B4DDF1`** Tekin S, Cummings JL (2002). *Frontal-subcortical neuronal circuits and clinical neuropsychiatry: an update*. Journal of psychosomatic research · 852 cites · `10.1016/s0022-3999(02)00428-2` ([Source](https://doi.org/10.1016/s0022-3999(02)00428-2))
 - **`P-C22A4D3374`** van Steensel FJ, Bögels SM, Perrin S (2011). *Anxiety disorders in children and adolescents with autistic spectrum disorders: a meta-analysis*. Clinical child and family psychology review · 846 cites · `10.1007/s10567-011-0097-0` ([Source](https://doi.org/10.1007/s10567-011-0097-0))
 - **`P-E3ECC77BC0`** Hofmann SG, Smits JA (2008). *Cognitive-behavioral therapy for adult anxiety disorders: a meta-analysis of randomized placebo-controlled trials*. The Journal of clinical psychiatry · 824 cites · `10.4088/jcp.v69n0415` ([Source](https://doi.org/10.4088/jcp.v69n0415))
-- **`P-35AFC58512`** Watson D (2005). *Rethinking the mood and anxiety disorders: a quantitative hierarchical model for DSM-V*. Journal of abnormal psychology · 818 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-3506AE1F0B`** Schou Andreassen C, Billieux J, Griffiths MD et al. (2016). *The relationship between addictive use of social media and video games and symptoms of psychiatric disorders: A large-scale cross-sectional study*. Psychology of addictive behaviors : journal of the Society of Psychologists in Addictive Behaviors · 812 cites · `10.1037/adb0000160` ([Source](https://doi.org/10.1037/adb0000160))
 - **`P-2FA60341C3`** Buckley PF, Miller BJ, Lehrer DS et al. (2009). *Psychiatric comorbidities and schizophrenia*. Schizophrenia bulletin · 750 cites · `10.1093/schbul/sbn135` ([Source](https://doi.org/10.1093/schbul/sbn135))
 - **`P-AF9A5A9053`** Croen LA, Zerbo O, Qian Y et al. (2015). *The health status of adults on the autism spectrum*. Autism : the international journal of research and practice · 739 cites · `10.1177/1362361315577517` ([Source](https://doi.org/10.1177/1362361315577517))
@@ -454,7 +445,7 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 - **`P-6DED920EC5`** Yilmaz Z, Halvorsen M, Bryois J et al. (2020). *Examination of the shared genetic basis of anorexia nervosa and obsessive-compulsive disorder*. Molecular psychiatry · 105 cites · `10.1038/s41380-018-0115-4` ([Source](https://doi.org/10.1038/s41380-018-0115-4))
 - **`P-A7ADE23DBD`** Leonardo Cardoso Saraiva, Carolina Cappi, Helen Blair Simpson et al. (2020). *Cutting-edge genetics in obsessive-compulsive disorder*. Faculty reviews · 8 cites · `10.12703/r/9-30` ([Source](https://doi.org/10.12703/r/9-30))
 
-## Psychopharmacology (28) {#psychopharmacology}
+## Psychopharmacology (27) {#psychopharmacology}
 
 ### `P-E09AA3D3C2` Effectiveness of Antipsychotic Drugs in Patients with Chronic Schizophrenia
 *Jeffrey Alan Lieberman, T. Scott Stroup, Joseph P. McEvoy, Marvin S. Swartz et al.* (2005). **New England Journal of Medicine**. Abstract · 6358 citations · DOI: `10.1056/nejmoa051688` — [Source](https://doi.org/10.1056/nejmoa051688)
@@ -469,7 +460,7 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 > “SSRI/clomipramine in combination with CBT/ERP is associated with the optimal response compared to each treatment alone or to other treatments.” *(verified verbatim)*
 > “The addition of medications other than antipsychotics or intravenous antidepressant administration needs further investigation, as the evidence is inconsistent.” *(verified verbatim)*
 
-### Additional Surveyed Works (26)
+### Additional Surveyed Works (25)
 
 - **`P-C28F885EBB`** Prut L, Belzung C (2003). *The open field as a paradigm to measure the effects of drugs on anxiety-like behaviors: a review*. European journal of pharmacology · 2313 cites · `10.1016/s0014-2999(03)01272-x` ([Source](https://doi.org/10.1016/s0014-2999(03)01272-x))
 - **`P-A2ACA16F5F`** Braff DL, Geyer MA, Swerdlow NR (2001). *Human studies of prepulse inhibition of startle: normal subjects, patient groups, and pharmacological studies*. Psychopharmacology · 1316 cites · `10.1007/s002130100810` ([Source](https://doi.org/10.1007/s002130100810))
@@ -480,7 +471,6 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 - **`P-30F49DBA29`** Fineberg NA, Potenza MN, Chamberlain SR et al. (2010). *Probing compulsive and impulsive behaviors, from animal models to endophenotypes: a narrative review*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 457 cites · `10.1038/npp.2009.185` ([Source](https://doi.org/10.1038/npp.2009.185))
 - **`P-D5B1CE30E6`** Hirschfeld RM (2000). *History and evolution of the monoamine hypothesis of depression*. The Journal of clinical psychiatry · 283 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/10775017/))
 - **`P-861E23EA68`** Garakani A, Murrough JW, Freire RC et al. (2020). *Pharmacotherapy of Anxiety Disorders: Current and Emerging Treatment Options*. Frontiers in psychiatry · 248 cites · `10.3389/fpsyt.2020.595584` ([Source](https://doi.org/10.3389/fpsyt.2020.595584))
-- **`P-469D155071`** Eddy KT, Dutra L, Bradley R et al. (2004). *A multidimensional meta-analysis of psychotherapy and pharmacotherapy for obsessive-compulsive disorder*. Clinical psychology review · 233 cites · `10.1016/j.cpr.2004.08.004` ([Source](https://doi.org/10.1016/j.cpr.2004.08.004))
 - **`P-AD95DCF6ED`** Rodriguez CI, Kegeles LS, Levinson A et al. (2013). *Randomized controlled crossover trial of ketamine in obsessive-compulsive disorder: proof-of-concept*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 231 cites · `10.1038/npp.2013.150` ([Source](https://doi.org/10.1038/npp.2013.150))
 - **`P-99BF9D57F1`** Bandelow B, Baldwin D, Abelli M et al. (2017). *Biological markers for anxiety disorders, OCD and PTSD: A consensus statement. Part II: Neurochemistry, neurophysiology and neurocognition*. The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry · 215 cites · `10.1080/15622975.2016.1190867` ([Source](https://doi.org/10.1080/15622975.2016.1190867))
 - **`P-3C0347F5FC`** Gattuso JJ, Perkins D, Ruffell S et al. (2023). *Default Mode Network Modulation by Psychedelics: A Systematic Review*. The international journal of neuropsychopharmacology · 184 cites · `10.1093/ijnp/pyac074` ([Source](https://doi.org/10.1093/ijnp/pyac074))
@@ -498,7 +488,7 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 - **`P-A1FD8CE812`** Wei-Jan Huang, Hsin-Jung Lee, Hon-Lie Chen et al. (2015). *Hispidulin, a constituent of Clerodendrum inerme that remitted motor tics, alleviated methamphetamine-induced hyperlocomotion without motor impairment in mice*. Journal of ethnopharmacology · 29 cites · `10.1016/j.jep.2015.03.001` ([Source](https://doi.org/10.1016/j.jep.2015.03.001))
 - **`P-CE6002EE9C`** Miriam Larsen-Barr, Fred Seymour (2021). *Service-user efforts to maintain their wellbeing during and after successful withdrawal from antipsychotic medication*. Therapeutic advances in psychopharmacology · 7 cites · `10.1177/2045125321989133` ([Source](https://doi.org/10.1177/2045125321989133))
 
-## Clinical Psychology (21) {#clinical_psychology}
+## Clinical Psychology (26) {#clinical_psychology}
 
 ### `P-ED2D8662EA` The Hierarchical Taxonomy of Psychopathology (HiTOP): A dimensional alternative to traditional nosologies.
 *Roman Kotov, Robert Frank Krueger, David Watson, Thomas M. Achenbach et al.* (2017). **Journal of Abnormal Psychology**. Abstract · 4059 citations · DOI: `10.1037/abn0000258` — [Source](https://doi.org/10.1037/abn0000258)
@@ -515,6 +505,13 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 > “Findings demonstrated moderate placebo-controlled effects of CBT on target disorder symptoms (Hedges' g = 0.56), and small to moderate effects on other anxiety symptoms (Hedges' g = 0.38)” *(verified verbatim)*
 > “Large effect sizes were found for OCD, GAD, and acute stress disorder, and small to moderate effect sizes were found for PTSD, SAD, and PD.” *(verified verbatim)*
 
+### `P-C656DA404E` Psychiatric comorbidity in children and adolescents with ADHD: A systematic review and meta-analysis
+*Urdur Njardvik, Gro Janne Wergeland, Eili N Riise, Dagmar Kr Hannesdottir et al.* (2025). **Clinical psychology review**. Abstract · 61 citations · DOI: `10.1016/j.cpr.2025.102571` — [Source](https://doi.org/10.1016/j.cpr.2025.102571)
+- **Design:** `meta_analysis` · **Epistemic Tier:** `mainstream_consensus` · **BPS:** 45% Bio / 35% Psy / 20% Soc
+- *cross cultural demographic:* Across 121 studies of 39,894 youth with ADHD, psychiatric comorbidities exceeded general-population rates, with higher comorbid OCD prevalence among girls and higher conduct disorder among boys.
+> “In total 121 studies involving 39,894 children and adolescents with ADHD diagnosis were included.” *(verified verbatim)*
+> “Few gender differences were found; higher prevalence of CD among boys and higher of OCD in girls.” *(verified verbatim)*
+
 ### `P-AFAD5C6BB5` Maladaptive Daydreaming and Psychopathology: A Meta-Analysis
 *Eli Somer, Oren Herscu, Muthanna Samara, Hisham M Abu-Rayya* (2025). **International journal of psychology : Journal international de psychologie**. Abstract · 12 citations · DOI: `10.1002/ijop.70027` — [Source](https://doi.org/10.1002/ijop.70027)
 - **Design:** `meta_analysis` · **Epistemic Tier:** `active_debate` · **BPS:** 10% Bio / 70% Psy / 20% Soc
@@ -528,16 +525,19 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 - *treatment landscape:* Pediatric OCD is a neurobehavioral condition impairing multiple functional domains, treated primarily with CBT incorporating ERP and pharmacotherapy across varied delivery modalities.
 > “Obsessive-compulsive disorder (OCD) in children and adolescents is a neurobehavioral condition that can lead to functional impairment in multiple domains and decreased quality of life.” *(verified verbatim)*
 
-### Additional Surveyed Works (17)
+### Additional Surveyed Works (21)
 
 - **`P-C879C1FB01`** Foa EB, Huppert JD, Leiberg S et al. (2002). *The Obsessive-Compulsive Inventory: development and validation of a short version*. Psychological assessment · 1867 cites · `10.1037/1040-3590.14.4.485` ([Source](https://doi.org/10.1037/1040-3590.14.4.485))
 - **`P-EEECB89A3E`** Butler AC, Chapman JE, Forman EM et al. (2006). *The empirical status of cognitive-behavioral therapy: a review of meta-analyses*. Clinical psychology review · 1416 cites · `10.1016/j.cpr.2005.07.003` ([Source](https://doi.org/10.1016/j.cpr.2005.07.003))
 - **`P-9445A728EB`** Craske MG, Treanor M, Conway CC et al. (2014). *Maximizing exposure therapy: an inhibitory learning approach*. Behaviour research and therapy · 1402 cites · `10.1016/j.brat.2014.04.006` ([Source](https://doi.org/10.1016/j.brat.2014.04.006))
+- **`P-FF149FF3EA`** Spence SH (1998). *A measure of anxiety symptoms among children*. Behaviour research and therapy · 1157 cites · `10.1016/s0005-7967(98)00034-5` ([Source](https://doi.org/10.1016/s0005-7967(98)00034-5))
+- **`P-35AFC58512`** Watson D (2005). *Rethinking the mood and anxiety disorders: a quantitative hierarchical model for DSM-V*. Journal of abnormal psychology · 818 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-9F4BB55F47`** Pediatric OCD Treatment Study (POTS) Team (2004). *Cognitive-behavior therapy, sertraline, and their combination for children and adolescents with obsessive-compulsive disorder: the Pediatric OCD Treatment Study (POTS) randomized controlled trial*. JAMA · 555 cites · `10.1001/jama.292.16.1969` ([Source](https://doi.org/10.1001/jama.292.16.1969))
 - **`P-57C8791764`** Nauta MH, Scholing A, Rapee RM et al. (2004). *A parent-report measure of children's anxiety: psychometric properties and comparison with child-report in a clinic and normal sample*. Behaviour research and therapy · 487 cites · `10.1016/s0005-7967(03)00200-6` ([Source](https://doi.org/10.1016/s0005-7967(03)00200-6))
 - **`P-365EE4AE23`** Castaneda AE, Tuulio-Henriksson A, Marttunen M et al. (2008). *A review on cognitive impairments in depressive and anxiety disorders with a focus on young adults*. Journal of affective disorders · 486 cites · `10.1016/j.jad.2007.06.006` ([Source](https://doi.org/10.1016/j.jad.2007.06.006))
 - **`P-FBFD76A724`** Brown TA, Antony MM, Barlow DH (1992). *Psychometric properties of the Penn State Worry Questionnaire in a clinical anxiety disorders sample*. Behaviour research and therapy · 464 cites · `10.1016/0005-7967(92)90093-v` ([Source](https://doi.org/10.1016/0005-7967(92)90093-v))
 - **`P-D11C30D3F9`** Brown TA, Campbell LA, Lehman CL et al. (2001). *Current and lifetime comorbidity of the DSM-IV anxiety and mood disorders in a large clinical sample*. Journal of abnormal psychology · 436 cites · `10.1037//0021-843x.110.4.585` ([Source](https://doi.org/10.1037//0021-843x.110.4.585))
+- **`P-469D155071`** Eddy KT, Dutra L, Bradley R et al. (2004). *A multidimensional meta-analysis of psychotherapy and pharmacotherapy for obsessive-compulsive disorder*. Clinical psychology review · 233 cites · `10.1016/j.cpr.2004.08.004` ([Source](https://doi.org/10.1016/j.cpr.2004.08.004))
 - **`P-89A26BBFCD`** Sakiris N, Berle D (2019). *A systematic review and meta-analysis of the Unified Protocol as a transdiagnostic emotion regulation based intervention*. Clinical psychology review · 207 cites · `10.1016/j.cpr.2019.101751` ([Source](https://doi.org/10.1016/j.cpr.2019.101751))
 - **`P-3891B35D80`** Olthuis JV, Watt MC, Bailey K et al. (2016). *Therapist-supported Internet cognitive behavioural therapy for anxiety disorders in adults*. The Cochrane database of systematic reviews · 167 cites · `10.1002/14651858.cd011565.pub2` ([Source](https://doi.org/10.1002/14651858.cd011565.pub2))
 - **`P-E5BFD5EB95`** Jemma E Reid, Keith R Laws, Lynne Drummond et al. (2021). *Cognitive behavioural therapy with exposure and response prevention in the treatment of obsessive-compulsive disorder: A systematic review and meta-analysis of randomised controlled trials*. Comprehensive psychiatry · 156 cites · `10.1016/j.comppsych.2021.152223` ([Source](https://doi.org/10.1016/j.comppsych.2021.152223))
@@ -545,6 +545,7 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 - **`P-FE027789C6`** Chen B, Sun J, Feng Y (2020). *How Have COVID-19 Isolation Policies Affected Young People's Mental Health? - Evidence From Chinese College Students*. Frontiers in psychology · 117 cites · `10.3389/fpsyg.2020.01529` ([Source](https://doi.org/10.3389/fpsyg.2020.01529))
 - **`P-BC93ADEA4A`** Wiebe A, Kannen K, Selaskowski B et al. (2022). *Virtual reality in the diagnostic and therapy for mental disorders: A systematic review*. Clinical psychology review · 112 cites · `10.1016/j.cpr.2022.102213` ([Source](https://doi.org/10.1016/j.cpr.2022.102213))
 - **`P-23B12DE953`** Jessica Lunn, Danyelle Greene, Thomas Callaghan et al. (2023). *Associations between perfectionism and symptoms of anxiety, obsessive-compulsive disorder and depression in young people: a meta-analysis*. Cognitive behaviour therapy · 38 cites · `10.1080/16506073.2023.2211736` ([Source](https://doi.org/10.1080/16506073.2023.2211736))
+- **`P-16652DE16E`** Annabel Futh, Laura M Simonds, Nadia Micali (2012). *Obsessive-compulsive disorder in children and adolescents: parental understanding, accommodation, coping and distress*. Journal of anxiety disorders · 26 cites · `10.1016/j.janxdis.2012.02.012` ([Source](https://doi.org/10.1016/j.janxdis.2012.02.012))
 - **`P-B42FB4D9FC`** Thomas Callaghan, Danyelle Greene, Roz Shafran et al. (2024). *The relationships between perfectionism and symptoms of depression, anxiety and obsessive-compulsive disorder in adults: a systematic review and meta-analysis*. Cognitive behaviour therapy · 24 cites · `10.1080/16506073.2023.2277121` ([Source](https://doi.org/10.1080/16506073.2023.2277121))
 - **`P-1269A51466`** R Boostani, F Asadi, N Mohammadi (2017). *Diagnosis of the OCD Patients using Drawing Features of the Bender Gestalt Shapes*. Journal of biomedical physics & engineering · 1 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28462208/))
 
@@ -556,12 +557,11 @@ Total verified works: **370** · Extracted: **44** · Open-access full texts: **
 - **`P-2DD5515B1D`** Widge AS, Zorowitz S, Basu I et al. (2019). *Deep brain stimulation of the internal capsule enhances human cognitive control and prefrontal cortex function*. Nature communications · 130 cites · `10.1038/s41467-019-09557-4` ([Source](https://doi.org/10.1038/s41467-019-09557-4))
 - **`P-502A967831`** Ashok Kumar Pannu (2025). *'I-OCD': A bedside protocol for antibiotic stewardship in hospitalised patients*. Tropical doctor · 0 cites · `10.1177/00494755251362079` ([Source](https://doi.org/10.1177/00494755251362079))
 
-## Developmental Psychology (5) {#developmental_psychology}
+## Developmental Psychology (4) {#developmental_psychology}
 
 - **`P-0A768142F5`** Bloch MH, Peterson BS, Scahill L et al. (2006). *Adulthood outcome of tic and obsessive-compulsive symptom severity in children with Tourette syndrome*. Archives of pediatrics & adolescent medicine · 285 cites · `10.1001/archpedi.160.1.65` ([Source](https://doi.org/10.1001/archpedi.160.1.65))
 - **`P-9FDEAC1F62`** Wang H, Lee IS, Braun C et al. (2016). *Effect of Probiotics on Central Nervous System Functions in Animals and Humans: A Systematic Review*. Journal of neurogastroenterology and motility · 245 cites · `10.5056/jnm16018` ([Source](https://doi.org/10.5056/jnm16018))
 - **`P-BB69C085EC`** Radhakrishnan L, Leeb RT, Bitsko RH et al. (2022). *Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022*. MMWR. Morbidity and mortality weekly report · 120 cites · `10.15585/mmwr.mm7108e2` ([Source](https://doi.org/10.15585/mmwr.mm7108e2))
-- **`P-16652DE16E`** Annabel Futh, Laura M Simonds, Nadia Micali (2012). *Obsessive-compulsive disorder in children and adolescents: parental understanding, accommodation, coping and distress*. Journal of anxiety disorders · 26 cites · `10.1016/j.janxdis.2012.02.012` ([Source](https://doi.org/10.1016/j.janxdis.2012.02.012))
 - **`P-E444BA6F16`** Heather Andrighetti, Alicia Semaka, S Evelyn Stewart et al. (2016). *Obsessive-Compulsive Disorder: The Process of Parental Adaptation and Implications for Genetic Counseling*. Journal of genetic counseling · 6 cites · `10.1007/s10897-015-9914-9` ([Source](https://doi.org/10.1007/s10897-015-9914-9))
 
 ## Epidemiology (40) {#epidemiology}

@@ -18,7 +18,7 @@
       "year_min": 1984,
       "year_max": 2023,
       "bps_framing_divergence": 0.0,
-      "unclassified_reference_edges": 710
+      "unclassified_reference_edges": 716
     },
     "publication_timeline": [
       {
@@ -139,8 +139,8 @@
           0.066,
           0.0,
           0.096,
-          0.04,
-          0.005,
+          0.045,
+          0.0,
           0.0,
           0.005,
           0.035,
@@ -245,21 +245,21 @@
           0.0
         ],
         [
-          0.087,
-          0.093,
+          0.09,
+          0.096,
           0.0,
           0.0,
+          0.023,
           0.011,
-          0.011,
-          0.044,
-          0.568,
-          0.082,
-          0.066,
-          0.005,
-          0.005,
-          0.022,
+          0.045,
+          0.605,
+          0.085,
+          0.006,
+          0.006,
+          0.006,
+          0.023,
           0.0,
-          0.005,
+          0.006,
           0.0,
           0.0
         ],
@@ -464,8 +464,8 @@
           13,
           0,
           19,
-          8,
-          1,
+          9,
+          0,
           0,
           1,
           7,
@@ -574,12 +574,12 @@
           17,
           0,
           0,
-          2,
+          4,
           2,
           8,
-          104,
+          107,
           15,
-          12,
+          1,
           1,
           1,
           4,
@@ -763,9 +763,9 @@
       "self_citation_rates": {
         "psychiatry": 0.185,
         "neuroscience": 0.53,
-        "epidemiology": 0.568
+        "epidemiology": 0.605
       },
-      "cross_discipline_index": 47.5,
+      "cross_discipline_index": 46.0,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
@@ -783,19 +783,19 @@
         {
           "source_discipline": "epidemiology",
           "target_discipline": "neuroscience",
-          "citation_share": 0.093,
+          "citation_share": 0.096,
           "count": 17
         },
         {
           "source_discipline": "epidemiology",
           "target_discipline": "psychiatry",
-          "citation_share": 0.087,
+          "citation_share": 0.09,
           "count": 16
         },
         {
           "source_discipline": "epidemiology",
           "target_discipline": "public_health",
-          "citation_share": 0.082,
+          "citation_share": 0.085,
           "count": 15
         },
         {
@@ -811,14 +811,14 @@
           "count": 13
         },
         {
-          "source_discipline": "epidemiology",
-          "target_discipline": "sociology",
-          "citation_share": 0.066,
-          "count": 12
+          "source_discipline": "neuroscience",
+          "target_discipline": "psychopharmacology",
+          "citation_share": 0.056,
+          "count": 11
         }
       ],
-      "resolved_reference_edges": 408,
-      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 710 unclassified reference edges excluded."
+      "resolved_reference_edges": 402,
+      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 716 unclassified reference edges excluded."
     },
     "approach_matrix": {
       "disciplines": [
@@ -841,10 +841,10 @@
           0.0
         ],
         [
-          0.18,
-          0.066,
-          0.727,
-          0.027
+          0.186,
+          0.079,
+          0.706,
+          0.028
         ],
         [
           0.0,
@@ -868,8 +868,8 @@
         ],
         [
           33,
-          12,
-          133,
+          14,
+          125,
           5
         ],
         [
@@ -881,17 +881,15 @@
       ],
       "self_citation_rates": {
         "biological": 0.711,
-        "social": 0.727
+        "social": 0.706
       },
-      "cross_discipline_index": 28.2,
-      "isolated_disciplines": [
-        "social"
-      ],
+      "cross_discipline_index": 29.1,
+      "isolated_disciplines": [],
       "strongest_bridges": [
         {
           "source_discipline": "social",
           "target_discipline": "biological",
-          "citation_share": 0.18,
+          "citation_share": 0.186,
           "count": 33
         },
         {
@@ -909,8 +907,8 @@
         {
           "source_discipline": "social",
           "target_discipline": "psychological",
-          "citation_share": 0.066,
-          "count": 12
+          "citation_share": 0.079,
+          "count": 14
         },
         {
           "source_discipline": "biological",
@@ -921,12 +919,12 @@
         {
           "source_discipline": "social",
           "target_discipline": "philosophical",
-          "citation_share": 0.027,
+          "citation_share": 0.028,
           "count": 5
         }
       ],
-      "resolved_reference_edges": 408,
-      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 710 unclassified reference edges excluded."
+      "resolved_reference_edges": 402,
+      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 716 unclassified reference edges excluded."
     },
     "bps_overall": null,
     "bps_by_discipline": {},
@@ -1016,7 +1014,7 @@
       "full_text_count": 13,
       "disciplines_covered": 6,
       "disciplines_well_covered": 4,
-      "resolved_reference_edges": 408,
+      "resolved_reference_edges": 402,
       "has_global_timeline": true,
       "is_audited": false
     },

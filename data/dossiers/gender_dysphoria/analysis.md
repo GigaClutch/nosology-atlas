@@ -5,12 +5,12 @@ name: "Gender Dysphoria / Gender Incongruence"
 run_id: "wave0_gender_dysph"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 67.6
-approach_cohesion_index: 53.3
-research_depth_score: 59.6
+cross_discipline_index: 62.9
+approach_cohesion_index: 47.4
+research_depth_score: 59.5
 research_depth_tier: "Moderate"
 weird_pct: 90.5
-generated_from_sha256: "e00baf6bd97e8dac9b9ed85c562c64595f8b77e9183059e4111d3cda0f734abd"
+generated_from_sha256: "7d788737c12d7af0db256d59427e417c2131d9a14023d0de6cd5df7309ddc517"
 computed_at: "2026-12-28T21:28:46.525962+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-28T21:28:46.525962+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 59.6 / 100 (Moderate) |
+| Research Depth Score | 59.5 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 67.6 / 100 (272 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.3 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.9 / 100 (251 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 90.5% WEIRD / 9.5% Non-WEIRD |
 

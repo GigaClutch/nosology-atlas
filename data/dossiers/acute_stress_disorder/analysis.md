@@ -5,12 +5,12 @@ name: "Acute Stress Disorder"
 run_id: "survey_acute_stress"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 58.6
-approach_cohesion_index: 47.1
-research_depth_score: 70.0
+cross_discipline_index: 57.8
+approach_cohesion_index: 46.7
+research_depth_score: 70.1
 research_depth_tier: "Substantial"
 weird_pct: 83.1
-generated_from_sha256: "f666370d4d4df7418b55a970b20dc40a2729ee8d73b035acf8af57034b293733"
+generated_from_sha256: "d9ba364b9c7599eeae8d868c542024053c782b228c648d472e9ddae1fa0908d2"
 computed_at: "2026-12-29T14:32:14.655351+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:32:14.655351+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.4%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 70.0 / 100 (Substantial) |
+| Research Depth Score | 70.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 58.6 / 100 (87 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.1 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 57.8 / 100 (90 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 46.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.1% WEIRD / 16.9% Non-WEIRD |
 

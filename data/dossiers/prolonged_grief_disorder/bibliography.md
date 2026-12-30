@@ -5,14 +5,14 @@ name: "Prolonged Grief Disorder"
 paper_count: 268
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "6e719b160b6055cb50012207c67412b93bf2f0649b33702a7c3ea774619c1aa9"
+generated_from_sha256: "db6297ec5a5799a0410df8f215bf38ea979339d906a722a4617dc5b6954f5106"
 ---
 
 # Prolonged Grief Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **268** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (111) {#psychiatry}
+## Psychiatry & Clinical Medicine (110) {#psychiatry}
 
 - **`P-8DF7246A4B`** Prigerson HG, Horowitz MJ, Jacobs SC et al. (2009). *Prolonged grief disorder: Psychometric validation of criteria proposed for DSM-V and ICD-11*. PLoS medicine · 1114 cites · `10.1371/journal.pmed.1000121` ([Source](https://doi.org/10.1371/journal.pmed.1000121))
 - **`P-8BD12CC794`** Prigerson HG, Maciejewski PK, Reynolds CF 3rd et al. (1995). *Inventory of Complicated Grief: a scale to measure maladaptive symptoms of loss*. Psychiatry research · 932 cites · `10.1016/0165-1781(95)02757-2` ([Source](https://doi.org/10.1016/0165-1781(95)02757-2))
@@ -56,7 +56,6 @@ Total verified works: **268** · Extracted: **0** · Open-access full texts: **2
 - **`P-AA94AC7B63`** Prigerson HG, Kakarala S, Gang J et al. (2021). *History and Status of Prolonged Grief Disorder as a Psychiatric Diagnosis*. Annual review of clinical psychology · 117 cites · `10.1146/annurev-clinpsy-081219-093600` ([Source](https://doi.org/10.1146/annurev-clinpsy-081219-093600))
 - **`P-F04086D870`** Lenferink LIM, Eisma MC, Smid GE et al. (2022). *Valid measurement of DSM-5 persistent complex bereavement disorder and DSM-5-TR and ICD-11 prolonged grief disorder: The Traumatic Grief Inventory-Self Report Plus (TGI-SR+)*. Comprehensive psychiatry · 115 cites · `10.1016/j.comppsych.2021.152281` ([Source](https://doi.org/10.1016/j.comppsych.2021.152281))
 - **`P-11E2DC855D`** Reed GM, First MB, Billieux J et al. (2022). *Emerging experience with selected new categories in the ICD-11: complex PTSD, prolonged grief disorder, gaming disorder, and compulsive sexual behaviour disorder*. World psychiatry : official journal of the World Psychiatric Association (WPA) · 112 cites · `10.1002/wps.20960` ([Source](https://doi.org/10.1002/wps.20960))
-- **`P-05F3A20A30`** Hallford DJ, Austin DW, Takano K et al. (2018). *Psychopathology and episodic future thinking: A systematic review and meta-analysis of specificity and episodic detail*. Behaviour research and therapy · 111 cites · `10.1016/j.brat.2018.01.003` ([Source](https://doi.org/10.1016/j.brat.2018.01.003))
 - **`P-CA19886005`** Ashford MT, Olander EK, Ayers S (2016). *Computer- or web-based interventions for perinatal mental health: A systematic review*. Journal of affective disorders · 110 cites · `10.1016/j.jad.2016.02.057` ([Source](https://doi.org/10.1016/j.jad.2016.02.057))
 - **`P-E37E68033E`** Mayland CR, Harding AJE, Preston N et al. (2020). *Supporting Adults Bereaved Through COVID-19: A Rapid Review of the Impact of Previous Pandemics on Grief and Bereavement*. Journal of pain and symptom management · 109 cites · `10.1016/j.jpainsymman.2020.05.012` ([Source](https://doi.org/10.1016/j.jpainsymman.2020.05.012))
 - **`P-8E394175B4`** Ito M, Nakajima S, Fujisawa D et al. (2012). *Brief measure for screening complicated grief: reliability and discriminant validity*. PloS one · 108 cites · `10.1371/journal.pone.0031209` ([Source](https://doi.org/10.1371/journal.pone.0031209))
@@ -169,8 +168,9 @@ Total verified works: **268** · Extracted: **0** · Open-access full texts: **2
 - **`P-5F2D39C7A8`** Goveas JS, Hwang G, Blair NP et al. (2026). *Prolonged grief disorder in later life: advancing our understanding of biopsychosocial mechanisms to guide future personalized interventions*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 5 cites · `10.1038/s41386-026-02329-x` ([Source](https://doi.org/10.1038/s41386-026-02329-x))
 - **`P-2C189E6E43`** Donaldson ZR, Shear MK (2024). *Neurobiology and treatment advances for prolonged grief disorder*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 5 cites · `10.1038/s41386-023-01663-8` ([Source](https://doi.org/10.1038/s41386-023-01663-8))
 
-## Clinical Psychology (51) {#clinical_psychology}
+## Clinical Psychology (53) {#clinical_psychology}
 
+- **`P-533E4237ED`** Robinaugh DJ, Millner AJ, McNally RJ (2016). *Identifying highly influential nodes in the complicated grief network*. Journal of abnormal psychology · 1342 cites · `10.1037/abn0000181` ([Source](https://doi.org/10.1037/abn0000181))
 - **`P-B466DDE769`** Stroebe M, Schut H, Stroebe W (2007). *Health outcomes of bereavement*. Lancet (London, England) · 1018 cites · `10.1016/s0140-6736(07)61816-9` ([Source](https://doi.org/10.1016/s0140-6736(07)61816-9))
 - **`P-6384432433`** Stroebe M, Schut H (1999). *The dual process model of coping with bereavement: rationale and description*. Death studies · 877 cites · `10.1080/074811899201046` ([Source](https://doi.org/10.1080/074811899201046))
 - **`P-E2C1E39533`** Davidson JE, Jones C, Bienvenu OJ (2012). *Family response to critical illness: postintensive care syndrome-family*. Critical care medicine · 654 cites · `10.1097/ccm.0b013e318236ebf9` ([Source](https://doi.org/10.1097/ccm.0b013e318236ebf9))
@@ -191,6 +191,7 @@ Total verified works: **268** · Extracted: **0** · Open-access full texts: **2
 - **`P-8AD46C130F`** Buur C, Zachariae R, Komischke-Konnerup KB et al. (2024). *Risk factors for prolonged grief symptoms: A systematic review and meta-analysis*. Clinical psychology review · 127 cites · `10.1016/j.cpr.2023.102375` ([Source](https://doi.org/10.1016/j.cpr.2023.102375))
 - **`P-E23B736AA8`** Eisma MC, Boelen PA, van den Bout J et al. (2015). *Internet-Based Exposure and Behavioral Activation for Complicated Grief and Rumination: A Randomized Controlled Trial*. Behavior therapy · 124 cites · `10.1016/j.beth.2015.05.007` ([Source](https://doi.org/10.1016/j.beth.2015.05.007))
 - **`P-A6879FCC6A`** Mason TM, Tofthagen CS, Buck HG (2020). *Complicated Grief: Risk Factors, Protective Factors, and Interventions*. Journal of social work in end-of-life & palliative care · 119 cites · `10.1080/15524256.2020.1745726` ([Source](https://doi.org/10.1080/15524256.2020.1745726))
+- **`P-05F3A20A30`** Hallford DJ, Austin DW, Takano K et al. (2018). *Psychopathology and episodic future thinking: A systematic review and meta-analysis of specificity and episodic detail*. Behaviour research and therapy · 111 cites · `10.1016/j.brat.2018.01.003` ([Source](https://doi.org/10.1016/j.brat.2018.01.003))
 - **`P-47D26BD755`** Eisma MC, Tamminga A (2020). *Grief Before and During the COVID-19 Pandemic: Multiple Group Comparisons*. Journal of pain and symptom management · 106 cites · `10.1016/j.jpainsymman.2020.10.004` ([Source](https://doi.org/10.1016/j.jpainsymman.2020.10.004))
 - **`P-7A28910E74`** Schmidt M, Azoulay E (2012). *Having a loved one in the ICU:  the forgotten family*. Current opinion in critical care · 106 cites · `10.1097/mcc.0b013e328357f141` ([Source](https://doi.org/10.1097/mcc.0b013e328357f141))
 - **`P-109C58A50F`** Lechner L, Bolman C, van Dalen A (2007). *Definite involuntary childlessness: associations between coping, social support and psychological distress*. Human reproduction (Oxford, England) · 104 cites · `10.1093/humrep/del327` ([Source](https://doi.org/10.1093/humrep/del327))
@@ -297,9 +298,8 @@ Total verified works: **268** · Extracted: **0** · Open-access full texts: **2
 - **`P-951AF49DE3`** Killikelly C, Zhou N, Merzhvynska M et al. (2020). *Development of the international prolonged grief disorder scale for the ICD-11: Measurement of core symptoms and culture items adapted for chinese and german-speaking samples*. Journal of affective disorders · 91 cites · `10.1016/j.jad.2020.08.057` ([Source](https://doi.org/10.1016/j.jad.2020.08.057))
 - **`P-C82AF9B873`** Mazza A, Maercker A, Forstmeier S et al. (2025). *Toward Centrality Evaluation of Yearning Symptoms for Prolonged Grief Disorder: A Cross-Cultural Approach*. Psychopathology · 10 cites · `10.1159/000541321` ([Source](https://doi.org/10.1159/000541321))
 
-## Philosophy of Psychiatry (13) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (12) {#philosophy_of_psychiatry}
 
-- **`P-533E4237ED`** Robinaugh DJ, Millner AJ, McNally RJ (2016). *Identifying highly influential nodes in the complicated grief network*. Journal of abnormal psychology · 1342 cites · `10.1037/abn0000181` ([Source](https://doi.org/10.1037/abn0000181))
 - **`P-375D11A46B`** Neimeyer RA, Baldwin SA, Gillies J (2006). *Continuing bonds and reconstructing meaning: mitigating complications in bereavement*. Death studies · 205 cites · `10.1080/07481180600848322` ([Source](https://doi.org/10.1080/07481180600848322))
 - **`P-6E02E7C1A6`** Killikelly C, Maercker A (2017). *Prolonged grief disorder for ICD-11: the primacy of clinical utility and international applicability*. European journal of psychotraumatology · 112 cites · `10.1080/20008198.2018.1476441` ([Source](https://doi.org/10.1080/20008198.2018.1476441))
 - **`P-E8D26E7E88`** Henry TR, Robinaugh DJ, Fried EI (2022). *On the Control of Psychological Networks*. Psychometrika · 50 cites · `10.1007/s11336-021-09796-9` ([Source](https://doi.org/10.1007/s11336-021-09796-9))

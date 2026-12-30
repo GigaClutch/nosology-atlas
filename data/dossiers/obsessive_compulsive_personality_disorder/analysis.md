@@ -5,12 +5,12 @@ name: "Obsessive-Compulsive Personality Disorder"
 run_id: "survey_obsessive_co"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 70.1
-approach_cohesion_index: 52.8
+cross_discipline_index: 70.4
+approach_cohesion_index: 53.4
 research_depth_score: 70.5
 research_depth_tier: "Substantial"
 weird_pct: 81.2
-generated_from_sha256: "c72c017dfb2516d8fee1f177da649b198df05263f60b2a8ecb3276cb2029a362"
+generated_from_sha256: "a399d7445df174d91dac8d34297178b4dc75d8b8cd8f200c106d8810303f745d"
 computed_at: "2026-12-29T14:24:45.324206+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:24:45.324206+00:00"
 | Research Depth Score | 70.5 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.1 / 100 (197 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 52.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 70.4 / 100 (206 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 81.2% WEIRD / 18.8% Non-WEIRD |
 

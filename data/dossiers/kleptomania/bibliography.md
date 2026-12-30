@@ -5,17 +5,16 @@ name: "Kleptomania"
 paper_count: 44
 extracted_count: 0
 full_text_count: 13
-generated_from_sha256: "ed1826586d0f20649f3a8adea0d3434be93e2ccd7ea51da7caef128790718667"
+generated_from_sha256: "f3106399a9da4c6f996fd439b64cfd20ad7d44cd1bcfe2d479d07d08aa9460f7"
 ---
 
 # Kleptomania — Verified Bibliography & Source Catalog
 
 Total verified works: **44** · Extracted: **0** · Open-access full texts: **13**
 
-## Psychiatry & Clinical Medicine (24) {#psychiatry}
+## Psychiatry & Clinical Medicine (23) {#psychiatry}
 
 - **`P-A6FADA13C4`** Darrel A. Regier, Emily A. Kuhl, David J. Kupfer (2013). *The DSM‐5: Classification and criteria changes*. World Psychiatry · 1587 cites · `10.1002/wps.20050` ([Source](https://doi.org/10.1002/wps.20050))
-- **`P-35AFC58512`** David Watson (2005). *Rethinking the mood and anxiety disorders: A quantitative hierarchical model for DSM-V.*. Journal of Abnormal Psychology · 1544 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-6AA917816B`** Nathan Andrew Shapira, Mary C. Lessig, Toby D. Goldsmith et al. (2003). *Problematic internet use: Proposed classification and diagnostic criteria*. Depression and Anxiety · 1183 cites · `10.1002/da.10094` ([Source](https://doi.org/10.1002/da.10094))
 - **`P-88A3071DA8`** Björn Hofvander, Richard Delorme, Pauline Chaste et al. (2009). *Psychiatric and psychosocial problems in adults with normal-intelligence autism spectrum disorders*. BMC Psychiatry · 1036 cites · `10.1186/1471-244x-9-35` ([Source](https://doi.org/10.1186/1471-244x-9-35))
 - **`P-6EB4B5918E`** Geoffrey M. Reed, Michael B. First, Cary S. Kogan et al. (2019). *Innovations and changes in the ICD‐11 classification of mental, behavioural and neurodevelopmental disorders*. World Psychiatry · 1028 cites · `10.1002/wps.20611` ([Source](https://doi.org/10.1002/wps.20611))
@@ -52,8 +51,9 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **13
 
 - **`P-2D564B66D9`** O J Bienvenu, J F Samuels, L A Wuyek et al. (2012). *Is obsessive-compulsive disorder an anxiety disorder, and what, if any, are spectrum conditions? A family study perspective*. Psychological medicine · 115 cites · `10.1017/s0033291711000742` ([Source](https://doi.org/10.1017/s0033291711000742))
 
-## Clinical Psychology (4) {#clinical_psychology}
+## Clinical Psychology (5) {#clinical_psychology}
 
+- **`P-35AFC58512`** David Watson (2005). *Rethinking the mood and anxiety disorders: A quantitative hierarchical model for DSM-V.*. Journal of Abnormal Psychology · 1544 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-6505D2B445`** Roman Kotov, Robert Frank Krueger, David Watson et al. (2021). *The Hierarchical Taxonomy of Psychopathology (HiTOP): A Quantitative Nosology Based on Consensus of Evidence*. Annual Review of Clinical Psychology · 716 cites · `10.1146/annurev-clinpsy-081219-093304` ([Source](https://doi.org/10.1146/annurev-clinpsy-081219-093304))
 - **`P-1A46F447A3`** Jutta Stoffers‐Winterling, Birgit Völlm, Gerta Rücker et al. (2012). *Psychological therapies for people with borderline personality disorder*. Cochrane Database of Systematic Reviews · 641 cites · `10.1002/14651858.cd005652.pub2` ([Source](https://doi.org/10.1002/14651858.cd005652.pub2))
 - **`P-89389B8905`** Isaac Meyer Marks (1990). *Behavioural (non‐chemical) addictions*. British Journal of Addiction · 605 cites · `10.1111/j.1360-0443.1990.tb01618.x` ([Source](https://doi.org/10.1111/j.1360-0443.1990.tb01618.x))

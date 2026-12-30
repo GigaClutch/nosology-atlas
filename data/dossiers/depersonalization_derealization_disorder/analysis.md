@@ -5,12 +5,12 @@ name: "Depersonalization/Derealization Disorder"
 run_id: "survey_depersonaliz"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 48.8
-approach_cohesion_index: 38.4
-research_depth_score: 68.1
+cross_discipline_index: 48.9
+approach_cohesion_index: 38.5
+research_depth_score: 68.5
 research_depth_tier: "Moderate"
 weird_pct: 80.0
-generated_from_sha256: "2e4db29b1d9e6e98d5d858dea08ad4fe61775db9b6fabc799ba3ab1c3eaa70c4"
+generated_from_sha256: "85e467f1f4d692c10770650c0d9632cee47276a599c345145ca2e00c67fe4f77"
 computed_at: "2026-12-29T14:35:25.215728+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:35:25.215728+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (11.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 68.1 / 100 (Moderate) |
+| Research Depth Score | 68.5 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 48.8 / 100 (125 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 48.9 / 100 (135 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.5 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 80.0% WEIRD / 20.0% Non-WEIRD |
 

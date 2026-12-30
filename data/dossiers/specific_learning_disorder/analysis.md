@@ -5,12 +5,12 @@ name: "Specific Learning Disorder"
 run_id: "survey_specific_lea"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.5
-approach_cohesion_index: 49.2
-research_depth_score: 74.1
+cross_discipline_index: 64.4
+approach_cohesion_index: 48.6
+research_depth_score: 74.0
 research_depth_tier: "Substantial"
 weird_pct: 88.3
-generated_from_sha256: "e8b083a8680725d9740448eaef661b99960075508acf8f4f1075074765864b9a"
+generated_from_sha256: "04f9e634019120bef0de6530138be435adf21897485ac5bb96f524e766b74d2c"
 computed_at: "2026-12-29T10:04:36.287392+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T10:04:36.287392+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (6.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 74.1 / 100 (Substantial) |
+| Research Depth Score | 74.0 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 65.5 / 100 (821 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 64.4 / 100 (800 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 88.3% WEIRD / 11.7% Non-WEIRD |
 

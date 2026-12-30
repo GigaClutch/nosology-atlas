@@ -5,14 +5,14 @@ name: "Social Anxiety Disorder"
 paper_count: 297
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "3566ce195b2626e253d25dac6f5593f2e3e480aa463cbdb46f9c692862009523"
+generated_from_sha256: "3dd66a3bc8fd0aadbbd3f670cff7d42564354939ec0411e4885a47a93c9b5ed3"
 ---
 
 # Social Anxiety Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **297** · Extracted: **44** · Open-access full texts: **31**
 
-## Psychiatry & Clinical Medicine (105) {#psychiatry}
+## Psychiatry & Clinical Medicine (103) {#psychiatry}
 
 ### `P-1A70B782DC` Schedule for Affective Disorders and Schizophrenia for School-Age Children-Present and Lifetime Version (K-SADS-PL): Initial Reliability and Validity Data
 *Joan Kaufman, Boris B. Birmaher, David A. Brent, Uma Rao et al.* (1997). **Journal of the American Academy of Child & Adolescent Psychiatry**. Abstract · 10829 citations · DOI: `10.1097/00004583-199707000-00021` — [Source](https://doi.org/10.1097/00004583-199707000-00021)
@@ -153,7 +153,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 > “The four themes were Complexity & severity, External circumstances, Attitudes & coping and Cognitive ability & reflection level.” *(verified verbatim)*
 > “The results indicated that the therapists experience group CBT as an intervention that requires certain prerequisites of the patients” *(verified verbatim)*
 
-### Additional Surveyed Works (87)
+### Additional Surveyed Works (85)
 
 - **`P-5583E8CBCE`** Emily A. Simonoff, Andrew R. Pickles, Tony Charman et al. (2008). *Psychiatric Disorders in Children With Autism Spectrum Disorders: Prevalence, Comorbidity, and Associated Factors in a Population-Derived Sample*. Journal of the American Academy of Child & Adolescent Psychiatry · 4196 cites · `10.1097/chi.0b013e318179964f` ([Source](https://doi.org/10.1097/chi.0b013e318179964f))
 - **`P-E53F8EC208`** Carmen P. McLean, Anu Asnaani, Brett T. Litz et al. (2011). *Gender differences in anxiety disorders: Prevalence, course of illness, comorbidity and burden of illness*. Journal of Psychiatric Research · 3188 cites · `10.1016/j.jpsychires.2011.03.006` ([Source](https://doi.org/10.1016/j.jpsychires.2011.03.006))
@@ -164,7 +164,6 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-E3ECC77BC0`** Stefan G. Hoffman, Jasper A. J. Smits (2008). *Cognitive-Behavioral Therapy for Adult Anxiety Disorders: A Meta-Analysis of Randomized Placebo-Controlled Trials*. The Journal of Clinical Psychiatry · 1925 cites · `10.4088/jcp.v69n0415` ([Source](https://doi.org/10.4088/jcp.v69n0415))
 - **`P-C22A4D3374`** Francisca J. A. van Steensel, Susan Maria Bögels, Sean G. Perrin (2011). *Anxiety Disorders in Children and Adolescents with Autistic Spectrum Disorders: A Meta-Analysis*. Clinical Child and Family Psychology Review · 1835 cites · `10.1007/s10567-011-0097-0` ([Source](https://doi.org/10.1007/s10567-011-0097-0))
 - **`P-903D2C75E0`** Jessie C. Anderson, S Williams, R McGee et al. (1987). *DSM-III Disorders in Preadolescent Children: Prevalence in a Large Sample From the General Population*. Archives of General Psychiatry · 1824 cites · `10.1001/archpsyc.1987.01800130081010` ([Source](https://doi.org/10.1001/archpsyc.1987.01800130081010))
-- **`P-35AFC58512`** David Watson (2005). *Rethinking the mood and anxiety disorders: A quantitative hierarchical model for DSM-V.*. Journal of Abnormal Psychology · 1545 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-D9E69419B5`** Walter H. Kaye, Cynthia Marie Bulik, Laura Marie Thornton et al. (2004). *Comorbidity of Anxiety Disorders With Anorexia and Bulimia Nervosa*. American Journal of Psychiatry · 1525 cites · `10.1176/appi.ajp.161.12.2215` ([Source](https://doi.org/10.1176/appi.ajp.161.12.2215))
 - **`P-D524CF5C8F`** John A. Chalmers, Daniel S. Quintana, Maree J. Abbott et al. (2014). *Anxiety Disorders are Associated with Reduced Heart Rate Variability: A Meta-Analysis*. Frontiers in Psychiatry · 1412 cites · `10.3389/fpsyt.2014.00080` ([Source](https://doi.org/10.3389/fpsyt.2014.00080))
 - **`P-B677F9768E`** John Russell David (1966). *Delayed hypersensitivity in vitro: its mediation by cell-free substances formed by lymphoid cell-antigen interaction.*. Proceedings of the National Academy of Sciences · 1375 cites · `10.1073/pnas.56.1.72` ([Source](https://doi.org/10.1073/pnas.56.1.72))
@@ -239,7 +238,6 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-BB3E8E5A5E`** C Lochner, S Seedat, C Allgulander et al. (2010). *Childhood trauma in adults with social anxiety disorder and panic disorder: a cross-national study*. African journal of psychiatry · 27 cites · `10.4314/ajpsy.v13i5.63103` ([Source](https://doi.org/10.4314/ajpsy.v13i5.63103))
 - **`P-BE317AC9CC`** Bianca S Honnekeri, Akhil Goel, Maithili Umate et al. (2017). *Social anxiety and Internet socialization in Indian undergraduate students: An exploratory study*. Asian journal of psychiatry · 23 cites · `10.1016/j.ajp.2017.02.021` ([Source](https://doi.org/10.1016/j.ajp.2017.02.021))
 - **`P-F8961B54A1`** Stefano Pini, Jack D Maser, Liliana Dell'Osso et al. (2006). *Social anxiety disorder comorbidity in patients with bipolar disorder: a clinical replication*. Journal of anxiety disorders · 21 cites · `10.1016/j.janxdis.2006.03.006` ([Source](https://doi.org/10.1016/j.janxdis.2006.03.006))
-- **`P-3C4B8F561A`** Lars-Göran Öst, Rio Cederlund, Lena Reuterskiöld (2015). *Behavioral treatment of social phobia in youth: does parent education training improve the outcome?*. Behaviour research and therapy · 18 cites · `10.1016/j.brat.2015.02.001` ([Source](https://doi.org/10.1016/j.brat.2015.02.001))
 - **`P-66A7A2F6AF`** Kari A O Tikkinen, Jarno Rutanen, Allen Frances et al. (2019). *Public, health professional and legislator perspectives on the concept of psychiatric disease: a population-based survey*. BMJ open · 9 cites · `10.1136/bmjopen-2018-024265` ([Source](https://doi.org/10.1136/bmjopen-2018-024265))
 - **`P-0DF0CEFF36`** Tamara E Rosen, Matthew D Lerner (2018). *Error-related brain activity and anxiety symptoms in youth with autism spectrum disorder*. Autism research : official journal of the International Society for Autism Research · 7 cites · `10.1002/aur.1898` ([Source](https://doi.org/10.1002/aur.1898))
 
@@ -352,7 +350,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-C142E6B811`** Cope Feurer, Jagan Jimmy, Runa Bhaumik et al. (2022). *Anterior cingulate cortex activation during attentional control as a transdiagnostic marker of psychotherapy response: a randomized clinical trial*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 16 cites · `10.1038/s41386-021-01211-2` ([Source](https://doi.org/10.1038/s41386-021-01211-2))
 - **`P-1046A19DA5`** Kerry B O'Leary, Jeffrey S Khan (2024). *Pharmacotherapy for Anxiety Disorders*. The Psychiatric clinics of North America · 9 cites · `10.1016/j.psc.2024.04.012` ([Source](https://doi.org/10.1016/j.psc.2024.04.012))
 
-## Clinical Psychology (57) {#clinical_psychology}
+## Clinical Psychology (59) {#clinical_psychology}
 
 ### `P-A29B77ED04` Rethinking Rumination
 *Susan Nolen–Hoeksema, Blair E. Wisco, Sonja Lyubomirsky* (2008). **Perspectives on Psychological Science**. Abstract · 7250 citations · DOI: `10.1111/j.1745-6924.2008.00088.x` — [Source](https://doi.org/10.1111/j.1745-6924.2008.00088.x)
@@ -395,7 +393,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - *evidence quality replication:* Comparing 40 socially anxious, 41 OCD, and 42 non-anxious participants showed no group differences in affective forecasting accuracy, suggesting affective forecasting deficits do not uniquely drive SAD phenomenology.
 > “The results of our study suggest that affective forecasting is unlikely to contribute to the phenomenology of OCD or social anxiety disorder.” *(verified verbatim)*
 
-### Additional Surveyed Works (51)
+### Additional Surveyed Works (53)
 
 - **`P-EA0FFF9339`** Martin M. Antony, Peter J. Bieling, Brian J. Cox et al. (1998). *Psychometric properties of the 42-item and 21-item versions of the Depression Anxiety Stress Scales in clinical groups and a community sample.*. Psychological Assessment · 5913 cites · `10.1037/1040-3590.10.2.176` ([Source](https://doi.org/10.1037/1040-3590.10.2.176))
 - **`P-A9AD5EF03A`** Ronald M. Rapee, Richard G. Heimberg (1997). *A cognitive-behavioral model of anxiety in social phobia*. Behaviour Research and Therapy · 3934 cites · `10.1016/s0005-7967(97)00022-3` ([Source](https://doi.org/10.1016/s0005-7967(97)00022-3))
@@ -407,6 +405,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-A6A64B62B0`** Paul Martin Salkovskis, Katharine A. Rimes, Hilary M. C. Warwick et al. (2002). *The Health Anxiety Inventory: development and validation of scales for the measurement of health anxiety and hypochondriasis*. Psychological Medicine · 1701 cites · `10.1017/s0033291702005822` ([Source](https://doi.org/10.1017/s0033291702005822))
 - **`P-5BF2FC52EC`** John T. Walkup, Anne Marie Albano, John C. Piacentini et al. (2008). *Cognitive Behavioral Therapy, Sertraline, or a Combination in Childhood Anxiety*. New England Journal of Medicine · 1635 cites · `10.1056/nejmoa0804633` ([Source](https://doi.org/10.1056/nejmoa0804633))
 - **`P-DC52019C07`** Timothy A. Brown, Bruce F. Chorpita, David Harrison Barlow (1998). *Structural relationships among dimensions of the DSM-IV anxiety and mood disorders and dimensions of negative affect, positive affect, and autonomic arousal.*. Journal of Abnormal Psychology · 1621 cites · `10.1037/0021-843x.107.2.179` ([Source](https://doi.org/10.1037/0021-843x.107.2.179))
+- **`P-35AFC58512`** David Watson (2005). *Rethinking the mood and anxiety disorders: A quantitative hierarchical model for DSM-V.*. Journal of Abnormal Psychology · 1545 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-43BCAC42FA`** Gavin Andrews, Pim J. Cuijpers, Michelle G. Craske et al. (2010). *Computer Therapy for the Anxiety and Depressive Disorders Is Effective, Acceptable and Practical Health Care: A Meta-Analysis*. PLoS ONE · 1544 cites · `10.1371/journal.pone.0013196` ([Source](https://doi.org/10.1371/journal.pone.0013196))
 - **`P-EEECB89A3E`** Andrew C Butler, Jason E Chapman, Evan M Forman et al. (2006). *The empirical status of cognitive-behavioral therapy: a review of meta-analyses*. Clinical psychology review · 1416 cites · `10.1016/j.cpr.2005.07.003` ([Source](https://doi.org/10.1016/j.cpr.2005.07.003))
 - **`P-24E1F41A22`** Paula Maria Barrett, Mark R. Dadds, Ronald M. Rapee (1996). *Family treatment of childhood anxiety: A controlled trial.*. Journal of Consulting and Clinical Psychology · 1303 cites · `10.1037/0022-006x.64.2.333` ([Source](https://doi.org/10.1037/0022-006x.64.2.333))
@@ -442,6 +441,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-2694F4FC95`** Helena S Johnson, Heidi M Inderbitzen-Nolan, Emily R Anderson (2006). *The Social Phobia Inventory: validity and reliability in an adolescent community sample*. Psychological assessment · 42 cites · `10.1037/1040-3590.18.3.269` ([Source](https://doi.org/10.1037/1040-3590.18.3.269))
 - **`P-487F6C3192`** Erik Forsell, Nils Hentati Isacsson, Kerstin Blom et al. (2020). *Predicting treatment failure in regular care Internet-Delivered Cognitive Behavior Therapy for depression and anxiety using only weekly symptom measures.*. Journal of Consulting and Clinical Psychology · 39 cites · `10.1037/ccp0000462` ([Source](https://doi.org/10.1037/ccp0000462))
 - **`P-CD9CE944C9`** Naama Rozen, Idan M Aderka (2023). *Emotions in social anxiety disorder: A review*. Journal of anxiety disorders · 38 cites · `10.1016/j.janxdis.2023.102696` ([Source](https://doi.org/10.1016/j.janxdis.2023.102696))
+- **`P-3C4B8F561A`** Lars-Göran Öst, Rio Cederlund, Lena Reuterskiöld (2015). *Behavioral treatment of social phobia in youth: does parent education training improve the outcome?*. Behaviour research and therapy · 18 cites · `10.1016/j.brat.2015.02.001` ([Source](https://doi.org/10.1016/j.brat.2015.02.001))
 - **`P-D561944B04`** Jörg Wiltink, Jürgen Hoyer, Manfred E Beutel et al. (2016). *Do Patient Characteristics Predict Outcome of Psychodynamic Psychotherapy for Social Anxiety Disorder?*. PloS one · 16 cites · `10.1371/journal.pone.0147165` ([Source](https://doi.org/10.1371/journal.pone.0147165))
 - **`P-EFAA5BAB69`** Andrea R Ashbaugh, Keera N Fishman, Stephanie A Houle-Johnson (2019). *Intrusive social images in individuals with high and low social anxiety: a multi-method analysis*. Behavioural and cognitive psychotherapy · 12 cites · `10.1017/s1352465819000043` ([Source](https://doi.org/10.1017/s1352465819000043))
 - **`P-9693327FE8`** Justin W Weeks, Andrew R Menatti, Ashley N Howell (2015). *Psychometric evaluation of the Concerns of Social Reprisal Scale: Further explicating the roots of fear of positive evaluation*. Journal of anxiety disorders · 9 cites · `10.1016/j.janxdis.2015.06.008` ([Source](https://doi.org/10.1016/j.janxdis.2015.06.008))
@@ -449,7 +449,7 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-DBFBCB9D9C`** Fiona L Challacombe, Laura Potts, Ben Carter et al. (2021). *Optimising psychological treatment for Anxiety DisordErs in Pregnancy (ADEPT): study protocol for a feasibility trial of time-intensive CBT versus weekly CBT*. Pilot and feasibility studies · 5 cites · `10.1186/s40814-021-00838-8` ([Source](https://doi.org/10.1186/s40814-021-00838-8))
 - **`P-8CC2CFED8C`** Dana A Satir, David M Goodman, Rebecca M Shingleton et al. (2011). *Alliance-focused therapy for anorexia nervosa: integrative relational and behavioral change treatments in a single-case experimental design*. Psychotherapy (Chicago, Ill.) · 3 cites · `10.1037/a0026216` ([Source](https://doi.org/10.1037/a0026216))
 
-## Cognitive Psychology & Science (4) {#cognitive_psychology}
+## Cognitive Psychology & Science (3) {#cognitive_psychology}
 
 ### `P-056DB1285C` Attentional Bias Modification for Social Anxiety Disorder: What do Patients Think and Why does it Matter?
 *Jennie M Kuckertz, Casey A Schofield, Elise M Clerkin, Jennifer Primack et al.* (2019). **Behavioural and cognitive psychotherapy**. Abstract · 16 citations · DOI: `10.1017/s1352465818000231` — [Source](https://doi.org/10.1017/s1352465818000231)
@@ -459,11 +459,10 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 > “Moreover, quantitative data suggested that patients' perceptions of the program predicted symptom reduction as well as change in attentional bias.” *(verified verbatim)*
 > “our qualitative data suggest that ABM needs major modifications before it will be an acceptable and credible treatment more broadly.” *(verified verbatim)*
 
-### Additional Surveyed Works (3)
+### Additional Surveyed Works (2)
 
 - **`P-6A3D7AC13A`** Johan W.S. Vlaeyen, Ank M. J. Kole-Snijders, Ruben G. B. Boeren et al. (1995). *Fear of movement/(re)injury in chronic low back pain and its relation to behavioral performance*. Pain · 3010 cites · `10.1016/0304-3959(94)00279-n` ([Source](https://doi.org/10.1016/0304-3959(94)00279-n))
 - **`P-125ABB3286`** Philippe R. Goldin, James J. Gross (2010). *Effects of mindfulness-based stress reduction (MBSR) on emotion regulation in social anxiety disorder.*. Emotion · 1740 cites · `10.1037/a0018441` ([Source](https://doi.org/10.1037/a0018441))
-- **`P-05794D5F5F`** Alice P Villatoro, Melissa J DuPont-Reyes, Jo C Phelan et al. (2018). *Parental recognition of preadolescent mental health problems: Does stigma matter?*. Social science & medicine (1982) · 45 cites · `10.1016/j.socscimed.2018.09.040` ([Source](https://doi.org/10.1016/j.socscimed.2018.09.040))
 
 ## Developmental Psychology (2) {#developmental_psychology}
 
@@ -612,8 +611,9 @@ Total verified works: **297** · Extracted: **44** · Open-access full texts: **
 - **`P-15EFA49588`** Abhishek Jaiswal, Shubham Manchanda, Vaishali Gautam et al. (2020). *Burden of internet addiction, social anxiety and social phobia among University students, India*. Journal of Family Medicine and Primary Care · 118 cites · `10.4103/jfmpc.jfmpc_360_20` ([Source](https://doi.org/10.4103/jfmpc.jfmpc_360_20))
 - **`P-126CA674B2`** Geke Romijn, Neeltje M. Batelaan, Jeroen Koning et al. (2021). *Acceptability, effectiveness and cost-effectiveness of blended cognitive-behavioural therapy (bCBT) versus face-to-face CBT (ftfCBT) for anxiety disorders in specialised mental health care: A 15-week randomised controlled trial with 1-year follow-up*. PLoS ONE · 68 cites · `10.1371/journal.pone.0259493` ([Source](https://doi.org/10.1371/journal.pone.0259493))
 
-## Sociology (1) {#sociology}
+## Sociology (2) {#sociology}
 
+- **`P-05794D5F5F`** Alice P Villatoro, Melissa J DuPont-Reyes, Jo C Phelan et al. (2018). *Parental recognition of preadolescent mental health problems: Does stigma matter?*. Social science & medicine (1982) · 45 cites · `10.1016/j.socscimed.2018.09.040` ([Source](https://doi.org/10.1016/j.socscimed.2018.09.040))
 - **`P-EC2EF74619`** Michelle Heersink, Nancy L Kocovski, Meagan B MacKenzie et al. (2015). *Social anxiety and its psychosocial impact on the lives of people with epilepsy*. Epilepsy & behavior : E&B · 27 cites · `10.1016/j.yebeh.2015.08.003` ([Source](https://doi.org/10.1016/j.yebeh.2015.08.003))
 
 ## Anthropology & Cross-Cultural (1) {#anthropology}

@@ -5,7 +5,7 @@ name: "Opioid Use Disorder"
 paper_count: 257
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "7e46a7032070bce8ffd26ccf08e4a53f024912856ec00c9090c7228408c86ef3"
+generated_from_sha256: "21065c32d00d21325f33a4e43f82d3cac4f6387289374d91dad782067d928112"
 ---
 
 # Opioid Use Disorder — Verified Bibliography & Source Catalog
@@ -145,7 +145,7 @@ Total verified works: **257** · Extracted: **0** · Open-access full texts: **2
 - **`P-0A6BA7CEE6`** Crowley JJ, Oslin DW, Patkar AA et al. (2003). *A genetic association study of the mu opioid receptor and severe opioid dependence*. Psychiatric genetics · 103 cites · `10.1097/00041444-200309000-00006` ([Source](https://doi.org/10.1097/00041444-200309000-00006))
 - **`P-6EAC5C2A78`** Crist RC, Reiner BC, Berrettini WH (2019). *A review of opioid addiction genetics*. Current opinion in psychology · 102 cites · `10.1016/j.copsyc.2018.07.014` ([Source](https://doi.org/10.1016/j.copsyc.2018.07.014))
 
-## Psychopharmacology (33) {#psychopharmacology}
+## Psychopharmacology (32) {#psychopharmacology}
 
 - **`P-EAA191D101`** Wakeman SE, Larochelle MR, Ameli O et al. (2020). *Comparative Effectiveness of Different Treatment Pathways for Opioid Use Disorder*. JAMA network open · 851 cites · `10.1001/jamanetworkopen.2019.20622` ([Source](https://doi.org/10.1001/jamanetworkopen.2019.20622))
 - **`P-6AC0243EB1`** Bickel WK, Odum AL, Madden GJ (1999). *Impulsivity and cigarette smoking: delay discounting in current, never, and ex-smokers*. Psychopharmacology · 793 cites · `10.1007/pl00005490` ([Source](https://doi.org/10.1007/pl00005490))
@@ -160,7 +160,6 @@ Total verified works: **257** · Extracted: **0** · Open-access full texts: **2
 - **`P-08A503C298`** Huhn AS, Dunn KE (2017). *Why aren't physicians prescribing more buprenorphine?*. Journal of substance abuse treatment · 227 cites · `10.1016/j.jsat.2017.04.005` ([Source](https://doi.org/10.1016/j.jsat.2017.04.005))
 - **`P-209001B795`** Corder G, Doolen S, Donahue RR et al. (2013). *Constitutive μ-opioid receptor activity leads to long-term endogenous analgesia and dependence*. Science (New York, N.Y.) · 227 cites · `10.1126/science.1239403` ([Source](https://doi.org/10.1126/science.1239403))
 - **`P-D87010FFD9`** Haney M, Spealman R (2008). *Controversies in translational research: drug self-administration*. Psychopharmacology · 227 cites · `10.1007/s00213-008-1079-x` ([Source](https://doi.org/10.1007/s00213-008-1079-x))
-- **`P-47F7483BF2`** Veilleux JC, Colvin PJ, Anderson J et al. (2010). *A review of opioid dependence treatment: pharmacological and psychosocial interventions to treat opioid addiction*. Clinical psychology review · 208 cites · `10.1016/j.cpr.2009.10.006` ([Source](https://doi.org/10.1016/j.cpr.2009.10.006))
 - **`P-41115A916D`** Gonzalez JP, Brogden RN (1988). *Naltrexone. A review of its pharmacodynamic and pharmacokinetic properties and therapeutic efficacy in the management of opioid dependence*. Drugs · 199 cites · `10.2165/00003495-198835030-00002` ([Source](https://doi.org/10.2165/00003495-198835030-00002))
 - **`P-707DB3266B`** Hämmig R, Kemter A, Strasser J et al. (2016). *Use of microdoses for induction of buprenorphine treatment with overlapping full opioid agonist use: the Bernese method*. Substance abuse and rehabilitation · 173 cites · `10.2147/sar.s109919` ([Source](https://doi.org/10.2147/sar.s109919))
 - **`P-000F086687`** Shulman M, Wai JM, Nunes EV (2019). *Buprenorphine Treatment for Opioid Use Disorder: An Overview*. CNS drugs · 168 cites · `10.1007/s40263-019-00637-z` ([Source](https://doi.org/10.1007/s40263-019-00637-z))
@@ -181,12 +180,13 @@ Total verified works: **257** · Extracted: **0** · Open-access full texts: **2
 - **`P-7886684844`** Moningka H, Lichenstein S, Worhunsky PD et al. (2019). *Can neuroimaging help combat the opioid epidemic? A systematic review of clinical and pharmacological challenge fMRI studies with recommendations for future research*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 69 cites · `10.1038/s41386-018-0232-4` ([Source](https://doi.org/10.1038/s41386-018-0232-4))
 - **`P-FDC3F4849F`** Desta Z, El-Boraie A, Gong L et al. (2021). *PharmVar GeneFocus: CYP2B6*. Clinical pharmacology and therapeutics · 67 cites · `10.1002/cpt.2166` ([Source](https://doi.org/10.1002/cpt.2166))
 
-## Clinical Psychology (10) {#clinical_psychology}
+## Clinical Psychology (11) {#clinical_psychology}
 
 - **`P-76B8CEF6A4`** Guy GP Jr, Zhang K, Bohm MK et al. (2017). *Vital Signs: Changes in Opioid Prescribing in the United States, 2006-2015*. MMWR. Morbidity and mortality weekly report · 883 cites · `10.15585/mmwr.mm6626a4` ([Source](https://doi.org/10.15585/mmwr.mm6626a4))
 - **`P-5F411EA4E3`** Jones HE, Kaltenbach K, Heil SH et al. (2010). *Neonatal abstinence syndrome after methadone or buprenorphine exposure*. The New England journal of medicine · 667 cites · `10.1056/nejmoa1005359` ([Source](https://doi.org/10.1056/nejmoa1005359))
 - **`P-598ACA3994`** Garland EL, Manusov EG, Froeliger B et al. (2014). *Mindfulness-oriented recovery enhancement for chronic pain and prescription opioid misuse: results from an early-stage randomized controlled trial*. Journal of consulting and clinical psychology · 268 cites · `10.1037/a0035798` ([Source](https://doi.org/10.1037/a0035798))
 - **`P-106AC768CA`** Samples H, Williams AR, Olfson M et al. (2018). *Risk factors for discontinuation of buprenorphine treatment for opioid use disorders in a multi-state sample of Medicaid enrollees*. Journal of substance abuse treatment · 217 cites · `10.1016/j.jsat.2018.09.001` ([Source](https://doi.org/10.1016/j.jsat.2018.09.001))
+- **`P-47F7483BF2`** Veilleux JC, Colvin PJ, Anderson J et al. (2010). *A review of opioid dependence treatment: pharmacological and psychosocial interventions to treat opioid addiction*. Clinical psychology review · 208 cites · `10.1016/j.cpr.2009.10.006` ([Source](https://doi.org/10.1016/j.cpr.2009.10.006))
 - **`P-6A4B371A55`** Faggiano F, Vigna-Taglianti F, Versino E et al. (2003). *Methadone maintenance at different dosages for opioid dependence*. The Cochrane database of systematic reviews · 202 cites · `10.1002/14651858.cd002208` ([Source](https://doi.org/10.1002/14651858.cd002208))
 - **`P-741377053D`** Haffajee RL, Bohnert ASB, Lagisetty PA (2018). *Policy Pathways to Address Provider Workforce Barriers to Buprenorphine Treatment*. American journal of preventive medicine · 198 cites · `10.1016/j.amepre.2017.12.022` ([Source](https://doi.org/10.1016/j.amepre.2017.12.022))
 - **`P-0FC221E9A6`** Mattick RP, Ali R, White JM et al. (2003). *Buprenorphine versus methadone maintenance therapy: a randomized double-blind trial with 405 opioid-dependent patients*. Addiction (Abingdon, England) · 188 cites · `10.1046/j.1360-0443.2003.00335.x` ([Source](https://doi.org/10.1046/j.1360-0443.2003.00335.x))

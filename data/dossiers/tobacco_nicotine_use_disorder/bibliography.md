@@ -5,7 +5,7 @@ name: "Tobacco / Nicotine Use Disorder"
 paper_count: 302
 extracted_count: 44
 full_text_count: 22
-generated_from_sha256: "fbbf3b7ca4542c51ae15ed5c800563981d96743bb3db9d039da2b5ddf5dfedf9"
+generated_from_sha256: "86bfc1c5daa25c04af9925457aa581ba32aacebbe5a37f8ece3b7c3274a9debe"
 ---
 
 # Tobacco / Nicotine Use Disorder — Verified Bibliography & Source Catalog

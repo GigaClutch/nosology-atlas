@@ -5,14 +5,14 @@ name: "Bulimia Nervosa"
 paper_count: 306
 extracted_count: 44
 full_text_count: 31
-generated_from_sha256: "b2b7e9a04ef6fced8486b6c53dbf2015b2406aef6e9567240e644b5b6eab8a0f"
+generated_from_sha256: "b6e8cf049e073b26292a700c2841d912375327fa17e1ef4b5ff285a634d23505"
 ---
 
 # Bulimia Nervosa — Verified Bibliography & Source Catalog
 
 Total verified works: **306** · Extracted: **44** · Open-access full texts: **31**
 
-## Psychiatry & Clinical Medicine (117) {#psychiatry}
+## Psychiatry & Clinical Medicine (116) {#psychiatry}
 
 ### `P-FE08BD579D` Global, regional, and national burden of 12 mental disorders in 204 countries and territories, 1990–2019: a systematic analysis for the Global Burden of Disease Study 2019
 *Unknown authors* (2022). **The Lancet Psychiatry**. OA Full Text · 8354 citations · DOI: `10.1016/s2215-0366(21)00395-3` — [Source](https://doi.org/10.1016/s2215-0366(21)00395-3)
@@ -107,7 +107,7 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 > “Despite decades of treatment development and testing, a sizable proportion of individuals with BN or BED do not respond to the current evidence-based treatments, highlighting the need for continued research in these domains.” *(verified verbatim)*
 > “Although several evidence-based psychotherapy and psychopharmacological treatment options have been established for adults with BN or BED, there is much less empirical support for the management of these eating disorders among children and adolescents.” *(verified verbatim)*
 
-### Additional Surveyed Works (104)
+### Additional Surveyed Works (103)
 
 - **`P-D9E69419B5`** Kaye WH, Bulik CM, Thornton L et al. (2004). *Comorbidity of anxiety disorders with anorexia and bulimia nervosa*. The American journal of psychiatry · 693 cites · `10.1176/appi.ajp.161.12.2215` ([Source](https://doi.org/10.1176/appi.ajp.161.12.2215))
 - **`P-57F401D855`** Treasure J, Duarte TA, Schmidt U (2020). *Eating disorders*. Lancet (London, England) · 663 cites · `10.1016/s0140-6736(20)30059-3` ([Source](https://doi.org/10.1016/s0140-6736(20)30059-3))
@@ -169,7 +169,6 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 - **`P-302EB586BA`** Marsh R, Steinglass JE, Gerber AJ et al. (2009). *Deficient activity in the neural systems that mediate self-regulatory control in bulimia nervosa*. Archives of general psychiatry · 147 cites · `10.1001/archgenpsychiatry.2008.504` ([Source](https://doi.org/10.1001/archgenpsychiatry.2008.504))
 - **`P-EA2F37AE52`** Bulik CM, Klump KL, Thornton L et al. (2004). *Alcohol use disorder comorbidity in eating disorders: a multicenter study*. The Journal of clinical psychiatry · 146 cites · `10.4088/jcp.v65n0718` ([Source](https://doi.org/10.4088/jcp.v65n0718))
 - **`P-B051C19652`** Marsh R, Maia TV, Peterson BS (2009). *Functional disturbances within frontostriatal circuits across multiple childhood psychopathologies*. The American journal of psychiatry · 139 cites · `10.1176/appi.ajp.2009.08091354` ([Source](https://doi.org/10.1176/appi.ajp.2009.08091354))
-- **`P-65A41A017F`** Fairburn CG, Cooper Z, Bohn K et al. (2007). *The severity and status of eating disorder NOS: implications for DSM-V*. Behaviour research and therapy · 137 cites · `10.1016/j.brat.2007.01.010` ([Source](https://doi.org/10.1016/j.brat.2007.01.010))
 - **`P-C93F00283D`** Kutz AM, Marsh AG, Gunderson CG et al. (2020). *Eating Disorder Screening: a Systematic Review and Meta-analysis of Diagnostic Test Characteristics of the SCOFF*. Journal of general internal medicine · 125 cites · `10.1007/s11606-019-05478-6` ([Source](https://doi.org/10.1007/s11606-019-05478-6))
 - **`P-89D8638836`** Lock J, Garrett A, Beenhakker J et al. (2011). *Aberrant brain activation during a response inhibition task in adolescent eating disorder subtypes*. The American journal of psychiatry · 125 cites · `10.1176/appi.ajp.2010.10010056` ([Source](https://doi.org/10.1176/appi.ajp.2010.10010056))
 - **`P-07A9ECC2DA`** Bulik CM, Prescott CA, Kendler KS (2001). *Features of childhood sexual abuse and the development of psychiatric and substance use disorders*. The British journal of psychiatry : the journal of mental science · 125 cites · `10.1192/bjp.179.5.444` ([Source](https://doi.org/10.1192/bjp.179.5.444))
@@ -306,7 +305,7 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 - **`P-2B5F34462B`** Carr MM, Wiedemann AA, Macdonald-Gagnon G et al. (2021). *Impulsivity and compulsivity in binge eating disorder: A systematic review of behavioral studies*. Progress in neuro-psychopharmacology & biological psychiatry · 57 cites · `10.1016/j.pnpbp.2021.110318` ([Source](https://doi.org/10.1016/j.pnpbp.2021.110318))
 - **`P-AE676AD3EF`** Rodan SC, Bryant E, Le A et al. (2023). *Pharmacotherapy, alternative and adjunctive therapies for eating disorders: findings from a rapid review*. Journal of eating disorders · 37 cites · `10.1186/s40337-023-00833-9` ([Source](https://doi.org/10.1186/s40337-023-00833-9))
 
-## Clinical Psychology (44) {#clinical_psychology}
+## Clinical Psychology (46) {#clinical_psychology}
 
 ### `P-A29B77ED04` Rethinking Rumination
 *Susan Nolen–Hoeksema, Blair E. Wisco, Sonja Lyubomirsky* (2008). **Perspectives on Psychological Science**. Abstract · 7250 citations · DOI: `10.1111/j.1745-6924.2008.00088.x` — [Source](https://doi.org/10.1111/j.1745-6924.2008.00088.x)
@@ -350,7 +349,7 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 - *lived experience epistemic:* Across 13 studies of maternal eating disorders and breastfeeding, total breastfeeding duration was mixed but affected mothers consistently reported heightened negative experiences and emotional distress, with insufficient evidence on initiation or exclusivity.
 > “The findings on total duration of BF between mothers with and without EDs were mixed, but women with EDs showed more negative experiences and emotional problems during BF.” *(verified verbatim)*
 
-### Additional Surveyed Works (38)
+### Additional Surveyed Works (40)
 
 - **`P-A7511C0AE9`** Fairburn CG, Cooper Z, Shafran R (2003). *Cognitive behaviour therapy for eating disorders: a "transdiagnostic" theory and treatment*. Behaviour research and therapy · 1912 cites · `10.1016/s0005-7967(02)00088-8` ([Source](https://doi.org/10.1016/s0005-7967(02)00088-8))
 - **`P-EEECB89A3E`** Butler AC, Chapman JE, Forman EM et al. (2006). *The empirical status of cognitive-behavioral therapy: a review of meta-analyses*. Clinical psychology review · 1416 cites · `10.1016/j.cpr.2005.07.003` ([Source](https://doi.org/10.1016/j.cpr.2005.07.003))
@@ -361,6 +360,7 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 - **`P-8683240D7F`** Stice E, Telch CF, Rizvi SL (2000). *Development and validation of the Eating Disorder Diagnostic Scale: a brief self-report measure of anorexia, bulimia, and binge-eating disorder*. Psychological assessment · 393 cites · `10.1037//1040-3590.12.2.123` ([Source](https://doi.org/10.1037//1040-3590.12.2.123))
 - **`P-A21E6C334D`** Stice E, Gau JM, Rohde P et al. (2017). *Risk factors that predict future onset of each DSM-5 eating disorder: Predictive specificity in high-risk adolescent females*. Journal of abnormal psychology · 384 cites · `10.1037/abn0000219` ([Source](https://doi.org/10.1037/abn0000219))
 - **`P-DFC81DF269`** Smyth JM, Wonderlich SA, Heron KE et al. (2007). *Daily and momentary mood and stress are associated with binge eating and vomiting in bulimia nervosa patients in the natural environment*. Journal of consulting and clinical psychology · 378 cites · `10.1037/0022-006x.75.4.629` ([Source](https://doi.org/10.1037/0022-006x.75.4.629))
+- **`P-F40FDFD635`** Lavender JM, Wonderlich SA, Engel SG et al. (2015). *Dimensions of emotion dysregulation in anorexia nervosa and bulimia nervosa: A conceptual review of the empirical literature*. Clinical psychology review · 367 cites · `10.1016/j.cpr.2015.05.010` ([Source](https://doi.org/10.1016/j.cpr.2015.05.010))
 - **`P-A103CE64E7`** Shafran R, Cooper Z, Fairburn CG (2002). *Clinical perfectionism: a cognitive-behavioural analysis*. Behaviour research and therapy · 360 cites · `10.1016/s0005-7967(01)00059-6` ([Source](https://doi.org/10.1016/s0005-7967(01)00059-6))
 - **`P-2AAC9C75D5`** Wilson GT, Grilo CM, Vitousek KM (2007). *Psychological treatment of eating disorders*. The American psychologist · 321 cites · `10.1037/0003-066x.62.3.199` ([Source](https://doi.org/10.1037/0003-066x.62.3.199))
 - **`P-33BA0E85A4`** Vitousek K, Watson S, Wilson GT (1998). *Enhancing motivation for change in treatment-resistant eating disorders*. Clinical psychology review · 319 cites · `10.1016/s0272-7358(98)00012-9` ([Source](https://doi.org/10.1016/s0272-7358(98)00012-9))
@@ -373,6 +373,7 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 - **`P-4E93CC0B0A`** Grilo CM, Hrabosky JI, White MA et al. (2008). *Overvaluation of shape and weight in binge eating disorder and overweight controls: refinement of a diagnostic construct*. Journal of abnormal psychology · 149 cites · `10.1037/0021-843x.117.2.414` ([Source](https://doi.org/10.1037/0021-843x.117.2.414))
 - **`P-15F5980CAB`** Pearson CM, Wonderlich SA, Smith GT (2015). *A risk and maintenance model for bulimia nervosa: From impulsive action to compulsive behavior*. Psychological review · 141 cites · `10.1037/a0039268` ([Source](https://doi.org/10.1037/a0039268))
 - **`P-CD983D637D`** Linardon J, Fairburn CG, Fitzsimmons-Craft EE et al. (2017). *The empirical status of the third-wave behaviour therapies for the treatment of eating disorders: A systematic review*. Clinical psychology review · 139 cites · `10.1016/j.cpr.2017.10.005` ([Source](https://doi.org/10.1016/j.cpr.2017.10.005))
+- **`P-65A41A017F`** Fairburn CG, Cooper Z, Bohn K et al. (2007). *The severity and status of eating disorder NOS: implications for DSM-V*. Behaviour research and therapy · 137 cites · `10.1016/j.brat.2007.01.010` ([Source](https://doi.org/10.1016/j.brat.2007.01.010))
 - **`P-108C317685`** Schaefer LM, Smith KE, Anderson LM et al. (2020). *The role of affect in the maintenance of binge-eating disorder: Evidence from an ecological momentary assessment study*. Journal of abnormal psychology · 130 cites · `10.1037/abn0000517` ([Source](https://doi.org/10.1037/abn0000517))
 - **`P-620E39D222`** Smith KE, Mason TB, Lavender JM (2018). *Rumination and eating disorder psychopathology: A meta-analysis*. Clinical psychology review · 124 cites · `10.1016/j.cpr.2018.03.004` ([Source](https://doi.org/10.1016/j.cpr.2018.03.004))
 - **`P-5DAE2A21C8`** Kerr-Gaffney J, Harrison A, Tchanturia K (2018). *Social anxiety in the eating disorders: a systematic review and meta-analysis*. Psychological medicine · 104 cites · `10.1017/s0033291718000752` ([Source](https://doi.org/10.1017/s0033291718000752))
@@ -622,7 +623,7 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 
 - **`P-81C2C05AC4`** Keel PK, Klump KL (2003). *Are eating disorders culture-bound syndromes? Implications for conceptualizing their etiology*. Psychological bulletin · 197 cites · `10.1037/0033-2909.129.5.747` ([Source](https://doi.org/10.1037/0033-2909.129.5.747))
 
-## Philosophy of Psychiatry (4) {#philosophy_of_psychiatry}
+## Philosophy of Psychiatry (3) {#philosophy_of_psychiatry}
 
 ### `P-2B5E3B1F9C` Agency (Stanford Encyclopedia of Philosophy)
 *Schlosser, Markus* (2015). **Stanford Encyclopedia of Philosophy**. OA Full Text · 0 citations — [Source](https://plato.stanford.edu/entries/agency/)
@@ -637,9 +638,8 @@ Total verified works: **306** · Extracted: **44** · Open-access full texts: **
 > “One way to characterize it is to say that many bodies, including our own, can appear to us from the outside but only our own body appears to us from the inside .” *(verified verbatim)*
 > “They thus assume a unified account for bodily awareness, as if it made no difference whether one feels pain, touch or hunger, while remaining relatively vague of their precise definition.” *(verified verbatim)*
 
-### Additional Surveyed Works (2)
+### Additional Surveyed Works (1)
 
-- **`P-F40FDFD635`** Lavender JM, Wonderlich SA, Engel SG et al. (2015). *Dimensions of emotion dysregulation in anorexia nervosa and bulimia nervosa: A conceptual review of the empirical literature*. Clinical psychology review · 367 cites · `10.1016/j.cpr.2015.05.010` ([Source](https://doi.org/10.1016/j.cpr.2015.05.010))
 - **`P-991361FC2F`** Tchanturia K, Harrison A, Davies H et al. (2011). *Cognitive flexibility and clinical severity in eating disorders*. PloS one · 165 cites · `10.1371/journal.pone.0020462` ([Source](https://doi.org/10.1371/journal.pone.0020462))
 
 ## Lived Experience & Mad Studies (1) {#lived_experience}

@@ -5,12 +5,12 @@ name: "Non-Suicidal Self-Injury Disorder"
 run_id: "wave0_nonsuicidal_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 73.5
-approach_cohesion_index: 65.9
+cross_discipline_index: 68.8
+approach_cohesion_index: 63.2
 research_depth_score: 51.0
 research_depth_tier: "Moderate"
 weird_pct: 77.5
-generated_from_sha256: "2875df2b59791cccafac2f1e17ff7e9aa180e755a84f7ab079684bd6124fafed"
+generated_from_sha256: "6e2d04a94f15b38140dcddf81a0a8f59baebfe1e6642ed774aca8cfe9a245ea8"
 computed_at: "2026-12-29T08:51:59.739345+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:51:59.739345+00:00"
 | Research Depth Score | 51.0 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 73.5 / 100 (472 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 65.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.8 / 100 (468 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 63.2 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 77.5% WEIRD / 22.5% Non-WEIRD |
 

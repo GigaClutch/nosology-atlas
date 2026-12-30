@@ -10,7 +10,7 @@ approach_cohesion_index: 26.6
 research_depth_score: 72.5
 research_depth_tier: "Substantial"
 weird_pct: 91.2
-generated_from_sha256: "20bf0ae57e705410a1c7ad9945735006f7a716f044d2f9625b2ece596224adac"
+generated_from_sha256: "67eec01c3ac1903c621c1fbe04d9e4a5471c44d440ea32d32813e5a39ca2be02"
 computed_at: "2026-12-29T14:34:52.721284+00:00"
 ---
 

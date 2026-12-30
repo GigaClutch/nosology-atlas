@@ -5,12 +5,12 @@ name: "Opioid Use Disorder"
 run_id: "survey_opioid_use_d"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 60.5
-approach_cohesion_index: 26.1
+cross_discipline_index: 61.8
+approach_cohesion_index: 30.9
 research_depth_score: 70.1
 research_depth_tier: "Substantial"
 weird_pct: 98.7
-generated_from_sha256: "5498d2a1b7e4e9eebe3d2b65b8d282a784136bec7302cd3ed49ad70ee071f965"
+generated_from_sha256: "1f2a9554803a587ebd3515b9ed9c7c1243302d4f1829b2806e886e3380d118aa"
 computed_at: "2026-12-29T14:38:01.739077+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:38:01.739077+00:00"
 | Research Depth Score | 70.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 60.5 / 100 (119 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 26.1 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 61.8 / 100 (123 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 30.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 98.7% WEIRD / 1.3% Non-WEIRD |
 

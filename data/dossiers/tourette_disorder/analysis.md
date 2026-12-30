@@ -5,12 +5,12 @@ name: "Tourette's Disorder"
 run_id: "wave0_tourette_dis"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 60.7
-approach_cohesion_index: 29.6
+cross_discipline_index: 60.6
+approach_cohesion_index: 29.4
 research_depth_score: 58.5
 research_depth_tier: "Moderate"
 weird_pct: 85.0
-generated_from_sha256: "aa4d5cbe59c701f64acd81f8067a4f16d2edaac7104d437bf7dde6d8e7fdf661"
+generated_from_sha256: "2fa738e467e16ccd4313857e54e2f1f48d9e28618f0dc4f4ae16338c52dd84d9"
 computed_at: "2026-12-28T21:27:26.273647+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:27:26.273647+00:00"
 | Research Depth Score | 58.5 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 60.7 / 100 (703 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 29.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 60.6 / 100 (703 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 29.4 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 85.0% WEIRD / 15.0% Non-WEIRD |
 

@@ -5,14 +5,14 @@ name: "Depersonalization/Derealization Disorder"
 paper_count: 177
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "245bc3fc2da887f8a543ce303ff45b0c4686901f4623db7b75c4c5177c6f0c6d"
+generated_from_sha256: "aa565e508c319ee5ff41aaa0bad569ae8ab9d4bef93d0d493a903ccabbcfc94e"
 ---
 
 # Depersonalization/Derealization Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **177** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (77) {#psychiatry}
+## Psychiatry & Clinical Medicine (76) {#psychiatry}
 
 - **`P-514540FA78`** Seth AK, Suzuki K, Critchley HD (2011). *An interoceptive predictive coding model of conscious presence*. Frontiers in psychology · 469 cites · `10.3389/fpsyg.2011.00395` ([Source](https://doi.org/10.3389/fpsyg.2011.00395))
 - **`P-468E0E4703`** Sierra M, Berrios GE (2000). *The Cambridge Depersonalization Scale: a new instrument for the measurement of depersonalization*. Psychiatry research · 278 cites · `10.1016/s0165-1781(00)00100-1` ([Source](https://doi.org/10.1016/s0165-1781(00)00100-1))
@@ -72,7 +72,6 @@ Total verified works: **177** · Extracted: **0** · Open-access full texts: **2
 - **`P-E031CB0F1B`** Zheng S, Zhang FX, Shum HPH et al. (2024). *Unraveling the brain dynamics of Depersonalization-Derealization Disorder: a dynamic functional network connectivity analysis*. BMC psychiatry · 5 cites · `10.1186/s12888-024-06096-1` ([Source](https://doi.org/10.1186/s12888-024-06096-1))
 - **`P-8E0912CB6B`** Büetiger JR, Hubl D, Kupferschmid S et al. (2020). *Trapped in a Glass Bell Jar: Neural Correlates of Depersonalization and Derealization in Subjects at Clinical High-Risk of Psychosis and Depersonalization-Derealization Disorder*. Frontiers in psychiatry · 3 cites · `10.3389/fpsyt.2020.535652` ([Source](https://doi.org/10.3389/fpsyt.2020.535652))
 - **`P-5894EAC7E5`** Yu G, Chang KF, Shih IT (2022). *An exploration of the antecedents and mechanisms causing athletes' stress and twisties symptom*. Heliyon · 2 cites · `10.1016/j.heliyon.2022.e11040` ([Source](https://doi.org/10.1016/j.heliyon.2022.e11040))
-- **`P-3714DC5763`** Duran E (2021). *Diagnostic slippage: Medical uncertainty and engaged patienthood in the case of atypical disorders*. Social science & medicine (1982) · 2 cites · `10.1016/j.socscimed.2021.114054` ([Source](https://doi.org/10.1016/j.socscimed.2021.114054))
 - **`P-D87B53487B`** Patrikelis P, Konstantakopoulos G, Messinis L et al. (2021). *Adaptive immersive Virtual Environments as a treatment for depersonalization disorder*. Psychiatrike = Psychiatriki · 2 cites · `10.22365/jpsych.2021.032` ([Source](https://doi.org/10.22365/jpsych.2021.032))
 - **`P-5EBC2326B7`** Sutar R, Chaturvedi SK (2020). *Symptom profile and diagnostic utility of depersonalization-derealization disorder: A retrospective critical review from India*. Indian journal of psychiatry · 2 cites · `10.4103/psychiatry.indianjpsychiatry_347_19` ([Source](https://doi.org/10.4103/psychiatry.indianjpsychiatry_347_19))
 - **`P-C302C9CE9E`** Simeon D, Stein DJ, Hollander E (1995). *Depersonalization disorder and self-injurious behavior*. The Journal of clinical psychiatry · 2 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/7713864/))
@@ -196,6 +195,10 @@ Total verified works: **177** · Extracted: **0** · Open-access full texts: **2
 - **`P-21D9E94A3E`** Wilkhoo HS, Islam AW, Reji F et al. (2024). *Depersonalization-Derealization Disorder: Etiological Mechanism, Diagnosis and Management*. Discoveries (Craiova, Romania) · 3 cites · `10.15190/d.2024.09` ([Source](https://doi.org/10.15190/d.2024.09))
 - **`P-88F94C7227`** Seddigh R (2021). *Dissociative Disorder in the Iranian Culture: The Lawless Utopia*. Iranian journal of psychiatry · 1 cites · `10.18502/ijps.v16i4.7234` ([Source](https://doi.org/10.18502/ijps.v16i4.7234))
 - **`P-1001A4F3CB`** Bahrami Z, Naghsh A, Saghebi A (2025). *The Frequency of Dissociative Disorders Among Women Who Experienced Physical Domestic Violence and Were Referred to the Mashhad Department of Forensic Medicine In 2024*. Journal of family & reproductive health · 0 cites · `10.18502/jfrh.v19i4.21076` ([Source](https://doi.org/10.18502/jfrh.v19i4.21076))
+
+## Sociology (1) {#sociology}
+
+- **`P-3714DC5763`** Duran E (2021). *Diagnostic slippage: Medical uncertainty and engaged patienthood in the case of atypical disorders*. Social science & medicine (1982) · 2 cites · `10.1016/j.socscimed.2021.114054` ([Source](https://doi.org/10.1016/j.socscimed.2021.114054))
 
 ## Anthropology & Cross-Cultural (1) {#anthropology}
 

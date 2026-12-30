@@ -5,12 +5,12 @@ name: "Monomania (Historical Construct)"
 run_id: "wave0_monomania_hi"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 72.7
+cross_discipline_index: 73.5
 approach_cohesion_index: 45.6
-research_depth_score: 56.1
+research_depth_score: 56.4
 research_depth_tier: "Moderate"
 weird_pct: 83.9
-generated_from_sha256: "1c82b7a0cb2156a4b5daa26d077ebef00a0e6c1ee1122d707813bfbf30c242f4"
+generated_from_sha256: "1bf11b5e93930a0dbbaebde25145b9c8a2727fdeb460b3b96cfbe0a15112c91d"
 computed_at: "2026-12-29T08:54:40.332073+00:00"
 ---
 
@@ -24,10 +24,10 @@ computed_at: "2026-12-29T08:54:40.332073+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 12 (29.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 56.1 / 100 (Moderate) |
+| Research Depth Score | 56.4 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 72.7 / 100 (388 resolved links) |
+| Interdisciplinary Cohesion (17 Disciplines) | 73.5 / 100 (377 resolved links) |
 | Cross-Approach Cohesion (4 Epistemic Approaches) | 45.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 83.9% WEIRD / 16.1% Non-WEIRD |

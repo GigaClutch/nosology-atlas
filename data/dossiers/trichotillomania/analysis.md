@@ -5,12 +5,12 @@ name: "Trichotillomania (Hair-Pulling Disorder)"
 run_id: "survey_trichotillom"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 73.4
-approach_cohesion_index: 41.6
-research_depth_score: 73.4
+cross_discipline_index: 69.8
+approach_cohesion_index: 40.1
+research_depth_score: 73.6
 research_depth_tier: "Substantial"
 weird_pct: 80.2
-generated_from_sha256: "1665c79f766e1b6126502da247fa32bb39caa3241e148840800035e806ae8c87"
+generated_from_sha256: "04339a276778461570f21da9d5dbe91f43b0bae83f73ee11e23b002b337b0459"
 computed_at: "2026-12-29T14:34:24.885872+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:34:24.885872+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 73.4 / 100 (Substantial) |
+| Research Depth Score | 73.6 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 73.4 / 100 (522 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 69.8 / 100 (603 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 80.2% WEIRD / 19.8% Non-WEIRD |
 

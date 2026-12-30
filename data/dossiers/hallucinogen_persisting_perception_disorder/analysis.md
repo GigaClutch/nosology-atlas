@@ -5,12 +5,12 @@ name: "Hallucinogen Persisting Perception Disorder"
 run_id: "wave0_hallucinogen"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 50.3
-approach_cohesion_index: 18.6
+cross_discipline_index: 49.7
+approach_cohesion_index: 17.7
 research_depth_score: 55.1
 research_depth_tier: "Moderate"
 weird_pct: 97.4
-generated_from_sha256: "b295d50bc0d4b63d39ca7f2961db90005f52740fb73824cc71c9334b77fdbe49"
+generated_from_sha256: "6600fd0971b5d36b534af6eaff5f734c1f6726e1eccd000636a36157f1625cad"
 computed_at: "2026-12-28T21:31:30.531319+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:31:30.531319+00:00"
 | Research Depth Score | 55.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 50.3 / 100 (517 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 18.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 49.7 / 100 (513 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 17.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 97.4% WEIRD / 2.6% Non-WEIRD |
 

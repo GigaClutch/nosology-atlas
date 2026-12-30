@@ -5,14 +5,14 @@ name: "Orthorexia Nervosa"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "c540ac6f22346149975ce36a3ddaddfbc4e3131ab5e0bb6ccd74e97377521902"
+generated_from_sha256: "c47d33a6f76aa6c37a9d11376767bbf834114d24ecbc43f635852c629faf42cc"
 ---
 
 # Orthorexia Nervosa — Verified Bibliography & Source Catalog
 
 Total verified works: **44** · Extracted: **0** · Open-access full texts: **14**
 
-## Psychiatry & Clinical Medicine (25) {#psychiatry}
+## Psychiatry & Clinical Medicine (24) {#psychiatry}
 
 - **`P-B6D5746BDD`** Nancy S. Koven, Alexandra W. Abry (2015). *The clinical basis of orthorexia nervosa: emerging perspectives*. Neuropsychiatric Disease and Treatment · 809 cites · `10.2147/ndt.s61665` ([Source](https://doi.org/10.2147/ndt.s61665))
 - **`P-D590CD4F25`** Kim Rounsefell, Simone Jane Gibson, Siân Alexandra McLean et al. (2019). *Social media, body image and food choices in healthy young adults: A mixed methods systematic review*. Nutrition & Dietetics · 801 cites · `10.1111/1747-0080.12581` ([Source](https://doi.org/10.1111/1747-0080.12581))
@@ -32,7 +32,6 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-D81BA6ABBC`** Amanda K Greene, Hannah N Norling, Lisa M Brownstone et al. (2023). *Visions of recovery: a cross-diagnostic examination of eating disorder pro-recovery communities on TikTok*. Journal of eating disorders · 12 cites · `10.1186/s40337-023-00827-7` ([Source](https://doi.org/10.1186/s40337-023-00827-7))
 - **`P-61A7F3A470`** Aleksandra M Rogowska, Aleksandra Kwaśnicka, Dominika Ochnik (2021). *Development and Validation of the Test of Orthorexia Nervosa (TON-17)*. Journal of clinical medicine · 11 cites · `10.3390/jcm10081637` ([Source](https://doi.org/10.3390/jcm10081637))
 - **`P-C72AA4BC38`** Mika White, Rachel Berry, Aditi Sharma et al. (2021). *A qualitative investigation of Orthorexia Nervosa among U.S. college students: Characteristics and sociocultural influences*. Appetite · 11 cites · `10.1016/j.appet.2021.105168` ([Source](https://doi.org/10.1016/j.appet.2021.105168))
-- **`P-55BFDB4BB3`** Amy A Ross Arguedas (2020). *"Can naughty be healthy?": Healthism and its discontents in news coverage of orthorexia nervosa*. Social science & medicine (1982) · 9 cites · `10.1016/j.socscimed.2020.112784` ([Source](https://doi.org/10.1016/j.socscimed.2020.112784))
 - **`P-B061B359F5`** Dominik Olejniczak, Dorota Bugajec, Mariusz Panczyk et al. (2017). *Analysis concerning nutritional behaviors in the context of the risk of orthorexia*. Neuropsychiatric disease and treatment · 9 cites · `10.2147/ndt.s129660` ([Source](https://doi.org/10.2147/ndt.s129660))
 - **`P-97155B9D48`** Yana Zemlyanskaya, Martina Valente, Elena V Syurina (2022). *Orthorexia nervosa and Instagram: exploring the Russian-speaking conversation around #opтopeкcия*. Eating and weight disorders : EWD · 8 cites · `10.1007/s40519-021-01230-4` ([Source](https://doi.org/10.1007/s40519-021-01230-4))
 - **`P-B6E4024906`** Lorenzo Moccia, Maria Benedetta Anesini, Tommaso Callovini et al. (2025). *Understanding Orthorexia Nervosa: A Systematic Review of Meta-analytical Findings*. Current nutrition reports · 6 cites · `10.1007/s13668-025-00714-4` ([Source](https://doi.org/10.1007/s13668-025-00714-4))
@@ -69,9 +68,10 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-034614F76A`** Giuseppe Logrieco, Maria Rosaria Marchili, Marco Roversi et al. (2021). *The Paradox of Tik Tok Anti-Pro-Anorexia Videos: How Social Media Can Promote Non-Suicidal Self-Injury and Anorexia*. International Journal of Environmental Research and Public Health · 166 cites · `10.3390/ijerph18031041` ([Source](https://doi.org/10.3390/ijerph18031041))
 - **`P-3410B9671C`** Piotr Karniej, Jesús Pérez, Raúl Juárez-Vela et al. (2023). *Orthorexia nervosa in gay men-the result of a spanish-polish eating disorders study*. BMC public health · 11 cites · `10.1186/s12889-022-14943-7` ([Source](https://doi.org/10.1186/s12889-022-14943-7))
 
-## Sociology (1) {#sociology}
+## Sociology (2) {#sociology}
 
 - **`P-14CF1661AB`** Martina Valente, Tomris Cesuroglu, Nanon Labrie et al. (2022). *"When Are We Going to Hold Orthorexia to the Same Standard as Anorexia and Bulimia?" Exploring the Medicalization Process of Orthorexia Nervosa on Twitter*. Health communication · 13 cites · `10.1080/10410236.2021.1875558` ([Source](https://doi.org/10.1080/10410236.2021.1875558))
+- **`P-55BFDB4BB3`** Amy A Ross Arguedas (2020). *"Can naughty be healthy?": Healthism and its discontents in news coverage of orthorexia nervosa*. Social science & medicine (1982) · 9 cites · `10.1016/j.socscimed.2020.112784` ([Source](https://doi.org/10.1016/j.socscimed.2020.112784))
 
 ## Anthropology & Cross-Cultural (1) {#anthropology}
 

@@ -5,12 +5,12 @@ name: "Attention-Deficit/Hyperactivity Disorder"
 run_id: "run_a14cb6ffdfcc"
 validity_index: 74.6
 controversy_index: 92.3
-cross_discipline_index: 70.4
-approach_cohesion_index: 49.6
+cross_discipline_index: 69.2
+approach_cohesion_index: 48.6
 research_depth_score: 99.8
 research_depth_tier: "Comprehensive"
 weird_pct: 88.6
-generated_from_sha256: "d830543f3b9f8da4b0e746ee2de3ebdb745e843f0391fbc48bf6c5eb87eeecc8"
+generated_from_sha256: "cc0bda193c2fff9858b9bb43c64e3981182ba111237c83b51323c80c5527c50c"
 computed_at: "2026-12-29T14:04:34.615896+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:04:34.615896+00:00"
 | Research Depth Score | 99.8 / 100 (Comprehensive) |
 | Corpus Validity Index | 74.6 / 100 |
 | Corpus Controversy Index | 92.3 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.4 / 100 (2142 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 69.2 / 100 (2107 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.6 / 100 |
 | BPS Framing Divergence | 44.8 / 100 |
 | WEIRD Institutional Share | 88.6% WEIRD / 11.4% Non-WEIRD |
 

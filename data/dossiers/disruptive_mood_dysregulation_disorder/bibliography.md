@@ -5,7 +5,7 @@ name: "Disruptive Mood Dysregulation Disorder"
 paper_count: 182
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "156a68b8488b0db7b852b7cb85fca17f4bb79bf0b5d202465b53a27e389feb71"
+generated_from_sha256: "2a1e0221ea1a2740e4653bd812081d07a7c7fbbc5c3253049d51c98195a7196a"
 ---
 
 # Disruptive Mood Dysregulation Disorder — Verified Bibliography & Source Catalog
@@ -147,9 +147,10 @@ Total verified works: **182** · Extracted: **0** · Open-access full texts: **1
 - **`P-65872EFBC6`** Orsolini L, Longo G, Cicolini A et al. (2024). *An expert opinion on the pharmacological interventions for Disruptive Mood Dysregulation Disorder (DMDD)*. Expert opinion on pharmacotherapy · 5 cites · `10.1080/14656566.2024.2303422` ([Source](https://doi.org/10.1080/14656566.2024.2303422))
 - **`P-C8DD6F598A`** Hodgins GE, Winsor K, Barnhill J (2022). *Pharmacotherapy of Disruptive Behaviors in Children with Intellectual Disabilities*. Paediatric drugs · 3 cites · `10.1007/s40272-022-00517-y` ([Source](https://doi.org/10.1007/s40272-022-00517-y))
 
-## Clinical Psychology (11) {#clinical_psychology}
+## Clinical Psychology (12) {#clinical_psychology}
 
 - **`P-6C30857B70`** Brotman MA, Kircanski K, Leibenluft E (2017). *Irritability in Children and Adolescents*. Annual review of clinical psychology · 185 cites · `10.1146/annurev-clinpsy-032816-044941` ([Source](https://doi.org/10.1146/annurev-clinpsy-032816-044941))
+- **`P-49DA49DDB2`** Evans SC, Burke JD, Roberts MC et al. (2017). *Irritability in child and adolescent psychopathology: An integrative review for ICD-11*. Clinical psychology review · 116 cites · `10.1016/j.cpr.2017.01.004` ([Source](https://doi.org/10.1016/j.cpr.2017.01.004))
 - **`P-2565E00367`** Karalunas SL, Gustafsson HC, Fair D et al. (2019). *Do we need an irritable subtype of ADHD? Replication and extension of a promising temperament profile approach to ADHD subtyping*. Psychological assessment · 108 cites · `10.1037/pas0000664` ([Source](https://doi.org/10.1037/pas0000664))
 - **`P-DB9F90CF88`** Dougherty LR, Smith VC, Bufferd SJ et al. (2014). *DSM-5 disruptive mood dysregulation disorder: correlates and predictors in young children*. Psychological medicine · 98 cites · `10.1017/s0033291713003115` ([Source](https://doi.org/10.1017/s0033291713003115))
 - **`P-B5B8223209`** Perepletchikova F, Nathanson D, Axelrod SR et al. (2017). *Randomized Clinical Trial of Dialectical Behavior Therapy for Preadolescent Children With Disruptive Mood Dysregulation Disorder: Feasibility and Outcomes*. Journal of the American Academy of Child and Adolescent Psychiatry · 72 cites · `10.1016/j.jaac.2017.07.789` ([Source](https://doi.org/10.1016/j.jaac.2017.07.789))
@@ -167,10 +168,9 @@ Total verified works: **182** · Extracted: **0** · Open-access full texts: **1
 - **`P-FB5A8CAF86`** Brænden A, Coldevin M, Zeiner P et al. (2024). *Neuropsychological mechanisms of social difficulties in disruptive mood dysregulation disorder versus oppositional defiant disorder*. Child neuropsychology : a journal on normal and abnormal development in childhood and adolescence · 6 cites · `10.1080/09297049.2023.2205632` ([Source](https://doi.org/10.1080/09297049.2023.2205632))
 - **`P-8A1EF7E754`** Özyurt G, Öztürk Y, Tufan AE et al. (2024). *Differential Effects of Disruptive Mood Dysregulation Disorder Comorbidity in Attention Deficit Hyperactivity Disorder on Social Cognition and Empathy*. Journal of attention disorders · 5 cites · `10.1177/10870547231215516` ([Source](https://doi.org/10.1177/10870547231215516))
 
-## Developmental Psychology (16) {#developmental_psychology}
+## Developmental Psychology (15) {#developmental_psychology}
 
 - **`P-77F3087330`** Stringaris A, Vidal-Ribas P, Brotman MA et al. (2018). *Practitioner Review: Definition, recognition, and treatment challenges of irritability in young people*. Journal of child psychology and psychiatry, and allied disciplines · 145 cites · `10.1111/jcpp.12823` ([Source](https://doi.org/10.1111/jcpp.12823))
-- **`P-49DA49DDB2`** Evans SC, Burke JD, Roberts MC et al. (2017). *Irritability in child and adolescent psychopathology: An integrative review for ICD-11*. Clinical psychology review · 116 cites · `10.1016/j.cpr.2017.01.004` ([Source](https://doi.org/10.1016/j.cpr.2017.01.004))
 - **`P-E76C7CC338`** Wiggins JL, Briggs-Gowan MJ, Estabrook R et al. (2018). *Identifying Clinically Significant Irritability in Early Childhood*. Journal of the American Academy of Child and Adolescent Psychiatry · 90 cites · `10.1016/j.jaac.2017.12.008` ([Source](https://doi.org/10.1016/j.jaac.2017.12.008))
 - **`P-73C0BC7D36`** Waxmonsky JG, Waschbusch DA, Belin P et al. (2016). *A Randomized Clinical Trial of an Integrative Group Therapy for Children With Severe Mood Dysregulation*. Journal of the American Academy of Child and Adolescent Psychiatry · 61 cites · `10.1016/j.jaac.2015.12.011` ([Source](https://doi.org/10.1016/j.jaac.2015.12.011))
 - **`P-D95F06B3C9`** Cardinale EM, Freitag GF, Brotman MA et al. (2021). *Phasic Versus Tonic Irritability: Differential Associations With Attention-Deficit/Hyperactivity Disorder Symptoms*. Journal of the American Academy of Child and Adolescent Psychiatry · 50 cites · `10.1016/j.jaac.2020.11.022` ([Source](https://doi.org/10.1016/j.jaac.2020.11.022))

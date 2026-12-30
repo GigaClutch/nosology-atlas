@@ -5,12 +5,12 @@ name: "Premenstrual Dysphoric Disorder"
 run_id: "survey_premenstrual"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 69.3
-approach_cohesion_index: 39.0
+cross_discipline_index: 68.8
+approach_cohesion_index: 40.3
 research_depth_score: 72.2
 research_depth_tier: "Substantial"
 weird_pct: 86.9
-generated_from_sha256: "742670a10793ebbe78a2c54ef9f0fa265bca3fd40823d6677b766926e104fe2c"
+generated_from_sha256: "d215f085748294522239253dffb2cd0ef8d6155028ca10d3b7d68fc8947e703a"
 computed_at: "2026-12-29T14:25:43.689586+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:25:43.689586+00:00"
 | Research Depth Score | 72.2 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 69.3 / 100 (300 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 39.0 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.8 / 100 (298 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.3 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 86.9% WEIRD / 13.1% Non-WEIRD |
 

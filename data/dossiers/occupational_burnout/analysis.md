@@ -5,12 +5,12 @@ name: "Occupational Burnout"
 run_id: "wave0_occupational"
 validity_index: 69.2
 controversy_index: 94.0
-cross_discipline_index: 72.6
-approach_cohesion_index: 42.6
-research_depth_score: 95.6
+cross_discipline_index: 69.0
+approach_cohesion_index: 42.9
+research_depth_score: 95.5
 research_depth_tier: "Comprehensive"
 weird_pct: 76.9
-generated_from_sha256: "31a9c0dff21349b19c80117e7127564afbe861c3c51fd75ce66b88ec3af77508"
+generated_from_sha256: "6d6ab02daeaaf5be12fdd84de930da44ecba18cbe29bcf82dcce4e6770f30d92"
 computed_at: "2026-12-29T14:16:51.887470+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:16:51.887470+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 31 (12.4%) |
 | Median Empirical Sample N | 805 |
-| Research Depth Score | 95.6 / 100 (Comprehensive) |
+| Research Depth Score | 95.5 / 100 (Comprehensive) |
 | Corpus Validity Index | 69.2 / 100 |
 | Corpus Controversy Index | 94.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 72.6 / 100 (223 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 42.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 69.0 / 100 (203 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 42.9 / 100 |
 | BPS Framing Divergence | 48.4 / 100 |
 | WEIRD Institutional Share | 76.9% WEIRD / 23.1% Non-WEIRD |
 

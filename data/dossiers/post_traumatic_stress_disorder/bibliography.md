@@ -5,7 +5,7 @@ name: "Post-Traumatic Stress Disorder"
 paper_count: 293
 extracted_count: 44
 full_text_count: 30
-generated_from_sha256: "d38614f766f7bdf2f6c9d772b2c4dff7cb31f0603ea16d8b1901fdb40e8a7454"
+generated_from_sha256: "396bee41c84f6aee10243d2fb5dcb83fb239dadc715df4a9648dfb644be61e9f"
 ---
 
 # Post-Traumatic Stress Disorder — Verified Bibliography & Source Catalog
@@ -311,7 +311,7 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 - **`P-1CD60E865C`** Christopher A. Legare, Wesley M. Raup‐Konsavage, Kent E. Vrana (2022). *Therapeutic Potential of Cannabis, Cannabidiol, and Cannabinoid-Based Pharmaceuticals*. Pharmacology · 400 cites · `10.1159/000521683` ([Source](https://doi.org/10.1159/000521683))
 - **`P-AF53E9C310`** Chadi G Abdallah, Lynnette A Averill, Teddy J Akiki et al. (2019). *The Neurobiology and Pharmacotherapy of Posttraumatic Stress Disorder*. Annual review of pharmacology and toxicology · 115 cites · `10.1146/annurev-pharmtox-010818-021701` ([Source](https://doi.org/10.1146/annurev-pharmtox-010818-021701))
 
-## Clinical Psychology (62) {#clinical_psychology}
+## Clinical Psychology (63) {#clinical_psychology}
 
 ### `P-1506003620` PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews
 *Matthew James Page, David Moher, Patrick M.M. Bossuyt, Isabelle Boutron et al.* (2021). **BMJ**. OA Full Text · 17030 citations · DOI: `10.1136/bmj.n160` — [Source](https://doi.org/10.1136/bmj.n160)
@@ -370,7 +370,7 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 > “Some estimate that up to 23% of post-9/11 service members have posttraumatic stress disorder (Meyer et al., 2019).” *(verified verbatim)*
 > “Even when service personnel do not meet full criteria for posttraumatic stress disorder (PTSD), they often have trauma symptoms and comorbid depression, anxiety, or substance abuse.” *(verified verbatim)*
 
-### Additional Surveyed Works (54)
+### Additional Surveyed Works (55)
 
 - **`P-3056BF689A`** Chris R. Brewin, Bernice Andrews, John D. Valentine (2000). *Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults.*. Journal of Consulting and Clinical Psychology · 6632 cites · `10.1037/0022-006x.68.5.748` ([Source](https://doi.org/10.1037/0022-006x.68.5.748))
 - **`P-78527C7C53`** Christy A. Blevins, Frank W. Weathers, Margaret Taylor Davis et al. (2015). *The Posttraumatic Stress Disorder Checklist for DSM‐5 (PCL‐5): Development and Initial Psychometric Evaluation*. Journal of Traumatic Stress · 6432 cites · `10.1002/jts.22059` ([Source](https://doi.org/10.1002/jts.22059))
@@ -391,6 +391,7 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 - **`P-FFB416F728`** Chris R. Brewin, Tim Dalgleish, Stephen Joseph (1996). *A dual representation theory of posttraumatic stress disorder.*. Psychological Review · 2388 cites · `10.1037/0033-295x.103.4.670` ([Source](https://doi.org/10.1037/0033-295x.103.4.670))
 - **`P-450E969774`** Laura J. Julian (2011). *Measures of anxiety: State‐Trait Anxiety Inventory (STAI), Beck Anxiety Inventory (BAI), and Hospital Anxiety and Depression Scale‐Anxiety (HADS‐A)*. Arthritis Care & Research · 2312 cites · `10.1002/acr.20561` ([Source](https://doi.org/10.1002/acr.20561))
 - **`P-BCACC369DE`** Matt J. Gray, Brett T. Litz, Julie L. Hsu et al. (2004). *Psychometric Properties of the Life Events Checklist*. Assessment · 2267 cites · `10.1177/1073191104269954` ([Source](https://doi.org/10.1177/1073191104269954))
+- **`P-067242E872`** Heidi S. Resnick, Dean G. Kilpatrick, Bonnie S. Dansky et al. (1993). *Prevalence of civilian trauma and posttraumatic stress disorder in a representative national sample of women.*. Journal of Consulting and Clinical Psychology · 2231 cites · `10.1037/0022-006x.61.6.984` ([Source](https://doi.org/10.1037/0022-006x.61.6.984))
 - **`P-C4AE9FEDA4`** Frank W. Weathers, Michelle J. Bovin, Daniel J. Lee et al. (2018). *The Clinician-Administered PTSD Scale for DSM–5 (CAPS-5): Development and initial psychometric evaluation in military veterans.*. Psychological Assessment · 2140 cites · `10.1037/pas0000486` ([Source](https://doi.org/10.1037/pas0000486))
 - **`P-630A4BC67F`** Edna B. Foa, Anke Ehlers, David M. Clark et al. (1999). *The Posttraumatic Cognitions Inventory (PTCI): Development and validation.*. Psychological Assessment · 2121 cites · `10.1037/1040-3590.11.3.303` ([Source](https://doi.org/10.1037/1040-3590.11.3.303))
 - **`P-212E5C0437`** Sandro Galea, Jennifer Ahern, Heidi S. Resnick et al. (2002). *Psychological Sequelae of the September 11 Terrorist Attacks in New York City*. New England Journal of Medicine · 2060 cites · `10.1056/nejmsa013404` ([Source](https://doi.org/10.1056/nejmsa013404))
@@ -449,7 +450,7 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 - **`P-0611F7425E`** James H. Duffee, Moira Ann Szilagyi, Heather C. Forkey et al. (2021). *Trauma-Informed Care in Child Health Systems*. PEDIATRICS · 218 cites · `10.1542/peds.2021-052579` ([Source](https://doi.org/10.1542/peds.2021-052579))
 - **`P-A0B2CB4E5E`** Suzanne C Swan, David L Snow (2006). *The development of a theory of women's use of violence in intimate relationships*. Violence against women · 80 cites · `10.1177/1077801206293330` ([Source](https://doi.org/10.1177/1077801206293330))
 
-## Epidemiology (56) {#epidemiology}
+## Epidemiology (55) {#epidemiology}
 
 ### `P-8F2FB87E63` Global, regional, and national incidence, prevalence, and years lived with disability for 310 diseases and injuries, 1990–2015: a systematic analysis for the Global Burden of Disease Study 2015
 *Theo Vos, Christine Allen, Megha Kataria Arora, Ryan M Barber et al.* (2016). **The Lancet**. OA Full Text · 8808 citations · DOI: `10.1016/s0140-6736(16)31678-6` — [Source](https://doi.org/10.1016/s0140-6736(16)31678-6)
@@ -488,7 +489,7 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 > “CES-D is significantly associated with measures of adversities, specifically, premigration living difficulties (r=0.545, p<0.001) and postmigration living difficulties (r=0.47, p<0.001), PC-PTSD (r=0.538, p<0.001)” *(verified verbatim)*
 > “Unlike previous findings among Eritreans living in USA, second-order two factors structure of CES-D best fitted the data for Eritrean refugees living in Ethiopia” *(verified verbatim)*
 
-### Additional Surveyed Works (51)
+### Additional Surveyed Works (50)
 
 - **`P-9C4416A587`** Ronald C. Kessler, A Sonnega, Evelyn J. Bromet et al. (1995). *Posttraumatic Stress Disorder in the National Comorbidity Survey*. Archives of General Psychiatry · 12213 cites · `10.1001/archpsyc.1995.03950240066012` ([Source](https://doi.org/10.1001/archpsyc.1995.03950240066012))
 - **`P-D6587A7961`** Kurt K. Kroenke, Robert L. Spitzer, Janet B. W. Williams et al. (2007). *Anxiety Disorders in Primary Care: Prevalence, Impairment, Comorbidity, and Detection*. Annals of Internal Medicine · 5570 cites · `10.7326/0003-4819-146-5-200703060-00004` ([Source](https://doi.org/10.7326/0003-4819-146-5-200703060-00004))
@@ -501,7 +502,6 @@ Total verified works: **293** · Extracted: **44** · Open-access full texts: **
 - **`P-5608EBBA3A`** Jacqueline M. Golding (1999). *Intimate Partner Violence as a Risk Factor for Mental Disorders: A Meta-Analysis*. Journal of Family Violence · 2398 cites · `10.1023/a:1022079418229` ([Source](https://doi.org/10.1023/a:1022079418229))
 - **`P-CB1B96AB5B`** Fiona Charlson, Mark van Ommeren, Abraham D. Flaxman et al. (2019). *New WHO prevalence estimates of mental disorders in conflict settings: a systematic review and meta-analysis*. The Lancet · 2310 cites · `10.1016/s0140-6736(19)30934-1` ([Source](https://doi.org/10.1016/s0140-6736(19)30934-1))
 - **`P-85A618CC05`** Ronald C. Kessler, Sergio Aguilar‐Gaxiola, Jordi Alonso et al. (2017). *Trauma and PTSD in the WHO World Mental Health Surveys*. European Journal of Psychotraumatology · 2266 cites · `10.1080/20008198.2017.1353383` ([Source](https://doi.org/10.1080/20008198.2017.1353383))
-- **`P-067242E872`** Heidi S. Resnick, Dean G. Kilpatrick, Bonnie S. Dansky et al. (1993). *Prevalence of civilian trauma and posttraumatic stress disorder in a representative national sample of women.*. Journal of Consulting and Clinical Psychology · 2231 cites · `10.1037/0022-006x.61.6.984` ([Source](https://doi.org/10.1037/0022-006x.61.6.984))
 - **`P-C09D647911`** Siobhan M. Quenby, Ioannis D. Gallos, Rima K. Dhillon‐Smith et al. (2021). *Miscarriage matters: the epidemiological, physical, psychological, and economic costs of early pregnancy loss*. The Lancet · 2078 cites · `10.1016/s0140-6736(21)00682-6` ([Source](https://doi.org/10.1016/s0140-6736(21)00682-6))
 - **`P-C2F097345F`** Karestan Chase Koenen, Andrew D. Ratanatharathorn, Lauren C. Ng et al. (2017). *Posttraumatic stress disorder in the World Mental Health Surveys*. Psychological Medicine · 1952 cites · `10.1017/s0033291717000708` ([Source](https://doi.org/10.1017/s0033291717000708))
 - **`P-D7885F623C`** William E. Copeland Jr., Gordon P. Keeler, Adrian C. Angold et al. (2007). *Traumatic Events and Posttraumatic Stress in Childhood*. Archives of General Psychiatry · 1896 cites · `10.1001/archpsyc.64.5.577` ([Source](https://doi.org/10.1001/archpsyc.64.5.577))

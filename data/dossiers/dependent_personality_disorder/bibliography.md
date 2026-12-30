@@ -5,17 +5,16 @@ name: "Dependent Personality Disorder"
 paper_count: 44
 extracted_count: 0
 full_text_count: 14
-generated_from_sha256: "5dbf855006c92655c3c4db61684eed87324dc0c92b765e4785d191274af79032"
+generated_from_sha256: "bc7e8cd524fa0e7763f7cd2e358dc4c0c6cb4b9579ef8874fe53d331c84a09b0"
 ---
 
 # Dependent Personality Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **44** · Extracted: **0** · Open-access full texts: **14**
 
-## Psychiatry & Clinical Medicine (21) {#psychiatry}
+## Psychiatry & Clinical Medicine (20) {#psychiatry}
 
 - **`P-F35EA8D113`** Svenn Omar Torgersen, Einar Kringlen, Victoria Cramer (2001). *The Prevalence of Personality Disorders in a Community Sample*. Archives of General Psychiatry · 1678 cites · `10.1001/archpsyc.58.6.590` ([Source](https://doi.org/10.1001/archpsyc.58.6.590))
-- **`P-45E1EC60C9`** Obsessive Compulsive Cognitions Working Group (1997). *Cognitive assessment of obsessive-compulsive disorder*. Behaviour Research and Therapy · 1276 cites · `10.1016/s0005-7967(97)00017-x` ([Source](https://doi.org/10.1016/s0005-7967(97)00017-x))
 - **`P-DEC41D96BA`** Elisha David Klonsky, Thomas F. Oltmanns, Eric N. Turkheimer (2003). *Deliberate Self-Harm in a Nonclinical Population: Prevalence and Psychological Correlates*. American Journal of Psychiatry · 1060 cites · `10.1176/appi.ajp.160.8.1501` ([Source](https://doi.org/10.1176/appi.ajp.160.8.1501))
 - **`P-F9F1EE4029`** Susan Maria Bögels, Lynn E. Alden, Deborah Casamassa Beidel et al. (2010). *Social anxiety disorder: questions and answers for the DSM-V*. Depression and Anxiety · 694 cites · `10.1002/da.20670` ([Source](https://doi.org/10.1002/da.20670))
 - **`P-8FE0BD4AFB`** Thomas H. McGlashan, Carlos M. Grilo, Andrew E. Skodol et al. (2000). *The Collaborative Longitudinal Personality Disorders Study: baseline Axis I/II and II/II diagnostic co‐occurrence*. Acta Psychiatrica Scandinavica · 659 cites · `10.1034/j.1600-0447.2000.102004256.x` ([Source](https://doi.org/10.1034/j.1600-0447.2000.102004256.x))
@@ -51,8 +50,9 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 
 - **`P-79C6D70C58`** Anne R. Lingford-Hughes, S. Welch, Lesley Peters et al. (2012). *BAP updated guidelines: evidence-based guidelines for the pharmacological management of substance abuse, harmful use, addiction and comorbidity: recommendations from BAP*. Journal of Psychopharmacology · 378 cites · `10.1177/0269881112444324` ([Source](https://doi.org/10.1177/0269881112444324))
 
-## Clinical Psychology (8) {#clinical_psychology}
+## Clinical Psychology (10) {#clinical_psychology}
 
+- **`P-45E1EC60C9`** Obsessive Compulsive Cognitions Working Group (1997). *Cognitive assessment of obsessive-compulsive disorder*. Behaviour Research and Therapy · 1276 cites · `10.1016/s0005-7967(97)00017-x` ([Source](https://doi.org/10.1016/s0005-7967(97)00017-x))
 - **`P-E63F911E73`** Gregory T. Smith, Emily A. Atkinson, Heather A. Davis et al. (2020). *The General Factor of Psychopathology*. Annual Review of Clinical Psychology · 245 cites · `10.1146/annurev-clinpsy-071119-115848` ([Source](https://doi.org/10.1146/annurev-clinpsy-071119-115848))
 - **`P-790D8C90EF`** Lisa Lampe, Gin S Malhi (2018). *Avoidant personality disorder: current insights*. Psychology research and behavior management · 44 cites · `10.2147/prbm.s121073` ([Source](https://doi.org/10.2147/prbm.s121073))
 - **`P-8F3E152C7A`** Naline Geurtzen, Ger P J Keijsers, Johan C Karremans et al. (2018). *Patients' care dependency in mental health care: Development of a self-report questionnaire and preliminary correlates*. Journal of clinical psychology · 18 cites · `10.1002/jclp.22574` ([Source](https://doi.org/10.1002/jclp.22574))
@@ -61,6 +61,7 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-90AB805493`** Ishita Chakraborty (2022). *Dependent Personality Disorder: A review Based on Mental Health Literacy Perspective*. International Journal of Recent Advances in Multidisciplinary Topics · 2 cites ([Source](https://journals.ijramt.com/index.php/ijramt/article/view/1773))
 - **`P-9AE3942075`** Yale Chen (2024). *Analysis of Dependent Personality Disorder and Family Therapy*. Lecture Notes in Education Psychology and Public Media · 1 cites · `10.54254/2753-7048/40/20240740` ([Source](https://doi.org/10.54254/2753-7048/40/20240740))
 - **`P-FE20152FC2`** Muhammad Alim Jaya, Andi Karlina Syahrir (2024). *Psychodynamic Features of Depressed Patients with Dependent Personality Disorder and Hypokalemia: a Case Report*. Action Research Literate · 0 cites · `10.46799/arl.v8i9.1901` ([Source](https://doi.org/10.46799/arl.v8i9.1901))
+- **`P-2A964631EC`** Shuhan Feng, Shu Li (2023). *The correlation between the physical and psychological violence experienced and Chinese people’s inclination of dependent personality disorder*. Journal of Education, Humanities and Social Sciences · 0 cites · `10.54097/ehss.v23i.15085` ([Source](https://doi.org/10.54097/ehss.v23i.15085))
 
 ## Epidemiology (5) {#epidemiology}
 
@@ -69,10 +70,6 @@ Total verified works: **44** · Extracted: **0** · Open-access full texts: **14
 - **`P-22BC6DC6F3`** Bridget F. Grant, Deborah S. Hasin, Carlos Blanco et al. (2005). *The Epidemiology of Social Anxiety Disorder in the United States: Results From the National Epidemiologic Survey on Alcohol and Related Conditions*. The Journal of Clinical Psychiatry · 749 cites · `10.4088/jcp.v66n1102` ([Source](https://doi.org/10.4088/jcp.v66n1102))
 - **`P-BB662C924C`** Anna Lucia Spear King, Alexandre Martins Valença, Adriana Cardoso Silva et al. (2014). *“Nomophobia”: Impact of Cell Phone Use Interfering with Symptoms and Emotions of Individuals with Panic Disorder Compared with a Control Group*. Clinical Practice and Epidemiology in Mental Health · 584 cites · `10.2174/1745017901410010028` ([Source](https://doi.org/10.2174/1745017901410010028))
 - **`P-5C6C402ED3`** Kristin Reynolds, Robert H. Pietrzak, Renée M. El-Gabalawy et al. (2015). *Prevalence of psychiatric disorders in U.S. older adults: findings from a nationally representative survey*. World Psychiatry · 513 cites · `10.1002/wps.20193` ([Source](https://doi.org/10.1002/wps.20193))
-
-## Sociology (1) {#sociology}
-
-- **`P-2A964631EC`** Shuhan Feng, Shu Li (2023). *The correlation between the physical and psychological violence experienced and Chinese people’s inclination of dependent personality disorder*. Journal of Education, Humanities and Social Sciences · 0 cites · `10.54097/ehss.v23i.15085` ([Source](https://doi.org/10.54097/ehss.v23i.15085))
 
 ## Philosophy of Psychiatry (2) {#philosophy_of_psychiatry}
 

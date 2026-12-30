@@ -5,12 +5,12 @@ name: "Cyclothymic Disorder"
 run_id: "wave0_cyclothymic_"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 58.2
-approach_cohesion_index: 41.1
+cross_discipline_index: 56.7
+approach_cohesion_index: 41.0
 research_depth_score: 59.3
 research_depth_tier: "Moderate"
 weird_pct: 82.9
-generated_from_sha256: "7006f5c561e82dce88163cba57ce9a7e818f9af6c5b0c5803ac1107f81abe5bb"
+generated_from_sha256: "f0c5ff656ac857ee3fa96199958589508b7ab2e351737037c8d35d68236015fe"
 computed_at: "2026-12-28T21:26:23.171574+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:26:23.171574+00:00"
 | Research Depth Score | 59.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 58.2 / 100 (474 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.1 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 56.7 / 100 (471 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 41.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 82.9% WEIRD / 17.1% Non-WEIRD |
 

@@ -5,12 +5,12 @@ name: "Generalized Anxiety Disorder"
 run_id: "wave0_generalized_"
 validity_index: 76.1
 controversy_index: 95.0
-cross_discipline_index: 70.9
-approach_cohesion_index: 53.2
+cross_discipline_index: 69.1
+approach_cohesion_index: 52.3
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 79.0
-generated_from_sha256: "e0dd849260ad84b18555857de438f358f1ec68ea64f87d33ba19d62bb22bc18b"
+generated_from_sha256: "ce7061bdcf51ce57ec94453c1f411b7759d6361af481f9f8a4fe804910a55aeb"
 computed_at: "2026-12-29T14:04:39.124568+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:04:39.124568+00:00"
 | Research Depth Score | 100.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 76.1 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.9 / 100 (2368 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 69.1 / 100 (2376 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 52.3 / 100 |
 | BPS Framing Divergence | 25.7 / 100 |
 | WEIRD Institutional Share | 79.0% WEIRD / 21.0% Non-WEIRD |
 

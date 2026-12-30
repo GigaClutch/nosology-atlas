@@ -3,11 +3,11 @@
     "hoarding_disorder": {
       "slug": "hoarding_disorder",
       "name": "Hoarding Disorder",
-      "review_status": "to_review_stage2",
+      "review_status": "approved_committed",
       "papers_surveyed": 265,
       "core_packet_size": 44,
       "bundle_stage1": "handoff/outbox/hoarding_disorder/01_extraction_bundle.md",
-      "next_action": "Run `03_audit_bundle.md` in fresh opposite model -> drop `hoarding_disorder.audit_draft.json`",
+      "next_action": "Committed to `data/dossiers/hoarding_disorder/` (Grade A · 88.5)",
       "stage1": {
         "extractions": 44,
         "quotes_verified": 76,
@@ -16,7 +16,7 @@
         "validity_index": 80.6,
         "controversy_index": 87.6,
         "cohesion": 69.9,
-        "ingested_at": "2026-12-30T09:45:37.884067+00:00"
+        "ingested_at": "2026-12-30T09:54:34.750787+00:00"
       },
       "bundle_stage2": "handoff/outbox/hoarding_disorder/02_synthesis_bundle.md",
       "scout": {
@@ -27,7 +27,7 @@
         "verified_via_epmc": 0,
         "skipped_duplicates": 25,
         "new_total_papers": 284,
-        "ingested_at": "2026-12-30T09:45:37.212192+00:00"
+        "ingested_at": "2026-12-30T09:54:34.163681+00:00"
       },
       "stage2": {
         "passed": true,
@@ -36,10 +36,21 @@
         "citations_total": 381,
         "quotes_verified": 76,
         "quotes_total": 76,
-        "ingested_at": "2026-12-30T09:45:37.923162+00:00"
+        "ingested_at": "2026-12-30T09:54:34.777877+00:00"
       },
-      "bundle_stage3": "handoff/outbox/hoarding_disorder/03_audit_bundle.md"
+      "bundle_stage3": "handoff/outbox/hoarding_disorder/03_audit_bundle.md",
+      "stage3": {
+        "preview_score": 88.5,
+        "preview_grade": "A",
+        "disciplinary_balance": 86.0,
+        "fringe_fairness": 83.0,
+        "tier_consistency": 87.0,
+        "spot_checks_count": 8,
+        "flagged_spot_checks": 2,
+        "ingested_at": "2026-12-30T09:54:34.799908+00:00"
+      },
+      "approved_at": "2026-12-30T09:56:46.526668+00:00"
     }
   },
-  "updated_at": "2026-12-30T09:45:37.923784+00:00"
+  "updated_at": "2026-12-30T09:56:46.526690+00:00"
 }

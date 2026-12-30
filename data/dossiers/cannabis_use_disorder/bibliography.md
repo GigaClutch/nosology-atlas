@@ -5,14 +5,14 @@ name: "Cannabis Use Disorder"
 paper_count: 262
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "ab914bff9744b0357521aa9d81d8097931f99f090c29a55ccd516ee67eb8a930"
+generated_from_sha256: "2dd617d55859ed49ad0aec0638fb674954334ded38cc1c1442376a2933e44245"
 ---
 
 # Cannabis Use Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **262** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (86) {#psychiatry}
+## Psychiatry & Clinical Medicine (85) {#psychiatry}
 
 - **`P-EAC6797039`** Hirvonen J, Goodwin RS, Li CT et al. (2012). *Reversible and regionally selective downregulation of brain cannabinoid CB1 receptors in chronic daily cannabis smokers*. Molecular psychiatry · 452 cites · `10.1038/mp.2011.82` ([Source](https://doi.org/10.1038/mp.2011.82))
 - **`P-111224A816`** Cerdá M, Mauro C, Hamilton A et al. (2020). *Association Between Recreational Marijuana Legalization in the United States and Changes in Marijuana Use and Cannabis Use Disorder From 2008 to 2016*. JAMA psychiatry · 442 cites · `10.1001/jamapsychiatry.2019.3254` ([Source](https://doi.org/10.1001/jamapsychiatry.2019.3254))
@@ -43,7 +43,6 @@ Total verified works: **262** · Extracted: **0** · Open-access full texts: **2
 - **`P-3200971C3B`** Cousijn J, Goudriaan AE, Wiers RW (2011). *Reaching out towards cannabis: approach-bias in heavy cannabis users predicts changes in cannabis use*. Addiction (Abingdon, England) · 138 cites · `10.1111/j.1360-0443.2011.03475.x` ([Source](https://doi.org/10.1111/j.1360-0443.2011.03475.x))
 - **`P-94D5FAD9EE`** Kelly TM, Daley DC, Douaihy AB (2012). *Treatment of substance abusing patients with comorbid psychiatric disorders*. Addictive behaviors · 137 cites · `10.1016/j.addbeh.2011.09.010` ([Source](https://doi.org/10.1016/j.addbeh.2011.09.010))
 - **`P-130801C89F`** Zimmermann US, Winkelmann PR, Pilhatsch M et al. (2009). *Withdrawal phenomena and dependence syndrome after the consumption of "spice gold"*. Deutsches Arzteblatt international · 136 cites · `10.3238/arztebl.2009.0464` ([Source](https://doi.org/10.3238/arztebl.2009.0464))
-- **`P-AD5F43312A`** Martin CS, Chung T, Kirisci L et al. (2006). *Item response theory analysis of diagnostic criteria for alcohol and cannabis use disorders in adolescents: implications for DSM-V*. Journal of abnormal psychology · 126 cites · `10.1037/0021-843x.115.4.807` ([Source](https://doi.org/10.1037/0021-843x.115.4.807))
 - **`P-53B25E3C3C`** Kidorf M, Disney ER, King VL et al. (2004). *Prevalence of psychiatric and substance use disorders in opioid abusers in a community syringe exchange program*. Drug and alcohol dependence · 125 cites · `10.1016/j.drugalcdep.2003.11.014` ([Source](https://doi.org/10.1016/j.drugalcdep.2003.11.014))
 - **`P-C56B66232E`** Martins SS, Segura LE, Levy NS et al. (2021). *Racial and Ethnic Differences in Cannabis Use Following Legalization in US States With Medical Cannabis Laws*. JAMA network open · 112 cites · `10.1001/jamanetworkopen.2021.27002` ([Source](https://doi.org/10.1001/jamanetworkopen.2021.27002))
 - **`P-3A1543B1E8`** Ashtari M, Cervellione K, Cottone J et al. (2009). *Diffusion abnormalities in adolescents and young adults with a history of heavy cannabis use*. Journal of psychiatric research · 112 cites · `10.1016/j.jpsychires.2008.12.002` ([Source](https://doi.org/10.1016/j.jpsychires.2008.12.002))
@@ -177,7 +176,7 @@ Total verified works: **262** · Extracted: **0** · Open-access full texts: **2
 - **`P-D5C75F9C5C`** McRae-Clark AL, Gray KM, Baker NL et al. (2021). *Varenicline as a treatment for cannabis use disorder: A placebo-controlled pilot trial*. Drug and alcohol dependence · 24 cites · `10.1016/j.drugalcdep.2021.109111` ([Source](https://doi.org/10.1016/j.drugalcdep.2021.109111))
 - **`P-213C585F50`** Lim XY, Tan TYC, Muhd Rosli SH et al. (2021). *Cannabis sativa subsp. sativa's pharmacological properties and health effects: A scoping review of current evidence*. PloS one · 20 cites · `10.1371/journal.pone.0245471` ([Source](https://doi.org/10.1371/journal.pone.0245471))
 
-## Clinical Psychology (20) {#clinical_psychology}
+## Clinical Psychology (21) {#clinical_psychology}
 
 - **`P-C60A55FACE`** Adamson SJ, Kay-Lambkin FJ, Baker AL et al. (2010). *An improved brief measure of cannabis misuse: the Cannabis Use Disorders Identification Test-Revised (CUDIT-R)*. Drug and alcohol dependence · 724 cites · `10.1016/j.drugalcdep.2010.02.017` ([Source](https://doi.org/10.1016/j.drugalcdep.2010.02.017))
 - **`P-E8C15A03ED`** Solowij N, Stephens RS, Roffman RA et al. (2002). *Cognitive functioning of long-term heavy cannabis users seeking treatment*. JAMA · 510 cites · `10.1001/jama.287.9.1123` ([Source](https://doi.org/10.1001/jama.287.9.1123))
@@ -191,6 +190,7 @@ Total verified works: **262** · Extracted: **0** · Open-access full texts: **2
 - **`P-6B2B5A1742`** Copeland J, Swift W, Roffman R et al. (2001). *A randomized controlled trial of brief cognitive-behavioral interventions for cannabis use disorder*. Journal of substance abuse treatment · 169 cites · `10.1016/s0740-5472(01)00179-9` ([Source](https://doi.org/10.1016/s0740-5472(01)00179-9))
 - **`P-3DD12B2D73`** Martin G, Copeland J, Gates P et al. (2006). *The Severity of Dependence Scale (SDS) in an adolescent population of cannabis users: reliability, validity and diagnostic cut-off*. Drug and alcohol dependence · 153 cites · `10.1016/j.drugalcdep.2005.10.014` ([Source](https://doi.org/10.1016/j.drugalcdep.2005.10.014))
 - **`P-F741497C7F`** Copeland J, Swift W, Rees V (2001). *Clinical profile of participants in a brief intervention program for cannabis use disorder*. Journal of substance abuse treatment · 133 cites · `10.1016/s0740-5472(00)00148-3` ([Source](https://doi.org/10.1016/s0740-5472(00)00148-3))
+- **`P-AD5F43312A`** Martin CS, Chung T, Kirisci L et al. (2006). *Item response theory analysis of diagnostic criteria for alcohol and cannabis use disorders in adolescents: implications for DSM-V*. Journal of abnormal psychology · 126 cites · `10.1037/0021-843x.115.4.807` ([Source](https://doi.org/10.1037/0021-843x.115.4.807))
 - **`P-337ED422E8`** Halladay J, Scherer J, MacKillop J et al. (2019). *Brief interventions for cannabis use in emerging adults: A systematic review, meta-analysis, and evidence map*. Drug and alcohol dependence · 74 cites · `10.1016/j.drugalcdep.2019.107565` ([Source](https://doi.org/10.1016/j.drugalcdep.2019.107565))
 - **`P-772BB261D5`** Lintzeris N, Bhardwaj A, Mills L et al. (2019). *Nabiximols for the Treatment of Cannabis Dependence: A Randomized Clinical Trial*. JAMA internal medicine · 71 cites · `10.1001/jamainternmed.2019.1993` ([Source](https://doi.org/10.1001/jamainternmed.2019.1993))
 - **`P-18359D60E4`** Gunn RL, Aston ER, Sokolovsky AW et al. (2020). *Complex cannabis use patterns: Associations with cannabis consequences and cannabis use disorder symptomatology*. Addictive behaviors · 67 cites · `10.1016/j.addbeh.2020.106329` ([Source](https://doi.org/10.1016/j.addbeh.2020.106329))

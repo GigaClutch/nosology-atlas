@@ -5,12 +5,12 @@ name: "Homosexuality (DSM-I / DSM-II Declassification)"
 run_id: "wave0_homosexualit"
 validity_index: 20.6
 controversy_index: 88.5
-cross_discipline_index: 76.5
-approach_cohesion_index: 64.9
+cross_discipline_index: 73.9
+approach_cohesion_index: 62.3
 research_depth_score: 91.1
 research_depth_tier: "Comprehensive"
 weird_pct: 87.9
-generated_from_sha256: "434e6be4f8f8dae476ce8315778abd23ccc9304b60a164146c904c8a22738e73"
+generated_from_sha256: "001e985bda11d232c4f5f8b4d8d6b38de7438ccd72e028704d3bc80a5c7823ee"
 computed_at: "2026-12-29T14:18:04.836233+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:18:04.836233+00:00"
 | Research Depth Score | 91.1 / 100 (Comprehensive) |
 | Corpus Validity Index | 20.6 / 100 |
 | Corpus Controversy Index | 88.5 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 76.5 / 100 (345 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 64.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 73.9 / 100 (326 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 62.3 / 100 |
 | BPS Framing Divergence | 27.5 / 100 |
 | WEIRD Institutional Share | 87.9% WEIRD / 12.1% Non-WEIRD |
 

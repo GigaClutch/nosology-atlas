@@ -5,12 +5,12 @@ name: "Persistent Depressive Disorder (Dysthymia)"
 run_id: "wave0_persistent_d"
 validity_index: 63.3
 controversy_index: 95.0
-cross_discipline_index: 61.8
-approach_cohesion_index: 49.4
+cross_discipline_index: 60.2
+approach_cohesion_index: 48.7
 research_depth_score: 100.0
 research_depth_tier: "Comprehensive"
 weird_pct: 86.0
-generated_from_sha256: "8361d3b070812a6e1f74773e6dc9231b3b464bb4164e79866207d0c496769618"
+generated_from_sha256: "856c604f804980e7a8d947702301c0a505776c408a9df8b98f97f33b2f640622"
 computed_at: "2026-12-29T14:05:16.715289+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:05:16.715289+00:00"
 | Research Depth Score | 100.0 / 100 (Comprehensive) |
 | Corpus Validity Index | 63.3 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 61.8 / 100 (1556 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 60.2 / 100 (1556 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.7 / 100 |
 | BPS Framing Divergence | 47.6 / 100 |
 | WEIRD Institutional Share | 86.0% WEIRD / 14.0% Non-WEIRD |
 

@@ -5,12 +5,12 @@ name: "Adjustment Disorder"
 run_id: "survey_adjustment_d"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 48.8
-approach_cohesion_index: 36.4
+cross_discipline_index: 48.3
+approach_cohesion_index: 35.8
 research_depth_score: 70.9
 research_depth_tier: "Substantial"
 weird_pct: 84.5
-generated_from_sha256: "09bf16cca89ccff3a04d7880674f1521165a2e2daa3187be30204ebe44838398"
+generated_from_sha256: "b48a74c3e1e2753b6cf323b0bbc43cbf3633e78de96e1b24d2236c2f4e84bc0e"
 computed_at: "2026-12-29T14:22:24.587215+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:22:24.587215+00:00"
 | Research Depth Score | 70.9 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 48.8 / 100 (121 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 36.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 48.3 / 100 (120 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 35.8 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.5% WEIRD / 15.5% Non-WEIRD |
 

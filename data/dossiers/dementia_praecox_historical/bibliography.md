@@ -5,7 +5,7 @@ name: "Dementia Praecox (Historical Construct)"
 paper_count: 41
 extracted_count: 0
 full_text_count: 11
-generated_from_sha256: "13d73ff365d573aafa319a0e51e1efded189814b8a252080e77cfea56ab2a336"
+generated_from_sha256: "603afacede2e4643ed80cd66cd29666b8d470d70612f833a2d72d949a77c9aa9"
 ---
 
 # Dementia Praecox (Historical Construct) — Verified Bibliography & Source Catalog
@@ -29,10 +29,9 @@ Total verified works: **41** · Extracted: **0** · Open-access full texts: **11
 - **`P-2DE45ED5E9`** A-L Sandu, M-L Paillère Martinot, E Artiges et al. (2014). *1910s' brains revisited. Cortical complexity in early 20th century patients with intellectual disability or with dementia praecox*. Acta psychiatrica Scandinavica · 10 cites · `10.1111/acps.12243` ([Source](https://doi.org/10.1111/acps.12243))
 - **`P-2A6111F9C9`** Kenneth S Kendler, Astrid Klee (2022). *Bruno Schulz and his 1926 Article: "Regarding the Problem of Determining Hereditary Prognosis. The Affliction Prospects for Nephews and Nieces of Schizophrenics"*. Schizophrenia bulletin · 5 cites · `10.1093/schbul/sbac109` ([Source](https://doi.org/10.1093/schbul/sbac109))
 
-## Neuroscience (8) {#neuroscience}
+## Neuroscience (7) {#neuroscience}
 
 - **`P-A1AEBB0A1E`** Paul J. Harrison (1999). *The neuropathology of schizophrenia. A critical review of the data and their interpretation*. Brain · 1923 cites · `10.1093/brain/122.4.593` ([Source](https://doi.org/10.1093/brain/122.4.593))
-- **`P-1FA77BC1C9`** Eric L. Garland, Barbara L. Fredrickson, Ann M. Kring et al. (2010). *Upward spirals of positive emotions counter downward spirals of negativity: Insights from the broaden-and-build theory and affective neuroscience on the treatment of emotion dysfunctions and deficits in psychopathology*. Clinical Psychology Review · 1381 cites · `10.1016/j.cpr.2010.03.002` ([Source](https://doi.org/10.1016/j.cpr.2010.03.002))
 - **`P-CF1233787D`** Nancy C. Andreasen, Sergio Paradiso, Daniel S. OʼLeary (1998). *"Cognitive Dysmetria" as an Integrative Theory of Schizophrenia: A Dysfunction in Cortical-Subcortical-Cerebellar Circuitry?*. Schizophrenia Bulletin · 1345 cites · `10.1093/oxfordjournals.schbul.a033321` ([Source](https://doi.org/10.1093/oxfordjournals.schbul.a033321))
 - **`P-C21C6C6076`** Klaas Enno Stephan, Karl John Friston, Chris Frith (2009). *Dysconnection in Schizophrenia: From Abnormal Synaptic Plasticity to Failures of Self-monitoring*. Schizophrenia Bulletin · 1317 cites · `10.1093/schbul/sbn176` ([Source](https://doi.org/10.1093/schbul/sbn176))
 - **`P-D2EAEC0FAD`** Yangling Mu, Fred H. Gage (2011). *Adult hippocampal neurogenesis and its role in Alzheimer's disease*. Molecular Neurodegeneration · 1196 cites · `10.1186/1750-1326-6-85` ([Source](https://doi.org/10.1186/1750-1326-6-85))
@@ -51,9 +50,10 @@ Total verified works: **41** · Extracted: **0** · Open-access full texts: **11
 - **`P-D10D2EE72A`** Mark L. Ruffalo (2023). *The Psychotherapy of Schizophrenia: A Review of the Evidence for Psychodynamic and Nonpsychodynamic Treatments*. Psychiatry and Clinical Psychopharmacology · 16 cites · `10.5152/pcp.2023.23627` ([Source](https://doi.org/10.5152/pcp.2023.23627))
 - **`P-5C94F5165C`** Thomas A Ban (2004). *Neuropsychopharmacology and the genetics of schizophrenia: a history of the diagnosis of schizophrenia*. Progress in neuro-psychopharmacology & biological psychiatry · 14 cites · `10.1016/j.pnpbp.2004.05.021` ([Source](https://doi.org/10.1016/j.pnpbp.2004.05.021))
 
-## Clinical Psychology (3) {#clinical_psychology}
+## Clinical Psychology (4) {#clinical_psychology}
 
 - **`P-51B0ECFDF2`** Timothy John Crow (1980). *Molecular pathology of schizophrenia: more than one disease process?*. BMJ · 2116 cites · `10.1136/bmj.280.6207.66` ([Source](https://doi.org/10.1136/bmj.280.6207.66))
+- **`P-1FA77BC1C9`** Eric L. Garland, Barbara L. Fredrickson, Ann M. Kring et al. (2010). *Upward spirals of positive emotions counter downward spirals of negativity: Insights from the broaden-and-build theory and affective neuroscience on the treatment of emotion dysfunctions and deficits in psychopathology*. Clinical Psychology Review · 1381 cites · `10.1016/j.cpr.2010.03.002` ([Source](https://doi.org/10.1016/j.cpr.2010.03.002))
 - **`P-6C64B9A6A1`** Steven E. Hyman (2010). *The Diagnosis of Mental Disorders: The Problem of Reification*. Annual Review of Clinical Psychology · 1274 cites · `10.1146/annurev.clinpsy.3.022806.091532` ([Source](https://doi.org/10.1146/annurev.clinpsy.3.022806.091532))
 - **`P-27C220CD82`** Thomas Munk Laursen, Merete Nordentoft, Preben Bo Mortensen (2013). *Excess Early Mortality in Schizophrenia*. Annual Review of Clinical Psychology · 1227 cites · `10.1146/annurev-clinpsy-032813-153657` ([Source](https://doi.org/10.1146/annurev-clinpsy-032813-153657))
 

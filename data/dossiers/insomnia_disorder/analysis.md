@@ -5,12 +5,12 @@ name: "Insomnia Disorder"
 run_id: "wave0_insomnia_dis"
 validity_index: 75.0
 controversy_index: 95.0
-cross_discipline_index: 79.8
-approach_cohesion_index: 60.8
+cross_discipline_index: 79.1
+approach_cohesion_index: 60.7
 research_depth_score: 98.7
 research_depth_tier: "Comprehensive"
 weird_pct: 82.9
-generated_from_sha256: "f5e35d7e5c5173a41100c02dd1405d8029cc753e15a10efccb32b6abfde2d0da"
+generated_from_sha256: "7f308ce109a5abb0b0e482b0c22ec8fec425d416acb12b54e1f3588ddddb8ec1"
 computed_at: "2026-12-29T14:01:44.247276+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:01:44.247276+00:00"
 | Research Depth Score | 98.7 / 100 (Comprehensive) |
 | Corpus Validity Index | 75.0 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 79.8 / 100 (1177 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 60.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 79.1 / 100 (1179 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 60.7 / 100 |
 | BPS Framing Divergence | 54.6 / 100 |
 | WEIRD Institutional Share | 82.9% WEIRD / 17.1% Non-WEIRD |
 

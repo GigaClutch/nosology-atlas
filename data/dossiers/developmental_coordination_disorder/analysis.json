@@ -18,7 +18,7 @@
       "year_min": 1998,
       "year_max": 2025,
       "bps_framing_divergence": 0.0,
-      "unclassified_reference_edges": 264
+      "unclassified_reference_edges": 263
     },
     "publication_timeline": [
       {
@@ -128,20 +128,20 @@
       ],
       "matrix": [
         [
-          0.448,
-          0.138,
-          0.103,
-          0.034,
-          0.034,
-          0.034,
-          0.069,
-          0.103,
+          0.433,
+          0.133,
+          0.1,
+          0.033,
+          0.033,
+          0.033,
+          0.1,
+          0.1,
           0.0,
           0.0,
           0.0,
           0.0,
           0.0,
-          0.034,
+          0.033,
           0.0,
           0.0,
           0.0
@@ -459,7 +459,7 @@
           1,
           1,
           1,
-          2,
+          3,
           3,
           0,
           0,
@@ -777,7 +777,7 @@
         ]
       ],
       "self_citation_rates": {
-        "psychiatry": 0.448,
+        "psychiatry": 0.433,
         "neuroscience": 0.324,
         "genetics": 0.312,
         "cognitive_psychology": 0.0,
@@ -785,7 +785,7 @@
         "epidemiology": 0.364,
         "philosophy_of_psychiatry": 0.0
       },
-      "cross_discipline_index": 67.8,
+      "cross_discipline_index": 68.0,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
@@ -827,7 +827,7 @@
         {
           "source_discipline": "psychiatry",
           "target_discipline": "neuroscience",
-          "citation_share": 0.138,
+          "citation_share": 0.133,
           "count": 4
         },
         {
@@ -837,8 +837,8 @@
           "count": 3
         }
       ],
-      "resolved_reference_edges": 121,
-      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 264 unclassified reference edges excluded."
+      "resolved_reference_edges": 122,
+      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 263 unclassified reference edges excluded."
     },
     "approach_matrix": {
       "disciplines": [
@@ -849,10 +849,10 @@
       ],
       "matrix": [
         [
-          0.646,
-          0.203,
-          0.101,
-          0.051
+          0.637,
+          0.212,
+          0.1,
+          0.05
         ],
         [
           0.333,
@@ -876,7 +876,7 @@
       "raw_counts": [
         [
           51,
-          16,
+          17,
           8,
           4
         ],
@@ -900,19 +900,19 @@
         ]
       ],
       "self_citation_rates": {
-        "biological": 0.646,
+        "biological": 0.637,
         "psychological": 0.5,
         "social": 0.364,
         "philosophical": 0.0
       },
-      "cross_discipline_index": 49.6,
+      "cross_discipline_index": 50.0,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
           "source_discipline": "biological",
           "target_discipline": "psychological",
-          "citation_share": 0.203,
-          "count": 16
+          "citation_share": 0.212,
+          "count": 17
         },
         {
           "source_discipline": "philosophical",
@@ -929,7 +929,7 @@
         {
           "source_discipline": "biological",
           "target_discipline": "social",
-          "citation_share": 0.101,
+          "citation_share": 0.1,
           "count": 8
         },
         {
@@ -947,7 +947,7 @@
         {
           "source_discipline": "biological",
           "target_discipline": "philosophical",
-          "citation_share": 0.051,
+          "citation_share": 0.05,
           "count": 4
         },
         {
@@ -957,8 +957,8 @@
           "count": 3
         }
       ],
-      "resolved_reference_edges": 121,
-      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 264 unclassified reference edges excluded."
+      "resolved_reference_edges": 122,
+      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 263 unclassified reference edges excluded."
     },
     "bps_overall": null,
     "bps_by_discipline": {},
@@ -1051,7 +1051,7 @@
       "full_text_count": 20,
       "disciplines_covered": 15,
       "disciplines_well_covered": 7,
-      "resolved_reference_edges": 121,
+      "resolved_reference_edges": 122,
       "has_global_timeline": true,
       "is_audited": false
     },

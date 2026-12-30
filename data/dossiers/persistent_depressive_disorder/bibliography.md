@@ -5,14 +5,14 @@ name: "Persistent Depressive Disorder (Dysthymia)"
 paper_count: 299
 extracted_count: 44
 full_text_count: 29
-generated_from_sha256: "e8619dfb75b84b858d4a8c656f6407c896eba0e8dffb0f56ca9861b857837ceb"
+generated_from_sha256: "04957e69b998b24e5e28b3c6582eeb4ca720f85ce07d5ff95e4cdecb0041f03b"
 ---
 
 # Persistent Depressive Disorder (Dysthymia) — Verified Bibliography & Source Catalog
 
 Total verified works: **299** · Extracted: **44** · Open-access full texts: **29**
 
-## Psychiatry & Clinical Medicine (115) {#psychiatry}
+## Psychiatry & Clinical Medicine (114) {#psychiatry}
 
 ### `P-1A70B782DC` Schedule for Affective Disorders and Schizophrenia for School-Age Children-Present and Lifetime Version (K-SADS-PL): Initial Reliability and Validity Data
 *Joan Kaufman, Boris B. Birmaher, David A. Brent, Uma Rao et al.* (1997). **Journal of the American Academy of Child & Adolescent Psychiatry**. Abstract · 10829 citations · DOI: `10.1097/00004583-199707000-00021` — [Source](https://doi.org/10.1097/00004583-199707000-00021)
@@ -126,7 +126,7 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - *historical trajectory:* Reflecting 1990s DSM-III-R/DSM-IV multiaxial nosology separating major depression from dysthymia, this prognostic review noted scarce long-term outcome studies and linked favorable prognosis to mild onset, absence of personality disorder or alcohol dependence, reliable social support, and skilled pharmacotherapy.
 > “modern diagnosis tools like the DSM-III-R or DSM-IV rely upon the distinction between major depression, dysthymia and depressive symptoms during the course of other psychiatric diseases.” *(verified verbatim)*
 
-### Additional Surveyed Works (98)
+### Additional Surveyed Works (97)
 
 - **`P-DB0FF3701A`** Marc D. Binder, Christoph Ulrich Correll, Julio Bobes et al. (2011). *Physical illness in patients with severe mental disorders. I. Prevalence, impact of medications and disparities in health care*. World Psychiatry · 2961 cites · `10.1002/j.2051-5545.2011.tb00014.x` ([Source](https://doi.org/10.1002/j.2051-5545.2011.tb00014.x))
 - **`P-D48BCD0F5E`** Christian Otte, Stefan Michael Gold, Brenda W.J.H. Penninx et al. (2016). *Major depressive disorder*. Nature Reviews Disease Primers · 2785 cites · `10.1038/nrdp.2016.65` ([Source](https://doi.org/10.1038/nrdp.2016.65))
@@ -164,7 +164,6 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-0E30B5CE42`** M. Audrey Burnam, Kenneth Brooks Wells, Barbara D. Leake et al. (1988). *Development of a Brief Screening Instrument for Detecting Depressive Disorders*. Medical Care · 518 cites · `10.1097/00005650-198808000-00004` ([Source](https://doi.org/10.1097/00005650-198808000-00004))
 - **`P-3861780A53`** Markku Eronen, P Hakola, Jari Tiihonen (1996). *Mental Disorders and Homicidal Behavior in Finland*. Archives of General Psychiatry · 516 cites · `10.1001/archpsyc.1996.01830060039005` ([Source](https://doi.org/10.1001/archpsyc.1996.01830060039005))
 - **`P-31CB1842FE`** Vincent J. Felitti (1991). *Long-term Medical Consequences of Incest, Rape, and Molestation*. Southern Medical Journal · 495 cites · `10.1097/00007611-199103000-00008` ([Source](https://doi.org/10.1097/00007611-199103000-00008))
-- **`P-25B58860ED`** Thorsten Barnhofer, Catherine Crane, Emily Hargus et al. (2009). *Mindfulness-based cognitive therapy as a treatment for chronic depression: A preliminary study*. Behaviour Research and Therapy · 491 cites · `10.1016/j.brat.2009.01.019` ([Source](https://doi.org/10.1016/j.brat.2009.01.019))
 - **`P-1405243FC7`** Hagop Souren Akiskal (1983). *Dysthymic disorder: psychopathology of proposed chronic depressive subtypes*. American Journal of Psychiatry · 481 cites · `10.1176/ajp.140.1.11` ([Source](https://doi.org/10.1176/ajp.140.1.11))
 - **`P-4862E016DA`** Paul S. Ciechanowski, Edward H. Wagner, Karen B. Schmaling et al. (2004). *Community-Integrated Home-Based Depression Treatment in Older Adults: A Randomized Controlled Trial*. JAMA · 453 cites · `10.1001/jama.291.13.1569` ([Source](https://doi.org/10.1001/jama.291.13.1569))
 - **`P-F0303A0780`** Daniel Cukor, Jeremy D. Coplan, Clinton D. Brown et al. (2007). *Depression and Anxiety in Urban Hemodialysis Patients*. Clinical Journal of the American Society of Nephrology · 424 cites · `10.2215/cjn.00040107` ([Source](https://doi.org/10.2215/cjn.00040107))
@@ -285,7 +284,7 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - **`P-9EF9EB49A6`** Mauro Giovanni Carta, Pasquale Paribello, Antônio Egídio Nardi et al. (2019). *Current pharmacotherapeutic approaches for dysthymic disorder and persistent depressive disorder*. Expert Opinion on Pharmacotherapy · 13 cites · `10.1080/14656566.2019.1637419` ([Source](https://doi.org/10.1080/14656566.2019.1637419))
 - **`P-D5B3FBB63A`** A Salomone, D Di Corcia, E Gerace et al. (2011). *A fatal case of simultaneous ingestion of mirtazapine, escitalopram, and valproic acid*. Journal of analytical toxicology · 10 cites · `10.1093/anatox/35.7.519` ([Source](https://doi.org/10.1093/anatox/35.7.519))
 
-## Clinical Psychology (26) {#clinical_psychology}
+## Clinical Psychology (27) {#clinical_psychology}
 
 ### `P-A29B77ED04` Rethinking Rumination
 *Susan Nolen–Hoeksema, Blair E. Wisco, Sonja Lyubomirsky* (2008). **Perspectives on Psychological Science**. Abstract · 7250 citations · DOI: `10.1111/j.1745-6924.2008.00088.x` — [Source](https://doi.org/10.1111/j.1745-6924.2008.00088.x)
@@ -326,13 +325,14 @@ Total verified works: **299** · Extracted: **44** · Open-access full texts: **
 - *lived experience epistemic:* Within-family interviews of 34 depressed adolescents (MDD/dysthymia), 34 mothers, and 26 fathers (N = 94) found low parent-child overlap on cumulative stressors and bewilderment, with parents systematically underestimating adolescents' insight into causes of their depression.
 > “Parents were relatively accurate in their reflected causal beliefs, but tended to underestimate their child's insights into possible causes of their depression.” *(verified verbatim)*
 
-### Additional Surveyed Works (20)
+### Additional Surveyed Works (21)
 
 - **`P-26B516DC34`** Timothy A. Brown, Bruce F. Chorpita, William J. Korotitsch et al. (1997). *Psychometric properties of the Depression Anxiety Stress Scales (DASS) in clinical samples*. Behaviour Research and Therapy · 2283 cites · `10.1016/s0005-7967(96)00068-x` ([Source](https://doi.org/10.1016/s0005-7967(96)00068-x))
 - **`P-C4AEA6C190`** Shefaly Shorey, Esperanza Debby Ng, Celine Hsia Jia Wong (2021). *Global prevalence of depression and elevated depressive symptoms among adolescents: A systematic review and meta‐analysis*. British Journal of Clinical Psychology · 1955 cites · `10.1111/bjc.12333` ([Source](https://doi.org/10.1111/bjc.12333))
 - **`P-544AE61AA7`** Martin B Keller, James P. McCullough, Daniel N. Klein et al. (2000). *A Comparison of Nefazodone, the Cognitive Behavioral-Analysis System of Psychotherapy, and Their Combination for the Treatment of Chronic Depression*. New England Journal of Medicine · 1484 cites · `10.1056/nejm200005183422001` ([Source](https://doi.org/10.1056/nejm200005183422001))
 - **`P-447682C78C`** Eugene S. Paykel, Rajini Ramana, Zafra Cooper et al. (1995). *Residual symptoms after partial remission: an important outcome in depression*. Psychological Medicine · 899 cites · `10.1017/s0033291700033146` ([Source](https://doi.org/10.1017/s0033291700033146))
 - **`P-AB163F6ED5`** Paul Rohde, Peter M. Lewinsohn, John Robert Seeley (1991). *Comorbidity of unipolar depression: II. Comorbidity with other mental disorders in adolescents and adults.*. Journal of Abnormal Psychology · 543 cites · `10.1037/0021-843x.100.2.214` ([Source](https://doi.org/10.1037/0021-843x.100.2.214))
+- **`P-25B58860ED`** Thorsten Barnhofer, Catherine Crane, Emily Hargus et al. (2009). *Mindfulness-based cognitive therapy as a treatment for chronic depression: A preliminary study*. Behaviour Research and Therapy · 491 cites · `10.1016/j.brat.2009.01.019` ([Source](https://doi.org/10.1016/j.brat.2009.01.019))
 - **`P-D0E90D8238`** Pim J. Cuijpers, Gerhard Andersson, Tara Donker et al. (2011). *Psychological treatment of depression: Results of a series of meta-analyses*. Nordic Journal of Psychiatry · 414 cites · `10.3109/08039488.2011.596570` ([Source](https://doi.org/10.3109/08039488.2011.596570))
 - **`P-63256C8B53`** Pim J. Cuijpers (2017). *Four decades of outcome research on psychotherapies for adult depression: An overview of a series of meta-analyses.*. Canadian Psychology/Psychologie canadienne · 302 cites · `10.1037/cap0000096` ([Source](https://doi.org/10.1037/cap0000096))
 - **`P-F3715DCE56`** Michael Zitzmann (2020). *Testosterone, mood, behaviour and quality of life*. Andrology · 183 cites · `10.1111/andr.12867` ([Source](https://doi.org/10.1111/andr.12867))

@@ -5,12 +5,12 @@ name: "Somatic Symptom Disorder"
 run_id: "wave0_somatic_symp"
 validity_index: 64.2
 controversy_index: 95.0
-cross_discipline_index: 68.8
-approach_cohesion_index: 53.0
+cross_discipline_index: 68.6
+approach_cohesion_index: 53.2
 research_depth_score: 99.3
 research_depth_tier: "Comprehensive"
 weird_pct: 84.1
-generated_from_sha256: "e38025a57e91ea54fbaecd2496fa106514da109ff7e12ab4f506ba6e4a392639"
+generated_from_sha256: "755df0adc4ef795d8b6e6877356bec930c96d5c92615b2c14a9c39f4e4e576ea"
 computed_at: "2026-12-29T14:02:38.379700+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:02:38.379700+00:00"
 | Research Depth Score | 99.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 64.2 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 68.8 / 100 (1457 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.0 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.6 / 100 (1454 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.2 / 100 |
 | BPS Framing Divergence | 41.2 / 100 |
 | WEIRD Institutional Share | 84.1% WEIRD / 15.9% Non-WEIRD |
 

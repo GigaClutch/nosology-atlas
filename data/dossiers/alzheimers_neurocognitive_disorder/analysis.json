@@ -29,7 +29,7 @@
         "philosophical_conceptual": 3,
         "qualitative": 2
       },
-      "unclassified_reference_edges": 333
+      "unclassified_reference_edges": 334
     },
     "publication_timeline": [
       {
@@ -288,16 +288,16 @@
           0.0
         ],
         [
-          0.0,
+          0.053,
           0.053,
           0.0,
           0.0,
           0.0,
           0.026,
+          0.184,
+          0.474,
           0.158,
-          0.421,
-          0.158,
-          0.132,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -613,16 +613,16 @@
           0
         ],
         [
-          0,
+          2,
           2,
           0,
           0,
           0,
           1,
+          7,
+          18,
           6,
-          16,
-          6,
-          5,
+          0,
           0,
           0,
           0,
@@ -808,10 +808,10 @@
         "neuroscience": 0.607,
         "genetics": 0.25,
         "cognitive_psychology": 0.0,
-        "epidemiology": 0.421,
+        "epidemiology": 0.474,
         "public_health": 0.059
       },
-      "cross_discipline_index": 53.8,
+      "cross_discipline_index": 52.6,
       "isolated_disciplines": [],
       "strongest_bridges": [
         {
@@ -835,8 +835,8 @@
         {
           "source_discipline": "epidemiology",
           "target_discipline": "developmental_psychology",
-          "citation_share": 0.158,
-          "count": 6
+          "citation_share": 0.184,
+          "count": 7
         },
         {
           "source_discipline": "epidemiology",
@@ -851,20 +851,20 @@
           "count": 5
         },
         {
-          "source_discipline": "epidemiology",
-          "target_discipline": "sociology",
-          "citation_share": 0.132,
-          "count": 5
-        },
-        {
           "source_discipline": "neuroscience",
           "target_discipline": "cognitive_psychology",
           "citation_share": 0.082,
           "count": 5
+        },
+        {
+          "source_discipline": "public_health",
+          "target_discipline": "psychiatry",
+          "citation_share": 0.235,
+          "count": 4
         }
       ],
       "resolved_reference_edges": 171,
-      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 333 unclassified reference edges excluded."
+      "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 334 unclassified reference edges excluded."
     },
     "approach_matrix": {
       "disciplines": [
@@ -887,9 +887,9 @@
           0.0
         ],
         [
-          0.127,
-          0.255,
-          0.527,
+          0.164,
+          0.273,
+          0.473,
           0.091
         ],
         [
@@ -913,9 +913,9 @@
           0
         ],
         [
-          7,
-          14,
-          29,
+          9,
+          15,
+          26,
           5
         ],
         [
@@ -928,9 +928,9 @@
       "self_citation_rates": {
         "biological": 0.843,
         "psychological": 0.0,
-        "social": 0.527
+        "social": 0.473
       },
-      "cross_discipline_index": 26.3,
+      "cross_discipline_index": 28.1,
       "isolated_disciplines": [
         "biological"
       ],
@@ -938,8 +938,8 @@
         {
           "source_discipline": "social",
           "target_discipline": "psychological",
-          "citation_share": 0.255,
-          "count": 14
+          "citation_share": 0.273,
+          "count": 15
         },
         {
           "source_discipline": "biological",
@@ -950,8 +950,8 @@
         {
           "source_discipline": "social",
           "target_discipline": "biological",
-          "citation_share": 0.127,
-          "count": 7
+          "citation_share": 0.164,
+          "count": 9
         },
         {
           "source_discipline": "biological",
@@ -973,7 +973,7 @@
         }
       ],
       "resolved_reference_edges": 171,
-      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 333 unclassified reference edges excluded."
+      "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 334 unclassified reference edges excluded."
     },
     "bps_overall": {
       "bio": 0.525,

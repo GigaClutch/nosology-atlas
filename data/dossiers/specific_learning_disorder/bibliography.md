@@ -5,14 +5,14 @@ name: "Specific Learning Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 19
-generated_from_sha256: "4ed8f69f1a0686347be16571c146340c22c1dceef676bfe6803d5f5bfaaed1bf"
+generated_from_sha256: "00d4edb205e3a0fada341f7c17c1d4d1cbbe00d620d0ee203ffac6b04c8dcc5d"
 ---
 
 # Specific Learning Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **280** · Extracted: **0** · Open-access full texts: **19**
 
-## Psychiatry & Clinical Medicine (100) {#psychiatry}
+## Psychiatry & Clinical Medicine (99) {#psychiatry}
 
 - **`P-E7251C3423`** Peter M. Senge (1991). *The fifth discipline, the art and practice of the learning organization*. NSPI Journal · 7609 cites · `10.1002/pfi.4170300510` ([Source](https://doi.org/10.1002/pfi.4170300510))
 - **`P-26B3E82395`** Joseph Biederman, Jeffrey H. Newcorn, Susan E. Sprich (1991). *Comorbidity of attention deficit hyperactivity disorder with conduct, depressive, anxiety, and other disorders*. American Journal of Psychiatry · 2210 cites · `10.1176/ajp.148.5.564` ([Source](https://doi.org/10.1176/ajp.148.5.564))
@@ -104,7 +104,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-5482C28695`** M A Reinecke, D W Beebe, M A Stein (1999). *The third factor of the WISC-III: it's (probably) not freedom from distractibility*. Journal of the American Academy of Child and Adolescent Psychiatry · 33 cites · `10.1097/00004583-199903000-00020` ([Source](https://doi.org/10.1097/00004583-199903000-00020))
 - **`P-C3B5803EEA`** Heather Sequeira, Sheila Hollins (2003). *Clinical effects of sexual abuse on people with learning disability: critical literature review*. The British journal of psychiatry : the journal of mental science · 26 cites · `10.1192/bjp.182.1.13` ([Source](https://doi.org/10.1192/bjp.182.1.13))
 - **`P-7D24600695`** Brian O'Hara, Kiri Mealings (2018). *Developing the auditory processing domains questionnaire (APDQ): a differential screening tool for auditory processing disorder*. International journal of audiology · 13 cites · `10.1080/14992027.2018.1487087` ([Source](https://doi.org/10.1080/14992027.2018.1487087))
-- **`P-7C66C3F135`** Andrew Power, Ruth Bartlett (2019). *Ageing with a learning disability: Care and support in the context of austerity*. Social science & medicine (1982) · 11 cites · `10.1016/j.socscimed.2018.03.028` ([Source](https://doi.org/10.1016/j.socscimed.2018.03.028))
 - **`P-717504170B`** Sheelah Mills (2022). *The scientific integrity of ADHD: A critical examination of the underpinning theoretical constructs*. Frontiers in psychiatry · 7 cites · `10.3389/fpsyt.2022.1062484` ([Source](https://doi.org/10.3389/fpsyt.2022.1062484))
 - **`P-692D1333A8`** J Yn Chan, K Yc Lai (2016). *Psychological Adjustment of Siblings of Children with Autism Spectrum Disorder in Hong Kong*. East Asian archives of psychiatry : official journal of the Hong Kong College of Psychiatrists = Dong Ya jing shen ke xue zhi : Xianggang jing shen ke yi xue yuan qi kan · 6 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/28053282/))
 - **`P-3D6EF4AE05`** Antonio Rojas-Garcia, Charlotte Woodhead, Elsie Imwensi et al. (2020). *Managing demand for social care among adults with intellectual disabilities: A systematic scoping review*. Journal of applied research in intellectual disabilities : JARID · 5 cites · `10.1111/jar.12652` ([Source](https://doi.org/10.1111/jar.12652))
@@ -178,9 +177,10 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-9781927A48`** Loreen Straub, Sonia Hernández-Díaz, Brian T Bateman et al. (2022). *Association of Antipsychotic Drug Exposure in Pregnancy With Risk of Neurodevelopmental Disorders: A National Birth Cohort Study*. JAMA internal medicine · 46 cites · `10.1001/jamainternmed.2022.0375` ([Source](https://doi.org/10.1001/jamainternmed.2022.0375))
 - **`P-8BE558B8FA`** Kinzo Matsumoto, Hironori Fujiwara, Ryota Araki et al. (2019). *Post-weaning social isolation of mice: A putative animal model of developmental disorders*. Journal of pharmacological sciences · 39 cites · `10.1016/j.jphs.2019.10.002` ([Source](https://doi.org/10.1016/j.jphs.2019.10.002))
 
-## Clinical Psychology (10) {#clinical_psychology}
+## Clinical Psychology (11) {#clinical_psychology}
 
 - **`P-D0A6B12929`** Amanda C de C Williams, Emma Fisher, Leslie Hearn et al. (2012). *Psychological therapies for the management of chronic pain (excluding headache) in adults*. Cochrane Database of Systematic Reviews · 2048 cites · `10.1002/14651858.cd007407.pub4` ([Source](https://doi.org/10.1002/14651858.cd007407.pub4))
+- **`P-53B18EDA06`** Joseph Biederman, Michael Carl Monuteaux, Alysa E. Doyle et al. (2004). *Impact of Executive Function Deficits and Attention-Deficit/Hyperactivity Disorder (ADHD) on Academic Outcomes in Children.*. Journal of Consulting and Clinical Psychology · 1209 cites · `10.1037/0022-006x.72.5.757` ([Source](https://doi.org/10.1037/0022-006x.72.5.757))
 - **`P-12E396712A`** Robert J. Plomin, Yulia V. Kovas (2005). *Generalist Genes and Learning Disabilities.*. Psychological Bulletin · 604 cites · `10.1037/0033-2909.131.4.592` ([Source](https://doi.org/10.1037/0033-2909.131.4.592))
 - **`P-D512F2C8B7`** Albert Rizzo, Maria Teresa Schultheis, Kimberly A. Kerns et al. (2004). *Analysis of assets for virtual reality applications in neuropsychology*. Neuropsychological Rehabilitation · 604 cites · `10.1080/09602010343000183` ([Source](https://doi.org/10.1080/09602010343000183))
 - **`P-86D52EBD32`** Stephen P. Hinshaw (1992). *Academic underachievement, attention deficits, and aggression: Comorbidity and implications for intervention.*. Journal of Consulting and Clinical Psychology · 603 cites · `10.1037/0022-006x.60.6.893` ([Source](https://doi.org/10.1037/0022-006x.60.6.893))
@@ -191,11 +191,10 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-7ED0E9C7F9`** Bartlett D Moore (2009). *Potential influences on mathematical difficulties in children and adolescents with neurofibromatosis, type 1*. Developmental disabilities research reviews · 10 cites · `10.1002/ddrr.53` ([Source](https://doi.org/10.1002/ddrr.53))
 - **`P-19F372F96A`** Jennifer A Mautone, Stephen A Marshall, Tracy E Costigan et al. (2012). *Multidimensional assessment of homework: an analysis of students with ADHD*. Journal of attention disorders · 9 cites · `10.1177/1087054711416795` ([Source](https://doi.org/10.1177/1087054711416795))
 
-## Cognitive Psychology & Science (21) {#cognitive_psychology}
+## Cognitive Psychology & Science (20) {#cognitive_psychology}
 
 - **`P-9CD044A8D5`** David C. Geary (2004). *Mathematics and Learning Disabilities*. Journal of Learning Disabilities · 1897 cites · `10.1177/00222194040370010201` ([Source](https://doi.org/10.1177/00222194040370010201))
 - **`P-B460D0226F`** Ton de Jong (2009). *Cognitive load theory, educational research, and instructional design: some food for thought*. Instructional Science · 1800 cites · `10.1007/s11251-009-9110-0` ([Source](https://doi.org/10.1007/s11251-009-9110-0))
-- **`P-53B18EDA06`** Joseph Biederman, Michael Carl Monuteaux, Alysa E. Doyle et al. (2004). *Impact of Executive Function Deficits and Attention-Deficit/Hyperactivity Disorder (ADHD) on Academic Outcomes in Children.*. Journal of Consulting and Clinical Psychology · 1209 cites · `10.1037/0022-006x.72.5.757` ([Source](https://doi.org/10.1037/0022-006x.72.5.757))
 - **`P-2C29528F75`** Maureen Dennis, David J. Francis, Paul T. Cirino et al. (2009). *Why IQ is not a covariate in cognitive studies of neurodevelopmental disorders*. Journal of the International Neuropsychological Society · 998 cites · `10.1017/s1355617709090481` ([Source](https://doi.org/10.1017/s1355617709090481))
 - **`P-0D90516209`** Michael W. Collins, S H Grindel, M R Lovell et al. (1999). *Relationship Between Concussion and Neuropsychological Performance in College Football Players*. JAMA · 911 cites · `10.1001/jama.282.10.964` ([Source](https://doi.org/10.1001/jama.282.10.964))
 - **`P-58C73A4460`** Elena L. Grigorenko, Donald L. Compton, Lynn S. Fuchs et al. (2020). *Understanding, educating, and supporting children with specific learning disabilities: 50 years of science and practice.*. American Psychologist · 641 cites · `10.1037/amp0000452` ([Source](https://doi.org/10.1037/amp0000452))
@@ -295,12 +294,13 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **1
 - **`P-DD437E3CF5`** Catarina Cardoso Tomás, Emanuel Renato Sousa de Oliveira, Denise Carvalho De Sousa et al. (2016). *Proceedings of the 3rd IPLeiria’s International Health Congress: Leiria, Portugal. 6-7 May 2016*. BMC Health Services Research · 577 cites · `10.1186/s12913-016-1423-5` ([Source](https://doi.org/10.1186/s12913-016-1423-5))
 - **`P-BA48F36D04`** Stuart D M Thomas, Margaret Nixon, James R P Ogloff et al. (2019). *Crime and victimization among people with intellectual disability with and without comorbid mental illness*. Journal of applied research in intellectual disabilities : JARID · 8 cites · `10.1111/jar.12598` ([Source](https://doi.org/10.1111/jar.12598))
 
-## Sociology (5) {#sociology}
+## Sociology (6) {#sociology}
 
 - **`P-DF316286B7`** Patricia Jordan Rea, Virginia Laycock McLaughlin, Chriss Walther-Thomas (2002). *Outcomes for Students with Learning Disabilities in Inclusive and Pullout Programs*. Exceptional Children · 618 cites · `10.1177/001440290206800204` ([Source](https://doi.org/10.1177/001440290206800204))
 - **`P-01517CD437`** James D. Basham, José Blackorby, Matthew T. Marino (2020). *Opportunity in Crisis: The Role of Universal Design for Learning in Educational Redesign*. Learning disabilities · 175 cites ([Source](http://files.eric.ed.gov/fulltext/EJ1264277.pdf))
 - **`P-B1E390C7CD`** Stephanie L. Haft, Caroline G. Richter, Fumiko Hoeft (2022). *A Systematic Review of the Consequences of Stigma and Stereotype Threat for Individuals With Specific Learning Disabilities*. Journal of Learning Disabilities · 140 cites · `10.1177/00222194221087383` ([Source](https://doi.org/10.1177/00222194221087383))
 - **`P-5760FC9842`** Marcus Redley, Darin Weinberg (2007). *Learning disability and the limits of liberal citizenship: interactional impediments to political empowerment*. Sociology of health & illness · 13 cites · `10.1111/j.1467-9566.2007.01015.x` ([Source](https://doi.org/10.1111/j.1467-9566.2007.01015.x))
+- **`P-7C66C3F135`** Andrew Power, Ruth Bartlett (2019). *Ageing with a learning disability: Care and support in the context of austerity*. Social science & medicine (1982) · 11 cites · `10.1016/j.socscimed.2018.03.028` ([Source](https://doi.org/10.1016/j.socscimed.2018.03.028))
 - **`P-FC96D6E06A`** Charles Antaki, Joseph Webb (2019). *When the larger objective matters more: support workers' epistemic and deontic authority over adult service-users*. Sociology of health & illness · 7 cites · `10.1111/1467-9566.12964` ([Source](https://doi.org/10.1111/1467-9566.12964))
 
 ## Anthropology & Cross-Cultural (1) {#anthropology}

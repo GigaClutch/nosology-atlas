@@ -5,7 +5,7 @@ name: "Peripartum / Postpartum Depression"
 paper_count: 279
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "69254eed667b6bd753361476774c8f6629bd9499cc5f478a299607c2be5a951d"
+generated_from_sha256: "e5a9b92e69e33106a9bd15419eaf2d6aaf0bfcec6795f70c0bbc711ae328b401"
 ---
 
 # Peripartum / Postpartum Depression — Verified Bibliography & Source Catalog
@@ -235,7 +235,7 @@ Total verified works: **279** · Extracted: **0** · Open-access full texts: **2
 - **`P-72E5C4E07F`** Yuen M, Hall OJ, Masters GA et al. (2022). *The Effects of Breastfeeding on Maternal Mental Health: A Systematic Review*. Journal of women's health (2002) · 89 cites · `10.1089/jwh.2021.0504` ([Source](https://doi.org/10.1089/jwh.2021.0504))
 - **`P-604FCE4843`** Lutkiewicz K, Bieleninik Ł, Cieślak M et al. (2020). *Maternal-Infant Bonding and Its Relationships with Maternal Depressive Symptoms, Stress and Anxiety in the Early Postpartum Period in a Polish Sample*. International journal of environmental research and public health · 86 cites · `10.3390/ijerph17155427` ([Source](https://doi.org/10.3390/ijerph17155427))
 
-## Epidemiology (61) {#epidemiology}
+## Epidemiology (60) {#epidemiology}
 
 - **`P-0E1B5E8564`** Gavin NI, Gaynes BN, Lohr KN et al. (2005). *Perinatal depression: a systematic review of prevalence and incidence*. Obstetrics and gynecology · 2312 cites · `10.1097/01.aog.0000183597.31630.db` ([Source](https://doi.org/10.1097/01.aog.0000183597.31630.db))
 - **`P-51C5A00BAD`** Woody CA, Ferrari AJ, Siskind DJ et al. (2017). *A systematic review and meta-regression of the prevalence and incidence of perinatal depression*. Journal of affective disorders · 1105 cites · `10.1016/j.jad.2017.05.003` ([Source](https://doi.org/10.1016/j.jad.2017.05.003))
@@ -250,7 +250,6 @@ Total verified works: **279** · Extracted: **0** · Open-access full texts: **2
 - **`P-E197A10F57`** Lee AM, Lam SK, Sze Mun Lau SM et al. (2007). *Prevalence, course, and risk factors for antenatal anxiety and depression*. Obstetrics and gynecology · 442 cites · `10.1097/01.aog.0000287065.59491.70` ([Source](https://doi.org/10.1097/01.aog.0000287065.59491.70))
 - **`P-CFDFE7D86F`** Rich-Edwards JW, Kleinman K, Abrams A et al. (2006). *Sociodemographic predictors of antenatal and postpartum depressive symptoms among women in a medical group practice*. Journal of epidemiology and community health · 412 cites · `10.1136/jech.2005.039370` ([Source](https://doi.org/10.1136/jech.2005.039370))
 - **`P-37F404C37E`** Liu X, Wang S, Wang G (2022). *Prevalence and Risk Factors of Postpartum Depression in Women: A Systematic Review and Meta-analysis*. Journal of clinical nursing · 399 cites · `10.1111/jocn.16121` ([Source](https://doi.org/10.1111/jocn.16121))
-- **`P-19D7D343AC`** Beydoun HA, Beydoun MA, Kaufman JS et al. (2012). *Intimate partner violence against adult women and its association with major depressive disorder, depressive symptoms and postpartum depression: a systematic review and meta-analysis*. Social science & medicine (1982) · 395 cites · `10.1016/j.socscimed.2012.04.025` ([Source](https://doi.org/10.1016/j.socscimed.2012.04.025))
 - **`P-8A461E0A38`** Cameron EE, Sedov ID, Tomfohr-Madsen LM (2016). *Prevalence of paternal depression in pregnancy and the postpartum: An updated meta-analysis*. Journal of affective disorders · 380 cites · `10.1016/j.jad.2016.07.044` ([Source](https://doi.org/10.1016/j.jad.2016.07.044))
 - **`P-B9E3E249E7`** Goodman JH (2004). *Paternal postpartum depression, its relationship to maternal postpartum depression, and implications for family health*. Journal of advanced nursing · 373 cites · `10.1046/j.1365-2648.2003.02857.x` ([Source](https://doi.org/10.1046/j.1365-2648.2003.02857.x))
 - **`P-8F46727AA6`** Yargawa J, Leonardi-Bee J (2015). *Male involvement and maternal health outcomes: systematic review and meta-analysis*. Journal of epidemiology and community health · 320 cites · `10.1136/jech-2014-204784` ([Source](https://doi.org/10.1136/jech-2014-204784))
@@ -310,8 +309,9 @@ Total verified works: **279** · Extracted: **0** · Open-access full texts: **2
 - **`P-6DA6C780D8`** Iturralde E, Hsiao CA, Nkemere L et al. (2021). *Engagement in perinatal depression treatment: a qualitative study of barriers across and within racial/ethnic groups*. BMC pregnancy and childbirth · 72 cites · `10.1186/s12884-021-03969-1` ([Source](https://doi.org/10.1186/s12884-021-03969-1))
 - **`P-FCDB33FF91`** Smorti M, Ponti L, Pancetti F (2019). *A Comprehensive Analysis of Post-partum Depression Risk Factors: The Role of Socio-Demographic, Individual, Relational, and Delivery Characteristics*. Frontiers in public health · 66 cites · `10.3389/fpubh.2019.00295` ([Source](https://doi.org/10.3389/fpubh.2019.00295))
 
-## Sociology (2) {#sociology}
+## Sociology (3) {#sociology}
 
+- **`P-19D7D343AC`** Beydoun HA, Beydoun MA, Kaufman JS et al. (2012). *Intimate partner violence against adult women and its association with major depressive disorder, depressive symptoms and postpartum depression: a systematic review and meta-analysis*. Social science & medicine (1982) · 395 cites · `10.1016/j.socscimed.2012.04.025` ([Source](https://doi.org/10.1016/j.socscimed.2012.04.025))
 - **`P-C1D94B6A87`** Goyal D, Gay C, Lee KA (2010). *How much does low socioeconomic status increase the risk of prenatal and postpartum depressive symptoms in first-time mothers?*. Women's health issues : official publication of the Jacobs Institute of Women's Health · 285 cites · `10.1016/j.whi.2009.11.003` ([Source](https://doi.org/10.1016/j.whi.2009.11.003))
 - **`P-96877DCDE6`** Dagher RK, Bruckheim HE, Colpe LJ et al. (2021). *Perinatal Depression: Challenges and Opportunities*. Journal of women's health (2002) · 219 cites · `10.1089/jwh.2020.8862` ([Source](https://doi.org/10.1089/jwh.2020.8862))
 

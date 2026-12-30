@@ -5,12 +5,12 @@ name: "Dementia Praecox (Historical Construct)"
 run_id: "wave0_dementia_pra"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 64.7
-approach_cohesion_index: 43.1
-research_depth_score: 53.1
+cross_discipline_index: 66.1
+approach_cohesion_index: 45.0
+research_depth_score: 54.0
 research_depth_tier: "Moderate"
 weird_pct: 97.2
-generated_from_sha256: "0b5911f1b84b0d8b3e9f070f1db5f312dce266600ce195f22fe8ae5837f996d7"
+generated_from_sha256: "945bbbaeee614f51398c131544a85d56f25ad91ca8bebd3b9109a6e55b5fdd91"
 computed_at: "2026-12-29T08:53:51.864528+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T08:53:51.864528+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 11 (26.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 53.1 / 100 (Moderate) |
+| Research Depth Score | 54.0 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 64.7 / 100 (218 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.1 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 66.1 / 100 (218 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 97.2% WEIRD / 2.8% Non-WEIRD |
 

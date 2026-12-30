@@ -5,12 +5,12 @@ name: "Sensory Processing Disorder"
 run_id: "wave0_sensory_proc"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.1
-approach_cohesion_index: 44.9
+cross_discipline_index: 65.4
+approach_cohesion_index: 45.1
 research_depth_score: 58.8
 research_depth_tier: "Moderate"
 weird_pct: 89.2
-generated_from_sha256: "81126a33eaadff8c57818ff27bb8acd3374252a54a33245d9b5fdca1f36e1156"
+generated_from_sha256: "7ff0c046560f79ef4eed539f59ec2eac7b5b2d74831d05daae65cb1136c7eee3"
 computed_at: "2026-12-29T08:53:24.683034+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T08:53:24.683034+00:00"
 | Research Depth Score | 58.8 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 65.1 / 100 (459 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 44.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 65.4 / 100 (459 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 45.1 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.2% WEIRD / 10.8% Non-WEIRD |
 

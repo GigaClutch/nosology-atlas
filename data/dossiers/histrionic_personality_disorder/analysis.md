@@ -5,12 +5,12 @@ name: "Histrionic Personality Disorder"
 run_id: "wave0_histrionic_p"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 64.8
-approach_cohesion_index: 56.3
+cross_discipline_index: 61.9
+approach_cohesion_index: 53.6
 research_depth_score: 60.1
 research_depth_tier: "Moderate"
 weird_pct: 84.2
-generated_from_sha256: "17f1b9e5d01d971c7a090e8ca43ea0ba9127092bd669a92cecfbf330fc9b4345"
+generated_from_sha256: "6e1332eecfdb001a94ee44e391ed8837e9fed6ef53948a3060e1a261aeea90dd"
 computed_at: "2026-12-28T21:26:08.131161+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-28T21:26:08.131161+00:00"
 | Research Depth Score | 60.1 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 64.8 / 100 (446 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 56.3 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 61.9 / 100 (444 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.6 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 84.2% WEIRD / 15.8% Non-WEIRD |
 

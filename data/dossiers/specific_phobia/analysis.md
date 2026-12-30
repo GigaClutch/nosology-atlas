@@ -5,12 +5,12 @@ name: "Specific Phobia"
 run_id: "wave0_specific_pho"
 validity_index: 76.1
 controversy_index: 95.0
-cross_discipline_index: 63.7
-approach_cohesion_index: 49.3
-research_depth_score: 97.7
+cross_discipline_index: 62.7
+approach_cohesion_index: 48.9
+research_depth_score: 97.3
 research_depth_tier: "Comprehensive"
 weird_pct: 93.4
-generated_from_sha256: "873c12a04d8b3f6cc5b676a6639a0bad11c85af834ad06b9303792c635d64cbd"
+generated_from_sha256: "cf923add520d05e80cbddedd7e23475ffbab50f3cbf009b338293f2137566a36"
 computed_at: "2026-12-29T14:00:34.353686+00:00"
 ---
 
@@ -24,22 +24,22 @@ computed_at: "2026-12-29T14:00:34.353686+00:00"
 | Deeply Extracted Works | 44 |
 | Open-Access Full Text | 28 (11.2%) |
 | Median Empirical Sample N | 1165 |
-| Research Depth Score | 97.7 / 100 (Comprehensive) |
+| Research Depth Score | 97.3 / 100 (Comprehensive) |
 | Corpus Validity Index | 76.1 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 63.7 / 100 (1925 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.3 / 100 |
-| BPS Framing Divergence | 48.7 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.7 / 100 (1971 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 48.9 / 100 |
+| BPS Framing Divergence | 51.2 / 100 |
 | WEIRD Institutional Share | 93.4% WEIRD / 6.6% Non-WEIRD |
 
 ## Biopsychosocial Framing by Broad Epistemic Approach
 
 | Broad Approach | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| Biological & Biomedical | 44% | 39% | 17% |
-| Psychological | 11% | 65% | 24% |
+| Biological & Biomedical | 46% | 38% | 17% |
+| Psychological | 12% | 66% | 22% |
 | Social & Population | 25% | 39% | 36% |
-| Philosophical & Critical | 26% | 56% | 18% |
+| Philosophical & Critical | 30% | 50% | 20% |
 
 ## Biopsychosocial Framing by Granular Discipline
 
@@ -49,12 +49,12 @@ computed_at: "2026-12-29T14:00:34.353686+00:00"
 | Epidemiology | 29% | 37% | 34% |
 | Psychiatry & Clinical Medicine | 30% | 50% | 20% |
 | Neuroscience | 59% | 26% | 15% |
-| Clinical Psychology | 11% | 65% | 24% |
+| Clinical Psychology | 12% | 66% | 22% |
 | Genetics & Genomics | 78% | 12% | 10% |
 | Public Health & Policy | 5% | 50% | 45% |
-| Psychopharmacology | 45% | 45% | 10% |
 | Philosophy of Psychiatry | 32% | 48% | 20% |
-| Phenomenology | 20% | 65% | 15% |
+| Phenomenology | 25% | 55% | 20% |
+| Psychopharmacology | 70% | 25% | 5% |
 
 ## Multi-Decade Research Trajectory
 

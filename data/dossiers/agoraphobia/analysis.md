@@ -5,12 +5,12 @@ name: "Agoraphobia"
 run_id: "survey_agoraphobia"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 66.7
-approach_cohesion_index: 38.8
-research_depth_score: 69.1
+cross_discipline_index: 64.4
+approach_cohesion_index: 40.9
+research_depth_score: 69.3
 research_depth_tier: "Moderate"
 weird_pct: 92.9
-generated_from_sha256: "bdef66c7ce4691e76ef16d9689ae1a19765d0091b969757c677e123a9cf2e041"
+generated_from_sha256: "ad7353553d2a58ed301c321617f0d58be35486c809c5bdfcfe982783228d4c22"
 computed_at: "2026-12-29T14:28:57.562182+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:28:57.562182+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (7.1%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 69.1 / 100 (Moderate) |
+| Research Depth Score | 69.3 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 66.7 / 100 (183 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 38.8 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 64.4 / 100 (225 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.9 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 92.9% WEIRD / 7.1% Non-WEIRD |
 

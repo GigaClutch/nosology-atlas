@@ -5,19 +5,16 @@ name: "Agoraphobia"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "7b9d32b29ecf16a8543f3f3962a6c9ff7a955056d92b54c5947c55b6e572eecf"
+generated_from_sha256: "90c5a1b98f2eb37553690d38a8a547f4113d583597b4ce97917584d92f6bb46b"
 ---
 
 # Agoraphobia — Verified Bibliography & Source Catalog
 
 Total verified works: **280** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (103) {#psychiatry}
+## Psychiatry & Clinical Medicine (100) {#psychiatry}
 
 - **`P-3BDCF1317D`** Bernstein EM, Putnam FW (1986). *Development, reliability, and validity of a dissociation scale*. The Journal of nervous and mental disease · 1872 cites · `10.1097/00005053-198612000-00004` ([Source](https://doi.org/10.1097/00005053-198612000-00004))
-- **`P-A8AC65FED2`** Mattick RP, Clarke JC (1998). *Development and validation of measures of social phobia scrutiny fear and social interaction anxiety*. Behaviour research and therapy · 1824 cites · `10.1016/s0005-7967(97)10031-6` ([Source](https://doi.org/10.1016/s0005-7967(97)10031-6))
-- **`P-FF149FF3EA`** Spence SH (1998). *A measure of anxiety symptoms among children*. Behaviour research and therapy · 1157 cites · `10.1016/s0005-7967(98)00034-5` ([Source](https://doi.org/10.1016/s0005-7967(98)00034-5))
-- **`P-35AFC58512`** Watson D (2005). *Rethinking the mood and anxiety disorders: a quantitative hierarchical model for DSM-V*. Journal of abnormal psychology · 818 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-0C6F5D009A`** Kabat-Zinn J, Massion AO, Kristeller J et al. (1992). *Effectiveness of a meditation-based stress reduction program in the treatment of anxiety disorders*. The American journal of psychiatry · 695 cites · `10.1176/ajp.149.7.936` ([Source](https://doi.org/10.1176/ajp.149.7.936))
 - **`P-BFAF3EFD26`** Shear MK, Brown TA, Barlow DH et al. (1997). *Multicenter collaborative panic disorder severity scale*. The American journal of psychiatry · 612 cites · `10.1176/ajp.154.11.1571` ([Source](https://doi.org/10.1176/ajp.154.11.1571))
 - **`P-E5F6F8F983`** Copeland WE, Wolke D, Angold A et al. (2013). *Adult psychiatric outcomes of bullying and being bullied by peers in childhood and adolescence*. JAMA psychiatry · 537 cites · `10.1001/jamapsychiatry.2013.504` ([Source](https://doi.org/10.1001/jamapsychiatry.2013.504))
@@ -170,9 +167,12 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-B85D225CE8`** Feulner L, Sermchaiwong T, Rodland N et al. (2023). *Efficacy and Safety of Psychedelics in Treating Anxiety Disorders*. Ochsner journal · 19 cites · `10.31486/toj.23.0076` ([Source](https://doi.org/10.31486/toj.23.0076))
 - **`P-FECE84179D`** Garakani A, Freire RC, Buono FD et al. (2022). *An umbrella review on the use of antipsychotics in anxiety disorders: A registered report protocol*. PloS one · 6 cites · `10.1371/journal.pone.0269772` ([Source](https://doi.org/10.1371/journal.pone.0269772))
 
-## Clinical Psychology (45) {#clinical_psychology}
+## Clinical Psychology (48) {#clinical_psychology}
 
+- **`P-A8AC65FED2`** Mattick RP, Clarke JC (1998). *Development and validation of measures of social phobia scrutiny fear and social interaction anxiety*. Behaviour research and therapy · 1824 cites · `10.1016/s0005-7967(97)10031-6` ([Source](https://doi.org/10.1016/s0005-7967(97)10031-6))
 - **`P-EEECB89A3E`** Butler AC, Chapman JE, Forman EM et al. (2006). *The empirical status of cognitive-behavioral therapy: a review of meta-analyses*. Clinical psychology review · 1416 cites · `10.1016/j.cpr.2005.07.003` ([Source](https://doi.org/10.1016/j.cpr.2005.07.003))
+- **`P-FF149FF3EA`** Spence SH (1998). *A measure of anxiety symptoms among children*. Behaviour research and therapy · 1157 cites · `10.1016/s0005-7967(98)00034-5` ([Source](https://doi.org/10.1016/s0005-7967(98)00034-5))
+- **`P-35AFC58512`** Watson D (2005). *Rethinking the mood and anxiety disorders: a quantitative hierarchical model for DSM-V*. Journal of abnormal psychology · 818 cites · `10.1037/0021-843x.114.4.522` ([Source](https://doi.org/10.1037/0021-843x.114.4.522))
 - **`P-D24B37D303`** Bouton ME, Mineka S, Barlow DH (2001). *A modern learning theory perspective on the etiology of panic disorder*. Psychological review · 563 cites · `10.1037/0033-295x.108.1.4` ([Source](https://doi.org/10.1037/0033-295x.108.1.4))
 - **`P-57C8791764`** Nauta MH, Scholing A, Rapee RM et al. (2004). *A parent-report measure of children's anxiety: psychometric properties and comparison with child-report in a clinic and normal sample*. Behaviour research and therapy · 487 cites · `10.1016/s0005-7967(03)00200-6` ([Source](https://doi.org/10.1016/s0005-7967(03)00200-6))
 - **`P-E1A6EE0283`** Carl E, Stein AT, Levihn-Coon A et al. (2019). *Virtual reality exposure therapy for anxiety and related disorders: A meta-analysis of randomized controlled trials*. Journal of anxiety disorders · 426 cites · `10.1016/j.janxdis.2018.08.003` ([Source](https://doi.org/10.1016/j.janxdis.2018.08.003))

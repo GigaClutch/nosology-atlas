@@ -5,12 +5,12 @@ name: "Orthorexia Nervosa"
 run_id: "wave0_orthorexia_n"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 79.1
-approach_cohesion_index: 59.9
-research_depth_score: 58.6
+cross_discipline_index: 79.2
+approach_cohesion_index: 61.7
+research_depth_score: 58.7
 research_depth_tier: "Moderate"
 weird_pct: 76.3
-generated_from_sha256: "c7cb328070293ea00e60a3eb782c2bbd6fc58fd68f5ef739f7efe6112654b56d"
+generated_from_sha256: "094a37f61761d1c7110c41824dfc5d19deefd155907a0f697256921b157db5c5"
 computed_at: "2026-12-29T08:52:11.025919+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T08:52:11.025919+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 14 (31.8%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 58.6 / 100 (Moderate) |
+| Research Depth Score | 58.7 / 100 (Moderate) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 79.1 / 100 (182 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 59.9 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 79.2 / 100 (183 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 61.7 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 76.3% WEIRD / 23.7% Non-WEIRD |
 

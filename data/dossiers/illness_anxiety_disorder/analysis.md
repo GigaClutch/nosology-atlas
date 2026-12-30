@@ -5,12 +5,12 @@ name: "Illness Anxiety Disorder"
 run_id: "survey_illness_anxi"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 65.1
-approach_cohesion_index: 53.6
-research_depth_score: 70.4
+cross_discipline_index: 62.7
+approach_cohesion_index: 52.5
+research_depth_score: 70.6
 research_depth_tier: "Substantial"
 weird_pct: 94.4
-generated_from_sha256: "7f243d9575d96d2a1817ae44844d8ca9d197316f512dacd83f5eaf2ad4802a88"
+generated_from_sha256: "a2d694a6bbb4034b916f6b194d056523fdd80644ca0fb58b7a188d387f06746e"
 computed_at: "2026-12-29T14:31:43.818964+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:31:43.818964+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 20 (9.3%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 70.4 / 100 (Substantial) |
+| Research Depth Score | 70.6 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 65.1 / 100 (252 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 62.7 / 100 (295 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 52.5 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 94.4% WEIRD / 5.6% Non-WEIRD |
 

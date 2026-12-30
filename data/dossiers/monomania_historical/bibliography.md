@@ -5,7 +5,7 @@ name: "Monomania (Historical Construct)"
 paper_count: 41
 extracted_count: 0
 full_text_count: 12
-generated_from_sha256: "405bb7ceaecf5b500f8d7ea0f113495676edb7248dfd2b6d3ee73944838d80cd"
+generated_from_sha256: "5fce483323f238c29f44c0021f23658472daf4d45d1691d87e627f4a6c821670"
 ---
 
 # Monomania (Historical Construct) — Verified Bibliography & Source Catalog
@@ -46,6 +46,10 @@ Total verified works: **41** · Extracted: **0** · Open-access full texts: **12
 - **`P-BD982CF790`** Amanda M. Buch, Conor M. Liston (2020). *Dissecting diagnostic heterogeneity in depression by integrating neuroimaging and genetics*. Neuropsychopharmacology · 342 cites · `10.1038/s41386-020-00789-3` ([Source](https://doi.org/10.1038/s41386-020-00789-3))
 - **`P-36B1DF4987`** Konstantinos Ν. Fountoulakis, Allan Hunter Young, Lakshmi N. Yatham et al. (2016). *The International College of Neuropsychopharmacology (CINP) Treatment Guidelines for Bipolar Disorder in Adults (CINP-BD-2017), Part 1: Background and Methods of the Development of Guidelines*. The International Journal of Neuropsychopharmacology · 49 cites · `10.1093/ijnp/pyw091` ([Source](https://doi.org/10.1093/ijnp/pyw091))
 
+## Clinical Psychology (1) {#clinical_psychology}
+
+- **`P-3C86B946EC`** Nicolás Robinson‐García, Rodrigo Costas, Kimberley R. Isett et al. (2017). *The unbearable emptiness of tweeting—About journal articles*. PLoS ONE · 151 cites · `10.1371/journal.pone.0183551` ([Source](https://doi.org/10.1371/journal.pone.0183551))
+
 ## Developmental Psychology (1) {#developmental_psychology}
 
 - **`P-D7480EA098`** Michel Gourévitch (2006). *[Obsession-impulsion infanticide]*. Histoire des sciences medicales · 0 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/17526415/))
@@ -55,9 +59,8 @@ Total verified works: **41** · Extracted: **0** · Open-access full texts: **12
 - **`P-1660CFF4D5`** Assen V Jablensky (1986). *Epidemiology of Schizophrenia: A European Perspective*. Schizophrenia Bulletin · 103 cites · `10.1093/schbul/12.1.52` ([Source](https://doi.org/10.1093/schbul/12.1.52))
 - **`P-1A34B720F2`** Brian J Potter, Colin Dormuth, Jacques Le Lorier (2020). *A theoretical exploration of therapeutic monomania as a physician-based instrumental variable*. Pharmacoepidemiology and drug safety · 4 cites · `10.1002/pds.4757` ([Source](https://doi.org/10.1002/pds.4757))
 
-## Sociology (3) {#sociology}
+## Sociology (2) {#sociology}
 
-- **`P-3C86B946EC`** Nicolás Robinson‐García, Rodrigo Costas, Kimberley R. Isett et al. (2017). *The unbearable emptiness of tweeting—About journal articles*. PLoS ONE · 151 cites · `10.1371/journal.pone.0183551` ([Source](https://doi.org/10.1371/journal.pone.0183551))
 - **`P-A16A0A0671`** Adriano Alberti, David Richer Araujo Coelho, Willians Fernando Vieira et al. (2024). *Factors Associated with the Development of Depression and the Influence of Obesity on Depressive Disorders: A Narrative Review*. Biomedicines · 60 cites · `10.3390/biomedicines12091994` ([Source](https://doi.org/10.3390/biomedicines12091994))
 - **`P-B0F78634B1`** Ricardo Vinicius Cornélio dos Santos e Carvalho (2023). *Feito Moby-Dick: Uma leitura organizacional da monomania privatista de Paulo Guedes como estratégia discursiva da liderança autoritária neoliberal no Brasil*. Organizações & Sociedade · 1 cites · `10.1590/1984-92302022v30n0006en` ([Source](https://doi.org/10.1590/1984-92302022v30n0006en))
 

@@ -5,14 +5,14 @@ name: "Gaming Disorder (Internet Gaming Disorder)"
 paper_count: 258
 extracted_count: 44
 full_text_count: 32
-generated_from_sha256: "5785417570a9cb70a8208b1ff1da53e549a450be594ee3e920cbd966a9b28f78"
+generated_from_sha256: "96f98aafd0d489ca418d8527ab08677fc89548fb809fa4eefe6418e74eba3f6e"
 ---
 
 # Gaming Disorder (Internet Gaming Disorder) — Verified Bibliography & Source Catalog
 
 Total verified works: **258** · Extracted: **44** · Open-access full texts: **32**
 
-## Psychiatry & Clinical Medicine (91) {#psychiatry}
+## Psychiatry & Clinical Medicine (90) {#psychiatry}
 
 ### `P-86F5E9F77E` Smartphone use and smartphone addiction among young people in Switzerland
 *Severin Haug, Raquel Paz Castro, Min Kwon, Andreas Filler et al.* (2015). **Journal of Behavioral Addictions**. OA Full Text · 1263 citations · DOI: `10.1556/2006.4.2015.037` — [Source](https://doi.org/10.1556/2006.4.2015.037)
@@ -139,7 +139,7 @@ Total verified works: **258** · Extracted: **44** · Open-access full texts: **
 - *lived experience epistemic:* Focus groups of frequent gamers, non-frequent gamers, and older non-gamers converged on viewing problematic gaming as emerging when offline needs for autonomy, competence, and relatedness are thwarted, while gamers were less likely than older non-gamers to stereotype players.
 > “Participants across all groups believed that problematic gaming developed when people used video games as a primary means of meeting basic psychological needs that were unsatisfied, thwarted, or blocked” *(verified verbatim)*
 
-### Additional Surveyed Works (72)
+### Additional Surveyed Works (71)
 
 - **`P-BFD06AFB86`** Petry NM, Rehbein F, Gentile DA et al. (2014). *An international consensus for assessing internet gaming disorder using the new DSM-5 approach*. Addiction (Abingdon, England) · 533 cites · `10.1111/add.12457` ([Source](https://doi.org/10.1111/add.12457))
 - **`P-EF869F16A5`** Gao YX, Wang JY, Dong GH (2022). *The prevalence and possible risk factors of internet gaming disorder among adolescents and young adults: Systematic reviews and meta-analyses*. Journal of psychiatric research · 261 cites · `10.1016/j.jpsychires.2022.06.049` ([Source](https://doi.org/10.1016/j.jpsychires.2022.06.049))
@@ -187,7 +187,6 @@ Total verified works: **258** · Extracted: **44** · Open-access full texts: **
 - **`P-C3E5E4EDCD`** Yu Y, Yang X, Wang S et al. (2020). *Serial multiple mediation of the association between internet gaming disorder and suicidal ideation by insomnia and depression in adolescents in Shanghai, China*. BMC psychiatry · 69 cites · `10.1186/s12888-020-02870-z` ([Source](https://doi.org/10.1186/s12888-020-02870-z))
 - **`P-6ACF851164`** Colder Carras M, Van Rooij AJ, Van de Mheen D et al. (2017). *Video Gaming in a Hyperconnected World: A Cross-sectional Study of Heavy Gaming, Problematic Gaming Symptoms, and Online Socializing in Adolescents*. Computers in human behavior · 68 cites · `10.1016/j.chb.2016.11.060` ([Source](https://doi.org/10.1016/j.chb.2016.11.060))
 - **`P-C6762B2FAC`** Dullur P, Krishnan V, Diaz AM (2021). *A systematic review on the intersection of attention-deficit hyperactivity disorder and gaming disorder*. Journal of psychiatric research · 66 cites · `10.1016/j.jpsychires.2020.12.026` ([Source](https://doi.org/10.1016/j.jpsychires.2020.12.026))
-- **`P-B1DE15B4E9`** Pontes HM, Schivinski B, Kannen C et al. (2022). *The interplay between time spent gaming and disordered gaming: A large-scale world-wide study*. Social science & medicine (1982) · 64 cites · `10.1016/j.socscimed.2022.114721` ([Source](https://doi.org/10.1016/j.socscimed.2022.114721))
 - **`P-CBA1AF6CB0`** Chen IH, Ahorsu DK, Pakpour AH et al. (2020). *Psychometric Properties of Three Simplified Chinese Online-Related Addictive Behavior Instruments Among Mainland Chinese Primary School Students*. Frontiers in psychiatry · 64 cites · `10.3389/fpsyt.2020.00875` ([Source](https://doi.org/10.3389/fpsyt.2020.00875))
 - **`P-5EBB7A40F8`** Li W, Garland EL, McGovern P et al. (2017). *Mindfulness-oriented recovery enhancement for internet gaming disorder in U.S. adults: A stage I randomized controlled trial*. Psychology of addictive behaviors : journal of the Society of Psychologists in Addictive Behaviors · 61 cites · `10.1037/adb0000269` ([Source](https://doi.org/10.1037/adb0000269))
 - **`P-213E674653`** Clark L (2014). *Disordered gambling: the evolving concept of behavioral addiction*. Annals of the New York Academy of Sciences · 60 cites · `10.1111/nyas.12558` ([Source](https://doi.org/10.1111/nyas.12558))
@@ -494,7 +493,7 @@ Total verified works: **258** · Extracted: **44** · Open-access full texts: **
 - **`P-3C2AF5A382`** Li AY, Chau CL, Cheng C (2019). *Development and Validation of a Parent-Based Program for Preventing Gaming Disorder: The Game Over Intervention*. International journal of environmental research and public health · 24 cites · `10.3390/ijerph16111984` ([Source](https://doi.org/10.3390/ijerph16111984))
 - **`P-E87975CFEC`** Unknown (2019). *Sharpening the focus on gaming disorder*. Bulletin of the World Health Organization · 23 cites · `10.2471/blt.19.020619` ([Source](https://doi.org/10.2471/blt.19.020619))
 
-## Sociology (2) {#sociology}
+## Sociology (3) {#sociology}
 
 ### `P-09A1F25368` Awareness and Potential Impacts of the Medicalization of Internet Gaming Disorder: Cross-sectional Survey Among Adolescents in China
 *Yanqiu Yu, Ji-Bin Li, Joseph T F Lau* (2021). **Journal of medical Internet research**. Abstract · 11 citations · DOI: `10.2196/22393` — [Source](https://doi.org/10.2196/22393)
@@ -502,8 +501,9 @@ Total verified works: **258** · Extracted: **44** · Open-access full texts: **
 - *lived experience epistemic:* Among 1,343 Chinese middle-school students briefed on ICD-11 GD medicalization, 54.2% anticipated reducing play and 32.8% anticipated help-seeking, yet 14.5%-21.5% reported perceived labeling effects, self-doubt about being diseased, negative emotions, and heightened family pressure.
 > “The exploratory study shows that the medicalization of IGD may have benefits that need maximization and potentially harmful effects that need minimization.” *(verified verbatim)*
 
-### Additional Surveyed Works (1)
+### Additional Surveyed Works (2)
 
+- **`P-B1DE15B4E9`** Pontes HM, Schivinski B, Kannen C et al. (2022). *The interplay between time spent gaming and disordered gaming: A large-scale world-wide study*. Social science & medicine (1982) · 64 cites · `10.1016/j.socscimed.2022.114721` ([Source](https://doi.org/10.1016/j.socscimed.2022.114721))
 - **`P-4AEFB4CCE7`** Dahl D, Bergmark KH (2020). *Persistence in Problematic Internet Use-A Systematic Review and Meta-Analysis*. Frontiers in sociology · 23 cites · `10.3389/fsoc.2020.00030` ([Source](https://doi.org/10.3389/fsoc.2020.00030))
 
 ## Anthropology & Cross-Cultural (3) {#anthropology}

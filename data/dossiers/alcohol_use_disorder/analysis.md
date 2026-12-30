@@ -5,12 +5,12 @@ name: "Alcohol Use Disorder"
 run_id: "wave0_alcohol_use_"
 validity_index: 73.6
 controversy_index: 95.0
-cross_discipline_index: 68.1
-approach_cohesion_index: 46.4
+cross_discipline_index: 67.0
+approach_cohesion_index: 47.5
 research_depth_score: 99.9
 research_depth_tier: "Comprehensive"
 weird_pct: 94.0
-generated_from_sha256: "0db4ebec1215c4e767da549265a3ecc71cad969ac9e4dbb0d484c4f88f094047"
+generated_from_sha256: "03c30b2c7326865449aebbbe6cd7696613be33d2cd53f49e6e8dafbf41b0ebfa"
 computed_at: "2026-12-29T14:00:36.734280+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:00:36.734280+00:00"
 | Research Depth Score | 99.9 / 100 (Comprehensive) |
 | Corpus Validity Index | 73.6 / 100 |
 | Corpus Controversy Index | 95.0 / 100 |
-| Interdisciplinary Cohesion (17 Disciplines) | 68.1 / 100 (1583 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 46.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 67.0 / 100 (1574 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 47.5 / 100 |
 | BPS Framing Divergence | 43.7 / 100 |
 | WEIRD Institutional Share | 94.0% WEIRD / 6.0% Non-WEIRD |
 

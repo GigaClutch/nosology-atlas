@@ -5,12 +5,12 @@ name: "Developmental Coordination Disorder"
 run_id: "survey_developmenta"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 67.8
-approach_cohesion_index: 49.6
+cross_discipline_index: 68.0
+approach_cohesion_index: 50.0
 research_depth_score: 71.4
 research_depth_tier: "Substantial"
 weird_pct: 89.7
-generated_from_sha256: "b997b9901e63474a14f4ee8800df207dc513d6dd316678fb06f227a1e9141a00"
+generated_from_sha256: "40f08127277638b7bb72ba0600e31140298beb8c634aa1daf2e50c014c035281"
 computed_at: "2026-12-29T14:22:06.812582+00:00"
 ---
 
@@ -27,8 +27,8 @@ computed_at: "2026-12-29T14:22:06.812582+00:00"
 | Research Depth Score | 71.4 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 67.8 / 100 (121 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 49.6 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 68.0 / 100 (122 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 50.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.7% WEIRD / 10.3% Non-WEIRD |
 

@@ -146,13 +146,13 @@
       ],
       "matrix": [
         [
-          0.703,
-          0.026,
+          0.705,
+          0.027,
           0.009,
           0.106,
           0.024,
           0.018,
-          0.026,
+          0.024,
           0.065,
           0.021,
           0.0,
@@ -165,7 +165,7 @@
           0.0
         ],
         [
-          0.211,
+          0.228,
           0.596,
           0.018,
           0.053,
@@ -174,7 +174,7 @@
           0.0,
           0.0,
           0.018,
-          0.018,
+          0.0,
           0.0,
           0.0,
           0.018,
@@ -477,7 +477,7 @@
           36,
           8,
           6,
-          9,
+          8,
           22,
           7,
           0,
@@ -490,7 +490,7 @@
           0
         ],
         [
-          12,
+          13,
           34,
           1,
           3,
@@ -499,7 +499,7 @@
           0,
           0,
           1,
-          1,
+          0,
           0,
           0,
           1,
@@ -795,7 +795,7 @@
         ]
       ],
       "self_citation_rates": {
-        "psychiatry": 0.703,
+        "psychiatry": 0.705,
         "neuroscience": 0.596,
         "genetics": 0.646,
         "psychopharmacology": 0.203,
@@ -857,7 +857,7 @@
           "count": 19
         }
       ],
-      "resolved_reference_edges": 747,
+      "resolved_reference_edges": 746,
       "note": "Symmetric 17-discipline / 4-approach unclassified-aware citation proportions computed without search-track hints; 170 unclassified reference edges excluded."
     },
     "approach_matrix": {
@@ -869,9 +869,9 @@
       ],
       "matrix": [
         [
-          0.869,
-          0.05,
-          0.072,
+          0.873,
+          0.048,
+          0.07,
           0.009
         ],
         [
@@ -895,9 +895,9 @@
       ],
       "raw_counts": [
         [
-          485,
-          28,
-          40,
+          486,
+          27,
+          39,
           5
         ],
         [
@@ -920,12 +920,12 @@
         ]
       ],
       "self_citation_rates": {
-        "biological": 0.869,
+        "biological": 0.873,
         "psychological": 0.358,
         "social": 0.2,
         "philosophical": 0.0
       },
-      "cross_discipline_index": 28.8,
+      "cross_discipline_index": 28.6,
       "isolated_disciplines": [
         "biological"
       ],
@@ -939,8 +939,8 @@
         {
           "source_discipline": "biological",
           "target_discipline": "social",
-          "citation_share": 0.072,
-          "count": 40
+          "citation_share": 0.07,
+          "count": 39
         },
         {
           "source_discipline": "philosophical",
@@ -957,8 +957,8 @@
         {
           "source_discipline": "biological",
           "target_discipline": "psychological",
-          "citation_share": 0.05,
-          "count": 28
+          "citation_share": 0.048,
+          "count": 27
         },
         {
           "source_discipline": "biological",
@@ -979,7 +979,7 @@
           "count": 2
         }
       ],
-      "resolved_reference_edges": 747,
+      "resolved_reference_edges": 746,
       "note": "Symmetric 4-approach epistemic citation proportions rolled up from 17 granular disciplines; 170 unclassified reference edges excluded."
     },
     "bps_overall": {
@@ -1175,7 +1175,7 @@
       "full_text_count": 28,
       "disciplines_covered": 11,
       "disciplines_well_covered": 8,
-      "resolved_reference_edges": 747,
+      "resolved_reference_edges": 746,
       "has_global_timeline": true,
       "is_audited": true
     },

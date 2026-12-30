@@ -5,14 +5,14 @@ name: "Adjustment Disorder"
 paper_count: 280
 extracted_count: 0
 full_text_count: 20
-generated_from_sha256: "b651b3f68eeaf61f7009d47e7b82d39e65827160d3fbad7ae8e6ec5f540013a2"
+generated_from_sha256: "50d7c2a561491427590dbd83609ac472b41ed0bcb459c7c6d6df31e837e6ed0f"
 ---
 
 # Adjustment Disorder — Verified Bibliography & Source Catalog
 
 Total verified works: **280** · Extracted: **0** · Open-access full texts: **20**
 
-## Psychiatry & Clinical Medicine (131) {#psychiatry}
+## Psychiatry & Clinical Medicine (130) {#psychiatry}
 
 - **`P-5218765FB9`** Rossi R, Socci V, Talevi D et al. (2020). *COVID-19 Pandemic and Lockdown Measures Impact on Mental Health Among the General Population in Italy*. Frontiers in psychiatry · 816 cites · `10.3389/fpsyt.2020.00790` ([Source](https://doi.org/10.3389/fpsyt.2020.00790))
 - **`P-EBEC320B14`** Breitbart W, Rosenfeld B, Roth A et al. (1997). *The Memorial Delirium Assessment Scale*. Journal of pain and symptom management · 576 cites · `10.1016/s0885-3924(96)00316-8` ([Source](https://doi.org/10.1016/s0885-3924(96)00316-8))
@@ -120,7 +120,6 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-6176B18CD1`** Small GW, Liston EH, Jarvik LF (1981). *Diagnosis and treatment of dementia in the aged*. The Western journal of medicine · 19 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/6121426/))
 - **`P-EAAE9660F0`** Karatzias T, Shevlin M, Hyland P et al. (2021). *ICD-11 posttraumatic stress disorder, complex PTSD and adjustment disorder: the importance of stressors and traumatic life events*. Anxiety, stress, and coping · 18 cites · `10.1080/10615806.2020.1803006` ([Source](https://doi.org/10.1080/10615806.2020.1803006))
 - **`P-5AE85C0D26`** Périsse D, Amiet C, Consoli A et al. (2010). *Risk factors of acute behavioral regression in psychiatrically hospitalized adolescents with autism*. Journal of the Canadian Academy of Child and Adolescent Psychiatry = Journal de l'Academie canadienne de psychiatrie de l'enfant et de l'adolescent · 18 cites ([Source](https://pubmed.ncbi.nlm.nih.gov/20467546/))
-- **`P-59D23FB308`** Vanable PA, Carey MP, Carey KB et al. (2002). *Predictors of participation and attrition in a health promotion study involving psychiatric outpatients*. Journal of consulting and clinical psychology · 18 cites · `10.1037//0022-006x.70.2.362` ([Source](https://doi.org/10.1037//0022-006x.70.2.362))
 - **`P-2E0C7BE3A8`** Tagalidou N, Distlberger E, Loderer V et al. (2019). *Efficacy and feasibility of a humor training for people suffering from depression, anxiety, and adjustment disorder: a randomized controlled trial*. BMC psychiatry · 17 cites · `10.1186/s12888-019-2075-x` ([Source](https://doi.org/10.1186/s12888-019-2075-x))
 - **`P-6DF0A5305A`** Dudani AI, Hussain N, Ramakrishnan M et al. (2021). *Psychiatric evaluation in patients with central serous chorioretinopathy in Asian Indians*. Indian journal of ophthalmology · 15 cites · `10.4103/ijo.ijo_885_20` ([Source](https://doi.org/10.4103/ijo.ijo_885_20))
 - **`P-A6DED8988E`** Krammer S, Augstburger R, Haeck M et al. (2020). *[Adjustment Disorder, Depression, Stress Symptoms, Corona Related Anxieties and Coping Strategies during the Corona Pandemic (COVID-19) in Swiss Medical Staff]*. Psychotherapie, Psychosomatik, medizinische Psychologie · 15 cites · `10.1055/a-1192-6608` ([Source](https://doi.org/10.1055/a-1192-6608))
@@ -191,7 +190,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-018B25BAAF`** Altuwairqi Y (2024). *Trends and Prevalence of Psychotropic Medication Use in Children and Adolescents in the Period Between 2013 and 2023: A Systematic Review*. Cureus · 9 cites · `10.7759/cureus.55452` ([Source](https://doi.org/10.7759/cureus.55452))
 - **`P-86DEFCF064`** Harvey PD, Nemeroff CB (2026). *Psychedelic therapeutics in psychiatric conditions*. Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology · 6 cites · `10.1038/s41386-026-02335-z` ([Source](https://doi.org/10.1038/s41386-026-02335-z))
 
-## Clinical Psychology (36) {#clinical_psychology}
+## Clinical Psychology (37) {#clinical_psychology}
 
 - **`P-B1ADCFD4D9`** Matthey S, Barnett B, Howie P et al. (2003). *Diagnosing postpartum depression in mothers and fathers: whatever happened to anxiety?*. Journal of affective disorders · 318 cites · `10.1016/s0165-0327(02)00012-5` ([Source](https://doi.org/10.1016/s0165-0327(02)00012-5))
 - **`P-061D2EC341`** Kugaya A, Akechi T, Okuyama T et al. (1998). *Screening for psychological distress in Japanese cancer patients*. Japanese journal of clinical oncology · 272 cites · `10.1093/jjco/28.5.333` ([Source](https://doi.org/10.1093/jjco/28.5.333))
@@ -217,6 +216,7 @@ Total verified works: **280** · Extracted: **0** · Open-access full texts: **2
 - **`P-4D9CA68697`** Loh AZH, Tan JSY, Tam JKC et al. (2020). *Postoperative Psychological Disorders Among Heart Transplant Recipients: A Meta-Analysis and Meta-Regression*. Psychosomatic medicine · 25 cites · `10.1097/psy.0000000000000833` ([Source](https://doi.org/10.1097/psy.0000000000000833))
 - **`P-E7595C2DF7`** Marco JH, Alonso S, Baños R (2021). *Meaning-making as a mediator of anxiety and depression reduction during cognitive behavioral therapy intervention in participants with adjustment disorders*. Clinical psychology & psychotherapy · 24 cites · `10.1002/cpp.2506` ([Source](https://doi.org/10.1002/cpp.2506))
 - **`P-0A298257F7`** Lindsäter E, Axelsson E, Salomonsson S et al. (2019). *Cost-Effectiveness of Therapist-Guided Internet-Based Cognitive Behavioral Therapy for Stress-Related Disorders: Secondary Analysis of a Randomized Controlled Trial*. Journal of medical Internet research · 20 cites · `10.2196/14675` ([Source](https://doi.org/10.2196/14675))
+- **`P-59D23FB308`** Vanable PA, Carey MP, Carey KB et al. (2002). *Predictors of participation and attrition in a health promotion study involving psychiatric outpatients*. Journal of consulting and clinical psychology · 18 cites · `10.1037//0022-006x.70.2.362` ([Source](https://doi.org/10.1037//0022-006x.70.2.362))
 - **`P-EBEF645F6B`** Beg MJ, Verma MK (2025). *Artificial Intelligence-based Psychotherapy: A Qualitative Exploration of Usability, Personalization, and the Perception of Therapeutic Progress*. Indian journal of psychological medicine · 17 cites · `10.1177/02537176251357477` ([Source](https://doi.org/10.1177/02537176251357477))
 - **`P-FDAFAD8B6E`** Lykins AD, Parsons M, Craig BM et al. (2023). *Australian Youth Mental Health and Climate Change Concern After the Black Summer Bushfires*. EcoHealth · 17 cites · `10.1007/s10393-023-01630-1` ([Source](https://doi.org/10.1007/s10393-023-01630-1))
 - **`P-D50F2677EE`** Liang L, Ben-Ezra M, Chan EWW et al. (2021). *Psychometric evaluation of the Adjustment Disorder New Module-20 (ADNM-20): A multi-study analysis*. Journal of anxiety disorders · 16 cites · `10.1016/j.janxdis.2021.102406` ([Source](https://doi.org/10.1016/j.janxdis.2021.102406))

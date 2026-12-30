@@ -5,12 +5,12 @@ name: "Avoidant Personality Disorder"
 run_id: "survey_avoidant_per"
 validity_index: null
 controversy_index: null
-cross_discipline_index: 50.8
-approach_cohesion_index: 25.4
-research_depth_score: 70.6
+cross_discipline_index: 58.8
+approach_cohesion_index: 40.0
+research_depth_score: 71.1
 research_depth_tier: "Substantial"
 weird_pct: 89.4
-generated_from_sha256: "8ff146189cf15e45918ced7b589d9f419f894d8b4d85d8f75f267d529cf73902"
+generated_from_sha256: "15094b6985c4e4cb5bf1143100beeed6058d38a189571588370d96b95992bc30"
 computed_at: "2026-12-29T14:25:30.196146+00:00"
 ---
 
@@ -24,11 +24,11 @@ computed_at: "2026-12-29T14:25:30.196146+00:00"
 | Deeply Extracted Works | 0 |
 | Open-Access Full Text | 19 (7.9%) |
 | Median Empirical Sample N | N/A |
-| Research Depth Score | 70.6 / 100 (Substantial) |
+| Research Depth Score | 71.1 / 100 (Substantial) |
 | Corpus Validity Index | Not yet extracted |
 | Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 50.8 / 100 (118 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 25.4 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 58.8 / 100 (160 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 40.0 / 100 |
 | BPS Framing Divergence | 0.0 / 100 |
 | WEIRD Institutional Share | 89.4% WEIRD / 10.6% Non-WEIRD |
 
