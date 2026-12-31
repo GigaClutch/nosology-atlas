@@ -1,0 +1,85 @@
+{
+  "model_used": "claude-opus-5-6",
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "CUD tracks exposure: risk rises log-linearly with frequency of use [P-12522E3FC0], and greater daily THC quantity predicted more criteria and higher odds of mild, moderate and severe disorder [P-5B60D10DD5].",
+      "cited_paper_id": "P-12522E3FC0",
+      "verdict": "supported",
+      "note": "Both dose-response findings match. The takeaway leaves out that the frequency result rests on six cohorts from two source studies, though the overview says so."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "CUD overlaps with mood and psychotic disorders at several levels: it is genetically correlated with ADHD, major depression and schizophrenia [P-88DD1D1E2C], and cannabis use was present in 24% (95% CI 18-29) of patients with bipolar disorder [P-527384B8C2].",
+      "cited_paper_id": "P-527384B8C2",
+      "verdict": "overstated",
+      "note": "The numbers match, but the 24% is for cannabis use, not cannabis use disorder. It is offered as one of the levels at which the disorder overlaps with mood disorder, although the hub elsewhere stresses that use and disorder differ."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "Many people use cannabis to relieve anxiety, poor sleep, pain or low mood, so apparent disorder may partly express an unmet need [P-8A33284439].",
+      "cited_paper_id": "P-8A33284439",
+      "verdict": "overstated",
+      "note": "The motives match (76% of 290). The inference about apparent disorder is not in the digest, and the same study found that lower CUDIT-R scores went with higher rates of self-medication. The draft omits this result, which complicates the theory it is cited for."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "adolescent findings are mixed, with ten studies reporting no change in use, six a decrease and seven an increase after recreational laws [P-4AC52FFBBF]",
+      "cited_paper_id": "P-4AC52FFBBF",
+      "verdict": "partially_supported",
+      "note": "The counts match but concern use only. The review also reports on the disorder itself: both adolescent studies that measured it found an increase and the one young adult study found no change. Most young adult studies of use showed an increase. All of this is left out."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "an 82-participant phase 2a trial of cannabidiol 400 mg found 0.48 more abstinent days per week (0.15 to 0.82) [P-4C56F6B397], which needs replication",
+      "cited_paper_id": "P-4C56F6B397",
+      "verdict": "partially_supported",
+      "note": "The 400 mg result matches. The draft does not say that the 82 participants were spread across doses, that 200 mg was dropped as inefficacious, or that the 800 mg interval included no effect (0.27, -0.09 to 0.64)."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "A later study found that time since last use was related to every listed DSM-5 withdrawal symptom except appetite loss [P-FF6C04CFF2].",
+      "cited_paper_id": "P-FF6C04CFF2",
+      "verdict": "supported",
+      "note": "Matches the digest, and the sequence 1996, 2005, 2011, 2013 is in the right order. The sample was people using several substances, which the draft should mention."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Absolute racial and ethnic gaps in justice-system treatment referral fell between 2007 and 2019, but relative gaps grew in states that legalised [P-1CEE18D66D].",
+      "cited_paper_id": "P-1CEE18D66D",
+      "verdict": "supported",
+      "note": "Matches the digest, including the absolute and relative distinction. The digest text is a scout-written summary, so the size of the gaps cannot be checked."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Pooled withdrawal prevalence was very heterogeneous (I2 = 99.2%), from 17% in population-based to 87% in inpatient samples [P-DE853C4F52].",
+      "cited_paper_id": "P-DE853C4F52",
+      "verdict": "supported",
+      "note": "All three figures match, and the draft uses the spread properly as a warning about the pooled 47%."
+    }
+  ],
+  "disciplinary_balance_score": 85,
+  "disciplinary_balance_note": "Law, critical psychiatry, sociology, anthropology and lived experience all receive specific, limited claims, and thin coverage is stated discipline by discipline. The draft calls missing developmental work a serious gap for youth, yet leaves out youth findings that the packet does contain, and it reports legalisation effects on use but not on the disorder.",
+  "fringe_fairness_score": 86,
+  "fringe_fairness_note": "The net-widening critique is stated fairly, matched with the mainstream concern about under-recognition, and marked as mostly US evidence. The self-medication account is treated more generously than its source allows because a complicating result from the same study is omitted.",
+  "tier_consistency_score": 84,
+  "tier_consistency_note": "The indices, cohesion figures, WEIRD share and biopsychosocial splits I checked match the analytics, and n = 44 is stated. The main inconsistency is between a hub that separates cannabis use from the disorder in nosology and genetics and then uses figures on use as evidence about the disorder in two takeaways.",
+  "flagged_caveats": [
+    "Overstated claim, interdisciplinary_interfaces. Replace 'CUD overlaps with mood and psychotic disorders at several levels: it is genetically correlated with ADHD, major depression and schizophrenia [P-88DD1D1E2C], and cannabis use was present in 24% (95% CI 18-29) of patients with bipolar disorder [P-527384B8C2].' with 'CUD is genetically correlated with ADHD, major depression and schizophrenia [P-88DD1D1E2C]. Cannabis use, which is not the same as CUD, was present in 24% (95% CI 18-29) of patients with bipolar disorder [P-527384B8C2].'",
+    "Overstated claim, self-medication theory (core claim). Replace 'Many people use cannabis to relieve anxiety, poor sleep, pain or low mood, so apparent disorder may partly express an unmet need [P-8A33284439].' with 'Many people say they use cannabis to relieve anxiety, poor sleep, pain or low mood [P-8A33284439]; on this account, some apparent disorder may express an unmet need.' and add to the evidence: 'In the same study, lower CUDIT-R scores were associated with higher rates of self-medication [P-8A33284439].'",
+    "Partially supported claim, controversy_fault_lines. After 'six a decrease and seven an increase after recreational laws [P-4AC52FFBBF].' add 'Few studies measured the disorder itself: both adolescent studies that did found an increase, the one young adult study found no change, and most studies had risk of bias [P-4AC52FFBBF].'",
+    "Partially supported claim, treatment_landscape. Replace 'an 82-participant phase 2a trial of cannabidiol 400 mg found 0.48 more abstinent days per week (0.15 to 0.82) [P-4C56F6B397], which needs replication.' with 'an 82-participant phase 2a trial found 0.48 more abstinent days per week with cannabidiol 400 mg (0.15 to 0.82), while the 800 mg estimate included no effect (0.27, -0.09 to 0.64) and 200 mg was dropped as inefficacious [P-4C56F6B397]; replication is needed.'",
+    "Overview wording. Replace 'Cannabis use disorder (CUD) is a graded condition with good evidence that it exists and unresolved disagreement about its edges.' with 'Cannabis use disorder (CUD) is a graded diagnosis with consistent dose-response evidence and unresolved disagreement about its edges.' The original is uncited and sits badly with the later statement that the indices are not truth scores.",
+    "Null trial hidden: the 72-participant rTMS trial did not change craving, its primary outcome [P-5218193927], but the hub cites it only as an example of a method. State the null result in treatment_landscape or the neuroscience perspective.",
+    "Evidence quality in treatment_landscape: psychosocial treatment is said to have the best support without noting that the Cochrane abstinence result (RR 2.55, 95% CI 1.34-4.83) was rated low quality [P-B0AFCD5880] and that brief-intervention evidence was low to very low quality [P-337ED422E8].",
+    "Youth: the packet reports that dependence risk rose to 33% (22-44%) among young people using weekly or daily [P-4DE89C2B69]. This belongs in the hub, which calls youth coverage a serious gap.",
+    "Screening accuracy [P-C60A55FACE] shows that a short questionnaire agrees with the diagnosis. It is not evidence that the diagnosis itself is valid, so it should be moved or qualified in validity_state_of_research."
+  ],
+  "limitations": [
+    "Same-model audit: the packet names claude-opus-5-6 as drafter of this hub, and the auditor is also a Claude model. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved.",
+    "Claims were checked against the digest only, not the original papers. Just 2 of the 44 deep extractions used full text.",
+    "Most legal, critical and lived-experience evidence rests on scout-written summaries or an abstract, not the authors' own words [P-1CEE18D66D] [P-3BED0F860C] [P-652492FA3F] [P-1337A55656] [P-FF6FC9C536].",
+    "98.0% of the 254 papers with known geography are from WEIRD settings and 158 are from the United States, so findings on law, race and treatment access may not transfer.",
+    "Older studies use DSM-IV dependence or abuse and newer ones DSM-5 cannabis use disorder. The figures are not interchangeable, and the hub does not always say which applies."
+  ]
+}

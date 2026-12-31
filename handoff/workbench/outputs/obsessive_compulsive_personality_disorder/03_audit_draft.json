@@ -1,0 +1,85 @@
+{
+  "model_used": "claude-opus-5-6",
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "patients with it showed no overall improvement in functioning over two years [P-277F412C35], although their impairment was less than in schizotypal or borderline personality disorder [P-1B01E53530]",
+      "cited_paper_id": "P-277F412C35",
+      "verdict": "supported",
+      "note": "Both findings match. The same 2005 paper also reports considerable instability in personality disorder diagnoses, which the takeaway omits but the theory section states."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "The ICD-11 anankastia domain overlaps with DSM-5 OCPD traits [P-039CE46976], so the older name has partly returned.",
+      "cited_paper_id": "P-039CE46976",
+      "verdict": "overstated",
+      "note": "The overlap is supported; the return of the name is not. No digest entry says the term had gone, and a 2014 paper written before ICD-11 already carries 'anankastic' in its title [P-F98FABFE07]. The hub's own historical theory says ICD-11 'retains' the term, which contradicts this sentence."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "Perfectionism and intolerance of uncertainty keep the problem going, and coping and flexibility can change in therapy [P-5D0C1BF339] [P-E6124C5F00].",
+      "cited_paper_id": "P-5D0C1BF339",
+      "verdict": "overstated",
+      "note": "The survey found that intolerance of uncertainty statistically mediated the link between OCPD traits and reduced quality of life. That is not evidence that it maintains OCPD over time, and the digest describes no longitudinal data. The group with OCPD was also self-identified."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "participants with OCPD (n=117) gained more in emotional approach coping and psychological flexibility with radically open DBT, but not significantly more in depression or interpersonal functioning [P-E6124C5F00]",
+      "cited_paper_id": "P-E6124C5F00",
+      "verdict": "partially_supported",
+      "note": "The results match and the nulls are reported. The takeaway omits that OCPD did not moderate the treatment effect, so the gains are not shown to be specific to OCPD, and that this moderation analysis was exploratory and not pre-registered."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Pooled global prevalence was 6.5% (95% CI 4.3-9.1%) with no gender-related effect [P-A899EA718F], and a US survey of 43,093 adults found 7.8% lifetime prevalence with equal rates in men and women [P-DADDFD9923].",
+      "cited_paper_id": "P-A899EA718F",
+      "verdict": "supported",
+      "note": "All figures match. The draft does not mention that these two sources point in different directions on age: the meta-analysis suggests a decrease with age, while the US survey found OCPD less common in younger adults."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "Under DSM-IV criteria, 75% of people with OCD did not have OCPD, and 80% of people with OCPD did not have OCD [P-AA76CED11F].",
+      "cited_paper_id": "P-AA76CED11F",
+      "verdict": "supported",
+      "note": "Both percentages and the DSM-IV basis match. This is the strongest evidence in the hub for separating the two conditions."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "it was found in 55.2% of patients with REM sleep behavior disorder versus 13.3% of healthy controls [P-25F2732ACE]",
+      "cited_paper_id": "P-25F2732ACE",
+      "verdict": "supported",
+      "note": "The figures match. The whole study had 89 participants, and the rate did not differ significantly from that in Parkinson's disease patients; both points would help readers weigh the figure."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "One gene-expression study combined OCD, OCPD and tic cases in a group of 16 [P-4F03A6B4AB], so it cannot speak to OCPD alone.",
+      "cited_paper_id": "P-4F03A6B4AB",
+      "verdict": "supported",
+      "note": "Matches the digest, which confirms that OCPD was not analysed separately. This is properly cautious handling of a biomedical source."
+    }
+  ],
+  "disciplinary_balance_score": 84,
+  "disciplinary_balance_note": "The draft is frank that sociology, anthropology, bioethics/law and critical psychiatry are absent and that its only lived-experience paper gives relatives' views and not patients'. It does not disclose that developmental psychology has a single surveyed paper, none extracted and no perspective, or that it leaves out the packet's one study of childhood traits.",
+  "fringe_fairness_score": 83,
+  "fringe_fairness_note": "The work-culture account is properly marked as a minority view, and the draft says that no study here tests it. However, the overview ends by describing agreement between mainstream and 'dissenting' accounts although no critical-psychiatry paper was surveyed, so the dissenting position is assumed and not shown.",
+  "tier_consistency_score": 81,
+  "tier_consistency_note": "The indices, cohesion figures, WEIRD share and biopsychosocial splits I checked match the analytics, and n = 44 is stated. Two sections disagree on whether the anankastic label 'returned' or was 'retained', and OCPD is called common without noting the packet's much lower community estimate of about 1%.",
+  "flagged_caveats": [
+    "Overstated claim, historical_trajectory. Replace 'The ICD-11 anankastia domain overlaps with DSM-5 OCPD traits [P-039CE46976], so the older name has partly returned.' with 'The ICD-11 anankastia domain overlaps with DSM-5 OCPD traits [P-039CE46976], and its name continues the older anankastic label.'",
+    "Overstated claim, maintenance theory (core claim). Replace 'Perfectionism and intolerance of uncertainty keep the problem going, and coping and flexibility can change in therapy [P-5D0C1BF339] [P-E6124C5F00].' with 'This model proposes that perfectionism and intolerance of uncertainty keep the problem going. The available data show statistical mediation of quality of life in a self-identified group [P-5D0C1BF339] and change in coping and flexibility during therapy [P-E6124C5F00], not maintenance over time.'",
+    "Overstated claim, overview. Replace 'The mainstream and dissenting accounts therefore agree that rigidity can cause suffering, but they do not yet agree on when conscientiousness becomes disorder.' with 'Most sources here accept that rigidity can impair functioning [P-277F412C35], but this corpus contains no critical-psychiatry paper to test when conscientiousness should count as disorder.'",
+    "Partially supported claim, treatment_landscape. After 'depression or interpersonal functioning [P-E6124C5F00].' add 'OCPD did not moderate the treatment effect in this exploratory analysis, so the gains are not shown to be specific to OCPD [P-E6124C5F00].'",
+    "Conflicting prevalence: the packet also gives background estimates of around 1% in community samples and 3% to 10% in clinical samples [P-D6AD78AEBB]. The overview cites that paper for another point but gives only the 1.9% to 7.8% range [P-D87672EB76]. Report both and say that method and criteria may explain the gap.",
+    "Conflicting age pattern: prevalence may decrease with age in the meta-analysis [P-A899EA718F], but OCPD was less common in younger adults in the US survey [P-DADDFD9923]. Add this to cross_cultural_demographic as unresolved.",
+    "Developmental gap: only 1 developmental psychology paper was surveyed and none was extracted, and the hub never says so. The retrospective study linking childhood obsessive-compulsive traits to later eating disorders [P-D9B1D73A75] is not cited and should be added with its recall limits.",
+    "Drug trials: treatment_landscape gives no results. Add that citalopram outperformed sertraline in 71 depressed patients with OCPD and fluvoxamine outperformed placebo in 24, both with very low certainty [P-89D5E326E1].",
+    "Genetics perspective: 'signs of shared liability with anorexia nervosa' [P-A0B99B7C95] rests on higher rates of OCPD in relatives. The authors' own conclusion, as quoted, concerns shared familial liability with anxiety phenotypes, so the wording should be 'familial association'."
+  ],
+  "limitations": [
+    "Same-model audit: the packet names claude-opus-5-6 as drafter of this hub, and the auditor is also a Claude model. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved.",
+    "Claims were checked against the digest only, not the original papers. Of the 44 deep extractions, 6 used full text.",
+    "The analytics give a latest publication year of 2027, which is probably a metadata error and should be corrected before publication.",
+    "Some extracted papers contribute little about OCPD: a family study of OCD that reports nothing on OCPD [P-65702D69E6], a Cochrane protocol without results [P-D6AD78AEBB] and a review whose findings were not available [P-DE2F0039ED]. They still count towards the biopsychosocial averages.",
+    "The history, lived-experience and 'myth of perfection' entries rest on scout-written summaries, not the authors' own words [P-2E029FBF7D] [P-9E67EC97E9] [P-265D1B2D8C], and no source records how people with OCPD describe themselves."
+  ]
+}

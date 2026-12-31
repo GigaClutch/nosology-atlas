@@ -1,0 +1,85 @@
+{
+  "model_used": "claude-opus-5-6",
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "factor analysis supported the construct validity of the resulting questionnaire, though its authors advise against clinical use before validation with interviews [P-27A6EF7F54]",
+      "cited_paper_id": "P-27A6EF7F54",
+      "verdict": "supported",
+      "note": "Both the confirmatory factor analysis and the authors' warning match the digest. The overview repeats only the first half, so a reader who stops there misses the warning."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "latent classes in one survey reflected low, mild and moderate-to-severe symptoms [P-1AC77FB57A]",
+      "cited_paper_id": "P-1AC77FB57A",
+      "verdict": "overstated",
+      "note": "The classes are described correctly but offered as evidence that adjustment disorder is a milder point on a continuum with other disorders. They grade adjustment disorder symptoms only, and the authors read them as supporting a uni-faceted concept, not continuity with depression."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "In another study, 16 patients described preoccupations that seemed to overlap with rumination and worry [P-2D3FDAE94D], which supports the ICD-11 focus on preoccupation while questioning how specific it is.",
+      "cited_paper_id": "P-2D3FDAE94D",
+      "verdict": "overstated",
+      "note": "The overlap finding matches. The study was designed to explore the two ICD-11 core symptoms, so finding preoccupation cannot count as support for the ICD-11 focus. The hub's own lived-experience perspective makes this point, which contradicts the takeaway."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Problem solving therapy shortened time to partial return to work versus non-guideline care (MD -17.00 days; 95% CI -26.48 to -7.52), while CBT did not significantly do so versus no treatment (MD -8.78 days; 95% CI -23.26 to 5.71) in a low-powered analysis [P-BC3A83FB33].",
+      "cited_paper_id": "P-BC3A83FB33",
+      "verdict": "partially_supported",
+      "note": "All figures match, but the same review found no significant effect of problem solving therapy on full return to work (MD -17.73; 95% CI -37.35 to 1.90), which the draft leaves out. Only the favourable outcome is reported."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "Prognosis is also less benign than the idea of a passing reaction suggests, because many patients keep the diagnosis or receive another one months to years later [P-A2FCB5A524].",
+      "cited_paper_id": "P-A2FCB5A524",
+      "verdict": "partially_supported",
+      "note": "The persistence finding matches. The same review also says adjustment disorder appears to progress as a milder disorder than others, that results on suicidality and occupational impairment were mixed, and that most studies had moderate risk of bias; the overview gives none of this."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "in a Polish pandemic survey 49% reported increased symptoms, but 14% met criteria after co-occurring symptoms were excluded [P-6D7CD28E87]",
+      "cited_paper_id": "P-6D7CD28E87",
+      "verdict": "supported",
+      "note": "Both percentages and the reason for the drop match. This is a sound illustration of how exclusion rules drive prevalence."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "A review reports a strong association with suicidal behaviours in medical settings, but most of its studies were retrospective chart reviews [P-26B4D3E1D8].",
+      "cited_paper_id": "P-26B4D3E1D8",
+      "verdict": "supported",
+      "note": "Association and design weakness both match. The 9.8% to 100% range of adjustment disorder prevalence across studies would show the reader how unstable this evidence is."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Probable adjustment disorder was more common in Lithuanian (11.7%) than Japanese (6.9%) adolescents [P-796A7E71D8]",
+      "cited_paper_id": "P-796A7E71D8",
+      "verdict": "supported",
+      "note": "Percentages match and 'probable' is kept. These are screening-scale results (ADNM-8), so the gap may reflect how the scale works in each language as well as true differences."
+    }
+  ],
+  "disciplinary_balance_score": 85,
+  "disciplinary_balance_note": "All extracted disciplines receive a perspective, the absence of history, bioethics/law and critical psychiatry is disclosed, and the draft honestly says that its anthropology papers are questionnaire studies and not ethnography. The weak spots are a null neuroimaging study left out of the brain discussion and an edited volume on the concept's history and philosophy that is never mentioned.",
+  "fringe_fairness_score": 87,
+  "fringe_fairness_note": "The pathologised-adaptation critique gets a charitable statement, its conceptual limits and a clinician reply, and the brain-signature claim is properly marked as a minority hypothesis. The continuum theory is helped along by latent-class evidence that does not bear on it.",
+  "tier_consistency_score": 83,
+  "tier_consistency_note": "The indices, cohesion figures, WEIRD share and biopsychosocial splits I checked match the analytics, with n = 44 stated. The lived-experience takeaway contradicts the lived-experience perspective about what the 16-patient study can show, and the overview is more one-sided on prognosis than its source.",
+  "flagged_caveats": [
+    "Overstated claim, continuum theory (evidence). Replace 'Transitions to more severe states are not uncommon [P-A2FCB5A524], and latent classes in one survey reflected low, mild and moderate-to-severe symptoms [P-1AC77FB57A].' with 'Transitions to more severe states are not uncommon [P-A2FCB5A524]. Latent classes in one survey reflected low, mild and moderate-to-severe adjustment symptoms, which suggests graded severity within the condition but does not test continuity with depression [P-1AC77FB57A].'",
+    "Overstated claim, lived_experience_epistemic. Replace 'which supports the ICD-11 focus on preoccupation while questioning how specific it is.' with 'which raises doubt about how specific preoccupation is; because the study was built around the ICD-11 core symptoms, it cannot independently confirm them.'",
+    "Partially supported claim, treatment_landscape. After '(MD -17.00 days; 95% CI -26.48 to -7.52)' add 'but not significantly to full return (MD -17.73 days; 95% CI -37.35 to 1.90)'.",
+    "Partially supported claim, overview. Replace 'because many patients keep the diagnosis or receive another one months to years later [P-A2FCB5A524].' with 'because many patients keep the diagnosis or receive another one months to years later, although the same review describes a generally milder course than other disorders and mostly moderate risk of bias [P-A2FCB5A524].'",
+    "Omitted null result: in 157 postpartum women scanned within 6 days of childbirth, no brain differences were found between those who later developed adjustment disorder (n = 19), postpartum depression or neither [P-3D887D50A5]. The study is not cited. Add it to the neurobiological distinctness theory, which now lists two positive studies and one null.",
+    "Uncited statement, overview. Replace 'so the strongest objections to the category appear mostly through psychiatry's own critics.' with 'so the main objections to the category come from the few philosophy-of-psychiatry papers [P-BAB3039A94] [P-2ABC51C905].' Both critiques used in the hub are classed under philosophy of psychiatry.",
+    "History: the statement that no history-of-psychiatry paper was surveyed matches the discipline counts, but the analytics also list 3 surveyed papers of historical type, and an edited volume with chapters on the concept's history is in the digest [P-D69B030DDB]. The gap should be described as one of classification and depth.",
+    "Psychiatry blind spots: 'Because the diagnosis often gives way to others' is uncited and stronger than the source, which says transitions are not uncommon [P-A2FCB5A524]. Change 'often' to 'sometimes'.",
+    "The odds ratio of 2.45 for COVID-19 stressors is given without its interval (95% CI 1.27-4.72) [P-8CA8021477]. Add it, since the interval is wide."
+  ],
+  "limitations": [
+    "Same-model audit: the packet names claude-opus-5-6 as drafter of this hub, and the auditor is also a Claude model. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved.",
+    "Claims were checked against the digest only, not the original papers. Just 2 of the 44 deep extractions used full text.",
+    "Three extracted papers are citation-level records with no findings [P-518FE2AF0A] [P-5552647A5F] [P-E27F424A7A], and the job-loss study gives no results in the available text [P-F71A996494].",
+    "Several entries rest on scout-written summaries and not the authors' own words, including the etifoxine trial, the drug review, the 16-patient study and the tautology critique [P-A181C99A0D] [P-540321F886] [P-2D3FDAE94D] [P-2ABC51C905].",
+    "Many prevalence figures come from pandemic-era online questionnaires and describe probable cases, so they should not be read as clinical prevalence."
+  ]
+}

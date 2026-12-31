@@ -1,0 +1,88 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "A systematic review of ten papers found suicidal thoughts and attempts strongly associated with PMDD independent of psychiatric comorbidity, but not concentrated in the luteal phase [P-CEC771A226].",
+      "cited_paper_id": "P-CEC771A226",
+      "verdict": "overstated",
+      "note": "The first half is supported. The second misreads the finding: women with PMDD did not make more frequent luteal-phase attempts than suicide attempters without PMDD. That is a comparison between two groups of attempters, covers attempts only, and does not show that suicidality in PMDD is spread evenly across the cycle."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "Publications then accumulated, reaching 2,833 between 1945 and 2018 [P-5D40618BCC].",
+      "cited_paper_id": "P-5D40618BCC",
+      "verdict": "overstated",
+      "note": "The total and dates match, but 'then' places the growth after the APA's 1986 decision described in the sentence before. The count starts in 1945, and the digest says only that annual output rose over time with fluctuations. The wording implies a sequence, and perhaps an effect, that the source does not report."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Pooled PMDD prevalence in India was 8% across 25 studies, with very high heterogeneity [P-14845D33AE], and a questionnaire study of 755 Egyptian students gave 21.1% [P-BD9FAAC1B5]. Such gaps may partly reflect retrospective or provisional diagnosis.",
+      "cited_paper_id": "P-14845D33AE",
+      "verdict": "partially_supported",
+      "note": "Both figures match and the caution is sensible. But India's 8% is close to the 7.7% pooled worldwide for provisional diagnosis [P-4F98789D19], so there is no clear gap to explain. The digest also reports that the interval printed for the Indian figure (0.60-0.10) appears to be a typographical error, which the draft does not mention."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Another review recommends nonpharmacological methods first for premenstrual syndrome, but its authors expected that result in advance and call for better studies [P-04488AE10B].",
+      "cited_paper_id": "P-04488AE10B",
+      "verdict": "partially_supported",
+      "note": "The recommendation and the call for more research match. The draft leaves out the main result, that all 32 studies found a significant reduction in symptoms, while presenting a stated hypothesis as if it were a fault. A uniformly positive set of studies is a reason for caution, but readers need the finding in order to weigh it."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "Yet PMDD was also confirmed prospectively in 2.7% of women without previous depression, which argues against full reduction to depression [P-0A3DFD4338].",
+      "cited_paper_id": "P-0A3DFD4338",
+      "verdict": "partially_supported",
+      "note": "Checked from the theory comparison on overlap. The figure matches, but the study assessed one cycle, and only 513 of 976 women agreed to daily recording. The draft itself says that confirmed diagnosis needs two cycles, so 'confirmed' is too strong without that limit. Neither limit is disclosed anywhere in the draft."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Two meta-analyses differ widely on suicide attempt, with odds ratios of 6.97 (95% CI: 2.98-16.29) [P-DF030C6BE9] and 2.13 (95% CI 1.05-3.21), the latter noting that every included PMDD diagnosis was provisional [P-CA354A73FC].",
+      "cited_paper_id": "P-CA354A73FC",
+      "verdict": "supported",
+      "note": "Both estimates, both intervals and the note on provisional diagnosis match. Setting the two results side by side is good practice."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "women with 4 or more adverse childhood experiences had a prevalence ratio of 2.46 (95% CI 2.21-2.74) for probable premenstrual disorders [P-1B3082EF6F]",
+      "cited_paper_id": "P-1B3082EF6F",
+      "verdict": "supported",
+      "note": "The ratio, interval and threshold match, and 'probable premenstrual disorders' is correctly not narrowed to PMDD. The comparison group, women with no such experiences, should be named."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "whereas a smaller meta-analysis of eight trials found no statistically significant difference, with a very wide interval that does not establish equivalence [P-1966DEC583]",
+      "cited_paper_id": "P-1966DEC583",
+      "verdict": "supported",
+      "note": "Matches the digest (OR 1.0, 95% CI 0.23-4.31; 460 participants). The null result is handled correctly and is not presented as proof that the two dosing schedules are equal."
+    }
+  ],
+  "disciplinary_balance_score": 79,
+  "disciplinary_balance_note": "Medicalisation, cross-national practice and legal questions are used in substance and set against clinical evidence. However, history of psychiatry (2 papers), critical psychiatry and lived experience (1 each) were deep-extracted but get no perspective and no explanation, and the social correlates of PMDD in the packet, lower education and smoking, are omitted.",
+  "fringe_fairness_score": 82,
+  "fringe_fairness_note": "The medicalisation and culture-specific positions are described charitably and with their limits. But the critique is labelled a minority view although the draft says it holds for 'many observers', and the case for nonpharmacological treatment is discounted without giving its main result.",
+  "tier_consistency_score": 80,
+  "tier_consistency_note": "Every discipline count, BPS split and cited figure I checked by script matches the packet. The faults are inferential: a null comparison between groups of attempters is misread as a finding about timing, the overview and the genetics perspective disagree on heritability without comment, and the two-cycle standard is not applied to the draft's own key prevalence study.",
+  "flagged_caveats": [
+    "Overstated claim, interdisciplinary_interfaces. Replace 'A systematic review of ten papers found suicidal thoughts and attempts strongly associated with PMDD independent of psychiatric comorbidity, but not concentrated in the luteal phase [P-CEC771A226].' with 'A systematic review of ten papers found suicidal thoughts and attempts strongly associated with PMDD independent of psychiatric comorbidity; attempts were no more severe, and no more frequent in the luteal phase, than those of suicide attempters without PMDD [P-CEC771A226].'",
+    "Overstated claim, historical_trajectory. Replace 'Publications then accumulated, reaching 2,833 between 1945 and 2018 [P-5D40618BCC].' with 'Over a longer span, 1945 to 2018, a bibliometric study counted 2,833 publications, with annual output rising unevenly [P-5D40618BCC].'",
+    "Partially supported claim, cross_cultural_demographic. Replace 'Such gaps may partly reflect retrospective or provisional diagnosis.' with 'The Indian figure is close to the 7.7% pooled across countries for provisional diagnosis [P-4F98789D19], and the Egyptian figure comes from a questionnaire in one student sample, so neither shows a true national difference.' Add P-4F98789D19 to the citations array.",
+    "Partially supported claim, treatment_landscape. Replace 'Another review recommends nonpharmacological methods first for premenstrual syndrome, but its authors expected that result in advance and call for better studies [P-04488AE10B].' with 'Another review, in which all 32 studies reported a significant reduction in premenstrual syndrome, recommends nonpharmacological methods first, but it does not concern PMDD alone and its authors call for more high-quality research [P-04488AE10B].'",
+    "Partially supported claim, overlap theory comparison. Replace 'Yet PMDD was also confirmed prospectively in 2.7% of women without previous depression, which argues against full reduction to depression [P-0A3DFD4338].' with 'Yet daily ratings over one cycle also identified PMDD in 2.7% of women without previous depression, which argues against full reduction to depression, although a confirmed diagnosis needs two cycles and only 513 of 976 women took part [P-0A3DFD4338].' State the same limits beside the 6.4% figure under epidemiology.",
+    "Unreconciled conflict on genetics: the overview says genetic studies suggest heritability [P-3F0A18E0E9], while the genetics perspective reports familial and candidate gene studies as negative or conflicting [P-C2FFD7A827]. Replace 'genetic studies suggest heritability but no specific contributors have been characterised' with 'reviews disagree on how far the evidence supports heritability [P-C2FFD7A827], no specific contributors have been characterised'.",
+    "Omitted mediation: the odds ratio of 7.65 for generalized anxiety disorder is given without the finding that the association was completely mediated by depression [P-56D6D584E1]. This matters directly to the overlap question and should be added in interdisciplinary_interfaces.",
+    "Inference beyond the source, lived_experience_epistemic: 'Diagnosis can therefore be experienced as recognition' is drawn from theme titles alone. Replace 'Diagnosis can therefore be experienced as recognition even while critics describe it as medicalisation [P-4662BBA1BE].' with 'Theme titles such as 'a life transformed' suggest that diagnosis mattered to these women, while critics describe the category as medicalisation [P-4662BBA1BE].'",
+    "Weak support in the medicalisation comparison: poor transfer of criteria into practice [P-10D2D38192] shows a contested category, but it does not show that social and economic contributors were neglected. The draft should not say that it supports the critique in part without explaining how.",
+    "Treatment omissions: GnRH agonists and surgery for refractory cases [P-09539D1803] are not named in treatment_landscape, and the adverse effect estimates for SSRIs (nausea OR 3.30, insomnia OR 1.99, sexual dysfunction or decreased libido OR 2.32) [P-E6520B9270] are not given.",
+    "History of psychiatry, critical psychiatry and lived experience each have at least one deep-extracted paper but no perspective. Add short perspectives or state why they are missing."
+  ],
+  "limitations": [
+    "8 of the 44 extracted papers rest on scout-written summaries, not abstracts. They include nearly all the historical, anthropological, legal, critical and sociological critique, so those positions were checked only against second-hand descriptions.",
+    "P-A705186EEC is citation-level only and P-4D7D162403 was seen only in outline; P-FD9B0498AB does not discuss PMDD.",
+    "Only 6 of the 44 extracted papers were read in full text.",
+    "86.9% of papers with known geography are from WEIRD institutions, and no phenomenology paper was found.",
+    "Many cited studies concern premenstrual syndrome or provisional PMDD, not confirmed PMDD.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

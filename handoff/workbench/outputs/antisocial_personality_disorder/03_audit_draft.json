@@ -1,0 +1,87 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "The diagnosis can be made consistently, with high agreement between two interviews in 80 volunteers (kappa 0.70) [P-F02A1B6BCD].",
+      "cited_paper_id": "P-F02A1B6BCD",
+      "verdict": "overstated",
+      "note": "The kappa and sample match, but one agreement figure from a study validating an alcoholism genetics interview cannot carry a general claim that ASPD is diagnosed consistently. It compared two structured research interviews, not routine or forensic practice. It also sits uneasily beside the sociological charge of vague criteria [P-14559428F8], which the draft reports without connecting the two."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "The certainty ratings reported from two Cochrane reviews of drug and psychological treatment are low or very low [P-7C042CB171] [P-5B9B12AC4E], which weakens the case for compulsion.",
+      "cited_paper_id": "P-7C042CB171",
+      "verdict": "overstated",
+      "note": "Checked from the theory comparison. The ratings match, but the inference is the draft's own. The proposal's authors argue from the lack of effective remediation [P-73C2BE25A1], so weak evidence for existing treatments is their premise, not a rebuttal. The stronger objection is that no outcome data support the proposed intervention itself."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "The diagnosis also carries predictive weight: compared with controls, people with ASPD had raised odds of violence (OR 7.6, 95% CI 5.1-11.5) [P-2510061FC9].",
+      "cited_paper_id": "P-2510061FC9",
+      "verdict": "partially_supported",
+      "note": "Checked from the overview. The estimate and interval match. The draft omits that comorbid substance use disorder was associated with heterogeneity between studies, and that a diagnosis built largely on harm to others, in the draft's own words, will overlap with violence as an outcome. The association is therefore partly circular."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "severe prenatal famine exposure early in pregnancy was associated with ASPD in Dutch men (adjusted OR 2.5, 95% CI 1.5-4.2) [P-4C9BBF02C0]",
+      "cited_paper_id": "P-4C9BBF02C0",
+      "verdict": "partially_supported",
+      "note": "The estimate matches, but the exposure window was the first and/or second trimester, which is wider than 'early in pregnancy' suggests. The draft also leaves out that third-trimester exposure and moderate deficiency showed no association, a result that matters for any causal reading."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "More recent authors favour dimensional traits and regard the DSM-5 alternative model as a vast improvement on earlier versions [P-1DB3B0BC3D].",
+      "cited_paper_id": "P-1DB3B0BC3D",
+      "verdict": "partially_supported",
+      "note": "The content matches one review, but the wording turns a single paper into a general trend. It also omits that the same authors discuss possible problems from overlap with psychopathy."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "In a cohort of urban African American and Puerto Rican adults, high (HR = 2.74) and increasing (HR = 2.55) substance use from adolescence predicted ASPD onset [P-EE3E9D853D].",
+      "cited_paper_id": "P-EE3E9D853D",
+      "verdict": "supported",
+      "note": "Both hazard ratios and the cohort match. The comparison group, no or low use, should be named."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Only two of 36 oxytocin studies included people with ASPD, and they conflicted [P-6A41187022].",
+      "cited_paper_id": "P-6A41187022",
+      "verdict": "supported",
+      "note": "Matches the digest and is a fair check on enthusiasm for oxytocin. The conflict concerned aggression, which the draft could specify."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "Offenders with ASPD, with and without psychopathy, showed similar executive impairments, although groups of 17 and 28 are too small to prove equivalence [P-694487D6B7].",
+      "cited_paper_id": "P-694487D6B7",
+      "verdict": "supported",
+      "note": "Group sizes and result match, and the null comparison is handled correctly."
+    }
+  ],
+  "disciplinary_balance_score": 81,
+  "disciplinary_balance_note": "Philosophy, sociology and ethics are given real argumentative weight, and the absence of lived-experience and critical psychiatry papers is disclosed clearly. However, the public health paper was extracted but is neither cited nor given a perspective, the one phenomenology paper surveyed is not mentioned, and ethnic differences in prevalence are left out.",
+  "fringe_fairness_score": 84,
+  "fringe_fairness_note": "The eliminativist critique is stated charitably, including its authors' practical concession, and is answered by a cited defender. The compulsory habilitation proposal is rightly shown to lack outcome data, but the draft then rebuts it with evidence that its authors use as their own premise.",
+  "tier_consistency_score": 80,
+  "tier_consistency_note": "Every discipline count, BPS split and cited figure I checked by script matches the packet. The faults are inferential: a single kappa becomes general diagnostic consistency, violence is called prediction without noting overlap with the criteria, and one review becomes a trend.",
+  "flagged_caveats": [
+    "Overstated claim, validity_state_of_research. Replace 'The diagnosis can be made consistently, with high agreement between two interviews in 80 volunteers (kappa 0.70) [P-F02A1B6BCD].' with 'In one study of 80 volunteers, two structured research interviews showed high agreement on the diagnosis (kappa 0.70), which does not establish consistency in routine or forensic practice [P-F02A1B6BCD].'",
+    "Overstated claim, compulsory moral neurohabilitation comparison. Replace 'The certainty ratings reported from two Cochrane reviews of drug and psychological treatment are low or very low [P-7C042CB171] [P-5B9B12AC4E], which weakens the case for compulsion.' with 'Two Cochrane reviews rate the certainty of evidence for existing drug and psychological treatments as low or very low [P-7C042CB171] [P-5B9B12AC4E]. The authors take the lack of effective treatment as a reason for their proposal, but it provides no evidence that the proposed intervention would work.'",
+    "Partially supported claim, overview. Replace 'The diagnosis also carries predictive weight: compared with controls, people with ASPD had raised odds of violence (OR 7.6, 95% CI 5.1-11.5) [P-2510061FC9].' with 'The diagnosis is also associated with serious outcomes: compared with controls, people with ASPD had raised odds of violence (OR 7.6, 95% CI 5.1-11.5), although comorbid substance use disorder contributed to differences between studies [P-2510061FC9]. Because the diagnosis is itself defined largely by harm to others, some of this link is expected.' Then change 'Prediction does not settle' to 'This association does not settle'.",
+    "Partially supported claim, biopsychosocial_balance. Replace 'severe prenatal famine exposure early in pregnancy was associated with ASPD in Dutch men (adjusted OR 2.5, 95% CI 1.5-4.2) [P-4C9BBF02C0]' with 'severe prenatal famine exposure in the first and/or second trimester, but not the third, was associated with ASPD in Dutch men (adjusted OR 2.5, 95% CI 1.5-4.2) [P-4C9BBF02C0]'.",
+    "Partially supported claim, historical_trajectory. Replace 'More recent authors favour dimensional traits and regard the DSM-5 alternative model as a vast improvement on earlier versions [P-1DB3B0BC3D].' with 'One 2022 review favours work on dimensional traits and regards the DSM-5 alternative model as a vast improvement on earlier versions, while noting possible problems from its overlap with psychopathy [P-1DB3B0BC3D].'",
+    "Omitted finding, cross_cultural_demographic: the US survey also found that rates differed by ethnic group [P-A9299A2899]. Report this together with the digest's caution that the text does not test why, and with the draft's own point that rule-breaking criteria may count social disadvantage and policing.",
+    "Treatment omissions: the psychological review found no evidence of a difference for CBT added to usual treatment on physical aggression (OR 0.92, 95% CI 0.28 to 3.07) [P-5B9B12AC4E], and one study of 60 participants reported that phenytoin may reduce aggressive acts in male prisoners [P-7C042CB171]. Both belong in treatment_landscape with their low or very low certainty.",
+    "The contingency management result is very small (MD -0.08, 95% CI -0.14 to -0.02) [P-5B9B12AC4E]. Give the figure so that readers do not take 'may improve social functioning' as a meaningful clinical gain.",
+    "The public health paper on barriers to the mentalization-based treatment trial [P-6FD500177C] was extracted but is not cited, and public health has no perspective. The phenomenology paper surveyed was not extracted. State both.",
+    "The DRD2 study [P-FED60B94C9] is about alcoholism and used ASPD only to subtype cases. It says little about ASPD genetics and should not stand as the main example of early genetic work on the disorder."
+  ],
+  "limitations": [
+    "9 of the 44 extracted papers rest on scout-written summaries, not abstracts, including the sociological critique, the history, the UK guideline and both genome-wide studies.",
+    "P-DEF8B19E1F and P-9F568CABD4 are citation-level only, so Charland's moral critique was checked only through later papers.",
+    "Only 4 of the 44 extracted papers were read in full text.",
+    "92.8% of papers with known geography are from WEIRD institutions, and no lived-experience or critical psychiatry paper was found.",
+    "Many samples are male offenders, or combine ASPD with conduct disorder or general antisocial behaviour, so findings may not apply to ASPD in women or in the community.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

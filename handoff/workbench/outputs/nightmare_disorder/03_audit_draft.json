@@ -1,0 +1,88 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "Measurement is a relative strength: the Nightmare Disorder Index showed good internal consistency (α = 0.80) and convergent correlations of 0.32-0.45 in 460 nurses [P-ED90D80E69].",
+      "cited_paper_id": "P-ED90D80E69",
+      "verdict": "overstated",
+      "note": "The figures match, but they do not support the conclusion. This is one initial validation in one occupation, with modest convergent correlations and no comparison with a diagnostic interview reported in the digest. It also conflicts with the packet's paediatric review, which found inconsistent definitions and a need for standardised measurement [P-BDECC9B7AB], a point the draft itself makes under epidemiology."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Genetic estimates vary by design: a genome-wide study of 45,255 people estimated heritability at 5% and found no individual risk variants [P-E720654A46], and a larger one reported 7.4% for nightmare frequency [P-2AA655190D].",
+      "cited_paper_id": "P-E720654A46",
+      "verdict": "partially_supported",
+      "note": "Both figures match, but both come from genome-wide studies, so they do not show variation by design, and 5% against 7.4% is a small gap. The contrast that would support the sentence is with the twin estimates of about 44-45% and 36-38% [P-F6D0132FFC], which appear only in another section."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "Lucid dreaming therapy and the view that nightmares are adaptive are also minority positions, and results for lucid dreaming are scarce and inconsistent [P-DA41D839A3].",
+      "cited_paper_id": "P-DA41D839A3",
+      "verdict": "overstated",
+      "note": "The second half is supported. The first is not: the digest never calls either idea a minority position, and the paper is coded active debate. A treatment with scarce evidence is not the same as a heterodox one, so the label is the draft's own judgement presented as a cited finding."
+    },
+    {
+      "module_id": "controversy_fault_lines",
+      "claim": "whether a weekly frequency threshold applies, which one review attributes to DSM-5 but not ICSD-3 [P-68A813E337]",
+      "cited_paper_id": "P-68A813E337",
+      "verdict": "partially_supported",
+      "note": "The attribution is accurate. However, the digest entry itself records that another packet paper, P-D37FC61291, says DSM-5 has no frequency criterion. The draft cites that paper in the same sentence without disclosing the contradiction, so readers may take a disputed reading of DSM-5 as fact."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Yet in a trial of 96 patients, imagery rescripting and imaginal exposure showed no differential effect against an active control [P-0DCCDF3CBD].",
+      "cited_paper_id": "P-0DCCDF3CBD",
+      "verdict": "partially_supported",
+      "note": "Checked from the overview. The null comparison is accurate, but the draft omits that distress fell in all three groups (d = -1.04, -0.68 and -0.57) and that the authors concluded short treatments are effective. 'Yet' also sets the trial against image rehearsal therapy, which it did not test under that name. Absence of a detected difference in 96 patients is not proof of equivalence."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "higher diagnosis rates in female and Black US service members remain unexplained [P-CCDE97EE25]",
+      "cited_paper_id": "P-CCDE97EE25",
+      "verdict": "supported",
+      "note": "Matches the authors' statement that the reason is not readily apparent. The draft correctly speaks of diagnosis rates, not of true prevalence."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "In Finnish survey data linked to 159 suicide deaths, people with occasional nightmares had a 57% higher adjusted suicide risk than those with none [P-4957CAEACB]; this is an association and does not show that nightmares cause suicide.",
+      "cited_paper_id": "P-4957CAEACB",
+      "verdict": "supported",
+      "note": "The number of deaths, the comparison group and the adjusted figure all match, and the causal caution is right. The study asked about nightmares, not nightmare disorder, and its entry rests on a scout summary."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "Among 200 military sleep clinic patients, 45.0% had probable nightmare disorder without disruptive nocturnal behaviours and 6.5% fitted trauma associated sleep disorder, which the authors regard as a distinct, more severe parasomnia [P-E508AA420F].",
+      "cited_paper_id": "P-E508AA420F",
+      "verdict": "supported",
+      "note": "All figures match, and the boundary claim is attributed to the authors. At 6.5% of 200, the proposed category rests on about 13 patients, which would be worth stating."
+    }
+  ],
+  "disciplinary_balance_score": 83,
+  "disciplinary_balance_note": "History, anthropology and cognitive models are used in substance, and the single philosophical-approach extraction and the missing sociology, bioethics and critical psychiatry papers are disclosed. Against that, social causes are dismissed in one uncited line about neighbourhood safety and war, and no adult prevalence figure is given although the digest has several.",
+  "fringe_fairness_score": 84,
+  "fringe_fairness_note": "Threat simulation theory and dream analysis are described charitably, with their thin evidence stated. However, lucid dreaming is grouped with minority positions on no cited basis, and the argument that the early modern 'mare' was sleep paralysis is presented as settled.",
+  "tier_consistency_score": 80,
+  "tier_consistency_note": "Every discipline count, BPS split and cited figure I checked by script matches the packet. The faults are inferential: measurement is called a strength in one section and inconsistent in another, two similar SNP-based estimates are said to vary by design, and a known conflict over the DSM-5 criteria is not disclosed.",
+  "flagged_caveats": [
+    "Overstated claim, validity_state_of_research. Replace 'Measurement is a relative strength: the Nightmare Disorder Index showed good internal consistency (α = 0.80) and convergent correlations of 0.32-0.45 in 460 nurses [P-ED90D80E69].' with 'Measurement is developing but uneven: the Nightmare Disorder Index showed good internal consistency (α = 0.80) and modest convergent correlations of 0.32-0.45 in an initial validation with 460 nurses [P-ED90D80E69], while a review of childhood studies found inconsistent definitions and measurement [P-BDECC9B7AB].' Also change the next words 'Mechanism is not, since' to 'Mechanism is less settled, since', and add P-BDECC9B7AB to the citations array.",
+    "Overstated claim, mainstream_vs_fringe. Replace 'Lucid dreaming therapy and the view that nightmares are adaptive are also minority positions, and results for lucid dreaming are scarce and inconsistent [P-DA41D839A3].' with 'Lucid dreaming therapy is a debated treatment with scarce and inconsistent results, and the same review sets the view that nightmares are adaptive against evidence of harm to sleep and daytime function [P-DA41D839A3].'",
+    "Partially supported claim, evidence_quality_replication. Replace 'Genetic estimates vary by design: a genome-wide study of 45,255 people estimated heritability at 5% and found no individual risk variants [P-E720654A46], and a larger one reported 7.4% for nightmare frequency [P-2AA655190D].' with 'Genetic estimates vary by design: genome-wide studies put heritability at 5% in 45,255 people, with no individual risk variants [P-E720654A46], and at 7.4% for nightmare frequency in a larger sample [P-2AA655190D], against about 36-45% in twins [P-F6D0132FFC].' Add P-F6D0132FFC to the citations array.",
+    "Partially supported claim, controversy_fault_lines. Replace 'whether a weekly frequency threshold applies, which one review attributes to DSM-5 but not ICSD-3 [P-68A813E337]' with 'whether a weekly frequency threshold applies, which one review attributes to DSM-5 but not ICSD-3 [P-68A813E337] and another paper says DSM-5 does not contain [P-D37FC61291]'. This relies on the packet's note on P-D37FC61291; the DSM-5 text should be checked before publication.",
+    "Partially supported claim, overview. Replace 'Yet in a trial of 96 patients, imagery rescripting and imaginal exposure showed no differential effect against an active control [P-0DCCDF3CBD].' with 'In a trial of 96 patients with idiopathic nightmare disorder, distress fell with imagery rescripting, imaginal exposure and an active control alike, with no detected difference between them [P-0DCCDF3CBD].'",
+    "Unsupported framing, overview. 'Treatment evidence also divides along disciplinary lines.' has no citation, and the examples that follow show mixed results within treatments, not a split between disciplines. Replace 'Treatment evidence also divides along disciplinary lines.' with 'Treatment evidence is mixed.'",
+    "Argument presented as fact, overview. Replace 'The early modern 'nightmare' can be recognised as sleep paralysis, so old accounts do not map onto the present diagnosis [P-B611254D84].' with 'One historian argues that early modern reports of the 'nightmare' can be recognised as sleep paralysis, so the older term does not map onto the present diagnosis [P-B611254D84].' Apply the same attribution in historical_trajectory and in the theory comparison on supernatural accounts.",
+    "Possible underpowered null: no loci were found for nightmare disorder [P-2AA655190D], but the packet gives no sample size for that analysis. The draft should not use the result as evidence of weak biology without saying so. The heartbeat replication also used modest datasets (N = 39 and N = 41) [P-287EA722A8].",
+    "Adult prevalence is missing. The digest gives approximately 4% of adults [P-686887C990], 2–8% of the general population with idiopathic nightmares [P-DA41D839A3] and 7.4% probable disorder in nurses [P-ED90D80E69]; the draft reports only paediatric and military figures.",
+    "Treatment omissions: the tamsulosin pilot [P-3529D2547A], the doxazosin case [P-01597D2F93] and targeted memory reactivation added to imagery rehearsal in 36 patients [P-C13BDFED40] are extracted but never mentioned. The meta-analysis authors' warning that EMDR studies were few [P-C977848DEA] is also dropped.",
+    "The clinical psychology blind spot 'Neighbourhood safety, war and displacement appear mainly as background.' has no citation, and nothing in the digest mentions neighbourhood safety. Remove it or mark it as the author's own observation."
+  ],
+  "limitations": [
+    "15 of the 44 extracted papers rest on scout-written summaries, so their quotes are not the authors' words; this covers most of the genetic, cognitive, historical, anthropological and lived-experience evidence.",
+    "Only 8 of the 44 extracted papers were read in full text, and P-FD2A81257D is citation-level only.",
+    "86.0% of papers with known geography are from WEIRD institutions, and much of the prevalence and screening evidence comes from the US military.",
+    "Several prazosin papers study PTSD-associated nightmares, not nightmare disorder.",
+    "The analytics give a year_max of 2027, later than the date of this audit, which looks like a metadata error.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

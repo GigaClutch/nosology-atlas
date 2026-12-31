@@ -1,0 +1,85 @@
+{
+  "model_used": "claude-opus-5-6",
+  "claim_spot_checks": [
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "The group-level motor deficit is well replicated: 129 studies showed a moderate to large generalized performance deficit [P-0DE0A6B52D], and balance scores were significantly worse than in typically developing peers (mean SMD 1.63; 95% CI 1.30 to 1.97) [P-09946C900C].",
+      "cited_paper_id": "P-09946C900C",
+      "verdict": "supported",
+      "note": "The study count, effect description, SMD and interval all match the digest. The balance figure is for the Movement ABC balance subscale, and only 17 of the 31 reviewed studies were pooled."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "[P-ECDB382404]; overlapping sex intervals and differing methods argue against a cultural or biological reading of these gaps.",
+      "cited_paper_id": "P-ECDB382404",
+      "verdict": "overstated",
+      "note": "The prevalence figures before this clause match, but the inference does not follow. Overlapping intervals leave a sex difference unresolved; they are not evidence against one. The digest gives no intervals for the regional figures and does not mention differing methods."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Motor-based interventions improve motor skills, with pooled estimates ranging from moderate (g = .63; 95% CI .31-.94) [P-55DDD2022C] to large (g = 1.00; 95% CI 0.48 to 1.52) [P-66D8DF00EB].",
+      "cited_paper_id": "P-55DDD2022C",
+      "verdict": "partially_supported",
+      "note": "Both estimates match, but they are not the ends of the range: another review in the packet reports d = 1.06 with a wide spread [P-23946AECC6], and process-oriented therapy pooled at only 0.12 [P-CAEAED9C85]. The g = .63 is an immediate effect, which the draft does not say."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "a small study found that adults with DCD still performed worse than matched controls across all motor tasks [P-35C4276D32]",
+      "cited_paper_id": "P-35C4276D32",
+      "verdict": "partially_supported",
+      "note": "The group result matches. The draft omits that the 19 adults had diagnosed or self-reported DCD, and it presents a comparison of adults with controls as evidence on individual trajectories, although the digest describes no follow-up from childhood."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "extremely preterm birth carries a markedly higher rate (37.1% versus 5.5% in term-born controls) [P-958AB6634D]",
+      "cited_paper_id": "P-958AB6634D",
+      "verdict": "supported",
+      "note": "Matches 85 of 229 and 19 of 344. The preterm group excluded children with neurodevelopmental disabilities, a qualifier worth adding, along with the adjusted OR of 7.92 (99% CI 3.69-17.20)."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "a 'difference view' of dyspraxia as a positive aspect of identity [P-7F7790A63C]. Neither disputes that motor difficulty exists, so neither should be grouped with discredited ideas.",
+      "cited_paper_id": "P-7F7790A63C",
+      "verdict": "partially_supported",
+      "note": "The difference view is reported accurately. The statement that neither account disputes motor difficulty carries no citation, and no digest entry says so; it is a reasonable reading that should be marked as the hub's own."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "The motor-coordination GWAS (N = 4542) had no genome-wide significant result and its candidate genes need validation [P-587DC76DD6], so it neither identifies nor excludes a common-variant contribution.",
+      "cited_paper_id": "P-587DC76DD6",
+      "verdict": "supported",
+      "note": "Sample size, null result and need for validation match, and the null is not read as evidence of absence. The genetics perspective also correctly says the study measured motor coordination and not diagnosed DCD."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "only 16% were confident that a physician would diagnose accurately and in time [P-BD5CE36208]",
+      "cited_paper_id": "P-BD5CE36208",
+      "verdict": "supported",
+      "note": "Matches the figure for primary caregivers in an Australian survey of 494 people. The 494 covers all stakeholder groups, so the caregiver denominator is not known from the packet, and the country should be named here."
+    }
+  ],
+  "disciplinary_balance_score": 82,
+  "disciplinary_balance_note": "Sociology, phenomenology, philosophy and lived experience are used in substance, and the draft openly states that history, bioethics/law and critical psychiatry are absent. However, anthropology has two deep-extracted papers but no perspective and no explanation, although one of them, the meta-ethnography, carries much of the argument about participation.",
+  "fringe_fairness_score": 86,
+  "fringe_fairness_note": "The difference view and the stigma model are presented charitably and with their very small samples stated, and neither is given equal standing with the motor evidence. The overview then overstates the contrast by saying that motor trials do not ask about outcomes beyond movement, when the cited review measured participation and psychosocial outcomes.",
+  "tier_consistency_score": 84,
+  "tier_consistency_note": "The validity, controversy, cohesion, WEIRD and biopsychosocial figures I checked match the analytics, and the n = 44 denominator is stated. The weak points are inferential: overlapping intervals are treated as evidence against a difference, and a treatment range is given that omits a larger estimate cited elsewhere in the same hub.",
+  "flagged_caveats": [
+    "Overstated claim, cross_cultural_demographic. Replace 'overlapping sex intervals and differing methods argue against a cultural or biological reading of these gaps.' with 'the sex intervals overlap and no intervals are available here for the regional figures, so these data neither establish nor rule out real differences by sex or region.'",
+    "Overstated claim, overview. Replace 'This \"difference view\" rests on very small samples, but it asks a question the motor trials do not: whether better movement scores are the outcome that matters most.' with 'This \"difference view\" rests on very small samples, but it sharpens a question that the trials only partly address through participation and psychosocial outcomes [P-66D8DF00EB]: whether better movement scores are the outcome that matters most.'",
+    "Partially supported claim, treatment_landscape. Replace 'Motor-based interventions improve motor skills, with pooled estimates ranging from moderate (g = .63; 95% CI .31-.94) [P-55DDD2022C] to large (g = 1.00; 95% CI 0.48 to 1.52) [P-66D8DF00EB].' with 'Motor-based interventions improve motor skills. Pooled estimates include a moderate immediate effect (g = .63; 95% CI .31-.94) [P-55DDD2022C] and large effects (g = 1.00; 95% CI 0.48 to 1.52) [P-66D8DF00EB] and (d = 1.06, with a wide range across studies) [P-23946AECC6].' and add P-23946AECC6 to the citations array.",
+    "Partially supported claim, historical_trajectory. Replace 'On individual trajectories, a small study found that adults with DCD still performed worse than matched controls across all motor tasks [P-35C4276D32]' with 'On persistence, a study of 19 adults with diagnosed or self-reported DCD found that they performed worse as a group than matched controls across all motor tasks [P-35C4276D32]'",
+    "Partially supported claim, mainstream_vs_fringe. Replace 'Neither disputes that motor difficulty exists, so neither should be grouped with discredited ideas.' with 'As this hub reads them, neither denies that motor difficulty exists, and neither should be grouped with discredited ideas.'",
+    "Treatment type: treatment_landscape never says that task-oriented therapy had a strong pooled effect (dw = 0.89) and process-oriented therapy a weak one (dw = 0.12) [P-CAEAED9C85]. This is the most practical finding in the packet and appears only in part, under the theories.",
+    "Anthropology: 3 papers were surveyed and 2 deep-extracted [P-E0B3A3AE26] [P-90B089F56E], but there is no perspective and no statement that it was left out. Add one or explain the omission.",
+    "The finding that about half of diagnoses persisted at two years [P-DAF4B34839] comes from a cohort in which 52 of 186 children had DCD. Losing the diagnosis may reflect improvement, measurement error or threshold effects, so it does not by itself show that the boundary is unstable.",
+    "Causal wording: 'lower socioeconomic background also raises risk' [P-30BAFC5741] should read 'is also associated with higher risk', since the study is observational."
+  ],
+  "limitations": [
+    "Same-model audit: the packet names claude-opus-5-6 as drafter of this hub, and the auditor is also a Claude model. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved.",
+    "Claims were checked against the digest only, not the original papers. Only 4 of the 44 deep extractions used full text.",
+    "Several sociology, anthropology, philosophy and lived-experience entries rest on scout-written summaries, not the authors' own words [P-A35FC49F7E] [P-384E52A012] [P-7C30615EAA] [P-90B089F56E].",
+    "Some extracted papers say little about DCD itself: one concerns a rolandic epilepsy EEG trait [P-16CA829EAB], one classifies dysgraphia [P-A1DFF66892] and one is a general encyclopedia entry [P-9ACA0F51E7]. They still count towards the biopsychosocial averages.",
+    "89.8% of the 275 papers with known geography are from WEIRD settings, and first-person evidence comes from small interview samples."
+  ]
+}

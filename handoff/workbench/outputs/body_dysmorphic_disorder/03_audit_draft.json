@@ -1,0 +1,88 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "First-person research is stronger here than for many diagnoses.",
+      "cited_paper_id": "P-7E1CF870A1",
+      "verdict": "unsupported",
+      "note": "The sentence has no citation, and nothing in the packet compares BDD with other diagnoses. The first-person paper cited two sentences later points the other way: its authors call BDD understudied and say few studies give voice to people with firsthand experience."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Measurement strongly affects prevalence: a questionnaire survey of Saudi adults gave 24.4% [P-946ED4B2D7], against a weighted community estimate of 1.9% [P-FD47107D72].",
+      "cited_paper_id": "P-946ED4B2D7",
+      "verdict": "overstated",
+      "note": "Both figures match, but the comparison cannot isolate measurement. The two estimates also differ in country, recruitment (an online survey against pooled community studies) and period. Measurement is a likely contributor, not a demonstrated cause."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Cosmetic treatment rarely helps: in one retrospective study, overall BDD severity improved with only 2.3% of procedures [P-FB7890ED49].",
+      "cited_paper_id": "P-FB7890ED49",
+      "verdict": "overstated",
+      "note": "Checked from the overview. The 2.3% figure is right, but it covers surgical and minimally invasive treatments received by 42 people and recalled later. The abstract in the extraction packet adds that these treatments were more likely than other cosmetic procedures to reduce preoccupation with the treated body part, so 'rarely helps' is broader than the finding."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "BDD belongs to a family of conditions related to OCD, with shared familial and genetic influences [P-226CCC010D].",
+      "cited_paper_id": "P-226CCC010D",
+      "verdict": "partially_supported",
+      "note": "Checked from the theory comparison. The study supports familial aggregation only: the digest says its design does not separate genetic from shared environmental influence, as the draft itself notes under genetics. The genetic half needs the twin paper P-9E7A405D86, which concerns traits in women, not diagnosed BDD."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "78.7% of 75 people with BDD reported childhood maltreatment, although there was no comparison group in the evidence supplied [P-C70FB80C17]",
+      "cited_paper_id": "P-C70FB80C17",
+      "verdict": "supported",
+      "note": "The figure and sample match, and the draft rightly points out the missing comparison group, so the figure is not presented as evidence of raised risk."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "BDD was also associated with suicidality (OR=3.63, 95% CI=2.62 to 4.63), but the authors urge caution because studies were few and of low methodological quality [P-0D29440E86].",
+      "cited_paper_id": "P-0D29440E86",
+      "verdict": "supported",
+      "note": "The estimate, interval and caution all match. The separate estimates for attempts (OR 3.30) and ideation (OR 2.57), and the scarcity of evidence on suicide deaths, would add clinical value."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "American students reported more body image concern than German students, but the prevalence of probable BDD did not show the same contrast [P-72D80F1D93]",
+      "cited_paper_id": "P-72D80F1D93",
+      "verdict": "supported",
+      "note": "Matches the authors' summary. With 101 and 133 students and about 4% meeting criteria, the study had little power to detect a difference in disorder, and the draft should say so."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "a review of psychedelic treatment included five studies, none listed as a randomised trial [P-050501B5E7]",
+      "cited_paper_id": "P-050501B5E7",
+      "verdict": "supported",
+      "note": "Matches the digest: two exploratory studies, two case reports and one prospective study. The conclusion that this does not support clinical use is proportionate."
+    }
+  ],
+  "disciplinary_balance_score": 82,
+  "disciplinary_balance_note": "Phenomenology, ethics, history and first-person work shape the argument, and the lack of sociology and critical psychiatry papers is disclosed. However, lived experience (3 papers) and anthropology (1) were deep-extracted but have no perspective, the six surveyed philosophy papers are never mentioned, and population sex differences are left out.",
+  "fringe_fairness_score": 86,
+  "fringe_fairness_note": "The metabolomic and psychedelic papers are treated with proportionate scepticism, and the muscle dysmorphia proposal is stated fairly. The social media explanation is answered partly with a meta-regression of surgical samples, which is weak evidence on that question.",
+  "tier_consistency_score": 79,
+  "tier_consistency_note": "Every discipline count, BPS split and cited figure I checked by script matches the packet. The faults are inferential: an unsupported claim about the strength of first-person research, a causal reading of a confounded prevalence comparison, and an OCD-spectrum model called mainstream consensus in one place and a live dispute in another.",
+  "flagged_caveats": [
+    "Unsupported claim, lived_experience_epistemic. Replace 'First-person research is stronger here than for many diagnoses.' with 'Several first-person studies were found, although researchers note that few studies give voice to people with direct experience of BDD [P-7E1CF870A1].'",
+    "Overstated claim, evidence_quality_replication. Replace 'Measurement strongly affects prevalence: a questionnaire survey of Saudi adults gave 24.4% [P-946ED4B2D7], against a weighted community estimate of 1.9% [P-FD47107D72].' with 'Prevalence estimates vary widely: an online questionnaire survey of Saudi adults gave 24.4% [P-946ED4B2D7], against a weighted community estimate of 1.9% [P-FD47107D72]. Measurement probably contributes, but the samples also differ in country and recruitment.'",
+    "Overstated claim, overview. Replace 'Cosmetic treatment rarely helps: in one retrospective study, overall BDD severity improved with only 2.3% of procedures [P-FB7890ED49].' with 'Cosmetic procedures rarely improved the disorder as a whole: in one retrospective study in which 42 people had received surgical or minimally invasive treatment, overall BDD severity improved with only 2.3% of treatments [P-FB7890ED49].'",
+    "Overstated claim, treatment_landscape. Replace 'Cosmetic procedures seldom improved overall severity [P-FB7890ED49].' with 'In one retrospective study, surgical and minimally invasive procedures seldom improved overall severity [P-FB7890ED49].'",
+    "Partially supported claim, obsessive-compulsive spectrum model. Replace 'BDD belongs to a family of conditions related to OCD, with shared familial and genetic influences [P-226CCC010D].' with 'BDD belongs to a family of conditions related to OCD: it aggregates in the families of people with OCD [P-226CCC010D], and related traits share genetic influences in female twins [P-9E7A405D86].'",
+    "Tier conflict: the obsessive-compulsive spectrum model is labelled mainstream consensus, but controversy_fault_lines presents it as a dispute, and the comparison paper calls the relationship unclear [P-4A0AEEBCD6]. The statement that it is 'Widely used in classification and research' has no source in the digest. Relabel it active_debate or add support.",
+    "Unverified statement: 'Current classification continues to treat it as a type of BDD' (muscle dysmorphia) rests here on a 2010 review written before DSM-5 [P-235AFC0FBC]. Replace 'Current classification continues to treat it as a type of BDD' with 'The 2010 review describes it as classed under BDD at that time [P-235AFC0FBC]', or add a current source.",
+    "Omitted sex differences: a twin study found clinically significant symptoms in 1.3-3.3% of females and 0.2-0.6% of males [P-46A96B1465], while the US survey found similar rates of 2.5% and 2.2% [P-175B485DEA]. This disagreement belongs in cross_cultural_demographic, which covers only which body areas concern men and women.",
+    "Omitted screening evidence: the draft says the consent-screening proposal is untested but never mentions the questionnaire with 100% sensitivity and 93% specificity in 46 cosmetic dermatology patients [P-33072337D2]. The sample is small, but the omission leaves the impression that no screening tool has been studied.",
+    "The later CBT meta-analysis had high heterogeneity (I2 above 75%) in most analyses and a wide remission interval [P-2672E99775]. The draft cites it only on whether CBT is superior to other treatments and gives none of its effect estimates or this limit.",
+    "Lived experience and anthropology have deep-extracted papers but no perspective, and philosophy of psychiatry had six surveyed papers and none extracted. Add short perspectives or state the reasons. If P-29E5E2FBD4 is added, note that it overlaps with P-51090EDDBF and is not independent evidence."
+  ],
+  "limitations": [
+    "7 of the 44 extracted papers rest on scout-written summaries, not abstracts, including all three bioethics and law papers, the phenomenology of shame paper and the twin study of genetic overlap with OCD.",
+    "Only 4 of the 44 extracted papers were read in full text.",
+    "90.9% of papers with known geography are from WEIRD institutions, and no sociology or critical psychiatry paper was found.",
+    "Most evidence on adversity, shame, self-esteem and social media is cross-sectional or retrospective.",
+    "Morselli's 1891 paper is known only through secondary sources.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}
