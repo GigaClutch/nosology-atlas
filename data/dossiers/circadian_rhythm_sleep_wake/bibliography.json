@@ -93,7 +93,9 @@
       "is_open_access": true,
       "citation_count": 392,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -162,11 +164,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5479574/",
       "is_open_access": true,
       "citation_count": 305,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "TR"
@@ -202,11 +206,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4582061/",
       "is_open_access": true,
       "citation_count": 282,
-      "primary_discipline": "neuroscience",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "clinical_guideline",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "A systematic literature review and meta-analyses (where appropriate) were performed and the GRADE approach was used to update the previous American Academy of Sleep Medicine Practice Parameters on the treatment of intrinsic circadian rhythm sleep-wake disorders. Available data allowed for positive endorsement (at a second-tier degree of confidence) of strategically timed melatonin (for the treatment of DSWPD, blind adults with N24SWD, and children/ adolescents with ISWRD and comorbid neurological disorders), and light therapy with or without accompanying behavioral interventions (adults with ASWPD, children/adolescents with DSWPD, and elderly with dementia). Recommendations against the use of melatonin and discrete sleep-promoting medications are provided for demented elderly patients, at a second- and first-tier degree of confidence, respectively. No recommendations were provided for remaining treatments/ populations, due to either insufficient or absent data. Areas where further research is needed are discussed.",
@@ -528,7 +535,9 @@
       "is_open_access": true,
       "citation_count": 105,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -770,7 +779,9 @@
       "is_open_access": true,
       "citation_count": 140,
       "primary_discipline": "neuroscience",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "genetics"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -836,7 +847,9 @@
       "is_open_access": true,
       "citation_count": 67,
       "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -911,10 +924,12 @@
       "is_open_access": true,
       "citation_count": 62,
       "primary_discipline": "neuroscience",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "historical",
-      "canonical_design": "historical",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -1098,10 +1113,12 @@
       "is_open_access": true,
       "citation_count": 186,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "NO"
       ],
@@ -1323,8 +1340,10 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2982730/",
       "is_open_access": true,
       "citation_count": 164,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -1439,7 +1458,9 @@
       "is_open_access": true,
       "citation_count": 162,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "rct",
       "canonical_design": "rct",
@@ -2629,10 +2650,13 @@
       "is_open_access": false,
       "citation_count": 90,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "AU",
         "GB"
@@ -2664,13 +2688,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 49,
-      "primary_discipline": "philosophy_of_psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
         "psychopharmacology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "philosophical_conceptual",
-      "canonical_design": "philosophical_conceptual",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "GB",
         "CH"
@@ -2929,7 +2953,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "JP"
       ],
@@ -3040,7 +3064,7 @@
       "primary_discipline": "genetics",
       "secondary_disciplines": [
         "neuroscience",
-        "psychiatry"
+        "psychopharmacology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
@@ -3111,8 +3135,10 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6751071/",
       "is_open_access": true,
       "citation_count": 433,
-      "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -3988,10 +4014,12 @@
       "is_open_access": false,
       "citation_count": 94,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "AU"
       ],
@@ -4050,7 +4078,10 @@
       "is_open_access": false,
       "citation_count": 140,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "epidemiology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "systematic_review",
       "canonical_design": "systematic_review",
@@ -4209,8 +4240,10 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 55,
-      "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -4991,10 +5024,12 @@
       "is_open_access": false,
       "citation_count": 10,
       "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "historical",
-      "canonical_design": "historical",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "CN"
       ],
@@ -5028,7 +5063,9 @@
       "is_open_access": false,
       "citation_count": 10,
       "primary_discipline": "developmental_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -5398,10 +5435,12 @@
       "is_open_access": true,
       "citation_count": 90,
       "primary_discipline": "genetics",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "GB"
       ],
@@ -5468,10 +5507,12 @@
       "is_open_access": true,
       "citation_count": 78,
       "primary_discipline": "public_health",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -5538,10 +5579,12 @@
       "is_open_access": true,
       "citation_count": 29,
       "primary_discipline": "neuroscience",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "FI"
       ],
@@ -7338,7 +7381,9 @@
       "is_open_access": true,
       "citation_count": 11,
       "primary_discipline": "genetics",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "genetics_gwas",
       "canonical_design": "genetics_gwas",
@@ -7382,7 +7427,7 @@
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "JP"
       ],
@@ -7868,7 +7913,8 @@
       "citation_count": 26,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "psychopharmacology"
+        "clinical_psychology",
+        "lived_experience"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
@@ -8042,7 +8088,9 @@
       "is_open_access": false,
       "citation_count": 20,
       "primary_discipline": "developmental_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -8608,7 +8656,9 @@
       "is_open_access": false,
       "citation_count": 13,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -8876,11 +8926,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 59,
-      "primary_discipline": "anthropology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "anthropology",
+        "public_health"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "NZ"
       ],
@@ -9099,7 +9152,2886 @@
       "relevance_score": 80.0,
       "relevance_tier": "core_primary",
       "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-37F39A7452",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Psychosocial Challenges Related to Delayed Sleep Phase Disorder",
+      "authors": [
+        "Wilhelmsen-Langeland, Ane",
+        "Dundas, Ingrid",
+        "Saxvig, Ingvild West",
+        "Pallesen, Ståle",
+        "Nordhus, Inger Hilde",
+        "Bjorvatn, Bjørn"
+      ],
+      "year": 2012,
+      "venue": "The Open Sleep Journal",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://bora.uib.no/handle/1956/7647",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "developmental_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Interviews nine people aged 16 to 23 and finds coping with varied challenges to be the core theme. Situates the disorder as delay relative to conventional norms that brings school, work and emotional difficulties.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 86.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-2AC7491620",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "How do youth with Delayed Sleep-Wake Phase Disorder experience a chronobiological treatment protocol? An interview study",
+      "authors": [
+        "Ane Wilhelmsen‐Langeland",
+        "Ingrid Dundas",
+        "Ståle Pallesen",
+        "Bjørn Bjorvatn",
+        "Inger Hilde Nordhus",
+        "Ingvild West Saxvig"
+      ],
+      "year": 2025,
+      "venue": "Frontiers in Sleep",
+      "doi": "10.3389/frsle.2025.1555160",
+      "openalex_id": "W4411277534",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/frsle.2025.1555160",
+      "open_access_url": "https://www.frontiersin.org/journals/sleep/articles/10.3389/frsle.2025.1555160/pdf",
+      "is_open_access": true,
+      "citation_count": 0,
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "phenomenology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [
+        "NO"
+      ],
+      "referenced_work_ids": [
+        "W608180170",
+        "W1488694045",
+        "W1663683240",
+        "W1765172048",
+        "W1957890759",
+        "W1967849646",
+        "W1971025484",
+        "W1979290264",
+        "W1991500069",
+        "W2050897191",
+        "W2071568418",
+        "W2095344128",
+        "W2129810914",
+        "W2131940701",
+        "W2169658737",
+        "W2305278139",
+        "W2350938810",
+        "W2498217224",
+        "W2885475156",
+        "W2901042810",
+        "W2950504429",
+        "W2950706325",
+        "W2975866444",
+        "W2985991196",
+        "W3010111708",
+        "W3168287274",
+        "W4295776162",
+        "W4377139799",
+        "W4389397782",
+        "W4408829080"
+      ],
+      "abstract": "Eleven young adults described phase advance and better self-evaluation from light and melatonin treatment. They also reported costs and losses from adhering to the protocol and shifting their rhythm.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 90.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders (landmark/synthesis design)"
+    },
+    {
+      "id": "P-9A650A3D53",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Desynchronised times? Chronobiology, (bio)medicalisation and the rhythms of life itself",
+      "authors": [
+        "Simon Johnson Williams",
+        "Robert P. Meadows",
+        "Catherine M. Coveney"
+      ],
+      "year": 2021,
+      "venue": "Sociology of Health & Illness",
+      "doi": "10.1111/1467-9566.13324",
+      "openalex_id": "W3183053119",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1111/1467-9566.13324",
+      "open_access_url": "https://figshare.com/articles/journal_contribution/Desynchronised_times_Chronobiology_bio_medicalisation_and_the_rhythms_of_life_itself/14988336",
+      "is_open_access": true,
+      "citation_count": 32,
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [
+        "critical_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
+      "author_countries": [
+        "GB"
+      ],
+      "referenced_work_ids": [
+        "W291483",
+        "W645365193",
+        "W1493053380",
+        "W1552179722",
+        "W1599355470",
+        "W1604588429",
+        "W1980486995",
+        "W1984716882",
+        "W2023163867",
+        "W2032325039",
+        "W2032602429",
+        "W2053019592",
+        "W2054826211",
+        "W2097251266",
+        "W2115316798",
+        "W2126566117",
+        "W2130348455",
+        "W2132889219",
+        "W2136826932",
+        "W2141496046",
+        "W2159728418",
+        "W2162691926",
+        "W2164108416",
+        "W2171515042",
+        "W2324442152",
+        "W2326083212",
+        "W2337714598",
+        "W2342036008",
+        "W2424540952",
+        "W2462826484",
+        "W2469946267",
+        "W2493014292",
+        "W2535649952",
+        "W2549146879",
+        "W2571372349",
+        "W2599514141",
+        "W2607191162",
+        "W2762492572",
+        "W2795823901",
+        "W2797653044",
+        "W2801091865",
+        "W2885001602",
+        "W2889358587",
+        "W2900001604",
+        "W2923308100"
+      ],
+      "abstract": "Critically examines chronobiology's role in society and its entanglement with medicine. Describes a complex picture extending within and beyond medicalisation.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 80.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-7BD40D1131",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Why Does the History of Circadian Rhythms Matter for Sleep Today?",
+      "authors": [
+        "Caroline Skolnik",
+        "Sabra M. Abbott"
+      ],
+      "year": 2024,
+      "venue": "The AMA Journal of Ethic",
+      "doi": "10.1001/amajethics.2024.816",
+      "openalex_id": "W4403096433",
+      "pmid": "39361396",
+      "pmcid": "",
+      "url": "https://doi.org/10.1001/amajethics.2024.816",
+      "open_access_url": "https://journalofethics.ama-assn.org/sites/joedb/files/2024-09/mhst1-peer-2410_0.pdf",
+      "is_open_access": true,
+      "citation_count": 1,
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "bioethics_law",
+        "lived_experience"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "historical",
+      "canonical_design": "historical",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W1591083788",
+        "W2082681220",
+        "W2464817843",
+        "W2784137010",
+        "W2883172023",
+        "W3202586065",
+        "W4213033304",
+        "W4386305017"
+      ],
+      "abstract": "Confronts medicine's neglect and ableism in understanding circadian disorders, noting the greater stigma attached to delayed types. Calls for stigma, justice and accommodation to become part of care and for a place within the disability movement.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 90.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders (landmark/synthesis design)"
+    },
+    {
+      "id": "P-93096BE123",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Legal implications of circadian rhythm sleep disorders",
+      "authors": [
+        "Lee, C. J.",
+        "Jones, C. B.",
+        "Rajaratnam, S. M. W."
+      ],
+      "year": null,
+      "venue": "Book chapter (Monash University research repository record)",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://research.monash.edu/en/publications/legal-implications-of-circadian-rhythm-sleep-disorders-2/",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Surveys civil and criminal liability, workplace regulation, workers' compensation and disability law as they apply to impaired performance. Illustrates them with commercial road transport in common law countries.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 74.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-06C55BFA98",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Tasimelteon for non-24-hour sleep–wake disorder in totally blind people (SET and RESET): two multicentre, randomised, double-masked, placebo-controlled phase 3 trials",
+      "authors": [
+        "Lockley, Steven W.",
+        "Dressman, Marlene A.",
+        "Licamele, Louis",
+        "Xiao, Changfu"
+      ],
+      "year": 2015,
+      "venue": "The Lancet",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.jci.org/references/scholar/42448/B93",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "rct",
+      "canonical_design": "rct",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Tests once-daily tasimelteon in totally blind people with non-24. Assesses safety, circadian entrainment and maintenance of effect in two consecutive placebo-controlled trials.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 76.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-47057DD4EA",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Tasimelteon for treating non-24-h sleep-wake rhythm disorder",
+      "authors": [
+        "Shohei Nishimon",
+        "Mari Nishimon",
+        "Seiji Nishino"
+      ],
+      "year": 2019,
+      "venue": "Expert Opinion on Pharmacotherapy",
+      "doi": "10.1080/14656566.2019.1603293",
+      "openalex_id": "W2935765698",
+      "pmid": "30990759",
+      "pmcid": "",
+      "url": "https://doi.org/10.1080/14656566.2019.1603293",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 26,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W19265344",
+        "W85110254",
+        "W206177870",
+        "W265456471",
+        "W1205063338",
+        "W1495842154",
+        "W1576066884",
+        "W1580029690",
+        "W1970132387",
+        "W1973703381",
+        "W1976540106",
+        "W1983165075",
+        "W2002226670",
+        "W2003623977",
+        "W2004790444",
+        "W2007169459",
+        "W2007395018",
+        "W2009077913",
+        "W2011253374",
+        "W2020736043",
+        "W2027029567",
+        "W2031921473",
+        "W2033667388",
+        "W2034169445",
+        "W2035395719",
+        "W2035853180",
+        "W2036487099",
+        "W2036673125",
+        "W2037024495",
+        "W2039680533",
+        "W2043091334",
+        "W2043197814",
+        "W2043774516",
+        "W2044968935",
+        "W2047196174",
+        "W2050071624",
+        "W2050746954",
+        "W2051733271",
+        "W2052162699",
+        "W2054503257",
+        "W2056882404",
+        "W2059085109",
+        "W2077888568",
+        "W2082427618",
+        "W2082442275"
+      ],
+      "abstract": "Reviews tasimelteon as a dual melatonin receptor agonist and compares it with related drugs. Presents treatment as resynchronising a free-running rhythm to the light-dark cycle.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 76.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-03FE18D19A",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Delayed sleep phase syndrome: a review of its clinical aspects",
+      "authors": [
+        "Regestein, Q. R.",
+        "Monk, T. H."
+      ],
+      "year": 1995,
+      "venue": "American Journal of Psychiatry",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://link.springer.com/doi/10.1007/978-3-030-43803-6_6",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Reviews the clinical features of the syndrome at an early stage of its psychiatric uptake. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 74.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-A07C151A2D",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Delayed sleep phase syndrome in adolescents",
+      "authors": [
+        "Michael J. Thorpy",
+        "Elisa Korman",
+        "Arthur J. Spielman",
+        "Paul B. Glovinsky"
+      ],
+      "year": 1988,
+      "venue": "Journal of Adolescent Health Care",
+      "doi": "10.1016/0197-0070(88)90014-9",
+      "openalex_id": "W2043826159",
+      "pmid": "3335467",
+      "pmcid": "",
+      "url": "https://doi.org/10.1016/0197-0070(88)90014-9",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 221,
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W640359762",
+        "W2030555159",
+        "W2037560701",
+        "W2037675204",
+        "W2041380134",
+        "W2044613992",
+        "W2050918140",
+        "W2052024880",
+        "W2053597117",
+        "W2071525837",
+        "W2085586747",
+        "W2098510858",
+        "W2396013880",
+        "W2406137121",
+        "W2416151661",
+        "W2463004917",
+        "W3022302886"
+      ],
+      "abstract": "Describes 22 adolescents with difficulty falling asleep at a socially acceptable time and waking in the morning. Links the pattern to sleepiness, poor school performance and behaviour problems.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 74.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-3C7D42C330",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Are cognitive \"insomnia\" processes involved in the development and maintenance of delayed sleep wake phase disorder?",
+      "authors": [
+        "Richardson, C. E.",
+        "Gradisar, M.",
+        "Barbero, S. C."
+      ],
+      "year": 2016,
+      "venue": "Sleep Medicine Reviews",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://link.springer.com/doi/10.1007/978-3-030-43803-6_6",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Examines whether processes associated with insomnia are involved in DSWPD, challenging a purely chronobiological account. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 64.0,
+      "relevance_tier": "comorbidity_interface",
+      "relevance_reason": "Cross-diagnosis comorbidity / boundary interaction with insomnia"
+    },
+    {
+      "id": "P-E5584ADD41",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Difficult morning awakening from rapid eye movement sleep and impaired cognitive function in delayed sleep phase disorder patients",
+      "authors": [
+        "Solheim, B.",
+        "Langsrud, K.",
+        "Kallestad, H.",
+        "Olsen, A.",
+        "Bjorvatn, B.",
+        "Sand, T."
+      ],
+      "year": 2014,
+      "venue": "Sleep Medicine",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://link.springer.com/doi/10.1007/978-3-030-43803-6_6",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Reports difficult morning awakening from REM sleep and impaired cognitive function in patients with DSPD. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-8D69E2DCF5",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Cognitive behavioral therapy as an adjunct treatment to light therapy for delayed sleep phase disorder in young adults: A randomized controlled feasibility study",
+      "authors": [
+        "Danielsson, K.",
+        "Jansson-Fröjmark, M.",
+        "Broman, J.",
+        "Markström, A."
+      ],
+      "year": 2015,
+      "venue": "Behavioral Sleep Medicine",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://informahealthcare.com/doi/ref/10.1080/07420528.2016.1217002",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "rct",
+      "canonical_design": "rct",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Tests the feasibility of adding CBT to light therapy for young adults with DSPD. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 90.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders (landmark/synthesis design)"
+    },
+    {
+      "id": "P-270D3DE67A",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Significant association of the arylalkylamine N-acetyltransferase (AA-NAT) gene with delayed sleep phase syndrome",
+      "authors": [
+        "Hohjoh, H.",
+        "Takasu, M.",
+        "Shishikura, K.",
+        "Takahashi, Y.",
+        "Honda, Y.",
+        "Tokunaga, K."
+      ],
+      "year": 2003,
+      "venue": "Neurogenetics",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://link.springer.com/10.1007/978-3-319-41742-4_2",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Reports an association between the AA-NAT gene and the syndrome. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 74.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
+    },
+    {
+      "id": "P-AD83796AA9",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "scout_circadian_",
+      "title": "Delayed sleep phase syndrome in adolescents: prevalence and correlates in a large population-based study",
+      "authors": [
+        "Sivertsen, B.",
+        "Pallesen, S.",
+        "Stormark, K. M.",
+        "Bøe, T.",
+        "Lundervold, A. J.",
+        "Hysing, M."
+      ],
+      "year": 2013,
+      "venue": "BMC Public Health",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://link.springer.com/doi/10.1007/978-3-030-43803-6_6",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Estimates prevalence and correlates of the syndrome in a large adolescent population. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Circadian Rhythm Disorders"
     }
   ],
-  "extractions": []
+  "extractions": [
+    {
+      "paper_id": "P-7BD40D1131",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "bioethics_law",
+        "lived_experience"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "historical",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.1,
+      "bps_social": 0.7,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "ableism",
+        "stigma_of_delayed_type",
+        "disability_justice"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Argues that medicine has neglected circadian disorders and that ableism shapes how they are understood.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Notes that delayed types attract greater stigma, and calls for stigma, justice and accommodation to be part of care.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Confronts medicine's neglect and ableism in understanding circadian disorders, noting the greater stigma attached to delayed types.",
+          "context": "Stigma and ableism critique. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-2AC7491620",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "phenomenology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": 11,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.4,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "treatment_burden",
+        "adherence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Eleven young adults reported phase advance and better self-evaluation with light and melatonin treatment.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Participants also described costs and losses from adhering to the protocol and shifting their rhythm.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "They also reported costs and losses from adhering to the protocol and shifting their rhythm.",
+          "context": "Lived burden of chronobiological treatment. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9A650A3D53",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [
+        "critical_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.15,
+      "bps_psycho": 0.05,
+      "bps_social": 0.8,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "medicalisation",
+        "chronobiology_and_society"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Critically examines chronobiology's role in society and its entanglement with medicine.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Describes a complex picture that extends within and beyond medicalisation, rather than medicalisation alone.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Describes a complex picture extending within and beyond medicalisation.",
+          "context": "Medicalisation argument. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-37F39A7452",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": 9,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.35,
+      "bps_social": 0.45,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "social_norms_of_sleep_timing",
+        "psychosocial_burden"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Interviews with nine people aged 16 to 23 identified coping with varied challenges as the core theme.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Situates the disorder as a delay relative to conventional norms that brings school, work and emotional difficulties.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Situates the disorder as delay relative to conventional norms that brings school, work and emotional difficulties.",
+          "context": "Disorder framed relative to social norms. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-A07C151A2D",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "historical",
+      "study_design": "review_or_commentary",
+      "sample_size": 22,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.3,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "adolescent_onset",
+        "school_impairment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "historical_trajectory",
+          "claim": "An early (1988) description of 22 adolescents who had difficulty falling asleep at a socially acceptable time and waking in the morning.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Links the pattern to sleepiness, poor school performance and behaviour problems.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Links the pattern to sleepiness, poor school performance and behaviour problems.",
+          "context": "Early account of functional impact. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8D69E2DCF5",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "rct",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.5,
+      "bps_social": 0.1,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "combined_treatment",
+        "feasibility"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Randomised controlled feasibility study of adding CBT to light therapy for young adults with DSPD; no results are given in the source text (citation-level record only).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Tests the feasibility of adding CBT to light therapy for young adults with DSPD.",
+          "context": "Study aim only; no outcome data available. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-47057DD4EA",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.9,
+      "bps_psycho": 0.05,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "melatonin_agonists",
+        "entrainment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Reviews tasimelteon as a dual melatonin receptor agonist and compares it with related drugs.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Presents treatment as resynchronising a free-running rhythm to the light-dark cycle.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Presents treatment as resynchronising a free-running rhythm to the light-dark cycle.",
+          "context": "Chronobiological rationale for treatment. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E5584ADD41",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.6,
+      "bps_psycho": 0.35,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "sleep_inertia",
+        "cognitive_impairment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Reports difficult morning awakening from REM sleep and impaired cognitive function in DSPD patients; no sample size or effect size is given (citation-level record only).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Reports difficult morning awakening from REM sleep and impaired cognitive function in patients with DSPD.",
+          "context": "Headline finding, without effect sizes. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-93096BE123",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Common law countries",
+      "bps_bio": 0.25,
+      "bps_psycho": 0.1,
+      "bps_social": 0.65,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "legal_liability",
+        "workplace_regulation",
+        "disability_law"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Surveys civil and criminal liability, workplace regulation, workers' compensation and disability law as applied to impaired performance.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Illustrates the legal issues with commercial road transport in common law countries.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Surveys civil and criminal liability, workplace regulation, workers' compensation and disability law as they apply to impaired performance.",
+          "context": "Scope of legal analysis. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-AD83796AA9",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.3,
+      "bps_social": 0.35,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "adolescent_prevalence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "A large population-based adolescent study estimating prevalence and correlates of the syndrome; no estimates appear in the source text (citation-level record only).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Estimates prevalence and correlates of the syndrome in a large adolescent population.",
+          "context": "Study aim only; no figures available. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-06C55BFA98",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": null,
+      "population_region": "Not reported in source text (multicentre)",
+      "bps_bio": 0.95,
+      "bps_psycho": 0.03,
+      "bps_social": 0.02,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "non_24",
+        "entrainment",
+        "blindness"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Two consecutive placebo-controlled phase 3 trials (SET and RESET) tested once-daily tasimelteon in totally blind people with non-24.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The trials assessed safety, circadian entrainment and maintenance of effect; the source text gives no numerical results.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Assesses safety, circadian entrainment and maintenance of effect in two consecutive placebo-controlled trials.",
+          "context": "Trial design; no numerical results available. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-03FE18D19A",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "historical",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.3,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "early_psychiatric_uptake"
+      ],
+      "key_findings": [
+        {
+          "dimension": "historical_trajectory",
+          "claim": "A 1995 psychiatric journal review of the clinical features of delayed sleep phase syndrome, written at an early stage of its psychiatric uptake (citation-level record only).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Reviews the clinical features of the syndrome at an early stage of its psychiatric uptake.",
+          "context": "Historical placement of the review. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-270D3DE67A",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [],
+      "epistemic_tier": "active_debate",
+      "study_design": "genetics_gwas",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.95,
+      "bps_psycho": 0.03,
+      "bps_social": 0.02,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "candidate_gene",
+        "replication"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Reports an association between the AA-NAT gene and delayed sleep phase syndrome; no sample or effect size is given (citation-level record only).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Reports an association between the AA-NAT gene and the syndrome.",
+          "context": "Candidate-gene association. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-3C7D42C330",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.55,
+      "bps_social": 0.1,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "insomnia_overlap",
+        "chronobiological_reductionism"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Examines whether cognitive processes associated with insomnia are involved in DSWPD, challenging a purely chronobiological account (citation-level record only).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Insomnia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Discussed as a source of shared maintaining processes; no co-occurrence rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Examines whether processes associated with insomnia are involved in DSWPD, challenging a purely chronobiological account.",
+          "context": "Cognitive challenge to chronobiological model. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4B1DEB802C",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.15,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "mechanistic_basis",
+        "drug_specificity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "The aetiology of circadian rhythm sleep-wake disorders is understood conceptually through circadian and homeostatic sleep regulation, and only in part mechanistically; insomnia is harder to relate to these mechanisms.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Light and melatonin treatment target circadian rhythmicity, whereas most drugs for sleep disorders act on pathways with no well-established role in sleep homeostasis or circadian rhythmicity.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Part of the need for new treatments comes from societal demand to sleep and wake out of synchrony with the natural light-dark cycle.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Most pharmacological treatments of sleep disorders target specific signalling pathways with no well-established role in either sleep homeostasis or circadian rhythmicity.",
+          "context": "Limits of current drug targets.",
+          "verified": true
+        },
+        {
+          "quote": "is understood at the conceptual level of the circadian and homeostatic regulation of sleep and in part at a mechanistic level",
+          "context": "State of aetiological knowledge.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-BB6295ED58",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "public_health",
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.35,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "individual_vulnerability",
+        "measurement_heterogeneity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Across 58 studies of healthcare shift workers, older age, morning-type, circadian flexibility, being married or having children, caffeine intake, higher neuroticism and lower hardiness were related to greater sleep-related impairment, and physical activity was protective.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Diverse measurement tools limit cross-study comparison, and longitudinal studies are needed to establish causal relationships.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Longitudinal studies are required to establish causal relationships between individual factors and the development of shift work disorder.",
+          "context": "Causal evidence gap.",
+          "verified": true
+        },
+        {
+          "quote": "About 20-30% of shift workers experience prominent insomnia symptoms and excessive daytime sleepiness",
+          "context": "Background prevalence statement.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-21701D33A7",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.2,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "objective_measurement",
+        "diagnostic_tools"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Across 81 studies, actigraphy gave consistent objective data that often differed from patient-reported sleep logs for some sleep parameters, including in suspected or diagnosed circadian disorders.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Actigraphy was not a reliable measure of periodic limb movements.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "actigraphy provides consistent objective data that is often unique from patient-reported sleep logs for some sleep parameters in adult and pediatric patients",
+          "context": "Core measurement finding.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-D147C5A808",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "anthropology",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "New Zealand (Māori and non-Māori adults)",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.15,
+      "bps_social": 0.5,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "case_definition_dependence",
+        "deprivation",
+        "ethnicity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Prevalence depended strongly on the definition used: 0.25% to 7.13% for ASPD and 1.51 to 8.90% for DSPD.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "No difference was found in the prevalence of self-identified ASPD or DSPD between Māori and non-Māori adults (survey mailed to 9100, 54% response).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "DSPD was more prevalent in more deprived areas and decreased with age; both disorders were associated with self-reported night work.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The prevalence of ASPD ranged from 0.25% to 7.13% whereas the prevalence of DSPD was 1.51 to 8.90% depending on the definition used.",
+          "context": "Definition-dependent prevalence.",
+          "verified": true
+        },
+        {
+          "quote": "The prevalence of DSPD was higher among those living in more deprived areas and decreased with age.",
+          "context": "Socio-economic gradient.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-AC5C69B7CF",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.08,
+      "bps_social": 0.07,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "neurodegeneration",
+        "chronotherapy"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Frames the disorders as misalignment between the endogenous clock and the external light-dark cycle, with treatment aimed at resynchronisation.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Reviews timed light, melatonin, behavioural and pharmacological therapies (including tasimelteon) for each ICSD-3 circadian disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Reviews circadian dysregulation in neurodegenerative diseases.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Neurodegenerative disease",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Circadian dysregulation in neurodegenerative diseases is reviewed; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Misalignment between the endogenous biological clock and exogenous light-dark cycle can cause significant distress and dysfunction",
+          "context": "Misalignment model.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-597054843D",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.3,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "adolescent_screening",
+        "neurodevelopmental_overlap"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Recent studies put adolescent DSWPD prevalence between 1% and 16%.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "The disorder is often associated with ADHD, autism, substance use, anxiety and depression.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Recommends screening in routine paediatric visits and multimodal treatment (sleep hygiene, chronotherapy, melatonin, bright light).",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Named as often associated with DSWPD; no rate reported."
+        },
+        {
+          "condition_name": "Autism Spectrum Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Named as often associated with DSWPD; no rate reported."
+        },
+        {
+          "condition_name": "Substance use",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Named as often associated with DSWPD; no rate reported."
+        },
+        {
+          "condition_name": "Anxiety",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Named as often associated with DSWPD; no rate reported."
+        },
+        {
+          "condition_name": "Depression",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Named as often associated with DSWPD; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Recent studies indicate that delayed sleep wake phase disorder has a range of prevalence between 1% and 16%.",
+          "context": "Wide adolescent prevalence range.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-795A231AF6",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "genetics_gwas",
+      "sample_size": 263,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.97,
+      "bps_psycho": 0.02,
+      "bps_social": 0.01,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "candidate_gene",
+        "small_case_sample"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "PER3 promoter alleles and the TA2G combination were more frequent in 23 DSPD patients than in morning or evening types; the small case group limits inference.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "The TA2G combination drove greater luciferase expression than the more common GC2A, suggesting a possible functional effect on PER3.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Polymorphisms in the PER3 promoter could affect its expression, leading to potential differences in the observed functions of PER3.",
+          "context": "Tentative functional conclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-FF709E34AA",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.2,
+      "bps_social": 0.4,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "heterogeneity",
+        "diagnostic_criteria_dependence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Pooled prevalence of shift work disorder was 26.5% (95% CI 21.0-32.8) across 29 studies.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Heterogeneity was very high (I2 98.5%); the use of ICSD-3 rather than ICSD-2 criteria and larger samples were associated with lower prevalence.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Calls for validated, standardised assessment and agreement on sample restrictions.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The between-study disparity was large and was partly explained by diagnostic criteria and sample size.",
+          "context": "Criteria-driven heterogeneity.",
+          "verified": true
+        },
+        {
+          "quote": "The overall prevalence of SWD was 26.5% (95% confidence interval = 21.0-32.8).",
+          "context": "Pooled estimate.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E522380E7C",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.75,
+      "bps_psycho": 0.12,
+      "bps_social": 0.13,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "intrinsic_extrinsic_division",
+        "misdiagnosis_as_insomnia"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Divides the disorders into intrinsic types (altered endogenous rhythm) and extrinsic types (environment-driven, such as jet lag or shift-work disorder).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "The disorders are easily mistaken for insomnia or early waking, which leads to inappropriate treatment.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Common treatments are sleep health education, time therapy, light therapy, melatonin and hypnotic drugs.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Insomnia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Raised as a differential diagnosis, not a co-occurrence rate."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "CRSWDs are easily mistaken for insomnia or early waking up, resulting in inappropriate treatment.",
+          "context": "Misdiagnosis risk.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-31826D9675",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 311,
+      "population_region": "United States",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.2,
+      "bps_social": 0.35,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "screening",
+        "under_recognition"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "A 4-item questionnaire validated in 311 shift workers against physician ICSD-2 assessment had sensitivity 0.74, specificity 0.82, positive predictive value 89% and negative predictive value 62%.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "States that shift work disorder is under-recognised by primary care physicians.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "A final 4-item questionnaire has 89% positive predictive value and 62% negative predictive value (sensitivity = 0.74; specificity = 0.82).",
+          "context": "Screening accuracy.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-21A8ABC4FA",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.1,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "artificial_light",
+        "entrainment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Evening and night artificial light has been shown to alter human circadian rhythms and sleep and may raise the risk of circadian disorders.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The exact relationship between availability of artificial light and circadian disorders remains to be established.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Describes light as an effective, noninvasive therapeutic option for sleep, mood and general well-being.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "While the exact relationship between the availability of artificial light and CRSWD remains to be established, nocturnal light has been shown to alter circadian rhythms and sleep in humans.",
+          "context": "Limits of the artificial-light hypothesis.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-3935231BE7",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 317,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.92,
+      "bps_psycho": 0.05,
+      "bps_social": 0.03,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "melatonin_efficacy"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In 5 trials with 91 adults and 4 trials with 226 children, melatonin advanced endogenous melatonin onset by 1.18 hours (95% CI 0.89-1.48) and sleep onset by 0.67 hours (95% CI 0.45-0.89).",
+          "strength": "strong"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Sleep-onset latency fell by 23.27 minutes (95% CI 4.83-41.72), but wake-up time and total sleep time did not change significantly.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The wake-up time and total sleep time did not change significantly.",
+          "context": "Limits of melatonin benefit.",
+          "verified": true
+        },
+        {
+          "quote": "Melatonin is effective in advancing sleep-wake rhythm and endogenous melatonin rhythm in delayed sleep phase disorder.",
+          "context": "Main conclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-626875F6A1",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "clinical_guideline",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.12,
+      "bps_social": 0.08,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "evidence_gaps",
+        "guideline_confidence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "The 2015 AASM guideline endorses, at a second-tier degree of confidence, timed melatonin for DSWPD, blind adults with N24SWD and children/adolescents with ISWRD and neurological disorders, and light therapy for ASWPD, DSWPD in youth and elderly with dementia.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "It recommends against melatonin and against discrete sleep-promoting medications in demented elderly patients.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "No recommendation was made for the remaining treatments or populations because data were insufficient or absent.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Dementia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "A treatment population in the guideline; no co-occurrence rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "No recommendations were provided for remaining treatments/ populations, due to either insufficient or absent data.",
+          "context": "Evidence gaps.",
+          "verified": true
+        },
+        {
+          "quote": "Available data allowed for positive endorsement (at a second-tier degree of confidence) of strategically timed melatonin",
+          "context": "Confidence level of main recommendation.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-F7813F6EC8",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.35,
+      "bps_social": 0.2,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "autism_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Sleep problems, including circadian rhythm sleep-wake disorders, are common in children with autism (40% to 80% for all sleep problems, not circadian disorders alone).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Behavioural interventions with caregiver training remain first-line for sleep disorders in neurotypical and neurodiverse youth.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Autism Spectrum Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "40% to 80% is the prevalence of any sleep problem in autistic children, not of circadian disorders."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "These problems have a multifactorial etiology and can both exacerbate and be exacerbated by core ASD symptoms.",
+          "context": "Bidirectional relation with autism.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9AA9D619EB",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "genetics_gwas",
+      "sample_size": 32,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.05,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "epigenetics",
+        "small_sample",
+        "reversibility"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "In 32 shift workers (21 SWD cases), the effect of vacation on DNA methylation was more prominent in the SWD group than in controls.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Interprets DNA methylation as dynamic in relation to recovery from a circadian disorder.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Our findings provide evidence for the dynamic nature of DNAme in relation to the recovery process from a circadian disorder",
+          "context": "Epigenetic dynamics claim.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-578C99409E",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 15479,
+      "population_region": "International (highest prevalence in Africa and Asia)",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.25,
+      "bps_social": 0.45,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "work_scheduling",
+        "assessment_tool_dependence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Pooled prevalence among nurses was 45.5% (95% CI 39.2-51.8) across 24 studies and 15,479 nurses, with substantial heterogeneity.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Prevalence depended on assessment: 54.2% with scales and questionnaires, 40.2% with ICSD-3 and 32.9% with ICSD-2 criteria.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "The number of quick shifts had the largest reported risk association (OR 2.593, 95% CI 1.979-3.397).",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Anxiety",
+          "odds_ratio": 1.073,
+          "co_occurrence_pct": null,
+          "note": "Reported as a risk factor (95% CI 1.039-1.108)."
+        },
+        {
+          "condition_name": "Depression",
+          "odds_ratio": 1.178,
+          "co_occurrence_pct": null,
+          "note": "Reported as a risk factor (95% CI 1.135-1.223)."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "scales and questionnaires (54.2 %) yielded higher prevalence rates than did the International Classification of Sleep Disorders -3 (40.2 %)",
+          "context": "Assessment-dependent prevalence.",
+          "verified": true
+        },
+        {
+          "quote": "The pooled prevalence of shift work disorder among nurses was 45.5 % (95 % CI: 39.2-51.8 %).",
+          "context": "Pooled estimate.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-7B546ED9CD",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.92,
+      "bps_psycho": 0.04,
+      "bps_social": 0.04,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "unmet_need",
+        "approval_status"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "At the time of this 2016 review, only tasimelteon among melatonin agonists was approved for a circadian disorder (non-24).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Agomelatine, prolonged-release melatonin and ramelteon had been investigated, and further studies were needed for most circadian disorders.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Further studies are needed to determine the therapeutic potential of these melatonin agonists for most CRSWDs.",
+          "context": "Evidence gap.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-0B82E75E76",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 157,
+      "population_region": "Japan",
+      "bps_bio": 0.55,
+      "bps_psycho": 0.1,
+      "bps_social": 0.35,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "light_perception",
+        "social_zeitgebers"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "CRSWD prevalence was 33.1% in 157 visually impaired Japanese individuals, most often the non-24-h/irregular type (26.8%).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Absence of light perception, unemployment, living alone and hypnotic use were associated with CRSWD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Visual impairment",
+          "odds_ratio": null,
+          "co_occurrence_pct": 33.1,
+          "note": "CRSWD prevalence among 157 visually impaired individuals."
+        },
+        {
+          "condition_name": "Insomnia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "28.7% of the visually impaired sample had insomnia; not a rate among those with CRSWD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The presence of CRSWD among the visually impaired individuals was associated with a lack of light perception and/or social zeitgebers.",
+          "context": "Biological and social correlates.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9FD274A506",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 202,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.5,
+      "bps_social": 0.3,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "mental_health_burden",
+        "sick_leave"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Among 202 hospital nurses, those at high risk of SWD had higher depression scores (M 7.54 vs 3.78).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Concludes that depression, in turn, is a significant contributor to sick leave; the online survey design does not establish causation.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Depression",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Higher PHQ-9 scores in nurses at high risk of SWD; no co-occurrence rate."
+        },
+        {
+          "condition_name": "Anxiety",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Strong association stated; no co-occurrence rate."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Shift work disorder is strongly associated with depression and anxiety, providing a potential target to improve mental health in shift workers.",
+          "context": "Association with mental health.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E2A49AB74C",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "lived_experience"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.35,
+      "bps_social": 0.25,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "acceptability",
+        "adherence",
+        "complex_intervention"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Attrition from light interventions was low and reported experiences largely positive, but self-reported experiences, expectations and adverse effects were poorly measured and reported.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Argues that light schedules still resembling laboratory protocols are unlikely to maximise acceptability or clinical effectiveness.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "measurement and reporting of self-reported experiences, expectations, and adverse effects were poor",
+          "context": "Weak patient-experience evidence.",
+          "verified": true
+        },
+        {
+          "quote": "We suggest framing light therapies as complex interventions",
+          "context": "Proposed reframing.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-BDBF314205",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 31,
+      "population_region": "Not reported in source text (European Union workforce cited as context)",
+      "bps_bio": 0.6,
+      "bps_psycho": 0.2,
+      "bps_social": 0.2,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "loose_criteria",
+        "objective_correlates"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In 22 SWD cases and 9 non-SWD workers, cases had lower objective sleep efficiency and longer sleep latency on most days, and little compensatory sleep on days off.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Notes that ICSD criteria are not particularly specific, so earlier studies defined SWD in various ways, with reported prevalence of 23–63%.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The ICSD criteria are not particularly specific. As a result, previous studies have defined SWD in various ways.",
+          "context": "Criteria critique.",
+          "verified": true
+        },
+        {
+          "quote": "The SWD group had lower objective sleep efficiency and longer sleep latency on most days",
+          "context": "Objective correlates.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E996389A03",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience",
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.08,
+      "bps_social": 0.12,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "molecular_clock",
+        "desynchronisation"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Attributes shift work disorder to misalignment between an individual's endogenous rhythms and environmental stimuli.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Describes how desynchronisation of the molecular clock may lead to physical and psychiatric illness.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "describes how desynchronization of the molecular clock may lead to both physical and psychiatric illnesses",
+          "context": "Molecular clock hypothesis.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-22FC6B929E",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1968,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.25,
+      "bps_social": 0.4,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "assessment_methods",
+        "work_schedule"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In 1968 nurses, symptom prevalence was 32.4–37.6% by assessment method and 4.8–44.3% by work schedule.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Three assessment procedures gave similar results, and the authors argue that three symptom-based questions suffice for epidemiological studies.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Symptoms were associated with age, gender, circadian type, night work and shifts separated by less than 11 hours.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Insomnia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Associated with SWD symptoms; no rate reported."
+        },
+        {
+          "condition_name": "Anxiety",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Associated with SWD symptoms; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Prevalence rates of symptoms of shift work disorder varied from 32.4–37.6% depending on the assessment method and from 4.8–44.3% depending on the work schedule.",
+          "context": "Schedule-dependent prevalence.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-C529CD0446",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.55,
+      "bps_psycho": 0.35,
+      "bps_social": 0.1,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "relapse",
+        "alternative_etiologies"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Circadian treatments are efficacious at least in the short term, but follow-up studies show frequent relapse.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Frequent relapse has led researchers to speculate that causes other than clock delay may contribute to DSPD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Insomnia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "DSPD said to be common among insomnia patients; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "follow up studies show frequent patient relapse, leading researchers to speculate that alternative etiologies may be contributing to sleep and circadian clock delays in DSPD",
+          "context": "Challenge to clock-only aetiology.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8403B3E722",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": 49,
+      "population_region": "Australia",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.5,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "waitlist_control",
+        "attrition",
+        "component_effects"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In 49 adolescents, CBT plus bright light produced moderate-to-large improvements over waitlist (d = 0.65-1.24).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "At post-treatment, 13% of the treated group versus 82% on the waitlist still met DSPD criteria.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Eighteen percent of adolescents dropped out, follow-up covered only the treated group (N = 15), and component effects were not separated.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Studies evaluating the treatment effectiveness of each treatment component are needed.",
+          "context": "Unseparated components.",
+          "verified": true
+        },
+        {
+          "quote": "moderate-to-large improvements (d = 0.65-1.24) were found at post-treatment for CBT plus BLT adolescents",
+          "context": "Effect sizes against waitlist.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9FC77C1D32",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "genetics_gwas",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.97,
+      "bps_psycho": 0.01,
+      "bps_social": 0.02,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "monogenic_form",
+        "societal_norm_definition"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "A dominant gain-of-function CRY1 variant lengthened the circadian molecular period and was linked to a hereditary form of DSPD.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "The allele frequency is up to 0.6%, and carriers in unrelated families showed late and/or fragmented sleep.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Attributes the wide DSPD prevalence range (0.2–10%) to heterogeneous presentation and varying stringency of diagnostic criteria.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Notes that earlier proposed polymorphism associations with DSPD have remained controversial.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "This gain-of-function CRY1 variant causes reduced expression of key transcriptional targets and lengthens the period of circadian molecular rhythms, providing a mechanistic link to DSPD symptoms.",
+          "context": "Mechanistic claim.",
+          "verified": true
+        },
+        {
+          "quote": "The wide range of prevalence estimates reflects heterogeneity in the manifestation of the disorder as well as variation in the stringency with which clinical diagnosis criteria are applied",
+          "context": "Definition-dependent prevalence.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-11F87417F2",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "genetics"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.97,
+      "bps_psycho": 0.02,
+      "bps_social": 0.01,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "biomarkers",
+        "circadian_phase_assessment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "A blood mRNA model predicted melatonin phase with R2 of 0.74 from one sample and 0.90 from two samples taken 12 hr apart.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "States that diagnosis and treatment both require assessment of circadian phase; the source text does not report testing in patients with a circadian disorder.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Diagnosis and treatment of circadian rhythm sleep-wake disorders both require assessment of circadian phase",
+          "context": "Rationale for a phase biomarker.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-42FED2F8BE",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [],
+      "epistemic_tier": "active_debate",
+      "study_design": "genetics_gwas",
+      "sample_size": 1672,
+      "population_region": "Japan",
+      "bps_bio": 0.97,
+      "bps_psycho": 0.01,
+      "bps_social": 0.02,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "modest_significance",
+        "hypersomnia_overlap"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "PER2 p.Val1205Met was found in 2.5% of 236 DSWPD patients and 1.1% of 1436 controls (P = 0.026, OR = 2.32); six variants were tested and the evidence is statistically modest.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The variant was also associated with idiopathic hypersomnia (P = 0.038, OR = 2.07), so it is not specific to DSWPD.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Idiopathic hypersomnia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Shares the PER2 variant association (OR 2.07 is for the variant, not for co-occurrence with DSWPD)."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The p.Val1205Met substitution could be a potential genetic marker for DSWPD.",
+          "context": "Tentative marker claim.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-CBF07692C0",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 182,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.4,
+      "bps_social": 0.1,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "non_circadian_dspd",
+        "construct_validity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Of 182 clinically diagnosed DSPD patients, 57% had a circadian delay by melatonin onset and 43% did not.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "The absence of misalignment in almost half suggests that clock timing is unlikely to explain their difficulty initiating sleep.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Circadian misalignment was associated with more depressive symptoms and greater DSPD severity.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Depressive symptoms",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Higher with circadian misalignment; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Almost half of patients clinically diagnosed with DSPD did not show misalignment between the circadian pacemaker and the DBT",
+          "context": "Core validity challenge.",
+          "verified": true
+        },
+        {
+          "quote": "Circadian misalignment in DSPD is associated with increased depressive symptoms and DSPD symptom severity.",
+          "context": "Clinical correlate of misalignment.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-0A99D6D163",
+      "diagnosis_id": "circadian_rhythm_sleep_wake",
+      "run_id": "survey_circadian_rh",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "heterodox_minority",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Animal model (APP/PS1 mice)",
+      "bps_bio": 0.97,
+      "bps_psycho": 0.01,
+      "bps_social": 0.02,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "traditional_medicine",
+        "preclinical_only"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In APP/PS1 mice, a traditional Chinese formula (GBJNY) reduced wakefulness, increased NREM sleep and altered clock gene expression; this is a preclinical Alzheimer's model, not a human trial.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "The authors attribute the effect to PI3K/AKT/mTOR pathway regulation.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [
+        {
+          "theory_name": "Guben-Jiannao Ye for circadian disruption",
+          "tier": "heterodox_minority",
+          "summary": "A traditional Chinese formula is proposed to ease circadian and cognitive dysfunction through the PI3K/AKT/mTOR pathway.",
+          "evidence_assessment": "Mouse evidence only; the source text reports no human efficacy data."
+        }
+      ],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Alzheimer's disease",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Studied through a mouse model; no human co-occurrence data."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "GBJNY enhanced the cognitive performance of APP/PS1 mice and altered clock gene expression patterns, alleviating sleep-wake circadian rhythm disruptions.",
+          "context": "Preclinical claim.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    }
+  ]
 }

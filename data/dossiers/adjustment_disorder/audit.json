@@ -1,0 +1,123 @@
+{
+  "diagnosis_id": "adjustment_disorder",
+  "base": {
+    "diagnosis_id": "adjustment_disorder",
+    "run_id": "survey_adjustment_d",
+    "overall_score": 93.9,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 231,
+      "citations_valid": 231,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 42,
+      "quotes_verified": 42,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 11,
+      "missing_disciplines": [
+        "cognitive_psychology",
+        "sociology",
+        "history_of_psychiatry",
+        "bioethics_law",
+        "critical_psychiatry",
+        "lived_experience"
+      ],
+      "full_text_ratio": 0.068
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "treatment_landscape",
+          "claim": "Problem solving therapy shortened time to partial return to work versus non-guideline care (MD -17.00 days; 95% CI -26.48 to -7.52) but not significantly to full return (MD -17.73 days; 95% CI -37.35 to 1.90), while CBT did not significantly do so versus no treatment (MD -8.78 days; 95% CI -23.26 to 5.71) in a low-powered analysis [P-BC3A83FB33].",
+          "cited_paper_id": "P-BC3A83FB33",
+          "verdict": "partially_supported",
+          "note": "All three estimates match and the missing non-significant result was added. The insertion broke the sentence: 'did not significantly do so' now follows full return, but the digest's CBT figure is for partial return to work."
+        },
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "A review reports a strong association with suicidal behaviours in medical settings, but most of its studies were retrospective chart reviews and the prevalence of adjustment disorder ranged from 9.8 to 100% across them [P-26B4D3E1D8].",
+          "cited_paper_id": "P-26B4D3E1D8",
+          "verdict": "partially_supported",
+          "note": "Accurate for this review and its weaknesses. However, the larger prognosis review reports mixed results on suicidality [P-A2FCB5A524], and the hub, which cites that review repeatedly, never mentions the disagreement."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "which raises doubt about how specific preoccupation is; because the study was built around the ICD-11 core symptoms, it cannot independently confirm them.",
+          "cited_paper_id": "P-2D3FDAE94D",
+          "verdict": "supported",
+          "note": "Previously overstated, now fixed. It agrees with the hub's own lived-experience perspective."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "In a UK survey, cumulative COVID-19-related stressful events were associated with probable ICD-11 adjustment disorder (OR 2.45; 95% CI 1.27-4.72, a wide interval) [P-8CA8021477]",
+          "cited_paper_id": "P-8CA8021477",
+          "verdict": "supported",
+          "note": "Estimate and interval match, and the interval was added as requested. The result comes from the second of two surveys (N = 1073)."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "in a Polish pandemic survey 49% reported increased symptoms, but 14% met criteria after co-occurring symptoms were excluded [P-6D7CD28E87].",
+          "cited_paper_id": "P-6D7CD28E87",
+          "verdict": "supported",
+          "note": "Both figures and the effect of exclusion match the digest and its quote."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Among Lithuanian adults with recent stressors, 16.5% met ICD-11 criteria [P-F02857D25E].",
+          "cited_paper_id": "P-F02857D25E",
+          "verdict": "supported",
+          "note": "The figure matches and the stressor-exposed denominator is stated. As the only adult rate in this takeaway, it leaves readers without the much lower rates found in representative samples (see caveats)."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "In a German sample, a six-factor model fitted best but the factors were highly correlated and not distinguishable [P-1AC77FB57A].",
+          "cited_paper_id": "P-1AC77FB57A",
+          "verdict": "supported",
+          "note": "Matches the digest and quote. The authors read the pattern as supporting a uni-faceted concept, which the hub could add."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "across 31 studies, many patients kept the diagnosis or received another months to years later, though the course appeared milder than that of other disorders [P-A2FCB5A524].",
+          "cited_paper_id": "P-A2FCB5A524",
+          "verdict": "supported",
+          "note": "Study count, persistence and the milder course all match, giving the balance the first audit asked for."
+        }
+      ],
+      "disciplinary_balance_score": 86.0,
+      "disciplinary_balance_note": "Philosophical, phenomenological and patient accounts shape the central argument, and the missing history, bioethics/law and critical-psychiatry classes are disclosed. Genetics (5 papers surveyed, none extracted) is passed over without comment, and the demographic takeaway omits gender and age although three surveys in the digest report them.",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "The pathologised-adaptation critique is presented as a serious position within the literature, and the brain-signature hypothesis now sets two null studies beside its two positive ones without calling it refuted. Two theory statements still go beyond their sources: 'not a separate kind' in the continuum theory, and the resources model, which is the hub's own synthesis but is labelled mainstream consensus.",
+      "tier_consistency_score": 85.0,
+      "tier_consistency_note": "The biopsychosocial splits, denominators, index values and WEIRD share match the analytics, citation arrays match the inline tags, and the first-audit corrections were carried through. Remaining weaknesses are an undisclosed conflict over suicidality, missing representative-sample prevalence, and a return-to-work sentence that became ambiguous during repair."
+    },
+    "flagged_caveats": [
+      "Partially supported claim, treatment_landscape. Replace 'while CBT did not significantly do so versus no treatment (MD -8.78 days; 95% CI -23.26 to 5.71) in a low-powered analysis [P-BC3A83FB33].' with 'while CBT did not significantly shorten time to partial return versus no treatment (MD -8.78 days; 95% CI -23.26 to 5.71); the review warns that its analyses had low power [P-BC3A83FB33].'",
+      "Partially supported claim, interdisciplinary_interfaces. After 'ranged from 9.8 to 100% across them [P-26B4D3E1D8]' add ', and a larger prognosis review found mixed results on suicidality [P-A2FCB5A524]', and add P-A2FCB5A524 to the citations array. This conflict should not be read as reassurance about risk.",
+      "Prevalence omission: the hub gives adult rates from stressor-exposed or pandemic samples (14% to 18.2%) but not those from representative samples, 2.0% in Germany [P-1AC77FB57A] and 7.0% in Ireland [P-27A6EF7F54]. Add both to cross_cultural_demographic or the epidemiology entry.",
+      "Demographic omission: female gender was associated with adjustment disorder or its symptoms in Polish [P-6D7CD28E87], Lithuanian [P-F02857D25E] and eleven-country [P-31C080E74E] surveys, and older age in the last two. The demographic takeaway mentions neither.",
+      "Overstated wording, continuum theory. Replace 'Adjustment disorder may be a milder or earlier form of distress that shades into depression and other conditions, not a separate kind [P-A2FCB5A524].' with 'Adjustment disorder may be a milder form of distress that can shade into other conditions [P-A2FCB5A524]; whether it is a separate kind is not tested by that review.'",
+      "Social-stressor and resources model: the cited surveys report associations and do not propose this model. Say that it is this hub's synthesis, or relabel it as active_debate.",
+      "Eight cited papers are known only through scout-written summaries, not the authors' own wording [P-2ABC51C905] [P-D69B030DDB] [P-BF89007B5C] [P-2D3FDAE94D] [P-F71A996494] [P-A181C99A0D] [P-540321F886] [P-E74E4E09C4]. They include one of the two main critiques and the only patient study with 16 participants. The hub does not disclose this."
+    ],
+    "limitations": [
+      "Same-model audit: the packet names claude-opus-5-6 as drafter, and Claude also wrote the first audit and the repair. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved, so these scores should be read cautiously.",
+      "Claims were checked against the digest only, not the original papers. Only 2 of the 44 deep extractions used full text.",
+      "Three extracted papers are citation-level records with no findings [P-518FE2AF0A] [P-5552647A5F] [P-E27F424A7A], and one models depression, not this diagnosis [P-79DC91584B], yet all count towards the biopsychosocial averages.",
+      "83.6% of the 250 papers with known geography are from WEIRD settings, much of the prevalence evidence is self-reported and gathered during the COVID-19 pandemic, and first-person evidence comes from 20 patients in two studies.",
+      "Sparse catalog representation (<2 papers) in: Cognitive Psychology & Science, Sociology, History of Psychiatry, Bioethics & Mental Health Law, Critical Psychiatry, Lived Experience & Mad Studies.",
+      "Only 6.8% of cataloged papers had open-access full text; remaining papers were extracted from abstracts."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {
+      "synthesis": "claude-opus-5-6",
+      "audit": "claude-opus-5-6"
+    },
+    "audited_at": "2026-12-31T13:01:30.934612+00:00"
+  },
+  "tiers": {}
+}

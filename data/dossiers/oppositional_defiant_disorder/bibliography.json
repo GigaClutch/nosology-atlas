@@ -407,11 +407,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4879105/",
       "is_open_access": true,
       "citation_count": 109,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "qualitative",
-      "canonical_design": "qualitative",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -799,12 +802,11 @@
       "citation_count": 2028,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "developmental_psychology",
         "epidemiology"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -1828,6 +1830,7 @@
       "citation_count": 172,
       "primary_discipline": "neuroscience",
       "secondary_disciplines": [
+        "psychiatry",
         "cognitive_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
@@ -1965,10 +1968,9 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5049699/",
       "is_open_access": true,
       "citation_count": 124,
-      "primary_discipline": "neuroscience",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
-        "psychiatry",
-        "cognitive_psychology"
+        "neuroscience"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
@@ -2201,11 +2203,12 @@
       "citation_count": 194,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
+        "epidemiology",
         "developmental_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -2390,11 +2393,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6814504/",
       "is_open_access": true,
       "citation_count": 36,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US",
         "GB",
@@ -2585,7 +2591,7 @@
       "citation_count": 27,
       "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry",
+        "public_health",
         "developmental_psychology"
       ],
       "retrieval_track": "neurobiology_genetics",
@@ -4301,11 +4307,12 @@
       "citation_count": 370,
       "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "clinical_psychology",
+        "neuroscience"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -4606,13 +4613,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 302,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
+        "psychiatry",
         "developmental_psychology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "qualitative",
-      "canonical_design": "qualitative",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "SE"
       ],
@@ -5343,11 +5351,12 @@
       "citation_count": 30,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "clinical_psychology",
+        "anthropology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "rct",
       "author_countries": [
         "US",
         "MX"
@@ -5422,11 +5431,12 @@
       "citation_count": 146,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "developmental_psychology",
+        "bioethics_law"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6253,10 +6263,13 @@
       "is_open_access": false,
       "citation_count": 158,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "developmental_psychology"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6618,8 +6631,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11885387/",
       "is_open_access": true,
       "citation_count": 24,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -7124,7 +7140,10 @@
       "is_open_access": true,
       "citation_count": 18,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "developmental_psychology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "epidemiological_cohort",
       "canonical_design": "epidemiological_cohort",
@@ -7162,10 +7181,13 @@
       "is_open_access": true,
       "citation_count": 119,
       "primary_discipline": "developmental_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "psychiatry"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -8712,11 +8734,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9009058/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "AU"
       ],
@@ -8751,7 +8775,10 @@
       "is_open_access": true,
       "citation_count": 7,
       "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "lived_experience",
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -8789,9 +8816,9 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8440279/",
       "is_open_access": true,
       "citation_count": 7,
-      "primary_discipline": "epidemiology",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
@@ -9080,11 +9107,15 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5716335/",
       "is_open_access": true,
       "citation_count": 26,
-      "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "genetics",
+        "neuroscience",
+        "epidemiology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
-      "canonical_design": "epidemiological_cohort",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "IN"
       ],
@@ -9458,12 +9489,12 @@
       "citation_count": 52,
       "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "public_health",
-        "clinical_psychology"
+        "clinical_psychology",
+        "public_health"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -9842,8 +9873,7 @@
       "citation_count": 288,
       "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry",
-        "developmental_psychology"
+        "psychiatry"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "epidemiological_cohort",
@@ -10001,11 +10031,12 @@
       "citation_count": 248,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
+        "epidemiology",
         "developmental_psychology"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -10116,8 +10147,9 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 61,
-      "primary_discipline": "clinical_psychology",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
+        "clinical_psychology",
         "psychiatry"
       ],
       "retrieval_track": "epidemiology_public_health",
@@ -10269,13 +10301,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 751,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "psychiatry",
+        "clinical_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "rct",
       "author_countries": [
         "US"
       ],
@@ -10694,7 +10727,7 @@
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -10813,9 +10846,10 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9256858/",
       "is_open_access": true,
       "citation_count": 21,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "public_health",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "clinical_psychology",
+        "anthropology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "rct",
@@ -10854,7 +10888,10 @@
       "is_open_access": true,
       "citation_count": 20,
       "primary_discipline": "public_health",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "clinical_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
       "canonical_design": "systematic_review",
@@ -11782,11 +11819,12 @@
       "citation_count": 40,
       "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
+        "psychiatry",
         "developmental_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -11862,7 +11900,8 @@
       "citation_count": 38,
       "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "neuroscience",
+        "clinical_psychology"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
@@ -12022,7 +12061,11 @@
       "is_open_access": false,
       "citation_count": 33,
       "primary_discipline": "developmental_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "epidemiology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -12229,7 +12272,3094 @@
       "relevance_score": 54.0,
       "relevance_tier": "comorbidity_interface",
       "relevance_reason": "Centers on another condition (adhd) with secondary mention"
+    },
+    {
+      "id": "P-D7CD3B1EA9",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Interpreting defiant behavior in children: Constructs, norms, and intersectionalities",
+      "authors": [
+        "Potter, Nancy Nyquist"
+      ],
+      "year": 2016,
+      "venue": "The Virtue of Defiance and Psychiatric Engagement, Oxford University Press",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://academic.oup.com/book/24584/chapter/187850167",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "sociology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Examines the constructs and norms through which children's defiance is read as disorder. Gives particular attention to how race and gender intersect in interpretations of Black children's behaviour.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 80.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-971C295D7C",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Oppositional Defiant Disorder: Cultural Factors That Influence Interpretations of Defiant Behavior and Their Social and Scientific Consequences",
+      "authors": [
+        "Potter, Nancy Nyquist"
+      ],
+      "year": 2014,
+      "venue": "Classifying Psychopathology: Mental Kinds and Natural Kinds, MIT Press",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://muse.jhu.edu/book/29492",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "anthropology",
+        "critical_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Addresses how cultural factors shape whether behaviour is interpreted as defiant, and what follows socially and scientifically from those interpretations. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 88.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-3394B1A446",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "There Are No Bad Kids: An Antiracist Approach to Oppositional Defiant Disorder",
+      "authors": [
+        "Rupinder Kaur Legha"
+      ],
+      "year": 2025,
+      "venue": "PEDIATRICS",
+      "doi": "10.1542/peds.2024-068415",
+      "openalex_id": "W4406213802",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1542/peds.2024-068415",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 13,
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "sociology",
+        "bioethics_law"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W1904056004",
+        "W1966847570",
+        "W1976475300",
+        "W1987501763",
+        "W2028763599",
+        "W2033903112",
+        "W2083456337",
+        "W2093094799",
+        "W2100336031",
+        "W2100639921",
+        "W2100742717",
+        "W2101595745",
+        "W2158311621",
+        "W2160942533",
+        "W2258357406",
+        "W2324315952",
+        "W2403164471",
+        "W2418024017",
+        "W2508060258",
+        "W2734289122",
+        "W2789492984",
+        "W2790948402",
+        "W2809377551",
+        "W2884834238",
+        "W2959507707",
+        "W2965936938",
+        "W2972135341",
+        "W2983496190",
+        "W3092410836",
+        "W3185423847",
+        "W3197510660",
+        "W3199304997",
+        "W3200059937",
+        "W4206020641",
+        "W4220771973",
+        "W4220922710",
+        "W4250497100",
+        "W4296381373",
+        "W4297509480",
+        "W4368372111",
+        "W4392287488",
+        "W4403744301"
+      ],
+      "abstract": "Connects ODD overdiagnosis in minoritised children to racism within mental health care. Reframes aggression and defiance as possible adaptations and proposes an antiracist approach to practice.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 80.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-134C5CA07B",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Oppositional Defiant Disorder is the 21st Century Version of Drapetomania: Diagnostic Condemnation in Child Mental Health",
+      "authors": [
+        "Rupinder Kaur Legha"
+      ],
+      "year": 2025,
+      "venue": "PsyArXiv (OSF Preprints)",
+      "doi": "10.31234/osf.io/vbuct_v1",
+      "openalex_id": "W4409983842",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.31234/osf.io/vbuct_v1",
+      "open_access_url": "https://doi.org/10.31234/osf.io/vbuct_v1",
+      "is_open_access": true,
+      "citation_count": 0,
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "sociology",
+        "history_of_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Compares ODD to the discredited historical diagnosis of drapetomania. Contends that it labels defiance and resistance ascribed disproportionately to Black, Hispanic and Indigenous children, pathologising those it claims to help.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 86.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-96687996B3",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Debate: Oppositional defiant disorder is a real disorder",
+      "authors": [
+        "Jeffrey D. Burke",
+        "Spencer C. Evans",
+        "Gabrielle A. Carlson"
+      ],
+      "year": 2022,
+      "venue": "Child and Adolescent Mental Health",
+      "doi": "10.1111/camh.12588",
+      "openalex_id": "W4286685559",
+      "pmid": "35869580",
+      "pmcid": "",
+      "url": "https://doi.org/10.1111/camh.12588",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 15,
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "clinical_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W1972025673",
+        "W2012453547",
+        "W2109407141",
+        "W2611678190",
+        "W2789737102",
+        "W2888922996",
+        "W2905526535",
+        "W2923805478",
+        "W2928353654"
+      ],
+      "abstract": "Argues that ODD is a valid disorder, not merely mild conduct disorder. Warns that minimising it may deter families from seeking needed treatment.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 80.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-F62B2E8D26",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Unconscious Bias and the Diagnosis of Disruptive Behavior Disorders and ADHD in African American and Hispanic Youth",
+      "authors": [
+        "Matthew C. Fadus",
+        "Kenneth R. Ginsburg",
+        "Kunmi Sobowale",
+        "Colleen A. Halliday‐Boykins",
+        "Brittany E. Bryant",
+        "Kevin Michael Gray"
+      ],
+      "year": 2019,
+      "venue": "Academic Psychiatry",
+      "doi": "10.1007/s40596-019-01127-6",
+      "openalex_id": "W2983496190",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1007/s40596-019-01127-6",
+      "open_access_url": "https://link.springer.com/content/pdf/10.1007/s40596-019-01127-6.pdf",
+      "is_open_access": true,
+      "citation_count": 316,
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W57435179",
+        "W340102991",
+        "W1519402052",
+        "W1963733748",
+        "W1965514675",
+        "W1965890112",
+        "W1971629165",
+        "W1972025673",
+        "W1973047705",
+        "W1976164596",
+        "W1998745348",
+        "W2004749263",
+        "W2006321692",
+        "W2009536444",
+        "W2011175687",
+        "W2025640120",
+        "W2026662647",
+        "W2047506527",
+        "W2052561771",
+        "W2060088466",
+        "W2060824655",
+        "W2063037560",
+        "W2072208312",
+        "W2072710783",
+        "W2078266471",
+        "W2078268447",
+        "W2081965333",
+        "W2092781707",
+        "W2095388528",
+        "W2101595745",
+        "W2102775714",
+        "W2109207443",
+        "W2109559371",
+        "W2118377340",
+        "W2122780702",
+        "W2124268566",
+        "W2127629438",
+        "W2140534852",
+        "W2145172939",
+        "W2148868436",
+        "W2149122047",
+        "W2149254716",
+        "W2155755968",
+        "W2158506120",
+        "W2159445859"
+      ],
+      "abstract": "Reviews evidence that ethnic and racial minority youth receive disruptive behaviour diagnoses more often than non-Hispanic white youth and ADHD diagnoses less often. Considers the role of unconscious clinician bias.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 14.0,
+      "relevance_tier": "peripheral_off_topic",
+      "relevance_reason": "No direct focus on ODD in title or abstract"
+    },
+    {
+      "id": "P-FBB6EDC6AF",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Oppositional Defiant Disorder dimensions: genetic influences and risk for later psychopathology",
+      "authors": [
+        "Mikolajewski, Amy J.",
+        "Taylor, Jeanette",
+        "Iacono, William G."
+      ],
+      "year": 2017,
+      "venue": "Journal of Child Psychology and Psychiatry",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "28059443",
+      "pmcid": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5438275",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "In 1,225 twin pairs assessed at 11 and 17, irritability uniquely predicted internalising problems and headstrong/hurtful symptoms uniquely predicted substance use symptoms. Shared genetic influences accounted for links to later psychopathology.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 80.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-AB57C10D52",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Adolescent irritability: phenotypic associations and genetic links with depressed mood",
+      "authors": [
+        "Stringaris, Argyris"
+      ],
+      "year": 2012,
+      "venue": "American Journal of Psychiatry",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3660701/",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Uses the UK G1219 twin sample (N=2,651) to test differential links with depression and delinquency. Findings fit the view that genes with general effects underlie the irritability-depression relationship.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 14.0,
+      "relevance_tier": "peripheral_off_topic",
+      "relevance_reason": "No direct focus on ODD in title or abstract"
+    },
+    {
+      "id": "P-A4AA3B0C89",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Gene-set and multivariate genome-wide association analysis of oppositional defiant behavior subtypes in attention-deficit/hyperactivity disorder",
+      "authors": [
+        "Aebi, Marcel"
+      ],
+      "year": 2016,
+      "venue": "American Journal of Medical Genetics Part B: Neuropsychiatric Genetics",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "26184070",
+      "pmcid": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26184070/",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "genetics_gwas",
+      "canonical_design": "genetics_gwas",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Tests candidate polymorphisms and genome-wide associations for irritable and defiant/vindictive ODD dimensions in young people with ADHD. The ADHD-ascertained sample limits generalisation to ODD without ADHD.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 58.0,
+      "relevance_tier": "comorbidity_interface",
+      "relevance_reason": "Secondary manifestation / interaction inside attention-deficit/hyperactivity disorder"
+    },
+    {
+      "id": "P-8E8B288E2B",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "The neurobiology of oppositional defiant disorder and conduct disorder: Altered functioning in three mental domains",
+      "authors": [
+        "Matthys, Walter"
+      ],
+      "year": 2012,
+      "venue": "Development and Psychopathology",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.cambridge.org/core/product/906E879A6BDB35C384EB8376EEE89538",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Organises findings around punishment processing, reward processing and cognitive control. Argues that the two disorders should be studied separately and that symptom heterogeneity within each needs attention.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 64.0,
+      "relevance_tier": "comorbidity_interface",
+      "relevance_reason": "Cross-diagnosis comorbidity / boundary interaction with conduct disorder"
+    },
+    {
+      "id": "P-B6795154B5",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Canadian Guidelines on Pharmacotherapy for Disruptive and Aggressive Behaviour in Children and Adolescents with Attention-Deficit Hyperactivity Disorder, Oppositional Defiant Disorder, or Conduct Disorder",
+      "authors": [
+        "Daniel A. Gorman",
+        "David Martin Gardner",
+        "Andrea Lynn Murphy",
+        "Mark Feldman",
+        "Stacey A Bélanger",
+        "Margaret M. Steele"
+      ],
+      "year": 2015,
+      "venue": "The Canadian Journal of Psychiatry",
+      "doi": "10.1177/070674371506000204",
+      "openalex_id": "W1491058553",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1177/070674371506000204",
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4344948/pdf/cjp-2015-vol60-february-62-76.pdf",
+      "is_open_access": true,
+      "citation_count": 123,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "clinical_guideline",
+      "canonical_design": "clinical_guideline",
+      "author_countries": [
+        "CA"
+      ],
+      "referenced_work_ids": [
+        "W4942257",
+        "W62519721",
+        "W181776045",
+        "W196044750",
+        "W222668809",
+        "W230487782",
+        "W1494354832",
+        "W1527795744",
+        "W1570154937",
+        "W1662049088",
+        "W1972367648",
+        "W1975134929",
+        "W1979310899",
+        "W1984246160",
+        "W1990085736",
+        "W1991061329",
+        "W1996113429",
+        "W1999153259",
+        "W2002134787",
+        "W2007567296",
+        "W2010442918",
+        "W2011887687",
+        "W2020552436",
+        "W2020801721",
+        "W2022679406",
+        "W2022741651",
+        "W2025944570",
+        "W2026540407",
+        "W2026604013",
+        "W2027058607",
+        "W2031420349",
+        "W2031582693",
+        "W2035031616",
+        "W2040073138",
+        "W2040887529",
+        "W2041184765",
+        "W2043524592",
+        "W2045218440",
+        "W2045242021",
+        "W2047709914",
+        "W2050302334",
+        "W2050893785",
+        "W2050973084",
+        "W2052024407",
+        "W2057336559"
+      ],
+      "abstract": "Strongly favours psychostimulants where ADHD is present. Gives only conditional support to risperidone because moderate-to-large benefit is offset by major adverse effects.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 58.0,
+      "relevance_tier": "comorbidity_interface",
+      "relevance_reason": "Secondary manifestation / interaction inside conduct disorder"
+    },
+    {
+      "id": "P-C5008A3729",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "“Since his birth, I’ve always been old” the experience of being parents to children displaying disruptive behavior problems: a qualitative study",
+      "authors": [
+        "Britt-Marie Ljungström",
+        "Elisabeth Kenne Sarenmalm",
+        "Ulf Axberg"
+      ],
+      "year": 2020,
+      "venue": "BMC Psychology",
+      "doi": "10.1186/s40359-020-00465-7",
+      "openalex_id": "W3087927046",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1186/s40359-020-00465-7",
+      "open_access_url": "https://bmcpsychology.biomedcentral.com/track/pdf/10.1186/s40359-020-00465-7",
+      "is_open_access": true,
+      "citation_count": 10,
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "phenomenology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [
+        "SE",
+        "NO"
+      ],
+      "referenced_work_ids": [
+        "W92767064",
+        "W1495825391",
+        "W1517961681",
+        "W1656508685",
+        "W1931231146",
+        "W1951736428",
+        "W1967261931",
+        "W1969448637",
+        "W1983302342",
+        "W1990401619",
+        "W1996099626",
+        "W2002263541",
+        "W2014725466",
+        "W2014923309",
+        "W2029466991",
+        "W2030805270",
+        "W2050633675",
+        "W2060304645",
+        "W2083997885",
+        "W2116131877",
+        "W2116331502",
+        "W2119822231",
+        "W2147063759",
+        "W2147404021",
+        "W2166700210",
+        "W2617491729",
+        "W2793336611",
+        "W2793551149",
+        "W2887587989",
+        "W2908103980",
+        "W2921972136",
+        "W2945177466",
+        "W2993071673",
+        "W4234152097",
+        "W4247665917"
+      ],
+      "abstract": "Interviews 19 parents of children aged 3 to 8 about everyday family life. Highlights parental vulnerability, isolation and helplessness, and the need to address parents' own mental health.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 14.0,
+      "relevance_tier": "peripheral_off_topic",
+      "relevance_reason": "No direct focus on ODD in title or abstract"
+    },
+    {
+      "id": "P-EBC8F1F3F7",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Oppositional defiant disorder dimensions and subtypes among detained male adolescent offenders",
+      "authors": [
+        "Aebi, M."
+      ],
+      "year": 2016,
+      "venue": "Journal of Child Psychology and Psychiatry",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://link.springer.com/article/10.1038/s41572-023-00441-6",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Brings ODD's dimensional structure into the juvenile justice setting. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 80.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-7ED2AD7DDE",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Latino Parents' Perceptions of, and Response to, Child Attention Deficit/Hyperactivity Disorder and Oppositional Defiant Disorder: An Ecological Perspective",
+      "authors": [
+        "Diaz, Yamalis"
+      ],
+      "year": 2009,
+      "venue": "Doctoral dissertation",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://core.ac.uk/download/56106482.pdf",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Finds that Latino mothers' understanding of DSM-IV symptoms was largely consistent with the clinical disorders. Uses an ecological perspective to inform service engagement.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 86.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
+    },
+    {
+      "id": "P-1B988636C4",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "scout_opposition",
+      "title": "Contributing factors of oppositional defiant disorder: qualitative research",
+      "authors": [
+        "Sharifi Esfahani, Mahmood",
+        "Farahbakhsh, Kiumars",
+        "Esmaeili, Masumeh",
+        "Salimi Bajestani, Hossein",
+        "Asgari, Mohammad"
+      ],
+      "year": 2020,
+      "venue": "Journal of Psychological Science (Iran)",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doaj.org/article/bd364d74a6da458a8fb9db419ca07957",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "public_health"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Uses grounded theory with parents of children aged 6 to 12 with ODD in Isfahan to identify contributing factors. Adds a non-WEIRD perspective on aetiology.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 86.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on ODD"
     }
   ],
-  "extractions": []
+  "extractions": [
+    {
+      "paper_id": "P-134C5CA07B",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "sociology",
+        "history_of_psychiatry"
+      ],
+      "epistemic_tier": "heterodox_minority",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.1,
+      "bps_social": 0.9,
+      "validity_stance": "skeptical",
+      "controversy_themes": [
+        "racial_bias",
+        "pathologising_resistance",
+        "drapetomania_analogy"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Compares ODD to the discredited historical diagnosis of drapetomania and contends that it pathologises the children it claims to help.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Argues that the label is ascribed disproportionately to Black, Hispanic and Indigenous children.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [
+        {
+          "theory_name": "ODD as a modern drapetomania",
+          "tier": "heterodox_minority",
+          "summary": "ODD recasts understandable defiance by racially minoritised children as disorder, much as drapetomania did for enslaved people.",
+          "evidence_assessment": "An argument by historical analogy in a preprint; the summary reports no new empirical data."
+        }
+      ],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "it labels defiance and resistance ascribed disproportionately to Black, Hispanic and Indigenous children, pathologising those it claims to help",
+          "context": "Core critical claim. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-971C295D7C",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "anthropology",
+        "critical_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.2,
+      "bps_social": 0.8,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "cultural_interpretation",
+        "norms_of_defiance"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Addresses how cultural factors shape whether behaviour is interpreted as defiant, and the social and scientific consequences. The packet holds citation-level information only; the abstract was not read, so no result is available.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Addresses how cultural factors shape whether behaviour is interpreted as defiant",
+          "context": "Topic of the chapter; citation-level only. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1B988636C4",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "public_health"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": null,
+      "population_region": "Iran (Isfahan)",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.35,
+      "bps_social": 0.55,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "parental_explanations",
+        "non_western_aetiology"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "A grounded theory study with parents of children aged 6 to 12 with ODD in Isfahan sought contributing factors; the source text does not state which factors were found or the sample size.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Uses grounded theory with parents of children aged 6 to 12 with ODD in Isfahan to identify contributing factors.",
+          "context": "Design and setting. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-96687996B3",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.35,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "medicalisation_of_childhood",
+        "odd_vs_cd",
+        "parent_blame"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Argues that ODD is a valid disorder because prevalence is very low and stable over development, impairment occurs across contexts and later psychopathology risk is raised.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Rejects the view that ODD is merely the product of bad parenting, citing evidence for a variety of factors including genetic and neurobiological ones.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Distinguishes ODD from conduct disorder, which involves aggression, violations of laws or status offences and psychopathic features.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "suggests that ODD does not erroneously medicalize normative childhood behavior",
+          "context": "Reply to the medicalisation critique.",
+          "verified": true
+        },
+        {
+          "quote": "Minimizing and mischaracterizing ODD increases the likelihood that families who are suffering may not seek the treatment that they need.",
+          "context": "Claimed harm of dismissing the diagnosis.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-3394B1A446",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "sociology",
+        "bioethics_law"
+      ],
+      "epistemic_tier": "heterodox_minority",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.2,
+      "bps_social": 0.8,
+      "validity_stance": "skeptical",
+      "controversy_themes": [
+        "racism_in_care",
+        "overdiagnosis",
+        "antiracist_practice"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Connects overdiagnosis of ODD in minoritised children to racism within mental health care.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Reframes aggression and defiance as possible adaptations and proposes an antiracist approach to practice.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [
+        {
+          "theory_name": "Defiance as adaptation",
+          "tier": "heterodox_minority",
+          "summary": "Aggression and defiance in minoritised children may be adaptations to their circumstances rather than symptoms of a disorder.",
+          "evidence_assessment": "Presented as a practice reframing; the summary gives no outcome data."
+        }
+      ],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Connects ODD overdiagnosis in minoritised children to racism within mental health care.",
+          "context": "Link between diagnosis and racism. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-7ED2AD7DDE",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "qualitative",
+      "sample_size": null,
+      "population_region": "Latino parents (country not stated)",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.35,
+      "bps_social": 0.55,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "cultural_concordance",
+        "service_engagement"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Latino mothers' understanding of DSM-IV ADHD and ODD symptoms was largely consistent with the clinical disorders.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Uses an ecological perspective to inform service engagement.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Latino mothers' understanding of DSM-IV symptoms was largely consistent with the clinical disorders",
+          "context": "Cross-cultural concordance. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-D7CD3B1EA9",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "sociology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.2,
+      "bps_social": 0.8,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "intersectionality",
+        "norms_of_defiance",
+        "racial_bias"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Examines the constructs and norms through which children's defiance is read as disorder.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Gives particular attention to how race and gender intersect in interpretations of Black children's behaviour.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Examines the constructs and norms through which children's defiance is read as disorder.",
+          "context": "Normative basis of the diagnosis. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-FBB6EDC6AF",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 2450,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.2,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "irritable_vs_headstrong",
+        "shared_genetic_influence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "In 1,225 twin pairs assessed at 11 and 17, irritability uniquely predicted internalising problems, while headstrong/hurtful symptoms uniquely predicted substance use symptoms.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Shared genetic influences accounted for the links to later psychopathology.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Shared genetic influences accounted for links to later psychopathology.",
+          "context": "Twin-model result. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-EBC8F1F3F7",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "Detained male adolescent offenders (country not stated)",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.45,
+      "bps_social": 0.35,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "juvenile_justice",
+        "odd_dimensions"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Brings ODD's dimensional structure into the juvenile justice setting. The packet holds citation-level information only; the abstract was not read, so no result is available.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Brings ODD's dimensional structure into the juvenile justice setting.",
+          "context": "Topic of the paper; citation-level only. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-B6795154B5",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "clinical_guideline",
+      "sample_size": null,
+      "population_region": "Canada",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.1,
+      "bps_social": 0.1,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "risk_benefit",
+        "antipsychotic_use"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "The guideline strongly favours psychostimulants where ADHD is present.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Risperidone receives only conditional support because moderate-to-large benefit is offset by major adverse effects.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "The guideline covers disruptive and aggressive behaviour in young people with ADHD, ODD or CD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Gives only conditional support to risperidone because moderate-to-large benefit is offset by major adverse effects.",
+          "context": "Risk-benefit judgement. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8E8B288E2B",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.75,
+      "bps_psycho": 0.2,
+      "bps_social": 0.05,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "odd_vs_cd",
+        "punishment_and_reward",
+        "symptom_heterogeneity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Organises neurobiological findings in ODD and CD around punishment processing, reward processing and cognitive control.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Argues that the two disorders should be studied separately and that symptom heterogeneity within each needs attention.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Conduct Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Reviewed jointly with ODD; no rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "the two disorders should be studied separately and that symptom heterogeneity within each needs attention",
+          "context": "Nosological recommendation. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-A4AA3B0C89",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "genetics_gwas",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.9,
+      "bps_psycho": 0.05,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "odd_dimensions",
+        "adhd_ascertainment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Tests candidate polymorphisms and genome-wide associations for irritable and defiant/vindictive dimensions in young people with ADHD; the source text states no result.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The ADHD-ascertained sample limits generalisation to ODD without ADHD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "All participants had ADHD by design."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The ADHD-ascertained sample limits generalisation to ODD without ADHD.",
+          "context": "Generalisability caveat. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9F8DBC9466",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1030,
+      "population_region": "Clinically referred youths; country not stated",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.75,
+      "bps_social": 0.15,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "irritability_vs_defiance",
+        "multi_informant_measurement"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "A correlated two-factor model of irritability and defiance fit well for parent and youth report in 1,030 clinically referred youths aged 6-15.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "By parent report, irritability was associated with anxiety and depressive disorders, defiance with conduct disorder, and both with ODD.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Measurement invariance and scale consistency held for parent report but not consistently for youth report.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Anxiety and depressive disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Associated with irritability by parent report; no rate given."
+        },
+        {
+          "condition_name": "Conduct Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Associated with defiance by parent report; no rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Results also provide further support for a two subdimension model of oppositional defiant disorder symptoms that includes irritability and defiance.",
+          "context": "Dimensional structure.",
+          "verified": true
+        },
+        {
+          "quote": "Adequate measurement invariance and scale consistency was consistently found for parent-report but not youth-report.",
+          "context": "Informant limitation.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-53638A0F83",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1420,
+      "population_region": "United States (Great Smoky Mountains Study)",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.4,
+      "bps_social": 0.15,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "sleep_problems",
+        "bidirectionality"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "In 1,420 children assessed repeatedly between ages 9 and 16, sleep problems predicted later increases in ODD and generalized anxiety/depression, and these in turn predicted increases in sleep problems.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Generalized Anxiety Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Part of the diagnostic cluster linked to sleep problems; no rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Sleep problems both predict and are predicted by a diagnostic cluster that includes ODD, GAD, and depression.",
+          "context": "Bidirectional association.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8F3BF89710",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.55,
+      "bps_social": 0.05,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "adhd_confounding",
+        "dimensional_model",
+        "inhibitory_control"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Across 25 studies, children with ODD/CD had more inhibitory control difficulty than healthy controls (g = -0.58, p < .001), which the authors describe as a small effect.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Comparisons between clinical groups suggested the effect may be due to ADHD symptoms, and the authors favour considering a dimensional approach to ODD/CD and ADHD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Comorbid ODD/CD + ADHD groups were compared with single-diagnosis groups; no rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "comparisons between clinical groups suggested this effect may be due to ADHD symptomatology present in each group",
+          "context": "ADHD confounding.",
+          "verified": true
+        },
+        {
+          "quote": "a dimensional approach to understanding ODD/CD and ADHD may be more useful to consider in future diagnostic criteria",
+          "context": "Nosological implication.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9EEA1A5199",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 86,
+      "population_region": "United States (Chicago area)",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.4,
+      "bps_social": 0.6,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "treatment_dropout",
+        "socioeconomic_status",
+        "minority_access"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Among 86 families of children aged 3 to 6 offered therapist-led parent training, only socioeconomic status and minority group membership were significantly associated with not completing treatment.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Low-SES minority status correctly predicted noncompletion 72.7% of the time, whereas low-SES white status predicted completion 80% of the time; measured barriers to treatment were unrelated to attendance.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Only socioeconomic status (SES) and minority group membership were significantly associated with not completing treatment.",
+          "context": "Predictors of dropout.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5A70FAA51E",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 3199,
+      "population_region": "United States",
+      "bps_bio": 0.33,
+      "bps_psycho": 0.34,
+      "bps_social": 0.33,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "lifetime_prevalence",
+        "retrospective_report",
+        "distinctness_from_cd"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Estimated lifetime prevalence of ODD was 10.2% (males 11.2%, females 9.2%) in 3,199 adult respondents.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Of those with lifetime ODD, 92.4% met criteria for at least one other lifetime DSM-IV disorder, and ODD usually came first.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "ODD predicted later disorders even after controlling for conduct disorder, which the authors take as support for studying it as distinct; onset was reported retrospectively.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Mood disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": 45.8,
+          "note": "Lifetime, among those with lifetime ODD."
+        },
+        {
+          "condition_name": "Anxiety disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": 62.3,
+          "note": "Lifetime, among those with lifetime ODD."
+        },
+        {
+          "condition_name": "Impulse-control disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": 68.2,
+          "note": "Lifetime, among those with lifetime ODD."
+        },
+        {
+          "condition_name": "Substance use disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": 47.2,
+          "note": "Lifetime, among those with lifetime ODD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Lifetime prevalence of ODD is estimated to be 10.2% (males = 11.2%; females = 9.2%).",
+          "context": "Lifetime prevalence.",
+          "verified": true
+        },
+        {
+          "quote": "Both active and remitted ODD significantly predict subsequent onset of secondary disorders even after controlling for comorbid conduct disorder (CD).",
+          "context": "Predictive validity beyond CD.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-B772DA7E9A",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.4,
+      "bps_social": 0.55,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "family_systems",
+        "socioeconomic_status",
+        "multilevel_risk"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Drawing on 62 studies, proposes a three-level framework of family risk: system (socioeconomic status, family dysfunction), dyadic (marital conflict, parent-child interaction) and individual (parent and child factors).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Argues that prevention and intervention should address familial risk at multiple levels.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "the individual level that is affected by parent and child factors",
+          "context": "Third level of the family framework.",
+          "verified": true
+        },
+        {
+          "quote": "this three-level model emphasizes the necessity of focusing on familial risk factors at multiple levels",
+          "context": "Implication for prevention.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-0EA2B5A527",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1692,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.25,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "bifactor_model",
+        "irritability_vs_defiance",
+        "icd11_subtyping"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "In 846 twin pairs aged 6-18, the irritability factor was associated only with depression/dysthymia and generalized anxiety, the defiant factor only with ADHD dimensions and conduct disorder, and the general factor with all five.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Genetic influences were partly shared across dimensions and partly specific to irritability or defiance, supporting the external validity of the three ODD dimensions.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Depression/dysthymia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Symptom dimension associated with the irritability and general factors."
+        },
+        {
+          "condition_name": "Conduct Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Symptom dimension associated with the defiant and general factors."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Irritability predicts depression and anxiety, whereas defiant behavior is a precursor to antisocial outcomes.",
+          "context": "Separable developmental risks.",
+          "verified": true
+        },
+        {
+          "quote": "Our study provides additional support for subtyping ODD based on these symptom dimensions, as in the revisions in the ICD-11",
+          "context": "Support for ICD-11 subtyping.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-F4ACED95E0",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1233,
+      "population_region": "United States (Pittsburgh; girls only)",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.5,
+      "bps_social": 0.15,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "developmental_precursors",
+        "borderline_personality"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "In 1,233 girls, higher ADHD and ODD scores at age 8 uniquely predicted borderline personality disorder symptoms at age 14, as did growth in ODD scores from 8-10 and in ADHD scores from 10-13.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Places the findings within biosocial theory, in which impulsivity and affective dysregulation transact with invalidating environments.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Borderline Personality Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Symptoms at age 14 predicted by earlier ODD and ADHD symptoms; no co-occurrence rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "We found that higher levels of ADHD and ODD scores at age 8 uniquely predicted BPD symptoms at age 14.",
+          "context": "Developmental precursor finding.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5A9C07C04B",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "genetics",
+        "neuroscience",
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.25,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "dimensional_vs_categorical",
+        "symptom_threshold",
+        "sex_specific_symptoms"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "States that studies strongly suggest ODD exists distinctly from related externalizing disorders, while symptom threshold, dimensional versus categorical conceptualisation and sex-specific symptoms remain unresolved.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "ODD was found to be highly heritable, but no genetic polymorphism has been identified with confidence.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Psychosocial treatments are described as effective; pharmacotherapy is reserved for severe aggression and comorbidity, with limited effects of antipsychotics and mood stabilizers.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Although ODD was found to be highly heritable, no genetic polymorphism has been identified with confidence.",
+          "context": "Heritability without identified variants.",
+          "verified": true
+        },
+        {
+          "quote": "As we aimed for a narrative review, we were overinclusive and did not restrict data inclusion by any standardized methodology.",
+          "context": "Method limitation.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-549C7E634A",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "anthropology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "rct",
+      "sample_size": 196,
+      "population_region": "48 countries (clinicians; English, Spanish or Japanese)",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.6,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "icd11_vs_dsm5",
+        "dmdd",
+        "chronic_irritability"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Among 196 clinicians from 48 countries randomised to a diagnostic system, ICD-11 gave more accurate identification of severe irritability than ICD-10 or DSM-5.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Clinicians using DSM-5 largely failed to apply DMDD when appropriate and more often gave diagnoses to developmentally normative irritability.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Accuracy was tested on written vignettes, not on patients.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Compared to ICD-10 and DSM-5, ICD-11 led to more accurate identification of severe irritability and better differentiation from boundary presentations.",
+          "context": "Comparative diagnostic accuracy.",
+          "verified": true
+        },
+        {
+          "quote": "they more often applied psychopathological diagnoses to developmentally normative irritability",
+          "context": "DSM-5 false positives.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-B419F7DDF1",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology",
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.35,
+      "bps_social": 0.3,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "multifactorial_aetiology",
+        "early_intervention",
+        "sex_ratio"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Population prevalence is put at about 3 to 5%, with onset typically before age 8 and higher prevalence reported in males, particularly before adolescence.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "No single risk factor accounts for ODD; it seems to arise from interacting genetic and environmental factors and to be maintained partly through social relationships.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Relatively brief parenting interventions are reported to produce large treatment effects in early childhood.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "relatively brief parenting interventions produce large sized treatment effects in early childhood",
+          "context": "Treatment effectiveness.",
+          "verified": true
+        },
+        {
+          "quote": "No single risk factor accounts for ODD. The development of this disorder seems to arise from the interaction of genetic and environmental factors",
+          "context": "Multifactorial aetiology.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4A39C9EAE4",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 7994,
+      "population_region": "United Kingdom (Avon)",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.35,
+      "bps_social": 0.35,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "perinatal_depression",
+        "intergenerational_risk"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Maternal antenatal depressive symptoms at 32 weeks were associated with offspring ODD (AOR 1.75, 95% CI 1.33-2.31), as were postpartum symptoms at 8 weeks (AOR 2.24) and 8 months (AOR 2.04).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Persistent maternal depressive symptoms had the strongest association (AOR 3.59, 95% CI 1.98-6.52).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The cohort shrank from about 8,000 pairs at age 7 to 4,000 at age 15, and the outcome was parent-reported; the design shows association, not cause.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Maternal antenatal depressive symptoms (measured at 32 weeks of gestation) were associated with offspring ODD (adjusted odds ratio [AOR], 1.75; 95% CI, 1.33-2.31).",
+          "context": "Antenatal association.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-B998D40C44",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "anthropology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": 636,
+      "population_region": "Uganda",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.4,
+      "bps_social": 0.6,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "task_shifting",
+        "family_intervention",
+        "low_resource_settings"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In a cluster randomised trial of 636 children screening positive for ODD or other disruptive disorders, both parent-peer and community-health-worker delivery outperformed usual care on ODD and impairment at 16 weeks, with no difference between the two.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "At 8 weeks the community-delivered group had lower ODD scores than controls (mean difference -0.84, p = .016), while the parent-delivered group had lower overall impairment (-0.71, p = .001).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Outcomes were caregiver-reported scales in children who screened positive, not confirmed diagnoses.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The Amaka Amasanyufu intervention was efficacious in reducing ODD and impaired functioning relative to usual care.",
+          "context": "Main trial conclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-47EE0FBB93",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 978,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.7,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "trait_vs_state",
+        "developmental_stability"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In 978 children, parent-rated ODD symptoms were slightly more state-like in prekindergarten (55% occasion-specific variance) but mainly trait-like from kindergarten to 4th grade (60-69% trait variance).",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "particularly after children start formal schooling, these psychopathology dimensions are primarily stable traits",
+          "context": "Stability after school entry.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5DB74C2C6C",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 138,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.5,
+      "bps_social": 0.4,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "parenting_specificity",
+        "callous_unemotional_traits"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "In 138 five-year-olds with elevated ADHD symptoms followed to age eight, maternal positive regard specifically predicted a decrease in ODD symptoms.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "High negative expressed emotion predicted an increase in callous-unemotional behaviours, while parenting did not predict ADHD symptoms.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "The sample was selected for elevated ADHD symptoms."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "positive regard specifically predicted a decrease in ODD symptoms between preschool and school age",
+          "context": "Parenting and ODD course.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-0033D18F23",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 934,
+      "population_region": "Malaysia",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.8,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "network_model",
+        "symptom_centrality"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "In a Malaysian community sample (N = 934), anger was the most central ODD symptom for both parent and teacher ratings, followed by argue (parents) and defy (teachers).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Network structure was highly comparable across parent and teacher ratings.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The most central ODD symptom for parent ratings was anger, followed by argue.",
+          "context": "Symptom centrality.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-59C7AF1D67",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "bioethics_law"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1517,
+      "population_region": "Community sample of boys; country not stated",
+      "bps_bio": 0.25,
+      "bps_psycho": 0.55,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "dsm5_revision",
+        "odd_cd_exclusion",
+        "callous_unemotional_traits"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In 1,517 boys, ODD symptoms predicted later criminal charges and conduct problems, although conduct disorder symptoms were the most robust predictor of antisocial outcomes.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The authors argue that allowing an ODD diagnosis when CD is present may give unique prognostic information.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Both ADHD and ODD symptoms predicted social and internalizing problems.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "ODD symptoms predicted later criminal charges and conduct problems, and CU traits were robustly associated with serious and persistent criminal behavior in boys",
+          "context": "Unique prediction.",
+          "verified": true
+        },
+        {
+          "quote": "allowing a diagnosis of ODD when CD is present may provide unique prognostic information",
+          "context": "Argument against the DSM-IV exclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-2375E79096",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 18415,
+      "population_region": "United Kingdom",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.6,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "irritable_headstrong_hurtful",
+        "dimensional_structure"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "In 18,415 young people aged 5-16, irritability was the only oppositional dimension to predict emotional disorders (parent report OR 3.26, 95% CI 2.79-3.80).",
+          "strength": "strong"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The headstrong dimension was most strongly associated with ADHD, and the hurtful dimension with callousness and aggressive conduct symptoms.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The data were cross-sectional, so differential prognosis and treatment response were suggested, not shown.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Emotional disorders",
+          "odds_ratio": 3.26,
+          "co_occurrence_pct": null,
+          "note": "Association with the irritable dimension, parent report; teacher report OR 2.78."
+        },
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": 3.21,
+          "co_occurrence_pct": null,
+          "note": "Association with the headstrong dimension, parent report; teacher report OR 7.18."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The three dimensions of oppositionality have distinctive external correlates, suggesting they may also be differential predictors of aetiology, prognosis and treatment responsiveness.",
+          "context": "Dimensional validity.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-57EA5B0491",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "Child psychiatric outpatients; country not stated",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.5,
+      "bps_social": 0.4,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "trauma_masking",
+        "maltreatment",
+        "ptsd_overlap"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "ODD, and to a lesser extent ADHD, was associated with a history of physical or sexual maltreatment in consecutive child psychiatric outpatients.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "The association between ODD and PTSD hyperarousal symptoms remained after controlling for overlapping symptoms, whereas the ADHD association was largely due to an overlapping symptom.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The design was a retrospective case-control comparison.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Posttraumatic Stress Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Hyperarousal symptoms associated with ODD after controlling for overlap; no rate given."
+        },
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "A comorbid ADHD-ODD group was defined; no rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "ODD and (although to a lesser extent) ADHD were associated with a history of physical or sexual maltreatment.",
+          "context": "Trauma history.",
+          "verified": true
+        },
+        {
+          "quote": "screening for maltreatment, other trauma, and PTSD symptoms may enhance prevention, treatment, and research concerning childhood disruptive behavior disorders",
+          "context": "Clinical implication.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-A00A3C34C0",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 11875,
+      "population_region": "United States (ABCD Study)",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.35,
+      "bps_social": 0.6,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "screen_time",
+        "residual_confounding"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Each daily hour of total screen time was associated with a 5% higher prevalence of ODD (95% CI 1.03-1.08) and a 7% higher prevalence of conduct disorder one year later.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "More than 4 hours a day was associated with a 46% higher prevalence of ODD; video chat, texting, television and video games were each associated with ODD.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Screen time was child-reported and the design is observational, so causation is not established.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "exposure to >4 hr of total screen time per day was associated with a higher prevalence of conduct disorder (69%) and oppositional defiant disorder (46%)",
+          "context": "Threshold association.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-61564FC4DF",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 122456,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.25,
+      "bps_psycho": 0.65,
+      "bps_social": 0.1,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "transdiagnostic_irritability",
+        "construct_definition"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Across 119 studies (122,456 participants), irritability had a moderate association with concurrent psychopathology and small to moderate associations with later outcomes.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Findings support irritability as a transdiagnostic construct reflecting emotion dysregulation across diverse forms of childhood psychopathology.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Findings support the conceptualization of irritability as a transdiagnostic construct reflecting emotion dysregulation across diverse forms of psychopathology in childhood and adolescence.",
+          "context": "Transdiagnostic interpretation.",
+          "verified": true
+        },
+        {
+          "quote": "Irritability nonetheless remains a somewhat elusive construct",
+          "context": "Definitional difficulty.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-08974AD612",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry",
+        "cognitive_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.9,
+      "bps_psycho": 0.1,
+      "bps_social": 0.0,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "hot_vs_cool_executive_function",
+        "amygdala",
+        "adhd_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Across 12 structural and 17 functional MRI studies, ODD/CD was associated with smaller structures and lower activity in mainly 'hot' executive areas, including bilateral amygdala and insula, irrespective of ADHD comorbidity.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "The authors report strong evidence that amygdala abnormalities are specific to ODD/CD compared with ADHD.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "ODD and CD were analysed together, so findings cannot be assigned to ODD alone.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Groups with and without ADHD were compared; no rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "There is strong evidence that abnormalities in the amygdala are specific for ODD/CD as compared to ADHD",
+          "context": "Specificity claim.",
+          "verified": true
+        },
+        {
+          "quote": "Evidence was present in both structural and functional studies, and irrespective of the presence of ADHD comorbidity.",
+          "context": "Robustness to ADHD.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-80EE07E4BD",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.34,
+      "bps_psycho": 0.36,
+      "bps_social": 0.3,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "odd_vs_cd",
+        "aggression_placement",
+        "informant_discrepancy"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Evidence supports distinguishing the symptoms of ODD from many symptoms of CD, but whether aggressive symptoms belong to ODD or CD is controversial.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "A proportion of children with ODD later develop CD, and a proportion of those with CD later meet criteria for antisocial personality disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "How to combine information from different informants remains unresolved.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Conduct Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "A proportion of children with ODD later develop CD; no figure given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "there is controversy about whether aggressive symptoms should be considered to be part of ODD or CD",
+          "context": "Boundary dispute.",
+          "verified": true
+        },
+        {
+          "quote": "A proportion of children with ODD later develop CD, and a proportion of those with CD later meet criteria for antisocial personality disorder.",
+          "context": "Developmental sequence.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5583E8CBCE",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 112,
+      "population_region": "Population-derived cohort; country not stated",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.35,
+      "bps_social": 0.25,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "autism_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Among 112 children aged 10-14 with autism spectrum disorders, three-month prevalence of ODD was 28.1% (95% CI 13.9-42.2), and 70% had at least one comorbid disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Few associations were found between putative risk factors and psychiatric disorder.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Autism Spectrum Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": 28.1,
+          "note": "Percentage of children with ASD who had ODD (3-month prevalence)."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "There were few associations between putative risk factors and psychiatric disorder.",
+          "context": "Risk-factor null result in a small sample.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-CECDFBC2A9",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 17230,
+      "population_region": "United States (South Carolina and Oklahoma)",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.35,
+      "bps_social": 0.35,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "functional_impairment",
+        "school_discipline"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "CD/ODD was associated with grade retention both with ADHD (OR 3.0, 95% CI 1.5-5.9) and without it (OR 4.0, 95% CI 1.7-9.7).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "School discipline or police involvement was associated with ADHD plus CD/ODD (OR 14.1, 95% CI 7.3-27.1) far more than with CD/ODD alone (OR 2.8) or ADHD alone (OR 3.2).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "ODD and CD were combined, and diagnostic interviews were completed for 1,056 of the 17,230 screened children.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Odds ratios concern functional outcomes, not the odds of co-occurrence."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Most children with ADHD have psychiatric comorbidities, which worsens functional outcomes.",
+          "context": "Overall conclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E3B99861FE",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": null,
+      "population_region": "United States (NIMH multisite trial)",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.3,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "medication_vs_behavioural_treatment",
+        "outcome_definition"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Success rates, defined by low ADHD and ODD symptom severity at end of treatment, were 68% for combined treatment, 56% for medication management, 34% for behavioural treatment and 25% for community comparison.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "These were secondary analyses of children with ADHD; the ODD measure was a symptom rating, not a diagnosis.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "All participants had ADHD by design."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The secondary analyses of group differences in success rates (Comb = 68%; MedMgt = 56%; Beh = 34%; CC = 25%) confirmed the large effect of the MTA medication algorithm",
+          "context": "Success rates by treatment group.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-C656DA404E",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 39894,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.35,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "adhd_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Across 121 studies of 39,894 young people with ADHD, ODD was the most common comorbid disorder (34.7%).",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Few gender differences in comorbidity were found; conduct disorder was more prevalent in boys and OCD in girls.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": 34.7,
+          "note": "Percentage of children and adolescents with ADHD who had ODD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The most common comorbid disorders were Oppositional Defiant Disorder (34.7 %), Behavior Disorders (30.7 %), Anxiety Disorders (18.4 %)",
+          "context": "Pooled comorbidity rates.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-43EB33E4C4",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 10438,
+      "population_region": "United Kingdom",
+      "bps_bio": 0.33,
+      "bps_psycho": 0.34,
+      "bps_social": 0.33,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "odd_cd_exclusion_rule",
+        "reporter_effects",
+        "age_trends"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Whether ODD declines with age depended on the diagnostic rule: rates fell under the DSM-IV exclusion of ODD when CD is present, but clinically significant oppositionality persisted at similar levels when it was lifted.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Gender differences in ODD varied by reporter, whereas CD was significantly more common in boys.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "CD and ODD overlapped heavily, and both showed substantial comorbidity with other disorders.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Conduct Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "High levels of overlap reported; no figure in source text."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Estimates of age trends in ODD depended heavily on treatment of overlaps with CD.",
+          "context": "Rule-dependence of age trends.",
+          "verified": true
+        },
+        {
+          "quote": "Gender differences in ODD varied by reporter.",
+          "context": "Informant dependence of gender differences.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-FF52894C6F",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "lived_experience",
+        "psychiatry"
+      ],
+      "epistemic_tier": "heterodox_minority",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Canada (Saskatchewan)",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.25,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "medicinal_cannabis",
+        "off_label_use",
+        "study_protocol"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "A protocol for a mixed-methods study of 10-20 patients aged 12-25 with ADHD and ODD features already taking 1:20 THC:CBD extract alongside stimulants; it reports no results.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "States that evidence for cannabis in ADHD is lacking, although some psychiatrists authorise it for ADHD with ODD features.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [
+        {
+          "theory_name": "Medicinal cannabis for ADHD with ODD features",
+          "tier": "heterodox_minority",
+          "summary": "Some psychiatrists authorise a low-THC cannabis extract to replace unregulated use or after other options are exhausted.",
+          "evidence_assessment": "The source itself notes a lack of evidence and is an uncontrolled protocol without results."
+        }
+      ],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Disruptive behavior disorders in ADHD (ODD or conduct disorder)",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Cited range of approximately 35-65% of children with ADHD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Despite the lack of evidence on the use of cannabis for the treatment of attention-deficit/hyperactivity disorder (ADHD), the growing perception that cannabis is safe has led more patients and caregivers to self-medicate.",
+          "context": "Evidence gap and rationale.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9C9896CFE0",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 409,
+      "population_region": "Sweden",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.3,
+      "bps_social": 0.25,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "pure_adhd_rarity",
+        "comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "In a Swedish population sample of 409 seven-year-olds, 87% of children meeting full ADHD criteria (N = 15) had at least one comorbid diagnosis, most commonly ODD and developmental coordination disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The full-ADHD group had only 15 children, so percentages are imprecise.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "ODD was among the most common comorbidities of ADHD; the ODD-specific rate is not in the source text."
+        },
+        {
+          "condition_name": "Developmental Coordination Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Named with ODD as a most common comorbidity of ADHD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The most common comorbidities were oppositional defiant disorder and developmental coordination disorder.",
+          "context": "Leading comorbidities in ADHD.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1763D9C369",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 140,
+      "population_region": "Clinic-referred adolescents; country not stated",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.55,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "executive_function",
+        "temporal_discounting",
+        "adhd_attribution"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Adolescents with ADHD and ODD (N = 101) showed more inattention, steeper temporal discounting and poorer time reproduction than community controls (N = 39).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "These differences were not a function of the level of comorbid ODD, delinquency or anxiety-depression.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "No group differences emerged for working memory or response inhibition; the authors suggest age-related improvement or insufficient task difficulty as possible reasons.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "The clinical group was defined by ADHD and ODD; no co-occurrence rate given."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "were not a function of level of comorbid oppositional defiant disorder, delinquency, or anxiety-depression",
+          "context": "Deficits not attributable to ODD level.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-C41A18861C",
+      "diagnosis_id": "oppositional_defiant_disorder",
+      "run_id": "survey_oppositional",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 3913,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.45,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "delay_discounting",
+        "adhd_primary"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Across 25 case-control comparisons (N = 3,913), monetary delay discounting was higher in ADHD than controls (d = 0.43).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "No significant differences were detected by the prevalence of conduct disorder or ODD in the samples; the paper is primarily about ADHD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "ODD and CD prevalence was tested as a moderator only."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "No significant differences based on sample age, reward outcome, or comorbid status was detected.",
+          "context": "Null moderator result.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    }
+  ]
 }

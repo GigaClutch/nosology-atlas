@@ -3,15 +3,15 @@ doc_type: "analysis"
 diagnosis_id: "obsessive_compulsive_personality_disorder"
 name: "Obsessive-Compulsive Personality Disorder"
 run_id: "survey_obsessive_co"
-validity_index: null
-controversy_index: null
-cross_discipline_index: 70.4
-approach_cohesion_index: 53.4
-research_depth_score: 70.5
-research_depth_tier: "Substantial"
-weird_pct: 81.2
-generated_from_sha256: "a399d7445df174d91dac8d34297178b4dc75d8b8cd8f200c106d8810303f745d"
-computed_at: "2026-12-29T14:24:45.324206+00:00"
+validity_index: 70.9
+controversy_index: 79.2
+cross_discipline_index: 61.7
+approach_cohesion_index: 43.0
+research_depth_score: 91.5
+research_depth_tier: "Comprehensive"
+weird_pct: 81.0
+generated_from_sha256: "4d0271d7ac2c37a0cc8944e53789f45b995aff5c83ff9698f86515b08ddb57dd"
+computed_at: "2026-12-30T16:50:47.818604+00:00"
 ---
 
 # Obsessive-Compulsive Personality Disorder — Quantitative Data Analysis & Bibliometrics
@@ -20,23 +20,44 @@ computed_at: "2026-12-29T14:24:45.324206+00:00"
 
 | Metric | Value |
 |---|---|
-| Total Cataloged Works | 243 |
-| Deeply Extracted Works | 0 |
-| Open-Access Full Text | 20 (8.2%) |
-| Median Empirical Sample N | N/A |
-| Research Depth Score | 70.5 / 100 (Substantial) |
-| Corpus Validity Index | Not yet extracted |
-| Corpus Controversy Index | Not yet extracted |
-| Interdisciplinary Cohesion (17 Disciplines) | 70.4 / 100 (206 resolved links) |
-| Cross-Approach Cohesion (4 Epistemic Approaches) | 53.4 / 100 |
-| BPS Framing Divergence | 0.0 / 100 |
-| WEIRD Institutional Share | 81.2% WEIRD / 18.8% Non-WEIRD |
+| Total Cataloged Works | 249 |
+| Deeply Extracted Works | 44 |
+| Open-Access Full Text | 20 (8.0%) |
+| Median Empirical Sample N | 280 |
+| Research Depth Score | 91.5 / 100 (Comprehensive) |
+| Corpus Validity Index | 70.9 / 100 |
+| Corpus Controversy Index | 79.2 / 100 |
+| Interdisciplinary Cohesion (17 Disciplines) | 61.7 / 100 (230 resolved links) |
+| Cross-Approach Cohesion (4 Epistemic Approaches) | 43.0 / 100 |
+| BPS Framing Divergence | 62.4 / 100 |
+| WEIRD Institutional Share | 81.0% WEIRD / 19.0% Non-WEIRD |
+
+## Biopsychosocial Framing by Broad Epistemic Approach
+
+| Broad Approach | Biological | Psychological | Social / Structural |
+|---|---:|---:|---:|
+| Biological & Biomedical | 64% | 27% | 9% |
+| Psychological | 13% | 70% | 17% |
+| Social & Population | 18% | 47% | 36% |
+| Philosophical & Critical | 24% | 60% | 16% |
 
 ## Biopsychosocial Framing by Granular Discipline
 
 | Discipline | Biological | Psychological | Social / Structural |
 |---|---:|---:|---:|
-| **Overall Corpus** | — | — | — |
+| **Overall Corpus** | 38% | 45% | 17% |
+| Lived Experience & Mad Studies | 5% | 55% | 40% |
+| Phenomenology | 35% | 55% | 10% |
+| History of Psychiatry | 25% | 55% | 20% |
+| Public Health & Policy | 10% | 42% | 48% |
+| Psychiatry & Clinical Medicine | 33% | 51% | 16% |
+| Philosophy of Psychiatry | 22% | 64% | 14% |
+| Clinical Psychology | 7% | 70% | 22% |
+| Cognitive Psychology & Science | 21% | 69% | 10% |
+| Neuroscience | 88% | 8% | 4% |
+| Genetics & Genomics | 78% | 17% | 6% |
+| Epidemiology | 21% | 48% | 31% |
+| Psychopharmacology | 80% | 14% | 6% |
 
 ## Multi-Decade Research Trajectory
 
@@ -52,20 +73,22 @@ computed_at: "2026-12-29T14:24:45.324206+00:00"
 
 | Study Design | Papers |
 |---|---:|
-| Review Or Commentary | 151 |
-| Epidemiological Cohort | 27 |
+| Review Or Commentary | 139 |
+| Epidemiological Cohort | 44 |
 | Qualitative | 24 |
-| Philosophical Conceptual | 10 |
-| Meta Analysis | 6 |
+| Systematic Review | 8 |
+| Philosophical Conceptual | 8 |
 | Rct | 6 |
-| Systematic Review | 6 |
 | Historical | 6 |
-| Genetics Gwas | 4 |
-| Neuroimaging | 3 |
+| Meta Analysis | 5 |
+| Genetics Gwas | 5 |
+| Neuroimaging | 4 |
 
 ## Linked Comorbidities & Nosology Edges
 
 | Linked Condition | Relationship | Odds Ratio / Overlap | Source |
 |---|---|---|---|
-| Anorexia Nervosa | `COMORBID_WITH` | OR 5.5 | `baseline_nosology` |
-| Obsessive-Compulsive Disorder | `COMORBID_WITH` | OR 4.9 | `baseline_nosology` |
+| Major Depressive Disorder | `COMORBID_WITH` | 72% | `literature_verified` |
+| Obsessive-Compulsive Disorder | `COMORBID_WITH` | 25.0% | `literature_verified` |
+| Misophonia | `COMORBID_WITH` | 26.0% | `literature_verified` |
+| Anorexia Nervosa | `COMORBID_WITH` | 56% | `literature_verified` |

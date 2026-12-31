@@ -1,0 +1,83 @@
+{
+  "model_used": "claude-opus-5-6",
+  "claim_spot_checks": [
+    {
+      "module_id": "overview",
+      "claim": "Most sources here accept that rigidity can impair functioning [P-277F412C35], but this corpus contains no critical-psychiatry paper to test when conscientiousness should count as disorder.",
+      "cited_paper_id": "P-277F412C35",
+      "verdict": "overstated",
+      "note": "The gap statement is right, but one paper cannot support 'most sources'. That study reports that functioning did not improve over two years in people with the diagnosis; it does not examine rigidity as the cause. The wording came from the first audit's own suggested replacement, which was faulty."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "The ICD-11 anankastia domain overlaps with DSM-5 OCPD traits [P-039CE46976], and its name continues the older anankastic label.",
+      "cited_paper_id": "P-039CE46976",
+      "verdict": "supported",
+      "note": "Previously overstated, now fixed. The overlap matches the digest, and continuity of the label agrees with the 2014 title and with the hub's historical theory."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "a systematic review found only two randomised drug trials, in which citalopram outperformed sertraline in 71 depressed patients with OCPD and fluvoxamine outperformed placebo in 24, both with very low certainty [P-89D5E326E1].",
+      "cited_paper_id": "P-89D5E326E1",
+      "verdict": "supported",
+      "note": "Trials, sample sizes and certainty rating match, and the omission noted in the first audit is resolved. Risk of bias could not be assessed, which would be worth adding."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "OCPD did not moderate the treatment effect in this exploratory analysis, so the gains are not shown to be specific to OCPD [P-E6124C5F00].",
+      "cited_paper_id": "P-E6124C5F00",
+      "verdict": "supported",
+      "note": "Matches the digest and its quote on moderation. The moderation aim was not pre-registered, and 'exploratory' conveys this adequately."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Evidence on childhood origins is limited to a retrospective study of traits recalled by women with eating disorders and controls [P-D9B1D73A75].",
+      "cited_paper_id": "P-D9B1D73A75",
+      "verdict": "partially_supported",
+      "note": "The recall design is described correctly. However, the study mainly links childhood traits to later eating disorders, and the hub itself cites a second early-life study, on adverse parenting in 827 students [P-717ECEAFAC], so 'limited to' is wrong."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "Pooled global prevalence was 6.5% (95% CI 4.3-9.1%) with no gender-related effect [P-A899EA718F]",
+      "cited_paper_id": "P-A899EA718F",
+      "verdict": "partially_supported",
+      "note": "Figures match. The takeaway does not say that the pool includes clinical populations with higher rates, a caution given only in the epidemiology entry, so readers may take 6.5% as a community rate."
+    },
+    {
+      "module_id": "interdisciplinary_interfaces",
+      "claim": "Depressed patients with OCPD reported more suicide ideation and past attempts than comparison groups [P-E3FBCE7DC3].",
+      "cited_paper_id": "P-E3FBCE7DC3",
+      "verdict": "supported",
+      "note": "The direction matches the digest. The authors' stated limits, a cross-sectional design, retrospective sample and limited generalizability, are not passed on."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "rigidity and problems delegating were the most prevalent and least changeable over two years, and the authors suggest personality disorders are hybrids of traits and symptomatic behaviours [P-FD73E60C78].",
+      "cited_paper_id": "P-FD73E60C78",
+      "verdict": "supported",
+      "note": "Both the criterion-level finding and the hybrid interpretation match the digest and quote."
+    }
+  ],
+  "disciplinary_balance_score": 85,
+  "disciplinary_balance_note": "The hub is candid that sociology, anthropology, bioethics/law and critical psychiatry are absent, that development is nearly absent, and that its only lived-experience paper records relatives and not patients. Its single history paper, that lived-experience paper and one of three phenomenology papers are known only through scout-written summaries, which it does not disclose.",
+  "fringe_fairness_score": 87,
+  "fringe_fairness_note": "Trait, spectrum and work-culture accounts are described fairly, and the maintenance model now separates its proposal from what the data show. The work-culture core claim still attaches the hub's own inference about settings that reward overwork to a cited paper, although the evidence line admits that no study here tests it.",
+  "tier_consistency_score": 85,
+  "tier_consistency_note": "The biopsychosocial splits, denominators, index, cohesion and WEIRD figures match the analytics, citation arrays match the inline tags, and the conflicts on prevalence and age are now stated. The repair introduced two new imprecise sentences, one in the overview and one on childhood origins.",
+  "flagged_caveats": [
+    "Overstated claim, overview. Replace 'Most sources here accept that rigidity can impair functioning [P-277F412C35], but this corpus contains no critical-psychiatry paper to test when conscientiousness should count as disorder.' with 'Follow-up data link the diagnosis to functional impairment that did not improve over two years [P-277F412C35], but this corpus contains no critical-psychiatry paper to test when conscientiousness should count as disorder.'",
+    "Partially supported claim, evidence_quality_replication. Replace 'Evidence on childhood origins is limited to a retrospective study of traits recalled by women with eating disorders and controls [P-D9B1D73A75].' with 'Evidence on early life is thin: one retrospective study of childhood traits recalled by women with eating disorders and controls [P-D9B1D73A75], and one cross-sectional student survey on adverse parenting [P-717ECEAFAC].' and add P-717ECEAFAC to the citations array.",
+    "Partially supported claim, cross_cultural_demographic. Replace 'with no gender-related effect [P-A899EA718F]' with 'with no gender-related effect, in a pool that includes higher-rate clinical populations [P-A899EA718F]'",
+    "Attribution, work-culture theory. Replace 'Compulsive overworking links OCPD to work addiction and burnout, so the disorder may partly be sustained by settings that reward it [P-E96E2CA369].' with 'Compulsive overworking links OCPD to work addiction [P-E96E2CA369]; this hub adds the untested suggestion that settings which reward overwork may help to sustain it.'",
+    "The suicidality finding should carry its limits: a cross-sectional design, a retrospective sample of depressed patients and limited generalizability [P-E3FBCE7DC3].",
+    "Three cited papers are known only through scout-written summaries, not the authors' own wording [P-2E029FBF7D] [P-9E67EC97E9] [P-265D1B2D8C]. They supply all of the hub's history and lived-experience evidence, so the hub should say so.",
+    "The figure of around 1% in community samples is a background estimate in a 2010 Cochrane protocol that reports no results [P-D6AD78AEBB]. The overview calls it only 'another source'."
+  ],
+  "limitations": [
+    "Same-model audit: the packet names claude-opus-5-6 as drafter, and Claude also wrote the first audit and the repair. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved, so these scores should be read cautiously.",
+    "Claims were checked against the digest only, not the original papers. Only 6 of the 44 deep extractions used full text.",
+    "Some extracted papers say little about OCPD itself, including a family study of OCD [P-65702D69E6] and a misophonia clinic sample [P-765DCE11B4], yet they count towards the biopsychosocial averages.",
+    "The analytics give year_max as 2027, which looks like a metadata error for the backend to correct.",
+    "81.0% of the 221 papers with known geography are from WEIRD settings, and no paper records first-person accounts from people with OCPD."
+  ]
+}

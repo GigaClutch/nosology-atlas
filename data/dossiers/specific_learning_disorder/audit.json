@@ -1,0 +1,120 @@
+{
+  "diagnosis_id": "specific_learning_disorder",
+  "base": {
+    "diagnosis_id": "specific_learning_disorder",
+    "run_id": "survey_specific_lea",
+    "overall_score": 91.3,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 194,
+      "citations_valid": 194,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 54,
+      "quotes_verified": 54,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 15,
+      "missing_disciplines": [
+        "anthropology",
+        "bioethics_law"
+      ],
+      "full_text_ratio": 0.064
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "treatment_landscape",
+          "claim": "The intervention evidence extracted here is educational and covers only mathematics instruction and classroom placement: no reading or writing intervention study was extracted",
+          "cited_paper_id": "P-DC79EABAEA",
+          "verdict": "overstated",
+          "note": "The hub contradicts itself. Under mainstream_vs_fringe it cites P-DC79EABAEA, an extracted review of virtual-reality metacognitive techniques that reports benefits for learning disabilities. That is intervention evidence and is neither mathematics instruction nor placement. The second half (no reading or writing trial) holds."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "ten of the 44, some with sample sizes counted in that median, carry no finding on SLD, including one available by title only [P-582D1D27E8]",
+          "cited_paper_id": "P-582D1D27E8",
+          "verdict": "partially_supported",
+          "note": "Ten papers are off-topic or title-only, and five of the 13 sample sizes behind the median of 71 come from them. But 'carry no finding on SLD' describes more than ten: the digest also gives no result for P-EE61767C5A, P-AB3BA814A7, P-73DDF3DE2F or P-F5E15A6689. The hub merges 'not about SLD' with 'no result available' and so understates the gap."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Evidence on sex conflicts: the meta-analysis found higher dyslexia prevalence in boys (9.22%) than girls (4.66%) [P-FCABD43310], whereas a representative sample of 1,633 children found no gender difference in isolated reading problems [P-DC14132EC7].",
+          "cited_paper_id": "P-DC14132EC7",
+          "verdict": "partially_supported",
+          "note": "Both results are reported correctly and the earlier omission is fixed. 'Conflicts' goes too far, because isolated reading problems exclude children who also have spelling or arithmetic deficits, and the same study found more boys with spelling deficits. The outcomes differ, so the two results can both hold."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "One interpretative phenomenological study examined labelling, disclosure, discrimination and stigma in 29 dyslexic adults, 22 of whom had current or past depressive disorder; the text available does not report its results [P-F5E15A6689].",
+          "cited_paper_id": "P-F5E15A6689",
+          "verdict": "supported",
+          "note": "The previously unsupported sentence is gone. The replacement matches the digest: 22 adults with current or past depressive disorder plus 7 controls, themes given only as the focus of analysis, no result claimed."
+        },
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "in a study of 259 children with and 222 without ADHD, those with ADHD plus executive function deficits had more grade retention and lower achievement than those with ADHD alone, even after accounting for learning disabilities and IQ, so this is an ADHD finding and not a measure of SLD [P-53B18EDA06]",
+          "cited_paper_id": "P-53B18EDA06",
+          "verdict": "supported",
+          "note": "The comparator and covariates now match the digest, and the hub says plainly that no co-occurrence rate was extracted, which agrees with the null values in the analytics."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "A medical framing is mainstream in this corpus, but a 50-year review describes these disabilities as spectrum disorders, and the text available does not show that it adopts the unexpected-impairment definition [P-58C73A4460].",
+          "cited_paper_id": "P-58C73A4460",
+          "verdict": "supported",
+          "note": "The earlier misattribution is corrected. The spectrum framing is in the digest quote, and the unexpected-difficulty definition is now confined to P-550F506EC2 and to dyslexia."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "framing averages 25.7% biological, 34.1% psychological and 40.2% social; the mix reflects which papers were chosen, not the causes of SLD",
+          "cited_paper_id": "P-BA48F36D04",
+          "verdict": "supported",
+          "note": "Matches the analytics, and the denominator of 44 is stated. Recomputing from the digest weights without the ten off-topic papers gives about 24.4/34.1/41.5 (n=34), so the overall split barely depends on them. P-BA48F36D04 is correctly named as an intellectual disability study."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "Combined learning disorders were as frequent as isolated ones among 1,633 children, even with stricter cut-offs [P-DC14132EC7]",
+          "cited_paper_id": "P-DC14132EC7",
+          "verdict": "supported",
+          "note": "Matches the finding and its quote. The hub leaves out the more specific result that arithmetic deficits overlapped more with spelling than with reading, which bears directly on whether the domains share a cause."
+        }
+      ],
+      "disciplinary_balance_score": 84.0,
+      "disciplinary_balance_note": "All four approaches are represented, every discipline count and split matches the analytics, and the gaps in law, anthropology, public health, psychopharmacology and phenomenology are now disclosed. Balance is still weaker than it looks, because three of the seven biological papers and three of the ten philosophical papers are not about SLD, and a 152-study meta-analysis on social skill deficits is not used at all.",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "The critiques of dyslexia are stated charitably, labelled heterodox and kept apart from the promotional virtual-reality review, and the invented mainstream reply to Lexism has been removed. There is no false equivalence, though the remark that the falsehood thesis 'gains some support from unclear boundaries' is the hub's own inference and carries no source.",
+      "tier_consistency_score": 83.0,
+      "tier_consistency_note": "All nine earlier caveats and all four flagged spot checks were addressed, and I found no figure that departs from the analytics. The repair introduced one internal contradiction (treatment evidence limited to mathematics and placement, although an extracted virtual-reality intervention review is cited elsewhere) and a count of 'ten' papers whose wording does not match what was counted."
+    },
+    "flagged_caveats": [
+      "Overstated claim, treatment_landscape. Replace 'The intervention evidence extracted here is educational and covers only mathematics instruction and classroom placement: no reading or writing intervention study was extracted' with 'The usable intervention evidence extracted here covers mathematics instruction and classroom placement; a review promoting virtual-reality techniques also claims benefits but its abstract gives no effect sizes or study counts [P-DC79EABAEA]. No reading or writing intervention study was extracted' and add P-DC79EABAEA to that item's citations.",
+      "Count of uninformative papers. In the overview, biopsychosocial_balance and evidence_quality_replication, 'carry no finding on SLD' should read 'are not about SLD or are available by title only', followed by 'and four more report no result in the text available [P-EE61767C5A] [P-AB3BA814A7] [P-73DDF3DE2F] [P-F5E15A6689]'.",
+      "Sex differences. Replace 'Evidence on sex conflicts:' with 'Sex patterns depend on the definition used:' because P-DC14132EC7 tested isolated reading problems, not all dyslexia, and also found more boys with spelling deficits and more girls with arithmetic deficits.",
+      "Lived-experience blind spot says samples 'are small and concern dyslexic adults'. The digest gives sizes of 15 and 29 for two studies, but neither the sample size nor the age group for P-96B43C68DE.",
+      "Omitted evidence: P-6FA4481860 pooled 152 studies and found that about 75% of students with learning disabilities showed social skill deficits, while concluding that this does not warrant changing the definition. It bears on both construct validity and the psychosocial picture and is never cited.",
+      "The approach-level contrast (78.6% biological against 67.5% social) rests partly on off-topic papers: P-F999483550, P-A38231CA4D and P-F29BC803D5 on the biological side; P-5BCD9B1972, P-4FAEACB043 and P-42BB3BACE1 on the philosophical side.",
+      "The representative sample in P-DC14132EC7 was of German-speaking 3rd and 4th graders, according to its abstract. The hub does not say so, although it relies on the study in five places."
+    ],
+    "limitations": [
+      "Digest entries for scouted papers rest on scout-written summaries, not the authors' abstracts, so claims citing them were checked only against a second-hand description.",
+      "Only 5 of the 44 extracted papers were read in full text; P-EE61767C5A and P-AB3BA814A7 are citation-level only.",
+      "P-4C783FB505 was not deep-extracted, so the claim that the neural pattern differs by script rests on one two-sentence summary.",
+      "88.3% of papers with known geography are from WEIRD institutions, and there is no bioethics or law paper.",
+      "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit.",
+      "Sparse catalog representation (<2 papers) in: Anthropology & Cross-Cultural, Bioethics & Mental Health Law.",
+      "Only 6.4% of cataloged papers had open-access full text; remaining papers were extracted from abstracts."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {
+      "synthesis": "claude-opus-5-6",
+      "audit": "claude-opus-5-6"
+    },
+    "audited_at": "2026-12-31T13:01:27.668242+00:00"
+  },
+  "tiers": {}
+}

@@ -162,7 +162,11 @@
       "is_open_access": true,
       "citation_count": 397,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health",
+        "psychopharmacology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -240,7 +244,7 @@
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
-      "canonical_design": "meta_analysis",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "DK"
@@ -845,11 +849,12 @@
       "citation_count": 134,
       "primary_discipline": "genetics",
       "secondary_disciplines": [
+        "epidemiology",
         "public_health"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
-      "canonical_design": "meta_analysis",
+      "canonical_design": "genetics_gwas",
       "author_countries": [
         "US",
         "CA",
@@ -1173,7 +1178,9 @@
       "is_open_access": true,
       "citation_count": 102,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -1323,7 +1330,9 @@
       "is_open_access": true,
       "citation_count": 174,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -1940,7 +1949,8 @@
       "citation_count": 68,
       "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "psychiatry"
+        "psychiatry",
+        "genetics"
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
@@ -2335,7 +2345,10 @@
       "is_open_access": true,
       "citation_count": 46,
       "primary_discipline": "public_health",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "epidemiology"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "systematic_review",
       "canonical_design": "systematic_review",
@@ -3099,7 +3112,9 @@
       "is_open_access": true,
       "citation_count": 53,
       "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -3290,7 +3305,10 @@
       "is_open_access": true,
       "citation_count": 223,
       "primary_discipline": "public_health",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "bioethics_law",
+        "epidemiology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -3477,10 +3495,12 @@
       "is_open_access": true,
       "citation_count": 67,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "historical",
-      "canonical_design": "historical",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3516,10 +3536,13 @@
       "is_open_access": true,
       "citation_count": 61,
       "primary_discipline": "public_health",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "sociology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -3555,10 +3578,12 @@
       "is_open_access": false,
       "citation_count": 724,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "NZ"
       ],
@@ -3744,7 +3769,10 @@
       "is_open_access": true,
       "citation_count": 154,
       "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "rct",
       "canonical_design": "rct",
@@ -4624,7 +4652,10 @@
       "is_open_access": false,
       "citation_count": 74,
       "primary_discipline": "clinical_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "developmental_psychology"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -4664,7 +4695,6 @@
       "citation_count": 60,
       "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "neuroscience",
         "psychiatry"
       ],
       "retrieval_track": "psychology_therapy",
@@ -5033,10 +5063,13 @@
       "is_open_access": true,
       "citation_count": 145,
       "primary_discipline": "anthropology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology",
+        "public_health"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
-      "canonical_design": "qualitative",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -5482,7 +5515,8 @@
       "citation_count": 0,
       "primary_discipline": "philosophy_of_psychiatry",
       "secondary_disciplines": [
-        "psychiatry"
+        "critical_psychiatry",
+        "history_of_psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "philosophical_conceptual",
@@ -5809,10 +5843,14 @@
       "is_open_access": true,
       "citation_count": 42,
       "primary_discipline": "cognitive_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health",
+        "epidemiology"
+      ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -6824,10 +6862,13 @@
       "is_open_access": true,
       "citation_count": 34,
       "primary_discipline": "sociology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "bioethics_law"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7291,7 +7332,10 @@
       "is_open_access": true,
       "citation_count": 21,
       "primary_discipline": "neuroscience",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "rct",
       "canonical_design": "rct",
@@ -7406,10 +7450,13 @@
       "is_open_access": true,
       "citation_count": 19,
       "primary_discipline": "public_health",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology",
+        "psychopharmacology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7873,7 +7920,9 @@
       "is_open_access": true,
       "citation_count": 35,
       "primary_discipline": "psychopharmacology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "systematic_review",
       "canonical_design": "systematic_review",
@@ -8246,7 +8295,9 @@
       "is_open_access": false,
       "citation_count": 259,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -8350,7 +8401,10 @@
       "is_open_access": false,
       "citation_count": 186,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology",
+        "public_health"
+      ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "systematic_review",
       "canonical_design": "systematic_review",
@@ -9116,11 +9170,11 @@
       "citation_count": 43,
       "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "psychiatry"
+        "genetics"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US",
         "CN"
@@ -9525,7 +9579,9 @@
       "is_open_access": false,
       "citation_count": 59,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -9598,7 +9654,10 @@
       "is_open_access": false,
       "citation_count": 56,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "epidemiology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "systematic_review",
       "canonical_design": "systematic_review",
@@ -9635,8 +9694,11 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 53,
-      "primary_discipline": "developmental_psychology",
-      "secondary_disciplines": [],
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -9821,7 +9883,7 @@
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "US"
       ],
@@ -9936,7 +9998,9 @@
       "is_open_access": false,
       "citation_count": 42,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "meta_analysis",
       "canonical_design": "meta_analysis",
@@ -10671,11 +10735,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 82,
-      "primary_discipline": "genetics",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "genetics"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "qualitative",
-      "canonical_design": "qualitative",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -10915,7 +10982,10 @@
       "is_open_access": false,
       "citation_count": 68,
       "primary_discipline": "anthropology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "rct",
       "canonical_design": "rct",
@@ -10967,7 +11037,2601 @@
       "relevance_score": 34.0,
       "relevance_tier": "peripheral_off_topic",
       "relevance_reason": "Title lacks Cannabis Use Disorder; incidental mention in abstract"
+    },
+    {
+      "id": "P-1337A55656",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Insights from individuals successfully recovered from cannabis use disorder: natural versus treatment-assisted recoveries and abstinent versus moderation outcomes",
+      "authors": [
+        "David Carson Hodgins",
+        "Jonathan N. Stea"
+      ],
+      "year": 2018,
+      "venue": "Addiction Science & Clinical Practice",
+      "doi": "10.1186/s13722-018-0118-0",
+      "openalex_id": "W2884119154",
+      "pmid": "30056804",
+      "pmcid": "",
+      "url": "https://doi.org/10.1186/s13722-018-0118-0",
+      "open_access_url": "https://ascpjournal.biomedcentral.com/track/pdf/10.1186/s13722-018-0118-0",
+      "is_open_access": true,
+      "citation_count": 14,
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [
+        "CA"
+      ],
+      "referenced_work_ids": [
+        "W312604089",
+        "W1565175246",
+        "W1935343840",
+        "W1964590615",
+        "W1969070347",
+        "W1974163456",
+        "W1979290264",
+        "W2022991558",
+        "W2026288589",
+        "W2029038353",
+        "W2071333755",
+        "W2072019578",
+        "W2108540591",
+        "W2115207541",
+        "W2115609473",
+        "W2137080459",
+        "W2145859578",
+        "W2164413591",
+        "W2168967993",
+        "W2175097173",
+        "W2308540483",
+        "W2414702405",
+        "W2495717028",
+        "W2511119377",
+        "W2754382760",
+        "W2765730358",
+        "W2768947888",
+        "W2805112000",
+        "W2889437742",
+        "W4243438444",
+        "W4247665917",
+        "W6960146135"
+      ],
+      "abstract": "Studies 119 volunteers who had lifetime but not past-year disorder. Natural and treatment-assisted recoveries were largely similar in process, and moderation outcomes are considered alongside abstinence.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 94.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder (landmark/synthesis design)"
+    },
+    {
+      "id": "P-FF6FC9C536",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Black–White Disparities in Criminal Justice Referrals to Drug Treatment: Addressing Treatment Need or Expanding the Diagnostic Net?",
+      "authors": [
+        "McElrath, Karen",
+        "Taylor, Angela",
+        "Tran, Kimberly K."
+      ],
+      "year": 2016,
+      "venue": "Behavioral Sciences",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "27706092",
+      "pmcid": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5197934",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "bioethics_law",
+        "sociology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Examines race and diagnosis among treatment referrals in North Carolina. Suggests that cannabis abuse diagnoses widened the net to people under criminal justice control with few cannabis problems, most markedly for Black people.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 34.0,
+      "relevance_tier": "peripheral_off_topic",
+      "relevance_reason": "Title lacks Cannabis Use Disorder; incidental mention in abstract"
+    },
+    {
+      "id": "P-1CEE18D66D",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Exploring the Impact of Adult-use Cannabis Legalization on Legal System Referrals to Treatment for Cannabis Use: Do Age and Race Have a Moderating Effect?",
+      "authors": [],
+      "year": 2023,
+      "venue": "Clinical Therapeutics",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://bakerinstitute.org/research/exploring-impact-adult-use-cannabis-legalization-legal-system-referrals-treatment",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "public_health",
+        "sociology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Tracks justice-system referrals from 2007 to 2019. Absolute racial and ethnic gaps in referral fell, but relative gaps grew in states that legalised.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-3BED0F860C",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Mandated Drug Treatment in the Aftermath of Recreational Cannabis Legalization",
+      "authors": [
+        "Katharine Neill Harris",
+        "Christopher F. Kulesza"
+      ],
+      "year": 2023,
+      "venue": "Rice Research Repository (Rice University)",
+      "doi": "10.25613/9shw-gh26",
+      "openalex_id": "W6908217147",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.25613/9shw-gh26",
+      "open_access_url": "https://doi.org/10.25613/9shw-gh26",
+      "is_open_access": true,
+      "citation_count": 0,
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "public_health",
+        "critical_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Argues that the legal system often mandates treatment for people who do not meet criteria for a disorder while connecting those who do with care poorly.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-1133FEF097",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Trends in cannabis use disorder and treatment by race and ethnicity, 2002–2019",
+      "authors": [
+        "Mireia Triguero Roura",
+        "Aabha Vora",
+        "Evan L. Eschliman",
+        "Pia M. Mauro"
+      ],
+      "year": 2025,
+      "venue": "Frontiers in Psychiatry",
+      "doi": "10.3389/fpsyt.2025.1689719",
+      "openalex_id": "W4415904073",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.3389/fpsyt.2025.1689719",
+      "open_access_url": "https://public-pages-files-2025.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1689719/pdf",
+      "is_open_access": true,
+      "citation_count": 7,
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health",
+        "sociology",
+        "bioethics_law"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W2012183525",
+        "W2079090763",
+        "W2097045418",
+        "W2099250865",
+        "W2139900591",
+        "W2165274400",
+        "W2195309282",
+        "W2264173627",
+        "W2289546590",
+        "W2342701023",
+        "W2413191252",
+        "W2414702405",
+        "W2479471350",
+        "W2485896946",
+        "W2527981295",
+        "W2768620945",
+        "W2781354429",
+        "W2785314182",
+        "W2796696760",
+        "W2896661241",
+        "W2900786461",
+        "W2909413963",
+        "W2972641553",
+        "W3136446667",
+        "W3179288574",
+        "W3185980955",
+        "W3202801136",
+        "W3209457347",
+        "W4210934175",
+        "W4288077489",
+        "W4297880393",
+        "W4311768030",
+        "W4317938125",
+        "W4319455967",
+        "W4322767419",
+        "W4367625685",
+        "W4376121352",
+        "W4391469561",
+        "W4403988893",
+        "W4403989224",
+        "W4406321193",
+        "W4410955212"
+      ],
+      "abstract": "Addresses racial and ethnic differences in treatment uptake and perceived need among people with the disorder. Identifies the criminal legal system as a driver of treatment disparities.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 88.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-652492FA3F",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Ian Hamilton: The gaps in our understanding of cannabis dependence",
+      "authors": [
+        "Hamilton, Ian"
+      ],
+      "year": 2019,
+      "venue": "The BMJ Opinion",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://blogs.bmj.com/bmj/2019/06/20/ian-hamilton-the-gaps-in-our-understanding-of-cannabis-dependence/",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "public_health",
+        "epidemiology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Points out that tobacco co-use can confound diagnosis, since withdrawal from one may be counted as dependence on the other. Highlights uncertainty in estimates.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-680104344E",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Marijuana Withdrawal Syndrome: Should Cannabis Withdrawal Disorder Be Included in DSM-5?",
+      "authors": [],
+      "year": 2011,
+      "venue": "Psychiatric Times",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.psychiatrictimes.com/marijuana-withdrawal-syndrome-should-cannabis-withdrawal-disorder-be-included-dsm-5",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "philosophy_of_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Makes the case for including withdrawal, which DSM-IV had omitted. Useful as a record of how the diagnosis changed.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-9F04F3E7CD",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "The marijuana withdrawal syndrome: Diagnosis and treatment",
+      "authors": [
+        "Margaret Haney"
+      ],
+      "year": 2005,
+      "venue": "Current Psychiatry Reports",
+      "doi": "10.1007/s11920-005-0036-1",
+      "openalex_id": "W2029999714",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1007/s11920-005-0036-1",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 119,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "history_of_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W137184281",
+        "W1447217750",
+        "W1492693889",
+        "W1964148535",
+        "W1964439921",
+        "W1965705101",
+        "W1965705141",
+        "W1970664643",
+        "W1978224806",
+        "W1983012591",
+        "W1986135283",
+        "W1986911450",
+        "W2000749634",
+        "W2007121124",
+        "W2008899738",
+        "W2015728568",
+        "W2017872800",
+        "W2019780771",
+        "W2023674219",
+        "W2024457490",
+        "W2028949490",
+        "W2034011596",
+        "W2044593324",
+        "W2044880393",
+        "W2051265467",
+        "W2056047771",
+        "W2056579603",
+        "W2060167443",
+        "W2061444097",
+        "W2065960252",
+        "W2073059222",
+        "W2078490635",
+        "W2081659258",
+        "W2084577513",
+        "W2100061623",
+        "W2106725334",
+        "W2110320714",
+        "W2111649782",
+        "W2118045931",
+        "W2119758521",
+        "W2125763669",
+        "W2139228555",
+        "W2154371517",
+        "W2165326718",
+        "W2317321545"
+      ],
+      "abstract": "Describes withdrawal features to support diagnosis and treatment, at a time when DSM-IV-TR did not recognise them.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-FF6C04CFF2",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Time-course of the DSM-5 cannabis withdrawal symptoms in poly-substance abusers",
+      "authors": [
+        "Morten Hesse",
+        "Birgitte Thylstrup"
+      ],
+      "year": 2013,
+      "venue": "BMC Psychiatry",
+      "doi": "10.1186/1471-244X-13-258",
+      "openalex_id": "W2100554519",
+      "pmid": "24118963",
+      "pmcid": "",
+      "url": "https://doi.org/10.1186/1471-244X-13-258",
+      "open_access_url": "https://bmcpsychiatry.biomedcentral.com/counter/pdf/10.1186/1471-244X-13-258",
+      "is_open_access": true,
+      "citation_count": 49,
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "psychopharmacology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [
+        "DK"
+      ],
+      "referenced_work_ids": [
+        "W1965705101",
+        "W1967992372",
+        "W1975069582",
+        "W1975271154",
+        "W1976072241",
+        "W1976781108",
+        "W1979308736",
+        "W1983012591",
+        "W2000797091",
+        "W2011983855",
+        "W2021098534",
+        "W2024901368",
+        "W2038795943",
+        "W2044950058",
+        "W2053698667",
+        "W2066853719",
+        "W2068677964",
+        "W2080742911",
+        "W2084319153",
+        "W2086071107",
+        "W2106725334",
+        "W2115137568",
+        "W2147844214",
+        "W2155893205",
+        "W2157124655",
+        "W2166093824",
+        "W2167713171",
+        "W2168996081",
+        "W2413047072",
+        "W4249026499"
+      ],
+      "abstract": "Time since last use was related to every listed symptom except appetite loss. Supports the syndrome and its unpleasant dreams criterion.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-D992C1F8B2",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Diagnostic criteria for cannabis withdrawal syndrome",
+      "authors": [
+        "Gorelick, David A."
+      ],
+      "year": 2012,
+      "venue": "Drug and Alcohol Dependence",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3311695",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "epidemiology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Supports the concurrent and predictive validity of the DSM-5 proposal. Suggests that the symptom list and threshold need further evaluation.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
+    },
+    {
+      "id": "P-1B962D4DE4",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "scout_cannabis_u",
+      "title": "Cannabis withdrawal symptoms in non-treatment-seeking adult cannabis smokers",
+      "authors": [
+        "Levin, Kenneth H."
+      ],
+      "year": 2010,
+      "venue": "Drug and Alcohol Dependence",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2930056",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "psychopharmacology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "epidemiological_cohort",
+      "canonical_design": "epidemiological_cohort",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Lifetime withdrawal was reported by 42.4%, of whom 70.4% used cannabis in response. Concludes that withdrawal can drive relapse and so matters clinically.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 84.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Cannabis Use Disorder"
     }
   ],
-  "extractions": []
+  "extractions": [
+    {
+      "paper_id": "P-1337A55656",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": 119,
+      "population_region": "unknown",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.6,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "natural_recovery",
+        "moderation_vs_abstinence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Among 119 volunteers with lifetime but not past-year cannabis use disorder, natural and treatment-assisted recoveries were largely similar in process.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Moderation outcomes were considered alongside abstinence in recovery.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Natural and treatment-assisted recoveries were largely similar in process, and moderation outcomes are considered alongside abstinence.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Similarity of recovery routes",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1133FEF097",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health",
+        "sociology",
+        "bioethics_law"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.15,
+      "bps_social": 0.8,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "treatment_disparities",
+        "criminal_legal_system"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "The study addresses racial and ethnic differences in treatment uptake and perceived need among people with cannabis use disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "It identifies the criminal legal system as a driver of treatment disparities.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Identifies the criminal legal system as a driver of treatment disparities.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Legal system and treatment disparities",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9F04F3E7CD",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "history_of_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.75,
+      "bps_psycho": 0.15,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "withdrawal_recognition"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The paper describes cannabis withdrawal features to support diagnosis and treatment at a time when DSM-IV-TR did not recognise them.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-FF6C04CFF2",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.2,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "withdrawal_validity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Time since last use was related to every listed DSM-5 cannabis withdrawal symptom except appetite loss.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The findings support the withdrawal syndrome and its unpleasant dreams criterion.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1CEE18D66D",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "public_health",
+        "sociology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.0,
+      "bps_psycho": 0.1,
+      "bps_social": 0.9,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "legalization",
+        "racial_disparities",
+        "coerced_treatment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Between 2007 and 2019, absolute racial and ethnic gaps in justice-system treatment referral fell, but relative gaps grew in states that legalised.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Absolute racial and ethnic gaps in referral fell, but relative gaps grew in states that legalised.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Absolute versus relative disparities after legalization",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-3BED0F860C",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "bioethics_law",
+      "secondary_disciplines": [
+        "public_health",
+        "critical_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.15,
+      "bps_social": 0.8,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "mandated_treatment",
+        "overdiagnosis_by_legal_mandate",
+        "legalization"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "The authors argue that the legal system often mandates treatment for people who do not meet criteria for a disorder.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "They argue that the legal system connects people who do meet criteria with care poorly.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Argues that the legal system often mandates treatment for people who do not meet criteria for a disorder while connecting those who do with care poorly.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Mismatch between mandate and need",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-652492FA3F",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "critical_psychiatry",
+      "secondary_disciplines": [
+        "public_health",
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.3,
+      "bps_social": 0.3,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "tobacco_confounding",
+        "prevalence_uncertainty"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Tobacco co-use can confound diagnosis, since withdrawal from one substance may be counted as dependence on the other.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The commentary highlights uncertainty in estimates of cannabis dependence.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Points out that tobacco co-use can confound diagnosis, since withdrawal from one may be counted as dependence on the other.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Tobacco as a diagnostic confounder",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1B962D4DE4",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.25,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "withdrawal_clinical_significance"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Lifetime cannabis withdrawal was reported by 42.4% of non-treatment-seeking adult smokers, of whom 70.4% used cannabis in response.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The authors conclude that withdrawal can drive relapse and so matters clinically.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Lifetime withdrawal was reported by 42.4%, of whom 70.4% used cannabis in response.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Withdrawal prevalence and relief use",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-680104344E",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "philosophy_of_psychiatry"
+      ],
+      "epistemic_tier": "historical",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.6,
+      "bps_psycho": 0.2,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "withdrawal_recognition",
+        "dsm_revision"
+      ],
+      "key_findings": [
+        {
+          "dimension": "historical_trajectory",
+          "claim": "The article makes the case for including cannabis withdrawal in DSM-5, which DSM-IV had omitted.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-D992C1F8B2",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "psychiatry",
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.2,
+      "bps_social": 0.15,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "withdrawal_criteria_threshold"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "The study supports the concurrent and predictive validity of the DSM-5 cannabis withdrawal proposal.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "It suggests that the symptom list and diagnostic threshold need further evaluation.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Suggests that the symptom list and threshold need further evaluation.",
+          "context": "SCOUT-WRITTEN SUMMARY, NOT THE AUTHORS' OWN WORDING (do not display as a quotation from the paper): Unsettled criteria and threshold",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-9ACA0F51E7",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "history_of_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.34,
+      "bps_psycho": 0.33,
+      "bps_social": 0.33,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "terminology",
+        "addiction_as_behavioral_disorder",
+        "folk_psychology_vs_science"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Whether mental differences are forms of illness or disorder at all is contested, and controversy attaches to the general terms as well as to particular diagnostic labels.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The increasing use of 'mental and behavioral' reflects substantive change, including the inclusion of addictions in the class of disorders.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Concepts of mental disorder differ between folk psychology and medical psychiatry; Murphy argues folk psychology is inadequate to discovering the causal structure of disorders.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The language here is highly contentious.",
+          "context": "Contested terminology of mental disorder; the excerpt does not discuss cannabis specifically",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1B949F2E53",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [
+        "public_health",
+        "bioethics_law"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 434,
+      "population_region": "United States",
+      "bps_bio": 0.15,
+      "bps_psycho": 0.2,
+      "bps_social": 0.65,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "medicalization",
+        "dispensary_advice",
+        "risk_counselling"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "In a survey with 434 responses from 351 dispensaries, few staff counselled customers about cannabis use disorder, withdrawal, motor vehicle collision risk or psychotic reactions.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Higher state medicalization score was associated with basing recommendations on clinician input (OR 1.23; 95% CI 1.05-1.43) but not with counselling about cannabis risks.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Medicalization score was not associated with counseling about cannabis risks.",
+          "context": "Regulatory medicalization and risk counselling",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-FE68C82F57",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health",
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Global",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.35,
+      "bps_social": 0.3,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "legalization",
+        "pharmacotherapy_gap"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Cannabis use disorder is described as affecting about 10% of the 193 million cannabis users worldwide.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "CBT, motivational enhancement therapy and contingency management can substantially reduce use and problems, but enduring abstinence is not a common outcome; no pharmacotherapies have been approved.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Legalization in some high-income countries may increase prevalence by making more potent products more available at lower price.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "enduring abstinence is not a common outcome",
+          "context": "Limits of psychosocial treatment",
+          "verified": true
+        },
+        {
+          "quote": "No pharmacotherapies have been approved for cannabis use or CUD",
+          "context": "Pharmacotherapy gap",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-EAAB897024",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.2,
+      "bps_social": 0.15,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "cannabis_potency",
+        "psychosis_association"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Across 20 included studies, higher-potency relative to lower-potency cannabis was associated with increased risk of psychosis and cannabis use disorder; evidence varied for depression and anxiety.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Standardised exposure measures and longitudinal designs are needed to strengthen the evidence.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Psychosis",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Higher-potency cannabis was associated with increased psychosis risk among users; this is not a co-occurrence rate with the disorder."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Overall, use of higher potency cannabis, relative to lower potency cannabis, was associated with an increased risk of psychosis and CUD.",
+          "context": "Potency association",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-F3D7D9C768",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "epidemiology",
+        "public_health"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 481,
+      "population_region": "New York City, United States",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.25,
+      "bps_social": 0.4,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "tobacco_co_use",
+        "blunt_smoking",
+        "user_rituals"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "In 481 marijuana users surveyed by ethnographers, blunt smoking and chasing marijuana with tobacco were each uniquely associated with five of seven cannabis dependence symptoms.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Predicted odds of dependence symptoms were 2.4-4.1 times greater for daily blunt smokers than for those who had not smoked blunts in the past 30 days.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Treatment may be more effective if it addresses concurrent tobacco use.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Blunt smoking and chasing marijuana with tobacco were each uniquely associated with five of the seven cannabis dependence symptoms.",
+          "context": "Tobacco co-use and dependence symptoms",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-F839E61FF9",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health",
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1688,
+      "population_region": "Washington state, United States",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.4,
+      "bps_social": 0.3,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "screening",
+        "underrecognition"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In a diagnostic study of 1688 adult patients, a single-item cannabis screen had excellent performance for past-year cannabis use disorder in routine primary care.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Background estimates put prevalence at 2% to 5% in the general population, 5% to 14% in young adults and 8% to 23% among those with mental health or other substance use disorders.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "The disorder is described as underrecognized and largely untreated despite evidence-based behavioural treatment.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "These findings suggest that the brief SIS-C is a valid screen for cannabis use disorder",
+          "context": "Screening validity",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5218193927",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "rct",
+      "sample_size": 72,
+      "population_region": "unknown",
+      "bps_bio": 0.75,
+      "bps_psycho": 0.2,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "neuromodulation",
+        "null_primary_outcome"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In a 72-participant phase-2 sham-controlled trial, rTMS to the left DLPFC did not significantly change craving, the primary outcome.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Weeks of abstinence did not differ significantly (rate ratio 1.66, 95% CI 0.84-3.28), while days per week of use over the final two weeks were fewer with active rTMS (-0.72; p=0.02), a secondary outcome.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "There were no significant differences in craving between conditions.",
+          "context": "Null primary outcome",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E47036A908",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "United States / Canada",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.15,
+      "bps_social": 0.15,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "medical_cannabis",
+        "evidence_gap",
+        "high_potency"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "A meta-analysis of observational studies reported that 29% of people using cannabis for medical purposes met criteria for cannabis use disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Randomized trial evidence does not support cannabis or cannabinoids for most promoted conditions, such as acute pain and insomnia.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "High-potency versus low-potency use is associated with more psychotic symptoms (12.4% vs 7.1%) and generalized anxiety disorder (19.1% vs 11.6%).",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "A meta-analysis of observational studies reported that 29% of individuals who used cannabis for medical purposes met criteria for cannabis use disorder.",
+          "context": "CUD among medical users",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-88DD1D1E2C",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "genetics_gwas",
+      "sample_size": 384032,
+      "population_region": "unknown",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.1,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "use_vs_disorder_distinction",
+        "shared_genetic_liability"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "A GWAS meta-analysis of 20,916 cases and 363,116 controls found two genome-wide significant loci, near FOXP2 and near CHRNA2/EPHX2.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Cannabis use and cannabis use disorder were genetically correlated (rg 0.50) but differed in their genetic correlations with 12 of 22 traits, suggesting partially different genetic underpinnings.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "The disorder was positively genetically correlated with ADHD, major depression and schizophrenia.",
+          "strength": "strong"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "ADHD",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Positive genetic correlation, not a co-occurrence rate."
+        },
+        {
+          "condition_name": "Major depression",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Positive genetic correlation, not a co-occurrence rate."
+        },
+        {
+          "condition_name": "Schizophrenia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Positive genetic correlation, not a co-occurrence rate."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "there is a distinction between genetic liability to cannabis use and cannabis use disorder",
+          "context": "Use versus disorder liability",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4DE89C2B69",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "General population",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.3,
+      "bps_social": 0.4,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "risk_among_users"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Across 21 studies of people who used cannabis, 22% (18-26%) had cannabis use disorder, 13% (8-18%) cannabis abuse and 13% (10-15%) cannabis dependence.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "In cohort studies, dependence risk rose to 33% (22-44%) among young people using weekly or daily.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Cohort data were lacking to estimate risk of cannabis use disorder or abuse among regular users.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Meta-analyses showed that among people who used cannabis, 22% (18-26%) have CUD, 13% (8-18%) have CA, and 13% (10-15%) have CD.",
+          "context": "Conditional prevalence among users",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-42997E6E2B",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.45,
+      "bps_social": 0.2,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "outcome_heterogeneity",
+        "abstinence_endpoint"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Heterogeneity of measures and outcomes has limited quantitative comparison of existing interventions for cannabis use disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Few individuals engage in formal treatment and the efficacy of established interventions is modest.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The heterogeneity of measures and outcomes has limited quantitative analyses of the comparative effectiveness of existing interventions.",
+          "context": "Outcome heterogeneity",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-536F987DFA",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "psychiatry",
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.3,
+      "bps_social": 0.2,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "causality_vs_confounding",
+        "mood_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Across 78 studies, cannabis use was associated with increased depressive and manic symptoms and an elevated likelihood of developing major depressive and bipolar disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Studies that consider type, amount and frequency of use while addressing confounding are needed.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Major depressive disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Cannabis use associated with elevated likelihood and unfavourable prognosis."
+        },
+        {
+          "condition_name": "Bipolar disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Cannabis use associated with elevated likelihood and unfavourable prognosis."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "we observed that cannabis use is linked to an unfavorable prognosis in both MDD or BD",
+          "context": "Prognostic association",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-337ED422E8",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "public_health",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 6318,
+      "population_region": "unknown",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.75,
+      "bps_social": 0.2,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "brief_intervention",
+        "low_quality_evidence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "At 1-3 months, brief interventions versus passive control slightly reduced cannabis use disorder symptoms (SMD -0.14, 95% CI -0.26 to -0.01) and increased odds of abstinence (OR 1.73, 95% CI 1.13-2.66).",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The quality of evidence was rated low to very low.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Quality assessment suggested low to very low-quality evidence.",
+          "context": "Evidence quality",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4AC52FFBBF",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "public_health",
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "United States",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.15,
+      "bps_social": 0.75,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "legalization",
+        "youth_use"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Results for adolescents were mixed: ten studies reported no change in use prevalence with recreational legalization, six a decrease and seven an increase; most young adult studies (8) showed an increase.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Only two adolescent studies and one young adult study examined cannabis use disorder; both adolescent studies showed an increase and the young adult study no change, and most studies had risk of bias.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Recreational legalization may be associated with increases in prevalence of cannabis use in young adults while results for adolescents are mixed.",
+          "context": "Legalization and youth use",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-FAFC6954A1",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "rct",
+      "sample_size": 49,
+      "population_region": "Remote Indigenous communities, northern Australia",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.5,
+      "bps_social": 0.45,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "cultural_adaptation"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "A brief intervention developed with Aboriginal mental health workers was tested in 49 patients with mental illness in three remote communities.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Motivational care planning showed a significant advantage on the Health of the Nation Outcome Scales; substance dependence was a secondary measure and cannabis is not reported on separately in the text.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "These results suggest that MCP is an effective treatment for Indigenous people with mental illness",
+          "context": "Culturally adapted intervention; not specific to cannabis",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-50E2C16AEB",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry",
+        "genetics"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.75,
+      "bps_psycho": 0.1,
+      "bps_social": 0.15,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "shared_addiction_neurobiology"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Cannabinoid receptors are abundant in regions underlying reward, cognition, emotional regulation and stress responsivity relevant to addiction vulnerability.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Neurobiological systems associated with cannabis use disorder often share neural characteristics with other substance use disorders.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "cannabis use disorder is a clinical diagnosis with high prevalence in the general population",
+          "context": "Affirmation of clinical diagnosis",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-00AFE4BA7C",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "epidemiology",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "genetics_gwas",
+      "sample_size": 1054365,
+      "population_region": "Million Veteran Program and meta-analysed cohorts; four ancestries",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.05,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "ancestry_representation",
+        "causal_inference"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "A meta-analysis of 1,054,365 individuals (64,314 cases) found ancestry-specific genome-wide significant loci: 22 in European, 2 each in African and East Asian, and 1 in admixed American ancestries.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "SNP-based heritability was significant in all but the smallest (East Asian) population.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "A genetically informed causal analysis indicated a possible effect of liability on lung cancer risk that needs disentangling from factors such as cigarette smoking.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "We discovered genome-wide significant loci unique to each ancestry",
+          "context": "Ancestry-specific loci",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-12522E3FC0",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.3,
+      "bps_social": 0.35,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "dose_response",
+        "risk_thresholds"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "A log-linear dose-response association was found between frequency of cannabis use and risk of cannabis use disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Only six prospective cohort studies, drawn from two main source studies, were included.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Six prospective cohort studies were included in this review, drawn from two main source studies.",
+          "context": "Narrow evidence base",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4C56F6B397",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "rct",
+      "sample_size": 82,
+      "population_region": "London, United Kingdom",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.1,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "cannabidiol_treatment",
+        "phase_2_evidence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In an 82-participant phase 2a Bayesian trial, cannabidiol 400 mg increased abstinence by 0.48 days per week (0.15 to 0.82) versus placebo; the 800 mg estimate was 0.27 (-0.09 to 0.64).",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Cannabidiol 200 mg was eliminated from the trial as an inefficacious dose at interim analysis.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Cannabidiol was well tolerated, with no severe adverse events recorded, and 77 (94%) of 82 participants completed treatment.",
+          "context": "Tolerability and completion",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E523743B66",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "bioethics_law",
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "United States",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.1,
+      "bps_social": 0.8,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "legalization",
+        "policy_heterogeneity",
+        "causal_inference"
+      ],
+      "key_findings": [
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Medical cannabis laws appear to increase adult but not adolescent use, and provisions associated with less regulated supply may increase adult cannabis use disorders.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Research on recreational laws was only emerging at the time of review and requires attention to short- versus long-term effects and control groups.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "provisions of the laws associated with less regulated supply may increase adult cannabis use disorders",
+          "context": "Supply regulation and disorder",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-C60A55FACE",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 144,
+      "population_region": "unknown",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.6,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "screening_instrument"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In 144 patients with concurrent depression and substance misuse, the 8-item CUDIT-R reached 91% sensitivity and 90% specificity for current cannabis use disorder.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "High sensitivity (91%) and specificity (90%) were achieved.",
+          "context": "Screening accuracy",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-A562C397C4",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "unknown",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.8,
+      "bps_social": 0.15,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "motivational_interviewing"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Motivational interviewing was efficacious for abstinence in adults (OR 3.84, 95% CI 2.40-6.16) at month 3; the review covered forty studies, 24 in adults and 16 in adolescents.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Further investigation is needed to assess the effect on cannabis use disorder symptoms.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "There is no gold standard treatment for cannabis use disorder (CUD).",
+          "context": "No gold-standard treatment",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-C49E0E87DF",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "neuroimaging",
+      "sample_size": 24,
+      "population_region": "unknown",
+      "bps_bio": 0.9,
+      "bps_psycho": 0.08,
+      "bps_social": 0.02,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "synaptic_density",
+        "small_sample"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "PET showed about 10% lower hippocampal binding of a synaptic density marker in cannabis use disorder than in matched controls (n = 12 in each group; p = 0.008, effect size 1.2); the disorder group also performed worse on verbal memory.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Whether the lower synaptic density resolves with abstinence is unknown.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Whether the lower hippocampal synaptic density resolves with abstinence warrants further study.",
+          "context": "Open question on reversibility",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-CA030FC465",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "genetics"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 5611,
+      "population_region": "unknown",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.2,
+      "bps_social": 0.15,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "withdrawal_validity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Among 5611 people interviewed, almost 16% of the more frequent marijuana users reported a history of a withdrawal syndrome.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "historical_trajectory",
+          "claim": "Published in 1996, the paper noted that case reports and laboratory research indicated a withdrawal syndrome but said little about its prevalence in users outside treatment.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "marijuana use was still significantly related to a self-report of a history of marijuana withdrawal",
+          "context": "Withdrawal after adjustment for other substance use",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-DE853C4F52",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 23518,
+      "population_region": "unknown",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.2,
+      "bps_social": 0.15,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "withdrawal_prevalence",
+        "heterogeneity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Pooled prevalence of cannabis withdrawal syndrome was 47% (95% CI 41%-52%) across 47 studies and 23,518 participants.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Prevalence varied by source: 17% in population-based, 54% in outpatient and 87% in inpatient samples.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Heterogeneity between estimates was very high (I2 = 99.2%).",
+          "strength": "strong"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "with significant heterogeneity between estimates (I2 = 99.2%)",
+          "context": "Heterogeneity of pooled prevalence",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1C807129D4",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 1755,
+      "population_region": "unknown",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.1,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "pharmacotherapy_gap",
+        "low_quality_evidence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Across 21 RCTs (1755 participants), abstinence at end of treatment was no more likely with THC preparations than placebo (RR 0.98, 95% CI 0.64-1.52; moderate-quality evidence).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Evidence was incomplete for all pharmacotherapies and low or very low quality for many outcomes; SSRIs, mixed action antidepressants, bupropion, buspirone and atomoxetine are probably of little value.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "There is incomplete evidence for all of the pharmacotherapies investigated, and for many outcomes the quality of the evidence was low or very low.",
+          "context": "Overall evidence judgement",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5B60D10DD5",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "epidemiology",
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 4134,
+      "population_region": "United States",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.25,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "thc_quantity",
+        "severity_gradient"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Of 4134 daily consumers, 65% met criteria for cannabis use disorder (39% mild, 18% moderate, 8% severe), so about a third of daily consumers did not.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Greater daily THC quantity predicted more criteria endorsed and higher odds of mild, moderate and severe disorder.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "On average, participants endorsed 2.5 CUD criteria, and 65% met criteria for CUD (39% mild, 18% moderate, 8% severe).",
+          "context": "Severity distribution among daily consumers",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-18359D60E4",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1390,
+      "population_region": "College students",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.45,
+      "bps_social": 0.35,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "product_diversity",
+        "user_heterogeneity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Latent class analysis of 1390 past-year college users identified five classes that differed in consequences and disorder symptoms by frequency as well as product.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Researchers have historically assumed a single mode and product of cannabis, so more comprehensive assessment is needed.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Historically, cannabis researchers have assumed a single mode and product of cannabis (e.g., smoking plant).",
+          "context": "Measurement assumption",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-B0AFCD5880",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 4045,
+      "population_region": "United States / Australia / Germany / Switzerland / Canada / Brazil / Ireland",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.8,
+      "bps_social": 0.15,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "psychosocial_treatment",
+        "self_report_bias"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Across 23 RCTs (4045 participants), psychosocial intervention reduced days of use versus inactive control (MD 5.67, 95% CI 3.08-8.26; six studies) and made point-prevalence abstinence more likely (RR 2.55, 95% CI 1.34-4.83; low-quality evidence).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Participant blinding was not possible and only half of studies used collateral verification or urinalysis to confirm self-report.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Interventions of more than four sessions over longer than one month gave consistently improved short-term outcomes compared with low-intensity ones.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "only a minority of those with the disorder seek professional assistance",
+          "context": "Treatment gap",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-070D189844",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "genetics"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "neuroimaging",
+      "sample_size": 178,
+      "population_region": "Human Connectome Project",
+      "bps_bio": 0.9,
+      "bps_psycho": 0.07,
+      "bps_social": 0.03,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "structural_brain_differences",
+        "causality_vs_liability"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Cannabis dependence (89 cases, 89 matched controls) was associated with lower fractional anisotropy in several white matter tracts and less gray matter thickness and density in precuneus.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Sibling-pair analysis found support for both causal and graded liability effects of cannabis on precuneus structure.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Regions with higher MAGL expression were more vulnerable to cortical thinning.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Sibling-pair analysis found support for causal and graded liability effects of cannabis on precuneus structure.",
+          "context": "Cause versus predisposition",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-A28AF3BEC8",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "genetics_gwas",
+      "sample_size": 14754,
+      "population_region": "African American and European American participants",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.1,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "shared_genetic_liability"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "In 14,754 participants, three independent regions reached genome-wide significance for DSM-IV cannabis dependence criterion count, including variants in SLC35G1 and CSMD1.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "There was evidence of genome-level pleiotropy between cannabis dependence and major depressive disorder and association with schizophrenia risk genes.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Major depressive disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Genome-level pleiotropy with cannabis dependence; not a co-occurrence rate."
+        },
+        {
+          "condition_name": "Schizophrenia",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Association with SNPs in schizophrenia risk genes; not a co-occurrence rate."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "at present no well-established specific genetic risk factors for CAD have been elucidated",
+          "context": "State of genetic evidence before the study",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-527384B8C2",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 51756,
+      "population_region": "unknown",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.3,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "bipolar_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "The prevalence of cannabis use among patients with bipolar disorder was 24% (95% CI 18-29; k = 35; n = 51,756).",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Cannabis use in bipolar disorder was associated with being younger, male and single, fewer years of education and earlier onset of affective symptoms.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Bipolar disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": 24.0,
+          "note": "24% is the prevalence of cannabis USE among patients with bipolar disorder, not of cannabis use disorder."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "cannabis use present in almost one-quarter of patients with BD",
+          "context": "Cannabis use in bipolar disorder",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-218BA30FCD",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": 156,
+      "population_region": "unknown",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.15,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "agonist_substitution",
+        "null_primary_outcome"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In 156 cannabis-dependent adults, two weeks of abstinence at the end of maintenance did not differ between dronabinol (17.7%) and placebo (15.6%).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Dronabinol improved treatment retention (77% vs 61%) and withdrawal symptoms.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "This is the first trial using an agonist substitution strategy for treatment of cannabis dependence.",
+          "context": "Agonist substitution strategy",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8A33284439",
+      "diagnosis_id": "cannabis_use_disorder",
+      "run_id": "survey_cannabis_use",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "sociology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 290,
+      "population_region": "United States",
+      "bps_bio": 0.15,
+      "bps_psycho": 0.5,
+      "bps_social": 0.35,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "self_medication",
+        "legal_context"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Of 290 young adult users, seventy-six percent endorsed using cannabis to reduce problems such as anxiety, sleep, depression, pain and loneliness.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Lower CUDIT-R scores, withdrawal, living where cannabis was illegal and being female were associated with higher rates of self-medication.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "These results suggest widespread self-medication among young adults with likely CUD and underscore the complexity of their cannabis use.",
+          "context": "Self-medication",
+          "verified": true
+        }
+      ],
+      "model_used": "gemini-workbench",
+      "prompt_version": "ext-v1"
+    }
+  ]
 }

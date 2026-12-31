@@ -1,0 +1,122 @@
+{
+  "diagnosis_id": "oppositional_defiant_disorder",
+  "base": {
+    "diagnosis_id": "oppositional_defiant_disorder",
+    "run_id": "survey_oppositional",
+    "overall_score": 91.4,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 198,
+      "citations_valid": 198,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 59,
+      "quotes_verified": 59,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 13,
+      "missing_disciplines": [
+        "sociology",
+        "history_of_psychiatry",
+        "phenomenology",
+        "lived_experience"
+      ],
+      "full_text_ratio": 0.068
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "A focus on parenting can overlook poverty and discrimination, though these shape who completes treatment [P-9EEA1A5199].",
+          "cited_paper_id": "P-9EEA1A5199",
+          "verdict": "overstated",
+          "note": "In the developmental psychology perspective. The study found socioeconomic status and minority group membership associated with non-completion in 86 families. It did not measure discrimination, and the barriers it did measure were unrelated to attendance. The treatment takeaway words the same finding correctly."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "maternal positive regard predicted a decrease in ODD symptoms from preschool to school age [P-5DB74C2C6C]",
+          "cited_paper_id": "P-5DB74C2C6C",
+          "verdict": "partially_supported",
+          "note": "Direction and age span are right, but the sample was 138 five-year-olds selected for elevated ADHD symptoms. The hub drops this in the developmental perspective and again in the family theory ('in 138 children'), so a finding from an at-risk ADHD group reads as general."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "lifetime prevalence in the same survey was estimated at 10.2%, which sits uneasily with the claim of low prevalence, and onset was recalled in adulthood [P-5A70FAA51E]",
+          "cited_paper_id": "P-5A70FAA51E",
+          "verdict": "partially_supported",
+          "note": "The 10.2% figure and the recall caveat match. The inference is weak: a lifetime figure accumulates cases across all of childhood and is expected to exceed prevalence at any one time, such as the 3 to 5% in P-B419F7DDF1. The two are not in direct conflict."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "In children with ADHD, success on combined ADHD and ODD symptoms was 68% for combined treatment, 56% for medication, 34% for behavioural treatment and 25% for community comparison [P-E3B99861FE]",
+          "cited_paper_id": "P-E3B99861FE",
+          "verdict": "supported",
+          "note": "All four rates match the quote and the ADHD population is stated. The earlier selective reporting is fixed here, in the overview and in the psychopharmacology perspective."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "a twin study found a general ODD factor beside the two specific ones [P-0EA2B5A527]",
+          "cited_paper_id": "P-0EA2B5A527",
+          "verdict": "supported",
+          "note": "Matches the bifactor result: the general factor related to all five external dimensions, irritability only to depression/dysthymia and generalised anxiety, defiance only to ADHD dimensions and conduct disorder. The 'not one thing' wording is gone."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "Youth self-report is less dependable: measurement invariance and scale consistency held for parent report but not consistently for youth report [P-9F8DBC9466].",
+          "cited_paper_id": "P-9F8DBC9466",
+          "verdict": "supported",
+          "note": "Now follows the paper's quote and no longer presents a within-informant reliability problem as disagreement between informants."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "Burke and colleagues hold that ODD does not erroneously medicalise normal behaviour and that dismissing it may keep suffering families from treatment [P-96687996B3].",
+          "cited_paper_id": "P-96687996B3",
+          "verdict": "supported",
+          "note": "Both parts match the quotes. However, the hub holds direct evidence on this dispute and does not use it: in P-549C7E634A, clinicians using DSM-5 more often applied diagnoses to developmentally normative irritability."
+        },
+        {
+          "module_id": "mainstream_vs_fringe",
+          "claim": "is ascribed disproportionately to Black, Hispanic and Indigenous children [P-134C5CA07B]",
+          "cited_paper_id": "P-134C5CA07B",
+          "verdict": "supported",
+          "note": "Matches the digest as the author's contention. It is attributed, labelled heterodox, identified as a preprint and set beside separate evidence of unequal diagnosis (P-F62B2E8D26), with the caution that disparity alone does not invalidate the category."
+        }
+      ],
+      "disciplinary_balance_score": 85.0,
+      "disciplinary_balance_note": "All four approaches are heard, every discipline figure matches the analytics, and the absence of history, phenomenology and children's own accounts is stated openly. Two gaps remain: the ADHD-heavy papers shift the split more than the hub implies (about 27.8/39.0/33.2 without them), and the Ugandan setting of the 636-child family group trial is never mentioned.",
+      "fringe_fairness_score": 88.0,
+      "fringe_fairness_note": "The antiracist critique and the defence of the diagnosis are both given in their own terms, with evidence and limits on each side, and the cannabis protocol is correctly treated as having no results. The defence is slightly undercut by setting a lifetime prevalence against a claim about current prevalence.",
+      "tier_consistency_score": 84.0,
+      "tier_consistency_note": "The overview, takeaways, perspectives and theories agree with each other and with the analytics, and all earlier caveats and flagged claims were addressed. What remains is loss of sample context when findings move from the digest into perspectives and theories (P-5DB74C2C6C, P-9EEA1A5199)."
+    },
+    "flagged_caveats": [
+      "Overstated claim, developmental psychology perspective. Replace 'A focus on parenting can overlook poverty and discrimination, though these shape who completes treatment [P-9EEA1A5199].' with 'A focus on parenting can overlook social position: in 86 families, socioeconomic status and minority group membership were the only factors significantly associated with not completing parent training [P-9EEA1A5199].'",
+      "Missing sample context. In the developmental perspective and the family theory, say that the 138 children in P-5DB74C2C6C had elevated ADHD symptoms. This paper should also join the 'about eight' papers centred on ADHD or autism.",
+      "Prevalence comparison, theory 'ODD as a valid, distinct disorder'. Replace 'which sits uneasily with the claim of low prevalence, and onset was recalled in adulthood [P-5A70FAA51E]' with 'a cumulative figure that is not directly comparable with the low prevalence claimed at any one age, and onset was recalled in adulthood [P-5A70FAA51E]'.",
+      "Omission: disruptive mood dysregulation disorder (DMDD) is never mentioned, although DSM-5 and ICD-11 differ on whether severe irritability belongs to it or to ODD. P-549C7E634A found that clinicians using DSM-5 largely failed to apply DMDD when appropriate and more often diagnosed developmentally normative irritability. Add both to nosology_heterogeneity, and the second to controversy_fault_lines.",
+      "The multiple family group trial (P-B998D40C44) was carried out in Uganda, according to its title. State this in treatment_landscape and cross_cultural_demographic, since it is important counter-evidence to a 90.3% WEIRD corpus.",
+      "P-4A39C9EAE4: the strongest odds ratio (3.59) comes from a cohort that shrank from about 8,000 pairs at age 7 to 4,000 at age 15. The hub notes that it is observational and parent-reported but not the attrition.",
+      "P-CECDFBC2A9, P-9C9896CFE0 and P-F4ACED95E0 are extracted but never cited. The first gives school outcomes (for example grade retention, OR 4.0, for conduct disorder or ODD without ADHD), and the third links ODD symptoms at age 8 to borderline symptoms at age 14 in girls."
+    ],
+    "limitations": [
+      "Digest entries for scouted papers rest on scout-written summaries, not the authors' abstracts, including both papers behind the antiracist critique.",
+      "Only 5 of the 44 extracted papers were read in full text; P-971C295D7C and P-EBC8F1F3F7 are citation-level only.",
+      "P-F62B2E8D26 and P-C5008A3729 were not deep-extracted, so the claims on unequal diagnosis and on parents' experience rest on short summaries.",
+      "90.3% of papers with known geography are from WEIRD institutions, and no paper gives children's own accounts.",
+      "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit.",
+      "Sparse catalog representation (<2 papers) in: Sociology, History of Psychiatry, Phenomenology, Lived Experience & Mad Studies.",
+      "Only 6.8% of cataloged papers had open-access full text; remaining papers were extracted from abstracts."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {
+      "synthesis": "claude-opus-5-6",
+      "audit": "claude-opus-5-6"
+    },
+    "audited_at": "2026-12-31T13:01:29.965367+00:00"
+  },
+  "tiers": {}
+}

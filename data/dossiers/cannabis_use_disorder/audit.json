@@ -1,0 +1,121 @@
+{
+  "diagnosis_id": "cannabis_use_disorder",
+  "base": {
+    "diagnosis_id": "cannabis_use_disorder",
+    "run_id": "survey_cannabis_use",
+    "overall_score": 95.2,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 228,
+      "citations_valid": 228,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 42,
+      "quotes_verified": 42,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 12,
+      "missing_disciplines": [
+        "cognitive_psychology",
+        "developmental_psychology",
+        "history_of_psychiatry",
+        "phenomenology",
+        "lived_experience"
+      ],
+      "full_text_ratio": 0.073
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "interdisciplinary_interfaces",
+          "claim": "Cannabis use, which is not the same as CUD, was present in 24% (95% CI 18-29) of patients with bipolar disorder [P-527384B8C2].",
+          "cited_paper_id": "P-527384B8C2",
+          "verdict": "supported",
+          "note": "Previously overstated, now fixed. The figure and interval match, and the sentence says plainly that use is not the disorder."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "Few studies measured the disorder itself: both adolescent studies that did found an increase, the one young adult study found no change, and most studies had risk of bias [P-4AC52FFBBF].",
+          "cited_paper_id": "P-4AC52FFBBF",
+          "verdict": "supported",
+          "note": "Matches the digest on all three points and fills the gap identified in the first audit."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "an 82-participant phase 2a trial found 0.48 more abstinent days per week with cannabidiol 400 mg (0.15 to 0.82), while the 800 mg estimate included no effect (0.27, -0.09 to 0.64) and 200 mg was dropped as inefficacious [P-4C56F6B397]; replication is needed.",
+          "cited_paper_id": "P-4C56F6B397",
+          "verdict": "supported",
+          "note": "All doses, estimates and intervals match. The sentence could add that the comparison is with placebo."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "rTMS did not significantly change craving, its primary outcome, in 72 participants [P-5218193927].",
+          "cited_paper_id": "P-5218193927",
+          "verdict": "supported",
+          "note": "The null primary outcome is now stated. The digest also reports a favourable secondary outcome (0.72 fewer days of use per week, p=0.02) and an imprecise abstinence result, so the trial is inconclusive, not a refutation."
+        },
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "greater daily THC quantity predicted more criteria and higher odds of mild, moderate and severe disorder [P-5B60D10DD5].",
+          "cited_paper_id": "P-5B60D10DD5",
+          "verdict": "supported",
+          "note": "Matches the digest for 4134 daily consumers. The added sentence that screening accuracy does not validate the diagnosis also resolves an earlier caveat."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Genome-wide significant loci also differed by ancestry, with 22 found in European samples and 2 each in African and East Asian samples [P-00AFE4BA7C]; unequal sample sizes may explain part of that gap.",
+          "cited_paper_id": "P-00AFE4BA7C",
+          "verdict": "partially_supported",
+          "note": "The counts match, but the one locus found in admixed American ancestries is left out. The sample-size explanation is reasonable but is the hub's own, since the digest does not give it."
+        },
+        {
+          "module_id": "historical_trajectory",
+          "claim": "in 1996 it was reported by almost 16% of more frequent users [P-CA030FC465]",
+          "cited_paper_id": "P-CA030FC465",
+          "verdict": "supported",
+          "note": "Matches the digest: almost 16% of the more frequent users among 5611 people interviewed. It is a self-reported history, not a clinical assessment."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "In 119 volunteers who had recovered, natural and treatment-assisted recovery were largely similar in process, and moderation was considered alongside abstinence [P-1337A55656].",
+          "cited_paper_id": "P-1337A55656",
+          "verdict": "supported",
+          "note": "Matches the digest, and self-selection is disclosed. The digest text is a scout-written summary, so the authors' own wording was not available to check."
+        }
+      ],
+      "disciplinary_balance_score": 87.0,
+      "disciplinary_balance_note": "Legal, critical, sociological and recovery perspectives are used to challenge the clinical account, and the disciplines without an entry are now named, as are the missing phenomenology and developmental literatures. The 98.0% WEIRD share is prominent, but the hub does not say that much of its legal, critical and lived-experience evidence was available only as scout-written summaries.",
+      "fringe_fairness_score": 89.0,
+      "fringe_fairness_note": "The net-widening critique and the self-medication account are stated fairly, tested against contrary data, and kept apart from denial of the disorder. The self-medication theory now reports that lower CUDIT-R scores went with more self-medication, which removes the one-sidedness found in the first audit.",
+      "tier_consistency_score": 87.0,
+      "tier_consistency_note": "The biopsychosocial splits, denominators, cohesion, index and WEIRD figures match the analytics, citation arrays match the inline tags, and all first-audit corrections are present. One citation in the genetics entry does not support its sentence, and the link between potency and psychosis never reaches the 11 takeaways."
+    },
+    "flagged_caveats": [
+      "Unsupported citation, genetics perspective. The digest links smoking to a possible effect of CUD liability on lung cancer, not to genetic correlations, and says nothing about diagnostic practice. Replace 'Genetic correlation can reflect shared causes, diagnostic practice or smoking [P-00AFE4BA7C], and does not predict an individual's outcome.' with 'Genetic correlation does not settle causation or predict an individual's outcome, and one possible effect of CUD liability, on lung cancer, still needs disentangling from cigarette smoking [P-00AFE4BA7C].'",
+      "Omission from the takeaways: higher-potency cannabis was associated with increased risk of psychosis and CUD across 20 studies [P-EAAB897024]. This clinically important finding appears only in the theories and the psychiatry entry. Add it to interdisciplinary_interfaces or nosology_heterogeneity.",
+      "Partially supported claim, cross_cultural_demographic. Replace 'with 22 found in European samples and 2 each in African and East Asian samples [P-00AFE4BA7C]' with 'with 22 found in European, 2 each in African and East Asian, and 1 in admixed American samples [P-00AFE4BA7C]'",
+      "Figures for DSM-IV cannabis dependence, DSM-IV abuse and DSM-5 CUD are not interchangeable. The 33% risk among young frequent users concerns dependence [P-4DE89C2B69], and the 2016 genetic study used DSM-IV criterion counts [P-A28AF3BEC8].",
+      "Seven cited papers are known only through scout-written summaries, not the authors' own wording [P-1337A55656] [P-1CEE18D66D] [P-3BED0F860C] [P-1133FEF097] [P-652492FA3F] [P-D992C1F8B2] [P-1B962D4DE4]. The hub does not disclose this, although they carry most of its legal and lived-experience argument.",
+      "The motivational interviewing result is for adults only [P-A562C397C4]. The review also covered 16 adolescent studies, whose result is not in the packet, so the hub should not be read as evidence on treatment for young people."
+    ],
+    "limitations": [
+      "Same-model audit: the packet names claude-opus-5-6 as drafter, and Claude also wrote the first audit and the repair. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved, so these scores should be read cautiously.",
+      "Claims were checked against the digest only, not the original papers. Only 2 of the 44 deep extractions used full text.",
+      "The racial-disparity study cited for net-widening was not deep-extracted, so only its abstract-level description could be checked [P-FF6FC9C536].",
+      "98.0% of the 254 papers with known geography are from WEIRD settings and 158 are from the United States, so claims about law, race and markets may not transfer elsewhere.",
+      "Sparse catalog representation (<2 papers) in: Cognitive Psychology & Science, Developmental Psychology, History of Psychiatry, Phenomenology, Lived Experience & Mad Studies.",
+      "Only 7.3% of cataloged papers had open-access full text; remaining papers were extracted from abstracts."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {
+      "synthesis": "claude-opus-5-6",
+      "audit": "claude-opus-5-6"
+    },
+    "audited_at": "2026-12-31T13:01:32.582358+00:00"
+  },
+  "tiers": {}
+}

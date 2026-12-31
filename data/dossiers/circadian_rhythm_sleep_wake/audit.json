@@ -1,0 +1,124 @@
+{
+  "diagnosis_id": "circadian_rhythm_sleep_wake",
+  "base": {
+    "diagnosis_id": "circadian_rhythm_sleep_wake",
+    "run_id": "survey_circadian_rh",
+    "overall_score": 91.0,
+    "grade": "A",
+    "mechanical": {
+      "citations_total": 180,
+      "citations_valid": 180,
+      "invalid_citation_ids": [],
+      "citation_pass_rate": 1.0,
+      "quotes_total": 56,
+      "quotes_verified": 56,
+      "quote_pass_rate": 1.0,
+      "all_modules_present": true,
+      "missing_modules": [],
+      "all_tiers_present": true,
+      "disciplinary_coverage_count": 11,
+      "missing_disciplines": [
+        "sociology",
+        "anthropology",
+        "history_of_psychiatry",
+        "phenomenology",
+        "bioethics_law",
+        "critical_psychiatry"
+      ],
+      "full_text_ratio": 0.085
+    },
+    "epistemic": {
+      "claim_spot_checks": [
+        {
+          "module_id": "validity_state_of_research",
+          "claim": "Yet 43% of 182 clinically diagnosed DSPD patients showed no circadian delay by melatonin onset [P-CBF07692C0], so the diagnosis and the mechanism do not fully coincide.",
+          "cited_paper_id": "P-CBF07692C0",
+          "verdict": "partially_supported",
+          "note": "The percentages match, but the paper measured misalignment between melatonin onset and the patient's own desired bedtime, not delay against a normal clock. The hub also never reports the paper's other main result, that patients with misalignment had more depressive symptoms and greater severity, which favours the clock model."
+        },
+        {
+          "module_id": "cross_cultural_demographic",
+          "claim": "Occupation and disability also shape risk: pooled shift work disorder prevalence among nurses was 45.5% (95% CI 39.2–51.8%) [P-578C99409E], and CRSWD affected 33.1% of 157 visually impaired Japanese participants [P-0B82E75E76].",
+          "cited_paper_id": "P-0B82E75E76",
+          "verdict": "overstated",
+          "note": "Both figures are right. Neither shows that occupation or disability shapes risk: the visual impairment study is a prevalence estimate within one group, with no sighted comparison, and nurses are a population selected for shift work. Two prevalence figures are presented as a causal statement."
+        },
+        {
+          "module_id": "biopsychosocial_balance",
+          "claim": "This matters because the social environment helps to define the problem. Quick shift changes carried the largest reported risk for shift work disorder in that nursing meta-analysis [P-578C99409E], and DSPD was more prevalent in deprived areas [P-D147C5A808].",
+          "cited_paper_id": "P-D147C5A808",
+          "verdict": "partially_supported",
+          "note": "In the overview. Both findings match the digest, but they are associations with who is affected. They do not show that the social environment defines the disorder, which is the claim they are placed under. The support for a definitional role is in P-37F39A7452 and P-4B1DEB802C."
+        },
+        {
+          "module_id": "treatment_landscape",
+          "claim": "The 2015 guideline endorses, at second-tier confidence, timed melatonin for several groups and light therapy for advanced phase disorder, for delayed phase disorder in youth and for elderly people with dementia; in that last group it recommends against melatonin and sleep-promoting medication [P-626875F6A1].",
+          "cited_paper_id": "P-626875F6A1",
+          "verdict": "supported",
+          "note": "Matches the guideline summary, and the earlier omission of light therapy is repaired here, in the overview and in the theory section."
+        },
+        {
+          "module_id": "lived_experience_epistemic",
+          "claim": "Nine young people with DSPD described coping with varied challenges as their central experience [P-37F39A7452].",
+          "cited_paper_id": "P-37F39A7452",
+          "verdict": "supported",
+          "note": "Follows the core theme in the digest. The authors' framing against conventional norms is now attributed to the authors in the overview, the perspective and the theory, which resolves the earlier misattribution."
+        },
+        {
+          "module_id": "controversy_fault_lines",
+          "claim": "another article holds that medicine has neglected these disorders and that stigma, justice and accommodation belong in care [P-7BD40D1131]",
+          "cited_paper_id": "P-7BD40D1131",
+          "verdict": "supported",
+          "note": "Matches the digest and is no longer presented as a critique of medicalisation. The hub states that this argument and P-9A650A3D53 run in different directions."
+        },
+        {
+          "module_id": "nosology_heterogeneity",
+          "claim": "ICSD-3 criteria were associated with lower prevalence than ICSD-2 in one meta-analysis (26.5% pooled across 29 studies) [P-FF709E34AA], but gave higher prevalence among nurses (40.2% against 32.9%, with 54.2% on scales and questionnaires and 45.5% pooled) [P-578C99409E]",
+          "cited_paper_id": "P-578C99409E",
+          "verdict": "supported",
+          "note": "All six figures match, and the conflict between the two meta-analyses is stated openly here and in the epidemiology perspective. The hub offers no explanation, which is honest given the text available."
+        },
+        {
+          "module_id": "evidence_quality_replication",
+          "claim": "a PER3 association rested on 23 patients [P-795A231AF6], and a PER2 variant reached P = 0.026 after six variants were tested [P-42FED2F8BE]",
+          "cited_paper_id": "P-42FED2F8BE",
+          "verdict": "supported",
+          "note": "Both details match and the caution is fair. The genetics blind spot that 'case groups are small' does not fit this PER2 study, which had 236 patients and 1,436 controls."
+        }
+      ],
+      "disciplinary_balance_score": 83.0,
+      "disciplinary_balance_note": "The biological tilt (59.1%) is stated plainly, every discipline figure matches the analytics, and the reasons for having no history or philosophy perspective are now given. Coverage by disorder is less even: four extracted papers bear on non-24-hour rhythms, yet no takeaway mentions tasimelteon or the 26.8% rate of non-24-hour or irregular types among visually impaired people.",
+      "fringe_fairness_score": 87.0,
+      "fringe_fairness_note": "The mouse study of a traditional formula is described accurately and given no clinical weight, and the two social critiques are now separated and represented fairly. The challenge to the clock model is slightly favoured, because the evidence that misaligned patients are more severely affected is left out.",
+      "tier_consistency_score": 83.0,
+      "tier_consistency_note": "The overview, takeaways, perspectives and theories agree with the analytics, and all earlier caveats and flagged claims were addressed. The hub is less careful where it links findings to an argument, as with 'shape risk' and 'helps to define the problem', and it repeats the simplified reading of the 43% figure in four places."
+    },
+    "flagged_caveats": [
+      "Overstated claim, cross_cultural_demographic. Replace 'Occupation and disability also shape risk: pooled shift work disorder prevalence among nurses was 45.5% (95% CI 39.2–51.8%) [P-578C99409E], and CRSWD affected 33.1% of 157 visually impaired Japanese participants [P-0B82E75E76].' with 'High prevalence is reported in particular groups, without a comparison group in either estimate: 45.5% of nurses for shift work disorder (95% CI 39.2–51.8%) [P-578C99409E], and 33.1% of 157 visually impaired Japanese participants for any CRSWD, mostly non-24-hour or irregular types [P-0B82E75E76].'",
+      "Partially supported claim, validity_state_of_research. Replace 'showed no circadian delay by melatonin onset [P-CBF07692C0]' with 'showed no misalignment between melatonin onset and their desired bedtime, although those who did had more depressive symptoms and greater severity [P-CBF07692C0]'. Make the matching change in the overview and in the misalignment and insomnia-process theories, where 'no measured delay' and 'absent circadian delay' go beyond the measure used.",
+      "Overview. Replace 'This matters because the social environment helps to define the problem.' with 'This matters because social conditions are associated with who is affected.'",
+      "Treatment gap. treatment_landscape should say that tasimelteon was the only melatonin agonist approved for a circadian disorder (non-24) as of a 2016 review [P-7B546ED9CD], and that the two phase 3 trials in totally blind people have no numerical results in the text available [P-06C55BFA98]. This now appears only in the psychopharmacology perspective.",
+      "The melatonin meta-analysis pooled 5 trials with 91 adults and 4 trials with 226 children, so about seven in ten participants were children [P-3935231BE7]. The hub does not say so.",
+      "The associations in P-0B82E75E76 (no light perception, unemployment, living alone) come from a cross-sectional telephone survey, according to its abstract, so unemployment may be a result as well as a cause. The hub also omits the association with hypnotic use.",
+      "Seven extracted papers are never cited (P-E996389A03, P-9AA9D619EB, P-F7813F6EC8, P-47057DD4EA, P-8D69E2DCF5, P-270D3DE67A, P-AD83796AA9). Three of them are citation-level records, which the hub should count among its evidence limits because they still feed the 59.1/20.3/20.6 split."
+    ],
+    "limitations": [
+      "Digest entries for scouted papers rest on scout-written summaries, and six extracted papers are citation-level records with no abstract read, including the only source for the insomnia-process theory (P-3C7D42C330).",
+      "Only 4 of the 44 extracted papers were read in full text.",
+      "The evidence is concentrated on delayed sleep and shift work, so conclusions should not be extended to advanced, irregular or non-24-hour types.",
+      "83.8% of papers with known geography are from WEIRD institutions; no anthropology, phenomenology or critical psychiatry paper was surveyed.",
+      "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit.",
+      "Sparse catalog representation (<2 papers) in: Sociology, Anthropology & Cross-Cultural, History of Psychiatry, Phenomenology, Bioethics & Mental Health Law, Critical Psychiatry.",
+      "Only 8.5% of cataloged papers had open-access full text; remaining papers were extracted from abstracts."
+    ],
+    "auto_repaired": true,
+    "total_cost_usd": 0.0,
+    "stage_costs": {},
+    "models_used": {
+      "synthesis": "claude-opus-5-6",
+      "audit": "claude-opus-5-6"
+    },
+    "audited_at": "2026-12-31T13:01:31.833057+00:00"
+  },
+  "tiers": {}
+}

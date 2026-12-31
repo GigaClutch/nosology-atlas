@@ -1,0 +1,209 @@
+{
+  "diagnosis_id": "specific_learning_disorder",
+  "run_id": "survey_specific_lea",
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats SLD as a neurodevelopmental diagnosis; Shaywitz's classic account defines dyslexia as unexpected reading difficulty despite adequate intelligence, motivation and schooling [P-550F506EC2]. It sets the condition within a medical framework. (98 surveyed; 2 deep-extracted: 52.5% bio, 35.0% psycho, 12.5% social.)",
+      "primary_methods": "Diagnostic criteria, clinical reviews and descriptions of co-occurring illness.",
+      "blind_spots": "'Unexpected' presupposes a judgement about what schooling and ability should produce, which the clinic cannot test alone. One of the two extracted papers concerns depression in people with autism and learning disability in the broader UK sense, not SLD [P-F29BC803D5].",
+      "key_citations": [
+        "P-550F506EC2",
+        "P-F29BC803D5"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience looks for structural or functional brain differences behind reading failure, such as the planar asymmetries reported in a small MRI study of dyslexia [P-56015C3626]. Cross-script imaging complicates a single-signature view by tying the affected region to the writing system [P-4C783FB505]. (33 surveyed; 2 deep-extracted: 92.5% bio, 7.5% psycho, 0.0% social.)",
+      "primary_methods": "Structural MRI and functional imaging, usually comparing small groups.",
+      "blind_spots": "Group differences cannot show whether anatomy causes poor reading or how schooling contributes. The two deep-extracted papers date from 1986 and 1993, so they do not represent current imaging.",
+      "key_citations": [
+        "P-56015C3626",
+        "P-4C783FB505"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics sees learning disabilities as largely the low end of continuous traits influenced by 'generalist' genes [P-12E396712A]. Large-scale association work identified 42 loci for self-reported dyslexia, 27 of them not previously tied to cognitive traits [P-B543DF4BEF]. (19 surveyed; 3 deep-extracted: 86.7% bio, 9.3% psycho, 4.0% social.)",
+      "primary_methods": "Quantitative genetics, genome-wide association and chromosomal microarray.",
+      "blind_spots": "A diagnosis reported by the participant also reflects who had access to assessment, which genotyping cannot reveal. One extracted paper concerns learning disability in the UK sense rather than SLD [P-F999483550].",
+      "key_citations": [
+        "P-12E396712A",
+        "P-B543DF4BEF",
+        "P-F999483550"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology studies the emotional, social and instructional side of learning difficulties, finding raised internalising (g = 0.36) and externalising problems (g = 0.42) in children with language and learning disorders [P-B84EC22EA0]. It also tests which components of teaching help [P-C87D04E6B5]. (13 surveyed; 5 deep-extracted: 15.0% bio, 61.0% psycho, 24.0% social.)",
+      "primary_methods": "Meta-analysis, rating scales and controlled intervention studies.",
+      "blind_spots": "Averaged effects say little about classroom resources or who is referred. Evidence on self-concept and socioeconomic status was inconclusive in the co-occurrence meta-analysis [P-B84EC22EA0].",
+      "key_citations": [
+        "P-B84EC22EA0",
+        "P-C87D04E6B5"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology locates SLD in specific academic skills and the processes beneath them, describing reading, mathematics and writing disabilities as spectrum disorders [P-58C73A4460]. Working memory and mathematical anxiety are named as contributors to dyscalculia [P-372A2EBB83]. (22 surveyed; 5 deep-extracted: 23.8% bio, 55.6% psycho, 20.6% social.)",
+      "primary_methods": "Cognitive testing, skill-based reviews and classroom-linked models.",
+      "blind_spots": "The field is heavily cited by others but mostly cites itself (self-citation rate 0.778), so debates about labelling and inequality may not reach it. Two of its extracted papers add little on SLD: one covers simulation in higher education [P-7C40EB746B] and one was available by title only [P-582D1D27E8].",
+      "key_citations": [
+        "P-58C73A4460",
+        "P-372A2EBB83",
+        "P-7C40EB746B",
+        "P-582D1D27E8"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental psychology asks how learning difficulties emerge and whether they differ from ordinary low achievement. Findings point both to a specific number-sense deficit [P-57A549598D] and to deficits partly or fully mediated by working memory or processing speed [P-F8B939BB51]. (24 surveyed; 4 deep-extracted: 36.2% bio, 52.5% psycho, 11.3% social.)",
+      "primary_methods": "School-age cohorts and cognitive task batteries with achievement cut-offs.",
+      "blind_spots": "Percentile cut-offs create the group being explained, and affected groups were small (10 and 15 children). Excluding high-poverty schools, as one study did, hides the setting where need may be greatest [P-57A549598D].",
+      "key_citations": [
+        "P-57A549598D",
+        "P-F8B939BB51"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology treats SLD as a countable condition whose frequency depends on definition and domain. It reports pooled dyslexia prevalence of 7.10% [P-FCABD43310] and gender patterns that vary by skill: more boys had spelling deficits and more girls arithmetic deficits, with no difference in isolated reading problems [P-DC14132EC7]. (46 surveyed; 2 deep-extracted: 35.0% bio, 50.0% psycho, 15.0% social.)",
+      "primary_methods": "Representative school samples, prevalence surveys and meta-analysis.",
+      "blind_spots": "Counting requires a fixed cut-off, so the arbitrariness of that threshold is easily forgotten. Prevalence figures do not show whether identified children were well taught.",
+      "key_citations": [
+        "P-FCABD43310",
+        "P-DC14132EC7"
+      ]
+    },
+    {
+      "discipline": "sociology",
+      "framing": "Sociology examines how schools allocate the label and with what effects, reading it through educational stratification and the sociology of diagnosis [P-73DDF3DE2F]. Socioeconomic status explained African American and Hispanic disproportionality in one analysis [P-012CDF17F7]. (10 surveyed; 7 deep-extracted: 1.4% bio, 19.3% psycho, 79.3% social.)",
+      "primary_methods": "Secondary analysis of school data, evidence reviews of stigma and theoretical critique.",
+      "blind_spots": "Attention to labelling can leave the child's actual reading or number difficulty underdescribed. Two key constructionist papers were available only at citation level, so their arguments could not be checked [P-EE61767C5A] [P-AB3BA814A7].",
+      "key_citations": [
+        "P-73DDF3DE2F",
+        "P-012CDF17F7",
+        "P-EE61767C5A",
+        "P-AB3BA814A7"
+      ]
+    },
+    {
+      "discipline": "history_of_psychiatry",
+      "framing": "Historians show dyslexia as a concept made by scientists, teachers and campaigners together [P-F84C85B21F]. One study charts the British campaign for political recognition from 1962 and the organisations behind it [P-758EB091C0]. (4 surveyed; 3 deep-extracted: 20.0% bio, 26.7% psycho, 53.3% social.)",
+      "primary_methods": "Archival research and conceptual history.",
+      "blind_spots": "A history of contested recognition does not settle whether the category is valid. All three extracted works involve the same author and centre on dyslexia, leaving mathematics and writing disorders without a history here.",
+      "key_citations": [
+        "P-F84C85B21F",
+        "P-758EB091C0"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Philosophers ask what it means to say that a learning disorder is 'constructed'. Collinson rejects dyslexia as a concept in favour of 'Lexism' [P-C76887A4F6], whereas Anastasiou defends a scientific approach against constructionism [P-47BD480655]. (9 surveyed; 3 deep-extracted: 16.7% bio, 21.7% psycho, 61.6% social.)",
+      "primary_methods": "Conceptual analysis, ordinary language philosophy and thought experiments.",
+      "blind_spots": "Arguments about the concept rarely engage with prevalence or intervention data. General work on social construction supplies tools but does not address SLD in the text available [P-5BCD9B1972].",
+      "key_citations": [
+        "P-C76887A4F6",
+        "P-47BD480655",
+        "P-5BCD9B1972"
+      ]
+    },
+    {
+      "discipline": "critical_psychiatry",
+      "framing": "Critical scholars question whom the category serves. Gibbs and Elliott argue it neither explains reading failure nor guides intervention [P-153ECCA1A6], and Blanchett argues it has privileged White middle-class students [P-C63F3D6795]. (3 surveyed; 2 deep-extracted: 5.0% bio, 20.0% psycho, 75.0% social.)",
+      "primary_methods": "Conceptual critique and analysis of race, class and policy.",
+      "blind_spots": "Critique of the label can understate the practical access it brings. With only two extracted papers, this perspective is thinly sampled.",
+      "key_citations": [
+        "P-153ECCA1A6",
+        "P-C63F3D6795"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "One interpretative phenomenological study examined labelling, disclosure, discrimination and stigma in 29 dyslexic adults, 22 of whom had current or past depressive disorder; the text available does not report its results [P-F5E15A6689]. Another found that people's preferences about dyslexia labels are shaped by experiences of stigma and misrecognition [P-96B43C68DE]. (7 surveyed; 3 deep-extracted: 5.0% bio, 28.3% psycho, 66.7% social.)",
+      "primary_methods": "Biographical interviews and interpretative phenomenological analysis.",
+      "blind_spots": "Samples are small and concern dyslexic adults, so children and people with dyscalculia or writing difficulties are missing. The wider corpus also has gaps: no bioethics or law paper, one in anthropology and two each in public health and psychopharmacology. Phenomenology has four surveyed papers, but the two extracted concern services for other disabilities [P-4FAEACB043] [P-42BB3BACE1], so it has no perspective here.",
+      "key_citations": [
+        "P-F5E15A6689",
+        "P-96B43C68DE",
+        "P-4FAEACB043",
+        "P-42BB3BACE1"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Neurodevelopmental medical model of SLD",
+      "tier": "mainstream_consensus",
+      "core_claim": "SLD is a neurodevelopmental condition best understood within a medical framework. Its classic definition, unexpected difficulty in reading despite adequate intelligence, motivation and schooling, was written for dyslexia only and does not cover writing or mathematics disorders [P-550F506EC2].",
+      "evidence_status": "Supported by a pooled dyslexia prevalence estimate [P-FCABD43310] and by genome-wide loci for self-reported dyslexia [P-B543DF4BEF]. Definitions vary, and biological group findings do not supply a diagnostic test.",
+      "mainstream_response": "A medical framing is mainstream in this corpus, but a 50-year review describes these disabilities as spectrum disorders, and the text available does not show that it adopts the unexpected-impairment definition [P-58C73A4460].",
+      "citations": [
+        "P-550F506EC2",
+        "P-FCABD43310",
+        "P-B543DF4BEF",
+        "P-58C73A4460"
+      ]
+    },
+    {
+      "theory_name": "Generalist genes and dimensional continuity",
+      "tier": "mainstream_consensus",
+      "core_claim": "Most genes that affect one learning disability also affect others, and they are largely the genes behind normal variation in ability [P-12E396712A].",
+      "evidence_status": "Drawn from quantitative genetic research and compatible with frequent co-occurrence across learning domains [P-DC14132EC7]. It explains overlap better than it explains why one child's difficulty is confined to one skill.",
+      "mainstream_response": "The source paper was coded mainstream consensus in this corpus. Its picture of continuity with normal variation sits awkwardly with categorical diagnosis and cut-off scores, a tension the extracted papers do not resolve.",
+      "citations": [
+        "P-12E396712A",
+        "P-DC14132EC7"
+      ]
+    },
+    {
+      "theory_name": "Domain-specific number-sense deficit in dyscalculia",
+      "tier": "active_debate",
+      "core_claim": "Mathematical learning disability reflects imprecision in the approximate number system, not simply low achievement [P-57A549598D].",
+      "evidence_status": "One study of 71 students found this pattern, with only ten meeting criteria. Another found that many deficits were partly or fully mediated by working memory or processing speed [P-F8B939BB51].",
+      "mainstream_response": "Treated as a live hypothesis alongside domain-general accounts that stress working memory and mathematical anxiety [P-372A2EBB83].",
+      "citations": [
+        "P-57A549598D",
+        "P-F8B939BB51",
+        "P-372A2EBB83"
+      ]
+    },
+    {
+      "theory_name": "Social construction of learning disability",
+      "tier": "active_debate",
+      "core_claim": "Learning disability is produced partly by schooling, institutions and social stratification, and labels are distributed along lines of race and class [P-C63F3D6795].",
+      "evidence_status": "Evidence on identification supports a strong socioeconomic role [P-012CDF17F7]. That finding concerns who is identified and does not show that the underlying difficulties are absent.",
+      "mainstream_response": "Defenders of a scientific approach name social constructionism as an external philosophical challenge to the field [P-47BD480655].",
+      "citations": [
+        "P-C63F3D6795",
+        "P-012CDF17F7",
+        "P-47BD480655"
+      ]
+    },
+    {
+      "theory_name": "Dyslexia as a categorical falsehood",
+      "tier": "heterodox_minority",
+      "core_claim": "Dyslexia is a socially constructed category that lacks scientific basis and fails as an explanation of reading failure and as a guide to intervention [P-153ECCA1A6].",
+      "evidence_status": "A conceptual argument, not an empirical test; it gains some support from unclear boundaries with normal variation. Genetic and prevalence research treats the category as usable despite its fuzzy edges [P-B543DF4BEF].",
+      "mainstream_response": "Prevalence and genetic studies in this corpus continue to use the category [P-FCABD43310] [P-B543DF4BEF]; historical work notes that doubts of this kind have accompanied dyslexia since the nineteenth century [P-8AAAE21981].",
+      "citations": [
+        "P-153ECCA1A6",
+        "P-B543DF4BEF",
+        "P-FCABD43310",
+        "P-8AAAE21981"
+      ]
+    },
+    {
+      "theory_name": "Lexism",
+      "tier": "heterodox_minority",
+      "core_claim": "Normative beliefs and practices of literacy, rather than an individual deficit, create dyslexics as an Othered group [P-C76887A4F6].",
+      "evidence_status": "Argued through ordinary language philosophy and a thought experiment, without empirical testing in the text available. Accounts of workplace discrimination show the social harm it highlights but do not test the theory [P-7B30F513A2].",
+      "mainstream_response": "No direct mainstream reply to Lexism was extracted. One systematic review does report that the SLD label can stigmatise, for example by lowering teachers' and parents' educational expectations, but it does not address the theory [P-B1E390C7CD].",
+      "citations": [
+        "P-C76887A4F6",
+        "P-7B30F513A2",
+        "P-B1E390C7CD"
+      ]
+    }
+  ]
+}

@@ -1108,8 +1108,7 @@
       "citation_count": 411,
       "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry",
-        "developmental_psychology"
+        "psychiatry"
       ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "epidemiological_cohort",
@@ -1330,10 +1329,12 @@
       "is_open_access": false,
       "citation_count": 881,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
       "retrieval_track": "mainstream_clinical",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -2271,7 +2272,7 @@
       ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "historical",
-      "canonical_design": "historical",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -3264,7 +3265,10 @@
       "is_open_access": false,
       "citation_count": 281,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience",
+        "genetics"
+      ],
       "retrieval_track": "neurobiology_genetics",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -3911,7 +3915,9 @@
       "is_open_access": false,
       "citation_count": 422,
       "primary_discipline": "cognitive_psychology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -4406,13 +4412,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 350,
-      "primary_discipline": "developmental_psychology",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "developmental_psychology"
       ],
       "retrieval_track": "psychology_therapy",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "systematic_review",
       "author_countries": [
         "US"
       ],
@@ -5094,7 +5100,6 @@
       "citation_count": 244,
       "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "clinical_psychology",
         "psychiatry"
       ],
       "retrieval_track": "social_cultural_historical",
@@ -6193,7 +6198,9 @@
       "is_open_access": true,
       "citation_count": 238,
       "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -6874,10 +6881,10 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2768347/",
       "is_open_access": true,
       "citation_count": 157,
-      "primary_discipline": "epidemiology",
+      "primary_discipline": "genetics",
       "secondary_disciplines": [
-        "genetics",
-        "psychiatry"
+        "epidemiology",
+        "developmental_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "epidemiological_cohort",
@@ -6979,13 +6986,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2880833/",
       "is_open_access": true,
       "citation_count": 147,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "psychiatry",
+        "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7057,13 +7065,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3064931/",
       "is_open_access": true,
       "citation_count": 146,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -7097,14 +7105,14 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2737612/",
       "is_open_access": true,
       "citation_count": 145,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
-        "cognitive_psychology",
+        "neuroscience",
         "developmental_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -7373,7 +7381,7 @@
       "citation_count": 328,
       "primary_discipline": "developmental_psychology",
       "secondary_disciplines": [
-        "psychiatry"
+        "clinical_psychology"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
@@ -7447,13 +7455,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 254,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "neuroscience",
       "secondary_disciplines": [
-        "neuroscience"
+        "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "neuroimaging",
       "author_countries": [
         "GB"
       ],
@@ -7681,13 +7689,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 150,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "psychiatry"
       ],
       "retrieval_track": "philosophy_epistemology",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "systematic_review",
       "author_countries": [],
       "referenced_work_ids": [],
       "abstract": "Child and adult general population studies of psychiatric disorder were systematically reviewed for data on the co-occurrence of conduct disorder and its adult outcomes with depressive and anxiety disorders. For both sexes, both depressive and anxiety disorders co-occurred with conduct disorder (and its adult outcomes) far more than expected by chance in childhood, adolescence, and adulthood. Most women with conduct disorder and an antisocial adult outcome also developed a depressive or anxiety disorder by early adulthood. For both sexes, increasing severity of antisocial behavior was associated with an increasing risk of an emotional disorder. Age and sex affected the rates of co-occurrence. Possible reasons for this co-occurrence and implications for classification and the nature of conduct disorder are discussed.",
@@ -7836,10 +7844,13 @@
       "is_open_access": true,
       "citation_count": 36,
       "primary_discipline": "epidemiology",
-      "secondary_disciplines": [],
+      "secondary_disciplines": [
+        "public_health",
+        "sociology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "CA"
       ],
@@ -7985,9 +7996,9 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8233559/",
       "is_open_access": true,
       "citation_count": 19,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "epidemiology"
+        "psychiatry"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "meta_analysis",
@@ -8096,14 +8107,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125342/",
       "is_open_access": true,
       "citation_count": 15,
-      "primary_discipline": "neuroscience",
+      "primary_discipline": "epidemiology",
       "secondary_disciplines": [
-        "psychiatry",
-        "epidemiology"
+        "developmental_psychology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -8173,13 +8183,10 @@
       "is_open_access": true,
       "citation_count": 50,
       "primary_discipline": "genetics",
-      "secondary_disciplines": [
-        "neuroscience",
-        "psychiatry"
-      ],
+      "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "genetics_gwas",
-      "canonical_design": "genetics_gwas",
+      "canonical_design": "review_or_commentary",
       "author_countries": [
         "US"
       ],
@@ -8366,8 +8373,10 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8252214/",
       "is_open_access": true,
       "citation_count": 13,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
       "canonical_design": "review_or_commentary",
@@ -8445,10 +8454,9 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554986/",
       "is_open_access": true,
       "citation_count": 12,
-      "primary_discipline": "epidemiology",
+      "primary_discipline": "psychopharmacology",
       "secondary_disciplines": [
-        "psychiatry",
-        "psychopharmacology"
+        "epidemiology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "epidemiological_cohort",
@@ -8647,7 +8655,7 @@
       "secondary_disciplines": [],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "qualitative",
       "author_countries": [
         "DE"
       ],
@@ -8682,8 +8690,11 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7576822/",
       "is_open_access": true,
       "citation_count": 9,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "qualitative",
       "canonical_design": "qualitative",
@@ -8722,11 +8733,11 @@
       "citation_count": 90,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "clinical_psychology"
       ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -9334,11 +9345,13 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310683/",
       "is_open_access": true,
       "citation_count": 64,
-      "primary_discipline": "sociology",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
       "retrieval_track": "critical_lived_heterodox",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [],
       "referenced_work_ids": [
         "PMID:15756910",
@@ -9645,7 +9658,7 @@
       "citation_count": 496,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "epidemiology"
       ],
       "retrieval_track": "epidemiology_public_health",
       "study_type_hint": "review_or_commentary",
@@ -10182,9 +10195,9 @@
       "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1925185/",
       "is_open_access": true,
       "citation_count": 204,
-      "primary_discipline": "psychopharmacology",
+      "primary_discipline": "clinical_psychology",
       "secondary_disciplines": [
-        "clinical_psychology"
+        "psychopharmacology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "rct",
@@ -10442,7 +10455,7 @@
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -11206,11 +11219,13 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 325,
-      "primary_discipline": "psychiatry",
-      "secondary_disciplines": [],
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "US"
       ],
@@ -11729,11 +11744,11 @@
       "citation_count": 210,
       "primary_discipline": "psychiatry",
       "secondary_disciplines": [
-        "developmental_psychology"
+        "epidemiology"
       ],
       "retrieval_track": "social_cultural_historical",
       "study_type_hint": "qualitative",
-      "canonical_design": "qualitative",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "GB"
       ],
@@ -11965,14 +11980,14 @@
       "open_access_url": "",
       "is_open_access": false,
       "citation_count": 47,
-      "primary_discipline": "psychiatry",
+      "primary_discipline": "cognitive_psychology",
       "secondary_disciplines": [
-        "cognitive_psychology",
-        "developmental_psychology"
+        "psychiatry",
+        "neuroscience"
       ],
       "retrieval_track": "broad_landscape",
       "study_type_hint": "review_or_commentary",
-      "canonical_design": "review_or_commentary",
+      "canonical_design": "epidemiological_cohort",
       "author_countries": [
         "DE"
       ],
@@ -12021,7 +12036,2927 @@
       "relevance_score": 34.0,
       "relevance_tier": "peripheral_off_topic",
       "relevance_reason": "Title lacks Conduct Disorder; incidental mention in abstract"
+    },
+    {
+      "id": "P-1AC4FF266F",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Mark Twain meets DSM-III-R: Conduct disorder, development, and the concept of harmful dysfunction",
+      "authors": [
+        "Richters, John E.",
+        "Cicchetti, Dante"
+      ],
+      "year": 1993,
+      "venue": "Development and Psychopathology",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/mark-twain-meets-dsmiiir-conduct-disorder-development-and-the-concept-of-harmful-dysfunction/E36D4A652562C5A37DD53D7A01A72C25",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Applies Wakefield's harmful dysfunction criteria to the assumption that children meeting DSM-III-R criteria are disordered. Finds the claim's basis pragmatic rather than scientific, while maintaining that the behaviour merits serious attention either way.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 94.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder (landmark/synthesis design)"
+    },
+    {
+      "id": "P-179D5670BE",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Assessing the conduct of juveniles: diagnosis and delinquency, 1900–2013",
+      "authors": [
+        "Laura Davidow Hirshbein"
+      ],
+      "year": 2021,
+      "venue": "Medical History",
+      "doi": "10.1017/mdh.2021.27",
+      "openalex_id": "W3210859110",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://doi.org/10.1017/mdh.2021.27",
+      "open_access_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D9D2B0DAEE618EED5CA7E8C11AC503B7/S0025727321000272a.pdf/div-class-title-assessing-the-conduct-of-juveniles-diagnosis-and-delinquency-1900-2013-div.pdf",
+      "is_open_access": true,
+      "citation_count": 4,
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "sociology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "historical",
+      "canonical_design": "historical",
+      "author_countries": [
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W640386208",
+        "W1510759057",
+        "W1660676092",
+        "W1696156061",
+        "W1896811740",
+        "W1977136967",
+        "W1982236346",
+        "W1982891245",
+        "W1997166591",
+        "W1997656320",
+        "W1997988125",
+        "W2006841005",
+        "W2012273602",
+        "W2015473537",
+        "W2015549093",
+        "W2017720060",
+        "W2023421200",
+        "W2026729699",
+        "W2028843823",
+        "W2037312384",
+        "W2038642824",
+        "W2043340168",
+        "W2048815011",
+        "W2058888744",
+        "W2071688462",
+        "W2084150595",
+        "W2089688368",
+        "W2092312121",
+        "W2095939709",
+        "W2101617268",
+        "W2111590818",
+        "W2111606288",
+        "W2113646055",
+        "W2114161980",
+        "W2114525080",
+        "W2121779195",
+        "W2126592793",
+        "W2127350965",
+        "W2128123460",
+        "W2147302045",
+        "W2166110892",
+        "W2169073491",
+        "W2211084942",
+        "W2249499338",
+        "W2271531440"
+      ],
+      "abstract": "Shows how the concept was shaped by particular actors and by assumptions about race, class and gender. Uses it to expose tension between child psychiatry's expansive goals and limited professional authority.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 88.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-CD38AA2B03",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Diagnostic Bias and Conduct Disorder: Improving Culturally Sensitive Diagnosis",
+      "authors": [
+        "Mizock, Lauren",
+        "Harkins, Debra"
+      ],
+      "year": 2011,
+      "venue": "Child & Youth Services",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://ojp.gov/ncjrs/virtual-library/abstracts/diagnostic-bias-and-conduct-disorder-improving-culturally-sensitive",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "clinical_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Attributes part of the high diagnosis rate among African American and Latino adolescents to diagnostic bias. Describes worse mental health and juvenile justice outcomes after diagnosis and recommends culturally sensitive assessment.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 88.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-F6B1FD43C3",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "The Reporting of Race and Ethnicity in the Conduct Disorder Literature: A Time‐Sensitive Review",
+      "authors": [
+        "Tashalee R. Brown",
+        "Madeline Owens Jansen",
+        "Yezhe Lin",
+        "Cynthia E. Rogers",
+        "Kevin Young Xu"
+      ],
+      "year": 2024,
+      "venue": "Psychiatric Research and Clinical Practice",
+      "doi": "10.1176/appi.prcp.20240009",
+      "openalex_id": "W4400725979",
+      "pmid": "39669538",
+      "pmcid": "",
+      "url": "https://doi.org/10.1176/appi.prcp.20240009",
+      "open_access_url": "https://doi.org/10.1176/appi.prcp.20240009",
+      "is_open_access": true,
+      "citation_count": 4,
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "systematic_review",
+      "canonical_design": "systematic_review",
+      "author_countries": [
+        "CN",
+        "US"
+      ],
+      "referenced_work_ids": [
+        "W2007279201",
+        "W2007869108",
+        "W2011175687",
+        "W2015450617",
+        "W2021379135",
+        "W2036022818",
+        "W2132813861",
+        "W2152139345",
+        "W2410959693",
+        "W2521765049",
+        "W2586879789",
+        "W2587118465",
+        "W2604748569",
+        "W2607684680",
+        "W2732895971",
+        "W2770085921",
+        "W2891920000",
+        "W2901669506",
+        "W2901951926",
+        "W3000575207",
+        "W3046293666",
+        "W3092985072",
+        "W3120196678",
+        "W3120234008",
+        "W3180834681",
+        "W3192166732",
+        "W3196122178",
+        "W4211155347",
+        "W4213326472",
+        "W4220870917",
+        "W4223456257",
+        "W4223626413",
+        "W4229839334",
+        "W4282926864",
+        "W4283162258",
+        "W4304207137",
+        "W4307357149",
+        "W4367668459",
+        "W4383224139",
+        "W4394912088"
+      ],
+      "abstract": "Assesses how often studies report race, ethnicity and co-occurring trauma, ADHD or substance use. Treats these omissions as important because the stigmatising diagnosis is overrepresented in Black children in the US.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 86.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-AD11AF4AB1",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Behaving badly: psychiatric and sociological perspectives on young people with 'conduct disorder'",
+      "authors": [
+        "Harvey, Dominique"
+      ],
+      "year": 2006,
+      "venue": "PhD thesis, University of Glasgow",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://theses.gla.ac.uk/2748/1/2006harveyphd.pdf",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [
+        "critical_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Participants often portrayed bad behaviour as adaptive and purposive. Concludes that the criteria are over-inclusive and that epidemiology may overlook positive functions of the behaviour.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 86.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-475F43D6E0",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "An Interpretative Phenomenological Analysis exploring how psychiatrists conceptualise conduct disorder and experience making the diagnosis",
+      "authors": [],
+      "year": null,
+      "venue": "Oxford Health NHS repository record (journal not shown)",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://oxfordhealth.nhs.uk/orka/title/an-interpretative-phenomenological-analysis-exploring-how-psychiatrists-conceptualise-conduct-disorder-and-experience-making-the-diagnosis/",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "phenomenology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "critical_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "qualitative",
+      "canonical_design": "qualitative",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Psychiatrists described being overwhelmed, uncertainty about cause, a controversial construct and conflict over blame and responsibility. Discusses the resulting problem-saturated narrative and its implications for children's identity.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 94.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder (landmark/synthesis design)"
+    },
+    {
+      "id": "P-D9A11D466F",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Cortical structure and subcortical volumes in conduct disorder: a coordinated analysis of 15 international cohorts from the ENIGMA-Antisocial Behavior Working Group",
+      "authors": [
+        "Gao, Yidian",
+        "Staginnus, Marlene",
+        "ENIGMA-Antisocial Behavior Working Group"
+      ],
+      "year": 2024,
+      "venue": "The Lancet Psychiatry",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://researchportal.bath.ac.uk/en/publications/cortical-structure-and-subcortical-volumes-in-conduct-disorder-a-/",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "neuroimaging",
+      "canonical_design": "neuroimaging",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Compared 1,185 young people with conduct disorder and 1,253 typically developing peers, finding lower surface area in 26 cortical regions and smaller subcortical volumes. Effects were subtle, and people with lived experience were not involved in the study.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 82.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-8CE046FB97",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Atypical antipsychotics for disruptive behaviour disorders in children and youths",
+      "authors": [
+        "Jik H Loy",
+        "Sally Nicola Merry",
+        "Sarah Elisabeth Hetrick",
+        "Karolina Stasiak"
+      ],
+      "year": 2017,
+      "venue": "Cochrane Database of Systematic Reviews",
+      "doi": "10.1002/14651858.CD008559.pub3",
+      "openalex_id": "W2116485872",
+      "pmid": "28791693",
+      "pmcid": "",
+      "url": "https://doi.org/10.1002/14651858.CD008559.pub3",
+      "open_access_url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008559.pub3/pdf/full",
+      "is_open_access": true,
+      "citation_count": 156,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
+      "author_countries": [
+        "NZ",
+        "AU"
+      ],
+      "referenced_work_ids": [
+        "W4942257",
+        "W17190469",
+        "W27863812",
+        "W29428084",
+        "W62519721",
+        "W80493212",
+        "W94495474",
+        "W103107925",
+        "W192099995",
+        "W204021983",
+        "W230487782",
+        "W241001799",
+        "W367527110",
+        "W1491058553",
+        "W1554278194",
+        "W1561051627",
+        "W1565571127",
+        "W1583181251",
+        "W1647457434",
+        "W1676306904",
+        "W1676735961",
+        "W1690841230",
+        "W1719802775",
+        "W1758155888",
+        "W1763341610",
+        "W1867974463",
+        "W1913439650",
+        "W1919814677",
+        "W1922244853",
+        "W1949985414",
+        "W1968643540",
+        "W1969821956",
+        "W1970223646",
+        "W1974384388",
+        "W1974988334",
+        "W1976198892",
+        "W1977947329",
+        "W1980223951",
+        "W1982659372",
+        "W1984052453",
+        "W1987240387",
+        "W1987562093",
+        "W1988008292",
+        "W1988418074",
+        "W1988420031"
+      ],
+      "abstract": "Finds some evidence that risperidone reduces aggression and conduct problems over the short term. Evidence quality was low to moderate, with weight gain a concern and few data on other drugs.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 34.0,
+      "relevance_tier": "peripheral_off_topic",
+      "relevance_reason": "Title lacks Conduct Disorder; incidental mention in abstract"
+    },
+    {
+      "id": "P-9D6D0EA08B",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Systematic review of pharmacotherapy of disruptive behavior disorders in children and adolescents",
+      "authors": [
+        "Jonathan C. Ipser",
+        "Dan Joseph Stein"
+      ],
+      "year": 2006,
+      "venue": "Psychopharmacology",
+      "doi": "10.1007/s00213-006-0537-6",
+      "openalex_id": "W2009988915",
+      "pmid": "16983542",
+      "pmcid": "",
+      "url": "https://doi.org/10.1007/s00213-006-0537-6",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 80,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
+      "author_countries": [
+        "ZA"
+      ],
+      "referenced_work_ids": [
+        "W53199931",
+        "W94877239",
+        "W124294003",
+        "W1491837323",
+        "W1583181251",
+        "W1598602811",
+        "W1662049088",
+        "W1922244853",
+        "W1966680608",
+        "W1967288147",
+        "W1971941011",
+        "W1976881402",
+        "W1977070072",
+        "W1977085547",
+        "W1984246160",
+        "W1991061329",
+        "W1998975686",
+        "W1999197123",
+        "W2005075493",
+        "W2008181018",
+        "W2012790551",
+        "W2017152696",
+        "W2018949073",
+        "W2025091657",
+        "W2025944570",
+        "W2031285924",
+        "W2031582693",
+        "W2032171985",
+        "W2035863055",
+        "W2036523109",
+        "W2039330485",
+        "W2043850857",
+        "W2055288500",
+        "W2056434954",
+        "W2057336559",
+        "W2059622399",
+        "W2060826966",
+        "W2060834407",
+        "W2066448639",
+        "W2067259013",
+        "W2071044970",
+        "W2071199156",
+        "W2071477423",
+        "W2076287319",
+        "W2077144919"
+      ],
+      "abstract": "Pools 14 randomised trials with 823 participants and finds some evidence of efficacy, notably for lithium and risperidone. Stresses individual risk-benefit analysis given the adverse effects.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 14.0,
+      "relevance_tier": "peripheral_off_topic",
+      "relevance_reason": "No direct focus on Conduct Disorder in title or abstract"
+    },
+    {
+      "id": "P-138C5A9515",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "The pharmacological management of oppositional behaviour, conduct problems, and aggression in children and adolescents with attention-deficit hyperactivity disorder, oppositional defiant disorder, and conduct disorder: a systematic review and meta-analysis. Part 2: antipsychotics and traditional mood stabilizers",
+      "authors": [
+        "Pringsheim, Tamara"
+      ],
+      "year": 2015,
+      "venue": "Canadian Journal of Psychiatry",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4344947",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "meta_analysis",
+      "canonical_design": "meta_analysis",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Finds moderate-quality evidence for a moderate-to-large risperidone effect in youth with subaverage IQ and a disruptive behaviour diagnosis. Extends the review to lithium and anticonvulsants.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 58.0,
+      "relevance_tier": "comorbidity_interface",
+      "relevance_reason": "Secondary manifestation / interaction inside oppositional defiant disorder"
+    },
+    {
+      "id": "P-8230FA88FD",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Developmental considerations in the investigation of conduct disorder",
+      "authors": [
+        "Cicchetti, D.",
+        "Richters, J. E."
+      ],
+      "year": 1993,
+      "venue": "Development and Psychopathology",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/mark-twain-meets-dsmiiir-conduct-disorder-development-and-the-concept-of-harmful-dysfunction/E36D4A652562C5A37DD53D7A01A72C25",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "philosophy_of_psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "philosophical_conceptual",
+      "canonical_design": "philosophical_conceptual",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Sets out developmental considerations for research on conduct disorder. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 88.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-E0861C907D",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "Taxonomy and comorbidity of conduct problems: Evidence from empirically based approaches",
+      "authors": [
+        "Achenbach, T. M."
+      ],
+      "year": 1993,
+      "venue": "Development and Psychopathology",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/mark-twain-meets-dsmiiir-conduct-disorder-development-and-the-concept-of-harmful-dysfunction/E36D4A652562C5A37DD53D7A01A72C25",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Brings empirically based taxonomy to bear on conduct problems and their comorbidity, an alternative to categorical diagnosis. (Verified at citation level only; abstract not read during scouting.)",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 76.0,
+      "relevance_tier": "core_primary",
+      "relevance_reason": "Primary focus on Conduct Disorder"
+    },
+    {
+      "id": "P-8E8B288E2B",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "scout_conduct_di",
+      "title": "The neurobiology of oppositional defiant disorder and conduct disorder: Altered functioning in three mental domains",
+      "authors": [
+        "Matthys, Walter"
+      ],
+      "year": 2012,
+      "venue": "Development and Psychopathology",
+      "doi": "",
+      "openalex_id": "",
+      "pmid": "",
+      "pmcid": "",
+      "url": "https://www.cambridge.org/core/product/906E879A6BDB35C384EB8376EEE89538",
+      "open_access_url": "",
+      "is_open_access": false,
+      "citation_count": 0,
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
+      "retrieval_track": "external_research_scout",
+      "study_type_hint": "review_or_commentary",
+      "canonical_design": "review_or_commentary",
+      "author_countries": [],
+      "referenced_work_ids": [],
+      "abstract": "Organises findings around punishment processing, reward processing and cognitive control. Argues that the two disorders should be studied separately and that symptom heterogeneity within each needs attention.",
+      "text_depth": "abstract_only",
+      "cached_text_path": "",
+      "relevance_score": 64.0,
+      "relevance_tier": "comorbidity_interface",
+      "relevance_reason": "Cross-diagnosis comorbidity / boundary interaction with oppositional defiant disorder"
     }
   ],
-  "extractions": []
+  "extractions": [
+    {
+      "paper_id": "P-F6B1FD43C3",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "public_health",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.15,
+      "bps_social": 0.75,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "racial_overdiagnosis",
+        "missing_race_data",
+        "diagnostic_overshadowing"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Only thirteen of 136 original research articles on children with CD diagnoses contained racial and ethnic data, and most of those showed Black children overrepresented.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "No study explained how race and ethnicity were ascertained, and none contained data collected after 2016.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Few articles mentioned racism as a possible explanation for disparities; data on co-occurring trauma, ADHD and substance use disorders were scarce.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Data on co-occurring ADHD described as scarce."
+        },
+        {
+          "condition_name": "Substance use disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Data on co-occurring SUDs described as scarce."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "No studies provided details on how race and ethnicity were ascertained and few mentioned racism as a potential explanation for racial disparities in CD diagnoses.",
+          "context": "Reporting gap on race and racism.",
+          "verified": true
+        },
+        {
+          "quote": "Concerns exist about over-diagnosis of CD in non-Hispanic Black children relative to White peers",
+          "context": "Overdiagnosis concern.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-179D5670BE",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "history_of_psychiatry",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "sociology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "historical",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.1,
+      "bps_social": 0.85,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "race_class_gender_assumptions",
+        "professional_authority",
+        "delinquency"
+      ],
+      "key_findings": [
+        {
+          "dimension": "historical_trajectory",
+          "claim": "Shows how the concept was shaped by particular actors and by assumptions about race, class and gender.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Uses that history to expose tension between child psychiatry's expansive goals and its limited professional authority.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Shows how the concept was shaped by particular actors and by assumptions about race, class and gender.",
+          "context": "Historical construction of the category. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1AC4FF266F",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "philosophy_of_psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.35,
+      "bps_social": 0.35,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "harmful_dysfunction",
+        "disorder_status",
+        "pragmatic_vs_scientific"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Applies Wakefield's harmful dysfunction criteria to the assumption that children meeting DSM-III-R criteria are disordered, and finds the basis of that claim pragmatic rather than scientific.",
+          "strength": "theoretical"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Maintains that the behaviour merits serious attention whether or not it counts as disorder.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Finds the claim's basis pragmatic rather than scientific, while maintaining that the behaviour merits serious attention either way.",
+          "context": "Conceptual challenge to disorder status. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-475F43D6E0",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "phenomenology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "critical_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.2,
+      "bps_psycho": 0.3,
+      "bps_social": 0.5,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "clinician_uncertainty",
+        "blame_and_responsibility",
+        "identity_effects"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Psychiatrists described being overwhelmed, uncertain about cause, and in conflict over blame and responsibility.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "They regarded the construct as controversial; the study discusses a problem-saturated narrative and its implications for children's identity.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Psychiatrists described being overwhelmed, uncertainty about cause, a controversial construct and conflict over blame and responsibility.",
+          "context": "Clinician experience of diagnosing. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-D9A11D466F",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "neuroimaging",
+      "sample_size": 2438,
+      "population_region": "International (15 cohorts)",
+      "bps_bio": 0.88,
+      "bps_psycho": 0.07,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "subtle_effect_sizes",
+        "lived_experience_not_involved"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Compared 1,185 young people with conduct disorder and 1,253 typically developing peers across 15 cohorts, finding lower surface area in 26 cortical regions and smaller subcortical volumes.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Effects were subtle.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "People with lived experience were not involved in the study.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Effects were subtle, and people with lived experience were not involved in the study.",
+          "context": "Effect size and participation limits. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-CD38AA2B03",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "anthropology",
+      "secondary_disciplines": [
+        "critical_psychiatry",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.2,
+      "bps_social": 0.75,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "diagnostic_bias",
+        "juvenile_justice",
+        "cultural_sensitivity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Attributes part of the high diagnosis rate among African American and Latino adolescents to diagnostic bias.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Describes worse mental health and juvenile justice outcomes after diagnosis and recommends culturally sensitive assessment.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Attributes part of the high diagnosis rate among African American and Latino adolescents to diagnostic bias.",
+          "context": "Diagnostic bias argument. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8230FA88FD",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "philosophy_of_psychiatry"
+      ],
+      "epistemic_tier": "historical",
+      "study_design": "philosophical_conceptual",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.4,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "developmental_framework"
+      ],
+      "key_findings": [
+        {
+          "dimension": "historical_trajectory",
+          "claim": "A 1993 paper setting out developmental considerations for research on conduct disorder; its arguments are not given in the source text (citation-level record only).",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Sets out developmental considerations for research on conduct disorder.",
+          "context": "Scope only; content not available. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-AD11AF4AB1",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "sociology",
+      "secondary_disciplines": [
+        "critical_psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.2,
+      "bps_social": 0.75,
+      "validity_stance": "skeptical",
+      "controversy_themes": [
+        "over_inclusive_criteria",
+        "adaptive_behaviour"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Participants often portrayed bad behaviour as adaptive and purposive.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Concludes that the criteria are over-inclusive and that epidemiology may overlook positive functions of the behaviour.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [
+        {
+          "theory_name": "Conduct problems as purposive adaptation",
+          "tier": "heterodox_minority",
+          "summary": "Behaviour labelled conduct disorder can serve adaptive, purposive functions for the young people concerned.",
+          "evidence_assessment": "Rests on qualitative thesis research; no quantitative test is reported in the source text."
+        }
+      ],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Concludes that the criteria are over-inclusive and that epidemiology may overlook positive functions of the behaviour.",
+          "context": "Sociological critique of criteria. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E0861C907D",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.25,
+      "bps_psycho": 0.5,
+      "bps_social": 0.25,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "empirical_taxonomy",
+        "categorical_vs_dimensional"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Applies empirically based taxonomy to conduct problems and their comorbidity, as an alternative to categorical diagnosis (citation-level record only).",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Brings empirically based taxonomy to bear on conduct problems and their comorbidity, an alternative to categorical diagnosis.",
+          "context": "Alternative classification approach. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8E8B288E2B",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "cognitive_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.7,
+      "bps_psycho": 0.25,
+      "bps_social": 0.05,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "symptom_heterogeneity",
+        "odd_cd_separation"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Organises neurobiological findings around punishment processing, reward processing and cognitive control.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Argues that ODD and CD should be studied separately and that symptom heterogeneity within each needs attention.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Reviewed alongside conduct disorder; no co-occurrence rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Argues that the two disorders should be studied separately and that symptom heterogeneity within each needs attention.",
+          "context": "Nosological recommendation. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-138C5A9515",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.88,
+      "bps_psycho": 0.07,
+      "bps_social": 0.05,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "antipsychotic_use",
+        "subaverage_iq_population"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Finds moderate-quality evidence for a moderate-to-large risperidone effect in youth with subaverage IQ and a disruptive behaviour diagnosis.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "The review also covers lithium and anticonvulsants; results for these are not given in the source text.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "One of the trial populations named in the title; no rate reported."
+        },
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "One of the trial populations named in the title; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Finds moderate-quality evidence for a moderate-to-large risperidone effect in youth with subaverage IQ and a disruptive behaviour diagnosis.",
+          "context": "Main efficacy finding and its population limit. [Quoted text is the scout's summary in the packet, not the authors' own wording.]",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-AE8127646D",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 577,
+      "population_region": "United States",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.45,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "maternal_anxiety",
+        "sex_specific_effects"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "In 577 mother-child pairs from a low-income prenatal clinic sample, medium and high maternal pre- and postnatal anxiety was associated with conduct disorder risk in offspring at age 16.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "The direction differed by sex: male offspring exposed to higher anxiety had higher odds, while exposed females were less likely to meet criteria.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Maternal depression trajectories were not associated with offspring conduct disorder.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Females exposed to medium or high pre- and postnatal anxiety were less likely to meet conduct disorder criteria than females with lower exposure.",
+          "context": "Opposite direction in females.",
+          "verified": true
+        },
+        {
+          "quote": "Exposure to medium and high pre- and postnatal anxiety was associated with the risk of conduct disorder among offspring.",
+          "context": "Main association.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-03E46B3642",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [],
+      "epistemic_tier": "active_debate",
+      "study_design": "qualitative",
+      "sample_size": 3,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.75,
+      "bps_social": 0.15,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "mechanism_of_change",
+        "very_small_sample"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In fifteen sessions from three therapies with male adolescents, specific MBT interventions were associated with more effective mentalizing in session.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The study rated in-session process, not conduct disorder outcomes, and interventions that enhance mentalizing seemed to be patient specific.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Interventions that enhance effective mentalizing seem to be patient specific.",
+          "context": "Limits on generalisation.",
+          "verified": true
+        },
+        {
+          "quote": "it is hypothesized that the promotion of mentalizing addresses a fundamental psychopathological mechanism of CD",
+          "context": "Theoretical rationale.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E11EF16867",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "meta_analysis",
+      "sample_size": 186056,
+      "population_region": "35 countries",
+      "bps_bio": 0.33,
+      "bps_psycho": 0.34,
+      "bps_social": 0.33,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "measurement_dependence",
+        "screening_vs_interview"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Pooled prevalence across 50 studies and 186,056 children was 8% (CI 7-9%), with 7% in females and 11% in males and near-total heterogeneity (I2 99.77%).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Measurement tools explained the heterogeneity: diagnostic interviews gave 0.4% (K-SADS-PL) and 0.7% (DAWBA), while SDQ screening gave 10% to 16%.",
+          "strength": "strong"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The results of subgroup analysis showed that total heterogeneity could be explained by measurement tools.",
+          "context": "Measurement-driven prevalence.",
+          "verified": true
+        },
+        {
+          "quote": "the pooled prevalence rates for conduct disorder were 0.4% and 0.7%, respectively, and heterogeneity decreased",
+          "context": "Interview-based estimates.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4A9D63864E",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.55,
+      "bps_psycho": 0.42,
+      "bps_social": 0.03,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "executive_function_specificity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Finds strong differences between child psychopathological groups (ADHD, ODD, CD, autism, Tourette syndrome) and controls on five executive function areas.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "No executive function deficit or profile had been shown to be specific to any of these disorders.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "future research will be needed to identify an EF deficit or profile, which is specific for these disorders",
+          "context": "Lack of specificity.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-75C7E418E8",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 280,
+      "population_region": "Egypt",
+      "bps_bio": 0.25,
+      "bps_psycho": 0.4,
+      "bps_social": 0.35,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "bullying",
+        "rating_scale_only"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Among 280 primary school students aged 10-12, 12.5% showed bullying behaviour, and bullying was associated with higher teacher-rated conduct problem and hyperactivity scores.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The associations rest on Conners' teacher rating scores in a cross-sectional design.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Associated with bullying status; no CD-ADHD co-occurrence rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "there was significant association between bullying students and having attention deficit hyperactive disorder (ADHD) and/or conduct disorder",
+          "context": "Bullying association.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-222761F7B9",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.45,
+      "bps_social": 0.15,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "callous_unemotional_traits",
+        "conscience_development"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Reports that CU traits designate a clinically important and etiologically distinct subgroup, which led to their inclusion as a DSM-5 specifier.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Views the development of CU traits as the normal development of conscience gone awry.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "the development of CU traits can be viewed as the normal development of conscience gone awry",
+          "context": "Developmental model of CU traits.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-534FC516A2",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.75,
+      "bps_psycho": 0.08,
+      "bps_social": 0.17,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "candidate_gene_replication",
+        "gene_environment_interplay"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Describes conduct disorder as moderately heritable, with genetic predisposition also contributing to selection into higher-risk environments.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Genome-wide findings are pending replication, and candidate gene associations (e.g. GABRA2, MAOA) include failures to replicate.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Genome-wide scans using linkage and association methods have identified a number of suggestive genomic regions that are pending replication.",
+          "context": "Replication status.",
+          "verified": true
+        },
+        {
+          "quote": "CD genetic predispositions also contribute to selection into higher-risk environments",
+          "context": "Gene-environment correlation.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8F1F934B73",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 3199,
+      "population_region": "United States",
+      "bps_bio": 0.33,
+      "bps_psycho": 0.34,
+      "bps_social": 0.33,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "latent_class_subtypes",
+        "temporal_order_of_comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Estimated lifetime prevalence was 9.5% (12.0% in males, 7.1% in females) with a median onset age of 11.6, from retrospective interviews with 3199 respondents.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Latent class analysis identified five subtypes, with a dose-response relation between subtype severity and risk of later disorders.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "CD typically preceded mood and substance use disorders but most often followed impulse control and anxiety disorders.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Mood disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "CD typically precedes them; no odds ratio in source text."
+        },
+        {
+          "condition_name": "Substance use disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "CD typically precedes them; no odds ratio in source text."
+        },
+        {
+          "condition_name": "Anxiety disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "CD most often occurs after them."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "CD typically precedes mood and substance use disorders, but most often occurs after impulse control and anxiety disorders",
+          "context": "Temporal order.",
+          "verified": true
+        },
+        {
+          "quote": "remitted CD is associated with significantly lower risk of subsequent disorders",
+          "context": "Remission and later risk.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-89B6E43034",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychopharmacology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": 208,
+      "population_region": "United Kingdom",
+      "bps_bio": 0.4,
+      "bps_psycho": 0.5,
+      "bps_social": 0.1,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "depression_primary",
+        "conduct_disorder_as_inclusion"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "A trial about adolescent depression, not conduct disorder: adolescents with conduct disorder were eligible, but no conduct disorder results are given.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Adding CBT to an SSRI and routine care gave no detected benefit at 12 weeks (effect -0.64, 95% CI -2.54 to 1.26) or by 28 weeks.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Major Depressive Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Conduct disorder was permitted at entry; its frequency is not reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Adolescents with suicidality, depressive psychosis, or conduct disorder were included.",
+          "context": "Only link to conduct disorder.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5D3BA1AEF2",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "rct",
+      "sample_size": 81,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.65,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "treatment_access",
+        "group_format",
+        "sample_diversity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In 81 families with 3- to 6-year-olds diagnosed with ODD or CD, both group and individual PCIT were followed by improved conduct problems, parenting skills and parenting stress; the authors report that Group PCIT was not inferior.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Group PCIT did not improve social support or adherence as expected, there was no untreated comparison, and 85.2% of children were White.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Children qualified with either ODD or CD; no co-occurrence rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Contrary to expectation, parents in Group PCIT did not experience greater social support or treatment adherence.",
+          "context": "Null result on expected mechanism.",
+          "verified": true
+        },
+        {
+          "quote": "Group PCIT was not inferior to individual PCIT and may be a valuable format to reach more families in need of services.",
+          "context": "Authors' conclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-D397853111",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.65,
+      "bps_psycho": 0.25,
+      "bps_social": 0.1,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "callous_unemotional_specifier",
+        "stigma_of_label",
+        "heterogeneous_course"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Callous-unemotional traits occur in fewer than half of young persons with conduct disorder and mark a subgroup with poorer prognosis and treatment response.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "DSM-5 adopted the phrase \"with limited prosocial emotions\" because \"callous–unemotional\" was considered potentially stigmatising.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "historical_trajectory",
+          "claim": "ADHD, then ODD, then conduct disorder is a common sequence, but most children with ADHD or ODD do not develop conduct disorder.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Common precursor; most children with ADHD do not develop CD."
+        },
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Common precursor; most children with ODD do not develop CD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "children with similar clinical profiles often have distinct longitudinal outcomes",
+          "context": "Heterogeneous course.",
+          "verified": true
+        },
+        {
+          "quote": "conduct disorder does not develop in most children with ADHD or oppositional–defiant disorder",
+          "context": "Limits of the developmental sequence.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-393010D40D",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": 123,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.95,
+      "bps_psycho": 0.04,
+      "bps_social": 0.01,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "eeg_machine_learning",
+        "small_sample",
+        "generalisability"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "A K-Nearest Neighbour classifier separated ADHD, CD and ADHD+CD from EEG with 97.88% accuracy in 123 children, using ten-fold validation on the same dataset.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The authors state that testing with larger data is required before any clinical application.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "States that no objective laboratory test currently discerns ADHD from CD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "ADHD is described as often presenting with CD; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "It is important to note that testing with larger data is required before the AS can be employed for clinical applications.",
+          "context": "Not ready for clinical use.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-C9F8B123A8",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 753,
+      "population_region": "Not reported in source text (Fast Track project)",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.55,
+      "bps_social": 0.35,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "parenting",
+        "adult_outcomes",
+        "mediation"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "In 753 Fast Track participants, early harsh punishment predicted more adolescent CD symptoms, and observed warmth predicted lower CU traits.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Adolescent CD symptoms predicted adult substance crime, while CU traits predicted adult ASPD symptoms and externalizing psychopathology.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Antisocial Personality Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Adult ASPD symptoms predicted by CU traits; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "adolescent CD symptoms indirectly accounted for the effect of parental harsh punishment on adult substance crime",
+          "context": "Mediation result.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-847D72D786",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 73992,
+      "population_region": "China",
+      "bps_bio": 0.33,
+      "bps_psycho": 0.33,
+      "bps_social": 0.34,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "national_prevalence",
+        "comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "A two-stage national survey (73,992 screened aged 6-16; 17,524 assessed diagnostically) found 17.5% weighted prevalence of any disorder; no figure specific to conduct disorder appears in the source text.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Conduct disorder was among the diagnoses with the highest rates of comorbidity.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Individuals diagnosed with attention-deficit hyperactivity disorder, oppositional defiant disorder, a tic disorder, conduct disorder, and major depression disorder had the highest rates of comorbidity.",
+          "context": "Comorbidity ranking.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-77A44602B0",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Germany",
+      "bps_bio": 0.1,
+      "bps_psycho": 0.7,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "mechanism_based_treatment",
+        "protocol_only"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Protocol for a single-group feasibility and pilot study of mentalization-based treatment for adolescents aged 11 to 18 with CD or ODD; no efficacy results are reported.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Rests on the view that mentalizing deficits are a potential mechanism of conduct disorder and that mentalizing might be protective.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "An alternative qualifying diagnosis; no co-occurrence rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "researchers call for treatments based on etiological knowledge and potential patho-mechanisms",
+          "context": "Rationale for mechanism-based therapy.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-A1CA73B10C",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "systematic_review",
+      "sample_size": 5272,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.65,
+      "bps_social": 0.3,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "empirically_supported_treatments",
+        "parent_training"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Of 82 controlled studies, only two interventions met criteria for well-established treatments, both of them parent-training programmes.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Twenty of the 82 studies supported probably efficacious treatments.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Reviewed together with conduct disorder; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Two interventions were identified that met the stringent criteria for well-established treatments",
+          "context": "Small number of well-established treatments.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5610FE8BD8",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychopharmacology",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 3508,
+      "population_region": "South Korea",
+      "bps_bio": 0.8,
+      "bps_psycho": 0.1,
+      "bps_social": 0.1,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "confounding_by_indication",
+        "adhd_primary"
+      ],
+      "key_findings": [
+        {
+          "dimension": "treatment_landscape",
+          "claim": "In a claims cohort of ADHD patients (1309 long-term and 2199 short-term methylphenidate users), long-term use was associated with lower risk of conduct disorders and ODD (HR 0.52, 95% CI 0.38-0.73).",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "The observational design supports association only, and the outcome combines conduct disorders with ODD.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "All participants had ADHD; conduct disorders and ODD were outcomes."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "long-term MPH use may be associated with a decreased risk of depression, conduct disorders and ODD",
+          "context": "Cautious main conclusion.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-26B3E82395",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "historical",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.35,
+      "bps_social": 0.2,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "adhd_subgroups",
+        "comorbidity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "A 1991 review found considerable comorbidity of ADHD with conduct disorder, ODD, mood and anxiety disorders and learning disabilities.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Suggests that ADHD subgroups defined by comorbidity may differ in risk factors, course and drug response.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Considerable comorbidity reported; no rate in source text."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "These subgroups may have differing risk factors, clinical courses, and pharmacological responses.",
+          "context": "Subgrouping hypothesis.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-66549501EA",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "genetics",
+      "secondary_disciplines": [
+        "epidemiology",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 2232,
+      "population_region": "United Kingdom",
+      "bps_bio": 0.48,
+      "bps_psycho": 0.12,
+      "bps_social": 0.4,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "gene_environment_interaction",
+        "maltreatment"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "In 1,116 British twin pairs aged 5, maltreatment was associated with a 24% increase in the probability of conduct disorder diagnosis at high genetic risk, against 2% at low genetic risk.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Suggests that certain genotypes may promote resistance to trauma, since not all maltreated children develop conduct problems.",
+          "strength": "theoretical"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "The effect of maltreatment on risk for conduct problems was strongest among those at high genetic risk.",
+          "context": "Gene-environment interaction.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4F75EF0283",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "lived_experience",
+      "secondary_disciplines": [
+        "clinical_psychology",
+        "public_health"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "qualitative",
+      "sample_size": 42,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.05,
+      "bps_psycho": 0.45,
+      "bps_social": 0.5,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "personalisation",
+        "school_support",
+        "parent_perspective"
+      ],
+      "key_findings": [
+        {
+          "dimension": "lived_experience_epistemic",
+          "claim": "Interviews with 42 parents gave three themes: the approach needs to include the child, a supportive school matters, and the programme needs to feel personal.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Parents whose children were assessed beforehand were more likely to perceive the parenting programme as beneficial.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Parents' accounts demonstrated three themes: 1) a personalised approach needs to include the child; 2) a supportive school matters; and, 3) the programme needs to feel personal.",
+          "context": "Parent themes.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-2E14128756",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "developmental_psychology",
+        "genetics"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.3,
+      "bps_social": 0.25,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "dsm5_revision",
+        "evidence_threshold",
+        "biomarkers"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Judges that very little of the research on proposed changes to the conduct disorder diagnosis provides the evidence needed to justify altering DSM-V.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "historical_trajectory",
+          "claim": "Lists proposals under debate in 2008: a childhood-limited subtype, family psychiatric history, callous-unemotional traits, female- and preschool-specific criteria, early substance use and biomarkers.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "very little of it provides the precise sort of evidence base required to justify any alteration to the DSM-V",
+          "context": "Evidence threshold judgement.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-F49DDC1F57",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "neuroscience",
+        "genetics"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.25,
+      "bps_social": 0.25,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "subtyping",
+        "gene_environment_interplay"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "CD affects ~3% of school-aged children and is twice as prevalent in males as in females.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "Aetiology involves genetic and environmental risk factors and their interplay, with smaller limbic grey matter volume and lower stress reactivity reported.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "treatment_landscape",
+          "claim": "Management is primarily parent- or family-based psychosocial intervention, with stimulants and atypical antipsychotics sometimes used.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Frequently co-occurs; no rate reported."
+        },
+        {
+          "condition_name": "Antisocial Personality Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "CD often leads to ASPD in adulthood; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Management of CD primarily involves parent-based or family-based psychosocial interventions",
+          "context": "First-line management.",
+          "verified": true
+        },
+        {
+          "quote": "The aetiology of CD is complex, with contributions of both genetic and environmental risk factors",
+          "context": "Mixed causal model.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-80EE07E4BD",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "historical",
+      "study_design": "review_or_commentary",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.35,
+      "bps_social": 0.3,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "odd_cd_boundary",
+        "aggression_placement",
+        "heterogeneity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Evidence supports distinguishing ODD symptoms from many CD symptoms, but where aggressive symptoms belong is controversial.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Describes CD as clearly heterogeneous, with the most useful subtypes still unresolved.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "historical_trajectory",
+          "claim": "A proportion of children with ODD later develop CD, and a proportion of those with CD later meet criteria for antisocial personality disorder.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "A proportion later develop CD; no rate reported."
+        },
+        {
+          "condition_name": "Antisocial Personality Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "A proportion of those with CD later meet criteria; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "there is controversy about whether aggressive symptoms should be considered to be part of ODD or CD",
+          "context": "Boundary dispute.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-6A06573589",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1512,
+      "population_region": "United States",
+      "bps_bio": 0.45,
+      "bps_psycho": 0.35,
+      "bps_social": 0.2,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "adhd_substance_pathway",
+        "categorical_vs_dimensional"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "In 1512 twins followed from age 11, hyperactivity/impulsivity predicted later substance problems even after growth in later-emerging CD was considered; inattention alone posed less risk.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Even a single symptom of ADHD or CD was associated with increased risk, and less-sensitive categorical diagnoses may explain earlier inconsistent findings.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Substance use disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Predicted prospectively; usable odds ratios are not given in the source text."
+        },
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Studied jointly with CD; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "Even a single symptom of ADHD or CD is associated with increased risk.",
+          "context": "Sub-threshold risk.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-36814B33EC",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "neuroscience"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1252,
+      "population_region": "Europe",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.45,
+      "bps_social": 0.05,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "sex_differences",
+        "emotion_processing"
+      ],
+      "key_findings": [
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "In 542 youths with CD and 710 controls, CD was associated with impaired emotion recognition, emotional learning (specifically from punishment) and emotion regulation.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Boys and girls with CD showed similar impairments, giving no support for sex-specific profiles of emotion dysfunction.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "there was no support for sex-specific profiles of emotion dysfunction, suggesting that current neurocognitive models of CD apply equally to both sexes",
+          "context": "Sex comparison.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-8F01B0AA91",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1702,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.5,
+      "bps_social": 0.15,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "callous_unemotional_specifier",
+        "informant_dependence"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Between 10% and 50% of youth with CD would receive the proposed CU specifier, depending on sample and informant.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "Those with CD and the specifier showed more aggression in both samples and more cruelty in the clinic sample.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Some youth without CD also met the CU threshold (2%-7% in the community, 14%-32% in the clinic).",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Results indicate between 10% and 50% of youth with CD would be designated with the proposed CU specifier.",
+          "context": "Informant- and sample-dependent rates.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-1CEB2A7EAF",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "psychiatry",
+      "secondary_disciplines": [
+        "epidemiology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 149,
+      "population_region": "United Kingdom",
+      "bps_bio": 0.35,
+      "bps_psycho": 0.4,
+      "bps_social": 0.25,
+      "validity_stance": "not_addressed",
+      "controversy_themes": [
+        "depression_continuity",
+        "adult_outcomes"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Of 149 depressed youths followed for 20 years, the 53 with comorbid conduct disorder had higher rates of drug misuse, alcoholism and antisocial personality disorder.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "Depressive recurrence did not differ detectably between those with and without conduct disorder.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Major Depressive Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "53 of 149 depressed patients had conduct disorder; the groups come from a clinical follow-up sample, so this is not a population rate."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "The group with conduct disorders had higher rates of drug misuse and dependence, alcoholism and antisocial personality disorders.",
+          "context": "Adult outcomes.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-5541A9082A",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "systematic_review",
+      "sample_size": null,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.33,
+      "bps_psycho": 0.34,
+      "bps_social": 0.33,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "emotional_disorder_overlap",
+        "sex_differences",
+        "classification"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "Depressive and anxiety disorders co-occurred with conduct disorder far more than expected by chance in both sexes, in childhood, adolescence and adulthood.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Most women with conduct disorder and an antisocial adult outcome also developed a depressive or anxiety disorder by early adulthood.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Depressive disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Co-occur far more than expected by chance; no rate reported."
+        },
+        {
+          "condition_name": "Anxiety disorders",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Co-occur far more than expected by chance; no rate reported."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "increasing severity of antisocial behavior was associated with an increasing risk of an emotional disorder",
+          "context": "Severity gradient.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-263A72C0AE",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "developmental_psychology",
+      "secondary_disciplines": [
+        "psychiatry",
+        "clinical_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 2451,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.25,
+      "bps_psycho": 0.6,
+      "bps_social": 0.15,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "odd_dimensions",
+        "depression_pathway",
+        "race_variation"
+      ],
+      "key_findings": [
+        {
+          "dimension": "interdisciplinary_interfaces",
+          "claim": "In 2,451 girls followed over 5 years, CD did not predict later depression once comorbid conditions were controlled, while the negative affect dimension of ODD did.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Oppositional and antagonistic behaviour predicted CD overall.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Negative affect also predicted CD in Caucasian girls, so the relation appears to vary by race.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "ODD dimensions predicted later CD; no co-occurrence rate reported."
+        },
+        {
+          "condition_name": "Depression",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "Predicted by ODD negative affect, not by CD."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "CD was not predictive of later depression, controlling for comorbid conditions.",
+          "context": "ODD rather than CD linked to depression.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-035C1F141D",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "neuroscience",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "neuroimaging",
+      "sample_size": 46,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.85,
+      "bps_psycho": 0.13,
+      "bps_social": 0.02,
+      "validity_stance": "supportive",
+      "controversy_themes": [
+        "callous_unemotional_subgroups",
+        "small_sample"
+      ],
+      "key_findings": [
+        {
+          "dimension": "biopsychosocial_balance",
+          "claim": "In 46 boys, right amygdala response to masked fear was greater with conduct problems and low CU traits than with conduct problems and high CU traits.",
+          "strength": "preliminary"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "The authors take this as support for CU traits as a specifier; groups were small (15, 15 and 16).",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "In the right amygdala, a greater amygdala response was seen in boys with conduct problems and low callous-unemotional traits than in those with high callous-unemotional traits.",
+          "context": "Subgroup imaging difference.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-59C7AF1D67",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "clinical_psychology",
+      "secondary_disciplines": [
+        "psychiatry"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 1517,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.3,
+      "bps_psycho": 0.5,
+      "bps_social": 0.2,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "dsm5_revision",
+        "odd_exclusion_rule",
+        "incremental_validity"
+      ],
+      "key_findings": [
+        {
+          "dimension": "validity_state_of_research",
+          "claim": "In 1,517 boys, CD symptoms were the most robust predictor of future antisocial outcomes, while CU traits were robustly associated with serious and persistent criminal behaviour.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Argues that allowing an ODD diagnosis alongside CD, then prohibited, may add prognostic information.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [
+        {
+          "condition_name": "Oppositional Defiant Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "ODD symptoms predicted later criminal charges and conduct problems."
+        },
+        {
+          "condition_name": "Attention-Deficit/Hyperactivity Disorder",
+          "odds_ratio": null,
+          "co_occurrence_pct": null,
+          "note": "ADHD symptoms predicted increases in conduct problems."
+        }
+      ],
+      "verbatim_excerpts": [
+        {
+          "quote": "CD symptoms emerged as the most robust predictor of future antisocial outcomes.",
+          "context": "Predictive validity.",
+          "verified": true
+        },
+        {
+          "quote": "Although currently prohibited, allowing a diagnosis of ODD when CD is present may provide unique prognostic information",
+          "context": "Exclusion rule critique.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-E4249D22B1",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "cognitive_psychology",
+      "secondary_disciplines": [
+        "neuroscience",
+        "developmental_psychology"
+      ],
+      "epistemic_tier": "active_debate",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 121,
+      "population_region": "Not reported in source text",
+      "bps_bio": 0.5,
+      "bps_psycho": 0.45,
+      "bps_social": 0.05,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "age_of_onset_subtypes",
+        "psychopathic_traits"
+      ],
+      "key_findings": [
+        {
+          "dimension": "nosology_heterogeneity",
+          "claim": "Both early-onset (n = 42) and adolescence-onset (n = 39) CD groups had facial expression recognition deficits, more marked in the early-onset group.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "controversy_fault_lines",
+          "claim": "Deficits in both subtypes bear on the theory that early-onset and adolescence-limited CD have different aetiologies.",
+          "strength": "preliminary"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Both CD subtypes were associated with impairments in facial recognition, although these were more marked in the early-onset subgroup.",
+          "context": "Subtype comparison.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    },
+    {
+      "paper_id": "P-4F7EDF02CA",
+      "diagnosis_id": "conduct_disorder",
+      "run_id": "survey_conduct_diso",
+      "primary_discipline": "epidemiology",
+      "secondary_disciplines": [
+        "public_health",
+        "sociology"
+      ],
+      "epistemic_tier": "mainstream_consensus",
+      "study_design": "epidemiological_cohort",
+      "sample_size": 470464,
+      "population_region": "Canada (British Columbia)",
+      "bps_bio": 0.15,
+      "bps_psycho": 0.2,
+      "bps_social": 0.65,
+      "validity_stance": "mixed_critical",
+      "controversy_themes": [
+        "migration_and_diagnosis",
+        "service_access",
+        "administrative_data"
+      ],
+      "key_findings": [
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "At age 6-12, diagnosed conduct disorder prevalence was 2.72% (95% CI 2.56%-2.90%) in first-generation immigrants and 7.03% (95% CI 6.93%-7.13%) in nonimmigrants.",
+          "strength": "strong"
+        },
+        {
+          "dimension": "cross_cultural_demographic",
+          "claim": "Second-generation immigrant children generally showed higher prevalence than first-generation children.",
+          "strength": "moderate"
+        },
+        {
+          "dimension": "evidence_quality_replication",
+          "claim": "These are diagnosed rates from health records; the authors call for study of how cultural differences and access barriers contribute.",
+          "strength": "moderate"
+        }
+      ],
+      "fringe_or_heterodox_theories": [],
+      "comorbidity_mentions": [],
+      "verbatim_excerpts": [
+        {
+          "quote": "Further investigation is required into how cultural differences and barriers in accessing health services may be contributing to these differences.",
+          "context": "Interpretive limit.",
+          "verified": true
+        }
+      ],
+      "model_used": "claude-workbench",
+      "prompt_version": "ext-v1"
+    }
+  ]
 }

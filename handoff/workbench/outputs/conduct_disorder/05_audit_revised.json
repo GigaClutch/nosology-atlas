@@ -1,0 +1,84 @@
+{
+  "claim_spot_checks": [
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "in British twins, maltreatment raised the risk of conduct problems most among children at high genetic risk (a 24% increase in the probability of diagnosis, against 2% at low risk) [P-66549501EA]",
+      "cited_paper_id": "P-66549501EA",
+      "verdict": "partially_supported",
+      "note": "In the overview. The 24% and 2% figures match. 'Raised the risk' states cause, where the digest reports an association, and the takeaway on the same paper says 'associated with'. The hub never says that the twins were five years old, which matters because another source in the digest puts median onset at 11.6 years (P-8F1F934B73)."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "such as a survey of 73,992 pupils that gives no CD prevalence [P-847D72D786]",
+      "cited_paper_id": "P-847D72D786",
+      "verdict": "partially_supported",
+      "note": "The digest says that no figure specific to conduct disorder appears in the source text available, which is an abstract. The hub turns this limit of extraction into a statement about the survey itself, which made diagnostic assessments of 17,524 children and may well report the figure."
+    },
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "pooled child prevalence was 11% and 7% [P-E11EF16867]",
+      "cited_paper_id": "P-E11EF16867",
+      "verdict": "partially_supported",
+      "note": "The numbers match and fix the earlier omission of sex differences. They come from the same pool whose size depends on the instrument (0.4% and 0.7% by interview, 10% to 16% by SDQ screening), as the overview explains, but the warning is missing where the male and female figures are given. The male-to-female direction is supported by two other sources; the levels are not reliable."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "have no perspective here because only one paper from each was surveyed and extracted",
+      "cited_paper_id": "P-475F43D6E0",
+      "verdict": "partially_supported",
+      "note": "The counts for phenomenology, anthropology and lived experience are right. The reason given does not hold, because history of psychiatry also has exactly one paper surveyed and extracted and does have a perspective. The choice was editorial and should be described that way."
+    },
+    {
+      "module_id": "validity_state_of_research",
+      "claim": "Separately, a 2008 review judged that the evidence for proposed changes to the diagnosis was too thin to justify altering it [P-2E14128756].",
+      "cited_paper_id": "P-2E14128756",
+      "verdict": "supported",
+      "note": "Matches the quote and no longer counts the review as evidence of weak conceptual validity. The earlier overstatement is resolved."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Risperidone evidence concerns disruptive behaviour disorders broadly, not CD specifically: some short-term benefit, on low- to moderate-quality evidence and with weight gain a concern [P-8CE046FB97], and a moderate-to-large effect reported in youth with subaverage IQ [P-138C5A9515]",
+      "cited_paper_id": "P-138C5A9515",
+      "verdict": "supported",
+      "note": "Population, effect and quality limits all match the two summaries, and the restriction is repeated in the overview and the psychopharmacology perspective."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "some youth without CD also cross its threshold (2%–7% in the community, 14%–32% in the clinic) [P-8F01B0AA91]",
+      "cited_paper_id": "P-8F01B0AA91",
+      "verdict": "supported",
+      "note": "Both ranges match. The hub also gives the 10% to 50% range among youth with CD and says that it varies by sample and informant."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "97.88% accuracy came from 123 children validated on the same dataset, and its authors say larger data are needed before clinical use [P-393010D40D]",
+      "cited_paper_id": "P-393010D40D",
+      "verdict": "supported",
+      "note": "Accuracy, sample, validation method and the authors' own caution all match. A headline figure that could easily mislead is handled properly."
+    }
+  ],
+  "disciplinary_balance_score": 84,
+  "disciplinary_balance_note": "All four approaches are heard, every discipline figure matches the analytics, and race, class and diagnostic bias are treated as substantive issues and not as footnotes. The omission of anthropology, phenomenology and lived experience is now disclosed, but the reason given would also exclude history, which has a perspective.",
+  "fringe_fairness_score": 88,
+  "fringe_fairness_note": "The harmful dysfunction critique and the idea of purposive adaptation are stated charitably, with clear limits, and the hub openly says that it chose the 'minority' label for the latter because no paper was coded heterodox. The adaptation theory leans on diagnostic-bias evidence that, as the hub admits, does not test it.",
+  "tier_consistency_score": 85,
+  "tier_consistency_note": "The overview, takeaways, perspectives and theories agree with the analytics, and all earlier caveats and both flagged claims were resolved. The remaining slips are small: causal wording in the overview against 'associated' in the takeaway, and prevalence figures from 0.4% to 8% whose instrument dependence is explained in one place and ignored in another.",
+  "flagged_caveats": [
+    "Overview, maltreatment finding. Replace 'maltreatment raised the risk of conduct problems most among children at high genetic risk (a 24% increase in the probability of diagnosis, against 2% at low risk) [P-66549501EA]' with 'maltreatment was associated with a larger increase in the probability of a conduct disorder diagnosis among five-year-olds at high genetic risk (24%) than among those at low risk (2%) [P-66549501EA]'.",
+    "evidence_quality_replication. Replace 'such as a survey of 73,992 pupils that gives no CD prevalence [P-847D72D786]' with 'such as a survey of 73,992 pupils whose CD prevalence does not appear in the text available [P-847D72D786]'.",
+    "cross_cultural_demographic. After 'pooled child prevalence was 11% and 7% [P-E11EF16867]' add 'in a pool dominated by differences between instruments, so the sex difference is more reliable than the levels'. According to its abstract, the same meta-analysis concludes that prevalence should be estimated with diagnostic interviews; the overview should say so instead of leaving the range open.",
+    "Philosophy perspective, blind spots. Replace 'have no perspective here because only one paper from each was surveyed and extracted' with 'have no perspective of their own here, an editorial choice given that only one paper from each was surveyed and extracted'.",
+    "Unreconciled prevalence: diagnosed CD of 7.03% among nonimmigrant children in British Columbia [P-4F7EDF02CA] is far above the interview-based estimates of 0.4% and 0.7% [P-E11EF16867] and the 3% in the primer [P-F49DDC1F57]. The hub reports all of these but never notes that health-record diagnoses may be capturing something broader.",
+    "Omitted sex-specific evidence: P-AE8127646D found that maternal anxiety was linked to higher odds of CD in sons and lower odds in daughters. It is extracted but never cited, and it qualifies the statement that boys and girls with CD look similar.",
+    "Callous-unemotional theory: P-59C7AF1D67 found these traits robustly associated with serious and persistent criminal behaviour. The hub cites that paper only for CD symptoms, so it leaves out the strongest predictive evidence for the subtype.",
+    "The parenting study P-C9F8B123A8 drew on the Fast Track project, whose sample was partly high-risk according to its abstract, so its 753 participants should not be read as a general population sample."
+  ],
+  "limitations": [
+    "Digest entries for scouted papers rest on scout-written summaries, not the authors' abstracts. This includes the history, philosophy, sociology and diagnostic-bias sources that carry most of the critical argument.",
+    "Only 4 of the 44 extracted papers were read in full text; P-8230FA88FD and P-E0861C907D are citation-level only.",
+    "P-8CE046FB97 was not deep-extracted, so the risperidone quality rating rests on one short summary.",
+    "92.6% of papers with known geography are from WEIRD institutions, and no confirmed testimony from young people with the diagnosis is present.",
+    "This audit was performed by Claude on a hub that may also have been authored by Claude, so it is not a cross-model audit."
+  ],
+  "model_used": "claude-opus-5-6"
+}

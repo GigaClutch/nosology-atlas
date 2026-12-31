@@ -1,0 +1,81 @@
+{
+  "model_used": "claude-opus-5-6",
+  "claim_spot_checks": [
+    {
+      "module_id": "cross_cultural_demographic",
+      "claim": "the sex intervals overlap and no intervals are available here for the regional figures, so these data neither establish nor rule out real differences by sex or region.",
+      "cited_paper_id": "P-ECDB382404",
+      "verdict": "supported",
+      "note": "Previously overstated, now fixed. The intervals (4%-10% for boys, 3%-7% for girls) do overlap, the digest gives none for the regions, and the hub no longer reads overlap as evidence against a difference."
+    },
+    {
+      "module_id": "treatment_landscape",
+      "claim": "Type matters: one review pooled a strong effect for task-oriented therapy (dw = 0.89) and a weak one for process-oriented therapy (dw = 0.12) [P-CAEAED9C85]",
+      "cited_paper_id": "P-CAEAED9C85",
+      "verdict": "supported",
+      "note": "Both effect sizes match the digest, and the omission raised in the first audit is resolved. The next clause fairly reports that a later review finds the process-oriented evidence inconclusive."
+    },
+    {
+      "module_id": "nosology_heterogeneity",
+      "claim": "Genetic variance for autism spectrum disorders was partly shared with DCD, ADHD and tic disorder [P-14E00247C7].",
+      "cited_paper_id": "P-14E00247C7",
+      "verdict": "partially_supported",
+      "note": "The direction is right, but the digest says 'substantial proportions' of the genetic variance were shared. 'Partly' understates the finding that motivates the authors' caution about diagnostic entities."
+    },
+    {
+      "module_id": "historical_trajectory",
+      "claim": "a study of 19 adults with diagnosed or self-reported DCD found that they performed worse as a group than matched controls across all motor tasks [P-35C4276D32]; it did not follow them from childhood.",
+      "cited_paper_id": "P-35C4276D32",
+      "verdict": "supported",
+      "note": "Sample size, mixed ascertainment and group result match, and the cross-sectional limit is now stated. This resolves the earlier finding."
+    },
+    {
+      "module_id": "biopsychosocial_balance",
+      "claim": "extremely preterm children without neurodevelopmental disabilities had a markedly higher rate than term-born controls (37.1% versus 5.5%; adjusted OR 7.92, 99% CI 3.69-17.20) [P-958AB6634D]",
+      "cited_paper_id": "P-958AB6634D",
+      "verdict": "supported",
+      "note": "Rates, adjusted odds ratio, 99% interval and the exclusion of children with neurodevelopmental disabilities all match the digest."
+    },
+    {
+      "module_id": "evidence_quality_replication",
+      "claim": "Reviewers advise caution about pooled motor effects because of varied methodological quality and large confidence intervals in some studies [P-23946AECC6].",
+      "cited_paper_id": "P-23946AECC6",
+      "verdict": "supported",
+      "note": "Matches the authors' own caution, quoted in the digest. The hub now also reports this review's large pooled effect (d = 1.06) with its wide range."
+    },
+    {
+      "module_id": "mainstream_vs_fringe",
+      "claim": "As this hub reads them, neither denies that motor difficulty exists, and neither should be grouped with discredited ideas.",
+      "cited_paper_id": "P-7F7790A63C",
+      "verdict": "supported",
+      "note": "Now marked as the hub's own reading, as the first audit asked. It is consistent with the digest, where the doctors describe masking difficulties and adopting a 'difference view'."
+    },
+    {
+      "module_id": "lived_experience_epistemic",
+      "claim": "in an Australian survey of 494 people from several stakeholder groups, only 16% of primary caregivers were confident that a physician would diagnose accurately and in time [P-BD5CE36208]",
+      "cited_paper_id": "P-BD5CE36208",
+      "verdict": "supported",
+      "note": "The figure, country and mixed sample match. The number of caregivers behind the 16% is not given in the packet."
+    }
+  ],
+  "disciplinary_balance_score": 87,
+  "disciplinary_balance_note": "Social, phenomenological and first-person work carries real argumentative weight, and the absence of history, bioethics/law and critical psychiatry is stated. The anthropology omission is now explained, though only inside the sociology blind spots, and the hub does not tell readers that four of its social, anthropological and conceptual sources are known only through scout-written summaries.",
+  "fringe_fairness_score": 88,
+  "fringe_fairness_note": "The difference view and the stigma model are presented charitably, with sample sizes, and without parity with the motor evidence; the overview now credits the trials with measuring participation and psychosocial outcomes. One remaining slip is that the task-oriented theory describes the later review as finding a comparison inconclusive, when the digest says this of the effects of process-oriented strategies.",
+  "tier_consistency_score": 88,
+  "tier_consistency_note": "The biopsychosocial splits, denominators, validity, controversy, cohesion and WEIRD figures match the analytics, and citation arrays match the inline tags in all 11 takeaways. All nine first-audit caveats are resolved; what remains is one understated genetic finding, one loose paraphrase and one comparison of indices.",
+  "flagged_caveats": [
+    "Partially supported claim, nosology_heterogeneity. Replace 'Genetic variance for autism spectrum disorders was partly shared with DCD, ADHD and tic disorder [P-14E00247C7].' with 'Substantial proportions of the genetic variance for autism spectrum disorders were shared with DCD, ADHD and tic disorder [P-14E00247C7].'",
+    "Loose paraphrase, task-oriented theory. Replace 'a later one treats the comparison as inconclusive because few process-oriented studies were included [P-66D8DF00EB].' with 'a later one calls the effects of process-oriented strategies inconclusive because few studies were included [P-66D8DF00EB].'",
+    "Uncited inference, interdisciplinary_interfaces: the packet does not say the two cohesion scores share a scale, and they rest on only 187 resolved links. Replace 'which suggests that ties between the broad approaches are looser than ties between individual disciplines.' with 'which may mean that ties between the broad approaches are looser, although the two indices may not be directly comparable.'",
+    "Four cited papers are known only through scout-written summaries, not the authors' own wording [P-A35FC49F7E] [P-384E52A012] [P-7C30615EAA] [P-90B089F56E]. The hub does not say so; evidence_quality_replication is the natural place.",
+    "The clinical psychology entry cites the CO-OP pilot [P-FAF18FF9B2] without saying that it had 20 children, no control group and differences between groups before treatment.",
+    "The hub discusses co-occurrence but never says that this corpus supplies no usable rate of overlap between DCD and ADHD or specific learning disorder. The one ADHD cohort was selected for ADHD, so it cannot give one [P-BAD222A1D8]."
+  ],
+  "limitations": [
+    "Same-model audit: the packet names claude-opus-5-6 as drafter, and Claude also wrote the first audit and the repair. The queue lists Gemini as author, but the cross-model independence the workflow intends was not achieved, so these scores should be read cautiously.",
+    "Claims were checked against the digest only, not the original papers. Only 4 of the 44 deep extractions used full text.",
+    "Some extracted papers say little about DCD itself, including a rolandic epilepsy EEG study [P-16CA829EAB], a dysgraphia classifier [P-A1DFF66892] and a general encyclopedia entry [P-9ACA0F51E7], yet they count towards the biopsychosocial averages.",
+    "89.8% of the 275 papers with known geography are from WEIRD settings, and first-person evidence comes from small interview samples."
+  ]
+}
