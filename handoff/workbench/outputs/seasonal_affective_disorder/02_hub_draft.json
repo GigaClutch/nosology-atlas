@@ -1,0 +1,316 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 0,
+  "overview_md": "Seasonal Affective Disorder (SAD), classified as major depression with a seasonal pattern, links depression to the darker months. The central question is how much of that pattern belongs to the illness and how much to the way it is measured and expected. This review surveyed 291 papers and deep-extracted 44. The corpus-derived Validity Index is 72.4 and the corpus-derived Controversy Index is 86.5; both describe this literature and are not measures of biological truth.\n\nPopulation evidence conflicts. A meta-analysis of 32,866 participants pooled prevalence at 5.01% and found it higher at higher latitudes [P-BA3D8829FC], but every included study was cross-sectional and identified SAD with one questionnaire, the SPAQ. Authors of a study using that instrument among the Old Order Amish warn that it probably overestimates rates [P-8EAA7A97E2]. In a US survey, depression was unrelated to latitude, season or sunlight [P-CDB39E2835]. A systematic review of 41 heterogeneous studies found some support for seasonal variation in clinical depression, while contesting a regular shift towards lower mood in the general population [P-FF498598C7].\n\nAcross the 44 deep-extracted papers, framing averages 58.3% biological, 21.4% psychological and 20.3% social. Interdisciplinary Cohesion is 66.2, but cohesion between the four broad approaches is only 41.8. A review of mechanisms finds substantial evidence for circadian and serotonergic hypotheses, but suggests that SAD may be biologically heterogeneous [P-9E3FA9D29A]. A genome-wide study of 1,380 cases found no locus at genome-wide significance [P-FC28BFB402]. Rumination [P-CB78BC7641] and negative emotional bias [P-8B3CF1B5F8] add a psychological layer that light alone does not explain.\n\nBright light is the best-supported treatment here, with a modest advantage over placebo (SMD -0.37, 95% CI: -0.63 to -0.12) and a moderate-to-high risk of bias [P-DB93010681]. Evidence for antidepressants comes from three short trials with 204 participants [P-02405719ED]. No nutritional intervention has shown efficacy [P-8D2BFFD47A].\n\nWork from outside biomedicine questions what the diagnosis captures. Interviews in northern Norway show how cultural values and practices contribute to experiences of seasonal change [P-493E033D81], and an ethics analysis weighs the stigma of underdiagnosis against unnecessary medicalization [P-3BCAB2B336]. Direct patient testimony is sparse, with one lived-experience paper deep-extracted and known only through a scout-written summary. Of the 253 papers with known geography, 90.1% come from WEIRD institutions, and no sociology paper was found.",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "The corpus-derived Validity Index is 72.4. A systematic review found some support for seasonal variation in clinical depression, but its results contest a regular shift towards lower mood in the general population [P-FF498598C7]. A US cross-sectional survey found depression unrelated to latitude, season or sunlight [P-CDB39E2835]. These findings can coexist, since a real seasonal pattern in some patients need not be visible in whole populations.",
+      "citations": [
+        "P-FF498598C7",
+        "P-CDB39E2835"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "The corpus-derived Controversy Index is 86.5. One side reports that SAD prevalence rises with latitude [P-BA3D8829FC]; the other suggests that seasonal depression may be rooted in folk psychology and that the modifier lacks objective support [P-CDB39E2835]. The two draw on different measures, a seasonal self-report questionnaire in the first case and a cross-sectional survey of depression in the second. An ethics analysis adds a practical dilemma between the stigma of underdiagnosis and unnecessary medicalization [P-3BCAB2B336].",
+      "citations": [
+        "P-BA3D8829FC",
+        "P-CDB39E2835",
+        "P-3BCAB2B336"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "The 44 deep-extracted papers average 58.3% biological, 21.4% psychological and 20.3% social framing, which describes the literature selected and not the causes of SAD. Biological work includes a pupil response to light that fell from summer to winter in SAD but not in controls [P-F5025EFC3E]. Psychological work found that rumination moderated the link between vegetative and mood symptoms [P-CB78BC7641]. Heritability of seasonality was only 0.14±0.06 in an Amish sample, which the authors read as pointing to environmental effects [P-8EAA7A97E2].",
+      "citations": [
+        "P-F5025EFC3E",
+        "P-CB78BC7641",
+        "P-8EAA7A97E2"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "Criteria for SAD have changed several times since first proposed in 1984, and DSM-IV treats it as a specifier of bipolar or recurrent major depressive disorder [P-C977EFB837]. Research on SAD initiated the first use of timed bright light as therapy, which later spread to non-seasonal depression and sleep problems [P-A1B1314AB5]. A 2014 witness seminar volume presents the diagnosis as a chance to explore how a psychiatric entity is constructed [P-C7422F1AC3]. Only 2 of the 44 deep-extracted papers predate 2000, too few to support any claim about trends in framing.",
+      "citations": [
+        "P-C977EFB837",
+        "P-A1B1314AB5",
+        "P-C7422F1AC3"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "SAD connects psychiatry with chronobiology, architecture, geography and public health, yet cohesion between the four broad approaches is only 41.8. Research on light's role in well-being is informing new lighting solutions in architecture [P-A1B1314AB5]. Google mental health queries also peaked in winter, but the pattern appeared across all query categories and was not specific to depression [P-FBF1CB6E32]; searches are not diagnoses.",
+      "citations": [
+        "P-A1B1314AB5",
+        "P-FBF1CB6E32"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 31 were classed as active debate, 9 as mainstream consensus, 3 as heterodox minority and 1 as historical; none was classed as fringe. The minority papers do not all make the same argument. One doubts that the seasonal modifier is supported by objective data [P-CDB39E2835], while the other two accept bodily effects of light and dark but stress cultural meaning [P-493E033D81] and individual variation [P-0B6ED23D7B].",
+      "citations": [
+        "P-CDB39E2835",
+        "P-493E033D81",
+        "P-0B6ED23D7B"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "Winter depression typically reverses the vegetative symptoms of classic depression, with increased sleep and appetite [P-C977EFB837]. That picture is not uniform: among 103 participants, cluster analysis found a 'Disrupted sleep' profile and an 'Advanced' profile, so hypersomnia and phase delay do not describe everyone [P-71A0C28FBF]. The boundary with bipolar disorder also matters, since early-onset mood disorders, especially bipolar II disorder, were associated with high seasonality [P-23E3CC16C0].",
+      "citations": [
+        "P-C977EFB837",
+        "P-71A0C28FBF",
+        "P-23E3CC16C0"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "Measurement is the main weakness. All 24 studies in the main prevalence meta-analysis used the SPAQ [P-BA3D8829FC], which another team says probably overestimates SAD [P-8EAA7A97E2]. Genetic findings remain preliminary: a genome-wide study found no significant locus [P-FC28BFB402], and a melanopsin association depended on a genotype carried by only 7 people [P-DF6E6301D4]. In sleep studies, most samples were small and designs open [P-E890E23A8E].",
+      "citations": [
+        "P-BA3D8829FC",
+        "P-8EAA7A97E2",
+        "P-FC28BFB402",
+        "P-DF6E6301D4",
+        "P-E890E23A8E"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Bright light was superior to placebo in a meta-analysis (SMD -0.37, 95% CI: -0.63 to -0.12), with moderate-to-high risk of bias [P-DB93010681]; a network meta-analysis of 21 trials also favoured light, with unexplained heterogeneity and low evidence quality [P-9D6142392F]. Fluoxetine and light gave similar response rates in two trials with 136 participants (RR 0.98, 95% CI 0.77 to 1.24, low-certainty evidence) [P-02405719ED]. Blue light remains unproven [P-A56BB78299], and evidence on agomelatine for prevention was indeterminate and of very low certainty [P-99B8AB7342]. No trial of psychotherapy for SAD was among the deep-extracted papers, which is a gap in this corpus and not evidence that it fails.",
+      "citations": [
+        "P-DB93010681",
+        "P-9D6142392F",
+        "P-02405719ED",
+        "P-A56BB78299",
+        "P-99B8AB7342"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "Pooled SPAQ-based prevalence was 5.01% [P-BA3D8829FC], against 0.84% (95% CI: 0.36-1.58) among 1,306 Old Order Amish adults [P-8EAA7A97E2]. Rates were markedly lower in the Icelandic than the non-Icelandic population studied, apparently not because of light or climate [P-F1401CE796]. SAD is reported as more common in women and in youth [P-C977EFB837]. Of the 253 papers with known geography, 90.1% come from WEIRD institutions.",
+      "citations": [
+        "P-BA3D8829FC",
+        "P-8EAA7A97E2",
+        "P-F1401CE796",
+        "P-C977EFB837"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "One geography paper describes shared experience as arising from embodied depression in low light more than from the diagnosis itself, and treats the condition as varying from person to person [P-0B6ED23D7B]. Interviews with 28 people in northern Norway show cultural values and practices contributing to how seasonal change is experienced [P-493E033D81]; these participants are not described as patients. A related chapter was available only as a citation, so patient testimony remains thin [P-72032CFE72].",
+      "citations": [
+        "P-0B6ED23D7B",
+        "P-493E033D81",
+        "P-72032CFE72"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats SAD as a seasonal pattern of mood disorder that can be tracked and treated, for example with defined cut-points for response and remission [P-141C796132]. Its reviews also test light therapy beyond seasonal depression, where evidence quality is rated poor or low [P-5E86A15470] [P-8EB74A90E0]. (120 surveyed; 4 deep-extracted: 65.0% bio, 25.0% psycho, 10.0% social.)",
+      "primary_methods": "Randomised trials, meta-analysis and depression rating scales.",
+      "blind_spots": "Trial participants were mostly women (94%) and Caucasian (80%) in one key dataset [P-141C796132]. A focus on symptom scores leaves work, housing and access to daylight largely unexamined.",
+      "key_citations": [
+        "P-141C796132",
+        "P-5E86A15470",
+        "P-8EB74A90E0"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience explains SAD through light, body clocks and brain chemistry. Substantial evidence is reported for circadian phase shift and serotonergic hypotheses [P-9E3FA9D29A], and the pupil response to light was lower than in controls in winter only [P-F5025EFC3E]. (35 surveyed; 6 deep-extracted: 85.8% bio, 6.3% psycho, 7.9% social.)",
+      "primary_methods": "Pupillometry, sleep and circadian recording, and animal models.",
+      "blind_spots": "A fish model showed winter changes in behaviour but reports no human data [P-B2C3C598D8]. Biological studies rarely measure expectations about winter, which could shape both symptoms and recruitment.",
+      "key_citations": [
+        "P-9E3FA9D29A",
+        "P-F5025EFC3E",
+        "P-B2C3C598D8"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics looks for inherited sensitivity to season. It has produced candidates such as a melanopsin variant [P-DF6E6301D4] and ZBTB20, but no locus at genome-wide significance [P-FC28BFB402]; a review says that the genetic basis has not been established [P-4CA4E8C80E]. (8 surveyed; 5 deep-extracted: 82.0% bio, 8.0% psycho, 10.0% social.)",
+      "primary_methods": "Candidate-gene comparisons, genome-wide association and population comparison.",
+      "blind_spots": "Cases and controls were recruited differently in the melanopsin study [P-DF6E6301D4]. Lower rates in an Icelandic population were taken to suggest a genetic contribution, but the authors also point to environmental factors unrelated to latitude [P-F1401CE796].",
+      "key_citations": [
+        "P-DF6E6301D4",
+        "P-FC28BFB402",
+        "P-4CA4E8C80E",
+        "P-F1401CE796"
+      ]
+    },
+    {
+      "discipline": "psychopharmacology",
+      "framing": "Psychopharmacology compares light, antidepressants and preventive drugs. Fluoxetine gave response rates similar to light, but its advantage over placebo was uncertain (RR 1.62, 95% CI 0.92 to 2.83) [P-02405719ED]. (43 surveyed; 4 deep-extracted: 75.0% bio, 15.0% psycho, 10.0% social.)",
+      "primary_methods": "Randomised trials, Cochrane reviews and network meta-analysis.",
+      "blind_spots": "Similar response rates in small trials do not prove that two treatments are equal. Blinding is hard for a visible treatment such as light, and most trials in non-seasonal depression controlled for it poorly [P-ED6E2F782E].",
+      "key_citations": [
+        "P-02405719ED",
+        "P-ED6E2F782E"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "The clinical psychology papers here mostly evaluate treatments and measures. They include the main light therapy meta-analysis [P-DB93010681], a rating protocol with high agreement between raters [P-E3FA669BE6] and a review finding no nutritional intervention with demonstrated efficacy [P-8D2BFFD47A]. (29 surveyed; 5 deep-extracted: 60.0% bio, 26.0% psycho, 14.0% social.)",
+      "primary_methods": "Meta-analysis, rater training, polysomnography review and systematic review of eating behaviour.",
+      "blind_spots": "Despite the discipline's name, its papers average 60.0% biological framing. No extracted trial tests a psychological treatment for SAD, so its own distinctive contribution is hard to judge from this corpus.",
+      "key_citations": [
+        "P-DB93010681",
+        "P-E3FA669BE6",
+        "P-8D2BFFD47A"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology asks why some people become depressed when others only feel tired. Rumination moderated the link between vegetative and mood symptoms [P-CB78BC7641], and women with untreated winter SAD showed poorer memory and a bias towards negative emotional stimuli [P-8B3CF1B5F8]. (5 surveyed; 3 deep-extracted: 28.3% bio, 61.7% psycho, 10.0% social.)",
+      "primary_methods": "Daily symptom records, memory and attention tasks, and questionnaires.",
+      "blind_spots": "Cross-sectional mediation, including work on childhood maltreatment, cannot establish cause [P-DAC13C5110]. Group differences in memory may reflect current depression in general and not a seasonal type.",
+      "key_citations": [
+        "P-CB78BC7641",
+        "P-8B3CF1B5F8",
+        "P-DAC13C5110"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology frames SAD as a condition whose frequency should follow latitude. A meta-analysis supports that expectation [P-BA3D8829FC], but a wider review gives only some support for seasonal variation in clinical depression [P-FF498598C7]. (35 surveyed; 4 deep-extracted: 57.5% bio, 16.3% psycho, 26.2% social.)",
+      "primary_methods": "Questionnaire surveys, meta-regression and systematic review.",
+      "blind_spots": "A questionnaire that asks directly about seasonal change may invite people to report it. The public health papers do not close this gap: a large vitamin D trial in older women measured general mental health and not SAD [P-C28DA93508]. One developmental paper found 3.3% probable cases among surveyed pupils, again by questionnaire [P-E61F39EEFD].",
+      "key_citations": [
+        "P-BA3D8829FC",
+        "P-FF498598C7",
+        "P-C28DA93508",
+        "P-E61F39EEFD"
+      ]
+    },
+    {
+      "discipline": "anthropology",
+      "framing": "Anthropological work treats seasonal mood as shaped by ways of living. Low rates among the Old Order Amish [P-8EAA7A97E2] and interviews in northern Norway [P-493E033D81] both suggest that dark winters do not affect every community alike. (2 surveyed; 2 deep-extracted: 25.0% bio, 17.5% psycho, 57.5% social.)",
+      "primary_methods": "Community surveys with SPAQ and qualitative interviews.",
+      "blind_spots": "The Amish study is a questionnaire survey more than ethnography, and its authors note selection and recall bias [P-8EAA7A97E2]. Cultural acceptance of winter could also lead people to under-report distress.",
+      "key_citations": [
+        "P-8EAA7A97E2",
+        "P-493E033D81"
+      ]
+    },
+    {
+      "discipline": "history_of_psychiatry",
+      "framing": "The one historical source records clinicians, chronobiologists and patient-organisation representatives discussing causation, melatonin, prevalence and light treatment. It presents SAD as a case for studying how a psychiatric entity is constructed [P-C7422F1AC3]. (1 surveyed; 1 deep-extracted: 40.0% bio, 20.0% psycho, 40.0% social.)",
+      "primary_methods": "Witness seminar and oral history.",
+      "blind_spots": "Participants recall a field that they helped to create, so sceptics and people never diagnosed may be under-represented. The source is known here through a scout-written summary.",
+      "key_citations": [
+        "P-C7422F1AC3"
+      ]
+    },
+    {
+      "discipline": "bioethics_law",
+      "framing": "Ethics asks who benefits and who is harmed by naming winter depression as disease. One analysis sets the stigma of underdiagnosis against unnecessary medicalization and raises social inequality in access to treatment [P-3BCAB2B336]. (1 surveyed; 1 deep-extracted: 30.0% bio, 25.0% psycho, 45.0% social.)",
+      "primary_methods": "Structured ethics analysis within health technology assessment.",
+      "blind_spots": "It clarifies dilemmas without showing how often either harm occurs. Only one paper was deep-extracted, and the two general philosophy entries in the corpus do not discuss SAD [P-9ACA0F51E7] [P-FAC4C0E8DD].",
+      "key_citations": [
+        "P-3BCAB2B336",
+        "P-9ACA0F51E7",
+        "P-FAC4C0E8DD"
+      ]
+    },
+    {
+      "discipline": "critical_psychiatry",
+      "framing": "Critical work questions the construct itself. Because depression was unrelated to latitude, season or sunlight in a US survey, the authors suggest that seasonal depression may be rooted in folk psychology [P-CDB39E2835]. (1 surveyed; 1 deep-extracted: 15.0% bio, 35.0% psycho, 50.0% social.)",
+      "primary_methods": "Analysis of cross-sectional population survey data.",
+      "blind_spots": "A cross-sectional survey does not follow the same people through the year, so it may miss a minority with truly seasonal episodes. The study is known here through a scout-written summary that gives no sample size.",
+      "key_citations": [
+        "P-CDB39E2835"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "The one lived-experience paper describes shared experience as arising from embodied depression in low light, not from the diagnosis itself, and treats the condition as individual and variable [P-0B6ED23D7B]. (1 surveyed; 1 deep-extracted: 25.0% bio, 30.0% psycho, 45.0% social.)",
+      "primary_methods": "Qualitative cultural geography.",
+      "blind_spots": "Its sample is not given in the available summary, and academic authors interpret the accounts. The related phenomenology chapter was available only as a citation [P-72032CFE72], which is why phenomenology has no separate entry.",
+      "key_citations": [
+        "P-0B6ED23D7B",
+        "P-72032CFE72"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Circadian phase shift and serotonergic models",
+      "tier": "mainstream_consensus",
+      "core_claim": "SAD arises from a shift in circadian phase, altered serotonin function, or both [P-9E3FA9D29A].",
+      "evidence_status": "A review reports substantial evidence for both hypotheses, with conflicting results that may indicate biological heterogeneity [P-9E3FA9D29A]. Sleep and circadian profiles are not uniformly marked by hypersomnia and phase delay [P-71A0C28FBF].",
+      "mainstream_response": "Research on mechanisms has historically been tied to asking how light therapy works [P-9E3FA9D29A]. The benefit of light over placebo is modest [P-DB93010681] and does not by itself prove the mechanism.",
+      "citations": [
+        "P-9E3FA9D29A",
+        "P-71A0C28FBF",
+        "P-DB93010681"
+      ]
+    },
+    {
+      "theory_name": "Retinal light-sensitivity (melanopsin) hypothesis",
+      "tier": "active_debate",
+      "core_claim": "Reduced retinal response to winter light predisposes some people to SAD [P-F5025EFC3E] [P-DF6E6301D4].",
+      "evidence_status": "The melanopsin-driven pupil response fell in winter in SAD but not in controls in a study of 65 people [P-F5025EFC3E]. The genetic evidence rests on a rare genotype and differently recruited groups [P-DF6E6301D4].",
+      "mainstream_response": "A genome-wide study found no significant locus and proposed a different candidate gene [P-FC28BFB402]. Genetic reviewers say that the genetic basis of SAD has not been established [P-4CA4E8C80E].",
+      "citations": [
+        "P-F5025EFC3E",
+        "P-DF6E6301D4",
+        "P-FC28BFB402",
+        "P-4CA4E8C80E"
+      ]
+    },
+    {
+      "theory_name": "Dual vulnerability model",
+      "tier": "active_debate",
+      "core_claim": "A physiological vulnerability brings on vegetative symptoms, and a psychological one, such as rumination, turns them into depressed mood [P-CB78BC7641].",
+      "evidence_status": "Two within-subject studies with daily data found the predicted moderating effect of rumination [P-CB78BC7641]. Brooding and seasonal maladaptive beliefs may also account for links between recalled childhood maltreatment and SAD, though that analysis is cross-sectional [P-DAC13C5110].",
+      "mainstream_response": "It is compatible with biological accounts because it adds to them. Even so, a Cochrane review found no eligible trial comparing newer antidepressants with psychotherapy [P-02405719ED].",
+      "citations": [
+        "P-CB78BC7641",
+        "P-DAC13C5110",
+        "P-02405719ED"
+      ]
+    },
+    {
+      "theory_name": "Population adaptation and inherited protection",
+      "tier": "active_debate",
+      "core_claim": "Some northern populations may have adapted to long winters, which would explain low rates at high latitude [P-C977EFB837].",
+      "evidence_status": "Lower rates in an Icelandic population are apparently not explained by light or climate [P-F1401CE796]. The evidence is indirect, and the authors also point to environmental factors unrelated to latitude [P-F1401CE796].",
+      "mainstream_response": "A mainstream review mentions the idea as a finding of some studies [P-C977EFB837]. It complicates, without refuting, the average association between latitude and prevalence [P-BA3D8829FC].",
+      "citations": [
+        "P-C977EFB837",
+        "P-F1401CE796",
+        "P-BA3D8829FC"
+      ]
+    },
+    {
+      "theory_name": "Cultural and embodied account of winter mood",
+      "tier": "heterodox_minority",
+      "core_claim": "Bodily effects of light and dark are real, but cultural values and practices shape whether they become distress [P-493E033D81] [P-0B6ED23D7B].",
+      "evidence_status": "Supported by interviews with 28 people in northern Norway [P-493E033D81] and by cultural geography [P-0B6ED23D7B]. A light-logging study of 33 Amish participants raises a biological alternative for low rates there, namely much greater daily variation in light exposure [P-79D0213C84].",
+      "mainstream_response": "Clinical reviews mention population differences but tend to explain them biologically [P-C977EFB837]. The ethics literature engages more directly with whether SAD should count as disease [P-3BCAB2B336].",
+      "citations": [
+        "P-493E033D81",
+        "P-0B6ED23D7B",
+        "P-79D0213C84",
+        "P-C977EFB837",
+        "P-3BCAB2B336"
+      ]
+    },
+    {
+      "theory_name": "Seasonal depression as folk psychology",
+      "tier": "heterodox_minority",
+      "core_claim": "The belief that depression worsens in winter may come from folk psychology and not from an objective seasonal pattern [P-CDB39E2835].",
+      "evidence_status": "Rests on a US cross-sectional survey in which depression was unrelated to latitude, season or sunlight [P-CDB39E2835]. It fits with a review contesting regular population-wide shifts in mood, although that review also found some support for seasonal variation in clinical depression [P-FF498598C7].",
+      "mainstream_response": "Against it stands a significant latitude association across 24 studies [P-BA3D8829FC]. That finding is weakened by reliance on the SPAQ, which may overestimate SAD [P-8EAA7A97E2].",
+      "citations": [
+        "P-CDB39E2835",
+        "P-FF498598C7",
+        "P-BA3D8829FC",
+        "P-8EAA7A97E2"
+      ]
+    }
+  ]
+}

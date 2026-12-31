@@ -1,0 +1,312 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 1,
+  "overview_md": "Nightmare Disorder is a sleep diagnosis that spends much of its life inside other conditions. This review surveyed 140 papers and deep-extracted 44. The corpus-derived Validity Index is 77.4 and the corpus-derived Controversy Index is 89.5; both describe this literature and are not measures of biological truth. It affects approximately 4% of adults [P-686887C990]. Across 34 studies of clinical populations, psychiatric groups were significantly more affected by nightmares and bad dreams than the general population [P-1480722E1F]. The boundaries are less settled. Researchers still debate whether a sleeper must wake for a dream to count as a nightmare [P-D37FC61291], and current criteria do not separate idiopathic from trauma-related nightmares, although some clinicians regard them as distinct [P-5BFE3D9073].\n\nThe leading account holds that chronic nightmares develop when elevated hyperarousal interacts with impaired fear extinction [P-D37FC61291]. Biological confirmation is limited so far. A raised heartbeat-evoked potential in REM sleep was proposed as a biomarker [P-C9767FCEC0], but two larger, still modest datasets (N = 39 and N = 41) did not reproduce it [P-287EA722A8]. In a genome-wide study of up to 207,243 people, 17 risk loci were found for nightmare frequency and none for the disorder itself [P-2AA655190D]; the sample size of the disorder analysis is not given in the record used here, so low power may explain that null.\n\nAcross the 44 deep-extracted papers, framing averages 41.0% biological, 41.7% psychological and 17.3% social. The 20 biological-approach papers average 63.9% biological, and the 11 psychological-approach papers average 67.5% psychological. Interdisciplinary Cohesion is 68.7, but cohesion between the four broad approaches is lower at 46.4. Philosophical coverage is thin, with one paper deep-extracted from that approach.\n\nTreatment evidence is mixed. Image rehearsal therapy is the only therapy given a 'recommended' position by the American Academy of Sleep Medicine for both PTSD-associated nightmares and nightmare disorder [P-686887C990]. In a trial of 96 patients with idiopathic nightmare disorder, distress fell with imagery rescripting, imaginal exposure and an active control alike, with no detected difference between them [P-0DCCDF3CBD]. Prazosin did no better than placebo in more than 300 combat veterans with PTSD, contrary to earlier smaller trials [P-C58C0D8FFC].\n\nCulture and history complicate the picture further. One study of Cambodian refugees places nightmares within a local trauma ontology that, its authors argue, helps to generate PTSD [P-AFC3414AB6]. One historical study argues that early modern reports of the 'nightmare' can be recognised as sleep paralysis, so the older term does not map onto the present diagnosis [P-B611254D84]. Of the 107 papers with known geography, 86.0% come from WEIRD institutions. Minority approaches such as dream analysis rest on very little: here, a single case [P-E5C4DFF62A].",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "The corpus-derived Validity Index is 77.4. Measurement is developing but uneven: the Nightmare Disorder Index showed good internal consistency (α = 0.80) and modest convergent correlations of 0.32-0.45 in an initial validation with 460 nurses [P-ED90D80E69], while a review of childhood studies found inconsistent definitions and measurement [P-BDECC9B7AB]. Mechanism is less settled, since a 2019 study described the pathophysiology as largely unknown [P-C9767FCEC0] and its proposed cardiac biomarker was not replicated in two larger but modest datasets (N = 39 and N = 41) [P-287EA722A8].",
+      "citations": [
+        "P-ED90D80E69",
+        "P-BDECC9B7AB",
+        "P-C9767FCEC0",
+        "P-287EA722A8"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "The corpus-derived Controversy Index is 89.5. One dispute is definitional: whether waking is needed for a dream to count as a nightmare [P-D37FC61291], and whether a weekly frequency threshold applies, which one review attributes to DSM-5 but not ICSD-3 [P-68A813E337] and another paper says DSM-5 does not contain [P-D37FC61291]. Another is biological, with recent polysomnography read as evidence against a phenotype confined to REM sleep [P-455B84FECC].",
+      "citations": [
+        "P-D37FC61291",
+        "P-68A813E337",
+        "P-455B84FECC"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "The 44 deep-extracted papers average 41.0% biological, 41.7% psychological and 17.3% social framing, which describes the literature selected, not the causes of nightmares. A consensus paper combines hyperarousal with impaired fear extinction [P-D37FC61291], while a cognitive model stresses daily emotional pressure and a disposition to react strongly [P-13C5A0F99B]. In twins, genetic effects explained about 44-45% of variance in childhood nightmares and 36-38% in adulthood [P-F6D0132FFC].",
+      "citations": [
+        "P-D37FC61291",
+        "P-13C5A0F99B",
+        "P-F6D0132FFC"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "Older texts appear to describe something different from the modern diagnosis. Medieval writers read the experience through Church doctrine, classical dream theory and popular belief [P-8B9C22197B], and one historical study argues that early modern reports of the 'mare' can be recognised as sleep paralysis [P-B611254D84]. In 1753 John Bond rejected superstition and blamed disturbed circulation when sleeping on the back [P-48DBD93144]. Only 2 deep-extracted papers predate 2000, so no trend in framing can be inferred.",
+      "citations": [
+        "P-8B9C22197B",
+        "P-B611254D84",
+        "P-48DBD93144"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "Interdisciplinary Cohesion is 68.7, but cohesion between the four broad approaches is 46.4. Nightmares correlated genetically with anxiety, depression, PTSD and neuroticism [P-E720654A46]. In Finnish survey data linked to 159 suicide deaths, people with occasional nightmares had a 57% higher adjusted suicide risk than those with none [P-4957CAEACB]; this is an association with nightmares, not with the diagnosed disorder, and does not show that nightmares cause suicide.",
+      "citations": [
+        "P-E720654A46",
+        "P-4957CAEACB"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 17 were coded mainstream consensus, 24 active debate, 2 historical and 1 heterodox minority; none was coded fringe. The heterodox paper describes dream analysis in one woman and cannot establish effectiveness [P-E5C4DFF62A]. Lucid dreaming therapy is a debated treatment with scarce and inconsistent results, and the same review sets the view that nightmares are adaptive against evidence of harm to sleep and daytime function [P-DA41D839A3].",
+      "citations": [
+        "P-E5C4DFF62A",
+        "P-DA41D839A3"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "The main unresolved split is between idiopathic and trauma-related nightmares, which ICSD-3-TR and DSM-5-TR criteria do not separate [P-5BFE3D9073]. Posttraumatic nightmares have been linked to more severe arousal and more awakenings [P-D37FC61291]. Among 200 military sleep clinic patients, 45.0% had probable nightmare disorder without disruptive nocturnal behaviours and 6.5% (about 13 people) fitted probable trauma associated sleep disorder, which the authors regard as a distinct, more severe parasomnia [P-E508AA420F].",
+      "citations": [
+        "P-5BFE3D9073",
+        "P-D37FC61291",
+        "P-E508AA420F"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "Only 8 of the 44 deep-extracted papers were read in full text; 18 report a usable sample size (median 148). Imaging samples are small, with the self-described first neuroimaging study comparing 15 patients with 15 healthy volunteers [P-41CED7D176]. Genetic estimates vary by design: genome-wide studies put heritability at 5% in 45,255 people, with no individual risk variants [P-E720654A46], and at 7.4% for nightmare frequency in a larger sample [P-2AA655190D], against about 36-45% in twins [P-F6D0132FFC].",
+      "citations": [
+        "P-41CED7D176",
+        "P-E720654A46",
+        "P-2AA655190D",
+        "P-F6D0132FFC"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Image rehearsal therapy holds the only 'recommended' position in the 2018 sleep medicine guidance, where prazosin 'may be used' [P-686887C990]; the 2010 guide had recommended prazosin at Level A for PTSD-associated nightmares [P-ABC998863C]. A meta-analysis of 15 studies found that CBT, IRT and EMDR all reduced nightmares and favoured CBT over IRT for frequency (g=0.73, 95% CI [0.58, 0.88]), though its authors warn that EMDR studies were few [P-C977848DEA]. In one trial of 96 patients, distress fell with two imagery-based treatments and with an active control, with no detected difference between them; this does not prove they are equivalent [P-0DCCDF3CBD].",
+      "citations": [
+        "P-686887C990",
+        "P-ABC998863C",
+        "P-C977848DEA",
+        "P-0DCCDF3CBD"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "Of the 107 papers with known geography, 86.0% are from WEIRD institutions. The disorder is estimated to affect approximately 4% of adults [P-686887C990], and across sixty-nine studies from 23 countries it affected approximately 3% to 6% of pediatric developmental samples and 10%-12% of psychiatric samples [P-BDECC9B7AB]. Frequent nightmares were associated with female sex and low family income in Hong Kong [P-3C23DABE23], and higher diagnosis rates in female and Black US service members remain unexplained [P-CCDE97EE25].",
+      "citations": [
+        "P-686887C990",
+        "P-BDECC9B7AB",
+        "P-3C23DABE23",
+        "P-CCDE97EE25"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "First-person evidence is sparse. Cambodian refugees at a psychiatric clinic experienced marked distress on waking, interpreted within a local trauma ontology [P-AFC3414AB6], while one hermeneutic case explores a 34-year-old woman's experience of nightmares and dream analysis [P-E5C4DFF62A]. Reports also depend on who is asked, since children's own accounts were generally higher than their parents' [P-BDECC9B7AB].",
+      "citations": [
+        "P-AFC3414AB6",
+        "P-E5C4DFF62A",
+        "P-BDECC9B7AB"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats nightmares as clinically important both in isolation and within other disorders. Among 498 patients with diverse diagnoses, those with nightmare disorder scored higher on psychopathology and personality pathology, although the psychopathology effect was small [P-0DE7A8F796]. (55 surveyed; 6 deep-extracted: 34.2% bio, 55.8% psycho, 10.0% social.)",
+      "primary_methods": "Diagnostic criteria, inpatient and outpatient surveys, systematic reviews and position papers.",
+      "blind_spots": "Treating nightmares as a marker of another disorder can leave them unassessed in their own right. Weekly nightmares were also common in inpatients without PTSD (40.32%), which a trauma-centred view may miss [P-72AB1EDDA9].",
+      "key_citations": [
+        "P-0DE7A8F796",
+        "P-72AB1EDDA9"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience looks for altered brain and body signals during sleep and rest. Findings include higher regional homogeneity in anterior cingulate and inferior parietal clusters [P-41CED7D176] and lower slow-oscillation-spindle coupling in NREM sleep [P-455B84FECC]. (18 surveyed; 5 deep-extracted: 76.0% bio, 20.8% psycho, 3.2% social.)",
+      "primary_methods": "Polysomnography, resting-state fMRI and heartbeat-evoked potentials in case-control samples.",
+      "blind_spots": "Small group comparisons cannot show whether a signal causes nightmares or follows from them. The meaning of a dream does not register, and one proposed biomarker was not replicated in two larger, still modest datasets [P-287EA722A8].",
+      "key_citations": [
+        "P-41CED7D176",
+        "P-455B84FECC",
+        "P-287EA722A8"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics treats nightmare frequency as a heritable trait that overlaps with psychiatric risk [P-2AA655190D]. A Finnish twin cohort found genetic effects at both childhood and adult ages [P-F6D0132FFC]. (3 surveyed; 3 deep-extracted: 77.7% bio, 16.3% psycho, 6.0% social.)",
+      "primary_methods": "Twin modelling, genome-wide association and Mendelian randomization.",
+      "blind_spots": "Questionnaire frequency is not the same as the disorder, and no loci were found for the diagnosis, a null that may reflect low power because the sample size of that analysis is not given here [P-2AA655190D]. The African-ancestry frequency sample was only 1,136, so findings may not transfer across populations [P-2AA655190D].",
+      "key_citations": [
+        "P-2AA655190D",
+        "P-F6D0132FFC"
+      ]
+    },
+    {
+      "discipline": "psychopharmacology",
+      "framing": "Psychopharmacology focuses on drugs acting on the noradrenergic system, above all prazosin for PTSD-associated nightmares [P-FC85303806]. Later trial evidence has weakened the case [P-C58C0D8FFC]. (9 surveyed; 6 deep-extracted: 76.7% bio, 18.3% psycho, 5.0% social.)",
+      "primary_methods": "Placebo-controlled trials, meta-analysis, pilot cross-over studies and case reports. Other drugs rest on early evidence: a tamsulosin pilot was significant only in the intention to treat analysis [P-3529D2547A], and doxazosin is represented by one patient [P-01597D2F93].",
+      "blind_spots": "Evidence from veterans with PTSD is easily carried over to idiopathic nightmares it did not test. A large placebo response, particularly for nightmares, complicates interpretation [P-9B701ACF97].",
+      "key_citations": [
+        "P-FC85303806",
+        "P-C58C0D8FFC",
+        "P-3529D2547A",
+        "P-01597D2F93",
+        "P-9B701ACF97"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology looks for the processes that maintain nightmares and for brief treatments that change them [P-0DCCDF3CBD]. In youth, one model places nightmare self-efficacy at the centre of maintenance [P-DD4B138C15]. (21 surveyed; 7 deep-extracted: 16.1% bio, 72.4% psycho, 11.5% social.)",
+      "primary_methods": "Randomised trials of imagery-based therapy, meta-analysis, questionnaire validation and case studies. One study of 36 patients found fewer nightmares when a sound linked to imagery rehearsal was replayed during REM sleep [P-C13BDFED40].",
+      "blind_spots": "Similar gains across different treatments leave the active ingredient unknown [P-0DCCDF3CBD]. Social framing averages only 11.5% in these papers, so social causes receive little attention.",
+      "key_citations": [
+        "P-0DCCDF3CBD",
+        "P-DD4B138C15",
+        "P-C13BDFED40"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology describes a continuum from ordinary bad dreams to post-traumatic nightmares, driven by affect load and affect distress [P-13C5A0F99B]. Later work extends this to explain why nightmares become repetitive [P-B83187EBD5]. (4 surveyed; 4 deep-extracted: 32.5% bio, 58.8% psycho, 8.7% social.)",
+      "primary_methods": "Theoretical modelling and neuropsychological tasks.",
+      "blind_spots": "Laboratory tasks give inconsistent signals: slowing did not depend on emotional content, and a Color-word Stroop test showed no significant slowing [P-CA97F480BB]. Cultural meaning has little place in the models.",
+      "key_citations": [
+        "P-13C5A0F99B",
+        "P-B83187EBD5",
+        "P-CA97F480BB"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental research treats childhood nightmares as a possible early risk indicator. In a UK birth cohort, nightmares at age 12 were associated with psychotic experiences at 18 after adjustment (OR 2.14, 95% CI 1.59-2.87) [P-7364846548]. (2 surveyed; 0 deep-extracted, so no framing split is available.)",
+      "primary_methods": "Birth cohort follow-up with repeated assessment.",
+      "blind_spots": "Association over time does not establish cause, and a risk framing may alarm families whose children have common, passing nightmares. Both catalogue papers draw on the same cohort [P-9B7277F45D].",
+      "key_citations": [
+        "P-7364846548",
+        "P-9B7277F45D"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology counts nightmares and maps their correlates: idiopathic nightmares are put at 2–8% of the general population [P-DA41D839A3], probable disorder at 7.4% of 460 nurses [P-ED90D80E69], and childhood prevalence peaks between ages 10 and 14 [P-BDECC9B7AB]. Diagnosed incidence in US service members ranged from 11.3 per 10,000 in 2016 to 6.9 in 2018 [P-CCDE97EE25]. (14 surveyed; 4 deep-extracted: 27.5% bio, 40.0% psycho, 32.5% social.)",
+      "primary_methods": "Community surveys, health records and systematic review.",
+      "blind_spots": "Records count who is diagnosed, not who is affected. Inconsistent definitions of a nightmare limit comparison between studies [P-BDECC9B7AB].",
+      "key_citations": [
+        "P-DA41D839A3",
+        "P-ED90D80E69",
+        "P-BDECC9B7AB",
+        "P-CCDE97EE25"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health frames nightmare disorder as under-recognised and correctable through screening. One military sleep center raised its diagnosis rate from 0.60% to 9.12% over three improvement cycles [P-5BFE3D9073]. (4 surveyed; 4 deep-extracted: 22.5% bio, 40.0% psycho, 37.5% social.)",
+      "primary_methods": "Quality improvement projects, screening tools and registry linkage.",
+      "blind_spots": "A higher diagnosis rate is not evidence of better outcomes. Screening in primary care still left a gap between positive screens and referrals [P-3422D9B5AC], and the projects are military.",
+      "key_citations": [
+        "P-5BFE3D9073",
+        "P-3422D9B5AC"
+      ]
+    },
+    {
+      "discipline": "anthropology",
+      "framing": "Anthropology studies what a nightmare means to the person and the community. Cambodian refugees' nightmares are described as part of a local trauma ontology that, the authors argue, helps to generate PTSD [P-AFC3414AB6]. (3 surveyed; 2 deep-extracted: 15.0% bio, 27.5% psycho, 57.5% social.)",
+      "primary_methods": "Qualitative study of specific communities.",
+      "blind_spots": "Close study of one community does not yield general rates. The other paper, on Hmong nocturnal deaths, was available only as a citation, so its findings are not reported here [P-FD2A81257D].",
+      "key_citations": [
+        "P-AFC3414AB6",
+        "P-FD2A81257D"
+      ]
+    },
+    {
+      "discipline": "history_of_psychiatry",
+      "framing": "Historical work links the older 'nightmare' to an experience that overlaps sleep paralysis, explained by Church doctrine, dream theory or popular belief [P-8B9C22197B]. One study argues that it could even serve to confirm a witch's guilt [P-B611254D84]. (3 surveyed; 2 deep-extracted: 25.0% bio, 20.0% psycho, 55.0% social.)",
+      "primary_methods": "Analysis of medieval and early modern texts.",
+      "blind_spots": "Because the older concept differs from the DSM one, continuity is easily overstated. The history of the modern diagnosis itself is not covered by the extracted papers.",
+      "key_citations": [
+        "P-8B9C22197B",
+        "P-B611254D84"
+      ]
+    },
+    {
+      "discipline": "lived_experience",
+      "framing": "The one deep-extracted paper in this area explores a woman's experience of nightmares and of eight sessions of dream analysis [P-E5C4DFF62A]. It treats dream content as meaningful, not only as a symptom to be reduced. (1 surveyed; 1 deep-extracted: 5.0% bio, 80.0% psycho, 15.0% social.)",
+      "primary_methods": "Hermeneutic single-case design.",
+      "blind_spots": "One case cannot represent sufferers in general. It is also the only deep-extracted paper from the philosophical and critical approach; philosophy and phenomenology papers were surveyed but not extracted, and no bioethics, law, critical psychiatry or sociology paper was found.",
+      "key_citations": [
+        "P-E5C4DFF62A"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Hyperarousal and impaired fear extinction model",
+      "tier": "mainstream_consensus",
+      "core_claim": "Chronic nightmares develop through the interaction of elevated hyperarousal and impaired fear extinction [P-D37FC61291].",
+      "evidence_status": "Endorsed in a consensus paper and in a later clinical review that also implicates emotion-regulation brain areas [P-68A813E337]. Direct physiological support is limited, and one candidate marker of REM arousal was not replicated in two modest datasets [P-287EA722A8].",
+      "mainstream_response": "Two recent reviews in this set give this account [P-D37FC61291] [P-68A813E337]; wider adoption was not measured here.",
+      "citations": [
+        "P-D37FC61291",
+        "P-68A813E337",
+        "P-287EA722A8"
+      ]
+    },
+    {
+      "theory_name": "Affect load and affect distress model",
+      "tier": "active_debate",
+      "core_claim": "Normal dreaming serves fear extinction, and nightmares reflect failures in emotion regulation driven by daily emotional pressure and a reactive disposition [P-7E0376C666].",
+      "evidence_status": "A theoretical synthesis spanning bad dreams to post-traumatic nightmares [P-13C5A0F99B]. The catalogue describes it through reviews and an extension on recurrence [P-B83187EBD5], not through direct tests.",
+      "mainstream_response": "It is broadly compatible with the consensus view, which also includes impaired fear extinction [P-D37FC61291].",
+      "citations": [
+        "P-7E0376C666",
+        "P-13C5A0F99B",
+        "P-B83187EBD5",
+        "P-D37FC61291"
+      ]
+    },
+    {
+      "theory_name": "REM parasomnia versus wider sleep disturbance",
+      "tier": "active_debate",
+      "core_claim": "Nightmares are traditionally seen as essentially a REM pathology [P-C9767FCEC0]; a competing view holds that NREM sleep is altered too [P-455B84FECC].",
+      "evidence_status": "The NREM evidence comes from a retrospective study of 26 adults with the disorder and 32 controls, and its authors ask for prospective confirmation [P-455B84FECC]. The heartbeat evidence offered for the REM view was not replicated [P-287EA722A8].",
+      "mainstream_response": "Clinical reviews continue to classify nightmare disorder as a REM parasomnia [P-68A813E337].",
+      "citations": [
+        "P-C9767FCEC0",
+        "P-455B84FECC",
+        "P-287EA722A8",
+        "P-68A813E337"
+      ]
+    },
+    {
+      "theory_name": "Trauma associated sleep disorder as a separate entity",
+      "tier": "active_debate",
+      "core_claim": "Trauma-related nightmares with disruptive nocturnal behaviours form a distinct and more severe parasomnia than nightmare disorder [P-E508AA420F].",
+      "evidence_status": "Based on an exploratory study of 200 military sleep clinic patients in which 6.5% fitted the proposed category; its authors call for prospective studies [P-E508AA420F].",
+      "mainstream_response": "Current ICSD-3-TR and DSM-5-TR criteria for nightmare disorder do not separate trauma-related from idiopathic nightmares [P-5BFE3D9073].",
+      "citations": [
+        "P-E508AA420F",
+        "P-5BFE3D9073"
+      ]
+    },
+    {
+      "theory_name": "Threat simulation theory",
+      "tier": "heterodox_minority",
+      "core_claim": "Nightmares serve adaptation to stressful events in life and so may be useful, not only pathological [P-DA41D839A3].",
+      "evidence_status": "Presented in this catalogue as a theory within one review, which sets it against observed harms to sleep and daytime function [P-DA41D839A3]. No paper here tests it directly. The minority label is this review's own editorial judgement; the source paper is coded active debate.",
+      "mainstream_response": "Clinical authors stress harm and argue that nightmares should be treated in their own right [P-B8BF6CED15]; occasional nightmares are nonetheless accepted as common and typically benign [P-DD4B138C15].",
+      "citations": [
+        "P-DA41D839A3",
+        "P-B8BF6CED15",
+        "P-DD4B138C15"
+      ]
+    },
+    {
+      "theory_name": "Supernatural and circulatory accounts of the 'nightmare'",
+      "tier": "historical",
+      "core_claim": "The experience was once attributed to supernatural attack or, in Bond's 1753 essay, to disturbed blood circulation when sleeping on the back [P-48DBD93144].",
+      "evidence_status": "These accounts are of historical interest only. One historical study argues that the early modern experience can be recognised as sleep paralysis [P-B611254D84]. Bond's essay was surveyed from a summary and is not among the 44 deep-extracted papers [P-48DBD93144].",
+      "mainstream_response": "Modern classification treats recurrent isolated sleep paralysis and nightmare disorder as separate REM parasomnias [P-68A813E337].",
+      "citations": [
+        "P-48DBD93144",
+        "P-B611254D84",
+        "P-68A813E337"
+      ]
+    }
+  ]
+}

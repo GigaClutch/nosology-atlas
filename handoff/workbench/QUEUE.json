@@ -1,6 +1,6 @@
 {
   "schema_version": "workbench-v1",
-  "updated_at": "2026-12-31T13:01:37.758020+00:00",
+  "updated_at": "2026-12-31T18:01:24.762761+00:00",
   "quota_budget_per_run": 4.0,
   "quota_points": {
     "re_audit": 2.0,
@@ -782,16 +782,23 @@
           "unsupported": 0,
           "overstated": 2,
           "ingested_at": "2026-12-31T03:01:31.735860+00:00"
+        },
+        "repair": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 195,
+          "citations_total": 195,
+          "ingested_at": "2026-12-31T18:01:24.437832+00:00"
         }
       },
       "last_error": null,
-      "stage": "repair",
-      "assigned_to": "claude",
-      "priority_rank": 3,
-      "quota_points": 1.5,
-      "packet_file": "packets/nightmare_disorder/04_repair_packet.md",
-      "expected_output": "outputs/nightmare_disorder/04_hub_revised.json",
-      "updated_at": "2026-12-31T03:01:31.740565+00:00"
+      "stage": "re_audit",
+      "assigned_to": "gemini",
+      "priority_rank": 1,
+      "quota_points": 2.0,
+      "packet_file": "packets/nightmare_disorder/05_reaudit_packet.md",
+      "expected_output": "outputs/nightmare_disorder/05_audit_revised.json",
+      "updated_at": "2026-12-31T18:01:24.442543+00:00"
     },
     {
       "slug": "avoidant_personality_disorder",
@@ -823,16 +830,25 @@
           "controversy_index": 84.1,
           "cohesion": 77.2,
           "ingested_at": "2026-12-30T18:02:18.980793+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 201,
+          "citations_total": 201,
+          "quotes_verified": 66,
+          "quotes_total": 66,
+          "ingested_at": "2026-12-31T18:01:24.476537+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/avoidant_personality_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/avoidant_personality_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T18:02:18.980822+00:00"
+      "packet_file": "packets/avoidant_personality_disorder/03_audit_packet.md",
+      "expected_output": "outputs/avoidant_personality_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-31T18:01:24.479541+00:00"
     },
     {
       "slug": "premenstrual_dysphoric_disorder",
@@ -884,16 +900,23 @@
           "unsupported": 0,
           "overstated": 2,
           "ingested_at": "2026-12-31T03:01:31.786940+00:00"
+        },
+        "repair": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 206,
+          "citations_total": 206,
+          "ingested_at": "2026-12-31T18:01:24.520560+00:00"
         }
       },
       "last_error": null,
-      "stage": "repair",
-      "assigned_to": "claude",
-      "priority_rank": 3,
-      "quota_points": 1.5,
-      "packet_file": "packets/premenstrual_dysphoric_disorder/04_repair_packet.md",
-      "expected_output": "outputs/premenstrual_dysphoric_disorder/04_hub_revised.json",
-      "updated_at": "2026-12-31T03:01:31.793216+00:00"
+      "stage": "re_audit",
+      "assigned_to": "gemini",
+      "priority_rank": 1,
+      "quota_points": 2.0,
+      "packet_file": "packets/premenstrual_dysphoric_disorder/05_reaudit_packet.md",
+      "expected_output": "outputs/premenstrual_dysphoric_disorder/05_audit_revised.json",
+      "updated_at": "2026-12-31T18:01:24.524335+00:00"
     },
     {
       "slug": "paranoid_personality_disorder",
@@ -925,16 +948,25 @@
           "controversy_index": 81.1,
           "cohesion": 68.5,
           "ingested_at": "2026-12-30T18:02:33.699882+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 209,
+          "citations_total": 209,
+          "quotes_verified": 48,
+          "quotes_total": 48,
+          "ingested_at": "2026-12-31T18:01:24.554115+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/paranoid_personality_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/paranoid_personality_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T18:02:33.699910+00:00"
+      "packet_file": "packets/paranoid_personality_disorder/03_audit_packet.md",
+      "expected_output": "outputs/paranoid_personality_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-31T18:01:24.558524+00:00"
     },
     {
       "slug": "body_dysmorphic_disorder",
@@ -986,16 +1018,23 @@
           "unsupported": 1,
           "overstated": 2,
           "ingested_at": "2026-12-31T03:01:31.819911+00:00"
+        },
+        "repair": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 189,
+          "citations_total": 189,
+          "ingested_at": "2026-12-31T18:01:24.597411+00:00"
         }
       },
       "last_error": null,
-      "stage": "repair",
-      "assigned_to": "claude",
-      "priority_rank": 3,
-      "quota_points": 1.5,
-      "packet_file": "packets/body_dysmorphic_disorder/04_repair_packet.md",
-      "expected_output": "outputs/body_dysmorphic_disorder/04_hub_revised.json",
-      "updated_at": "2026-12-31T03:01:31.824892+00:00"
+      "stage": "re_audit",
+      "assigned_to": "gemini",
+      "priority_rank": 1,
+      "quota_points": 2.0,
+      "packet_file": "packets/body_dysmorphic_disorder/05_reaudit_packet.md",
+      "expected_output": "outputs/body_dysmorphic_disorder/05_audit_revised.json",
+      "updated_at": "2026-12-31T18:01:24.600858+00:00"
     },
     {
       "slug": "intermittent_explosive_disorder",
@@ -1027,16 +1066,25 @@
           "controversy_index": 83.7,
           "cohesion": 66.4,
           "ingested_at": "2026-12-30T18:02:47.415375+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 204,
+          "citations_total": 204,
+          "quotes_verified": 56,
+          "quotes_total": 56,
+          "ingested_at": "2026-12-31T18:01:24.639381+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/intermittent_explosive_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/intermittent_explosive_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T18:02:47.415423+00:00"
+      "packet_file": "packets/intermittent_explosive_disorder/03_audit_packet.md",
+      "expected_output": "outputs/intermittent_explosive_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-31T18:01:24.643602+00:00"
     },
     {
       "slug": "antisocial_personality_disorder",
@@ -1088,16 +1136,23 @@
           "unsupported": 0,
           "overstated": 2,
           "ingested_at": "2026-12-31T03:01:31.875863+00:00"
+        },
+        "repair": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 181,
+          "citations_total": 181,
+          "ingested_at": "2026-12-31T18:01:24.682683+00:00"
         }
       },
       "last_error": null,
-      "stage": "repair",
-      "assigned_to": "claude",
-      "priority_rank": 3,
-      "quota_points": 1.5,
-      "packet_file": "packets/antisocial_personality_disorder/04_repair_packet.md",
-      "expected_output": "outputs/antisocial_personality_disorder/04_hub_revised.json",
-      "updated_at": "2026-12-31T03:01:31.880762+00:00"
+      "stage": "re_audit",
+      "assigned_to": "gemini",
+      "priority_rank": 1,
+      "quota_points": 2.0,
+      "packet_file": "packets/antisocial_personality_disorder/05_reaudit_packet.md",
+      "expected_output": "outputs/antisocial_personality_disorder/05_audit_revised.json",
+      "updated_at": "2026-12-31T18:01:24.687731+00:00"
     },
     {
       "slug": "seasonal_affective_disorder",
@@ -1129,16 +1184,25 @@
           "controversy_index": 86.5,
           "cohesion": 66.2,
           "ingested_at": "2026-12-30T18:03:03.022169+00:00"
+        },
+        "synthesize": {
+          "passed": true,
+          "invalid_citation_ids": [],
+          "citations_valid": 204,
+          "citations_total": 204,
+          "quotes_verified": 50,
+          "quotes_total": 50,
+          "ingested_at": "2026-12-31T18:01:24.720523+00:00"
         }
       },
       "last_error": null,
-      "stage": "synthesize",
-      "assigned_to": "gemini",
-      "priority_rank": 4,
+      "stage": "audit",
+      "assigned_to": "claude",
+      "priority_rank": 2,
       "quota_points": 2.0,
-      "packet_file": "packets/seasonal_affective_disorder/02_synthesis_packet.md",
-      "expected_output": "outputs/seasonal_affective_disorder/02_hub_draft.json",
-      "updated_at": "2026-12-30T18:03:03.022205+00:00"
+      "packet_file": "packets/seasonal_affective_disorder/03_audit_packet.md",
+      "expected_output": "outputs/seasonal_affective_disorder/03_audit_draft.json",
+      "updated_at": "2026-12-31T18:01:24.723583+00:00"
     },
     {
       "slug": "agoraphobia",
@@ -2580,8 +2644,9 @@
     "total_items": 71,
     "by_stage": {
       "published": 8,
-      "repair": 4,
-      "synthesize": 12,
+      "re_audit": 4,
+      "audit": 4,
+      "synthesize": 8,
       "extract": 22,
       "scout": 25
     },
