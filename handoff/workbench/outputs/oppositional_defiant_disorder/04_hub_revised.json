@@ -1,0 +1,318 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 1,
+  "overview_md": "Oppositional Defiant Disorder (ODD) has a large empirical literature and an unusually sharp dispute over what the diagnosis means. This review surveyed 295 papers and deep-extracted 44. The corpus-derived Validity Index is 68.4 and the corpus-derived Controversy Index is 85.6; both describe this literature and are not measures of whether ODD is real. In a US survey of 3,199 adults, estimated lifetime prevalence was 10.2%, and ODD predicted later disorders even after conduct disorder was controlled for, although onset was recalled in adulthood [P-5A70FAA51E]. A recent primer puts population prevalence at about 3 to 5% [P-B419F7DDF1].\n\nThe best-supported nosological finding is that ODD has partly separable dimensions within a shared construct: a twin study found a general factor linked to all five external dimensions alongside specific irritability and defiance factors [P-0EA2B5A527]. Among 18,415 young people, irritability was the only oppositional dimension to predict emotional disorders, while the headstrong dimension was most strongly associated with ADHD [P-2375E79096]. Boundaries remain disputed. A meta-analysis suggested that inhibitory control problems in ODD and conduct disorder may be due to ADHD symptoms [P-8F3BF89710], and irritability itself appears to be transdiagnostic [P-61564FC4DF].\n\nAcross the 44 deep-extracted papers, framing averages 32.6% biological, 37.8% psychological and 29.6% social, although about eight of them are primarily about ADHD or autism. The apparent balance conceals a split between the 17 biological-approach papers (53.2% biological) and the 5 philosophical-approach papers (73.0% social). Interdisciplinary Cohesion is 66.9, with citations flowing chiefly towards psychiatry. Family research links ODD to persistent maternal depressive symptoms [P-4A39C9EAE4] and clinical work links it to a history of maltreatment [P-57EA5B0491]; both associations are observational and do not establish cause.\n\nThe sharpest conflict concerns race and social norms. Burke and colleagues defend ODD as a real disorder that does not medicalise normal childhood behaviour [P-96687996B3]. Legha argues that its overdiagnosis in minoritised children is connected to racism in mental health care [P-3394B1A446], and Potter asks through which norms a child's defiance comes to be read as disorder [P-D7CD3B1EA9]. A review of unconscious bias reports that ethnic and racial minority youth receive disruptive behaviour diagnoses more often than non-Hispanic white youth, and ADHD diagnoses less often [P-F62B2E8D26].\n\nFamily-based approaches have support but the evidence extracted here is thin: a primer reports large effects of parenting interventions in early childhood [P-B419F7DDF1], and a cluster randomised trial of 636 children who screened positive found caregiver-rated gains from multiple family groups [P-B998D40C44]. In children with ADHD, success on combined ADHD and ODD symptoms was 68% for combined treatment, 56% for medication, 34% for behavioural treatment and 25% for community comparison [P-E3B99861FE]. Of the 267 papers with known geography, however, 90.3% come from WEIRD institutions, and children's own accounts of the diagnosis are missing from this evidence.",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "The corpus-derived Validity Index is 68.4. Support comes from predictive evidence: ODD predicted later secondary disorders after controlling for conduct disorder in 3,199 adults reporting retrospectively [P-5A70FAA51E], and ODD symptoms predicted later criminal charges in 1,517 boys, although conduct disorder symptoms were the more robust predictor of antisocial outcomes [P-59C7AF1D67]. A narrative review regards ODD as distinct from related externalising disorders [P-5A9C07C04B].",
+      "citations": [
+        "P-5A70FAA51E",
+        "P-59C7AF1D67",
+        "P-5A9C07C04B"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "The corpus-derived Controversy Index is 85.6. Burke and colleagues hold that ODD does not erroneously medicalise normal behaviour and that dismissing it may keep suffering families from treatment [P-96687996B3]. Legha contends the opposite, comparing the diagnosis to drapetomania in a preprint [P-134C5CA07B], while Potter examines the norms through which defiance is read as disorder [P-D7CD3B1EA9].",
+      "citations": [
+        "P-96687996B3",
+        "P-134C5CA07B",
+        "P-D7CD3B1EA9"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "The 44 deep-extracted papers average 32.6% biological, 37.8% psychological and 29.6% social framing, which describes the literature selected, not the causes of ODD; about eight of the 44 are primarily about ADHD or autism (for example [P-C41A18861C] and [P-5583E8CBCE]). A primer concludes that no single risk factor accounts for ODD and that genetic and environmental factors interact [P-B419F7DDF1]. A review of 62 studies orders family risk at system, dyadic and individual levels [P-B772DA7E9A], while persistent maternal depressive symptoms showed a strong but observational association with parent-reported ODD (AOR 3.59, 95% CI 1.98–6.52) [P-4A39C9EAE4].",
+      "citations": [
+        "P-C41A18861C",
+        "P-5583E8CBCE",
+        "P-B419F7DDF1",
+        "P-B772DA7E9A",
+        "P-4A39C9EAE4"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "The historical record is thin: the corpus holds no history-of-psychiatry paper, and surveyed works span only 1990 to 2025. Within that window, a review in 2000 found the ODD and conduct disorder symptoms distinguishable but the place of aggression controversial [P-80EE07E4BD]. Later work moved towards dimensions of oppositionality [P-2375E79096] and support for ICD-11 subtyping [P-0EA2B5A527].",
+      "citations": [
+        "P-80EE07E4BD",
+        "P-2375E79096",
+        "P-0EA2B5A527"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "Interdisciplinary Cohesion is 66.9, but cohesion between the four broad approaches is only 46.6. ADHD is the main clinical interface: ODD was the most common comorbid disorder, at 34.7%, in a meta-analysis of 39,894 young people with ADHD, a figure that does not give the rate of ADHD among those with ODD [P-C656DA404E]. Trauma is another, since ODD remained associated with PTSD hyperarousal symptoms after overlapping symptoms were controlled for [P-57EA5B0491]; sleep problems also predicted, and were predicted by, a cluster including ODD [P-53638A0F83].",
+      "citations": [
+        "P-C656DA404E",
+        "P-57EA5B0491",
+        "P-53638A0F83"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 29 were coded mainstream consensus, 12 active debate and 3 heterodox minority; none was coded fringe. Two heterodox papers offer an antiracist critique of the diagnosis [P-3394B1A446] [P-134C5CA07B]. The third is a study protocol on medicinal cannabis in patients with ADHD and ODD features, which reports no results and itself acknowledges the lack of evidence for cannabis in ADHD [P-FF52894C6F].",
+      "citations": [
+        "P-3394B1A446",
+        "P-134C5CA07B",
+        "P-FF52894C6F"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "Irritability and defiance are partly separable within a shared construct: a twin study found a general ODD factor beside the two specific ones [P-0EA2B5A527], and by parent report irritability was associated with anxiety and depressive disorders and defiance with conduct disorder in 1,030 referred youths [P-9F8DBC9466]. A third, 'hurtful' dimension was associated with callousness and aggressive conduct symptoms [P-2375E79096]. Classification rules matter too: age trends in ODD depended heavily on how overlap with conduct disorder was handled [P-43EB33E4C4], and in a vignette study of 196 clinicians ICD-11 gave more accurate identification of severe irritability than ICD-10 or DSM-5 [P-549C7E634A].",
+      "citations": [
+        "P-0EA2B5A527",
+        "P-9F8DBC9466",
+        "P-2375E79096",
+        "P-43EB33E4C4",
+        "P-549C7E634A"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "Only 5 of the 44 deep-extracted papers were read in full text; 24 report a usable sample size (median 1468). Many findings pool ODD with conduct disorder, as in the main imaging meta-analysis, so they cannot be assigned to ODD alone [P-08974AD612]. Youth self-report is less dependable: measurement invariance and scale consistency held for parent report but not consistently for youth report [P-9F8DBC9466].",
+      "citations": [
+        "P-08974AD612",
+        "P-9F8DBC9466"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Family-based approaches have support but the evidence extracted here is thin: a primer reports large effects of parenting interventions in early childhood [P-B419F7DDF1], and a cluster randomised trial of 636 children who screened positive found caregiver-rated gains from multiple family groups [P-B998D40C44]. In children with ADHD, success on combined ADHD and ODD symptoms was 68% for combined treatment, 56% for medication, 34% for behavioural treatment and 25% for community comparison [P-E3B99861FE]; Canadian guidelines favour psychostimulants where ADHD is present and support risperidone only conditionally because of major adverse effects [P-B6795154B5]. Low socioeconomic status and minority membership were associated with not completing parent training in 86 families [P-9EEA1A5199].",
+      "citations": [
+        "P-B419F7DDF1",
+        "P-B998D40C44",
+        "P-E3B99861FE",
+        "P-B6795154B5",
+        "P-9EEA1A5199"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "Of the 267 papers with known geography, 90.3% are from WEIRD institutions; a review reports that ethnic and racial minority youth receive disruptive behaviour diagnoses more often than non-Hispanic white youth [P-F62B2E8D26], and Latino mothers' understanding of ODD symptoms was largely consistent with the clinical disorder [P-7ED2AD7DDE]. A symptom-network study of one Malaysian community sample found anger most central, but it compared parent and teacher ratings, not cultures [P-0033D18F23]. On sex, lifetime prevalence was 11.2% in males and 9.2% in females [P-5A70FAA51E], gender differences varied by reporter [P-43EB33E4C4], and higher prevalence is reported in males particularly before adolescence [P-B419F7DDF1].",
+      "citations": [
+        "P-F62B2E8D26",
+        "P-7ED2AD7DDE",
+        "P-0033D18F23",
+        "P-5A70FAA51E",
+        "P-43EB33E4C4",
+        "P-B419F7DDF1"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "First-person evidence is almost absent, with one lived-experience paper surveyed and none among the 44 deep-extracted. That paper interviewed 19 parents, who described vulnerability, isolation and helplessness [P-C5008A3729]. No catalogue paper presents children's own account of being diagnosed, a serious omission given the claim that their defiance may be an adaptation to circumstances [P-3394B1A446].",
+      "citations": [
+        "P-C5008A3729",
+        "P-3394B1A446"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats ODD as a disorder of irritable mood and defiance with impairment across contexts, and defends it against the charge of medicalising normal behaviour [P-96687996B3]. Its main work has been separating ODD from conduct disorder [P-80EE07E4BD]. (104 surveyed; 9 deep-extracted: 32.7% bio, 44.0% psycho, 23.3% social.)",
+      "primary_methods": "Population and clinic cohorts, structured diagnosis, narrative review and vignette-based field studies.",
+      "blind_spots": "Diagnosis locates the problem in the child, so the conduct of the adults who report defiance is seldom examined. Trauma can be missed unless it is screened for [P-57EA5B0491].",
+      "key_citations": [
+        "P-96687996B3",
+        "P-80EE07E4BD",
+        "P-57EA5B0491"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience links ODD and conduct disorder to altered punishment processing, reward processing and cognitive control [P-8E8B288E2B]. Imaging meta-analysis reports smaller structures and lower activity in mainly 'hot' executive areas [P-08974AD612]. (16 surveyed; 2 deep-extracted: 82.5% bio, 15.0% psycho, 2.5% social.)",
+      "primary_methods": "Structural and functional MRI, meta-analysis and neurobiological review.",
+      "blind_spots": "Pooling ODD with conduct disorder hides whether either has its own profile. Group imaging cannot show whether differences precede adversity or follow it.",
+      "key_citations": [
+        "P-8E8B288E2B",
+        "P-08974AD612"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics uses twins to ask whether ODD's dimensions have separate roots, finding influences both shared and specific [P-0EA2B5A527]. Despite high reported heritability, no genetic polymorphism has been identified with confidence [P-5A9C07C04B]; in twins, irritability uniquely predicted internalising problems, with shared genetic influences accounting for links to later psychopathology [P-FBB6EDC6AF]. (11 surveyed; 3 deep-extracted: 76.7% bio, 16.7% psycho, 6.6% social.)",
+      "primary_methods": "Twin modelling and genome-wide association analysis.",
+      "blind_spots": "Heritability says nothing about why particular children are referred or labelled. A genome-wide study used an ADHD-ascertained sample, which limits its bearing on ODD without ADHD, and the text available reports no result from it [P-A4AA3B0C89].",
+      "key_citations": [
+        "P-0EA2B5A527",
+        "P-5A9C07C04B",
+        "P-FBB6EDC6AF",
+        "P-A4AA3B0C89"
+      ]
+    },
+    {
+      "discipline": "psychopharmacology",
+      "framing": "Psychopharmacology approaches ODD mostly as a target alongside ADHD, with guidelines strongly favouring psychostimulants when ADHD is present [P-B6795154B5]. In secondary analyses of the MTA trial, success defined by low ADHD and ODD symptoms was 68% for combined treatment, 56% for medication management, 34% for behavioural treatment and 25% for community comparison [P-E3B99861FE]. (12 surveyed; 3 deep-extracted: 71.7% bio, 21.7% psycho, 6.6% social.)",
+      "primary_methods": "Randomised trials, symptom ratings and clinical guidelines.",
+      "blind_spots": "Results from children with ADHD may not apply to ODD alone. Reduced defiance on a rating scale does not reveal what the child was reacting to.",
+      "key_citations": [
+        "P-B6795154B5",
+        "P-E3B99861FE"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology measures ODD as correlated dimensions of irritability and defiance [P-9F8DBC9466]. It increasingly regards irritability as transdiagnostic emotion dysregulation [P-61564FC4DF]. (24 surveyed; 3 deep-extracted: 15.0% bio, 73.3% psycho, 11.7% social.)",
+      "primary_methods": "Factor analysis, network analysis, rating scales and meta-analysis.",
+      "blind_spots": "Scales take the adult's judgement of defiance as data, not as something to explain. A symptom's centrality in a network does not show that it causes the others.",
+      "key_citations": [
+        "P-9F8DBC9466",
+        "P-61564FC4DF"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology looks for control deficits underlying disruptive behaviour. Children with ODD or conduct disorder showed more inhibitory difficulty than healthy controls (g = -0.58), but the effect may be due to ADHD symptoms [P-8F3BF89710]. (12 surveyed; 3 deep-extracted: 43.3% bio, 51.7% psycho, 5.0% social.)",
+      "primary_methods": "Laboratory tasks, case-control comparison and meta-analysis.",
+      "blind_spots": "Two of its three extracted papers are primarily about ADHD, so ODD-specific cognition is little studied here [P-1763D9C369] [P-C41A18861C]. Laboratory tasks remove the relationships in which defiance occurs.",
+      "key_citations": [
+        "P-8F3BF89710",
+        "P-1763D9C369",
+        "P-C41A18861C"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental psychology studies ODD as a pattern unfolding between child and caregivers: maternal positive regard predicted a decrease in ODD symptoms from preschool to school age [P-5DB74C2C6C]. Ratings become mainly trait-like after school entry [P-47EE0FBB93]. (37 surveyed; 5 deep-extracted: 20.0% bio, 49.0% psycho, 31.0% social.)",
+      "primary_methods": "Longitudinal cohorts, parent ratings and parenting intervention studies.",
+      "blind_spots": "Stable parent ratings may partly reflect a stable rater or setting. A focus on parenting can overlook poverty and discrimination, though these shape who completes treatment [P-9EEA1A5199].",
+      "key_citations": [
+        "P-5DB74C2C6C",
+        "P-47EE0FBB93",
+        "P-9EEA1A5199"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology counts ODD and traces its companions, finding that 92.4% of those with lifetime ODD met criteria for at least one other lifetime disorder [P-5A70FAA51E]. It also shows that apparent age trends depend on diagnostic rules [P-43EB33E4C4]. (59 surveyed; 7 deep-extracted: 30.1% bio, 34.0% psycho, 35.9% social.)",
+      "primary_methods": "National surveys, birth and school cohorts and meta-analysis of comorbidity.",
+      "blind_spots": "Surveys inherit the diagnostic criteria and cannot test whether they are fair. Exposure findings, such as those on screen time, are observational [P-A00A3C34C0].",
+      "key_citations": [
+        "P-5A70FAA51E",
+        "P-43EB33E4C4",
+        "P-A00A3C34C0"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health places ODD within families and communities, organising risk at system, dyadic and individual levels [P-B772DA7E9A]. It tests group interventions delivered by parent peers and community health workers [P-B998D40C44]. (8 surveyed; 2 deep-extracted: 2.5% bio, 40.0% psycho, 57.5% social.)",
+      "primary_methods": "Cluster randomised trials and systematic review.",
+      "blind_spots": "Screening-positive samples are not confirmed diagnoses. A family-risk framework can underplay clinician bias, which a further catalogue review addresses [P-F62B2E8D26].",
+      "key_citations": [
+        "P-B772DA7E9A",
+        "P-B998D40C44",
+        "P-F62B2E8D26"
+      ]
+    },
+    {
+      "discipline": "anthropology",
+      "framing": "Culturally focused studies ask how parents understand defiance. Latino mothers' understanding was largely consistent with clinical definitions [P-7ED2AD7DDE], while a grounded theory study sought parents' views of contributing factors in Isfahan [P-1B988636C4]. (3 surveyed; 2 deep-extracted: 10.0% bio, 35.0% psycho, 55.0% social.)",
+      "primary_methods": "Qualitative interviews and grounded theory with parents.",
+      "blind_spots": "Asking parents about DSM symptoms may presuppose the category. The available text for the Isfahan study does not state which factors were found.",
+      "key_citations": [
+        "P-7ED2AD7DDE",
+        "P-1B988636C4"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Potter's work examines the constructs and norms by which children's defiance is read as disorder, attending to race and gender [P-D7CD3B1EA9]. A related chapter, known here only at citation level, addresses cultural influences on that reading [P-971C295D7C]. (3 surveyed; 2 deep-extracted: 0.0% bio, 20.0% psycho, 80.0% social.)",
+      "primary_methods": "Conceptual and normative analysis.",
+      "blind_spots": "It does not estimate how often misreading occurs or who benefits from treatment. Both extracted works are by one author.",
+      "key_citations": [
+        "P-D7CD3B1EA9",
+        "P-971C295D7C"
+      ]
+    },
+    {
+      "discipline": "critical_psychiatry",
+      "framing": "Critical psychiatry argues that aggression and defiance in minoritised children may be adaptations and that overdiagnosis is connected to racism in care [P-3394B1A446]. (2 surveyed; 2 deep-extracted: 0.0% bio, 15.0% psycho, 85.0% social.)",
+      "primary_methods": "Conceptual critique, historical analogy and antiracist practice proposals.",
+      "blind_spots": "It says less about children whose impairment persists across settings. Both papers are by one author and one is a preprint [P-134C5CA07B]; the corpus also has no phenomenology or history paper and only one each in sociology and lived experience, and its one extracted bioethics and law paper was available at citation level only [P-EBC8F1F3F7].",
+      "key_citations": [
+        "P-3394B1A446",
+        "P-134C5CA07B",
+        "P-EBC8F1F3F7"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "ODD as a valid, distinct disorder",
+      "tier": "mainstream_consensus",
+      "core_claim": "ODD is a real disorder with low and developmentally stable prevalence, impairment across contexts and risk of later psychopathology [P-96687996B3].",
+      "evidence_status": "Supported by prediction of secondary disorders beyond conduct disorder, although lifetime prevalence in the same survey was estimated at 10.2%, which sits uneasily with the claim of low prevalence, and onset was recalled in adulthood [P-5A70FAA51E]. The claim of stability is also qualified: whether ODD declined with age depended on the rule excluding ODD when conduct disorder is present [P-43EB33E4C4]. Heavy comorbidity limits the inference further.",
+      "mainstream_response": "This is the prevailing view, although symptom threshold and dimensional versus categorical definition remain debated [P-5A9C07C04B].",
+      "citations": [
+        "P-96687996B3",
+        "P-5A70FAA51E",
+        "P-43EB33E4C4",
+        "P-5A9C07C04B"
+      ]
+    },
+    {
+      "theory_name": "Irritable and defiant dimensions",
+      "tier": "mainstream_consensus",
+      "core_claim": "ODD contains partly separable dimensions within a shared general factor: irritability is linked to depression and anxiety, and defiance to conduct problems and ADHD [P-0EA2B5A527].",
+      "evidence_status": "In 18,415 young people, cross-sectional data distinguished irritable, headstrong and hurtful dimensions, the last associated with callousness and aggressive conduct symptoms [P-2375E79096]. A twin study assessed at 11 and 17 partly supports the model: irritability uniquely predicted internalising problems, while headstrong/hurtful symptoms uniquely predicted later substance use symptoms, not antisocial outcomes generally [P-FBB6EDC6AF].",
+      "mainstream_response": "Consistent with the ICD-11 revisions, which subtype ODD on these dimensions [P-0EA2B5A527]; ICD-11 also outperformed ICD-10 and DSM-5 for severe irritability in clinicians rating vignettes [P-549C7E634A].",
+      "citations": [
+        "P-0EA2B5A527",
+        "P-2375E79096",
+        "P-FBB6EDC6AF",
+        "P-549C7E634A"
+      ]
+    },
+    {
+      "theory_name": "Family and social-interactional model",
+      "tier": "mainstream_consensus",
+      "core_claim": "ODD arises from interacting genetic and environmental factors and is partly maintained through social relationships [P-B419F7DDF1].",
+      "evidence_status": "A review of 62 studies supports family risk at several levels [P-B772DA7E9A], and positive regard predicted declining ODD symptoms in 138 children [P-5DB74C2C6C]. Most risk evidence is observational.",
+      "mainstream_response": "Widely accepted as the basis for parenting interventions, while defenders of the diagnosis reject the idea that ODD is merely the product of bad parenting [P-96687996B3].",
+      "citations": [
+        "P-B419F7DDF1",
+        "P-B772DA7E9A",
+        "P-5DB74C2C6C",
+        "P-96687996B3"
+      ]
+    },
+    {
+      "theory_name": "Trauma-related defiance",
+      "tier": "active_debate",
+      "core_claim": "Some oppositional behaviour is bound up with maltreatment and post-traumatic hyperarousal, so screening for trauma matters [P-57EA5B0491].",
+      "evidence_status": "One retrospective case-control study of child psychiatric outpatients found the association after controlling for overlapping symptoms. It cannot show that trauma caused ODD.",
+      "mainstream_response": "Compatible with mainstream multifactorial accounts, but only this one extracted paper tests it directly.",
+      "citations": [
+        "P-57EA5B0491"
+      ]
+    },
+    {
+      "theory_name": "Shared externalising liability with ADHD",
+      "tier": "active_debate",
+      "core_claim": "Cognitive deficits attributed to ODD and conduct disorder may be due to ADHD symptoms, favouring a dimensional approach [P-8F3BF89710].",
+      "evidence_status": "Based on a meta-analysis of 25 studies. Imaging evidence points the other way in part, reporting amygdala abnormalities specific to ODD and conduct disorder compared with ADHD [P-08974AD612].",
+      "mainstream_response": "Unresolved; some argue instead for studying ODD and conduct disorder separately [P-8E8B288E2B].",
+      "citations": [
+        "P-8F3BF89710",
+        "P-08974AD612",
+        "P-8E8B288E2B"
+      ]
+    },
+    {
+      "theory_name": "Antiracist critique of the diagnosis",
+      "tier": "heterodox_minority",
+      "core_claim": "ODD can recast understandable defiance by racially minoritised children as disorder, and is ascribed disproportionately to Black, Hispanic and Indigenous children [P-134C5CA07B].",
+      "evidence_status": "Unequal diagnosis is supported by a review of racial and ethnic disparities [P-F62B2E8D26]. The comparison with drapetomania is a conceptual argument made in a preprint, and disparity alone does not show that the category is invalid.",
+      "mainstream_response": "Defenders reply that ODD does not medicalise normative behaviour and that dismissing it may deter families from seeking treatment [P-96687996B3].",
+      "citations": [
+        "P-134C5CA07B",
+        "P-F62B2E8D26",
+        "P-96687996B3"
+      ]
+    }
+  ]
+}

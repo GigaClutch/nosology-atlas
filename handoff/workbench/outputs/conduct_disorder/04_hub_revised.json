@@ -1,0 +1,322 @@
+{
+  "model_used": "claude-opus-5-6",
+  "revision_count": 1,
+  "overview_md": "Conduct Disorder (CD) sits where child psychiatry and juvenile justice meet: worse mental health and juvenile justice outcomes after diagnosis have been described [P-CD38AA2B03]. This review surveyed 293 papers and deep-extracted 44. The corpus-derived Validity Index is 65.8 and the corpus-derived Controversy Index is 82.6; both describe this literature and are not measures of biological truth. Even basic frequency is unsettled. A meta-analysis of 50 studies pooled prevalence at 8% (CI 7–9%), yet two diagnostic interviews gave 0.4% and 0.7% while a screening questionnaire gave 10% to 16% [P-E11EF16867]. A leading primer puts the figure at about 3% of school-aged children [P-F49DDC1F57].\n\nThe diagnosis does carry predictive information. In 1,517 boys, CD symptoms were the most robust predictor of future antisocial outcomes [P-59C7AF1D67], although the criteria themselves include antisocial behaviour, so part of that prediction is built in. The diagnosis is also heterogeneous: latent class analysis of a US survey identified five subtypes, with greater severity linked to greater risk of later disorders [P-8F1F934B73]. Callous-unemotional traits occur in fewer than half of young people with CD and mark a subgroup with poorer prognosis [P-D397853111]. Their usefulness depends on who is asked, since between 10% and 50% of youth with CD would receive the specifier according to sample and informant [P-8F01B0AA91].\n\nAcross the 44 deep-extracted papers, framing averages 37.5% biological, 34.8% psychological and 27.7% social, though several of these papers say little about CD itself. The 15 biological-approach papers average 62.6% biological, while the 12 social-approach papers average 49.0% social. Interdisciplinary Cohesion is 70.0, though cohesion between the four broad approaches is lower at 47.5. The best integrative evidence crosses those lines: in British twins, maltreatment raised the risk of conduct problems most among children at high genetic risk (a 24% increase in the probability of diagnosis, against 2% at low risk) [P-66549501EA]. In the largest imaging analysis here, brain differences were subtle, and people with lived experience were not involved [P-D9A11D466F].\n\nCritics question both the concept and its use. A 1993 analysis found the basis for calling these children disordered to be pragmatic rather than scientific, while insisting that the behaviour deserves serious attention [P-1AC4FF266F]. Historical work shows the category being shaped by assumptions about race, class and gender [P-179D5670BE]. Only 13 of 136 original research articles contained racial and ethnic data, and most of those showed Black children overrepresented [P-F6B1FD43C3].\n\nTreatment is primarily parent- or family-based [P-F49DDC1F57]. For disruptive behaviour disorders broadly, not CD specifically, risperidone has some short-term evidence of low to moderate quality, with weight gain a concern [P-8CE046FB97]. Of the 258 papers with known geography, 92.6% come from WEIRD institutions, and testimony from young people with the diagnosis could not be confirmed.",
+  "key_takeaways": [
+    {
+      "dimension_id": "validity_state_of_research",
+      "takeaway": "The corpus-derived Validity Index is 65.8. Predictive validity is the main strength, since CD symptoms were the most robust predictor of later antisocial outcomes in 1,517 boys [P-59C7AF1D67], but CD criteria already include antisocial behaviour, so this prediction is partly built in, and girls were not studied. Conceptual validity is disputed: an analysis using harmful dysfunction criteria judged the basis for assuming disorder to be pragmatic rather than scientific [P-1AC4FF266F]. Separately, a 2008 review judged that the evidence for proposed changes to the diagnosis was too thin to justify altering it [P-2E14128756].",
+      "citations": [
+        "P-59C7AF1D67",
+        "P-1AC4FF266F",
+        "P-2E14128756"
+      ]
+    },
+    {
+      "dimension_id": "controversy_fault_lines",
+      "takeaway": "The corpus-derived Controversy Index is 82.6. One dispute is whether the criteria capture disorder at all; a sociological thesis concludes that they are over-inclusive and may miss positive functions of the behaviour [P-AD11AF4AB1]. Another concerns bias, with part of the high diagnosis rate among African American and Latino adolescents attributed to diagnostic bias [P-CD38AA2B03]. Psychiatrists themselves described the construct as controversial and reported conflict over blame and responsibility [P-475F43D6E0].",
+      "citations": [
+        "P-AD11AF4AB1",
+        "P-CD38AA2B03",
+        "P-475F43D6E0"
+      ]
+    },
+    {
+      "dimension_id": "biopsychosocial_balance",
+      "takeaway": "The 44 deep-extracted papers average 37.5% biological, 34.8% psychological and 27.7% social framing, which describes the literature selected, not the causes of CD; several of the 44 say little or nothing about CD itself, such as a depression trial [P-89B6E43034] and two papers primarily about ADHD [P-26B3E82395] [P-5610FE8BD8]. Genes and environment appear intertwined: maltreatment was associated with a 24% increase in the probability of diagnosis among twins at high genetic risk, against 2% at low risk [P-66549501EA], and genetic predisposition also contributes to selection into higher-risk environments [P-534FC516A2]. Early harsh punishment predicted more adolescent CD symptoms in 753 participants [P-C9F8B123A8].",
+      "citations": [
+        "P-89B6E43034",
+        "P-26B3E82395",
+        "P-5610FE8BD8",
+        "P-66549501EA",
+        "P-534FC516A2",
+        "P-C9F8B123A8"
+      ]
+    },
+    {
+      "dimension_id": "historical_trajectory",
+      "takeaway": "A history covering 1900 to 2013 shows the concept shaped by particular actors and by assumptions about race, class and gender [P-179D5670BE]. By 2000 a major review described CD as clearly heterogeneous, with its most useful subtypes unresolved [P-80EE07E4BD]. Debate over DSM-5 then considered several changes, including callous-unemotional traits [P-2E14128756], which were adopted under the wording 'with limited prosocial emotions' because the original term was considered potentially stigmatising [P-D397853111].",
+      "citations": [
+        "P-179D5670BE",
+        "P-80EE07E4BD",
+        "P-2E14128756",
+        "P-D397853111"
+      ]
+    },
+    {
+      "dimension_id": "interdisciplinary_interfaces",
+      "takeaway": "Interdisciplinary Cohesion is 70.0, but cohesion between the four broad approaches is 47.5. ADHD and oppositional defiant disorder often precede CD, yet most children with either do not develop it [P-D397853111]. Emotional disorders co-occur with CD far more than expected by chance [P-5541A9082A], and in a 20-year follow-up, depressed youths with CD had higher rates of drug misuse, alcoholism and antisocial personality disorder [P-1CEB2A7EAF].",
+      "citations": [
+        "P-D397853111",
+        "P-5541A9082A",
+        "P-1CEB2A7EAF"
+      ]
+    },
+    {
+      "dimension_id": "mainstream_vs_fringe",
+      "takeaway": "Of the 44 deep-extracted papers, 22 were coded mainstream consensus, 19 active debate and 3 historical; none was coded heterodox or fringe. This hub nevertheless classes one idea, that conduct problems can be adaptive and purposive, as a minority theory, because it rests on one thesis [P-AD11AF4AB1]. Automated EEG diagnosis should be treated cautiously: 97.88% accuracy came from 123 children validated on the same dataset, and its authors say larger data are needed before clinical use [P-393010D40D].",
+      "citations": [
+        "P-AD11AF4AB1",
+        "P-393010D40D"
+      ]
+    },
+    {
+      "dimension_id": "nosology_heterogeneity",
+      "takeaway": "CD is not a single pattern: one survey identified five subtypes graded by severity [P-8F1F934B73]. The callous-unemotional specifier marks more aggression, but some youth without CD also cross its threshold (2%–7% in the community, 14%–32% in the clinic) [P-8F01B0AA91]. The onset distinction is also blurred, since both early-onset and adolescence-onset groups had facial expression recognition deficits, more marked in the early-onset group [P-E4249D22B1].",
+      "citations": [
+        "P-8F1F934B73",
+        "P-8F01B0AA91",
+        "P-E4249D22B1"
+      ]
+    },
+    {
+      "dimension_id": "evidence_quality_replication",
+      "takeaway": "Only 4 of the 44 deep-extracted papers were read in full text; 24 report a usable sample size (median 1382), a figure that includes papers with little on CD, such as a survey of 73,992 pupils that gives no CD prevalence [P-847D72D786]. Measurement tools explained near-total heterogeneity (I2 99.77%) in global prevalence [P-E11EF16867]. Biological evidence is similarly unsettled: candidate gene associations include failures to replicate and genome-wide findings await replication [P-534FC516A2], while cortical and subcortical differences across 15 cohorts were subtle [P-D9A11D466F].",
+      "citations": [
+        "P-847D72D786",
+        "P-E11EF16867",
+        "P-534FC516A2",
+        "P-D9A11D466F"
+      ]
+    },
+    {
+      "dimension_id": "treatment_landscape",
+      "takeaway": "Management is mainly parent- or family-based [P-F49DDC1F57]; in an earlier review of 82 controlled studies, both of the only two well-established treatments were parent-training programmes [P-A1CA73B10C]. Group parent-child therapy was reported as not inferior to the individual format in 81 families of children aged 3 to 6 with ODD or CD, without an untreated comparison [P-5D3BA1AEF2]. Risperidone evidence concerns disruptive behaviour disorders broadly, not CD specifically: some short-term benefit, on low- to moderate-quality evidence and with weight gain a concern [P-8CE046FB97], and a moderate-to-large effect reported in youth with subaverage IQ [P-138C5A9515]; mentalization-based treatment is still at the feasibility stage [P-77A44602B0].",
+      "citations": [
+        "P-F49DDC1F57",
+        "P-A1CA73B10C",
+        "P-5D3BA1AEF2",
+        "P-8CE046FB97",
+        "P-138C5A9515",
+        "P-77A44602B0"
+      ]
+    },
+    {
+      "dimension_id": "cross_cultural_demographic",
+      "takeaway": "CD is reported more often in males: lifetime prevalence was 12.0% in males and 7.1% in females in a US survey [P-8F1F934B73], pooled child prevalence was 11% and 7% [P-E11EF16867], and a primer gives twice the prevalence in males [P-F49DDC1F57], although boys and girls with CD showed similar emotional impairments [P-36814B33EC]. Of the 258 papers with known geography, 92.6% are from WEIRD institutions; in British Columbia, diagnosed CD at age 6–12 was 2.72% in first-generation immigrants and 7.03% in nonimmigrants, a gap that may partly reflect cultural differences and barriers to services [P-4F7EDF02CA]. Only 13 of 136 original research articles contained racial and ethnic data, and few mentioned racism as a possible explanation for disparities [P-F6B1FD43C3].",
+      "citations": [
+        "P-8F1F934B73",
+        "P-E11EF16867",
+        "P-F49DDC1F57",
+        "P-36814B33EC",
+        "P-4F7EDF02CA",
+        "P-F6B1FD43C3"
+      ]
+    },
+    {
+      "dimension_id": "lived_experience_epistemic",
+      "takeaway": "Testimony from young people with the diagnosis could not be confirmed in this corpus. In one thesis, participants, whose identity and number are not given in the available text, often portrayed bad behaviour as adaptive and purposive [P-AD11AF4AB1]. Interviews with 42 parents, which are not first-person accounts of the diagnosis, called for interventions that include the child, a supportive school and a personal feel [P-4F75EF0283]; psychiatrists described being overwhelmed and uncertain about cause [P-475F43D6E0], and the largest imaging study here did not involve people with lived experience [P-D9A11D466F].",
+      "citations": [
+        "P-AD11AF4AB1",
+        "P-4F75EF0283",
+        "P-475F43D6E0",
+        "P-D9A11D466F"
+      ]
+    }
+  ],
+  "discipline_perspectives": [
+    {
+      "discipline": "psychiatry",
+      "framing": "Psychiatry treats CD as a serious childhood disorder with mixed genetic and environmental causes, affecting about 3% of school-aged children [P-F49DDC1F57]. It has focused on subtyping, especially callous-unemotional traits [P-8F01B0AA91]. (103 surveyed; 7 deep-extracted: 44.3% bio, 34.3% psycho, 21.4% social.)",
+      "primary_methods": "Diagnostic criteria, clinical and community samples, long-term follow-up and expert review.",
+      "blind_spots": "Placing the disorder in the child can hide the contribution of poverty, policing and school exclusion. Psychiatrists' own doubts about the construct appear mainly in qualitative work outside this discipline [P-475F43D6E0].",
+      "key_citations": [
+        "P-F49DDC1F57",
+        "P-8F01B0AA91",
+        "P-475F43D6E0"
+      ]
+    },
+    {
+      "discipline": "neuroscience",
+      "framing": "Neuroscience describes altered punishment processing, reward processing and cognitive control [P-8E8B288E2B]. It also reports that amygdala responses to fear differ by level of callous-unemotional traits [P-035C1F141D]. (17 surveyed; 4 deep-extracted: 84.5% bio, 12.2% psycho, 3.3% social.)",
+      "primary_methods": "Structural and functional MRI, EEG classification and multi-cohort analysis.",
+      "blind_spots": "Cross-sectional imaging cannot separate cause from the effects of adversity. Average differences are subtle and cannot diagnose an individual [P-D9A11D466F].",
+      "key_citations": [
+        "P-8E8B288E2B",
+        "P-035C1F141D",
+        "P-D9A11D466F"
+      ]
+    },
+    {
+      "discipline": "genetics",
+      "framing": "Genetics finds CD moderately heritable and stresses that genes and environments are linked [P-534FC516A2]. Twin work shows that maltreatment matters most where genetic risk is high [P-66549501EA]. (14 surveyed; 2 deep-extracted: 61.5% bio, 10.0% psycho, 28.5% social.)",
+      "primary_methods": "Twin designs, linkage and genome-wide association studies.",
+      "blind_spots": "Heritability does not show that a behaviour is a disorder. Candidate gene claims have failed to replicate in places, which the headline estimates can obscure.",
+      "key_citations": [
+        "P-534FC516A2",
+        "P-66549501EA"
+      ]
+    },
+    {
+      "discipline": "psychopharmacology",
+      "framing": "Psychopharmacology targets aggression and co-occurring ADHD more than CD itself. Evidence supports a moderate-to-large risperidone effect in youth with subaverage IQ and a disruptive behaviour diagnosis [P-138C5A9515]. (10 surveyed; 2 deep-extracted: 84.0% bio, 8.5% psycho, 7.5% social.)",
+      "primary_methods": "Randomised trials, meta-analysis and insurance claims cohorts.",
+      "blind_spots": "The risperidone finding does not extend to CD in general, and short trials say little about long-term harm. Methylphenidate findings are observational and combine conduct disorders with oppositional defiant disorder [P-5610FE8BD8].",
+      "key_citations": [
+        "P-138C5A9515",
+        "P-5610FE8BD8"
+      ]
+    },
+    {
+      "discipline": "clinical_psychology",
+      "framing": "Clinical psychology approaches CD through parenting, relationships and treatable processes, with parent training best established in a 1998 review [P-A1CA73B10C]. Newer work tests mentalizing as a mechanism [P-03E46B3642]. (29 surveyed; 7 deep-extracted: 17.9% bio, 60.7% psycho, 21.4% social.)",
+      "primary_methods": "Controlled treatment studies, symptom prediction studies and session-process ratings.",
+      "blind_spots": "Family-focused treatment can imply that parents are the problem and leave neighbourhood conditions untouched. The mentalizing process study covered only three therapies, and one trial sample was 85.2% White [P-5D3BA1AEF2].",
+      "key_citations": [
+        "P-A1CA73B10C",
+        "P-03E46B3642",
+        "P-5D3BA1AEF2"
+      ]
+    },
+    {
+      "discipline": "cognitive_psychology",
+      "framing": "Cognitive psychology links CD to impaired emotion recognition, learning from punishment and emotion regulation [P-36814B33EC]. Executive deficits are present but not shown to be specific to CD [P-4A9D63864E]. (7 surveyed; 3 deep-extracted: 51.7% bio, 44.0% psycho, 4.3% social.)",
+      "primary_methods": "Case-control comparison on laboratory tasks.",
+      "blind_spots": "A deficit on a task may be an adaptation to a threatening setting, which the laboratory cannot reveal. Social context makes up only a small share of this framing.",
+      "key_citations": [
+        "P-36814B33EC",
+        "P-4A9D63864E"
+      ]
+    },
+    {
+      "discipline": "developmental_psychology",
+      "framing": "Developmental psychology treats CD as a pathway: harsh punishment predicted adolescent symptoms, and warmth predicted lower callous-unemotional traits [P-C9F8B123A8]. It views those traits as conscience development gone awry [P-222761F7B9]. (22 surveyed; 4 deep-extracted: 26.3% bio, 50.0% psycho, 23.7% social.)",
+      "primary_methods": "Longitudinal cohorts, mediation analysis and developmental theory.",
+      "blind_spots": "Pathway models can make one outcome look inevitable, although most children with earlier disruptive diagnoses do not develop CD [P-D397853111]. Unmeasured social conditions may lie behind parenting effects.",
+      "key_citations": [
+        "P-C9F8B123A8",
+        "P-222761F7B9",
+        "P-D397853111"
+      ]
+    },
+    {
+      "discipline": "epidemiology",
+      "framing": "Epidemiology measures how common CD is and what surrounds it, reporting 9.5% lifetime prevalence from retrospective US interviews [P-8F1F934B73]. It also shows that estimates depend heavily on the instrument [P-E11EF16867]. (76 surveyed; 8 deep-extracted: 30.9% bio, 34.4% psycho, 34.7% social.)",
+      "primary_methods": "National surveys, health records, cohort studies and meta-analysis.",
+      "blind_spots": "Counting rule violations assumes that the rules and their enforcement are neutral. Health records capture who is diagnosed, not everyone affected [P-4F7EDF02CA].",
+      "key_citations": [
+        "P-8F1F934B73",
+        "P-E11EF16867",
+        "P-4F7EDF02CA"
+      ]
+    },
+    {
+      "discipline": "public_health",
+      "framing": "Public health scrutiny reveals how poorly the field reports race: 13 of 136 original articles contained such data, none collected after 2016 [P-F6B1FD43C3]. (4 surveyed; 1 deep-extracted: 10.0% bio, 15.0% psycho, 75.0% social.)",
+      "primary_methods": "Structured review of published research.",
+      "blind_spots": "A review of reporting cannot estimate the true size of disparities. Only one paper was extracted, so prevention and policy are barely covered.",
+      "key_citations": [
+        "P-F6B1FD43C3"
+      ]
+    },
+    {
+      "discipline": "sociology",
+      "framing": "A thesis setting psychiatric beside sociological perspectives finds that participants often portrayed bad behaviour as adaptive and purposive, and concludes that the criteria are over-inclusive [P-AD11AF4AB1]. The available text does not say who the participants were or how many took part. (3 surveyed; 1 deep-extracted: 5.0% bio, 20.0% psycho, 75.0% social.)",
+      "primary_methods": "Qualitative research and critique of diagnostic criteria.",
+      "blind_spots": "Stressing purpose may understate harm to victims and to the young people themselves. One unpublished thesis cannot represent the discipline.",
+      "key_citations": [
+        "P-AD11AF4AB1"
+      ]
+    },
+    {
+      "discipline": "history_of_psychiatry",
+      "framing": "History traces how juvenile misconduct became a diagnosis and exposes tension between child psychiatry's expansive goals and limited authority [P-179D5670BE]. (1 surveyed; 1 deep-extracted: 5.0% bio, 10.0% psycho, 85.0% social.)",
+      "primary_methods": "Historical analysis of diagnosis and delinquency from 1900 to 2013.",
+      "blind_spots": "Showing that a category has a contested past does not show whether it is useful now. The account is a single study.",
+      "key_citations": [
+        "P-179D5670BE"
+      ]
+    },
+    {
+      "discipline": "philosophy_of_psychiatry",
+      "framing": "Philosophical analysis asks whether children meeting the criteria truly have a harmful dysfunction, and finds the claim's basis pragmatic rather than scientific [P-1AC4FF266F]. (3 surveyed; 1 deep-extracted: 30.0% bio, 35.0% psycho, 35.0% social.)",
+      "primary_methods": "Conceptual analysis using harmful dysfunction criteria.",
+      "blind_spots": "The analysis addressed DSM-III-R and predates later genetic and imaging work. Coverage nearby is sparse: phenomenology (psychiatrists' accounts [P-475F43D6E0]), anthropology (diagnostic bias [P-CD38AA2B03]) and lived experience (parents' interviews, not first-person accounts of the diagnosis [P-4F75EF0283]) have no perspective here because only one paper from each was surveyed and extracted; there is no critical psychiatry paper, and the one bioethics and law paper was not extracted.",
+      "key_citations": [
+        "P-1AC4FF266F",
+        "P-475F43D6E0",
+        "P-CD38AA2B03",
+        "P-4F75EF0283"
+      ]
+    }
+  ],
+  "theory_comparisons": [
+    {
+      "theory_name": "Multifactorial neurodevelopmental model",
+      "tier": "mainstream_consensus",
+      "core_claim": "CD arises from genetic and environmental risk factors and their interplay, with associated differences in limbic structure and stress reactivity [P-F49DDC1F57].",
+      "evidence_status": "Supported by twin evidence of gene-environment interaction [P-66549501EA] and by a 15-cohort imaging analysis, though the brain differences were subtle [P-D9A11D466F].",
+      "mainstream_response": "This is the account given in a recent clinical primer [P-F49DDC1F57]. A genetics review adds that genome-wide findings are pending replication and that some candidate gene associations have failed to replicate [P-534FC516A2].",
+      "citations": [
+        "P-F49DDC1F57",
+        "P-66549501EA",
+        "P-D9A11D466F",
+        "P-534FC516A2"
+      ]
+    },
+    {
+      "theory_name": "Callous-unemotional subtype",
+      "tier": "mainstream_consensus",
+      "core_claim": "Callous-unemotional traits identify a clinically important and etiologically distinct subgroup of young people with conduct problems [P-222761F7B9].",
+      "evidence_status": "Supported by poorer prognosis and treatment response [P-D397853111] and by differing amygdala responses in a small study of 46 boys [P-035C1F141D]. The proportion identified varies from 10% to 50% by sample and informant [P-8F01B0AA91].",
+      "mainstream_response": "Adopted in DSM-5 as a specifier, worded 'with limited prosocial emotions' because the original term was considered potentially stigmatising [P-D397853111].",
+      "citations": [
+        "P-222761F7B9",
+        "P-D397853111",
+        "P-035C1F141D",
+        "P-8F01B0AA91"
+      ]
+    },
+    {
+      "theory_name": "Parenting and coercive environment pathway",
+      "tier": "mainstream_consensus",
+      "core_claim": "Harsh early parenting contributes to adolescent CD symptoms and, through them, to adult substance crime [P-C9F8B123A8].",
+      "evidence_status": "Based on longitudinal mediation in 753 participants, which supports but does not prove causation. The success of parent training is consistent with it [P-A1CA73B10C].",
+      "mainstream_response": "A clinical primer includes environmental risk within a multifactorial account [P-F49DDC1F57]; genetic predisposition also influences exposure to high-risk environments [P-534FC516A2].",
+      "citations": [
+        "P-C9F8B123A8",
+        "P-A1CA73B10C",
+        "P-F49DDC1F57",
+        "P-534FC516A2"
+      ]
+    },
+    {
+      "theory_name": "Mentalizing deficit model",
+      "tier": "active_debate",
+      "core_claim": "Difficulty understanding mental states is a potential mechanism of CD, so strengthening mentalizing may help [P-77A44602B0].",
+      "evidence_status": "Evidence is preliminary: a trial protocol without efficacy results and a process study of fifteen sessions from three therapies, which did not rate CD outcomes [P-03E46B3642].",
+      "mainstream_response": "No mainstream appraisal of this model was extracted. Established management remains primarily parent- or family-based [P-F49DDC1F57].",
+      "citations": [
+        "P-77A44602B0",
+        "P-03E46B3642",
+        "P-F49DDC1F57"
+      ]
+    },
+    {
+      "theory_name": "Harmful dysfunction critique",
+      "tier": "active_debate",
+      "core_claim": "Meeting criteria for CD does not by itself show that a child has a disorder, because an underlying dysfunction has not been demonstrated scientifically [P-1AC4FF266F].",
+      "evidence_status": "A conceptual argument aimed at DSM-III-R. Predictive findings show that the diagnosis is informative, but that prediction is partly built into criteria that include antisocial behaviour and does not establish dysfunction [P-59C7AF1D67].",
+      "mainstream_response": "Clinical reviews continue to treat CD as a disorder with genetic and environmental causes [P-F49DDC1F57], while psychiatrists interviewed regarded the construct as controversial [P-475F43D6E0].",
+      "citations": [
+        "P-1AC4FF266F",
+        "P-59C7AF1D67",
+        "P-F49DDC1F57",
+        "P-475F43D6E0"
+      ]
+    },
+    {
+      "theory_name": "Conduct problems as purposive adaptation",
+      "tier": "heterodox_minority",
+      "core_claim": "Behaviour labelled CD can serve adaptive and purposive functions for the young people concerned [P-AD11AF4AB1].",
+      "evidence_status": "Drawn from one qualitative thesis whose available text does not identify its participants or their number. It is consistent with concern about diagnostic bias against African American and Latino adolescents [P-CD38AA2B03], but the bias evidence does not test it.",
+      "mainstream_response": "Clinical reviews continue to describe CD as a disorder needing treatment [P-F49DDC1F57]; critics of its disorder status also hold that the behaviour merits serious attention [P-1AC4FF266F].",
+      "citations": [
+        "P-AD11AF4AB1",
+        "P-CD38AA2B03",
+        "P-F49DDC1F57",
+        "P-1AC4FF266F"
+      ]
+    }
+  ]
+}
